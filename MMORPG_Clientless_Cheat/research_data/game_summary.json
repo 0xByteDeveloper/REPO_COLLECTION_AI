@@ -1,0 +1,2495 @@
+{
+ "Toontown": {
+  "count": 749,
+  "top_power": 87,
+  "tiers": {
+   "EFSANE": 1,
+   "ORTA": 13,
+   "ZAYIF": 359,
+   "GÜRÜLTÜ/İLGİSİZ": 376
+  },
+  "active_1y": 0,
+  "stars_sum": 8655,
+  "best": "CreditTone/hooker"
+ },
+ "World of Warcraft": {
+  "count": 2699,
+  "top_power": 100,
+  "tiers": {
+   "EFSANE": 2,
+   "ORTA": 44,
+   "GÜÇLÜ": 2,
+   "ZAYIF": 387,
+   "GÜRÜLTÜ/İLGİSİZ": 2264
+  },
+  "active_1y": 0,
+  "stars_sum": 36139,
+  "best": "azerothcore/azerothcore-wotlk"
+ },
+ "Genel / Çoklu Oyun": {
+  "count": 3164,
+  "top_power": 87,
+  "tiers": {
+   "EFSANE": 3,
+   "GÜÇLÜ": 35,
+   "ORTA": 426,
+   "ZAYIF": 1901,
+   "GÜRÜLTÜ/İLGİSİZ": 799
+  },
+  "active_1y": 0,
+  "stars_sum": 66039,
+  "best": "rathena/rathena"
+ },
+ "Final Fantasy XI": {
+  "count": 483,
+  "top_power": 74,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 199,
+   "ZAYIF": 146,
+   "GÜRÜLTÜ/İLGİSİZ": 137
+  },
+  "active_1y": 0,
+  "stars_sum": 4081,
+  "best": "LandSandBoat/server"
+ },
+ "Wuthering Waves": {
+  "count": 15,
+  "top_power": 64,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 2,
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 9
+  },
+  "active_1y": 0,
+  "stars_sum": 11250,
+  "best": "ok-oldking/ok-wuthering-waves"
+ },
+ "Diablo 2": {
+  "count": 741,
+  "top_power": 79,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 8,
+   "ZAYIF": 101,
+   "GÜRÜLTÜ/İLGİSİZ": 631
+  },
+  "active_1y": 0,
+  "stars_sum": 10334,
+  "best": "jhaizhou-ops/d2r-mobile"
+ },
+ "Honkai Star Rail": {
+  "count": 14,
+  "top_power": 62,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ZAYIF": 5,
+   "GÜRÜLTÜ/İLGİSİZ": 8
+  },
+  "active_1y": 0,
+  "stars_sum": 9315,
+  "best": "LmeSzinc/StarRailCopilot"
+ },
+ "MU Online": {
+  "count": 706,
+  "top_power": 73,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 24,
+   "ZAYIF": 225,
+   "GÜRÜLTÜ/İLGİSİZ": 456
+  },
+  "active_1y": 0,
+  "stars_sum": 4604,
+  "best": "MUnique/OpenMU"
+ },
+ "Tera": {
+  "count": 166,
+  "top_power": 61,
+  "tiers": {
+   "GÜÇLÜ": 2,
+   "ORTA": 15,
+   "ZAYIF": 57,
+   "GÜRÜLTÜ/İLGİSİZ": 92
+  },
+  "active_1y": 0,
+  "stars_sum": 47340,
+  "best": "firerpa/lamda"
+ },
+ "Ultima Online": {
+  "count": 277,
+  "top_power": 75,
+  "tiers": {
+   "GÜÇLÜ": 2,
+   "ORTA": 190,
+   "ZAYIF": 34,
+   "GÜRÜLTÜ/İLGİSİZ": 51
+  },
+  "active_1y": 0,
+  "stars_sum": 2900,
+  "best": "ServUO/ServUO"
+ },
+ "Ragnarok Online": {
+  "count": 1450,
+  "top_power": 74,
+  "tiers": {
+   "GÜÇLÜ": 3,
+   "ORTA": 9,
+   "ZAYIF": 699,
+   "GÜRÜLTÜ/İLGİSİZ": 739
+  },
+  "active_1y": 0,
+  "stars_sum": 11370,
+  "best": "OpenKore/openkore"
+ },
+ "The Matrix Online": {
+  "count": 196,
+  "top_power": 59,
+  "tiers": {
+   "ORTA": 10,
+   "ZAYIF": 75,
+   "GÜRÜLTÜ/İLGİSİZ": 111
+  },
+  "active_1y": 0,
+  "stars_sum": 16568,
+  "best": "fogleman/Craft"
+ },
+ "Dark Age of Camelot": {
+  "count": 235,
+  "top_power": 62,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 104,
+   "ZAYIF": 46,
+   "GÜRÜLTÜ/İLGİSİZ": 84
+  },
+  "active_1y": 0,
+  "stars_sum": 314,
+  "best": "Dawn-of-Light/DOLSharp"
+ },
+ "Champions Online": {
+  "count": 17,
+  "top_power": 58,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 15,
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 5200,
+  "best": "ridpath/gamehacking-cheatsheet"
+ },
+ "Growtopia": {
+  "count": 792,
+  "top_power": 64,
+  "tiers": {
+   "GÜÇLÜ": 2,
+   "ORTA": 67,
+   "ZAYIF": 444,
+   "GÜRÜLTÜ/İLGİSİZ": 279
+  },
+  "active_1y": 0,
+  "stars_sum": 4194,
+  "best": "CLOEI/Mori"
+ },
+ "Battle of the Immortals": {
+  "count": 39,
+  "top_power": 64,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 4,
+   "ZAYIF": 26,
+   "GÜRÜLTÜ/İLGİSİZ": 8
+  },
+  "active_1y": 0,
+  "stars_sum": 4390,
+  "best": "deavers/re-dojo"
+ },
+ "Metin2": {
+  "count": 518,
+  "top_power": 60,
+  "tiers": {
+   "GÜÇLÜ": 2,
+   "ORTA": 9,
+   "ZAYIF": 121,
+   "GÜRÜLTÜ/İLGİSİZ": 386
+  },
+  "active_1y": 0,
+  "stars_sum": 802,
+  "best": "kaplan-025/metin2-python-hack-archive"
+ },
+ "HIT": {
+  "count": 28,
+  "top_power": 60,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 1,
+   "ZAYIF": 19,
+   "GÜRÜLTÜ/İLGİSİZ": 7
+  },
+  "active_1y": 0,
+  "stars_sum": 982,
+  "best": "copypastedusername/NierTrainer"
+ },
+ "Lineage 2": {
+  "count": 1008,
+  "top_power": 61,
+  "tiers": {
+   "GÜÇLÜ": 3,
+   "ORTA": 69,
+   "ZAYIF": 250,
+   "GÜRÜLTÜ/İLGİSİZ": 686
+  },
+  "active_1y": 0,
+  "stars_sum": 1931,
+  "best": "gawric/Unity-Client-for-L2J"
+ },
+ "Valheim": {
+  "count": 506,
+  "top_power": 60,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ZAYIF": 141,
+   "ORTA": 5,
+   "GÜRÜLTÜ/İLGİSİZ": 359
+  },
+  "active_1y": 0,
+  "stars_sum": 398,
+  "best": "DrNseven/VulkanWallhack"
+ },
+ "Clash of Clans": {
+  "count": 8,
+  "top_power": 60,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ZAYIF": 5,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 249,
+  "best": "efebolukbasi/BasePilot"
+ },
+ "FiveM / GTA Online RP": {
+  "count": 1022,
+  "top_power": 60,
+  "tiers": {
+   "ORTA": 74,
+   "ZAYIF": 266,
+   "GÜÇLÜ": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 681
+  },
+  "active_1y": 0,
+  "stars_sum": 1285,
+  "best": "N0rmie/Old-but-Working-Fivem-Cheat-Executor"
+ },
+ "Legend of Mir": {
+  "count": 373,
+  "top_power": 60,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 3,
+   "ZAYIF": 37,
+   "GÜRÜLTÜ/İLGİSİZ": 332
+  },
+  "active_1y": 0,
+  "stars_sum": 5136,
+  "best": "AlexCohenis/MIR4-Topaz"
+ },
+ "CrossFire": {
+  "count": 47,
+  "top_power": 53,
+  "tiers": {
+   "ORTA": 15,
+   "ZAYIF": 25,
+   "GÜRÜLTÜ/İLGİSİZ": 7
+  },
+  "active_1y": 0,
+  "stars_sum": 410,
+  "best": "VenorSorpn/Crossfire-Legendary"
+ },
+ "CrossFire (MMOFPS)": {
+  "count": 47,
+  "top_power": 53,
+  "tiers": {
+   "ORTA": 15,
+   "ZAYIF": 25,
+   "GÜRÜLTÜ/İLGİSİZ": 7
+  },
+  "active_1y": 0,
+  "stars_sum": 410,
+  "best": "VenorSorpn/Crossfire-Legendary"
+ },
+ "PSO Blue Burst": {
+  "count": 26,
+  "top_power": 48,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 21
+  },
+  "active_1y": 0,
+  "stars_sum": 108,
+  "best": "HelloKitty/Booma.Proxy"
+ },
+ "Phantasy Star Online 2": {
+  "count": 337,
+  "top_power": 48,
+  "tiers": {
+   "ORTA": 4,
+   "ZAYIF": 64,
+   "GÜRÜLTÜ/İLGİSİZ": 269
+  },
+  "active_1y": 0,
+  "stars_sum": 557,
+  "best": "HelloKitty/Booma.Proxy"
+ },
+ "Phantasy Star Online BB": {
+  "count": 34,
+  "top_power": 48,
+  "tiers": {
+   "ORTA": 4,
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 27
+  },
+  "active_1y": 0,
+  "stars_sum": 414,
+  "best": "HelloKitty/Booma.Proxy"
+ },
+ "Club Penguin": {
+  "count": 74,
+  "top_power": 48,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 26,
+   "GÜRÜLTÜ/İLGİSİZ": 46
+  },
+  "active_1y": 0,
+  "stars_sum": 2375,
+  "best": "OliverBoy/Luna"
+ },
+ "V4": {
+  "count": 42,
+  "top_power": 48,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 12,
+   "GÜRÜLTÜ/İLGİSİZ": 28
+  },
+  "active_1y": 0,
+  "stars_sum": 930,
+  "best": "AshitaXI/Ashita-v4beta"
+ },
+ "Blade & Soul": {
+  "count": 69,
+  "top_power": 61,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 21,
+   "ZAYIF": 38,
+   "GÜRÜLTÜ/İLGİSİZ": 9
+  },
+  "active_1y": 0,
+  "stars_sum": 6736,
+  "best": "pmbstyle/L2Solo"
+ },
+ "Lineage M": {
+  "count": 33,
+  "top_power": 61,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 31
+  },
+  "active_1y": 0,
+  "stars_sum": 107,
+  "best": "pmbstyle/L2Solo"
+ },
+ "Lineage M (KR)": {
+  "count": 33,
+  "top_power": 61,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 31
+  },
+  "active_1y": 0,
+  "stars_sum": 107,
+  "best": "pmbstyle/L2Solo"
+ },
+ "Star Trek Online": {
+  "count": 4,
+  "top_power": 59,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 137,
+  "best": "bbfox0703/UE5CEDumper"
+ },
+ "Final Fantasy XIV": {
+  "count": 741,
+  "top_power": 59,
+  "tiers": {
+   "ORTA": 16,
+   "ZAYIF": 142,
+   "GÜRÜLTÜ/İLGİSİZ": 583
+  },
+  "active_1y": 0,
+  "stars_sum": 5241,
+  "best": "GrowFactory1/one-ffxiv-cerulean"
+ },
+ "Nostale": {
+  "count": 18,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 9
+  },
+  "active_1y": 0,
+  "stars_sum": 308,
+  "best": "GorlikItsMe/nosbot.js"
+ },
+ "Old School RuneScape": {
+  "count": 309,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 6,
+   "ZAYIF": 50,
+   "GÜRÜLTÜ/İLGİSİZ": 253
+  },
+  "active_1y": 0,
+  "stars_sum": 1065,
+  "best": "GorlikItsMe/nosbot.js"
+ },
+ "Silkroad Online": {
+  "count": 384,
+  "top_power": 62,
+  "tiers": {
+   "ORTA": 5,
+   "GÜÇLÜ": 1,
+   "ZAYIF": 160,
+   "GÜRÜLTÜ/İLGİSİZ": 218
+  },
+  "active_1y": 0,
+  "stars_sum": 707,
+  "best": "halimsamy/Silkroad.Net"
+ },
+ "Brawl Stars": {
+  "count": 8,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 4,
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 349,
+  "best": "PhoenixFire6934/Classic-Brawl"
+ },
+ "Sphere": {
+  "count": 27,
+  "top_power": 62,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ORTA": 4,
+   "ZAYIF": 7,
+   "GÜRÜLTÜ/İLGİSİZ": 15
+  },
+  "active_1y": 0,
+  "stars_sum": 571,
+  "best": "Sphereserver/Source-X"
+ },
+ "Free Realms": {
+  "count": 222,
+  "top_power": 58,
+  "tiers": {
+   "ORTA": 38,
+   "ZAYIF": 137,
+   "GÜRÜLTÜ/İLGİSİZ": 47
+  },
+  "active_1y": 0,
+  "stars_sum": 96010,
+  "best": "Open-Source-Free-Realms/Sanctuary"
+ },
+ "Cabal Online": {
+  "count": 33,
+  "top_power": 47,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 4,
+   "GÜRÜLTÜ/İLGİSİZ": 27
+  },
+  "active_1y": 0,
+  "stars_sum": 2627,
+  "best": "ubis/Freya"
+ },
+ "Minecraft": {
+  "count": 214,
+  "top_power": 55,
+  "tiers": {
+   "ORTA": 17,
+   "ZAYIF": 64,
+   "GÜRÜLTÜ/İLGİSİZ": 133
+  },
+  "active_1y": 0,
+  "stars_sum": 1073,
+  "best": "AlyaClient/alya"
+ },
+ "Zenless Zone Zero": {
+  "count": 15,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 4,
+   "ZAYIF": 4,
+   "GÜRÜLTÜ/İLGİSİZ": 7
+  },
+  "active_1y": 0,
+  "stars_sum": 8902,
+  "best": "OneDragon-Anything/ZenlessZoneZero-OneDragon"
+ },
+ "Tibia": {
+  "count": 835,
+  "top_power": 60,
+  "tiers": {
+   "GÜÇLÜ": 1,
+   "ZAYIF": 251,
+   "ORTA": 4,
+   "GÜRÜLTÜ/İLGİSİZ": 579
+  },
+  "active_1y": 0,
+  "stars_sum": 5976,
+  "best": "OpenCoreMMO/OpenCoreMMO"
+ },
+ "RF Online": {
+  "count": 17,
+  "top_power": 53,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 4,
+   "GÜRÜLTÜ/İLGİSİZ": 12
+  },
+  "active_1y": 0,
+  "stars_sum": 1197,
+  "best": "iffardamahum/RF-Memory-Scanner"
+ },
+ "Vanguard": {
+  "count": 45,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 6,
+   "ZAYIF": 23,
+   "GÜRÜLTÜ/İLGİSİZ": 16
+  },
+  "active_1y": 0,
+  "stars_sum": 642,
+  "best": "Zebratic/UE4Injector"
+ },
+ "Overwatch": {
+  "count": 17,
+  "top_power": 47,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 10,
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 884,
+  "best": "Will-J-Gale/Overwatch-AImbot"
+ },
+ "Aion": {
+  "count": 77,
+  "top_power": 59,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 20,
+   "GÜRÜLTÜ/İLGİSİZ": 56
+  },
+  "active_1y": 0,
+  "stars_sum": 308,
+  "best": "beyond-aion/aion-server"
+ },
+ "City of Heroes": {
+  "count": 35,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 8,
+   "ZAYIF": 22,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 19863,
+  "best": "Zeyad-Azima/Offensive-Resources"
+ },
+ "RuneScape": {
+  "count": 630,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 9,
+   "ZAYIF": 85,
+   "GÜRÜLTÜ/İLGİSİZ": 536
+  },
+  "active_1y": 0,
+  "stars_sum": 3166,
+  "best": "rsmod/rsmod"
+ },
+ "RuneScape / OSRS": {
+  "count": 736,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 9,
+   "ZAYIF": 108,
+   "GÜRÜLTÜ/İLGİSİZ": 619
+  },
+  "active_1y": 0,
+  "stars_sum": 3467,
+  "best": "rsmod/rsmod"
+ },
+ "Eve Online": {
+  "count": 25,
+  "top_power": 55,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 16
+  },
+  "active_1y": 0,
+  "stars_sum": 1358,
+  "best": "EvEmu-Project/evemu_Crucible"
+ },
+ "MapleStory": {
+  "count": 576,
+  "top_power": 56,
+  "tiers": {
+   "ORTA": 6,
+   "ZAYIF": 131,
+   "GÜRÜLTÜ/İLGİSİZ": 439
+  },
+  "active_1y": 0,
+  "stars_sum": 5930,
+  "best": "MS2Community/Maple2"
+ },
+ "MapleStory 2": {
+  "count": 7,
+  "top_power": 54,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 4,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 617,
+  "best": "MS2Community/Maple2"
+ },
+ "Trove": {
+  "count": 97,
+  "top_power": 54,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 21,
+   "GÜRÜLTÜ/İLGİSİZ": 73
+  },
+  "active_1y": 0,
+  "stars_sum": 2552,
+  "best": "YimMenu-Lua/Samurais-Scripts"
+ },
+ "Tree of Savior": {
+  "count": 323,
+  "top_power": 54,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 104,
+   "GÜRÜLTÜ/İLGİSİZ": 216
+  },
+  "active_1y": 0,
+  "stars_sum": 4493,
+  "best": "AlSch092/The-X.ploit.-Files"
+ },
+ "Holy Beast": {
+  "count": 116,
+  "top_power": 47,
+  "tiers": {
+   "ORTA": 4,
+   "ZAYIF": 77,
+   "GÜRÜLTÜ/İLGİSİZ": 35
+  },
+  "active_1y": 0,
+  "stars_sum": 2795,
+  "best": "bubar-434/pincherpro"
+ },
+ "Black Desert": {
+  "count": 8,
+  "top_power": 42,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 194,
+  "best": "mfloob/BDO-Speedhacks"
+ },
+ "Black Desert Online": {
+  "count": 128,
+  "top_power": 42,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 38,
+   "GÜRÜLTÜ/İLGİSİZ": 89
+  },
+  "active_1y": 0,
+  "stars_sum": 5393,
+  "best": "mfloob/BDO-Speedhacks"
+ },
+ "Monster Hunter Frontier": {
+  "count": 20,
+  "top_power": 53,
+  "tiers": {
+   "ORTA": 6,
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 8
+  },
+  "active_1y": 0,
+  "stars_sum": 434,
+  "best": "Mezeporta/Erupe"
+ },
+ "Ark Survival": {
+  "count": 34,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 4,
+   "ZAYIF": 19,
+   "GÜRÜLTÜ/İLGİSİZ": 11
+  },
+  "active_1y": 0,
+  "stars_sum": 2712,
+  "best": "ADEMOLA200/Switch-Emulator-Mod-Database"
+ },
+ "Knight Online": {
+  "count": 70,
+  "top_power": 43,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 19,
+   "GÜRÜLTÜ/İLGİSİZ": 50
+  },
+  "active_1y": 0,
+  "stars_sum": 1869,
+  "best": "jglim/gunbound-server"
+ },
+ "Aura Kingdom": {
+  "count": 37,
+  "top_power": 51,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 28,
+   "GÜRÜLTÜ/İLGİSİZ": 7
+  },
+  "active_1y": 0,
+  "stars_sum": 1901,
+  "best": "JDsnyke/PS4-Cheat-List"
+ },
+ "Star Wars Galaxies": {
+  "count": 252,
+  "top_power": 53,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 68,
+   "GÜRÜLTÜ/İLGİSİZ": 183
+  },
+  "active_1y": 0,
+  "stars_sum": 746,
+  "best": "ProjectSWGCore/Holocore"
+ },
+ "Talon Online": {
+  "count": 190,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 10,
+   "ZAYIF": 137,
+   "GÜRÜLTÜ/İLGİSİZ": 43
+  },
+  "active_1y": 0,
+  "stars_sum": 5610,
+  "best": "HariSekhon/Nagios-Plugins"
+ },
+ "Mabinogi": {
+  "count": 519,
+  "top_power": 43,
+  "tiers": {
+   "ORTA": 7,
+   "ZAYIF": 254,
+   "GÜRÜLTÜ/İLGİSİZ": 258
+  },
+  "active_1y": 0,
+  "stars_sum": 1878,
+  "best": "haywoodspartan/aura-1"
+ },
+ "Matrix Online": {
+  "count": 29,
+  "top_power": 56,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 13,
+   "GÜRÜLTÜ/İLGİSİZ": 13
+  },
+  "active_1y": 0,
+  "stars_sum": 153,
+  "best": "rajkosto/mxoemu"
+ },
+ "Albion Online": {
+  "count": 722,
+  "top_power": 57,
+  "tiers": {
+   "ORTA": 9,
+   "ZAYIF": 175,
+   "GÜRÜLTÜ/İLGİSİZ": 538
+  },
+  "active_1y": 0,
+  "stars_sum": 1946,
+  "best": "kpolicar/oryxbot"
+ },
+ "Wildstar": {
+  "count": 149,
+  "top_power": 56,
+  "tiers": {
+   "ORTA": 4,
+   "ZAYIF": 22,
+   "GÜRÜLTÜ/İLGİSİZ": 123
+  },
+  "active_1y": 0,
+  "stars_sum": 730,
+  "best": "jrimmer/bezgelor"
+ },
+ "Age of Conan": {
+  "count": 284,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 13,
+   "ZAYIF": 183,
+   "GÜRÜLTÜ/İLGİSİZ": 88
+  },
+  "active_1y": 0,
+  "stars_sum": 14420,
+  "best": "SuperAB123/Free-Official-Youtube-Content"
+ },
+ "Wizard101": {
+  "count": 370,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 19,
+   "ZAYIF": 165,
+   "GÜRÜLTÜ/İLGİSİZ": 186
+  },
+  "active_1y": 0,
+  "stars_sum": 606,
+  "best": "xLordTime/Fisch-Bot-DE"
+ },
+ "Lineage 1": {
+  "count": 161,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 52,
+   "GÜRÜLTÜ/İLGİSİZ": 106
+  },
+  "active_1y": 0,
+  "stars_sum": 392,
+  "best": "Lineage2JS/game-server"
+ },
+ "MapleStory M": {
+  "count": 83,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 15,
+   "GÜRÜLTÜ/İLGİSİZ": 67
+  },
+  "active_1y": 0,
+  "stars_sum": 865,
+  "best": "BiosSystem/OriginalMS"
+ },
+ "Path of Exile": {
+  "count": 69,
+  "top_power": 52,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 12,
+   "GÜRÜLTÜ/İLGİSİZ": 56
+  },
+  "active_1y": 0,
+  "stars_sum": 1701,
+  "best": "Crypto137/KiwiNet"
+ },
+ "Conquer Online": {
+  "count": 40,
+  "top_power": 49,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 20,
+   "GÜRÜLTÜ/İLGİSİZ": 17
+  },
+  "active_1y": 0,
+  "stars_sum": 13460,
+  "best": "shekohex/coemu"
+ },
+ "Wakfu": {
+  "count": 357,
+  "top_power": 45,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 126,
+   "GÜRÜLTÜ/İLGİSİZ": 229
+  },
+  "active_1y": 0,
+  "stars_sum": 29,
+  "best": "jhriverasa/wakfu-farmscript"
+ },
+ "Rose Online": {
+  "count": 12,
+  "top_power": 44,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 202,
+  "best": "osRoseDev/osiRose"
+ },
+ "TERA Online": {
+  "count": 17,
+  "top_power": 41,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 9
+  },
+  "active_1y": 0,
+  "stars_sum": 116,
+  "best": "evvisu/speedhack-"
+ },
+ "GunZ": {
+  "count": 813,
+  "top_power": 62,
+  "tiers": {
+   "ORTA": 9,
+   "ZAYIF": 259,
+   "GÜÇLÜ": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 544
+  },
+  "active_1y": 0,
+  "stars_sum": 2448,
+  "best": "relalis/teamzebra-gunz"
+ },
+ "EverQuest": {
+  "count": 269,
+  "top_power": 61,
+  "tiers": {
+   "ORTA": 2,
+   "GÜÇLÜ": 1,
+   "ZAYIF": 58,
+   "GÜRÜLTÜ/İLGİSİZ": 208
+  },
+  "active_1y": 0,
+  "stars_sum": 4715,
+  "best": "kirmmin/LandmarkEmu"
+ },
+ "Genshin Impact": {
+  "count": 975,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 4,
+   "ZAYIF": 131,
+   "GÜRÜLTÜ/İLGİSİZ": 840
+  },
+  "active_1y": 0,
+  "stars_sum": 6002,
+  "best": "sakura-rs/sakura-rs"
+ },
+ "Roblox": {
+  "count": 226,
+  "top_power": 57,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 109,
+   "GÜRÜLTÜ/İLGİSİZ": 115
+  },
+  "active_1y": 0,
+  "stars_sum": 514,
+  "best": "izegaeg333/Roblox-Games-Tools"
+ },
+ "Asheron's Call": {
+  "count": 320,
+  "top_power": 47,
+  "tiers": {
+   "ORTA": 27,
+   "ZAYIF": 188,
+   "GÜRÜLTÜ/İLGİSİZ": 105
+  },
+  "active_1y": 0,
+  "stars_sum": 2512,
+  "best": "Schneebs/ACE_Server"
+ },
+ "La Tale": {
+  "count": 7,
+  "top_power": 40,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 86,
+  "best": "gmsj0001/chdemu"
+ },
+ "LaTale": {
+  "count": 5,
+  "top_power": 40,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 85,
+  "best": "gmsj0001/chdemu"
+ },
+ "Ace Online": {
+  "count": 6,
+  "top_power": 40,
+  "tiers": {
+   "ORTA": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 985,
+  "best": "ACEmulator/ACE"
+ },
+ "Neverwinter": {
+  "count": 27,
+  "top_power": 40,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 24
+  },
+  "active_1y": 0,
+  "stars_sum": 1202,
+  "best": "Tom-Neverwinter/server"
+ },
+ "DC Universe Online": {
+  "count": 19,
+  "top_power": 48,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 12,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 2337,
+  "best": "taielab/awesome-hacking-lists"
+ },
+ "Elsword": {
+  "count": 200,
+  "top_power": 44,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 92,
+   "GÜRÜLTÜ/İLGİSİZ": 105
+  },
+  "active_1y": 0,
+  "stars_sum": 320,
+  "best": "Acedia0/ElsDll"
+ },
+ "ArcheAge": {
+  "count": 218,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 5,
+   "ZAYIF": 68,
+   "GÜRÜLTÜ/İLGİSİZ": 145
+  },
+  "active_1y": 0,
+  "stars_sum": 136,
+  "best": "ArcheAge-Chronicles-Hacks/.github"
+ },
+ "Bless Online": {
+  "count": 23,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 3,
+   "ZAYIF": 14,
+   "GÜRÜLTÜ/İLGİSİZ": 6
+  },
+  "active_1y": 0,
+  "stars_sum": 3576,
+  "best": "Spacial/awesome-csirt"
+ },
+ "Warhammer Online": {
+  "count": 231,
+  "top_power": 50,
+  "tiers": {
+   "ORTA": 6,
+   "ZAYIF": 141,
+   "GÜRÜLTÜ/İLGİSİZ": 84
+  },
+  "active_1y": 0,
+  "stars_sum": 1230,
+  "best": "mit3669-source/warhammer-40k-trainer-guide"
+ },
+ "DDO (Dungeons & Dragons Online)": {
+  "count": 50,
+  "top_power": 41,
+  "tiers": {
+   "ZAYIF": 35,
+   "ORTA": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 14
+  },
+  "active_1y": 0,
+  "stars_sum": 4559,
+  "best": "highchloride/UOSerpentIsle"
+ },
+ "Rappelz": {
+  "count": 69,
+  "top_power": 38,
+  "tiers": {
+   "ZAYIF": 13,
+   "GÜRÜLTÜ/İLGİSİZ": 56
+  },
+  "active_1y": 0,
+  "stars_sum": 21,
+  "best": "BlaMacfly/RappelzCore"
+ },
+ "Rust (oyun)": {
+  "count": 26,
+  "top_power": 60,
+  "tiers": {
+   "ZAYIF": 18,
+   "ORTA": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 1,
+   "GÜÇLÜ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 1250,
+  "best": "Haimrich/mismem"
+ },
+ "Dofus": {
+  "count": 594,
+  "top_power": 48,
+  "tiers": {
+   "ORTA": 5,
+   "ZAYIF": 139,
+   "GÜRÜLTÜ/İLGİSİZ": 450
+  },
+  "active_1y": 0,
+  "stars_sum": 1234,
+  "best": "alphaSeclab/awesome-network-stuff"
+ },
+ "Guild Wars 2": {
+  "count": 167,
+  "top_power": 44,
+  "tiers": {
+   "ZAYIF": 59,
+   "ORTA": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 105
+  },
+  "active_1y": 0,
+  "stars_sum": 601,
+  "best": "0xZ0F/gw2"
+ },
+ "C9 Online": {
+  "count": 262,
+  "top_power": 49,
+  "tiers": {
+   "ORTA": 6,
+   "ZAYIF": 139,
+   "GÜRÜLTÜ/İLGİSİZ": 117
+  },
+  "active_1y": 0,
+  "stars_sum": 16019,
+  "best": "Yeti-791/Awesome-Offensive-AI-Agentic-Landscape"
+ },
+ "Dungeon Fighter Online": {
+  "count": 342,
+  "top_power": 46,
+  "tiers": {
+   "ZAYIF": 165,
+   "ORTA": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 174
+  },
+  "active_1y": 0,
+  "stars_sum": 11521,
+  "best": "1995chen/dnf"
+ },
+ "Zhu Xian / Jade Dynasty": {
+  "count": 23,
+  "top_power": 36,
+  "tiers": {
+   "ZAYIF": 13,
+   "GÜRÜLTÜ/İLGİSİZ": 10
+  },
+  "active_1y": 0,
+  "stars_sum": 2944,
+  "best": "TomHarte/CLK"
+ },
+ "Flyff": {
+  "count": 373,
+  "top_power": 38,
+  "tiers": {
+   "ZAYIF": 130,
+   "GÜRÜLTÜ/İLGİSİZ": 243
+  },
+  "active_1y": 0,
+  "stars_sum": 684,
+  "best": "secretflyffofficial/ro3emu-server"
+ },
+ "Fantasy Tennis": {
+  "count": 208,
+  "top_power": 48,
+  "tiers": {
+   "ZAYIF": 121,
+   "ORTA": 5,
+   "GÜRÜLTÜ/İLGİSİZ": 82
+  },
+  "active_1y": 0,
+  "stars_sum": 6259,
+  "best": "inbrainz/cerebro"
+ },
+ "Habbo Hotel": {
+  "count": 424,
+  "top_power": 42,
+  "tiers": {
+   "ZAYIF": 92,
+   "GÜRÜLTÜ/İLGİSİZ": 330,
+   "ORTA": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 877,
+  "best": "ultraviolet-jordan/habbokt"
+ },
+ "Elder Scrolls Online": {
+  "count": 119,
+  "top_power": 45,
+  "tiers": {
+   "ZAYIF": 10,
+   "ORTA": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 107
+  },
+  "active_1y": 0,
+  "stars_sum": 1260,
+  "best": "ammar4252/skyrim-special-edition-trainer"
+ },
+ "Closers": {
+  "count": 2,
+  "top_power": 35,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 304,
+  "best": "nowl-it/KingBugCastle"
+ },
+ "Delta Force Game": {
+  "count": 12,
+  "top_power": 35,
+  "tiers": {
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 6
+  },
+  "active_1y": 0,
+  "stars_sum": 2317,
+  "best": "ace-trump-tech/DeltaForce-OBS-Locker"
+ },
+ "Revelation Online": {
+  "count": 5,
+  "top_power": 43,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 469,
+  "best": "reetamdan/hypervisor-crack-audit"
+ },
+ "Rohan": {
+  "count": 707,
+  "top_power": 47,
+  "tiers": {
+   "ZAYIF": 408,
+   "ORTA": 24,
+   "GÜRÜLTÜ/İLGİSİZ": 275
+  },
+  "active_1y": 0,
+  "stars_sum": 1066,
+  "best": "RohanCassidy/tibia-pc-trainer-win64"
+ },
+ "Warframe": {
+  "count": 555,
+  "top_power": 52,
+  "tiers": {
+   "ZAYIF": 109,
+   "ORTA": 7,
+   "GÜRÜLTÜ/İLGİSİZ": 439
+  },
+  "active_1y": 0,
+  "stars_sum": 227,
+  "best": "bikeshed882/warframe-cheats-x64"
+ },
+ "Naraka Bladepoint": {
+  "count": 12,
+  "top_power": 34,
+  "tiers": {
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 6
+  },
+  "active_1y": 0,
+  "stars_sum": 332,
+  "best": "Teresab83/naraka-bladepoint-overlay-suite-x64"
+ },
+ "Guild Wars": {
+  "count": 11,
+  "top_power": 43,
+  "tiers": {
+   "ZAYIF": 5,
+   "ORTA": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 580,
+  "best": "linkerllvm3700/guild-wars-2-mod-menu-x64"
+ },
+ "Icarus M": {
+  "count": 2,
+  "top_power": 34,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 259,
+  "best": "sRichards38/icarus-trainer-x64"
+ },
+ "Destiny 2": {
+  "count": 3,
+  "top_power": 34,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 443,
+  "best": "neovimnullpointer/destiny-2-aimbot-esp"
+ },
+ "Arknights": {
+  "count": 26,
+  "top_power": 34,
+  "tiers": {
+   "ZAYIF": 4,
+   "GÜRÜLTÜ/İLGİSİZ": 22
+  },
+  "active_1y": 0,
+  "stars_sum": 594,
+  "best": "junit71408/arknights-mod-menu"
+ },
+ "TLBB": {
+  "count": 23,
+  "top_power": 45,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 10,
+   "GÜRÜLTÜ/İLGİSİZ": 12
+  },
+  "active_1y": 0,
+  "stars_sum": 181,
+  "best": "1316596702/tlbb-bot"
+ },
+ "Tian Long Ba Bu": {
+  "count": 30,
+  "top_power": 45,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 13,
+   "GÜRÜLTÜ/İLGİSİZ": 16
+  },
+  "active_1y": 0,
+  "stars_sum": 263,
+  "best": "1316596702/tlbb-bot"
+ },
+ "Tower of Fantasy": {
+  "count": 4,
+  "top_power": 33,
+  "tiers": {
+   "ZAYIF": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 79,
+  "best": "svespalec/tower-of-flaws"
+ },
+ "Hytale": {
+  "count": 17,
+  "top_power": 55,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 4,
+   "GÜRÜLTÜ/İLGİSİZ": 12
+  },
+  "active_1y": 0,
+  "stars_sum": 666,
+  "best": "SolarionInteractive/spectre"
+ },
+ "Forsaken World": {
+  "count": 35,
+  "top_power": 38,
+  "tiers": {
+   "ZAYIF": 24,
+   "GÜRÜLTÜ/İLGİSİZ": 11
+  },
+  "active_1y": 0,
+  "stars_sum": 41,
+  "best": "Merrymak3r/wow-llm-personas"
+ },
+ "Clash Royale": {
+  "count": 2,
+  "top_power": 33,
+  "tiers": {
+   "ZAYIF": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 227,
+  "best": "Apexpowa/ARS"
+ },
+ "Elyon": {
+  "count": 7,
+  "top_power": 33,
+  "tiers": {
+   "ZAYIF": 5,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 1,
+  "best": "nettoyagedevitrelyon/rust-esp-2026"
+ },
+ "Lost Ark": {
+  "count": 25,
+  "top_power": 42,
+  "tiers": {
+   "ZAYIF": 1,
+   "ORTA": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 23
+  },
+  "active_1y": 0,
+  "stars_sum": 1,
+  "best": "Goblinblow/LostArk-Bot"
+ },
+ "Fantasy Westward Journey": {
+  "count": 18,
+  "top_power": 38,
+  "tiers": {
+   "ZAYIF": 5,
+   "GÜRÜLTÜ/İLGİSİZ": 13
+  },
+  "active_1y": 0,
+  "stars_sum": 552,
+  "best": "Ruzgarefeyavuz/Growtopia-Kulo-Proxy"
+ },
+ "Kal Online": {
+  "count": 4,
+  "top_power": 31,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 98,
+  "best": "fatrolls/KalOnline-Clientless-Bot"
+ },
+ "Last Chaos": {
+  "count": 14,
+  "top_power": 37,
+  "tiers": {
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 11
+  },
+  "active_1y": 0,
+  "stars_sum": 1289,
+  "best": "Psyproxine/Last-Chaos-Clientless-Bot"
+ },
+ "Fiesta Online": {
+  "count": 7,
+  "top_power": 42,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 23,
+  "best": "steepsalvadorman/DaiBotkick"
+ },
+ "Dragon Nest": {
+  "count": 22,
+  "top_power": 43,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 11,
+   "GÜRÜLTÜ/İLGİSİZ": 9
+  },
+  "active_1y": 0,
+  "stars_sum": 1316,
+  "best": "lsszz2100/VibeHacking"
+ },
+ "Pirate101": {
+  "count": 24,
+  "top_power": 42,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 9,
+   "GÜRÜLTÜ/İLGİSİZ": 14
+  },
+  "active_1y": 0,
+  "stars_sum": 45,
+  "best": "Zanehisako/Wizard101-Auto-Trivia"
+ },
+ "Ryzom": {
+  "count": 122,
+  "top_power": 43,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 41,
+   "GÜRÜLTÜ/İLGİSİZ": 79
+  },
+  "active_1y": 0,
+  "stars_sum": 544,
+  "best": "ryzom/ryzomcore_leveldesign"
+ },
+ "Yulgang": {
+  "count": 15,
+  "top_power": 42,
+  "tiers": {
+   "ORTA": 2,
+   "ZAYIF": 7,
+   "GÜRÜLTÜ/İLGİSİZ": 6
+  },
+  "active_1y": 0,
+  "stars_sum": 329,
+  "best": "jeffloo886/yulgang-bot"
+ },
+ "Anarchy Online": {
+  "count": 33,
+  "top_power": 44,
+  "tiers": {
+   "ZAYIF": 19,
+   "GÜRÜLTÜ/İLGİSİZ": 12,
+   "ORTA": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 716,
+  "best": "NetW0rK1le3r/awesome-hacking-lists"
+ },
+ "Seven Knights": {
+  "count": 2,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 62,
+  "best": "louis-dresbach/LordsAndKnightsBot"
+ },
+ "APB Reloaded": {
+  "count": 6,
+  "top_power": 41,
+  "tiers": {
+   "ORTA": 1,
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 191,
+  "best": "leniad/GamePlay"
+ },
+ "Eden Eternal": {
+  "count": 19,
+  "top_power": 38,
+  "tiers": {
+   "ZAYIF": 14,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 173,
+  "best": "parthigpm123/CheatCode_pcsx2"
+ },
+ "Aion Classic": {
+  "count": 84,
+  "top_power": 36,
+  "tiers": {
+   "ZAYIF": 60,
+   "GÜRÜLTÜ/İLGİSİZ": 24
+  },
+  "active_1y": 0,
+  "stars_sum": 1114,
+  "best": "ZON3DEV/AionLightning"
+ },
+ "WolfTeam": {
+  "count": 3,
+  "top_power": 29,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 13,
+  "best": "al-homedawy/WolfTeam"
+ },
+ "Shaiya": {
+  "count": 238,
+  "top_power": 44,
+  "tiers": {
+   "ORTA": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 174,
+   "ZAYIF": 63
+  },
+  "active_1y": 0,
+  "stars_sum": 205,
+  "best": "Spelunkern/Shaiya-Core"
+ },
+ "Jade Dynasty": {
+  "count": 13,
+  "top_power": 33,
+  "tiers": {
+   "ZAYIF": 8,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 13,
+  "best": "sneklyudov/ZXSJ"
+ },
+ "Runes of Magic": {
+  "count": 14,
+  "top_power": 37,
+  "tiers": {
+   "ZAYIF": 12,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 224,
+  "best": "AoShinRO/RO-DB-Translator"
+ },
+ "Lineage 2 Classic RU": {
+  "count": 2,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "ommmirage/Lineage2_Classic"
+ },
+ "Allods Online": {
+  "count": 152,
+  "top_power": 55,
+  "tiers": {
+   "ZAYIF": 39,
+   "ORTA": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 111
+  },
+  "active_1y": 0,
+  "stars_sum": 31,
+  "best": "DarxiSR/allodsLauncher"
+ },
+ "QQ Speed": {
+  "count": 1,
+  "top_power": 28,
+  "tiers": {
+   "ZAYIF": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 22,
+  "best": "xudazhu1/cheat-engine-QQSpeed-By-python"
+ },
+ "Summoners War": {
+  "count": 5,
+  "top_power": 28,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 180,
+  "best": "Natanhel/SummonerBot"
+ },
+ "Grand Fantasia": {
+  "count": 7,
+  "top_power": 40,
+  "tiers": {
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 3,
+   "ORTA": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 25,
+  "best": "SixShoot/gf_server"
+ },
+ "New World": {
+  "count": 11,
+  "top_power": 27,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 9
+  },
+  "active_1y": 0,
+  "stars_sum": 321,
+  "best": "Siterizer/new-world-fishing-bot"
+ },
+ "Epic Seven": {
+  "count": 1,
+  "top_power": 27,
+  "tiers": {
+   "ZAYIF": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 61,
+  "best": "brunocordioli072/epic7_bot"
+ },
+ "Entropia Universe": {
+  "count": 4,
+  "top_power": 38,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 522,
+  "best": "uhub/awesome-haskell"
+ },
+ "Dragon Quest X": {
+  "count": 6,
+  "top_power": 38,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 16,
+  "best": "dq-tools/orb-trainer"
+ },
+ "Vindictus": {
+  "count": 72,
+  "top_power": 35,
+  "tiers": {
+   "ZAYIF": 19,
+   "GÜRÜLTÜ/İLGİSİZ": 53
+  },
+  "active_1y": 0,
+  "stars_sum": 12,
+  "best": "o-1900-Vindictus-Defying-Fate-speedhack/.github"
+ },
+ "Cronous": {
+  "count": 10,
+  "top_power": 37,
+  "tiers": {
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 7
+  },
+  "active_1y": 0,
+  "stars_sum": 6,
+  "best": "mdsharifulislam-r/cronous"
+ },
+ "The Sims Online": {
+  "count": 2,
+  "top_power": 25,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 996,
+  "best": "riperiperi/FreeSO"
+ },
+ "PangYa": {
+  "count": 6,
+  "top_power": 25,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 69,
+  "best": "hsreina/pangya-server"
+ },
+ "LOTRO": {
+  "count": 324,
+  "top_power": 35,
+  "tiers": {
+   "ZAYIF": 102,
+   "GÜRÜLTÜ/İLGİSİZ": 222
+  },
+  "active_1y": 0,
+  "stars_sum": 99,
+  "best": "sharshazo/Plugins"
+ },
+ "Priston Tale": {
+  "count": 16,
+  "top_power": 35,
+  "tiers": {
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 10
+  },
+  "active_1y": 0,
+  "stars_sum": 54,
+  "best": "bencz-games/Etervale"
+ },
+ "Blue Protocol": {
+  "count": 7,
+  "top_power": 23,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 44,
+  "best": "caaatto/BlueMeter"
+ },
+ "Asktao / Wen Dao": {
+  "count": 55,
+  "top_power": 31,
+  "tiers": {
+   "ZAYIF": 34,
+   "GÜRÜLTÜ/İLGİSİZ": 21
+  },
+  "active_1y": 0,
+  "stars_sum": 363,
+  "best": "fnet123/clover"
+ },
+ "Audition": {
+  "count": 4,
+  "top_power": 22,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 19,
+  "best": "dao-duc-tung/auto-audition"
+ },
+ "Dance/Ballon MMO": {
+  "count": 5,
+  "top_power": 22,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 25,
+  "best": "dao-duc-tung/auto-audition"
+ },
+ "4Story": {
+  "count": 36,
+  "top_power": 35,
+  "tiers": {
+   "ZAYIF": 14,
+   "GÜRÜLTÜ/İLGİSİZ": 22
+  },
+  "active_1y": 0,
+  "stars_sum": 10,
+  "best": "ondramastik/4story-jewel-farm-bot"
+ },
+ "Umamusume": {
+  "count": 3,
+  "top_power": 21,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 17,
+  "best": "maplehugs/umamusume_apworld"
+ },
+ "Dragon's Dogma Online": {
+  "count": 1,
+  "top_power": 32,
+  "tiers": {
+   "ZAYIF": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 243,
+  "best": "sebastian-heinz/Arrowgene.DragonsDogmaOnline"
+ },
+ "Ragnarok M Eternal Love": {
+  "count": 2,
+  "top_power": 24,
+  "tiers": {
+   "ZAYIF": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 8,
+  "best": "deubaka/BotBuilderCompat"
+ },
+ "Grand Chase": {
+  "count": 9,
+  "top_power": 25,
+  "tiers": {
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 6
+  },
+  "active_1y": 0,
+  "stars_sum": 61,
+  "best": "Selennoid/C-Grand-Chase-Launcher"
+ },
+ "Pokemon GO": {
+  "count": 3,
+  "top_power": 20,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 264,
+  "best": "pingec/PoGoBot"
+ },
+ "Red Stone": {
+  "count": 2,
+  "top_power": 28,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 60,
+  "best": "LostMyCode/redstone-js"
+ },
+ "Ether Saga": {
+  "count": 4,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 1,
+  "best": "goodlifeinc/awesome-stars"
+ },
+ "C9 (Continent of the Ninth)": {
+  "count": 4,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 42,
+  "best": "ISRELYT/DefyingtheheavensMCmod"
+ },
+ "JX Online": {
+  "count": 21,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 11,
+   "GÜRÜLTÜ/İLGİSİZ": 10
+  },
+  "active_1y": 0,
+  "stars_sum": 123,
+  "best": "yimo0908/JX3_Cleaner"
+ },
+ "JX Online 3": {
+  "count": 18,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 10,
+   "GÜRÜLTÜ/İLGİSİZ": 8
+  },
+  "active_1y": 0,
+  "stars_sum": 123,
+  "best": "yimo0908/JX3_Cleaner"
+ },
+ "Azur Lane": {
+  "count": 3,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 156,
+  "best": "DarkSerpent/LechugaPod"
+ },
+ "Fate Grand Order": {
+  "count": 1,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 1,
+  "best": "DarkSerpent/LechugaPod"
+ },
+ "Zhengtu": {
+  "count": 8,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 6
+  },
+  "active_1y": 0,
+  "stars_sum": 34,
+  "best": "zhanda-li/Lingtu-In-Cabin-Driver-Monitoring-and-Cockpit-Interaction"
+ },
+ "Starbound": {
+  "count": 2,
+  "top_power": 19,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 6,
+  "best": "AngryTurret/SB-More-NPC-Ships-Mod"
+ },
+ "Asktao": {
+  "count": 3,
+  "top_power": 31,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 2,
+   "ZAYIF": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "haha-k/ms-wendao"
+ },
+ "Spiral Knights": {
+  "count": 4,
+  "top_power": 18,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 33,
+  "best": "sinkillerj/SpiralKnightsSceneArchive"
+ },
+ "Master of Epic": {
+  "count": 1,
+  "top_power": 18,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "coop-mojo/moecoop-server"
+ },
+ "Stalker Online": {
+  "count": 1,
+  "top_power": 18,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 9,
+  "best": "davidUSboy/so-education"
+ },
+ "Echo of Soul": {
+  "count": 5,
+  "top_power": 34,
+  "tiers": {
+   "ZAYIF": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 203,
+  "best": "mayabenowitz/Origins"
+ },
+ "Meridian 59": {
+  "count": 2,
+  "top_power": 17,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "cpappas213/meridian59-llm-bot"
+ },
+ "Florensia": {
+  "count": 1,
+  "top_power": 17,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 14,
+  "best": "HealYouDown/flandria"
+ },
+ "Moonlight Sculptor": {
+  "count": 1,
+  "top_power": 17,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "fstltna/magarena"
+ },
+ "Perfect World": {
+  "count": 4,
+  "top_power": 16,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 46,
+  "best": "ipasetto/MyAceEditor"
+ },
+ "Dekaron": {
+  "count": 41,
+  "top_power": 42,
+  "tiers": {
+   "ZAYIF": 12,
+   "GÜRÜLTÜ/İLGİSİZ": 28,
+   "ORTA": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 1,
+  "best": "nafalabi/Dekaron-cli-bot"
+ },
+ "Aika": {
+  "count": 184,
+  "top_power": 39,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 108,
+   "ZAYIF": 76
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "Aika-San/Peppermint-Bot"
+ },
+ "PSO2 NGS": {
+  "count": 43,
+  "top_power": 30,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 34,
+   "ZAYIF": 9
+  },
+  "active_1y": 0,
+  "stars_sum": 8,
+  "best": "MeowNazo233/pso2ngs_tencentbot"
+ },
+ "Second Life": {
+  "count": 1,
+  "top_power": 15,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "alexohneander/OpenSim"
+ },
+ "Crimson Stone (JP)": {
+  "count": 1,
+  "top_power": 15,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "Energy0124/CrimsonStone"
+ },
+ "Onmyoji Arena": {
+  "count": 1,
+  "top_power": 15,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "sevencape/OnmyojiAssistant"
+ },
+ "Eudemons Online": {
+  "count": 7,
+  "top_power": 26,
+  "tiers": {
+   "ZAYIF": 3,
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 2,
+  "best": "duaselipar/eudemons-cq_action-guide"
+ },
+ "KartRider": {
+  "count": 3,
+  "top_power": 14,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 22,
+  "best": "67-6f-64/GoKart-1"
+ },
+ "Dream Zhu Xian": {
+  "count": 2,
+  "top_power": 14,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 664,
+  "best": "BestBurning/mhxy"
+ },
+ "RaiderZ": {
+  "count": 42,
+  "top_power": 30,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 28,
+   "ZAYIF": 14
+  },
+  "active_1y": 0,
+  "stars_sum": 17,
+  "best": "x1nixmzeng/z3ResEx"
+ },
+ "Nier Reincarnation": {
+  "count": 1,
+  "top_power": 12,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 149,
+  "best": "BillyCool/MariesWonderland"
+ },
+ "Fortnite": {
+  "count": 1,
+  "top_power": 16,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "ainfortnite/ainfortnite"
+ },
+ "Tantra": {
+  "count": 25,
+  "top_power": 36,
+  "tiers": {
+   "ZAYIF": 13,
+   "GÜRÜLTÜ/İLGİSİZ": 12
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "pallavjain12/code-tantra-proxy"
+ },
+ "V4 (KR)": {
+  "count": 1,
+  "top_power": 11,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 3,
+  "best": "Siniplise/NoriOS-Proxy"
+ },
+ "Evertale": {
+  "count": 1,
+  "top_power": 11,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 4,
+  "best": "xuevertalex-web/RFMapToolMain"
+ },
+ "Legend of Mir 3": {
+  "count": 1,
+  "top_power": 10,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 1,
+  "best": "ryancheung/mir3-zircon-server-zhCN"
+ },
+ "Risk Your Life": {
+  "count": 4,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 1,
+   "GÜRÜLTÜ/İLGİSİZ": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "Ap0dexMe0/rDec"
+ },
+ "Luna Online": {
+  "count": 1,
+  "top_power": 9,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 2,
+  "best": "unmeimusu/items-clo"
+ },
+ "Lineage W": {
+  "count": 3,
+  "top_power": 8,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 3
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "lineage-foundation/resources"
+ },
+ "Justice Mobile": {
+  "count": 1,
+  "top_power": 8,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 128,
+  "best": "happyme531/clxTools"
+ },
+ "Justice Online": {
+  "count": 1,
+  "top_power": 8,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 128,
+  "best": "happyme531/clxTools"
+ },
+ "Rakion": {
+  "count": 1,
+  "top_power": 7,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "rakion99/Axon"
+ },
+ "Priconne": {
+  "count": 1,
+  "top_power": 5,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "HetCreep/BepInEx.Priconne"
+ },
+ "Da Hua Xi You": {
+  "count": 2,
+  "top_power": 12,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "ptjosrqoaja-pg/da_hua_xi_you_shou"
+ },
+ "Westward Journey Online 2": {
+  "count": 1,
+  "top_power": 12,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "ptjosrqoaja-pg/da_hua_xi_you_shou"
+ },
+ "Odin: Valhalla Rising": {
+  "count": 10,
+  "top_power": 35,
+  "tiers": {
+   "ZAYIF": 6,
+   "GÜRÜLTÜ/İLGİSİZ": 4
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "LacledesLAN/gamesvr-valheim"
+ },
+ "9Dragons": {
+  "count": 9,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 4,
+   "GÜRÜLTÜ/İLGİSİZ": 5
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "Jamiex86/9dragons"
+ },
+ "Zhu Xian": {
+  "count": 4,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 3,
+  "best": "cuongpzo/trutien_zhuxian_edit_elements"
+ },
+ "RIFT": {
+  "count": 4,
+  "top_power": 30,
+  "tiers": {
+   "ZAYIF": 2,
+   "GÜRÜLTÜ/İLGİSİZ": 2
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "Tsogtoo777/astral-rift-mmorpg-"
+ },
+ "Mo Yu": {
+  "count": 1,
+  "top_power": 26,
+  "tiers": {
+   "ZAYIF": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "1115285240/moyu-launcher-patch"
+ },
+ "Snowbreak": {
+  "count": 1,
+  "top_power": 3,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "Kin-L/SucroseGameAssistant"
+ },
+ "Asgard (KR)": {
+  "count": 1,
+  "top_power": 3,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 2,
+  "best": "wichtounet/asgard-server"
+ },
+ "The Realm Online": {
+  "count": 1,
+  "top_power": 3,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 0,
+  "best": "Turtle406/the-realm-online-mac"
+ },
+ "Moonlight Blade": {
+  "count": 1,
+  "top_power": 0,
+  "tiers": {
+   "GÜRÜLTÜ/İLGİSİZ": 1
+  },
+  "active_1y": 0,
+  "stars_sum": 8,
+  "best": "happyme531/MlBmTools"
+ }
+}

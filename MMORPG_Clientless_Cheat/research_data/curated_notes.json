@@ -1,0 +1,3602 @@
+{
+ "azerothcore/azerothcore-wotlk": [
+  "EFSANE Sunucu (100)",
+  "WoW WotLK tam sunucu (C++, 11.338 dosya). DOSYA-DÜZEYİ: src/opcode kod yönetimi + e2e/protocol test paketleri (movement/session/teleport) + antidos_opcode_policies.sql — opcode tabanlı anti-dos politikası! Protokol araştırması için en eksiksiz referans."
+ ],
+ "TrinityCore/TrinityCore": [
+  "EFSANE Sunucu (86)",
+  "WoW sunucu framework'ü (C++, 10.915★, 24.477 dosya). DOSYA-DÜZEYİ: opcode yönetimi + 20 protokol dosyası — MaNGOS torunu, AzerothCore kardeşi."
+ ],
+ "rathena/rathena": [
+  "EFSANE Sunucu (87)",
+  "Ragnarok Online sunucu (C, 5.197 dosya). DOSYA-DÜZEYİ: doc/packet_client.txt + packet_interserv.txt (tam istemci/sunucu paket şeması!) + src/common/packets.hpp + packet_conf — RO paket protokolünün tek birincil kaynağı."
+ ],
+ "otland/forgottenserver": [
+  "EFSANE Sunucu (85)",
+  "Tibia sunucusu TFS (C++, 2.115 dosya). DOSYA-DÜZEYİ: src/protocolgame.cpp/h (tam oyun protokolü) + data/lib/core/packet_handler.lua + extended_opcode.lua — Lua genişletilebilir opcode sistemi!"
+ ],
+ "ServUO/ServUO": [
+  "GÜÇLÜ Sunucu (75)",
+  "Ultima Online sunucusu (C#, 7.181 dosya). DOSYA-DÜZEYİ: her sistem için ayrı Packets.cs/PacketHandlers.cs (High Seas, Chat, Mahjong...) + ProtocolExtensions.cs — C# delegasyon tabanlı paket mimarisi örneği."
+ ],
+ "MUnique/OpenMU": [
+  "GÜÇLÜ Sunucu (73)",
+  "MU Online modern sunucu (C#, 15.423 dosya). DOSYA-DÜZEYİ: docs/Packets/ klasöründe her paketin ayrı MD dokümanı (C1-00-Authenticate, Hello, ChatMessage...) — MU protokolünün en iyi dokümante implementasyonu! PacketStructureTests ile test güvencesi."
+ ],
+ "LandSandBoat/server": [
+  "GÜÇLÜ Sunucu (74)",
+  "FFXI sunucusu (C++/Lua, 23.188 dosya). DOSYA-DÜZEYİ: docs/retail-packet-captures.md + packetcap modülü + Lua paket test çerçevesi."
+ ],
+ "OpenKore/openkore": [
+  "GÜÇLÜ Bot (74)",
+  "RO istemcisiz bot (Perl, 5.036 dosya). DOSYA-DÜZEYİ: tables/recvpackets*.txt + packet-recorder eklentisi — paket RE'nin altın standardı."
+ ],
+ "runelite/runelite": [
+  "Bot İstemcisi",
+  "OSRS için açık kaynak Java istemci; eklenti API'si üzerinden otomasyon (bot benzeri) yetenekleri. RuneLite eklenti mimarisi, istemci-side otomasyonun endüstri standardı örneği."
+ ],
+ "PrismarineJS/mineflayer": [
+  "Bot Motoru",
+  "Minecraft bot motoru (Node.js); yüksek seviyeli API ile clientless bot yazımı. Paket katmanı (protokol kütüphanesi) başka oyunlara da uyarlanabilir mimaride."
+ ],
+ "citizenfx/fivem": [
+  "Platform",
+  "GTA V multiplayer modifikasyon çerçevesi; FiveM/RedM kaynak kodu. Anti-cheat (admiral), script sandbox ve native hook mekanizmaları incelenmeli."
+ ],
+ "dsasmblr/game-hacking": [
+  "Kaynak Koleksiyonu",
+  "Oyun tersine mühendisliği kaynak listesi (tutorials, tools); MMORPG olmayanlar da var ama RE öğreniminin kütüphanesi."
+ ],
+ "korcankaraokcu/PINCE": [
+  "RE Aracı",
+  "Linux için Cheat Engine benzeri memory scanner/debugger (Python+GDB); process memory inceleme, pointer tarama, opcode izleme."
+ ],
+ "scanmem/scanmem": [
+  "RE Aracı",
+  "Linux memory scanner (C); GameConqueror GUI'siyle birlikte. Basit, öğretici pointer-scan implementasyonu."
+ ],
+ "rdbo/libmem": [
+  "RE Aracı",
+  "C/C++/Rust/Python binding'li game hacking kütüphanesi; internal/external inject, memory RW, pattern scan. Modern DLL inject temel kaynağı."
+ ],
+ "R3nzTheCodeGOD/R3nzSkin": [
+  "Hile (LoL, ÖZGÜN)",
+  "League of Legends skin changer — Hooks.cpp + CheatManager.hpp! Internal cheat'in kompakt örneği; binlerce fork'a rağmen özgün depo."
+ ],
+ "jhaizhou-ops/d2r-mobile": [
+  "İstemci Katmanı",
+  "D2R mobil uyumluluk katmanı."
+ ],
+ "GrimAnticheat/Grim": [
+  "Anti-Cheat",
+  "Minecraft anti-cheat (Java); tahminçi (predictive) hareket denetimi — cheat geliştiricisinin rakip tarafını anlaması için."
+ ],
+ "babalae/better-genshin-impact": [
+  "Otomasyon",
+  "Genshin Impact otomasyonu (C#); ekran görüntüsü + OCR + kontrol simulasyonu (input simulation) mimarisi. Packet tabanlı olmayan modern yaklaşım."
+ ],
+ "haskell/haskell-language-server": [
+  "GÜRÜLTÜ",
+  "İlgisiz (Haskell derleme aracı) - filtrelenmeli."
+ ],
+ "miscusi-peek/cheatengine-mcp-bridge": [
+  "AI-Hile Köprüsü (ÖZGÜN)",
+  "Cheat Engine ↔ AI agent (MCP) köprüsü! LLM'lerin doğrudan bellek düzenlemesi — yeni nesil araştırma alanı."
+ ],
+ "kaplan-025/metin2-python-hack-archive": [
+  "Hile Arşivi (Metin2, ÖZGÜN)",
+  "Metin2 Python hile arşivi — Metin2 istemcisinin Python katmanına enjekte edilen hile ailesinin toplu kaynağı!"
+ ],
+ "MacieGx/mt2-clientless": [
+  "EFSANE Clientless Bot",
+  "Metin2 clientless bot (C#, 84 dosya). DOSYA-DÜZEYİ: Encryption/Tea.cs (XXTEA — MT2 protokol şifresi!) + Handlers/ altında her paket için sınıf (LoginSuccess/Failure, CharAdditionalInfo...) + IPacketHandler arayüzü — clientless mimarisinin ders kitabı örneği."
+ ],
+ "JellyBitz/xBot-WinForms": [
+  "Clientless Bot",
+  "Silkroad bot (C# WinForms); clientless mod destekli, client loader dahil. SRO protokol işlemleri için öğretici."
+ ],
+ "MeikelLP/quantum-core-x": [
+  "Sunucu Emülatörü",
+  "Metin2 sunucu emülatörü (modern C#); TMP4-era hedefli clean-room Go implementasyonu (MikelCalvo/go-metin2-server) ile birlikte sahnenin yeni nesil çabaları."
+ ],
+ "BlaMacfly/RappelzCore": [
+  "Sunucu Emülatörü",
+  "Rappelz sunucu çekirdeği; 7.x/9.x dosyalarının açık kaynak türevi."
+ ],
+ "pmbstyle/L2Solo": [
+  "GÜÇLÜ Sunucu (JS)",
+  "Lineage 2 solo sunucu (NodeJS, 5.473 dosya). DOSYA-DÜZEYİ: src/AuthenticationServer/Network/Opcodes.js + Request/Response sınıflı login akışı (AuthLogin→GameLogin→LoginFail) — L2 auth protokolünün JS şeması."
+ ],
+ "aethai/ro3emu-server": [
+  "Sunucu Emülatörü (RO3)",
+  "Ragnarok Online 3 (RO3) sunucu emülatörü — 2.461 dosya, 20 protokol dosyası! RO ailesinin yeni nesil RE denemesi."
+ ],
+ "geektcp/UeCore": [
+  "Sunucu (WoW-türevi)",
+  "UeCore — WoW-türevi CN sunucu çekirdeği."
+ ],
+ "BaySthene/sro-bot": [
+  "Clientless Bot (SRO, ÖZGÜN, TR)",
+  "Silkroad Online CLIENTLESS bot — 'kendi tipinde en iyisi' notlu, TR geliştirici! Clientless mimarinin (protokole doğrudan konuşan bot) aktif örneği."
+ ],
+ "Silkroad-Developer-Community/OasisBot": [
+  "Clientless Bot",
+  "Açık kaynak Silkroad botu; topluluk devamı (legacy xBot çizgisi). SRO sahnesinin GitHub'daki organize çabası."
+ ],
+ "A-Ekko/Silkroad-RS-Emulator": [
+  "Sunucu Emülatörü",
+  "Modern Silkroad Online (iSRO v1.696) sunucu emülatörü — Rust'ta! Nadir dil tercihi, temiz protokol implementasyonu için ilginç."
+ ],
+ "wakopik/metin2-farm-bot": [
+  "Otomasyon",
+  "Metin2 farm bot (C++); YOLOv8 nesne tespiti + pencere kontrolü. Görü-tabanlı modern bot mimarisi örneği."
+ ],
+ "MikelCalvo/go-metin2-server": [
+  "Sunucu Emülatörü",
+  "Clean-room Metin2 sunucu emülatörü (Go); TMP4-era protokol hedefi. WIP ama mimari başlangıcı öğretici."
+ ],
+ "muhammetsimssek/Metin2-Auto-Fish-Bot-AI": [
+  "Otomasyon",
+  "Metin2 mobil balık botu; bilgisayarla görü (CV) tabanlı otomasyon."
+ ],
+ "Kirazul/metin2-ai-farmer": [
+  "Otomasyon",
+  "YOLOv8 derin öğrenmeli Metin2 botu; çoklu pencere desteğiyle farm otomasyonu."
+ ],
+ "NinjAyeAC/NinjAye": [
+  "Anti-Cheat",
+  "Metin2 için anti-cheat; cheat geliştirme bakış açısıyla incelenmesi değerli (savunma tarafı)."
+ ],
+ "ankorio/metin2-uriel-patcher": [
+  "İstemci Aracı",
+  "Metin2 paket açıcı + yapısal offset çözücü + DLL değiştirme araç seti."
+ ],
+ "luna-rs/luna": [
+  "Sunucu Emülatörü",
+  "OSRS/RSPS türevi sunucu (Java); RuneJS benzeri özel protokol implementasyonu."
+ ],
+ "fqckAbrak/bot-dofus-retro-abrak": [
+  "Clientless Bot",
+  "Dofus Retro (1.29) clientless bot; FR sahnesinin retro protokol bilgisi."
+ ],
+ "HerculesWS/Hercules": [
+  "GÜÇLÜ Sunucu",
+  "Ragnarok sunucusu (rAthena fork'u, C, 4.394 dosya). DOSYA-DÜZEYİ: doc/packet_struct_notation.txt + login/char/map ayrık sunucu mimarisi — RO protokolünün alternatif implementasyonu."
+ ],
+ "Sphereserver/Source-X": [
+  "GÜÇLÜ Sunucu",
+  "UO Sphere sunucusu — 821 dosya, 20 protokol dosyası; ServUO alternatifi."
+ ],
+ "deavers/re-dojo": [
+  "RE Aracı",
+  "Tersine mühendislik eğitim seti/dojo."
+ ],
+ "guidedhacking/GuidedHacking-Injector": [
+  "EFSANE Injector (ÖZGÜN)",
+  "DLL enjektör kütüphanesi — 95 hile-dosyası! DotNetInjection.cpp, LoadLibrary/CreateRemoteThread klasikleri. GuidedHacking topluluğunun (game hacking eğitiminin merkezi) referans kodu."
+ ],
+ "dyshay/OblivionRetro": [
+  "Clientless Bot",
+  "Dofus Retro clientless çabası."
+ ],
+ "Cousher/MuOnline-Auto-Bot": [
+  "Otomasyon",
+  "MU Online otomatik bot; karakter kontrolü ve döngüsel farm mantığı."
+ ],
+ "GBSOficial/muonline-ia-bot": [
+  "Otomasyon",
+  "MU Online AI tabanlı bot denemesi."
+ ],
+ "iffardamahum/RF-Memory-Scanner": [
+  "RE Aracı",
+  "RF Online memory scanner; offset tarama örneği."
+ ],
+ "ryzom/ryzom-core": [
+  "Sunucu Emülatörü",
+  "Ryzom MMORPG'nin resmi açık kaynak sürümü (client+server!); MMO geliştirmenin en eksiksiz açık kaynak örneklerinden."
+ ],
+ "batutekoz77/GrowtopiaProxy": [
+  "Proxy (Growtopia, ÖZGÜN)",
+  "Growtopia proxy/debug aracı — paket düzeyinde MITM; 2D MMO protokol çalışması."
+ ],
+ "globusy/growtopia-nora": [
+  "Internal Cheat",
+  "Growtopia internal — otomatik güncelleme ve sürüm kontrolüyle; sahne canlı örneği."
+ ],
+ "CLOEI/Mori": [
+  "Companion",
+  "Cross-platform Growtopia yardımcı istemcisi."
+ ],
+ "SSalem00/Python-Injector-TTsunrise": [
+  "Injector",
+  "Toontown Sunrise için Python injector + gömülü toonbot — yeni sahne kanıtı."
+ ],
+ "xLordTime/Fisch-Bot-DE": [
+  "Bot",
+  "Wizard101 DE fishbot — sahne gerçek ve aktif."
+ ],
+ "Braehn/Wiz-Maxxing": [
+  "Bot",
+  "Wizard101 AutoHotkey bot seti (AutoFarmer, kart öğrenme) — AHK otomasyon örneği."
+ ],
+ "Cosmiconn/NextGen-Emulator": [
+  "Sunucu Emülatörü",
+  "Fiesta Online emülatörü (Estrella devamı, C#) — sahne tek açık kaynak sunucu projesi."
+ ],
+ "Temperament/Estrella": [
+  "Sunucu Emülatörü",
+  "Fiesta Online için açık kaynak C# emülatör projesi (orijinal)."
+ ],
+ "Makaveli1O/RFO_farmbot": [
+  "Bot",
+  "RF Online farm bot — RF sahnesinin GitHub'daki en görünür otomasyonu."
+ ],
+ "d1antro/rf-pktnik": [
+  "Paket Aracı",
+  "RF Online packet viewer/editor — canlı paket çözme DLL'i! RF protokol araştırması için birincil kaynak."
+ ],
+ "fajarzulfikran-ops/RF-online-bot": [
+  "Bot",
+  "RF Online farm bot (emergentagent tabanlı)."
+ ],
+ "Yomalex/MuEmu": [
+  "Sunucu Emülatörü",
+  "C# MU Online sunucu implementasyonu — çoklu istemci sürümü desteği! MuEmu sahne standardı, 153★."
+ ],
+ "LouisEmulator/Main5.2": [
+  "İstemci Kaynağı",
+  "MU Online Main 5.2 clean — istemci exe kaynak çalışması; main.exe modding sahnesinin temeli."
+ ],
+ "kessiler/muOnline-season6": [
+  "Sunucu+İstemci",
+  "Season 6 emüle sunucu VE istemci — tam paket araştırma ortamı."
+ ],
+ "xulek/muonline-bmd-viewer": [
+  "Araç",
+  "MU .bmd 3D model formatı için web tabanlı viewer — istemci format RE çalışması."
+ ],
+ "andvolodko/mu-online-solo-classic": [
+  "Port",
+  "MU 0.97k classic'in WebAssembly port'u! İstemciyi tarayıcıda çalıştırma denemesi."
+ ],
+ "EmanuelCatania/Mu-Linux": [
+  "Port",
+  "MU 0.97k Linux native + Docker sunucu yeniden inşası."
+ ],
+ "cri699/IGCN-v9.5-MuServer-S9EP2": [
+  "Server Files Leak",
+  "IGCN v9.5 Season 9 Episode 2 MuServer dosyaları — commercial pack'in GitHub'a sızması. Sızdırılmış kaynak: protokol araştırması için ham madde (yasal gri alan)."
+ ],
+ "kyleruss/emu-server": [
+  "Sunucu Emülatörü",
+  "MU Online için başka bir sunucu emülatörü (Go? — detay incelenmeli)."
+ ],
+ "darfink/muonline-packet": [
+  "Protokol",
+  "MU Online ağ paketi implementasyonu — protokol katmanının açık tanımı!"
+ ],
+ "lautaroangelico/WebEngine": [
+  "CMS",
+  "MU private server CMS'i (PHP) — sahne altyapısı."
+ ],
+ "tehKaiN/muonline-appz": [
+  "Araç Seti",
+  "MU dev günlerinden küçük araçlar koleksiyonu."
+ ],
+ "toontown-classic/toontown-otp": [
+  "Sunucu Emülatörü",
+  "Toontown Online OTP (open-source server) — Disney MMO'sunun topluluk yeniden inşası; Toontown Classic projesinin sunucu çekirdeği."
+ ],
+ "theclashingfritz/libotp": [
+  "Kütüphane",
+  "libotp — Toontown protokol kütüphanesi; panda3d tabanlı istemci/sunucu iletişim katmanı."
+ ],
+ "toontown-modifications/toonbot": [
+  "Bot",
+  "Toontown bot — toonbot çerçevesi."
+ ],
+ "thisfoxcodes/ToonTownRewrittenBot": [
+  "Bot",
+  "Toontown Rewritten için otomasyon botu."
+ ],
+ "DwBeta/OpenMir2": [
+  "Sunucu Emülatörü",
+  "Legend of Mir 2 resmi Crystal Source'un açık sürümü — istemci+SUNUCU tam C++ kaynağı! Çin PS sahnesinin kökü."
+ ],
+ "JevLOMCN/Carbon": [
+  "Sunucu Emülatörü",
+  "Legend of Mir 1 resmi Carbon Source — Mir1 protokolünün eksiksiz implementasyonu."
+ ],
+ "pangliang/MirServer-Delphi": [
+  "Sunucu Emülatörü",
+  "传奇2 Delphi sunucu kaynağı — Mir2'nin alternatif dil implementasyonu."
+ ],
+ "aadog/leafmir2server": [
+  "Sunucu Emülatörü",
+  "传奇m2 Go dilinde! Mir2 sunucusunun modern dil portu."
+ ],
+ "songxiaopeng/LegendOfMir2_VC": [
+  "Tam Kaynak",
+  "传奇2 istemci+sunucu VC kaynağı — tamamı derlenebilir."
+ ],
+ "mrzhqiang/mir-server": [
+  "Sunucu Emülatörü",
+  "2.5D 引擎 tabanlı 传奇服务端 — istemci, motor, sunucu dahil."
+ ],
+ "GxZzzzz/MU-Season6-Chinese": [
+  "Sunucu+İstemci",
+  "OpenMU + MuMain tabanlı Season 6 Çince entegrasyonu — MU araştırması için hazır paket."
+ ],
+ "actfuns/mu_server": [
+  "Sunucu Dosyaları",
+  "全民奇迹 (MU Çin sürümü) sunucu kaynağı."
+ ],
+ "mrzhqiang/ms079": [
+  "Sunucu Dosyaları",
+  "冒险岛 v079 kaynak — MapleStory klasik sürüm Çin PS standardı."
+ ],
+ "aatxe/tomato": [
+  "Sunucu Emülatörü",
+  "Java MapleStory Server Emulator v111 — modern MS emülatörü."
+ ],
+ "v3921358/LithiumREV96": [
+  "Sunucu Dosyaları",
+  "Lithium v96/v111 — MapleStory'nin en bilinen PS kaynağı."
+ ],
+ "CairoLee/rAthenaCN_Release": [
+  "Sunucu Emülatörü",
+  "rAthena Çince sürümü — RO Çin sahnesinin temeli."
+ ],
+ "Casual-Ragnarok/ro-single-server": [
+  "Sunucu Paketi",
+  "RO tek-kişilik sunucu paketi (联机支持)."
+ ],
+ "1995chen/dnf": [
+  "Sunucu Emülatörü",
+  "DFO/DNF sunucu emülatörü (önceden notlandı, wave9 ile güçlendi) — 地下城与勇士 sahne merkezi."
+ ],
+ "duzhi5368/FKServer2": [
+  "Sunucu Emülatörü",
+  "天龙八部 tam 3D MMORPG sunucu kaynağı (tlbb)."
+ ],
+ "rxjh-emu/server": [
+  "Sunucu Emülatörü",
+  "Yulgang (Scion of Fate) açık kaynak sunucu emülatörü — 热血江湖 sahnesi."
+ ],
+ "mMellowz/rxjhemu": [
+  "Sunucu Emülatörü",
+  "Yulgang sunucu emülatörü (alternatif)."
+ ],
+ "jx3pak/PakV4-Extract": [
+  "Extractor (JX3)",
+  "剑网3 PakV4解包程序 — JX3 istemci paket formatının çözücü kaynağı! CN istemci RE'si."
+ ],
+ "859162000/Svr-15-11-4": [
+  "Sunucu Dosyaları",
+  "征途 sunucu dosyaları (Çin PS)."
+ ],
+ "AlexCohenis/MIR4-Topaz": [
+  "Sunucu (MIR4)",
+  "MIR4 — 'en gelişmiş açık kaynak' Mir4 sunucusu! Yeni nesil Mir'in RE'si."
+ ],
+ "VenorSorpn/Crossfire-Legendary": [
+  "Cheat",
+  "CrossFire 2025 cheat — ESP, wallhack, aimbot, no recoil; aktif sahne kanıtı."
+ ],
+ "1316596702/tlbb-bot": [
+  "Bot",
+  "天龙八部 TLBB 智能假人组队 — çoklu takım yönetimi, yol bulma, otomatik farm botu! Çin bot sahnesinin örneği."
+ ],
+ "Lay20221030/mhxy-bot": [
+  "Bot",
+  "梦幻西游 otomatik script — çoklu hesap ana kontrol; FWJ otomasyon sahnesi."
+ ],
+ "osRoseDev/osiRose": [
+  "Sunucu Emülatörü",
+  "Pre-Evo Rose Online sunucu emülatörü — osRose topluluğunun güncel sürümü."
+ ],
+ "konserwa1992/WineBotRose": [
+  "Bot",
+  "Rose Online farm botu."
+ ],
+ "jeffloo886/yulgang-bot": [
+  "Bot",
+  "Yulgang (热血江湖) botu."
+ ],
+ "nianxun/jx3bot": [
+  "Bot",
+  "剑网3 (JX3) OneBot uyumlu grup botu — JX3 otomasyon ekosistemi."
+ ],
+ "Ap0dexMe0/MHP-AntiCheat": [
+  "Anti-Cheat",
+  "MU Online anticheat sistemi — sahnede koruma tarafının da geliştirildiğinin kanıtı."
+ ],
+ "Suprcode/Crystal": [
+  "EFSANE Sunucu (LOM2)",
+  "LOM2 resmi açık kaynak (C#, 693 dosya). DOSYA-DÜZEYİ: Server/Utils/Crypto.cs + Shared/Packet.cs + ClientPackets.cs — LOM protokolünün şifreli paket şeması tek yerde!"
+ ],
+ "Suprcode/Zircon": [
+  "EFSANE Sunucu (LOM3)",
+  "LOM3 resmi açık kaynak (C#, 1.141 dosya). DOSYA-DÜZEYİ: LibraryCore/Encryption.cs + Network/ClientPackets.cs — LOM3 şifreleme + paket tanımları."
+ ],
+ "etorth/mir2x": [
+  "İstemci+Sunucu",
+  "Açık kaynak MMORPG (mir2 tabanlı) — C++ istemci/sunucu altyapısı."
+ ],
+ "goblinjj/mir": [
+  "Bot",
+  "热血传奇法师 otomatik farm botu — ekran görüntüsü analizi + klavye/fare simülasyonu + FSM strateji motoru! Görsel-bot yaklaşımının temiz örneği."
+ ],
+ "hongwenjun/Crystal": [
+  "Sunucu Emülatörü",
+  "Crystal Source kısmi Çince çeviri sürümü — Çin topluluk katkısı."
+ ],
+ "itsadriam/Maple-Pshark-Sniffer": [
+  "Paket Aracı",
+  "MapleStory paket yakalayıcı/logger (2026, MapleRoyals) — protokol araştırması için güncel araç!"
+ ],
+ "Kaioru/Edelstein": [
+  "Sunucu Emülatörü",
+  "v95.1 MapleStory sunucu emülatörü (C# .NET) — 'mushroom game' kod adlı."
+ ],
+ "BiosSystem/OriginalMS": [
+  "Sunucu Emülatörü",
+  "Vanilla MapleStory v62 (GMS 2008) emülatörü — tüm PQ'lar, bosslar, Cygnus."
+ ],
+ "BeiDouMS/BeiDou-Server": [
+  "Sunucu Dosyaları",
+  "冒险岛 GMS 服务端北斗 — Çin MapleStory sunucu sahnesi."
+ ],
+ "vubach2912/372dragon": [
+  "Tam Kaynak",
+  "TLBB x64 istemci + Skynet/Lua sunucu kaynağı + geliştirme araçları ve teknik dokümanlar! TLBB araştırmasının en eksiksiz deposu."
+ ],
+ "xudou1992/tlbb-explorer": [
+  "Araç",
+  "TLBB istemci kaynak gezgini/önizleyicisi (只读) — AXP paket formatı analizi."
+ ],
+ "xudou1992/tlbb-axp-tool": [
+  "Araç",
+  "TLBB AXP/XZIP kaynak araç seti — paket açma/yapma, şifreleme/çözme, yama üretimi!"
+ ],
+ "SHIhhd/tlbb-server": [
+  "Sunucu Dosyaları",
+  "TLBB private server dosyaları."
+ ],
+ "Forbiddendrasack/Crossfire-AL-West-PH-BR": [
+  "Sunucu Dosyaları",
+  "CrossFire West/AL/BR/PH/Çin çok bölgeli kaynak koleksiyonu."
+ ],
+ "Romneardifferentiate/crossfire-hack-meta": [
+  "Cheat",
+  "CrossFire açık kaynak araç koleksiyonu — ESP, wallhack, cheat notları."
+ ],
+ "zoravine/crossfire-haks": [
+  "Cheat",
+  "CrossFire cheat vitrini — aimbot, ESP, radar, no recoil."
+ ],
+ "sutiwatpaksa-Dev/yulgang-w-bot": [
+  "Bot",
+  "Yulgang (热血江湖) bot aracı."
+ ],
+ "Keka-Bron/JondoEmu": [
+  "Sunucu Emülatörü",
+  "Modüler çok dilli Dofus Unity emülatörü (v3.610) — Dofus sahnesine ek."
+ ],
+ "infinitygamestudioaps/swarmhive": [
+  "Bot Paketi",
+  "Lineage II parti-bot kiti (L2Swarm) — telefon panosuyla swarm otomasyonu."
+ ],
+ "Crixpx-VE/mu-rs": [
+  "İstemci+Sunucu (Rust)",
+  "MU Online Season 6 istemci VE sunucu — Rust + Bevy ile yazılmış! Modern dil denemesi; MU protokolünün Rust implementasyonu."
+ ],
+ "SysQuantixCore/Main": [
+  "İstemci RE",
+  "MU Online Main.exe bileşen analizi — istemci çalışma zamanı incelemesi; main.exe modding sahnesinin dokümante örneği."
+ ],
+ "atlantus-network/webzen_mu_anticheat": [
+  "Anti-Cheat",
+  "MU S6 GameServer anti-cheat Lua modülleri — speed, teleport, packet flood, damage validasyonu! Koruma tarafının en detaylı açık kaynağı."
+ ],
+ "sven-n/MuMain": [
+  "İstemci RE",
+  "MuMain — MU istemci main modlama projesi."
+ ],
+ "MadaraGameDev/SoloMapling": [
+  "Bot Simülasyonu",
+  "SoloMapling v83 — eski MapleStory'de tam simüle yapay oyuncular! Tek kişilik MMORPG deneyimi; NPC/bot AI araştırması."
+ ],
+ "angusshire/msbot": [
+  "Bot",
+  "MapleStory v62 oyun botu."
+ ],
+ "kOchirasu/Maple2": [
+  "Sunucu Emülatörü",
+  "MapleStory2 sunucu emülatörü (fork/alternatif)."
+ ],
+ "gqf2008/Crystal": [
+  "Sunucu Emülatörü",
+  "Mir2 Crystal Source Çin türevi."
+ ],
+ "71126225/Cystal-zircon": [
+  "Sunucu Emülatörü",
+  "Mir3 Zircon Source Çin türevi."
+ ],
+ "project-topaz/topaz": [
+  "EFSANE Sunucu",
+  "FFXI sunucu emülatörü (C++, 15.775 dosya). DOSYA-DÜZEYİ: conf/packet_tcp.conf + packet_udp.conf (paket yapılandırması!) + scripts/zones/ altında her NPC/mob için ayrı Lua AI betiği (Cryptonberry_Assassin.lua...) — davranış betiklemede benzersiz derinlik."
+ ],
+ "DarkstarProject/darkstar": [
+  "Sunucu Emülatörü",
+  "DarkStar Project — FFXI emülatörünün tarihi temeli (DEPRECATED, yerini Topaz/LandSandBoat'a bıraktı)."
+ ],
+ "LandSandBoat/xiloader": [
+  "Loader",
+  "FFXI loader — POL (PlayOnline) bypass. DOSYA-DÜZEYİ: src/login/ (auth_connection.cpp, known_servers) + enums/login_command|outcome|result.h — login akışının tam haritası."
+ ],
+ "kuluu-jon/kuluu": [
+  "İstemci Remaster",
+  "FFXI istemci remaster (Swift). DOSYA-DÜZEYİ: kuluu-ffxi-network-protocol paketi — AlmostBlowfish/ klasöründe FFXI'in özel Blowfish varyantının Swift implementasyonu! Protokol şifrelemesinin tek açık kaynak çözümü."
+ ],
+ "fuzziqersoftware/newserv": [
+  "EFSANE Sunucu",
+  "Phantasy Star Online game server (newserv) — PSO BB/GC/Xbox çok platform protokol desteği; Fuzziqer'ın efsane projesi."
+ ],
+ "jakeprobst/unseen-newserv": [
+  "Sunucu Fork",
+  "newserv'in aktif fork'u — PSO BB sahnesinin güncel dalı."
+ ],
+ "Korrbit/ffxi-topaz-octopus": [
+  "Deploy",
+  "Topaz FFXI'in Octopus container paketi — modern deployment örneği."
+ ],
+ "DarkstarProject/XiWeb": [
+  "Web Panel",
+  "DarkStar web ön yüzü — PS kontrol paneli ekosistemi."
+ ],
+ "GrowFactory1/one-ffxiv-cerulean": [
+  "Cheat",
+  "FFXIV Online multi-cheat — aimbot dahil; Square protokolü üzerinde çalışan güncel cheat örneği."
+ ],
+ "LoxleyXI/LoxleyQuestSystem": [
+  "Modül",
+  "FFXI (LandSandBoat) quest modülü — Lua tabanlı içerik geliştirme ekosistemi."
+ ],
+ "Jahana/SeaReefBoat": [
+  "Sunucu Fork",
+  "LandSandBoat fork'u SeaReefBoat — FFXI topluluk dallanması."
+ ],
+ "HelloKitty/Booma.Proxy": [
+  "Proxy Kütüphanesi",
+  "PSO BB iletişim kütüphaneleri — C#/.NET istemci-sunucu arası proxy!"
+ ],
+ "nolrinale/PSOBBTetheallaSrv": [
+  "Sunucu Emülatörü",
+  "Sodaboy'un orijinal Tethealla sunucusunun yedek kopyası — PSO BB'nin tarihi implementasyonu."
+ ],
+ "kiane98/lineage-market-bot": [
+  "Bot",
+  "리니지 클래식 market bot (zaten notlu)"
+ ],
+ "Lineage2JS/game-server": [
+  "Sunucu (JS)",
+  "Lineage 2 Chronicle 1 'Harbingers of War' — JavaScript implementasyonu!"
+ ],
+ "gawric/Unity-Client-for-L2J": [
+  "İstemci (Unity)",
+  "L2J için Unity istemcisi — 52.073 dosya! Sunucu-istemci ayrık mimarisinin en büyük istemci projesi."
+ ],
+ "victorhugoPE/l2kt": [
+  "Sunucu (Kotlin, L2)",
+  "L2 Kotlin port'unun dosya-düzeyi: 2.210 dosya, 20 protokol dosyası — coroutine tabanlı paket işleme."
+ ],
+ "nusikales/L2jmobius-h5-roboto": [
+  "Bot",
+  "L2JMobius için h5 solo canlı botlar — NPC simülasyonu/oyuncu doldurma."
+ ],
+ "NodeL2/NodeL2": [
+  "Sunucu (NodeJS)",
+  "Lineage 2 Chronicle 1-4 sunucu emülatörü JavaScript/NodeJS! L2 protokolünün JS implementasyonu."
+ ],
+ "mfloob/BDO-Speedhacks": [
+  "Cheat",
+  "Black Desert Online D3D hook + speedhack — istemci hook yaklaşımının açık örneği."
+ ],
+ "hayakawakaki/packet-interceptor": [
+  "Paket Aracı",
+  "RO istemci paket yakalayıcı (C++) — istemci-sunucu arası dinleme."
+ ],
+ "irusan-fanclub/mabipacade": [
+  "Paket Parser (Mabinogi)",
+  "Mabipacade (C#, 455 dosya). DOSYA-DÜZEYİ: Cli/Recording/SessionRecorder.cs + Core/Capture/CaptureSession.cs + Core/Crypto — Mabinogi PAKET KAYIT aracı + şifre çözme! Oturum kaydı alma (pcap benzeri) oyun-specific."
+ ],
+ "fishiatee/awesome-privateserver": [
+  "Liste",
+  "Private server listesi — PS sahnesinin tüm oyunlara genel bakışı; keşif için başlangıç noktası."
+ ],
+ "EddieJr-DigiArts/GameServer_Branch": [
+  "Sunucu Dosyaları",
+  "Grand Fantasia GameServer dalı — GF PS sahnesinin ana sunucu dosyaları."
+ ],
+ "TokyoSU/GFEditor": [
+  "Araç",
+  "Grand Fantasia item/monster editörü."
+ ],
+ "TheZeroSlave/WPE": [
+  "Paket Aracı",
+  "WPE (Winsock Packet Editor) x64 portu — MMORPG paket dinlemenin klasik aracı, modern mimariye taşınmış!"
+ ],
+ "mihir7293/PacketSniffer": [
+  "Paket Aracı",
+  "A3 MMORPG paket sniffer'ı."
+ ],
+ "sebastian-heinz/net.arrowgene.dance": [
+  "Sunucu Emülatörü",
+  "Dance! Online sunucusu (.NET) — Kore dans MMO'sunun açık implementasyonu."
+ ],
+ "philippelatulippe/AOCapture": [
+  "Araç",
+  "Anarchy Online görüntü yakalama koruma projesi."
+ ],
+ "sinkillerj/SpiralKnightsSceneArchive": [
+  "İstemci Arşivi",
+  "Spiral Knights sahne arşivi — istemci kaynak formatı."
+ ],
+ "Dawn-of-Light/DOLSharp": [
+  "EFSANE Sunucu (DAoC)",
+  "DAoC Dawn of Light (C#, 2.556 dosya). DOSYA-DÜZEYİ: DOLBase/Network/IPacket.cs + PacketIn/PacketOut.cs — DAoC paket mimarisinin ders kitabı."
+ ],
+ "ToldByNun/MecchaChameleon-External-Cheat": [
+  "Hile (External, ÖZGÜN)",
+  "EXTERNAL cheat mimarisi — HookExports.cpp/HookRuntime.cpp! İstemciye DLL enjekte etmeden, dışarıdan bellek okuma/yazma yaklaşımı; internal-external ayrımının canlı örneği."
+ ],
+ "atom0s/XiPackets": [
+  "RE Dokümanı",
+  "FFXI paket fonksiyonları tersine mühendislik notları — atom0s (RE efsanesi) imzalı; FFXI protokol RE'sinin birincil kaynağı."
+ ],
+ "Exolis/Packetlyzer": [
+  "Paket Aracı",
+  "FFXI paket yakalama + gerçek zamanlı çözümleyici — protokol analiz aracı."
+ ],
+ "ThePetros14/AirSkyBoat": [
+  "Sunucu Fork",
+  "FFXI emülasyon kolu — LandSandBoat tabanlı topluluk sürümü."
+ ],
+ "ChristopherStrom/FFXI-Classic": [
+  "Dönem Modülü",
+  "FFXI 2008 klasik emülasyon modülü (LandSandBoat için) — dönem koruma çalışması."
+ ],
+ "AdamGagorik/ffxiahbot": [
+  "Bot",
+  "DarkStar sunucusuyla konuşan Python modülü — FFXI bot API'si."
+ ],
+ "eLiidyr/buddypal": [
+  "Launcher",
+  "FFXI launcher + oyun içi yardımcı — istemci yan araç ekosistemi."
+ ],
+ "zforninja/ffxi-remaster": [
+  "Sunucu Fork",
+  "FFXI sunucu emülatörü (remaster dalı)."
+ ],
+ "kyau/darkstar-afterhours": [
+  "Web Panel",
+  "FFIAH emülasyonu (DarkStar için) — PS web ekosistemi."
+ ],
+ "FayneDre/realmkeeper": [
+  "Sunucu",
+  "WoW private server projesi."
+ ],
+ "alseif0x/rustycore": [
+  "Sunucu (Rust)",
+  "WoW WotLK Classic 3.4.3 — Rust ile yazılmış! AzerothCore'un Rust karşılığı denemesi."
+ ],
+ "mangos/MaNGOS": [
+  "EFSANE Sunucu",
+  "WoW emülatörünün tarihi temeli — TrinityCore/AzerothCore'un atası; C++ MMORPG sunucu mimarisinin okul kitabı."
+ ],
+ "BAndysc/WoWDatabaseEditor": [
+  "Araç",
+  "WoW veritabanı editörü (SmartScripts IDE) — içerik geliştirme aracı."
+ ],
+ "AscEmu/AscEmu": [
+  "Sunucu",
+  "WoW emülatörü (alternatif çekirdek, 'never ending place to work')."
+ ],
+ "blizzless/blizzless-diiis": [
+  "Sunucu",
+  "Diablo III taklit sunucusu (blizzless) — D3 protokol RE'si."
+ ],
+ "Flux159/ragnarokoffline.app": [
+  "Offline Paketi",
+  "RO'yu tam offline oynatan self-contained uygulama — clientless sunucu paketleme örneği."
+ ],
+ "llchrisll/rAthena-Scripts": [
+  "NPC Scripts",
+  "rAthena NPC script arşivi — içerik katmanı."
+ ],
+ "ishkabar/ogurbot-fishing": [
+  "Bot",
+  "Metin2 balık otomasyonu + sohbet buffer tespiti — görüntü tabanlı bot yaklaşımı."
+ ],
+ "Bari1192/Metin2Pickup": [
+  "Bot",
+  "Metin2 GF otomatik farmbot."
+ ],
+ "Mateodevv/Metin2-AI-Powered-Farmbot": [
+  "AI Bot",
+  "Metin2 AI farmbot — game hook YOK, taşları yapay zeka ile tanıyor! Görüntü tanıma yaklaşımının örneği."
+ ],
+ "canekremdura/metin2-tr-clientless-market": [
+  "Clientless (Metin2 TR, ÖZGÜN)",
+  "Metin2 TR için PYTHON CLIENTLESS araç seti! TR sunucusuna protokolden bağlanan pazar botu — kullanıcının aradığı 'tam hile/clientless' tanımının TR'deki en net örneği."
+ ],
+ "TieruYT/metin2-playerbots": [
+  "Bot Simülasyonu",
+  "Metin2 tek oyunculu dünya + gerçekçi AI playerbot'lar!"
+ ],
+ "MontesPride/Metin2-multihack": [
+  "Cheat",
+  "Metin2 multihack."
+ ],
+ "elberacasa/l2j-interlude-toolkit": [
+  "Clientless (L2)",
+  "L2 Interlude headless Python istemci araç kiti — clientless L2 otomasyonu!"
+ ],
+ "artemijan/L2Shablya": [
+  "Sunucu (Rust)",
+  "Lineage 2 sunucu emülatörü Rust ile! L2'nin üçüncü modern-dil implementasyonu (JS, Kotlin, Rust)."
+ ],
+ "dr3dd/L2Interlude": [
+  "Sunucu (C#)",
+  "L2 Interlude emülatörü C# ile."
+ ],
+ "PlayerExplains/l2-smartbot": [
+  "AI Bot",
+  "L2 AI destekli sahte oyuncu sistemi — sunucu tarafı bot doldurma."
+ ],
+ "batutekoz77/GrowtopiaBot": [
+  "Bot",
+  "Growtopia çoklu bot yöneticisi — hızlı, hafif."
+ ],
+ "TylerGT0002/NightFarm-v6-": [
+  "Cheat Paketi",
+  "Growtopia autofarmer/proxy/hack paketi v6."
+ ],
+ "imxaander/Silviozas-Proxy": [
+  "Proxy",
+  "Growtopia proxy (Silviozas) — istemci trafiği yönlendirme."
+ ],
+ "MS2Community/Maple2": [
+  "Sunucu Emülatörü",
+  "MapleStory2 resmi topluluk emülatörü (54★)."
+ ],
+ "rdiol12/OpenStory": [
+  "İstemci",
+  "OpenStory diriltilmiş — v83 MapleStory istemcisi (cosmic sunucular için)."
+ ],
+ "lastbattle/maplepacket-optimizations": [
+  "Optimizasyon",
+  "Maple paket şifreleme benchmark odaklı optimizasyon — CryptoIO çalışmaları."
+ ],
+ "ubis/Freya": [
+  "Sunucu Emülatörü",
+  "Cabal Online açık kaynak sunucu emülatörü — Freya! Cabal protokolünün tek açık implementasyonu."
+ ],
+ "jglim/gunbound-server": [
+  "Sunucu Emülatörü",
+  "GunBound Thor's Hammer oyun sunucusu emülatörü — dönemin klassik MMO'su."
+ ],
+ "Naydyy/KnightOnlinePVP-Send-Logger": [
+  "Paket Aracı",
+  "Knight Online PVP paket gönderme logger'ı."
+ ],
+ "MinKhan-altf4/KnightOnline": [
+  "İstemci RE",
+  "Knight Online istemci/sunucu çalışmaları."
+ ],
+ "TLeonardUK/ds3os": [
+  "Sunucu (Dark Souls)",
+  "Dark Souls açık sunucu — FromSoftware protokol RE'si (MMORPG olmasa da protokol mimarisi referansı)."
+ ],
+ "d3nd3/sof-gpt": [
+  "AI Clientless",
+  "ChatGPT entegre clientless bot (Python). DOSYA-DÜZEYİ: packets/ modülü (parse.py, parser_utils.py, raw.py, strip.py) — paket ayrıştırma zinciri; AI karar katmanı + protokol katmanı ayrımı."
+ ],
+ "zarut/ClientlessBot": [
+  "Clientless Bot",
+  "Xiah clientless (C#). DOSYA-DÜZEYİ: Packet/PacketOps.cs + Packets.cs sınıf kümesi — küçük ölçekli clientless için minimal şablon."
+ ],
+ "GorlikItsMe/nosbot.js": [
+  "Clientless (Nostale)",
+  "Node.js clientless Nostale kütüphanesi! Clientless bot framework'ünün JS örneği."
+ ],
+ "jcageman/Diablo2Clientless1.09": [
+  "Clientless Kütüphane",
+  "Diablo 2 v1.09 için yeni nesil clientless kütüphane."
+ ],
+ "Anonymous2/Clientless": [
+  "İstemci Emülatörü",
+  "WoW istemci emülatörü (clientless) — Canvas için; istemciyi tamamen kodla taklit."
+ ],
+ "williammuji/AntiCheat": [
+  "Anti-Cheat",
+  "MMORPG'ler için anti-cheat — sunucu-istemci koruma örneği."
+ ],
+ "lrq3000/oacs": [
+  "Anti-Cheat (ML)",
+  "Open Anti Cheat System — makine öğrenmesi tabanlı! Davranış analiziyle hile tespiti; açık kaynak ML-AC öncüsü."
+ ],
+ "67-6f-64/XignCode3-bypass": [
+  "AC Bypass",
+  "XignCode3 (Wellbia) bypass araştırması — Kore anti-cheat'ine karşı teknik analiz."
+ ],
+ "askovpen/NoCheatZ-4": [
+  "Anti-Cheat",
+  "Source Engine sunucu-tarafı anti-cheat eklentisi (CS) — sunucu-tarafı yaklaşımın referansı."
+ ],
+ "Gonzahe24/gf-anticheat-showcase": [
+  "Anti-Cheat",
+  "Grand Fantasia için anti-cheat DLL örneği — oyun-specific AC geliştirme."
+ ],
+ "developerz-ai/open-mmorpg": [
+  "Framework",
+  "Açık kaynak MMORPG projesi (security-anticheat dokümanı dahil) — modern MMORPG geliştirme şablonu."
+ ],
+ "OpenCoreMMO/OpenCoreMMO": [
+  "GÜÇLÜ Sunucu (60)",
+  "Yeni nesil MMORPG çekirdeği (Tibia topluluğundan) — cross-platform modern mimari denemesi."
+ ],
+ "edubart/otclient": [
+  "İstemci (Tibia)",
+  "Tibia istemcisi otclient (708★) — istemci tarafı açık kaynak; sunucu (TFS) ile birlikte tam ekosistem."
+ ],
+ "DrNseven/VulkanWallhack": [
+  "Cheat (Grafik API)",
+  "Vulkan tabanlı wallhack — D3D değil Vulkan hook! Grafik API seviyesinde ESP yaklaşımı, modern istemciler için."
+ ],
+ "BlaMacfly/ArchCore": [
+  "Sunucu Çekirdeği",
+  "MMORPG sunucu çekirdeği (537 dosya, 14 protokol dosyası) — çok oyunlu çekirdek denemesi."
+ ],
+ "HeathHowren/Pointer-Lab": [
+  "Eğitim",
+  "Pointer lab — oyun bellek/pointer zincirleri eğitim seti (11 offset dosyası)."
+ ],
+ "AshitaXI/Ashita-v4beta": [
+  "Loader/Plugin FW",
+  "Ashita v4 — FFXI istemci plugin framework'ü! Windower'ın rakibi; istemci-yan eklenti mimarisi."
+ ],
+ "goatcorp/Dalamud": [
+  "EFSANE Plugin FW (FFXIV)",
+  "Dalamud — FFXIV plugin framework ve API! FFXIV modding sahnesinin merkez çekirdeği; onlarca eklenti buna inşa ediliyor."
+ ],
+ "zhyupe/FFXIV-Packet-Dissector": [
+  "Paket Aracı (Wireshark)",
+  "FFXIV paketlerini Wireshark'da çözümleyen plugin — protokol analizinin profesyonel aracı!"
+ ],
+ "zhyupe/ffxiv-opcode-worker": [
+  "Opcode Aracı",
+  "FFXIV opcode çözümleyici — sürümler arası paket kimlikleri takibi."
+ ],
+ "xivdev/opcodediff": [
+  "Opcode Aracı",
+  "FFXIV exe sürümleri arası opcode farklarını karşılaştıran scriptler — patch dayanıklılık RE'si."
+ ],
+ "gamous/FFXIVNetworkOpcodes": [
+  "Opcode Tablosu",
+  "FFXIV ağ opcode koleksiyonu — protokol şemasının ham verisi."
+ ],
+ "ffxiv-teamcraft/pcap-ffxiv": [
+  "Paket Kütüphanesi",
+  "FFXIV oyun paketlerini JS/TS'de yakalayan kütüphane — web tabanlı analiz."
+ ],
+ "Rawaho/Maelstrom": [
+  "Sunucu Emülatörü (FFXIV)",
+  "FFXIV sunucu emülatörü — Stormblood destekli! FFXIV protokolünün tam sunucu-tarafı implementasyonu."
+ ],
+ "Lotlab/FFXIV_ACT_Plugin_CN": [
+  "ACT Plugin",
+  "FFXIV Çin istemcisi için ACT plugin (restore edilmiş kaynak) — bölgesel istemci farkları RE'si."
+ ],
+ "MINIONBOTS/FFXIVMinion": [
+  "Bot (Lua)",
+  "FFXIVMinion Lua bot modülü (MMOMinion) — ticari botun kaynak sızıntısı."
+ ],
+ "brannow/ffxiv_bot": [
+  "Bot",
+  "FFXIV bot (memory offset tabanlı — offset güncellemesi gerekli notuyla)."
+ ],
+ "mckeyd276/AirSkyBoat": [
+  "Sunucu Fork",
+  "FFXI AirSkyBoat emülasyon tabanı (LandSandBoat türevi)."
+ ],
+ "SaekoFFXIV/RetroFFXIV": [
+  "Plugin (Dalamud)",
+  "Dalamud içine libretro emülatörü gömen plugin — oyun içi retro oyun! İstemci hack yaratıcılığı."
+ ],
+ "clip968/ffxiv-claw-bot": [
+  "Bot",
+  "FFXIV claw bot — oyun içi otomasyon."
+ ],
+ "northXD/nxrth": [
+  "Clientless (Growtopia)",
+  "Growtopia NATIVE C++ mbot istemcisi — ltoken login + geiger! Clientless botun native dille en gelişmiş örneği."
+ ],
+ "XColdV/Buildo-Server": [
+  "Sunucu Emülatörü",
+  "Buildo sunucu emülatörü — Growtopia v0.01 prototipinden! Oyunun en eski protokol sürümünün RE'si."
+ ],
+ "bravexd123/2015-Growtopia-v1.93-": [
+  "Sunucu Emülatörü",
+  "Growtopia v1.93 (2015 dönemi) private server — modern C++ ile dönem protokolü."
+ ],
+ "RebillionXX/OpenGT": [
+  "Sunucu Emülatörü",
+  "OpenGT — Growtopia sunucu emülatörü (açık sahne)."
+ ],
+ "CyrusSE/Growtopia-Internal-Cheat": [
+  "Cheat (Internal)",
+  "Growtopia internal hack menüsü — ImGui + opcode yapısı."
+ ],
+ "yusufajii/Growtopia-AutofarmBot": [
+  "Bot",
+  "Growtopia otonom tarım sistemi ortamı."
+ ],
+ "UOX3DevTeam/UOX3": [
+  "Sunucu (Tarihi)",
+  "Ultima Offline eXperiment 3 — UO'nun orijinal açık kaynak sunucusu! ServUO'dan da eski, tarihi kök."
+ ],
+ "ClassicUO/ClassicUO": [
+  "İstemci (UO)",
+  "ClassicUO — UO istemcisinin açık kaynak reimplementation'ı (C#)! İstemci RE'sinin modern standardı."
+ ],
+ "ClassicUO/packets": [
+  "Protokol Dokümanı",
+  "UO standart-dışı paketlerinin dokümantasyonu — protokol şemasının ham kaynağı."
+ ],
+ "mbnunes/Wolfpack": [
+  "Sunucu (UO)",
+  "Wolfpack — UO protokolünü implemente eden açık kaynak sunucu."
+ ],
+ "draxinar/ouo": [
+  "RE Projesi",
+  "UO: The Second Age istemcisinin tersine mühendisliği."
+ ],
+ "opentibiabr/otclient": [
+  "İstemci (Tibia)",
+  "otclient'in OpenTibiaBR dalı — Tibia istemcisinin aktif sürümü."
+ ],
+ "mattyx14/otxserver": [
+  "Sunucu (Tibia)",
+  "OTX Server — TFS tabanlı alternatif Tibia sunucusu."
+ ],
+ "zimbadev/crystalserver": [
+  "Sunucu (Tibia)",
+  "Crystal Server — Tibia 15.30 protokolü."
+ ],
+ "guint3r/Vbot_Tibia_Otserver": [
+  "Bot (Tibia)",
+  "Tibia OT server botu."
+ ],
+ "mattdelacdev/WOW": [
+  "Cheat (WoW)",
+  "WoW cheat koleksiyonu (memory tabanlı)."
+ ],
+ "Mezeporta/Erupe": [
+  "EFSANE Sunucu (MHF)",
+  "MHF Online açık kaynak sunucusu (Go, 1.040 dosya). DOSYA-DÜZEYİ: cmd/protbot/ altında crypt_conn.go + crypt_packet.go + protocol/channel.go — MHF şifreli bağlantı katmanı + protokol bot aracı! JP sahne RE'sinin Go örneği."
+ ],
+ "assassinsgreed/mhfz_server": [
+  "Sunucu (MHFZ)",
+  "MHF Z sunucusu (Go, 765 dosya). DOSYA-DÜZEYİ: Erupe tabanlı — network/binpacket/ altında msg_bin_chat/mail_notify/targeted.go mesaj sınıfları + SQL migration'lar."
+ ],
+ "mrsasy89/MHFZ-Launcher": [
+  "Launcher",
+  "MHFZ cross-platform launcher — istemci yönlendirme ekosistemi."
+ ],
+ "sebastian-heinz/mhf-server": [
+  "Sunucu (MHF)",
+  "MHF Z dönem sunucu çalışması."
+ ],
+ "cggh/DQXServer": [
+  "Sunucu (DQX)",
+  "DQX sunucu-tarafı kod (60 dosya) — dosya düzeyinde protokol izi düşük ama DQX'in tek açık kaynağı."
+ ],
+ "KodywithaK/dqx-offline-localization": [
+  "Yama Projesi",
+  "DQX Offline İngilizce fan çevirisi — istemci kaynak dosya formatı RE'si (yerelleştirme yoluyla)."
+ ],
+ "EQEmu/EQEmu": [
+  "EFSANE Sunucu (EQ)",
+  "EverQuest emülatörü (C++, 2.634 dosya). DOSYA-DÜZEYİ: common/emu_opcodes.cpp + base_packet.cpp + eq_packet.cpp — opcode yönetiminin tarihi örneği; tüm sunucu emülatörlerinin atası (1999+)."
+ ],
+ "ravahn/machina": [
+  "Paket Kütüphanesi (FFXIV)",
+  "machina FFXIV ağ yakalama (C#, 169 dosya). DOSYA-DÜZEYİ: Headers/Opcodes/ altında Chinese.txt + Global.txt — BÖLGESEL opcode tabloları! CN/Global istemci farkının kanıtı."
+ ],
+ "karashiiro/node-machina-ffxiv": [
+  "Paket Kütüphanesi",
+  "node-machina — FFXIV olay-tabanlı Node.js paket dinleyici (machina'nın JS sarmalayıcısı)."
+ ],
+ "karashiiro/FFXIVOpcodes": [
+  "Opcode Deposu",
+  "FFXIV opcode repository — topluluk sürümü paket kimlik veritabanı."
+ ],
+ "SapphireServer/FFXIVOpcodes": [
+  "Opcode Deposu",
+  "FFXIVOpcodes — Sapphire sunucu ekibinin ortak opcode çabası."
+ ],
+ "NotNite/TemporalStasis": [
+  "Proxy (FFXIV)",
+  "FFXIV ağ proxy (C#, 39 dosya). DOSYA-DÜZEYİ: Encryption/Brokefish.cs + Brokefish.Values.cs — FFXIV'ün Blowfish varyantı ('Brokefish')! FFXI AlmostBlowfish ile aynı aile; IpcPacket/PacketFrame/PacketSegment sınıfları."
+ ],
+ "MirisWisdom/XIV.Loader": [
+  "Launcher",
+  "FFXIV özel launcher — istemci başlatma/paket yönlendirme."
+ ],
+ "happyme531/clxTools": [
+  "Script (CN Mobile)",
+  "楚留香 (Justice mobile) + Genshin Auto.js otomasyon araçları — CN mobil MMO script sahnesi."
+ ],
+ "happyme531/MlBmTools": [
+  "Script (CN Mobile)",
+  "天涯明月刀手游 scriptleri — Moonlight Blade mobil otomasyon."
+ ],
+ "ok-oldking/ok-script": [
+  "Framework (CN)",
+  "Vibe Coding Automation Framework — CN oyun otomasyon çerçevesi (Auto.js tabanlı)."
+ ],
+ "PolarisTeam/PolarisServer": [
+  "Sunucu Emülatörü (PSO2)",
+  "Phantasy Star Online 2 private server — Polaris! PSO2 protokolünün açık implementasyonu (JP sahnesinin devamı)."
+ ],
+ "HelloKitty/Booma.Server": [
+  "Sunucu (PSO BB)",
+  "Booma.Server — PSO BB sunucu implementasyonu (Booma.Proxy'un kardeşi)."
+ ],
+ "waytim/psobb": [
+  "Sunucu (Tethealla)",
+  "Tethealla PSO BB — Sodaboy'un sunucusunun çalışır kopyası + kurulum rehberi."
+ ],
+ "tcardlab/awesome-pso": [
+  "Liste (PSO)",
+  "PSO kaynak koleksiyonu — sahne haritası."
+ ],
+ "ZON3DEV/AionLightning": [
+  "Sunucu (Aion)",
+  "Aion-Lightning — Aion emülatörünün topluluk dalı (4.x-6.x dönemleri)."
+ ],
+ "AkaChou/AionEmu": [
+  "Sunucu (Aion 5.8)",
+  "Aion 5.8 topluluk sunucusu — tek Maven projesi."
+ ],
+ "gmargriff/Aion-Lightning-4.9-docker": [
+  "Deploy (Aion)",
+  "Aion-Lightning 4.9 Docker paketi — modern PS deployment."
+ ],
+ "67-6f-64/GoKart-1": [
+  "Sunucu (KartRider)",
+  "KartRider emülatörü — GoKart! Nexon yarış MMO'sunun RE'si (XignCode3-bypass yazarından!)."
+ ],
+ "brownsugar/kart-patcher": [
+  "Patcher (KartRider)",
+  "KartRider modern istemci patcher'ı."
+ ],
+ "ZettaStudios/crossfire": [
+  "Sunucu (CrossFire)",
+  "CrossFire sunucu yeniden yazımı — FPS MMO protokolü (Zetta Studios, .NET ve Go dalları)."
+ ],
+ "joehanyy/CF_Server": [
+  "Sunucu (CrossFire)",
+  "CrossFire emülatörü."
+ ],
+ "sebastian-heinz/Arrowgene.DragonsDogmaOnline": [
+  "Sunucu (DDOn)",
+  "Dragons Dogma Online sunucusu (Arrowgene, .NET) — sebastian-heinz'in dance server'ıyla aynı aile."
+ ],
+ "472647301/dn-hunts-war": [
+  "Script (龙之谷)",
+  "龙之谷狩猎大战 yardımcı programı — CN Dragon Nest otomasyonu."
+ ],
+ "zhangf911/zxwg": [
+  "Cheat (诛仙)",
+  "诛仙外挂 — Zhu Xian hilesi! CN KMMO cheat örneği."
+ ],
+ "BestBurning/mhxy": [
+  "AI Bot (梦幻西游)",
+  "TensorFlow ile 梦幻西游 karakter tanıma — CN'nin en büyük MMO'sunda görüntü-tabanlı bot!"
+ ],
+ "haungwanjun/mhxy_fz": [
+  "CV Bot (梦幻西游)",
+  "Bilgisayar görüşü tabanlı 梦幻西游 yardımcı betiği."
+ ],
+ "ylmbtm/GameProject3": [
+  "Sunucu Framework (CN)",
+  "中文游戏服务器框架 — Socket/Boost.Asio/epoll katmanları; CN sunucu mimari öğrenimi."
+ ],
+ "hstcscolor/awesome-gameserver-cn": [
+  "Liste (CN)",
+  "中文游戏服务器资源大全 — CN oyun sunucusu kaynaklarının kral listesi!"
+ ],
+ "LostMyCode/redstone-js": [
+  "İstemci (Red Stone)",
+  "RedStoneJS — RED STONE ONLINE'ı tarayıcıda oynatan web istemcisi! JP/KR MMO'nun JS reimplementation'ı."
+ ],
+ "Tricon2-Elf/aisp-emu": [
+  "Sunucu Emülatörü",
+  "AISP MMO sunucu emülatörü (fan yapımı)."
+ ],
+ "kirmmin/LandmarkEmu": [
+  "Sunucu Emülatörü (Landmark)",
+  "Landmark (kapanan Daybreak MMORPG) sunucu emülatörü — sunset oyunlarının dirilişi! EQEmu ailesinden."
+ ],
+ "Yukanthdayalan/KilnWorks_PSO2": [
+  "Araç (PSO2)",
+  "PSO2 araç koleksiyonu."
+ ],
+ "MATTYOneInc/AionEncomBase_Java7": [
+  "Sunucu (Aion Leak)",
+  "Aion Encom kaynak kodu — SVN SIZINTISI tabanlı! Aion protokolünün orijinal sunucu kaynağı."
+ ],
+ "nexusconnect-project/Aion-2.7-JDK25-Nexus": [
+  "Sunucu (Aion 2.7)",
+  "Aion 2.7 tam kaynak (JDK 25'e güncellenmiş) — sürüm 2.7 sunucu kodu."
+ ],
+ "moralaby016/DragonNest-SourceCode-Res": [
+  "Kaynak (Dragon Nest)",
+  "Dragon Nest kaynak kodu arşivi."
+ ],
+ "Arks-Layer/PSO2ENPatchCSV": [
+  "Yama (PSO2)",
+  "PSO2 İngilizce yama CSV'leri (Arks-Layer) — PSO2'nin EN yerelleştirme verisi; istemci metin formatı RE'si."
+ ],
+ "Aida-Enna/PSO2TweakerReleases": [
+  "Tweaker (PSO2)",
+  "PSO2 Tweaker — istemci başlatıcı/yamalayıcı; PSO2 modding sahnesinin kapısı."
+ ],
+ "PhantasyServer/pso2-rsa-injector-vita": [
+  "RE Aracı (PSO2)",
+  "PSO2 RSA injector (Vita!) — istemci imza doğrulamasını atlatma; PS Vita istemcisi RE'si."
+ ],
+ "zmbkilla/PSO2USMHandler": [
+  "Format Aracı (PSO2)",
+  "PSO2 USM video formatı işleyici — istemci medya formatı RE'si."
+ ],
+ "Shadowth117/PSO2-Aqua-Library": [
+  "Kütüphane (PSO2)",
+  "PSO2 Aqua kütüphanesi — istemci veri kütüphaneleri."
+ ],
+ "Arks-Layer/PSO2esTranslations": [
+  "Yama (PSO2es)",
+  "PSO2 es (mobil) çevirileri — mobil türev formatı."
+ ],
+ "KizKizz/pso2ngs_file_downloader": [
+  "Araç (NGS)",
+  "PSO2 NGS istemci dosya indirici — resmi dağıtım protokolü RE'si."
+ ],
+ "nilsdx/celestial-fusion": [
+  "Wiki (PSOBB)",
+  "Destiny PSO BB sunucusunun wiki'si — PS sahnesi dokümantasyonu."
+ ],
+ "sodntespn-byte/pso2": [
+  "Kaynak (PSO2)",
+  "PSO2 kaynak koleksiyonu."
+ ],
+ "Chakratos/mhf-save-manager": [
+  "Kayıt Yöneticisi (MHF)",
+  "MHF karakter kayıtlarını yöneten web uygulaması — MHF save formatı RE'si! (Erupe ekosistemi)"
+ ],
+ "mrsasy89/Erupe-9.2.1": [
+  "Sunucu (MHF 9.2.1)",
+  "Erupe 9.2.1 — MHF'in son dönem sürümü emülatörü."
+ ],
+ "GrenderG/Erupe": [
+  "Sunucu (MHF)",
+  "Erupe fork'u — MHF sunucu emülatör ailesi."
+ ],
+ "Samboge/pretengo": [
+  "Sunucu (Mock)",
+  "Basit hesap sunucusu emülatörü — statik yanıt döndürür; mock-server yaklaşımının PS örneği (adı 'pretend+go' espirisi)."
+ ],
+ "N0ctrnl/eqemupatcher": [
+  "Patcher (EQ)",
+  "EQEmu istemci patcher'ı."
+ ],
+ "RedGuides/everquest-docs": [
+  "Doküman (EQ)",
+  "EverQuest dokümantasyonu (RedGuides — EQ macro/bot topluluğu)."
+ ],
+ "jmoyers/everquest-companion": [
+  "Araç (EQ)",
+  "EQ yardımcı uygulaması."
+ ],
+ "MarkVTechnologies/everquest": [
+  "Kaynak (EQ)",
+  "EverQuest kaynak koleksiyonu."
+ ],
+ "lespam/tips-para-everquest": [
+  "Rehber (EQ)",
+  "EQ İspanyolca rehberi — EQ sahnesinin küreselliği."
+ ],
+ "pjwwx/jx3_skill_analyzer": [
+  "Parser (JX3)",
+  "剑网3 yerel skill/buff/UI açıklama ayrıştırıcı — JX3 istemci betik formatı RE'si (kaynak kodu dahil)."
+ ],
+ "gyorkluu/jx3-pvp-analyzer": [
+  "Parser (JX3)",
+  "JX3 PvP combat log (JCL) analiz/replay aracı — Vue3+Hono+Bun; oyun içi log formatının modern web çözümlemesi."
+ ],
+ "Jace0715hub/jx3-tiance-gear-analyzer": [
+  "Araç (JX3)",
+  "JX3 天策 ekipman + gerçek zamanlı DPS analizi."
+ ],
+ "new-256/jx3-manager": [
+  "Yönetici (JX3)",
+  "JX3 çoklu karakter haftalık yönetim aracı (PyQt6)."
+ ],
+ "muqing-kg/jx3baigongfang": [
+  "Araç (JX3)",
+  "JX3 百工坊 araç seti — ev planı + fiyat yardımcısı."
+ ],
+ "xuan-88-505/jw3-memo": [
+  "Makro Yöneticisi (JX3)",
+  "JX3 makro + 奇穴 yöneticisi (Win/Mac) — oyun içi makro formatı."
+ ],
+ "yimo0908/JX3_Cleaner": [
+  "Araç (JX3)",
+  "JX3 istemci gereksiz veri temizleyici — istemci dosya yapısı bilgisi."
+ ],
+ "panda1224-hub/jx3-record.io": [
+  "Takip (JX3)",
+  "JX3 gelir/schedule takip aracı."
+ ],
+ "winghou/CBG-": [
+  "Crawler (MHXY)",
+  "CBG (藏宝阁) 梦幻西游 borsa crawler'ı + tek tıkla ödeme — sunucu+istemci! NetEase ekonomi verisi kazıma."
+ ],
+ "wuqihui0317/CBG-": [
+  "Crawler (MHXY)",
+  "CBG mhxy crawler fork'u."
+ ],
+ "cuongpzo/trutien_zhuxian_edit_elements": [
+  "İstemci (Zhu Xian)",
+  "Chân Tiên (Zhu Xian VN) element editörü — Vietnam PS sahnesi."
+ ],
+ "winyannainghtut/zhuxian": [
+  "İstemci (Zhu Xian)",
+  "Zhu Xian (Myanmar sahnesi) — KMMO'nun SEA yayılımı."
+ ],
+ "Ruzgarefeyavuz/Growtopia-Kulo-Proxy": [
+  "Proxy (Growtopia)",
+  "Growtopia Kulo Proxy kaynağı — TR sahne katkısı!"
+ ],
+ "valence-rs/valence": [
+  "Sunucu (Rust, Minecraft)",
+  "Valence — Rust ile Minecraft sunucu framework'ü (712 dosya, 20 protokol dosyası)! Minecraft protokolünün modern Rust implementasyonu; MMO protokol mimarisi dersi."
+ ],
+ "jiuxian1337/WatchNeko": [
+  "Hile Framework (ÖZGÜN)",
+  "WatchNeko — bypass.yml + OffsetHandler.java! Java tabanlı hile çerçevesi; bypass konfigürasyonu + offset yönetimi ayrıştırılmış mimari."
+ ],
+ "000nico/kdemulator": [
+  "Sunucu Emülatörü",
+  "KDEmulator — 309 dosya, 20 protokol dosyası; oyun sunucu emülatörü."
+ ],
+ "SoMax1soft/mls-network-plugin": [
+  "Ağ Eklentisi",
+  "MLS network plugin — 1.892 dosya, 20 protokol; ağ katmanı eklentisi."
+ ],
+ "TheHolyOneZ/Zircon-Dumper": [
+  "Dumper (LOM3, ÖZGÜN)",
+  "Zircon (LOM3 istemcisi) bellek dumper'ı — Injector.h + GUI! Oyun-özgü dumper örneği."
+ ],
+ "Bram1903/TotemGuard": [
+  "Anti-Cheat (Minecraft)",
+  "TotemGuard — Minecraft AC (12 dosya); tespit tarafı."
+ ],
+ "Elfocrash/L2dotNET": [
+  "Sunucu (C#, L2)",
+  "L2 Interlude sunucu emülatörü C# ile — L2'nin dört dilde (Java/JS/Kotlin/C#) implementasyonundan biri! Elfocrash imzalı."
+ ],
+ "Alifyz/L2C6": [
+  "Sunucu (Java, L2)",
+  "L2 Interlude Java sunucu emülatörü."
+ ],
+ "royalBanner/avalonServerGame": [
+  "Sunucu (L2)",
+  "Avalon — açık kaynak L2 sunucu emülatörü projesi."
+ ],
+ "NodeL2/NodeL2Classic": [
+  "Sunucu (JS, L2)",
+  "L2 Classic 1.x JavaScript/NodeJS emülatörü — NodeL2 ailesinin klasik dalı."
+ ],
+ "Mike-C/L2aCis409botMod": [
+  "Sunucu (L2 + Bot)",
+  "aCis 409 modifiye Java sunucu + Fake Player sistemi! Sunucu-tarafı oyuncu simülasyonu."
+ ],
+ "BugnarM/TrinityCore-NPCBots-Complete-Edi": [
+  "Sunucu Modu (WoW)",
+  "TrinityCore NPCBots tam sürüm — NPC bot sistemi; AI dostlarla tek oyunculu WoW!"
+ ],
+ "paalgyula/summit": [
+  "Sunucu (Go?, WoW)",
+  "WoW sunucu emülatörü — modern dille yazılmış alternatif çekirdek."
+ ],
+ "rsamf/wow-fishing-forever": [
+  "Bot (Görüntü, WoW)",
+  "WoW balık botu — VİZYON tabanlı! (memory hook yok); görüntü tanımalı bot yaklaşımı WoW'da."
+ ],
+ "windli4367/PZ_Season6": [
+  "Sunucu Dosyaları (MU)",
+  "MU Online Season 6 PS dosya + kaynak paketi — MU PS sahnesinin temel dağıtımı."
+ ],
+ "Crypto137/MHServerEmu": [
+  "Sunucu (Marvel Heroes)",
+  "Marvel Heroes sunucu emülatörü — kapanmış ARPG-MMO'nun dirilişi (MU ile karışan atribasyon düzeltildi)."
+ ],
+ "PandasWS/Pandas": [
+  "Sunucu (CN, RO)",
+  "熊猫模拟器 — rAthena tabanlı Çince RO emülatörü! CN RO sahnesinin merkezi."
+ ],
+ "JulienGrv/saga-revised": [
+  "Sunucu (RO2)",
+  "Saga Revised — Ragnarok Online 2 sunucu emülatörü! RO2'nin ender implementasyonu."
+ ],
+ "vtorres/ragnarok-maya-purple": [
+  "Cheat (RO)",
+  "Maya Purple — gizli oyuncu tespiti (tek istemci değişikliğiyle); RO'nun klasik hilesi."
+ ],
+ "juanmarques/ragna-th": [
+  "İstemci (UE5, RO)",
+  "RO'yu Unreal Engine 5'te yeniden yaratma projesi — modern istemci reimplementation."
+ ],
+ "hanjun815/RAGNAROK": [
+  "Kaynak (RO)",
+  "RO kaynak koleksiyonu."
+ ],
+ "WorkingRobot/ffxiv-downloader": [
+  "Araç (FFXIV)",
+  "FFXIV istemci/asset indirici — dağıtım protokolü."
+ ],
+ "maluku1125/FFXIVTCHuntingBot": [
+  "Bot (FFXIV-TC)",
+  "Teamcraft için av destek botu."
+ ],
+ "CodeSSRockMan/twitchFFXIVitemfinder": [
+  "Bot (FFXIV)",
+  "Twitch sohbet entegre item bulucu — platform dışı bot örnekleri."
+ ],
+ "jaenster/d2-clientless": [
+  "EFSANE Clientless (D2)",
+  "Diablo II 1.14d clientless Battle.net istemcisi — BNCS/MCP/BUILD protokollerinin tamamı! Blizzard'ın bnet protokol katmanının JS implementasyonu; clientless RE'nin zirve örneklerinden."
+ ],
+ "kumpelblase2/skrillax": [
+  "Sunucu (Rust ECS, SRO)",
+  "Silkroad emülatörü — Rust + ECS (Entity Component System) mimarisiyle! 'Öğrenme amaçlı' ama SRO protokolünün modern mimari implementasyonu."
+ ],
+ "halimsamy/Silkroad.Net": [
+  "API Wrapper (SRO)",
+  "SRO resmi-olmayan .NET API sarmalayıcısı."
+ ],
+ "AlighieriDemiurgs/SROquests": [
+  "Rehber (SRO)",
+  "SRO görev rehberi (vSRO 1.188 tabanlı) — içerik verisi."
+ ],
+ "dragos98gl/VSilkroadBot": [
+  "Bot (SRO)",
+  "VSilkroad botu."
+ ],
+ "cmangos/mangos-classic": [
+  "Sunucu (WoW Classic)",
+  "C(ontinued)-MaNGOS Classic dalı — WoW Classic emülasyonu; MaNGOS ailesinin sürüm dalları (classic/tbc/wotlk)."
+ ],
+ "cmangos/mangos-tbc": [
+  "Sunucu (WoW TBC)",
+  "MaNGOS TBC dalı — The Burning Crusade emülasyonu."
+ ],
+ "cmangos/mangos-wotlk": [
+  "Sunucu (WoW WotLK)",
+  "MaNGOS WotLK dalı — AzerothCore'un atası."
+ ],
+ "ProjectSWGCore/Holocore": [
+  "GÜÇLÜ Sunucu (SWG)",
+  "Holocore (Java, 6.957 dosya). DOSYA-DÜZEYİ: serverdata/login/login.sql + intents/.../login — SWG giriş zincirinin Java implementasyonu."
+ ],
+ "swgemu/Core3": [
+  "EFSANE Sunucu (SWG)",
+  "SWGEmu Core3 (C++, 36.198 dosya!). DOSYA-DÜZEYİ: bin/scripts/commands/*.lua — Lua tabanlı komut sistemi; 20+ yıllık SWG protokol hazinesi."
+ ],
+ "jrimmer/bezgelor": [
+  "GÜÇLÜ Sunucu (Wildstar)",
+  "bezgelor (Elixir, 4.559 dosya!). DOSYA-DÜZEYİ: apps/bezgelor_auth — Elixir ile Wildstar auth sunucusu! Fonksiyonel dilde MMO RE örneği."
+ ],
+ "NexusForever/NexusForever": [
+  "Sunucu (Wildstar)",
+  "NexusForever — Wildstar emülatör ailesinin aktif dalı (C#)."
+ ],
+ "OpenDAoC/OpenDAoC-Core": [
+  "GÜÇLÜ Sunucu (DAoC)",
+  "OpenDAoC — DOL tabanlı modern DAoC sunucusu."
+ ],
+ "rsmod/rsmod": [
+  "GÜÇLÜ Sunucu (OSRS)",
+  "rsmod (Kotlin, 3.928 dosya). DOSYA-DÜZEYİ: api/net/.../Sessions.kt — OSRS oturum yönetiminin Kotlin implementasyonu."
+ ],
+ "Acedia0/ElsDll": [
+  "Injector (Elsword)",
+  "Elsword Lua kod enjektörü (MinHook tabanlı) — istemci içi betik enjeksiyonu."
+ ],
+ "ZygoteCode/Best-Elsword-Leaks": [
+  "Cheat Arşiv (Elsword)",
+  "Elsword cheat sızıntı arşivi."
+ ],
+ "MrGreenCheezz/AvalonEmu": [
+  "GÜÇLÜ Sunucu (Albion)",
+  "AvalonEmu (C#, 876 dosya). DOSYA-DÜZEYİ: src/AlbionLocal.Photon/Crypto/DiffieHellmanCrypto.cs + content/opcode-stubs.json — ALBION'IN PHOTON PROTOKOLÜ + DH ANAHTAR DEĞİŞİMİ! opcode-stubs = eksik opcode iskeleti (RE ilerleme haritası!)."
+ ],
+ "MeteorClientPlus/MeteorPlus": [
+  "Client (Minecraft)",
+  "Meteor Client eklentisi — Minecraft cheat istemcisi ekosistemi (Meteor ailesi)."
+ ],
+ "riperiperi/FreeSO": [
+  "EFSANE İstemci (TSO)",
+  "FreeSO (C#, 6.145 dosya) — The Sims Online'ın tam yeniden yazımı; kapanmış MMO istemci RE'sinin en büyük örneklerinden."
+ ],
+ "solero/houdini": [
+  "GÜÇLÜ Sunucu (CP)",
+  "Club Penguin Houdini (Python, 106 dosya). DOSYA-DÜZEYİ: crypto.py + handlers/login/ — CPPS'nin şifreli giriş zinciri."
+ ],
+ "Quackster/Havana": [
+  "GÜÇLÜ Sunucu (Habbo)",
+  "Habbo Havana (Java, 2.148 dosya). DOSYA-DÜZEYİ: game/encryption/Cryptography — Habbo RC4 şifreleme katmanı!"
+ ],
+ "Holo5/nitro-docker": [
+  "İstemci (Habbo)",
+  "Nitro Habbo istemcisi (docker) — modern Habbo retro ekosistemi."
+ ],
+ "rajkosto/mxoemu": [
+  "GÜÇLÜ Sunucu (MXO)",
+  "mxoemu (C++, 2.329 dosya). DOSYA-DÜZEYİ: Dependencies/CryptoPP — Crypto++ kütüphanesiyle Matrix Online şifrelemesi."
+ ],
+ "CellAO/CellAO-NightPredator": [
+  "Sunucu (AO)",
+  "Anarchy Online sunucu hücresi (CellAO) — AO protokol çalışması."
+ ],
+ "Thunderspies/CityOfHeroes": [
+  "Sunucu (CoH)",
+  "City of Heroes sunucu kodu (Thunderspies dalı) — 2012'de kapanan oyunun topluluk dirilişi."
+ ],
+ "runelite/plugin-hub": [
+  "EFSANE İstemci (OSRS)",
+  "RuneLite Plugin Hub — OSRS'un açık istemcisi + yüzlerce eklenti! Jagex'le yıllardır süren kedi-fare oyununun merkezinde (bot tespiti sınırı)."
+ ],
+ "ivan-guerra/merlin_dreambot_scripts": [
+  "Bot Script (OSRS)",
+  "DreamBot Merlin scriptleri — OSRS bot ekosistemi örneği."
+ ],
+ "RSPSApp/tsps": [
+  "Sunucu (RSPS)",
+  "TSPS — RuneScape PS projesi."
+ ],
+ "34736384/genshin-fps-unlock": [
+  "Araç (Genshin)",
+  "Genshin FPS kilidi kaldırıcı — 975 repo'luk Genshin sahnesinin en bilinen aracı."
+ ],
+ "IrisRainbowNeko/genshin_auto_fish": [
+  "Bot (Genshin)",
+  "Genshin otomatik balıkçılık — görüntü tanımalı bot."
+ ],
+ "f-o-o-f/everwar": [
+  "Sunucu (WoW-türevi)",
+  "Everwar — WoW benzeri bağımsız sunucu projesi."
+ ],
+ "ryancheung/mir3-zircon-server-zhCN": [
+  "Sunucu (LOM3 CN)",
+  "Zircon sunucusunun Çince dalı — LOM'un CN yayılımı."
+ ],
+ "sakura-rs/sakura-rs": [
+  "GÜÇLÜ Sunucu (Genshin, Rust)",
+  "Genshin Impact sunucu emülatörü — RUST ile! Grasscutter'ın (Java) Rust kardeşi; 975 repo'luk Genshin sahnesinin modern çekirdek adayı."
+ ],
+ "Grasscutters/Cultivation": [
+  "Launcher (Genshin)",
+  "Grasscutter ekibinin özel launcher'ı — Genshin PS kurulumunu kolaylaştırır; Grasscutter ekosisteminin kapısı."
+ ],
+ "notmarek/Genshin-Bypass": [
+  "Anti-Cheat Bypass (Genshin)",
+  "Genshin Impact anti-cheat bypass'ı — istemci koruması atlatma araştırması (mhyprot2)."
+ ],
+ "lyf2216257688-bot/GenshinChronicle": [
+  "Bot (Genshin)",
+  "Genshin kronolojik bot aracı."
+ ],
+ "2003scape/rsc-server": [
+  "GÜÇLÜ Sunucu (RSC)",
+  "RuneScape Classic private server (2003scape) — RS'in İLK sürümünün (2001-2003) emülatörü! Tarihî katman; JavaScript."
+ ],
+ "NotBrendan/2009scape-living-world": [
+  "Sunucu Eki (RSPS)",
+  "2009scape ~100 botlu living-world eklentisi — sunucu-tarafı bot ekosistemi."
+ ],
+ "chsami/Microbot": [
+  "Client Mod (OSRS)",
+  "RuneLite tabanlı Microbot — açık istemcinin bot-modifiyeli dalı."
+ ],
+ "OmarAssadi/hyperion": [
+  "Sunucu (RSPS)",
+  "Eski revizyon RuneScape Java emülatörü."
+ ],
+ "bmckalip/McScripts": [
+  "Bot Script (OSRS)",
+  "OSRS bot script koleksiyonu."
+ ],
+ "ivan-guerra/colorbot": [
+  "Bot (OSRS)",
+  "Renk-tabanlı OSRS botu — görüntü tanıma yaklaşımı."
+ ],
+ "ultraviolet-jordan/habbokt": [
+  "Sunucu (Habbo, Kotlin)",
+  "v31 Habbo private server — Kotlin ile! Havana'nın (Java) Kotlin kardeşi."
+ ],
+ "itsezc/CycloneIO": [
+  "İstemci (Habbo)",
+  "Cyclone — tam HTML5 Habbo paketi (istemci + araçlar)."
+ ],
+ "cayank/packet-client": [
+  "Paket İstemcisi (Habbo)",
+  "Habbo packet-client — protokol düzeyinde istemci!"
+ ],
+ "DoggieFarts/HabboTracker": [
+  "Tracker (Habbo)",
+  "Habbo takip aracı."
+ ],
+ "OliverBoy/Luna": [
+  "GÜÇLÜ Sunucu (CP)",
+  "Club Penguin sunucu emülatörü — AS2 PROTOKOLÜ! Houdini (AS3) öncesi dönem; CP protokol evriminin kanıtı."
+ ],
+ "ngagesdk/PhantomLink": [
+  "İstemci (N-Gage)",
+  "Nokia N-Gage'ı geri getirme projesi — retro mobil MMO dirilişi."
+ ],
+ "Crypto137/KiwiNet": [
+  "GÜÇLÜ Sunucu (PoE)",
+  "Path of Exile 0.x DENEYSEL sunucu emülatörü — MHServerEmu yazarından (Crypto137)! PoE'nin ilk sürüm protokolü; GGG sunucu mimarisi RE'si."
+ ],
+ "Shmerrick/ProjectWAR": [
+  "GÜÇLÜ Sunucu (WAR)",
+  "Warhammer Online: Age of Reckoning emülatörü — ProjectWAR! RoR (Return of Reckoning) alternatifi; 237 repo'luk WAR sahnesinin özü."
+ ],
+ "Yeregorix/Mirage": [
+  "Anti-Cheat (Minecraft)",
+  "Mirage — Minecraft sunucu anti-cheat (ML tabanlı?); cheat tespiti tarafında."
+ ],
+ "Nova-Committee/CheatDetector": [
+  "Anti-Cheat (Minecraft)",
+  "CheatDetector — Minecraft cheat tespit çerçevesi."
+ ],
+ "At87668/MinerTrack": [
+  "Tracker (Minecraft)",
+  "MinerTrack — Minecraft oyuncu takip/istatistik."
+ ],
+ "SpyTYX/sentinel": [
+  "Exploit Hub (Roblox)",
+  "Roblox exploit merkezi (sentinel)."
+ ],
+ "ShowerHuddy/Roblox-Exploit-API-Source": [
+  "Exploit API (Roblox)",
+  "Roblox Exploit API kaynağı — istemci hack arayüzü."
+ ],
+ "bnc-anonymous/ExileApi-AutoAugury": [
+  "Plugin (PoE)",
+  "ExileApi AutoAugury — PoE HUD plugin ekosistemi (koxFramework ailesi)."
+ ],
+ "agaro1121/PathOfExileApiClient": [
+  "API Client (PoE)",
+  "PoE resmi API istemcisi."
+ ],
+ "shekohex/coemu": [
+  "GÜÇLÜ Sunucu (CO)",
+  "Conquer Online 2.0 sunucu emülatörü — shekohex (CN geliştirici) imzalı; CO protokolünün temel kaynaklarından."
+ ],
+ "Th3-0b3l1sk/Eternal": [
+  "Sunucu (CO)",
+  "Conquer Online multi-threaded private server emülatörü."
+ ],
+ "Th3-0b3l1sk/PsPsEye": [
+  "Bot (CO, Memory)",
+  "Conquer Online memory-tabanlı bot — istemci bellek okuma yaklaşımı."
+ ],
+ "aatxe/Orpheus": [
+  "Sunucu (MapleStory)",
+  "MapleStory v83 açık kaynak sunucu emülatörü — HeavenWS/heavenMs ailesinden modern dal."
+ ],
+ "fatrolls/KalOnline-Clientless-Bot": [
+  "Clientless (KalOnline)",
+  "Kal Online CLIENTLESS botu! Clientless yaklaşımının Kal sahnesindeki örneği."
+ ],
+ "Smiilesx3/FlyffFarmTool": [
+  "Bot (Flyff)",
+  "Flyff çiftlik aracı."
+ ],
+ "hackershaker/flyff-wiki-frontend": [
+  "Wiki (Flyff)",
+  "Flyff wiki ön yüzü."
+ ],
+ "secretflyffofficial/ro3emu-server": [
+  "Sunucu (RO3)",
+  "RO3 sunucusu — Flyff PS sitesinin RO3 dalı (ro3emu-server katalogda zaten var, resmi dağıtım)."
+ ],
+ "ahmetacer5/knightonline-chr-viewer": [
+  "Araç (KO, TR)",
+  "Knight Online karakter görüntüleyici — TR sahnesi."
+ ],
+ "berkegulec/wow-whispers": [
+  "Araç (WoW, TR)",
+  "WoW whisper aracı — TR katkısı."
+ ],
+ "kpolicar/oryxbot": [
+  "Bot (Albion, Off-box)",
+  "Albion navigasyon botu — OFF-BOX çalışır (istemci gerektirmez)! 722 repo'luk Albion sahnesinin clientless-yakın örneği."
+ ],
+ "ruslanmv/BOT-MMORPG-AI": [
+  "AI Bot (Albion)",
+  "MMORPG AI asistan botu — LLM destekli oyun yardımcısı (yeni nesil yaklaşım)."
+ ],
+ "RaiTeR228/albion-ai-bott": [
+  "AI Bot (Albion)",
+  "Albion AI bot çalışması."
+ ],
+ "Matteo-Lamare/Bot-Albion-Compo": [
+  "Bot (Albion)",
+  "Albion kompozisyon botu."
+ ],
+ "Pan1cxz/AlbionGatherBot": [
+  "Bot (Albion, RU)",
+  "Albion kaynak toplama botu — RU sahnesi (Rusça açıklama)."
+ ],
+ "lymp3n/albion-analytics-bot": [
+  "Analitik (Albion)",
+  "Albion analitik botu."
+ ],
+ "sonisonigame-bot/albion-cta-board": [
+  "Bot (Albion)",
+  "Albion CTA pano botu."
+ ],
+ "furiouspiggy6/habbotest1": [
+  "Araç (Habbo)",
+  "Habbo test aracı."
+ ],
+ "maxph3/Habbo-Group-Manager": [
+  "Yönetim (Habbo)",
+  "Habbo grup yöneticisi."
+ ],
+ "mrsho240/Genshin-Daily-Rewards-Bot": [
+  "Bot (Genshin)",
+  "Genshin günlük ödül botu."
+ ],
+ "neati-bot/genshin-promotional-code": [
+  "Bot (Genshin)",
+  "Genshin promosyon kodu botu."
+ ],
+ "starker-bot/genshin-guess-who": [
+  "Bot (Genshin)",
+  "Genshin oyun-içi Discord botu."
+ ],
+ "rage123450/els-packet-sniffer": [
+  "Paket Sniffer (Elsword)",
+  "Elsword paket dinleyici — GÜNCEL sürüm için! Protokol RE'nin doğrudan aracı (200 repo'luk Elsword sahnesinin özü)."
+ ],
+ "ESEmu/old-packet-sniffer": [
+  "Paket Sniffer (Elsword)",
+  "Evrensel çalışan paket dinleyici — eski Elsword sürümleri."
+ ],
+ "ZygoteCode/OpenMoonLoader": [
+  "Cheat Loader (Elsword)",
+  "Elsword'un İLK tam cheat programı (MoonLoader tabanlı)."
+ ],
+ "Juanru9/HNice": [
+  "Paket Aracı (Habbo)",
+  "Habbo C# PAKET LOGLAMA + MANİPÜLASYON arayüzü! Protokol müdahalesinin Habbo örneği."
+ ],
+ "haywoodspartan/aura-1": [
+  "Sunucu (Mabinogi, eski)",
+  "Mabinogi eski açık kaynak sunucu emülatörü (Aura fork)."
+ ],
+ "remoonlight/mabinogi-mobile-helper": [
+  "Memory Helper (Mabi Mobile)",
+  "Mabinogi Mobile TW — READ-ONLY MEMORY + istatistik! Mobil istemci bellek okuma örneği."
+ ],
+ "koudaiNEW/MBAutoFarm": [
+  "Bot (Mabi Mobile)",
+  "瑪奇Mobile toplama otomasyonu — TC (Geleneksel Çince) sahnesi."
+ ],
+ "SweetPotato-Kuma/MabiKumaBot": [
+  "Discord Bot (Mabi, KR)",
+  "Mabinogi Discord botu — KR sahnesi (경매장 = açık artırma evi sorgulama)."
+ ],
+ "StarlineBot/mabinogi_addon": [
+  "Addon (Mabinogi)",
+  "Mabinogi istemci addon'u (bot destekli)."
+ ],
+ "SWG-Source/swg-main": [
+  "Sunucu Paketi (SWG)",
+  "SWG-Source ana paketi — SWG PS kurulum topluluğu (Core3 tabanlı)."
+ ],
+ "SWG-Source/src": [
+  "Kaynak (SWG)",
+  "SWG-Source kaynak kodu."
+ ],
+ "SWG-Source/dsrc": [
+  "Veri (SWG)",
+  "SWG-Source veri betikleri (dsrc)."
+ ],
+ "SWG-Source/client-tools": [
+  "Araçlar (SWG)",
+  "SWG istemci araçları."
+ ],
+ "swganh/mmoserver": [
+  "Sunucu (SWG:ANH)",
+  "SWG:ANH MMOServer — SWGEmu/Core3'ten bağımsız ANH (Anhilation) emülatör dalı! İki bağımsız SWG protokol implementasyonu kanıtı."
+ ],
+ "th3bluecarp/nexus-reborn": [
+  "Sunucu (Wildstar)",
+  "NexusForever'ın OYNANABİLİR fork'u — Wildstar dirilişinin aktif dalı."
+ ],
+ "Dude100/bezgelor": [
+  "Sunucu (Wildstar)",
+  "bezgelor fork — Wildstar emülatör ailesi."
+ ],
+ "NexusForever/NexusForever.WorldDatabase": [
+  "Veritabanı (Wildstar)",
+  "NexusForever dünya veritabanı — WS içerik verisinin dump'ı."
+ ],
+ "donaldsa18/VindictusDeserializer": [
+  "RE Aracı (Vindictus)",
+  "Vindictus Deserialize aracı — istemci veri formatı çözücü!"
+ ],
+ "mur1ll0/vindictus-server": [
+  "Sunucu (Vindictus)",
+  "Vindictus Docker sunucusu — kurulumu kolaylaştırılmış PS."
+ ],
+ "monakaibrahim-cmyk/es2014-march": [
+  "Kaynak Sızıntı (Elsword?)",
+  "'Bir oyunun tam kaynağı' — es2014 dönemi Elsword kaynak sızıntısı!"
+ ],
+ "pftmclub/elsword_offline_march": [
+  "Offline (Elsword)",
+  "Elsword offline sürüm çalışması."
+ ],
+ "AstraeazK/DarkElfMarket_Bot_Elsword": [
+  "Bot (Elsword)",
+  "Elsword pazar botu."
+ ],
+ " subscriptions-project/swg-js": [
+  "Sunucu (SWG, JS)",
+  "SWG JS implementasyonu — protokolün üçüncü dilde yazılımı!"
+ ],
+ "MaxBittker/rs-sdk": [
+  "SDK (RuneScape)",
+  "RuneScape otomasyon kütüphanesi (bot SDK)."
+ ],
+ "OldSchoolSDK/InfernoTrainer": [
+  "Bot (OSRS)",
+  "OSRS Inferno antrenman botu."
+ ],
+ "RiseShieldDev/AntiXrayViewer": [
+  "Anti-X-Ray (Minecraft)",
+  "Minecraft anti-xray görüntüleyici — sunucu koruma tarafı."
+ ],
+ "AlyaClient/alya": [
+  "Cheat Client (Minecraft)",
+  "Minecraft hack istemcisi (geliştirme aşamasında)."
+ ],
+ "rhishavh4ckr/Minecraft-hack-client-resource": [
+  "Kaynak (Minecraft)",
+  "Minecraft hack istemci kaynak koleksiyonu."
+ ],
+ "habboretro/laravel-app": [
+  "CMS (Habbo)",
+  "Habbo retro Laravel CMS'i."
+ ],
+ "naitridoshi/HabbotConnect": [
+  "Araç (Habbo)",
+  "Habbo bağlantı aracı."
+ ],
+ "Gaddwyn/Wildstarproject": [
+  "Proje (Wildstar)",
+  "Wildstar proje arşivi."
+ ],
+ "Times-0/Timeline": [
+  "Emülatör (CP, AS2+AS3)",
+  "Club Penguin Timeline — AS2 VE AS3 destekli Python emülatör! CP'nin iki protokol neslini tek kodda (Houdini AS3 / Luna AS2 birleşimi)."
+ ],
+ "nhaar/Waddle-Forever": [
+  "Arşiv İstemci (CP)",
+  "Club Penguin'in oynanabilir dijital arşiv versiyonu — tek oyunculu koruma projesi!"
+ ],
+ "fantasyhacking/RBSE": [
+  "Sunucu (CP)",
+  "Club Penguin sunucu çalışması (fantasyhacking)."
+ ],
+ "fantasyhacking/Nitro": [
+  "Sunucu (CP)",
+  "CP Nitro — CPPS ailesi."
+ ],
+ "izegaeg333/Roblox-Games-Tools": [
+  "Script Hub (Roblox)",
+  "Roblox Luau script araç merkezi."
+ ],
+ "quillgauge65/runaways-script-hub": [
+  "Script Hub (Roblox)",
+  "Roblox script hub — exploit ekosistemi."
+ ],
+ "am0y/basalt-android": [
+  "UI Kütüphane (Roblox)",
+  "Basalt — Roblox Luau UI kütüphanesi (istemci-tarafı framework)."
+ ],
+ "danielkrupinski/Osiris": [
+  "HİLE (CS:GO, KANON, 5k⭐+)",
+  "Osiris — CS:GO için açık kaynak internal hile; GitHub'daki EN BİLİNEN oyun hilesi. Eğitim amaçlı RE şaheseri — bu kataloğun 'müzü' parçası."
+ ],
+ "bbfox0703/UE5CEDumper": [
+  "Offset Dumper (UE5, ÖZGÜN)",
+  "Unreal Engine 5 offset DUMPER — 45 dosya, güncel offset arşivi (2026-08 tarihli!)! UE tabanlı MMO'lar (NCSoft/hoyoverse) için hile geliştirmenin ilk adımı: GNames/GWorld offset dökümü."
+ ],
+ "oomph-ac/oomph": [
+  "Anti-Cheat (ÖZGÜN)",
+  "Oomph AC — 'combat_system_basic' dosyaları; hile DEĞİL tespit tarafı. 161 dosya; cheat/AC silahların iki tarafı."
+ ],
+ "intave/intave": [
+  "Anti-Cheat (Minecraft)",
+  "Intave — Minecraft sunucu AC'si; ClickPatterns.java (autoclicker tespiti). Kedi-fare dengesinin sunucu tarafı."
+ ],
+ "copypastedusername/NierTrainer": [
+  "Trainer (ÖZGÜN)",
+  "NieR:Automata trainer — Cheat Engine gerektirmez, standalone! main.cpp + trainer.rc; klasik trainer mimarisi."
+ ],
+ "3r4y/vampir": [
+  "Hile (KO, ÖZGÜN)",
+  "Knight Online 'vampir' hilesi — KO sahnesinde isim olarak bilinen hile ailesinin kaynağı!"
+ ],
+ "LmeSzinc/StarRailCopilot": [
+  "Bot (HSR, ÖZGÜN)",
+  "Honkai: Star Rail otomatik script (SRC) — CN sahnesinin en gelişmiş HSR botu; görüntü tanıma + kontrol enjeksiyonu."
+ ],
+ "ok-oldking/ok-wuthering-waves": [
+  "Bot (WuWa, ÖZGÜN)",
+  "鸣潮 (Wuthering Waves) otomasyonu — CN sahne; arka plan otomatik savaş/günlük."
+ ],
+ "sondernextdoor/Poseidon": [
+  "KM/UM Köprüsü (ÖZGÜN)",
+  "Stealthy UM↔KM (user-kernel) iletişim sistemi — kernel hile/AC araştırmaları için iletişim katmanı!"
+ ],
+ "danielkrupinski/VAC": [
+  "EFSANE Kaynak Sızıntısı (VAC)",
+  "Valve Anti-Cheat kaynak kodu — sızıntı! Hile-AC savaşının diğer tarafının nadir görülmüş kodu (Osiris yazarı arşivlemiş)."
+ ],
+ "Valthrun/valthrun-cs2": [
+  "GÜÇLÜ Hile (CS2, External, ÖZGÜN)",
+  "Valthrun — CS2 EXTERNAL read-only cheat! Kernel sürücüsü + Rust; VAC'ı atlatan dış-mimari. Osiris'in external kardeşi."
+ ],
+ "EternityX/DEADCELL-CSGO": [
+  "EFSANE Hile (CS:GO, ÖZGÜN)",
+  "DEADCELL — CS:GO hilesinin TAM KAYNAĞI! Internal cheat'in tüm bileşenleri (hooks/ESP/aim); 'full source' ibaresiyle."
+ ],
+ "T1GxR/Axion-CS2-RAGE-CHEAT": [
+  "Hile (CS2, Rage, ÖZGÜN)",
+  "AXION — CS2 internal RAGE cheat kaynak kodu! Rage (agresif) kategorisi; internal mimari."
+ ],
+ "vxcall/Dainsleif": [
+  "Hile (CS:GO, ÖZGÜN)",
+  "Dainsleif — açık kaynak CS hilesi (Osiris ekolü)."
+ ],
+ "danielkrupinski/Anubis": [
+  "Hile (CS:GO, ÖZGÜN)",
+  "Anubis — Osiris yazarının eğitim amaçlı cheat'i (training software)."
+ ],
+ "Bartis1313/csgo": [
+  "Hile (CS:GO, ÖZGÜN)",
+  "Açık kaynak CSGO hack — kompakt internal örnek."
+ ],
+ "ethanedits/Apex-Legends-SDK": [
+  "Hile SDK (Apex, ÖZGÜN)",
+  "Apex Legends açık kaynak cheat SDK'sı! Battle royale RE'sinin paylaşılan kütüphane katmanı."
+ ],
+ "xetzzy/Fortnite-External-Source": [
+  "Hile (Fortnite, External, ÖZGÜN)",
+  "Fortnite EXTERNAL cheat kaynağı! Battle royale'de dış-mimari hile örneği."
+ ],
+ "ndyjan1337/Cheatarchive": [
+  "Hile Arşivi (Fortnite)",
+  "Fortnite cheat kaynak arşivi — çoklu hile ailesinin toplu kaynağı."
+ ],
+ "LegendaryGaoZheng/Cross-Game-Recoil-Control": [
+  "Hile (Delta Force, CN, ÖZGÜN)",
+  "跨平台压枪脚本 — CN sahne! 'Ana akım anti-cheat sistemlerini atlatan' çok oyunlu recoil kontrolü; Delta Force (三角洲) için."
+ ],
+ "johannes-do/botty": [
+  "Bot (D2R, Pixel, ÖZGÜN)",
+  "Diablo 2 Resurrected PİKSEL botu — bellek değil görüntü tanıma yaklaşımı! D2R gibi korumalı oyunlarda alternatif yol."
+ ],
+ "zeyad-mansour/lunar": [
+  "AI Aimbot (CoD, ÖZGÜN)",
+  "Gerçek-zaman NESNE TESPİTLİ (YOLO) aim assist — CoD! 'Aimbot' kelimesinin AI dönemi tanımı; hile ile ML'in kesişimi."
+ ],
+ "Jire/Overwatcheat": [
+  "Hile (Overwatch, Renk, ÖZGÜN)",
+  "Overwatch RENK cheat'i — renk tabanlı aiming; en az tespit edilen yaklaşım ailelerinden."
+ ],
+ "SkidderMC/FDPClient": [
+  "Cheat Client (Minecraft, ÖZGÜN)",
+  "FDPClient — Minecraft 1.8.9 FORGE hacked client! LiquidBounce ailesinin devamı."
+ ],
+ "JackalClient/JackalClient": [
+  "Cheat Client (Minecraft, ÖZGÜN)",
+  "JackalClient — Minecraft hacker istemcisi (Windows, kısmen açık)."
+ ],
+ "KassuK1/BlackOut": [
+  "Cheat Eklenti (Minecraft)",
+  "Meteor Client için BlackOut eklentisi — cheat istemci ekosistemi."
+ ],
+ "Bluefissure/OtterBot": [
+  "Bot (FFXIV, CN, ÖZGÜN)",
+  "FFXIV QQ botu — CN topluluk botunun kaynak kodu (QQ = CN Discord)."
+ ],
+ "PokemonGoF/PokemonGo-Bot": [
+  "EFSANE Bot (PoGo, ÖZGÜN)",
+  "Pokemon Go Bot — topluluk botunun ANA deposu (3.9k⭐)! 2016 PoGo API RE dalgasının merkez projesi."
+ ],
+ "NecronomiconCoding/NecroBot": [
+  "EFSANE Bot (PoGo)",
+  "NecroBot — 'tarihteki en büyük Pokemon Go botu'! PoGo protokol RE'sinin zirve ürünü."
+ ],
+ "jabbink/PokemonGoBot": [
+  "Bot (PoGo)",
+  "PoGo botunun öncü sürümlerinden (DEFUNCT notuyla)."
+ ],
+ "Apostolique/Agar.io-bot": [
+  "Bot (Agar.io, ÖZGÜN)",
+  "Agar.io botu — .io oyunları bot dalgasının örneği (1.1k⭐)."
+ ],
+ "LeoWuVinci/agar.io-bot": [
+  "Bot Framework (Agar.io)",
+  "Agar.io bot framework'ü — bot geliştirme platformu."
+ ],
+ "ermiyaeskandary/Slither.io-bot": [
+  "Bot (Slither.io)",
+  "Slither.io botu — .io sahnesinin JS örneği."
+ ],
+ "Nader-Sl/Hackemon": [
+  "Bot (PoGo, Çoklu Platform)",
+  "Hackemon — çoklu platform PoGo çiftlik botu (PokemonGo-Bot'tan bağımsız)."
+ ],
+ "Sfedfcv/redesigned-pancake": [
+  "Kaynak (Closers)",
+  "Closers kaynak çalışması (docs kodu)."
+ ],
+ "strait18/lost-ark-trainer": [
+  "Trainer (Lost Ark)",
+  "Lost Ark cheat/trainer — spam ailesinden ama oyun-özgü."
+ ],
+ "J-Tanzanite/Little-Anti-Cheat": [
+  "Anti-Cheat (Source)",
+  "Little AC — Source oyunları için sunucu AC; tespit tarafı."
+ ],
+ "0xVe1L/the-lab": [
+  "Sunucu (WoW 3.3.5a, TR, ÖZGÜN)",
+  "WoW WotLK 3.3.5a — TR geliştirici sunucu projesi (the-lab)! TR WoW PS sahnesinden özgün çalışma."
+ ],
+ "Evergold/lotro-memory": [
+  "Memory Aracı (LOTRO, ÖZGÜN)",
+  "LOTRO bellek okuma aracı — istemci RE'si (Turbin/DDO ailesi)."
+ ],
+ "solarbaron/lotro-reimplementation": [
+  "Sunucu (LOTRO, ÖZGÜN)",
+  "LOTRO yeniden implementasyon çalışması — kapanma tehdidindeki MMO'nun topluluk klonu."
+ ],
+ "MrAnonymz/WoW-Imito": [
+  "Sunucu (WoW, TR)",
+  "WoW Imito — TR PS çekirdek çalışması."
+ ],
+ "RomainM4/NosFarm": [
+  "Bot (Nostale, ÖZGÜN)",
+  "NosFarm — Nostale çiftlik botu (nosbot.js ile aynı sahne)."
+ ],
+ "QuorBots/kingshot-bot": [
+  "Bot ( mobil)",
+  "KingShot mobil botu — QuorBots ailesi (mobil otomasyon stüdyosu)."
+ ],
+ "QuorBots/lands-of-jail-bot": [
+  "Bot (mobil)",
+  "Lands of Jail mobil botu."
+ ],
+ "QuorBots/star-trek-fleet-command-bot": [
+  "Bot (STFC, mobil)",
+  "Star Trek Fleet Command mobil botu — QuorBots ailesi."
+ ],
+ "mbreeze01/DLLInjectionDetector": [
+  "Anti-Cheat (ÖZGÜN)",
+  "DLL enjeksiyon DETEKTÖRÜ — hilenin ters tarafı; enjektör mimarisini bilerek yazar."
+ ],
+ "GrahamboJangles/Cheat-Engine": [
+  "Eğitim (CE)",
+  "Cheat Engine fork/çalışması — CE ekosisteminin eğitsel dalı."
+ ],
+ "allogic/KDBG": [
+  "Kernel Debugger (ÖZGÜN)",
+  "KDBG — kernel hata ayıklayıcı; kernel-hile geliştirmenin temel aracı."
+ ],
+ "Memati8383/bengu": [
+  "Offset Aracı (TR, ÖZGÜN)",
+  "Bengü — cheatoffsets.com için native Windows offset aracı! TR hile sahnesinin altyapı katmanı; offset paylaşım ekonomisi."
+ ],
+ "scandicbo7/umbral": [
+  "Kernel Hile Seti (ÖZGÜN)",
+  "UMBRAL — mapper + KERNEL DRIVER (22 IOCTL) + launcher! DMA/kernel çağında hile üçlüsünün tamamı bir depoda."
+ ],
+ "Wverit/MMOD": [
+  "Memory Aracı (ÖZGÜN)",
+  "MMOD — oyun-modlama + bellek-analiz aracı; tek oyunculu RE için birleşik araç."
+ ],
+ "tertit133/cheatos": [
+  "Memory Scanner (ÖZGÜN)",
+  "Cheatos — kompakt Cheat-Engine benzeri bellek tarayıcı + trainer! CE mantığının sıfırdan implementasyonu."
+ ],
+ "az-trainer-app/az_trainer": [
+  "Trainer (ÖZGÜN)",
+  "Açık kaynak Windows oyun trainer'ı — sonsuz can/cephane klasikleri; trainer mimarisinin temiz örneği."
+ ],
+ "alexhackers/MaxPayneExternal": [
+  "Trainer (External, PT)",
+  "Max Payne 1 external trainer — C diliyle; Portekizce açıklamalı (uluslararası sahne örneği)."
+ ],
+ "nartodono/Example-Game-Memory-Trainer": [
+  "Eğitim (ÖZGÜN)",
+  "Bellek trainer'ı nasıl yazılır — eğitsel demo; yeni başlayanların kapısı."
+ ],
+ "lolidroid86/Cheat-Eninge-Frankenstien-Build": [
+  "CE Mod (ÖZGÜN)",
+  "Cheat Engine 7.5 Frankenstien build — HOOK/UNHOOK geri-taşınmış özel derleme! CE'nin modifiye dağıtımı."
+ ],
+ "MizanAC/gmod-anticheat": [
+  "Anti-Cheat (GMod, AI)",
+  "GMod sunucu AC'si — AI destekli; hile tespiti tarafında modern dal."
+ ],
+ "Freilichtbuehne/nova-defender": [
+  "Anti-Cheat (GMod)",
+  "Garry's Mod all-in-one güvenlik çözümü — sunucu koruması."
+ ],
+ "AmongShieldServer/AmongShield": [
+  "Anti-Cheat (Among Us)",
+  "Among Us ücretsiz AC sunucusu — cheat menü tespiti."
+ ],
+ "DrewKestell/BloogBot": [
+  "GÜÇLÜ Bot (WoW Vanilla, ÖZGÜN)",
+  "BloogBot — WoW 1.12.1 (VANILLA) botu! Klasik sürüm protokolü üzerinde çalışan nadir bot; 2006-era WoW istemci RE'si."
+ ],
+ "hidude455/rust-external": [
+  "Hile (Rust oyunu, External, ÖZGÜN)",
+  "Rust (oyun) EXTERNAL cheat — aimbot + ESP + exploit'ler! Facepunch'in EAC korumalı oyununa dış-mimari yaklaşım."
+ ],
+ "pkmfans/SysBot-Ultimate": [
+  "Bot (Pokemon, ÖZGÜN)",
+  "SysBot-Ultimate — Pokemon Legends ZA/Scarlet-Violet otomasyonu; Nintendo Switch sysmodule tabanlı (PoGo değil ana seri)."
+ ],
+ "daminokun/PogoPVPLossBot": [
+  "Bot (PoGo PVP)",
+  "PoGo PVP kasıtlı kaybetme botu — stardust çiftliği için elo düşürme! Meta-dış otomasyon örneği."
+ ],
+ "CodeWithMa/PVPokeLossBot": [
+  "Bot (PoGo PVP)",
+  "PVPokeLossBot — stardust çiftliği; PVP kaybetme ekonomisi."
+ ],
+ "fcccode/CSGO_CrowAntiCheat": [
+  "Anti-Cheat (CS:GO)",
+  "Crow AC — tam açık kaynak CS:GO AC sistemi; tespit tarafı."
+ ],
+ "leafall903/ORPHEUS": [
+  "Sunucu (Overwatch 1.74, Rust dili)",
+  "ORPHEUS — Overwatch 1.74'ün Rust dilinde sunucu reimplementasyonu! (Oyun 'Rust' değil dil Rust — katalog düzeltmesi: Overwatch sahnesi)."
+ ],
+ "monvilafer/Fortnite_HackTool": [
+  "Hile Aracı (Fortnite)",
+  "Fortnite hack aracı — troll amaçlı userscript ailesi."
+ ],
+ "OnWolfOn/Bots-": [
+  "Bot (Agar.io, UserScript)",
+  "Wolf Bot V3 — Agar.io userscript botu; .io sahnesinin userscript kolu."
+ ],
+ "xzendercage/slitherbot": [
+  "Bot (Slither.io)",
+  "Slither.io botu — pro fonksiyonlu."
+ ],
+ "gorilla-devs/GDLauncher-Carbon": [
+  "Launcher (Minecraft)",
+  "GDLauncher Carbon — Minecraft launcher'ı (gorilla-devs)."
+ ],
+ "hikarivina/SilkroadMemoryBasedAttackBot": [
+  "Bot (SRO, Memory, ÖZGÜN)",
+  "Silkroad MEMORY-tabanlı attack bot — 'paket kullanmaz' notuyla! Memory vs packet yaklaşımlarının SRO'daki karşıtlığı."
+ ],
+ "Spelunkern/Shaiya-Core": [
+  "GÜÇLÜ Patch Lib (Shaiya, ÖZGÜN)",
+  "Shaiya Core — C++ istemci PATCH kütüphanesi! Oyun istemcisine kod yaması uygulama çerçevesi; Shaiya modding'inin belkemiği."
+ ],
+ "chr1sto/Rhisis": [
+  "Sunucu (Flyff, C#)",
+  "Rhisis — deneysel FlyFF emülatörü (C#); Flyff ailesinin (osFlyff/osrose) modern dalı."
+ ],
+ "aepy/Cabal_Server": [
+  "Sunucu (Cabal)",
+  "Cabal sunucu dosyaları/kaynağı."
+ ],
+ "bravecorporalrecord/cabal-online-external-tools": [
+  "Araç Seti (Cabal, External)",
+  "Cabal Online açık kaynak HARİCİ araçlar koleksiyonu."
+ ],
+ "eimmig/macro-shaiya": [
+  "Macro (Shaiya)",
+  "Shaiya macro aracı."
+ ],
+ "elessarshaiya/Shaiya-Client-Ep6": [
+  "İstemci (Shaiya Ep6)",
+  "Shaiya Episode 6 istemci çalışmaları."
+ ],
+ "cerberuzz07-cmd/Flyffmobilebot": [
+  "Bot (Flyff Mobile)",
+  "Flyff mobil botu."
+ ],
+ "xandao-dev/flyff-bots": [
+  "Bot Seti (Flyff)",
+  "Flyff bot koleksiyonu."
+ ],
+ "IR3aLisT/LibreKO-knightonline-ui-utc": [
+  "UI (KO)",
+  "LibreKO — KO istemci UI çalışması (UTC dalı)."
+ ],
+ "w11cked/VSRO_188_SilkroadSkillParam": [
+  "Veri (SRO)",
+  "VSRO 1.88 skill parametreleri — SRO veri madenciliği."
+ ],
+ "ozdjz/.github": [
+  "Profil (Flyff PS Hack)",
+  "Flyff PS hack profil sayfası — sahne ipucu kaynağı."
+ ],
+ "x-nas/WinsockPacketEditor": [
+  "EFSANE Paket Aracı (ÖZGÜN)",
+  "WPE x64 — Winsock PAKET EDITÖRÜ! Klasik WPE'nin (WPE Pro) x64 devamı; oyun paketlerini yakala/değiştir/yeniden gönder. MMORPG paket hilesinin temel aracı — 'tam hile' kategorisinin olmazsa olmazı."
+ ],
+ "rdbo/AssaultCube-Multihack": [
+  "Hile (Internal, ÖZGÜN)",
+  "AssaultCube INTERNAL multihack — Aimbot + ESP + Wallhack; internal cheat'in kompakt öğretici örneği (rdbo, cheat geliştirme eğitmeni)."
+ ],
+ "es3n1n/portal2-internal": [
+  "Hile (Internal, ÖZGÜN)",
+  "Portal 2/MEL/Reloaded internal modifikasyon — es3n1n (modern cheat sahnesinin tanınan geliştiricisi) imzalı internal mimari."
+ ],
+ "belazr/EasyWinHax": [
+  "Hile Kütüphanesi (ÖZGÜN)",
+  "EasyWinHax — C++ hile yardımcı kütüphanesi; WPM/RPM/hook sarmalayıcıları. Hile geliştirmeye başlangıç çerçevesi."
+ ],
+ "KuhakuPixel/AceTheGame": [
+  "Güvenlik Denetimi (ÖZGÜN)",
+  "Oyun güvenlik denetim araçları — hile değil, savunma tarafının pentest seti."
+ ],
+ "Photon-GitHub/AntiCheatAddition": [
+  "Anti-Cheat (Minecraft)",
+  "Niche kontroller içeren Minecraft AC — tespit tarafı (259 dosya)."
+ ],
+ "opencollab-incubator/Boar": [
+  "Anti-Cheat (Bedrock, ÖZGÜN)",
+  "Boar — Minecraft Bedrock prediktif AC; 245 dosya! Sunucu-tarafı davranış analizi."
+ ],
+ "kS222138/DER-AntiCheat-": [
+  "Anti-Cheat (Godot 4)",
+  "Godot 4 için AC araç seti — engine-tarafı tespit."
+ ],
+ "BugnarM/TrinityCore-NPCBots-Complete-Edition": [
+  "Sunucu Mod (WoW)",
+  "TrinityCore 3.3.5a + NPCBots — AI botlu PS paketi (tek oyunculu WoW deneyimi)."
+ ],
+ "MrDiamond64/Hydra": [
+  "Anti-Cheat Mod (Among Us)",
+  "Among Us yardımcı + AC modu — istemci-tarafı tespit."
+ ],
+ "AreWeAntiCheatYet/AreWeAntiCheatYet": [
+  "Veritabanı (AC Durumu)",
+  "Oyunların AC destek durumunu izleyen crowd-sourced liste — hangi oyun Linux'ta AC yüzünden çalışmıyor sorusunun cevabı."
+ ],
+ "BINM7MD/PUBGM-Open-sources": [
+  "Hile Seti (PUBG Mobile, ÖZGÜN)",
+  "PUBG Mobile açık kaynak seti — LD Player BYPASS + hile bileşenleri! 125 hile-dosyası; mobil emulator bypass'ının toplanmış hali."
+ ],
+ "suno-ctrl/Aptitude-ai-aimbot-R6": [
+  "Hile Sızıntısı (R6, AI Aimbot)",
+  "Rainbow Six 'Aptitude' AI aimbot SIZMIŞ kaynağı (64 dosya)! YOLO tabanlı hedef takibi — AI-aimbot çağının en çok aranan sızıntı ailesinden."
+ ],
+ "Metalowy-Robot/BasilClient": [
+  "Cheat Client (Minecraft, ÖZGÜN)",
+  "BasilClient — açık kaynak Minecraft cheat istemcisi! 75 hile-dosyası; Meteor/LiquidBounce ekosisteminin yeni nesli."
+ ],
+ "DrNseven/D3D11-Aimbot-Warframe": [
+  "Hile (Warframe, D3D11, ÖZGÜN)",
+  "Warframe D3D11 AIMBOT — grafik API katmanında (hook'lu render) yakalama + aim! engine-level hilenin ders kitabı örneği."
+ ],
+ "alxjann/GrowProxy": [
+  "Proxy (Growtopia, ENet, ÖZGÜN)",
+  "GrowProxy — ENet protokol PROXY'si: oku/değiştir/yeniden gönder! Growtopia paket katmanının tam kontrolü; GT hile sahnesinin çekirdeği."
+ ],
+ "BlatteCarbo/givre-dofus3": [
+  "Bot (Dofus 3, FR, ÖZGÜN)",
+  "Givre — Dofus 3 botu (FR sahne): savaş AI! Flash-protokol MMO otomasyonunun aktif örneği."
+ ],
+ "slash0x/DestinyCore": [
+  "Sunucu Çekirdeği (WoW, ÖZGÜN)",
+  "DestinyCore — açık kaynak MMO framework (mangos ekolü); 65 dosya."
+ ],
+ "Yafrovon/SuperUI-Core": [
+  "Sunucu (WoW, VMaNGOS mod)",
+  "SuperUI — VMaNGOS fork, kalıcı UI/gelişmiş özellikler."
+ ],
+ "SoftSec-KAIST/BotScreen": [
+  "Anti-Bot (KAIST, ÖZGÜN)",
+  "BotScreen — KAIST güvenlik lab'ından anti-bot sistemi; akademik tespit tarafı ('Trust Everybody, but Cut the Aimbot')."
+ ],
+ "scuba-sc/sc-offline": [
+  "Offline Mod (Star Citizen)",
+  "Star Citizen offline mod + launcher — sunucusuz oynanabilirlik denemesi."
+ ],
+ "Team-YuTeam/YuEzTools": [
+  "Araç (Among Us)",
+  "YuEzTools — Among Us kolay araçlar (28 dosya)."
+ ],
+ "Fatmike-GH/DLLInjectionDetector": [
+  "Anti-Cheat (Enjeksiyon Tespiti)",
+  "DLL enjeksiyon dedektörü — Windows; mbreeze01'in benzeri, bağımsız implementasyon."
+ ],
+ "moesnow/March7thAssistant": [
+  "EFSANE Bot (HSR, CN, ÖZGÜN)",
+  "三月七助手 — Honkai: Star Rail otomasyon asistanı (13k⭐)! CN sahne botunun zirvesi; LmeSzinc/StarRailCopilot ile rekabet eden ikinci dev. Görüntü-tanıma + kontrol enjeksiyonu."
+ ],
+ "veloren/veloren": [
+  "EFSANE MMO (Açık Kaynak, ÖZGÜN)",
+  "Veloren — TAM AÇIK KAYNAK multiplayer voxel RPG (Rust dili)! Cube World esintili; istemci+SUNUCU tamamı açık. 'MMORPG kaynak kodu' denince ilk akla gelenlerdendir (7.7k⭐)."
+ ],
+ "dontpanic92/OpenPAL3": [
+  "Yeniden-İmplementasyon (PAL3, CN)",
+  "仙三开源版 — Chinese Paladin 3'ün açık kaynak yeniden yazımı (Rust); klasik JRPG'nin dirilişi."
+ ],
+ "OSRSB/OsrsBot": [
+  "Bot API (OSRS, ÖZGÜN)",
+  "OsrsBot — RuneLite bot otomasyon UZANTISI API'si! RuneLite ekosistemi (OSRS'in açık istemcisi) üzerinden çalışan bot çerçevesi."
+ ],
+ "game1024/OpenSpeedy": [
+  "Hız Hilesi (Genel, ÖZGÜN)",
+  "OpenSpeedy — AÇIK KAYNAK oyun HIZ DEĞİŞTİRİCİ (21k⭐)! speedhack'in modern, temiz implementasyonu; Cheat Engine speedhack alternatifi."
+ ],
+ "superDMS/HsFreezer": [
+  "Araç (CN, ÖZGüN)",
+  "雪藏 HsFreezer — CN süreç dondurucu/oyun duraklatıcı; oyun 'pause' hilesinin sistem-aracı görünümü."
+ ],
+ "FQrabbit/SSTap-Rule": [
+  "Ağ Kuralı (CN)",
+  "SSTap kuralları — oyun VPN/accelerator yapılandırma kümesi (Naraka değil genel ağ katmanı)."
+ ],
+ "RamazanKara/Rubylight": [
+  "Sunucu (TR!, ÖZGÜN)",
+  "Rubylight — TR geliştirici! Açık kaynak oyun-streaming sunucusu; oyun altyapı tarafında TR imzası."
+ ],
+ "hdneo/mxo-hd": [
+  "EFSANE Emulator (MXO, ÖZGÜN)",
+  "Hardline Dreams — The Matrix Online SUNUCU EMÜLATÖRÜ! Kapanan (2009) MMO'nun topluluk dirilişi; MxoHD istemci-protokol tersine mühendisliğinin en uzun soluklu projelerinden."
+ ],
+ "PatrickSantoZZ/Channelswitcher-CLI": [
+  "Clientless (TERA, ÖZGÜN)",
+  "TERA kanal değiştirici — 'Clientless? YES!' açıklamasıyla! İstemciyi açmadan sunucuya bağlanan mini clientless; konseptin en yalın kanıtı."
+ ],
+ "evvisu/speedhack-": [
+  "Hile (TERA, ÖZGÜN)",
+  "TERA speedhack (imsofastxd); En Masse dönemi hilesi."
+ ],
+ "kabouwa/Dofus-Retro-Bot-Aggro-Mob": [
+  "Bot (Dofus Retro, FR, ÖZGÜN)",
+  "Dofus Retro çiftlik/aggro botu + masaüstü yönetim paneli! FR sahnesinin farm botu mimarisi."
+ ],
+ "jhriverasa/wakfu-farmscript": [
+  "Bot (Wakfu, ÖZGÜN)",
+  "Wakfu çiftlik scripti (Python); Ankama protokolü otomasyonu."
+ ],
+ "Omeynu/wakfu-recomp": [
+  "Recompile (Wakfu, ÖZGÜN)",
+  "Wakfu istemcisi recompile çalışması — Flash/AIR istemcisinin yeniden derlenmesi."
+ ],
+ "AhmadHassan-BTed/EQAI": [
+  "RE Aracı (EverQuest, ÖZGÜN)",
+  "EQAI — EverQuest'e özel tersine mühendislik programı! MMO istemci analizine adanmış araç."
+ ],
+ "An-actual-duck/rsc-world-editor": [
+  "Araç (RSC, ÖZGÜN)",
+  "RuneScape Classic dünya editörü — RSC haritalarını düzenleme (OpenRS2 ekosistemi)."
+ ],
+ "ishandutta2007/Awesome-Mmorpg-Legacy": [
+  "Liste (MMORPG Kalıt)",
+  "Ölü/kapanmış MMO'ların açık kaynak kalıntılarının derlendiği liste — diriliş projelerinin indeksi."
+ ],
+ "firerpa/lamda": [
+  "Android RPA (ÖZGÜN)",
+  "Lamda — Android tam-stack cihaz kontrol platformu; mobil MMO botlarının (L2M/Odin vb.) omurgası olabilecek RPA."
+ ],
+ "dq-tools/orb-trainer": [
+  "AI Sim (DQX, JP, ÖZGÜN)",
+  "DQ10 orb pratis simülatörü — öğrenen AI'ın sonraki hamleyi tahmini; JP sahnesinden otomasyon-öncüsü."
+ ],
+ "ai-aimbot/AIMr": [
+  "AI Aimbot (Çoklu Oyun, ÖZGÜN)",
+  "AIMr — Fortnite/Valorant/CS2 için 'en iyi AI aimbot'! Görüntü tanıma tabanlı; zeyad-mansour/lunar ile aynı yeni nesil AI hile ailesi."
+ ],
+ "ByteCorum/DragonBurn": [
+  "Hile (CS2, ÖZGÜN)",
+  "DragonBurn — CS2 kernel cheat (396⭐); CS2 sahnede Valthrun/Osiris'e ek aktif internal."
+ ],
+ "clauadv/cs2_webradar": [
+  "Hile (CS2, Web Radar)",
+  "CS2 web radar — undetected tarayıcı radar hilesi; oyun-dışı bilgi aktarımı mimarisi."
+ ],
+ "dretax/GarHal_CSGO": [
+  "Hile (CS:GO, Kernel, ÖZGÜN)",
+  "GarHal — 'CSGO'nun anti-cheat'iyle nasıl oynanır' gösterimi; kernel-seviye VAC manipülasyonu ders projesi."
+ ],
+ "grimdoomer/TonyHawksProStrcpy": [
+  "Exploit (Tony Hawk, ÖZGÜN)",
+  "Tony Hawk oyunlarında strcpy üzerinden kod çalıştırma exploiti — oyun içi RCE! Speedrun/hack sahnesinin klasiği."
+ ],
+ "Apxaey/Handle-Hijacking-Anti-Cheat-B": [
+  "Bypass (ÖZGÜN)",
+  "Handle hijacking ile anti-cheat bypass — C++; AC'nin süreç taramasından kaçınma tekniği."
+ ],
+ "DErDYAST1R/64KernelDriverCleaner": [
+  "Kernel Hile Aracı (ÖZGÜN)",
+  "Hile için kullanılabilen kernel driver temizleyici; kernel-hile yaşam döngüsünün bakım tarafı."
+ ],
+ "jzyong/GameServer4j": [
+  "Sunucu (Java, ÖZGÜN)",
+  "Dağıtık Java oyun sunucusu (login dahil) — MMO sunucu mimarisi öğrenmek için şablon."
+ ],
+ "illusionofchaos/ios-gamed-0day": [
+  "0day (iOS)",
+  "iOS gamed 0-day exploiti — mobil oyun platformu zafiyeti (Apple 15.0.2'de yamadı)."
+ ],
+ "nerdsinspace/nocom-explanation": [
+  "Exploit (Minecraft, EFSANE)",
+  "Nocom — Minecraft'ın 'military grade radar'ı! Sunucu-taraflı zamanlama analiziyle harita sızmak; oyun exploit tarihinin en sofistike olaylarından."
+ ],
+ "A-Archives-and-Forks/Akebi-GC": [
+  "Cheat Client (Genshin, ÖZGÜN arşiv)",
+  "Akebi-GC arşiv sürümü — Genshin Impact cheat istemcisi! hoyoverse oyunundaki en bilinen hack client'ının korunmuş kopyası (orijinal silindi)."
+ ],
+ "beazy96/RybakBV": [
+  "Hile (Metin2, AI, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "Metin2 balık botu — PyTorch SİNİR AĞI tabanlı! 0 yıldız; yıldız sıralamasıyla asla bulunamaz. AI-oyun hilesi ayrımında gerçek bağımsız çalışma."
+ ],
+ "noexdev/mBotCrack": [
+  "Crack (SRO, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "Silkroad'un ücretli botu mBot v1.12b'nin CRACK'i! Ticari hile yazılımının kırılması — hile ekonomisinin karanlık katmanı."
+ ],
+ "xorture/autofarmer": [
+  "Hile (Metin2, Pixel, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "Metin2 piksel-taramalı çiftlik botu — bellek yerine görüntü; bypass gerektirmeyen yaklaşımın 0-yıldızlı örneği."
+ ],
+ "S7venz/M2-BOT": [
+  "Hile (Metin2, CV, ÖZGÜN)",
+  "Metin2 gerçek-zamanlı BİLGİSAYARLI GÖRÜ projesi (eğitim amaçlı); object detection tabanlı otomasyon."
+ ],
+ "Nik1011/fishing-bot-mt2": [
+  "Hile (Metin2, CV, ÖZGÜN)",
+  "Metin2 balık otomasyonu — computer vision; piksel/bellek hibrit yaklaşımı."
+ ],
+ "emil19ro/rsbot": [
+  "Bot (SRO, VSRO, ÖZGÜN)",
+  "VSRO serverfiles'ına özel Silkroad botu; PS sahnesinin kendi botu."
+ ],
+ "simsekahmett/xBot": [
+  "Bot (SRO, TR!, ÖZGÜN)",
+  "Silkroad botu — TR geliştirici (Ahmet Şimşek)! TR SRO PS sahnesinin bağımsız aracı."
+ ],
+ "GrandPaPaRa/FishBot": [
+  "Hile (Metin2, ÖZGÜN)",
+  "Metin2 temel balık botu (otomatik); bağımsız minimal implementasyon."
+ ],
+ "halilataay09/M2Bot": [
+  "Hile (Metin2, TR, ÖZGÜN)",
+  "Metin2 PVP çalışma botu — TR! PVP serverlara özel hile türünün kanıtı."
+ ],
+ "touir1/game-fishing-bot": [
+  "Hile (Metin2, ÖZGÜN)",
+  "Python balık botu (metin2); bağımsız, tek-dosya tarzı."
+ ],
+ "WANASX/tensorrt-ai-aimbot-triggerbot": [
+  "AI Aimbot (TensorRT, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "TensorRT AI aimbot + triggerbot — NVIDIA inference motoruyla gerçek-zaman hedef takibi! Yeni nesil AI hilesinin bağımsız, düşük yıldızlı örneği (filelevel'da az dosya ama README odaklı)."
+ ],
+ "gpundt/cheat-codex": [
+  "Hile Koleksiyonu (ÖZGÜN)",
+  "Cheat Codex — 5.5k dosyalık hile KOLEKSİYONU/kodeksi; çok oyunlu cheat arşivi (11 hile-marker dosyası filelevel'da)."
+ ],
+ "bosslawl/NetLimiterPatch": [
+  "Bypass (ÖZGÜN)",
+  "NetLimiter yaması — ağ limitörünü atlatma; oyunlarda bağlantı kısıtlama bypass'ı."
+ ],
+ "jo-inc/camofox-browser": [
+  "Stealth Browser (AI aracı)",
+  "CamoFox — AI agent'lar için stealth headless browser; oyun-dışı ama bot altyapısında kullanılabilir (anti-tespit tarayıcı)."
+ ],
+ "oss-invisible/playwright": [
+  "Stealth Playwright",
+  "Anti-tespit Playwright — botların web tarafında tespit edilmesini zorlaştıran yamalı sürüm; webgame botlarının omurgası."
+ ],
+ "Farama-Foundation/ViZDoom": [
+  "AI Ortamı (Doom, ÖZGÜN)",
+  "ViZDoom — Doom tabanlı pekiştirmeli öğrenme ortamı; oyun AI'sının akademik standardı (2.1k⭐). Aimbot araştırmalarının bilimsel kökü."
+ ],
+ "alexgaoth/awesome-reverse-engineered": [
+  "Liste (RE)",
+  "17.000+ tersine mühendislik başarısWith 'ikinci kez RE yapma' ilkesi — oyunlar dahil RE edilmiş protokollerin indeksi."
+ ],
+ "subsky/WMulti": [
+  "Clientless (WoW, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "WMulti — WoW CLIENTLESS istemci! İstemciyi çalıştırmadan sunucuya bağlanan bağımsız proje; yıldız sıralamasında görünmez ama tam kullanıcının aradığı tür."
+ ],
+ "knauzdev/fisk_ware": [
+  "Packet Hilesi (WoW 1.12.2, ÖZGÜN)",
+  "fisk_ware (2017) — WoW 1.12.2 PAKET manipülasyonu/multi-boxing aracı; vanilla-era protokole doğrudan müdahale."
+ ],
+ "a7t0fwa7/GranadoEspadaEmulator": [
+  "Clientless (Granado Espada, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "Granado Espada için clientless bot / ağ-istemci EMÜLATÖRÜ! KMMO'nun az bilinen sahnesinden bağımsız clientless."
+ ],
+ "ruitisbacc/Dynamo": [
+  "Packet Bot (WarUniverse, ÖZGÜN)",
+  "WarUniverse (browser MMO) packet botu; tarayıcı MMO protokol otomasyonu."
+ ],
+ "ignoxx/atmos-bot": [
+  "Packet Bot (atmos, ÖZGÜN)",
+  "UI'lı packet bot — atmos protokolü; genel MMO packet-bot şablonu."
+ ],
+ "Coac/FoyBot": [
+  "Packet Sniffer (MMO, ÖZGÜN)",
+  "MMO paket dinleyici denemesi — protokol keşif aşamasının örneği."
+ ],
+ "bot4dofus/B4D": [
+  "Bot (Dofus 2, Packet+Pixel, ÖZGÜN)",
+  "B4D — Dofus 2 piksel botu + paket SNIFFER hibriti! İki yaklaşımın birleşimi; FR sahnesi."
+ ],
+ "re4/wiz_packets": [
+  "Packet Inspector (Wizard101, ÖZGÜN)",
+  "Wizard101 paket denetçisi + basit parser; çocuk-MMO'nun protokol RE'si."
+ ],
+ "TaraJura/NostalePacketLogger": [
+  "Packet Logger (Nostale, ÖZGÜN)",
+  "Nostale paket kaydedici — AI gameplay destekli botun temel aracı."
+ ],
+ "CapnBry/excalibar": [
+  "Packet Sniffer (DAoC, ÖZGÜN)",
+  "Excalibar — Dark Age of Camelot gerçek-zamanlı paket dinleyici/analizör; RvR veri katmanı."
+ ],
+ "sruon/captain": [
+  "Packet Suite (FFXI, ÖZGÜN)",
+  "Captain — FFXI paket yakalama + analiz takımı; Windower ekosisteminin veri tarafı."
+ ],
+ "perchbirdd/Unscrambler": [
+  "Deobfuscator (FFXIV, ÖZGÜN)",
+  "FFXIV paket DE-obfuscation — SE'nin paket karıştırmasını çözen araç; protokol RE'nin zor kısmı."
+ ],
+ "Macer36/Clientless": [
+  "Clientless (Genel, ÖZGÜN)",
+  "'Clientless bot' — isminden ibaret bağımsız mimari denemesi; jenerik şablon."
+ ],
+ "leumasme/craftnite-bot": [
+  "Packet Bot (Craftnite, ÖZGÜN)",
+  "Craftnite.io packet botu — .io sahnesinin protokol tarafı."
+ ],
+ "thegoodduck/NetSour": [
+  "Packet Reader (C9, ÖZGÜN)",
+  "C9 Online paket okuyucu (Python) — CLI tabanlı; KMMO protokol analizi."
+ ],
+ "R4ndomDude/CS-GO-HackClient": [
+  "Hile (CS:GO, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "CS:GO ADVANCED HACKCLIENT — 1.161 dosya! [UD]=undetected; ESP/wallhack dahil tam özellikli internal. Kullanıcının 'tam hile' talebinin dosya-kanıtlı cevaplarından."
+ ],
+ "DumpA1n/AndUEChams": [
+  "Hile (UE, Android Chams, ÖZGÜN)",
+  "AndUEChams — Unreal Engine oyunları için Android CHAMS wallhack! Mobil UE hilesinin özgün implementasyonu (274 dosya)."
+ ],
+ "kiocode/unrealengine-kiocode-base": [
+  "Hile Base (UE, ÖZGÜN)",
+  "kiocode base — UE universal hile TABANI: ImGui hook + render; UE oyunlarına cheat yazmak için şablon (99 dosya)."
+ ],
+ "KoMaR1911/C4USMultiHack-Metin2": [
+  "Hile (Metin2, Sızıntı, ÖZGÜN)",
+  "C4US MultiHack Metin2 — 'Self Leaked' (kendi sızdırdığı)! 62 dosya; Metin2 multihack'in tam kaynağı."
+ ],
+ "Sophie-Williams/MapleTrainer": [
+  "Trainer (MapleStory, ÖZGÜN)",
+  "MapleTrainer — popüler MMO'yu hack/bot etmek için program; trainer mimarisi (53 dosya)."
+ ],
+ "PrinceFroggy/orbit": [
+  "Bot (MapleStory, ÖZGÜN)",
+  "Orbit — MapleStory 'Legit Bot' + DLL loader! Legit (insan-benzeri) bot yaklaşımı; tespitten kaçınma stratejisi."
+ ],
+ "harboi123/Cheat-Warzone": [
+  "Hile (Warzone, ÖZGÜN)",
+  "CoD Warzone hile koleksiyonu (34 dosya) — spam görünümlü ama kaynak içeren aileden."
+ ],
+ "Gavpherk/BypassMe": [
+  "Anti-Cheat POC (ÖZGÜN)",
+  "BypassMe — 'self-aware' C++ anticheat POC; hile-AC silah yarışının eğitim tarafı."
+ ],
+ "cw-2077/SpeedHack": [
+  "Hile (Speedhack, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "Cheat Engine speedhack'ten ilhamla yeniden yazılmış bağımsız speedhack — CE yaklaşımının temiz reimplementation'ı."
+ ],
+ "makra89/Quake_AI": [
+  "AI Aimbot (Quake Live, TensorFlow, ÖZGÜN)",
+  "Quake Live aimbot/triggerbot — TENSORFLOW ile! AI-aimbot ailesinin erken, bağımsız örneği (lunar/AIMr ile aynı soy)."
+ ],
+ "0xDE57/AssaultCubeHack": [
+  "Hile (AssaultCube, ÖZGÜN)",
+  "Aimbot + ESP(wallhack) + memory hack — AssaultCube; rdbo/Multihack ile aynı sahne, bağımsız implementasyon."
+ ],
+ "giaynhap/D3DHookBase-WALLHACK": [
+  "Hile Base (D3D Wallhack, ÖZGÜN)",
+  "D3D hook tabanı WALLHACK — grafik API katmanında chams/wallhack şablonu."
+ ],
+ "dom0ng/Pro-CS2_DMA": [
+  "Hile (CS2, DMA, ÖZGÜN)",
+  "Pro CS2 DMA cheat — aimbot + magnet triggerbot! DMA (ikinci makine donanım) yaklaşımı; tespit-dışı mimarinin son noktası."
+ ],
+ "silascutler/Doom95Aimbot": [
+  "Hile (Doom95, ÖZGÜN)",
+  "Doom95 aimbot kaynak kodu — 0x00sec topluluk paylaşımından; klasik FPS hilesi."
+ ],
+ "ZaresPlusX/GrowTopia-AutoFarmer": [
+  "Bot (Growtopia, ÖZGÜN)",
+  "Growtopia otomatik çiftçi — GT sahnede CLOEI/Mori ailesine ek bağımsız bot."
+ ],
+ "03927/NoImportz": [
+  "Hile Tekniği (ÖZGÜN)",
+  "Zero-import tek dosya başlık — PE import tablosu olmadan kod çalıştırma; hile geliştirmenin gizlenme teknikleri."
+ ],
+ "stawpkid/1v1.lol-bypass-": [
+  "Bypass (1v1.lol, ÖZGÜN)",
+  "1v1.lol tarayıcı oyunu bypass'ı — webgame AC atlatma örneği."
+ ],
+ "Zylence/10-fast-fingers-typing-bot-lightni": [
+  "Bot (10FastFingers, ÖZGÜN)",
+  "Yazma testi botu + AC bypass — web oyun otomasyonunun eğlenceli ucu."
+ ],
+ "WANASX/ai-aimbot-triggerbot": [
+  "AI Aimbot (ÖZGÜN)",
+  "GamerFun AI Menu — AI aimbot+triggerbot kombinasyonu; tensorrt sürümünün kardeşi."
+ ],
+ "any-other-guy/LostArk-Endless-Chaos": [
+  "Bot (Lost Ark, CN, ÖZGÜN)",
+  "Lost Ark Chaos Dungeon FARM BOTU (78⭐) — CN sahne; endgame farm otomasyonunun en bilinen açık kaynağı."
+ ],
+ "dgrfps/valorant": [
+  "Hile (Valorant, ÖZGÜN)",
+  "Valorant UNDETECTED cheat — Vanguard'lı oyunda bile açık kaynak paylaşımları sürüyor."
+ ],
+ "sevenfyre/Colorant": [
+  "Hile (Valorant, Colorbot, ÖZGÜN)",
+  "Colorant — Valorant COLOR aimbot + triggerbot: piksel rengine göre nişan; memory erişimi gerektirmeyen (ve bu yüzden zor tespit edilen) yeni nesil yaklaşım."
+ ],
+ "asenyeroao-ct/CVM-colorBot": [
+  "Hile (CV, 2-PC, ÖZGÜN)",
+  "CVM colorBot — 2 BİLGİSAYARLI computer-vision nişan sistemi! Birinci PC oyunu, ikinci PC görüntü işler; DMA mantığının yazılım versiyonu."
+ ],
+ "lehmenkuehler/camera-triggerbot": [
+  "Hile (Donanım!, ÖZGÜN)",
+  "Raspberry Pi 4 KAMERA triggerbot — fiziksel kamera ekrana bakıp ateş ediyor! Donanım-seviye hilenin uç örneği (67⭐)."
+ ],
+ "im-razvan/CS2_TriggerBot": [
+  "Hile (CS2, ÖZGÜN)",
+  "CS2 triggerbot — HAFIZA YAZMADAN çalışan (ekran-okuma) yaklaşım; kernel AC'leri bypass eder."
+ ],
+ "lysep-corp/ButOSX": [
+  "Hile (CS:GO, macOS!, ÖZGÜN)",
+  "ButOSX — macOS için CS:GO cheat base (C++)! Mac tarafındaki az sayıda açık hile altyapısından."
+ ],
+ "DamienShahan/LostArkFishingBot": [
+  "Bot (Lost Ark, ÖZGÜN)",
+  "Lost Ark balık botu — mini-game otomasyonu."
+ ],
+ "Klein187/uo-offline": [
+  "Sunucu (UO, ÖZGÜN)",
+  "UO Offline — Ultima Online'ı TEK OYUNCULU offline oynatan paket (76⭐); emülatör+istemci birleşimi."
+ ],
+ "GeyserMC/PacketLib": [
+  "Kütüphane (Minecraft, ÖZGÜN)",
+  "PacketLib — Minecraft proxy'lerin (Geyser) paket katmanı kütüphanesi; protokol köprüsünün çekirdeği."
+ ],
+ "kila58/qemu-patched": [
+  "Hile Altyapısı (QEMU Anti-Tespit!, ÖZGÜN)",
+  "QEMU — tespit sistemlerinden KAÇINMAYA yamalı! Sanal makine tespitini atlatan QEMU; hile çalışanlarının VM tabanlı (ikinci makine) mimarisinin açık çekirdeği (108 dosya)."
+ ],
+ "unleg1t/Yuri": [
+  "Cheat Client (Minecraft, Optifine, ÖZGÜN)",
+  "Yuri — Optifine 1.8.9 tabanlı TEMİZ Minecraft cheat istemcisi; Meteor/LiquidBounce ekosisteminin 'legit' kolu (73 dosya)."
+ ],
+ "guided-hacking/GuidedHacking-Injector": [
+  "Enjektör (ÖZGÜN, KLASİK)",
+  "GuidedHacking'in DLL injectör kütüphanesi — 'EN İYİ injectör' iddiasıyla; hile eğitim sahnesinin (GH forum) resmi aracı (95 dosya)."
+ ],
+ "JDsnyke/PS4-Cheat-List": [
+  "Offset Arşivi (PS4, ÖZGÜN)",
+  "PS4 cheat kodları/offset LİSTESİ — konsol hile sahnesinin ham veritabanı (105 dosya)."
+ ],
+ "BitCrackers/AmongUsMenu": [
+  "Cheat (Among Us, ÖZGÜN)",
+  "AmongUsMenu — Among Us cheat menüsü (BitCrackers); popüler party oyununun hile istemcisi (56 dosya)."
+ ],
+ "Evergreen-Techworks/realm-engine-client": [
+  "Hile Platformu (ÖZGÜN)",
+  "Realm Engine — açık kaynak HACKING PLATFORMU istemcisi; çok oyunlu hile çerçevesi (64 dosya)."
+ ],
+ "ManInMyVan/Minecraft-Anticheat-List": [
+  "Liste (Anti-Cheat, ÖZGÜN)",
+  "Minecraft anticheat LİSTESİ (184 dosya) — hile tarafının ayna görüntüsü: AC ekosisteminin tam indeksi."
+ ],
+ "centrevilletech/battlefront-eternal": [
+  "Sunucu Emu (Battlefront 2004!, ÖZGÜN)",
+  "Star Wars Battlefront (2004/2005) online dirilişi — kapanan GameSpy sonrası topluluk sunucu emülatörü (106 dosya)."
+ ],
+ "NoClueWhoIAm/EmuTarkov_ESP_Plus": [
+  "Hile (EFT Emu, ÖZGÜN)",
+  "EmuTarkov (özel sunucu SPT-AKI) için açık kaynak ESP+Aimbot — EFT'nin offline/PS varyantında hile sahnesi."
+ ],
+ "ZIKpPIKp/Tarkov-Radar-ESP-Aimbot-source": [
+  "Hile (EFT, Radar, ÖZGÜN)",
+  "Tarkov RADAR+ESP+Aimbot kaynak paketi — EFT'nin en agresif hile pazarının açık kaynak karşılığı."
+ ],
+ "XinTiago/Rust-cheats": [
+  "Hile (Rust, ÖZGÜN)",
+  "Rust (Facepunch) cheat kaynağı — Aimbot/ESP; EAC'li oyunun açık hile kodu."
+ ],
+ "Benh3144/elden-ring-mod-menu": [
+  "Hile (Elden Ring, ÖZGÜN)",
+  "Elden Ring mod menü/cheat — FromSoft oyunlarında RTM tabanlı trainer ailesi."
+ ],
+ "repinek/fallguys-frida-modmenu": [
+  "Hile (Fall Guys, Android, ÖZGÜN)",
+  "Fall Guys ANDROID mod menüsü — FRIDA ile! Mobil hile sahnesinde Frida-hook yaklaşımının net örneği."
+ ],
+ "010-LavaCHT/Dead_by_Daylight_Hack": [
+  "Hile (DBD, ÖZGÜN)",
+  "Dead by Daylight 'range cheat' — Killer ESP/wallhack ailesinden."
+ ],
+ "Leader-txt/TerrariaServerPacketMonitor": [
+  "Packet Monitor (Terraria, ÖZGÜN)",
+  "Terraria TShock sunucusunun paket monitörü — sunucu tarafı paket denetimi."
+ ],
+ "kole07139/defixus-public": [
+  "Anti-Cheat (Minecraft, ÖZGÜN)",
+  "Defixus — Minecraft anticheat + kaynak denetçisi; Meteor-client çağında AC tarafı."
+ ],
+ "_sahne_Habbo_Hotel": [
+  "SAHNE (Habbo Retro)",
+  "Habbo Hotel retro sahnesi: 424 repo — Arcturus (açık kaynak sunucu) + Uber/Plus emulator aileleri. Flash sonrası HTML5 döneminde bile aktif."
+ ],
+ "_sahne_Genshin_Impact": [
+  "SAHNE (HoYo)",
+  "Genshin Impact: 984 repo! Akebi-GC (arşiv), Grasscutter özel SUNUCU, mitmproxy protokol araçları — HoYo ekosistemi GitHub'ın en büyük modern hile/PS sahnesi."
+ ],
+ "_sahne_Minecraft_cheat": [
+  "SAHNE (MC hile)",
+  "Minecraft hile ekosistemi: 373 yeni repo — Meteor/Pantheon/Ares clientlar, Baritone bot, qemu-patched, Yuri; belki de en olgun açık-kaynak hile laboratuvarı."
+ ],
+ "Miscelanous/HabboBOT": [
+  "Clientless (Habbo!, ÖZGÜN, KEŞFEDİLMEMİŞ)",
+  "HabboBOT — HABBO CLIENTLESS bot (ES sahne: 'fix de otro sourcecode de clientless habbo')! Tarayıcı otel MMO'sunda istemcisiz bağlantı — clientless ailesinin az bilinen üyesi."
+ ],
+ "stormcoph/LuminaClient": [
+  "Cheat Client (Minecraft, ÖZGÜN)",
+  "Lumina Client — '1.19'un en iyi' cheat istemcisi; Meteor ekosisteminin yeni nesli."
+ ],
+ "easonxu3816-commits/MINECRAFT-JAVA-UNFIXED-C": [
+  "Exploit Arşivi (Minecraft, ÖZGÜN)",
+  "Minecraft Java UNFIXED cheat/exploit koleksiyonu — yamanmamış açıkların arşivi."
+ ],
+ "JourneyUntoStorm782/minecraft-bedrock-hacked": [
+  "Cheat (MC Bedrock, ÖZGÜN)",
+  "Minecraft Bedrock hile client — Java dışı MC'nin hile tarafı."
+ ],
+ "isLumo/LumoAiDetector": [
+  "Anti-Cheat AI (Minecraft, ÖZGÜN)",
+  "Lumo AI Detector — AI tabanlı Minecraft hile tespiti; AC tarafının yeni nesil silahı."
+ ],
+ "MC-Replay/MC-Replay": [
+  "Packet Replay (Minecraft, ÖZGÜN)",
+  "MC-Replay — Minecraft ağ PAKET yakalama + yeniden oynatma! Oyun içi replay sistemlerinin altında yatan mimari."
+ ],
+ "bencvt/McPacketSniffer": [
+  "Packet Sniffer (Minecraft, ÖZGÜN)",
+  "İstemci tarafı Minecraft paket dinleyici — protokol analizinin temel aracı."
+ ],
+ "barneygale/rex": [
+  "Packet Sniffer (Minecraft, ÖZGÜN)",
+  "rex — Minecraft paket sniffer'ı; protokol kütüphanesi yazarından (barneygale)."
+ ],
+ "wvffle/minecraft-packet-debugger": [
+  "Packet Debugger (Minecraft, ÖZGÜN)",
+  "MC paket hata ayıklayıcı — opcode/alan incelemesi."
+ ],
+ "xKumorio/Minecraft-Packet-ID-Reference": [
+  "Protokol Referansı (MC, ÖZGÜN)",
+  "TÜM Minecraft paket ID'lerinin kapsamlı referansı — protokol RE'nin ansiklopedisi."
+ ],
+ "YvanMazy/TransferProxy": [
+  "Proxy (Minecraft, ÖZGÜN)",
+  "İlk Transfer paketi kullanan MC proxy — yeni protokol özelliğiyle sunucu aktarımı."
+ ],
+ "DebitCardz/packet-logger": [
+  "Packet Logger (Minecraft, ÖZGÜN)",
+  "Gelen/giden paket analizi — sunucu-istemci diyaloğunun izini sürer."
+ ],
+ "MCPI-Revival/MCBES": [
+  "Protokol Köprüsü (MC, ÖZGÜN)",
+  "MCPI-Revival — Minecraft Pi/Bedrock köprüsü proxy + paket çevirici."
+ ],
+ "TheMode/Paxy": [
+  "Proxy (Minecraft, ÖZGÜN)",
+  "Paxy — paket çevirisine odaklı MC Java proxy."
+ ],
+ "The-Steambird/charlotte": [
+  "Araç (Genshin, ÖZGÜN)",
+  "Charlotte — GI-cutscene'in GUI devamı; Genshin film/asset araçları ailesi."
+ ],
+ "Bram1903/AntiHealthIndicator": [
+  "Anti-Cheat (Minecraft, ÖZGÜN)",
+  "AntiHealthIndicator — sağlık göstergesi sızıntısını kapatan AC aracı; 'fairness' odaklı."
+ ],
+ "jtJava/Titanium": [
+  "Anti-Cheat (Minecraft, ÖZGÜN)",
+  "Titanium — zararlı paketleri engelleyen plugin; MC AC ekosistemi."
+ ],
+ "ArkFlame/HamsterAPI": [
+  "Packet API (Minecraft, ÖZGÜN)",
+  "HamsterAPI — paket okuma/yazma için kolay API; MC protokol programlamanın kütüphanesi."
+ ],
+ "ThomasOM/Pledge": [
+  "Packet API (Minecraft, ÖZGÜN)",
+  "Pledge — Bukkit transaction API; hangi paketin ne zaman geleceğini TAHMİN etme — protokol zamanlaması."
+ ],
+ "ADEMOLA200/Switch-Emulator-Mod-Database": [
+  "Hile DB (Switch Emu, ÖZGÜN)",
+  "Switch emülatör mod/hile veritabanı — 2.497 dosya! Yuzu/Ryujinx sonrası emülatör hile arşivi."
+ ],
+ "HoaNgocTram/Source_Gunz_Steam_UI": [
+  "Kaynak Sızıntısı (GunZ!, ÖZGÜN)",
+  "GunZ the Duel STEAM sürümü kaynak kodu — temiz/optimize! Efsanevi 3rd-person aksiyon MMO'nun kaynağı (198 dosya)."
+ ],
+ "HoaNgocTram/DesperateGunzCleanSource2025": [
+  "Kaynak Sızıntısı (GunZ, ÖZGÜN)",
+  "GunZ 'Desperate' temiz kaynak 2025 — sürekli güncellenen sürüm (117 dosya)."
+ ],
+ "Kingswow/WNC": [
+  "Sunucu (WoW, AzerothCore)",
+  "WNC — tam açık kaynak AzerothCore tabanı; CN sahnesinden."
+ ],
+ "dimacotorobai/DeadSpaceTrainer": [
+  "Trainer (Dead Space, ÖZGÜN)",
+  "Dead Space Remake trainer (15 dosya) — godmode/infinite kaynak ailesi."
+ ],
+ "antokebabDEV/bot-fivem-finders": [
+  "Bot (FiveM, TR, ÖZGÜN)",
+  "FiveM finder botu — TR geliştirici! FiveM sunucu keşif otomasyonu."
+ ],
+ "FebryAja/bisu-fivem-bot": [
+  "Bot (FiveM, ÖZGÜN)",
+  "Bisu — FiveM bot ailesinden; RP sunucu otomasyonu."
+ ],
+ "krajevsky/metin2-playerbots-advanced-webpa": [
+  "Bot (Metin2, WebPanel!, ÖZGÜN)",
+  "Metin2 PLAYERBOTS + gelişmiş WEB PANEL — 4.367 dosya! AI dolgu-oyuncu (playerbot) sistemlerinin en kapsamlı paketi."
+ ],
+ "StonedModder/Aurora-JTAG-RGH-Trainer-Pack-Repo": [
+  "Trainer Paketi (XBOX JTAG/RGH!, ÖZGÜN)",
+  "Aurora — Xbox 360 JTAG/RGH için TOPLU trainer paketi (632 dosya)! Konsol hile sahnesinin arşiv deposu."
+ ],
+ "RDX-Sci01/HEN-PPSA-Cheats": [
+  "Hile Arşivi (PS4 HEN!, ÖZGÜN)",
+  "PS4 HEN (homebrew enabler) PPSA-filtreli bilinen hileler aynası (697 dosya) — konsol hile ekosisteminin PS4 kolu."
+ ],
+ "parthigpm123/CheatCode_pcsx2": [
+  "Hile Arşivi (PCSX2, ÖZGÜN)",
+  "PCSX2 (PS2 emülatör) hile kodu arşivi (581 dosya) — emülatör hile veritabanları ailesinden."
+ ],
+ "anggorodhanumurti/themaphack": [
+  "Mod Menü (MLBB!, ÖZGÜN)",
+  "THE MAP HACK — Mobile Legends BB için unbanned modmenu (300 dosya)! Mobil MOBA hile sahnesinin EN agresif örneği."
+ ],
+ "zC4sTr0/cheatmatrix-gunbound": [
+  "Hile Araştırması (Gunbound, ÖZGÜN)",
+  "Gunbound hile araştırması — CheatMatrix; sunucu doğrulaması olan oyunlarda hile mimarisi üzerine doküman + kod."
+ ],
+ "bobbuilder123/AssaultCubeExternalBobBuilder": [
+  "Hile (AssaultCube, ÖZGÜN)",
+  "AssaultCube DIŞ aimbot+ESP (249 dosya) — AC eğitim sahnesinin klasik hedefindeki tam istemci."
+ ],
+ "teamallgit/story-mode-imgui-cheat": [
+  "Hile (TJoC:R, ImGui, ÖZGÜN)",
+  "The Joy of Creation: Reborn için ImGui hile istemcisi (325 dosya) — Unreal Engine indie korku sahnesi."
+ ],
+ "PointOfPressure/sunset-client": [
+  "Cheat Client (Minecraft, ÖZGÜN)",
+  "Sunset Client — Horizon'un ilk hile istemcisi (220 dosya); MC cheat client ekosisteminin yeni üyesi."
+ ],
+ "xfgryujk/CheatingTutorial": [
+  "EĞİTİM (Cheat yapımı, CN, ÖZGÜN)",
+  "Çince 'oyun modifier yapımı TUTORIAL' örnek kodları — hile geliştirme eğitiminin CN kanonu (89 dosya)."
+ ],
+ "kakbot/kakhookv1": [
+  "Hile Bot (GNU/Linux!, ÖZGÜN)",
+  "kakhook — GNU/LINUX için açık kaynak hile botu! Linux'ta oyun hilesi yazmanın nadir örneği (70 dosya)."
+ ],
+ "dekus/fivembypass": [
+  "Bypass (FiveM, ÖZGÜN)",
+  "FiveM payload launcher bypass — C++ yazılmış; RP platformunun AC'ini atlatma denemesi (60 dosya)."
+ ],
+ "CheataClient/CheataClientSrc": [
+  "Cheat Client (Minecraft, ÖZGÜN)",
+  "Cheata Client — MC 1.9 açık kaynak hack client kaynak kodu (60 dosya)."
+ ],
+ "Physical-Science-Academy/NoCheatPlus": [
+  "Anti-Cheat (Minecraft, KLASİK)",
+  "NoCheatPlus — MC AC efsanesi (fork/kurumsal mirror); AC tarihinin köşe taşı (148 dosya)."
+ ],
+ "philipp-kurz/Metin2-Bot": [
+  "Bot (Metin2, Python, ÖZGÜN)",
+  "Metin2 Python botu — otomatik algılama + davranış; 36⭐ bağımsız TR/DE sahne eseri."
+ ],
+ "uoinfusion/Infusion": [
+  "Asistan (UO, ÖZGÜN, KLASİK)",
+  "Infusion — Ultima Online asistanı (Inject/Razor ailesi)! Assist client'ların modern üyesi; UO otomasyonunun 25 yıllık geleneği."
+ ],
+ "ScriptB3ast/razor-enhanced": [
+  "Script Seti (UO, ÖZGÜN)",
+  "Razor Enhanced launcher scriptleri — UO asistan ekosisteminin Python'lu kolu."
+ ],
+ "PatrickSpemann/PoEFlaskScript": [
+  "Makro (PoE, AHK, ÖZGÜN)",
+  "PoE flask AutoHotkey scripti — 'one-button flask' makrolarının AC'ye yakalanmayan (gri bölge) üyesi."
+ ],
+ "Jaksuhn/SomethingNeedDoing": [
+  "Macro Engine (FFXIV!, ÖZGÜN)",
+  "SomethingNeedDoing — FFXIV makro genişletme + Lua scripting motoru! Crafting otomasyonunun çekirdeği; ACT ailesinin yanındaki makro bacağı."
+ ],
+ "Bahnzo/POE-ItemInfo": [
+  "Script (PoE, ÖZGÜN)",
+  "PoE Item Info script güncellemesi — item fiyatları/overlay; bot-assist araç zinciri."
+ ],
+ "agnjunio/albion-killbot": [
+  "Discord Bot (Albion, ÖZGÜN)",
+  "Albion kill istatistik Discord botu — API tabanlı oyun-dışı otomasyon kolu."
+ ],
+ "RuneStar/cs2-scripts": [
+  "Script (OSRS!, ÖZGÜN)",
+  "Old School RuneScape CS2 (client-script) arşivi — RS'ın gömülü script sisteminin dökümü."
+ ],
+ "FinalTwist/Ultima-Adventures": [
+  "Sunucu Paketi (UO, ÖZGÜN)",
+  "Ultima Odyssey fork'u — UO custom shard paketi; PS sahnesinin katmanlarından."
+ ],
+ "NabBot/Galarzaa90": [
+  "Discord Bot (Tibia, ÖZGÜN)",
+  "NabBot — Tibia sunucuları için Discord botu; karakter takibi + ölüm bildirimi (54⭐)."
+ ],
+ "AlexR32/Parvus": [
+  "Script Hub (Roblox!, ÖZGÜN)",
+  "Parvus — ücretsiz Roblox SCRIPT HUB (77⭐)! Exploit executor'lara yüklenen hazır hile scriptlerinin en bilinen açık kaynağı."
+ ],
+ "papernikky/Roblox-Offset-Guides-for-educat": [
+  "Offset Rehberi (Roblox, ÖZGÜN)",
+  "Roblox offset rehberleri — istemci bellek düzeni dökümanı (79⭐); 'eğitim amaçlı' etiketiyle RE içeriği."
+ ],
+ "whfhhgfh/Internal-Function-Atlas": [
+  "RE Referansı (Roblox, ÖZGÜN)",
+  "Roblox Dahili Fonksiyon Atlası — istemcinin gizli API yüzeyinin haritası (70⭐)."
+ ],
+ "cowboysugma/roblox-grow-a-garden-auto-farm": [
+  "Auto-Farm (Roblox, ÖZGÜN)",
+  "Grow a Garden otomatik farm scripti — 2025-26'nın en popüler Roblox oyununda tam otomasyon."
+ ],
+ "bkl17/MM2-Shadow-Compendium": [
+  "Script Hub (Roblox MM2, ÖZGÜN)",
+  "Murder Mystery 2 script derlemesi — silah/knife otomasyonu + ESP."
+ ],
+ "Anaminus/roblox-library": [
+  "Kütüphane (Roblox, KLASİK)",
+  "Anaminus (rbxapi yazarı) modül/script arşivi — Roblox RE'nin tarihî kaynağı."
+ ],
+ "liomelly/redENGINE-FiveM": [
+  "Executor+Spoofer (FiveM!, ÖZGÜN)",
+  "redENGINE — FiveM Lua EXECUTOR + HWID SPOOFER! Hile + kimlik gizleme ikilisi; RP sahnesinin en tartışmalı aracı (56 güç)."
+ ],
+ "matiaspalmac/fivem-security-audit": [
+  "Güvenlik Denetimi (FiveM, ÖZGÜN)",
+  "FiveM dupe/malware denetimi — 'parayı bul, malware değil' yaklaşımı; sunucu sahiplerinin dupe avı aracı."
+ ],
+ "nova2205/MossShield-Anticheat": [
+  "Anti-Cheat (FiveM, ÖZGÜN)",
+  "MossShield — FiveM için AC; hile-AC silah yarışının PS platformundaki hattı."
+ ],
+ "Deimos-Wizard101/Deimos-Wizard101": [
+  "Exploit Aracı (Wizard101!, ÖZGÜN)",
+  "Deimos — Wizard101 açık kaynak EXPLOIT aracı: otomatik bot + wizard çekirdek modülleri; çocuk MMO'sunda ciddi RE sahnesi."
+ ],
+ "AlSch092/The-X.ploit.-Files": [
+  "Exploit Dokümantasyonu (ToS, ÖZGÜN)",
+  "Tree of Savior yüksek/düşük seviye exploit dökümanları — hangi açıkların nasıl sömürüldüğünün ansiklopedisi."
+ ],
+ "MasterShed54/World-of-Warcraft-Multihack-2": [
+  "Multihack (WoW, ÖZGÜN)",
+  "WoW 2026 multihack — Warden'lı oyunda pazarlanan 'undetected' ailesinin açık GitHub karşılıkları."
+ ],
+ "IBeam1209/pokeplus-nexus": [
+  "Auto-Bot (PokeMMO, ÖZGÜN)",
+  "PokePlus — PokeMMO akıllı auto-catch + battle botu; Pokemon MMO otomasyonunun yeni nesli."
+ ],
+ "YimMenu-Lua/Samurais-Scripts": [
+  "Script Base (GTA V, ÖZGÜN)",
+  "YimMenu (GTA V mod menu) Lua script tabanı — eğlence amaçlı mod menü ekosisteminin yazılım kolu."
+ ],
+ "vaitrex/FIVEM-Cheat-with-Lua-Executor-and-dupe": [
+  "SPAM AİLESİ (FiveM, ~20 kopya hesap)",
+  "İHBAR: 'FIVEM-Cheat-with-Lua-Executor-and-dupe' şablonu ~20 hesapta birebir kopyalanmış (vaitrex/leesdy99/cluelimsy/asshetys9/addelky/tzxdevs/mrcrowld/lampage3/jamemood/crazylurre/calliners/call1neus/nestlight/nellishs/mollyland/hennelys/changessy). Muhtemelen malware dağıtan sahte 'undetected' pazarlama şablonu — kullanıcıyı indirmeye yönlendirme. Katalogda TESPİT EDİLDİ, kullanıcı bilgilendirilmeli."
+ ],
+ "jimmyshots/redENGINE-FiveM": [
+  "KOPYA (redENGINE spam ailesi)",
+  "redENGINE-FiveM şablonunun kopya hesaplarından (liomelly/hellafines/arlettiny/runnyeps/nixxywors) — özgün not liomelly/redENGINE-FiveM'de."
+ ],
+ "secretlynxcherish/Warframe-Executor-2026": [
+  "Executor (Warframe, ÖZGÜN şüpheli)",
+  "Warframe executor 2026 — şablon benzeri; incelemede malware işareti olabilir, 'indirme çağrısı' kalıbında."
+ ],
+ "Equalizer1992/Fivem-Anti-Aimbot-Anti-Wallhac": [
+  "Anti-Cheat (FiveM, ÖZGÜN)",
+  "HUNK-AC — FiveM için gelişmiş anti-aimbot + anti-wallhack! Hile-AC yarışının PS tarafındaki açık cephe."
+ ],
+ "0x19452/DF-Cheat": [
+  "Hile (Delta Force!, ÖZGÜN)",
+  "Delta Force (2024 TI) hilesi — Wallhack/Aimbot/OBS-bypass! Yeni nesil FPS'te AC atlatma paketi."
+ ],
+ "glambit225/NebulaSurge": [
+  "Hile (CrossFire, ÖZGÜN şüpheli)",
+  "CrossFire ESP 'ücretsiz indir' şablonu — muhtemelen indirme tuzağı."
+ ],
+ "dongqiang123456/Best-Elsword-Leaks": [
+  "Leak Arşivi (Elsword, ÖZGÜN)",
+  "Elsword hile leak'lerinin 'en iyi reposu' — KoG'un AC'li oyununda derlenmiş sızıntılar."
+ ],
+ "sergsi-eng/archeage-dll-opcode-research": [
+  "OPCODE Araştırması (ArcheAge!, ÖZGÜN)",
+  "ArcheAge DLL OPCODE research — paket operasyonlarının RE dökümü; clientless geliştiricinin ön çalışması!"
+ ],
+ "wallski/fishbot": [
+  "Fishbot (WoW, ÖZGÜN)",
+  "WoW otomatik balık scripti — balıkçılık botlarının minimal örneği."
+ ],
+ "ervindobri/Metin2FishBot-Old-version": [
+  "Fishbot (Metin2, ÖZGÜN)",
+  "Metin2 balık botu eski sürüm — sahne arşiv değeri."
+ ],
+ "Maxime633/aimbot-roblox": [
+  "Aimbot (Roblox, ÖZGÜN)",
+  "Tüm platformlarda çalışan Roblox aimbot — executor tabanlı nişan otomasyonu."
+ ],
+ "BEdidAKOhy/Lost-ArkBLACKk": [
+  "Hile (Lost Ark, ÖZGÜN şüpheli)",
+  "Lost Ark hack/script etiket deposu — şablon şüphesi, incelemede."
+ ],
+ "leaksru/cod-warzone-cheat": [
+  "Leak (CoD Warzone, ÖZGÜN şüpheli)",
+  "Battlelog VIP Warzone cheat leak'i — PAID hile pazarının GitHub'a taşınan kopyaları."
+ ],
+ "ElJaviLuki/amigo-baboso": [
+  "CE Modifikasyonu (Anti-Tespit!, ÖZGÜN)",
+  "amigo-baboso — CHEAT ENGINE'in BYPASS modifikasyonu (214 dosya)! CE tespitini atlatan fork; memory-hacking araç zincirinin en güncel halkası."
+ ],
+ "miyakejima/black-desert-client-research": [
+  "RE Araştırması (BDO!, ÖZGÜN)",
+  "Black Desert istemci RUNTIME özellik araştırması (71 dosya) — BDO'nun XIGNCODE3'üne karşı RE dökümanı; KMMO AC savaşının cephe raporu."
+ ],
+ "nixaa-git/exodia": [
+  "Internal Hack (Growtopia, ÖZGÜN)",
+  "exodia — Growtopia INTERNAL aracı (86 dosya); oyun-içi enjeksiyonla çalışan tam istemci."
+ ],
+ "jaiverma/headshot": [
+  "Trainer (AssaultCube, ÖZGÜN)",
+  "headshot — AssaultCube aimbot+ESP trainer'ı (199 dosya); eğitim hedefi oyunda tam istemci."
+ ],
+ "bietiekay/CT2Trainer": [
+  "Araç (Cheat Table → Trainer, ÖZGÜN)",
+  "CT2Trainer — Cheat Table'ı TEMİZ ODAKLA trainer'a çeviren derleyici (168 dosya); CE ekosisteminin üretim aracı."
+ ],
+ "RohanExploit/RohanExploit-Cancer-Recurrence-Pr": [
+  "Exploit Paketi (Rohan!, ÖZGÜN)",
+  "RohanExploit — Rohan MMO exploit paketi ('Cancer Recurrence' sürümü); PS sahnesinde dolaşan exploit derlemeleri."
+ ],
+ "tafit15/C4USMultiHack-Metin2": [
+  "Multihack (Metin2, ÖZGÜN)",
+  "C4US MultiHack'in başka kopyası (62 dosya) — Metin2 multihack ailesinin yaygınlığını doğruluyor."
+ ],
+ "Trenmash/KF-FiveM-External-DLL-Hack-FULL-Featu": [
+  "Hile DLL (FiveM, ÖZGÜN)",
+  "KF FiveM external DLL — custom offset'lerle tam özellikli hile (159 dosya)."
+ ],
+ "CoolMineman/CheaterDeleter": [
+  "Anti-Cheat (Minecraft, ÖZGÜN)",
+  "CheaterDeleter — MC sunucu-tarafı AC (110 dosya); hile-AC yarışının sunucu bacağı."
+ ],
+ "xref2000/BananaInternal": [
+  "Internal (Banana Shooter, ÖZGÜN)",
+  "BananaInternal — rage cheat (47 dosya); Source-engine tarzı küçük FPS'te internal mimari örneği."
+ ],
+ "towbes/ffxi": [
+  "Addon Arşivi (FFXI Windower, ÖZGÜN)",
+  "FFXI Addons/Scripts arşivi — Windower4 ekosisteminin bağımsız deposu; oyun-içi otomasyonun Lua kanonu."
+ ],
+ "CRSD-Lau/Gearswap": [
+  "Otomasyon (FFXI GearSwap, ÖZGÜN)",
+  "GearSwap Lua scriptleri — ekipman değiştirme otomasyonu; FFXI'in resmi-toleranslı 'hile-gri' katmanı."
+ ],
+ "freezeoverride/FFXI-Skilling": [
+  "Makro (FFXI AHK, ÖZGÜN)",
+  "FFXI AutoHotkey skilling scriptleri — skill grind otomasyonu."
+ ],
+ "Farside80/dupefind": [
+  "DUPE ARACI (FFXI!, ÖZGÜN)",
+  "dupefind — FFXI DUPE (çiftleme) BULUCU addon! Item çoğaltma istismarlarını tespit eden araç; dupe sözcüğünün en net örneği."
+ ],
+ "TreeFidyDad/ffxi-jarvis": [
+  "Asistan (FFXI, ÖZGÜN)",
+  "FFXI Jarvis — self-hosted asistan bot; sesli/ses-siz komut katmanı."
+ ],
+ "NordicSnow/FFXIV-Login-Monitor": [
+  "İzleyici (FFXIV, ÖZGÜN)",
+  "FFXIV giriş monitörü — sunucu kuyruk durumunu izleyen betik."
+ ],
+ "jubk/ffxi-gearswap": [
+  "Script Seti (FFXI, ÖZGÜN)",
+  "GearSwap script koleksiyonu — iş tanımı bazlı otomatik gear yüklemeleri."
+ ],
+ "redshirtfan1337/fortnite-ioctl-base-and-us": [
+  "Hile Base (Fortnite, Driver, ÖZGÜN)",
+  "Fortnite ioctl tabanı + driver — kernel-seviye iletişimle çalışan hile iskeleti; BattlEye/EAC çağında driver katmanı şart."
+ ],
+ "dano20zombie/FortUpdater": [
+  "Offset Güncelleyici (Fortnite, ÖZGÜN)",
+  "FortUpdater — Fortnite offset'lerini OTOMATİK GÜNCELLEYEN araç; her yamada kırılan hilelerin bakım hattı (40⭐)."
+ ],
+ "Zetolac/FortniteOffsetsAndSigs": [
+  "Offset/Sig Arşivi (Fortnite, ÖZGÜN)",
+  "Fortnite imza + offset koleksiyonu — UE RE'nin ham veri tabanı (29⭐)."
+ ],
+ "dtzdev/offsets": [
+  "Offset Arşivi (Çoklu Oyun, ÖZGÜN)",
+  "Birçok oyunun offset'leri — evrensel offset merkezi (23⭐)."
+ ],
+ "NeoniteDev/NeoPackets": [
+  "Packet Replay (Fortnite!, ÖZGÜN)",
+  "NeoPackets — Fortnite PAKET YENİDEN OYNATMA UDP sunucusu PoC! Neonite (özel sunucu) ekosisteminin protokol kolu."
+ ],
+ "Pleasant-exe/Destiny-2-Solo-lobby": [
+  "Lobi Aracı (Destiny 2, ÖZGÜN)",
+  "D2 Solo Lobby — matchmaking'i devre dışı bırakıp yalnız oynama scripti (60⭐); 'soft-toy' kategorisinde AC-gri araç."
+ ],
+ "sheriyuo/d2-ruin-farm": [
+  "Farmbot (Destiny 2!, ÖZGÜN)",
+  "Warlord's Ruin otomatik farm scripti — D2 zindan farm otomasyonu."
+ ],
+ "Zackanimates08/Open-Aimbot": [
+  "Aimbot (Universal, ÖZGÜN)",
+  "Open Aimbot — evrensel açık kaynak nişan botu; çok oyuna uyarlanan şablon (16⭐)."
+ ],
+ "EZFNDEV/FortniteSniffer": [
+  "Packet Sniffer (Fortnite, ÖZGÜN)",
+  "Fortnite trafiğini kaydeden sniffer — protokol RE'nin giriş aracı (18⭐)."
+ ],
+ "ryzom/ryzomcore": [
+  "AÇIK KAYNAK MMO (Ryzom Core!, KLASİK)",
+  "Ryzom Core — MMO'nun TAM kaynak kodu (istemci+sunucu) 2010'dan beri halka açık! Açık kaynak MMO tarihinin en büyük tesisi; Winch Gate'in hediyesi."
+ ],
+ "milankragujevic/MyGoBot.org-Server-Emula": [
+  "Sunucu Emu (Pokemon GO!, ÖZGÜN)",
+  "MyGoBot sunucu emülatörü — PoGo bot sahnesinin backend taklidi; Niantic protokolünün topluluk çözümü."
+ ],
+ "cpappas213/meridian59-llm-bot": [
+  "LLM Bot (Meridian 59!, ÖZGÜN)",
+  "İLK grafik MMORPG'de (1996) LLM tabanlı bot — tarihi oyun + modern AI buluşması!"
+ ],
+ "davidroyo/sixpackbot": [
+  "Bot (DarkOrbit!, ÖZGÜN)",
+  "SixPack — DarkOrbit botu; Bigpoint browser MMO'sunun efsane bot ailesinden."
+ ],
+ "N0rule/Tortodrone": [
+  "Sunucu (Spiral Knights PS, ÖZGÜN)",
+  "Tortodrone — Spiral Knights özel sunucu projesi; SEGA'nın kapanan oyununun dirilişi."
+ ],
+ "MalekZaidi/HaxballHeadlessBot": [
+  "Bot (Haxball, ÖZGÜN)",
+  "Haxball headless bot — TR klasiği futbol oyununun node-tabanlı otomasyonu."
+ ],
+ "AnkuLua/LineageW": [
+  "Bot (Lineage W, Lua, ÖZGÜN)",
+  "AnkuLua ile Lineage W otomasyonu — mobil KMMO'da görüntü-tabanlı Lua bot yaklaşımı."
+ ],
+ "korleinster/kakao-openchat-gamebot": [
+  "Bot (L2M/Kakao, ÖZGÜN)",
+  "Kakao openchat oyun botu — Lineage 2M sahne bağlantılı, Kore platform ekosistemi."
+ ],
+ "JorNuclearstream/osrs-gui-bots-respocket": [
+  "Bot (OSRS GUI, ÖZGÜN)",
+  "OSRS GUI bot paketi — RuneLite-adjacent otomasyon."
+ ],
+ "flyergo/PSO2Scripts": [
+  "Script (PSO2, ÖZGÜN)",
+  "PSO2 scriptleri — Phantasy Star Online 2 otomasyon/araç kalıntıları."
+ ],
+ "canekremdura/metin2-tr-clientless-market-s": [
+  "CLIENTLESS (Metin2 TR!, ÖZGÜN, TR)",
+  "Metin2 TR için PYTHON CLIENTLESS araç kiti — pazar yeri otomasyonu! TR geliştiriciden; clientless sahnesinin en güncel yerli örneği."
+ ],
+ "myjumperlp-byte/wow-farmbot": [
+  "HEADLESS FARM (WoW 3.3.5a!, ÖZGÜN)",
+  "WoW 3.3.5a HEADLESS farming — istemciyi açmadan sunucu protokolüyle farm! Clientless yaklaşımın PS sahne uygulaması."
+ ],
+ "julianperrott/WowClassicGrindBot": [
+  "Grindbot (WoW Classic, ÖZGÜN)",
+  "WoW Classic grind botu — 47 güç; klasik seviye çekme otomasyonu."
+ ],
+ "matzyyy/Growtopia-Autofarm": [
+  "Autofarm (Growtopia PNB, ÖZGÜN)",
+  "Growtopia AutoFarm (PNB) — 'şu an ücretsiz'; Bypass paketli farm botu."
+ ],
+ "urpo3/Genta-Hax": [
+  "Multibot (Growtopia, ÖZGÜN)",
+  "Genta Hax — modern gelişmiş multibot + auto farm; Growtopia hile ekosisteminin旗舰 (amiral) aracı."
+ ],
+ "LaurentColpaert/farmbot_metin2": [
+  "Farmbot (Metin2, ÖZGÜN)",
+  "Metin2 farm botu — bağımsız (37 güç)."
+ ],
+ "pepperthrift643/anime-vanguards-autofarm-s": [
+  "Autofarm (Roblox Anime Vanguards, ÖZGÜN)",
+  "Anime Vanguards (Roblox) auto-farm scripti — 2025-26 trend oyunlarının otomasyonu."
+ ],
+ "EnchanterCorridor/albion-modmenu": [
+  "Mod Menü (Albion, RU sahnesi, ÖZGÜN)",
+  "Albion Online RU 'новый софт' mod menüsü — RU pazarının GitHub yansıması."
+ ],
+ "NotAma666/GABB-secured": [
+  "Multibot (Growtopia GABB, ÖZGÜN)",
+  "GABB secured — Growtopia Auto-Buy-Bot'un ekstra korumalı sürümü; pazar botu ailesi."
+ ],
+ "blancos13/Growtopia-Multibot-Lua": [
+  "Multibot (Growtopia Lua, ÖZGÜN)",
+  "Growtopia Lua multibot — 'AutoFarm uygulamaları için ödeme yapmayın' manifestosuyla ÜCRETSİZ alternatif."
+ ],
+ "DogusMaster/Bucketware-Fixed-Growtopia-aut": [
+  "Autofarm (Growtopia Bucketware, ÖZGÜN)",
+  "Bucketware düzeltilmiş sürüm — GT farm botunun TR topluluk bakımı."
+ ],
+ "nimbus514/grace-roblox-autofarm-script": [
+  "Autofarm (Roblox, ÖZGÜN)",
+  "Grace — Roblox auto-farm script ailesinden."
+ ],
+ "Zackanimates08/Open-Aimbot-tail": [
+  "Aimbot (Universal, ÖZGÜN)",
+  "Open Aimbot evrensel nişan botu — kapanış notu: çoklu oyun şablonu."
+ ],
+ "Taiga74164/SLA-Cheeto": [
+  "Hile (Solo Leveling:ARISE!, ÖZGÜN)",
+  "SLA-Cheeto — Solo Leveling: ARISE (Netmarble, 2024) için CE-tabanlı hile (120 dosya)! Yeni nesil KMMO-mobile hile sahnesi."
+ ],
+ "Taiga74164/SAOIF-Cheeto": [
+  "Hile (SAO: Integral Factor!, ÖZGÜN)",
+  "SAOIF-Cheeto — Sword Art Online: Integral Factor hilesi (60 dosya); aynı yazardan — anime-mobil hile nişi."
+ ],
+ "8qlw/libmem": [
+  "KÜTÜPHANE (Game Hacking, ÖZGÜN, ARAÇ)",
+  "libmem — C/C++/Rust için GELİŞMİŞ OYUN HACKLEME KÜTÜPHANESİ (38 dosya)! Memory read/write/injection soyutlaması; hile geliştiricilerin ortak zemini."
+ ],
+ "bobbuilder123/AssaultCubeInternalBobBuilder": [
+  "Internal (AssaultCube, ÖZGÜN)",
+  "AC için tam özellikli INTERNAL aimbot (262 dosya!) — external kardeşinin internal ikizi; eğitim sahnesinde iki mimarinin de kanonu."
+ ],
+ "Master-Dream404/Cidia-Rust-Cheat": [
+  "Hile (Rust, External, ÖZGÜN)",
+  "Cidia — Rust external hile (aimbot+ESP, 86 dosya); Rust'un EAC'ine karşı external yaklaşım."
+ ],
+ "ByeTheng/ModernWarfare2-Cpp-External": [
+  "Hile (MW2, C++ External, ÖZGÜN)",
+  "MW2 DLL external hile (86 dosya) — CoD sahnesinin C++ external şablonu."
+ ],
+ "N3agu/drakensang-internal": [
+  "Internal (Drakensang!, ÖZGÜN)",
+  "Drakensang Online için C++ internal hile (46 dosya) — Bigpoint'in tarayıcı-istemci MMO'sunda DWARF/opcode RE örneği."
+ ],
+ "ZxPwdz/CrxMem": [
+  "Araç (CE-benzeri, ÖZGÜN)",
+  "CrxMem — Cheat Engine'den ilhamlı AÇIK KAYNAK memory editor (27 dosya); CE alternatifleri hattı."
+ ],
+ "1970284421/AC_CHEAT": [
+  "Internal (AssaultCube, ÖZGÜN)",
+  "AC 1.3.0 internal hile — CN geliştiriciden; AssaultCube'un eğitim-hedef statüsünü CN'ye taşır."
+ ],
+ "z-yuxie/AirtestScriptsForArknights": [
+  "Otomasyon (Arknights, Airtest, CN, ÖZGÜN)",
+  "AirtestScripts — NetEase AirtestIDE ile Arknights otomasyonu (75⭐)! CN görüntü-tabanlı otomasyon yaklaşımının temsilcisi."
+ ],
+ "RedDeadDepresso/BAAuto": [
+  "Otomasyon (Blue Archive!, ÖZGÜN)",
+  "BAAuto — Blue Archive otomatik script (41⭐); MAA'dan ilhamlı — mobil anime oyunlarında görüntü-otomasyon dalgası."
+ ],
+ "org-org-org/Script": [
+  "Otomasyon (HoYo çoklu, 按键精灵, CN, ÖZGÜN)",
+  "按键精灵 (Anjian Jingling) tabanlı Genshin/HSR/ZZZ/BH3 scriptleri (38⭐) — CN'nin klavye-makro klasiği; resmi-toleranslı gri bölge."
+ ],
+ "Hawaii-ol/arknights_minor_bypass": [
+  "Bypass (Arknights!, ÖZGÜN)",
+  "Arknights minor bypass scriptleri — integrity kontrolünü atlatma; mobil oyunlarda AC-bypass ailesinin CN örneği."
+ ],
+ "ChaomengOrion/Arknights-Assist": [
+  "Otomasyon (Arknights, FRIDA!, ÖZGÜN)",
+  "Arknights asistan — FRIDA ile runtime hook! Görüntü değil DLL-enjeksiyon tabanlı otomasyon; mobil RE'nin aracı."
+ ],
+ "MUN1Z/MBot": [
+  "Bot (Tibia, C#, BR!, ÖZGÜN)",
+  "MBot — C# ile Tibia botu (BR geliştirici)! Tibia BR sahnesinin yerli üretimi."
+ ],
+ "Raggaer/tiger": [
+  "Discord Bot (OpenTibia!, ÖZGÜN)",
+  "tiger — OpenTibia sunucuları için Discord botu; OT ekosisteminin altyapı katmanı."
+ ],
+ "Marahin/letter-bot": [
+  "Discord Bot (Tibia, ÖZGÜN)",
+  "letter — Tibia respawn rezervasyon botu; oyun-dışı otomasyon kolu."
+ ],
+ "canaria3406/skport-auto-sign": [
+  "Otomasyon (Arknights SK, ÖZGÜN)",
+  "Arknights SK port otomatik kayıt scripti — bölge/istasyon otomasyonu."
+ ],
+ "GamerNoTitle/ArknightsInfrastructureSchedu": [
+  "Asistan (Arknights 基建, CN, ÖZGÜN)",
+  "方舟基建排班助手 — base (基建) vardiya planlayıcı; CN'nin oyun-içi ekonomi otomasyonu."
+ ],
+ "shuakami/zzz-uid-script": [
+  "Otomasyon (ZZZ UID, CN, ÖZGÜN)",
+  "绝区零 UID otomatik rezervasyon scripti — lansman kuyruğu otomasyonu."
+ ],
+ "apachecn/ArknightsScriptsPP": [
+  "Otomasyon (Arknights, CN, ÖZGÜN)",
+  "PP的明日方舟辅助脚本 — ApacheCN topluluğundan Arknights asistan scriptleri."
+ ],
+ "AI-Hobbyist/WutheringWaves_Voice_Sorting_S": [
+  "Araç (WuWa, CN, ÖZGÜN)",
+  "鸣潮 Voice Sorting scriptleri — WuWa ses dosyası analizi; RE/asset araç zinciri."
+ ],
+ "gizmo-ds/endfield-run": [
+  "Launcher (Endfield, Linux!, ÖZGÜN)",
+  "Arknights: Endfield için Linux başlatıcı — yeni oyunun ilk günü Linux araçları!"
+ ],
+ "FirstJavaMaster/AzurLaneScripts": [
+  "Otomasyon (Azur Lane, CN, ÖZGÜN)",
+  "碧蓝航线自动脚本 — Azur Lane otomatik scriptler (42⭐); ALAS ailesinin öncüsü, geliştirmesi durdu ama tarihî değer."
+ ],
+ "yue-litam/games-script": [
+  "Otomasyon (AL+AK çift!, CN, ÖZGÜN)",
+  "碧蓝航线&明日方舟 birleşik otomatik 'tekrar makinesi' — tek script iki oyun; CN otomasyonunun çapraz-platform örneği."
+ ],
+ "AmuroPeng/BiLanHangXian-Phone-Scripts": [
+  "Otomasyon (AL, 按键精灵 mobil!, CN, ÖZGÜN)",
+  "碧蓝航线 mobil 按键精灵 (Anjian) sürümü — telefonda makro; PC-free otomasyon sınıfı."
+ ],
+ "UltimatePea/AzureLaneGame_AutomationScript": [
+  "Otomasyon (AL, CN, ÖZGÜN)",
+  "AL günlük savaş otomasyonu — günlük görev (每日) temizleyici."
+ ],
+ "linwei5d/AzurLaneAutoScript-Docker-Arm64": [
+  "Otomasyon (AL, Docker ARM!, CN, ÖZGÜN)",
+  "ALAS'ı telefonda (OnePlus 8 Pro) DOCKER'da çalıştırma — mobil donanımda 7/24 bot çiftliği!"
+ ],
+ "Dementor42/darkorbit-pixel-bot": [
+  "Pixel Bot (DarkOrbit!, ÖZGÜN)",
+  "DarkOrbit pixel-bot — uzay gemisini piksel algılama ile süren script; browser botlarının modern örneği."
+ ],
+ "AndroxPlay/Warspear_Online_Hack_Bot": [
+  "Hack+Bot (Warspear!, ÖZGÜN)",
+  "Warspear Online Hack (all-in-one) — mobil KMMO'da script-tabanlı hile; RU/KR menşeli oyunun global hile sahnesi."
+ ],
+ "kaiserdj/Unveil-Inventory-and-Galaxy-Gates": [
+  "Userscript (DarkOrbit, ÖZGÜN)",
+  "DarkOrbit inventory+galaxy-gate userscript — elitepvpers'dan port; browser oyunu userscript geleneği."
+ ],
+ "w0rmboy/wurm-scripts": [
+  "Script (Wurm Online, ÖZGÜN)",
+  "Wurm Online/Unlimited script arşivi — Wurm'un (234 sonuç!) zengin topluluk araç katmanı."
+ ],
+ "Hatsume0202/AzurLaneAutoScript": [
+  "Otomasyon (AL, CN, ÖZGÜN)",
+  "AzurLaneAutoScript (ALAS) türevi — CN/EN/JP/TW destekli; 'seamless commission' (无缝委托) ile bot ekonomisi."
+ ],
+ "AlSch092/Mir4-PacketEncryption": [
+  "PAKET ŞİFRELEMESİ (MIR4!, ÖZGÜN)",
+  "MIR4 paket şifreleme çözümü — Wemade'ın P2E KMMO'sunda protokol RE! Aynı yazarın (AlSch092) Aura Kingdom exploit dökümanlarıyla aynı hat; clientless geliştirme yolunun ilk adımı."
+ ],
+ "woody34/L2RBot": [
+  "Bot (Lineage 2 Revolution!, ÖZGÜN)",
+  "L2RBot — Netmarble'in mobil L2'si için bot; 'maaş farm' (scholar) ekonomisinin ilk dalgasından."
+ ],
+ "lhjl1065/pythonProject": [
+  "Bot (DNF CN!, ÖZGÜN)",
+  "DNF (地下城与勇士) Python projesi — CN'nin en büyük aksiyon MMO'sunda bot denemesi."
+ ],
+ "swift-keystone/point-blank-aimbot-esp": [
+  "Hile (Point Blank!, ÖZGÜN)",
+  "PB aimbot+ESP — SEA/BR FPS sahnesinin GitHub karşılığı; Zepetto AC'sine karşı."
+ ],
+ "Alangmat/DropSniffer": [
+  "Item Sniffer (Warspear!, ÖZGÜN)",
+  "Warspear drop sniffer — item düşüş paketlerini yakalayan araç; packet-RE kolunun oyunu."
+ ],
+ "alyaparan/scripts": [
+  "Script (Tanki Online, RU/TR, ÖZGÜN)",
+  "Tanki Online scriptleri — RU kökenli tank MMO'sunun topluluk araçları."
+ ],
+ "Neoplayer/allods-macos": [
+  "İstemci (Allods macOS!, ÖZGÜN)",
+  "Allods macOS istemcisi — 150 repoluk Allods ekosisteminin platform taşıması; RU MMO'sunun global topluluğu."
+ ],
+ "okkesgokce0/Cokelt-": [
+  "Bot (EVE Echoes, TR!, ÖZGÜN)",
+  "Cokelt — EVE Echoes botu (TR geliştirici!); mobil EVE'de madencilik/pazar otomasyonu."
+ ],
+ "libelousatom/Ronin-Cordex-ShulkerDupe-1.19": [
+  "DUPE (Ronin/Minecraft!, ÖZGÜN)",
+  "Ronin (Axie zinciri) üzerinde ShulkerDupe — P2E zincirinde item çoğaltma! Blokzincir oyun ekonomisinin dupe yüzü."
+ ],
+ "chuanqi173/Amplifier": [
+  "传奇 Sunucu (CN!, ÖZGÜN)",
+  "传奇 (Legend of Mir) Amplifier — CN PS sahnesinin çekirdek altyapısından; 173 (传奇 sunucu forumu) kültürü."
+ ],
+ "dr89mh/aion2-cube-radar": [
+  "RADAR (Aion 2!, ÖZGÜN)",
+  "Aion 2 (Global) gizli Küp RADAR'ı — 2024+ yeni KMMO'da radar/overlay hilesi; Alman sahne (53 güç)."
+ ],
+ "Lagrossa/DFSC4317-Obfuscating-Game-Hacking-T": [
+  "DMA FPGA (Donanım Hilesi!, ÖZGÜN, NADİR)",
+  "DMA FPGA kartlarıyla oyun hackleme + OBFUSCATION dökümanı! Donanım-seviyesi hile (PCIE DMA kartı) — AC'lerin en zor yakaladığı sınıf; hile teknolojisinin uç noktası (38 güç ama tarihî değer)."
+ ],
+ "KiplingFFXI/cadence": [
+  "Addon (FFXI Ashita v4, ÖZGÜN)",
+  "cadence — otomatik saldırı + dinlenme zamanlayıcısı; Ashita v4 (Windower alternatifi) ekosistemi."
+ ],
+ "wildcabbagepatch/FFXIPort": [
+  "Addon (FFXI TELEPORT!, ÖZGÜN)",
+  "FFXIPort — Ashita v4 açık kaynak TELEPORT addonu! Koordinat değiştirme = konum hilesinin addon katmanı."
+ ],
+ "hasnainsaleh450-cmyk/aion2-menu": [
+  "Cheat Menu (Aion 2, ÖZGÜN)",
+  "Aion 2 hile menüsü — aimbot/ESP/wallhack paketi; yeni KMMO'da gün-1 hile çıkışının örneği."
+ ],
+ "keytftw/aion2pettracker": [
+  "Companion (Aion 2, ÖZGÜN)",
+  "Aion 2 pet takip uygulaması — oyun-dışı yardımcı katman."
+ ],
+ "bencz-games/Etervale": [
+  "YENİDEN-YAZIM (Priston Tale!, ÖZGÜN)",
+  "Etervale — Priston Tale'in BAĞIMSIZ açık kaynak yeniden-yazımı! PS kültürünün ötesinde: sıfırdan istemci."
+ ],
+ "chansigit/McCrystal": [
+  "İstemci (Mir2 Crystal, ÖZGÜN)",
+  "Legend of Mir 2 — Crystal istemci portu; 传奇 PS sahnesinin istemci mühendisliği kolu."
+ ],
+ "Teresab83/naraka-bladepoint-overlay-suite-x6": [
+  "Hile (Naraka, şüpheli şablon)",
+  "Naraka Bladepoint overlay paketi — indirme-çağrısı şablonu; spam ailesi şüphesi."
+ ],
+ "SkeeveAN/Aion-DPS-Meter": [
+  "Overlay (Aion, ÖZGÜN)",
+  "Aion DPS metreyi (Daevas Power Suite) — toleranslı overlay araçları ailesi."
+ ],
+ "Mikeykorby/sunone-aimbot-2": [
+  "AI AIMBOT (Evrensel!, ÖZGÜN, ÖNEMLİ)",
+  "sunone-aimbot — YOLOv8 + CUDA ile AI-destekli nişan yardımı (348 dosya, aktif)! Ekran görüntüsünden hedef algılama; 'overlay hook yok, saf CV' yaklaşımı — AC'lerin en zor yakaladığı yeni nesil. Aimbot teknolojisinin 2024+ standardı."
+ ],
+ "byPreaZy/PalTrainerUltra": [
+  "Trainer (Palworld, UE4SS!, ÖZGÜN)",
+  "PalTrainerUltra — Palworld mod+trainer (Lua UE4SS tabanlı); Unreal'in runtime script katmanını kullanan modern trainer mimarisi."
+ ],
+ "BullyWiiPlaza/Minecraft-Wii-U-Mod-Injector": [
+  "Konsol Injector (Wii U!, ÖZGÜN)",
+  "Minecraft Wii U Mod Injector — İLK/ORİJİNAL konsol mod enjektörü! Nintendo konsolunda code injection; konsol hile sahnesinin Wii U kolu."
+ ],
+ "NoMercy-ac/NoMercy": [
+  "Anti-Cheat (Açık Kaynak, ÖZGÜN)",
+  "NoMercy — açık kaynak AC; hile-AC silah yarışının açık kaynak cephesi (79 dosya)."
+ ],
+ "33Coding/x64-dp-Pattern-Scanning": [
+  "Internal (Dragonica?, ÖZGÜN)",
+  "x64 injectable DLL + pattern scanning — eski 'dragon' oyunu için; RE tekniklerinin ders kitabı örneği."
+ ],
+ "pa1n-dev/nixware_x64": [
+  "Hile (Garry's Mod, ÖZGÜN)",
+  "nixware x64 — GMod hilesi; Source engine x64 döneminin hile örneği."
+ ],
+ "itsvinim/d3d12-wallhack": [
+  "WALLHACK (D3D12!, ÖZGÜN, NADİR)",
+  "D3D12 wallhack + ImGui overlay — DIRECTX 12 komut akışını yakalayıp duvar arkasını çizen driver-seviyesi grafik hilesi! API-hook mimarisinin ders kitabı (40 dosya)."
+ ],
+ "TKazer/DyingLight_Internal": [
+  "Internal (Dying Light, ÖZGÜN)",
+  "Dying Light internal hack — Tek-zindan FPS'inde full internal."
+ ],
+ "klirii/Destruction-Loader": [
+  "Loader (Minecraft 'V', ÖZGÜN)",
+  "Destruction Loader — MC sunucusu 'V' için hile yükleyici; sunucu-bazlı loader ekonomisi."
+ ],
+ "Zordon1337/Hexium": [
+  "Internal (Hexis, ÖZGÜN)",
+  "Hexium — Hexis için internal hile; 'Zordon1337' takma adı GH hile sahnesinin tanınmış üreticilerinden."
+ ],
+ "FrozenFish259/Goose_Goose_Duck_Hack": [
+  "Hile (Goose Goose Duck, ÖZGÜN)",
+  "GGD external hile — Among Us-vari sosyal dedektif oyununda hile (social deduction cheating)."
+ ],
+ "watchthelight/shatterfish": [
+  "Motor (Shattered Skies?, ÖZGÜN)",
+  "shatterfish — açık kaynak oyun motoru denemesi (116 dosya); hile-ötesi topluluk mühendisliği."
+ ],
+ "gmh5225/awesome-game-security": [
+  "AWESOME LİSTESİ (Oyun Güvenliği!, KANON)",
+  "awesome-game-security — oyun güvenliği kaynaklarının DERLENMİŞ LİSTESİ (3.8k⭐)! Bu kataloğun manuel öncülü; oyun-hack ekosisteminin ansiklopedisi."
+ ],
+ "sunone-aimbot/sunone-aimbot": [
+  "AI AIMBOT (KANON, 2.5k⭐+)",
+  "sunone-aimbot — YOLO tabanlı ekran-görüntüsü aimbot'u; AI-çevirimiçi hile dalgasının en bilinen açık kaynağı."
+ ],
+ "Mr-X-GTA/YimMenu": [
+  "MOD MENU (GTA V, KANON)",
+  "YimMenu — GTA V'ün açık kaynak mod menüsü; 'eğlence amaçlı' menülerin saygın kanonu."
+ ],
+ "ergrelet/uncheater": [
+  "ANTI-CHEAT (ÖZGÜN)",
+  "uncheater — hileyi 'imkansız' kılan AC tasarımı; hile-AC yarışına felsefi yaklaşım."
+ ],
+ "byfron": [
+  "MARKER",
+  "atla"
+ ],
+ "fsloper-lijin/farmbot-assistant": [
+  "AI FARM BOT (王者荣耀!, CN, ÖZGÜN)",
+  "Android 王者荣耀 (Honor of Kings) çiftlik asistanı — erişilebilirlik API + ekran OCR ile tam otomasyon; CN mobil-bot mimarisinin ders kitabı."
+ ],
+ "efebolukbasi/BasePilot": [
+  "AUTOPILOT (CoC, TR!, ÖZGÜN)",
+  "BasePilot — Clash of Clans üssü için otomatik pilot (TR geliştirici!); görüntü-algılama tabanlı saldırı otomasyonu."
+ ],
+ "jrzanol/anomalia": [
+  "TRAFFIC ANALYZER (MMO!, ÖZGÜN, ARAÇ)",
+  "anomalia — oyunlar için GERÇEK ZAMANLI ağ trafiği analizi! Oyun protokolü RE'nin canlı dinleme aracı; clientless geliştiricinin gözü."
+ ],
+ "arisune1337/blocklegends-re": [
+  "RE ÇALIŞMASI (Block Legends, ÖZGÜN)",
+  "Block Legends STATİK RE çalışması — mobil oyun protokolünün statik analizi."
+ ],
+ "HeathHowren/procpcap": [
+  "Packet Capture (Windows, ARAÇ, ÖZGÜN)",
+  "procpcap — Windows'ta SÜREÇ-BAZLI paket yakalama; oyun trafiğini başka süreçlerden ayıran RE aracı."
+ ],
+ "UnknownFactors/GrowtopiaEnetProxy": [
+  "PROXY (Growtopia ENet!, ÖZGÜN)",
+  "Growtopia ENet proxy — paket katmanında bot/çökertme; Growtopia'ın UDP (ENet) protokolüne müdahale."
+ ],
+ "datah4zard/free-realms-re": [
+  "AI-RE (Free Realms!, ÖZGÜN)",
+  "Free Realms'in AI-DESTEKLİ reverse engineering'i — LLM'le protokol çözme! Eski SOE oyununda modern yöntem."
+ ],
+ "rafbradey/miscrit-auto-farm-bot-py": [
+  "Farm Bot (Miscrits, ÖZGÜN)",
+  "Miscrits (Facebook-era Flash MMO) Python farm botu — Flash oyun otomasyonunun kalıntısı."
+ ],
+ "Xinxonphing/pokeplus-hez-decompiled-archiv": [
+  "Bot Rehberi (PokeMMO, ÖZGÜN)",
+  "PokeMMO bot otomasyon rehberi 2026 — decompile arşiviyle; MMO bot eğitiminin modern örneği."
+ ],
+ "NatroTeam/NatroMacro": [
+  "MACRO (Bee Swarm, KANON!, 2.5k⭐)",
+  "NatroMacro — Bee Swarm Simulator için Windows makrosu; Roblox oyun-makro sahnesinin EN BÜYÜK açık kaynağı (2.5k⭐)! Gri bölgenin topluluk-efsanesi."
+ ],
+ "ic3w0lf22/Roblox-Account-Manager": [
+  "HESAP YÖNETİCİSİ (Roblox, KANON, 882⭐)",
+  "RAM — çoklu Roblox hesabı yönetimi; alt-farm (çiftçi hesap) ekonomisinin altyapısı."
+ ],
+ "selvoxel/corestrap": [
+  "BOOTSTRAPPER (Roblox, ÖZGÜN, 3.2k⭐)",
+  "corestrap — Roblox için alternatif önyükleyici; istemci değiştirme/veryıllı verysions — custom client sahnesinin kapısı."
+ ],
+ "vinegarhq/vinegar": [
+  "Linux İstemcisi (Roblox, KANON, 825⭐)",
+  "vinegar — Roblox Studio'yu Linux'ta çalıştıran katman (Sober'in öncülü); platform kaçakçılığı = istemci modifikasyon kültürü."
+ ],
+ "matthewdean/roblox-web-apis": [
+  "API LİSTESİ (Roblox, ARAÇ)",
+  "Roblox Web API'leri listesi — hesap/trade otomasyonunun referans dokümanı."
+ ],
+ "RedTeamPentesting/pretender": [
+  "MitM (ARAÇ, 1.3k⭐)",
+  "pretender — MitM relay aracı; ağ katmanı RE'de kullanılan güvenlik aracı (oyun-dışı ama zincirde)."
+ ],
+ "hrt/Wallhack-External": [
+  "WALLHACK (CS, ÖZGÜN)",
+  "CS external wallhack — d3d hook tabanlı; eski okul external yaklaşım."
+ ],
+ "namazso/ImGuiHook": [
+  "HOOK (ImGui, ARAÇ, ÖZGÜN)",
+  "ImGui hook — hile menülerinin ortak altyapısı; D3D9/11/12 + Vulkan. Hile UI'sinin temel taşı."
+ ],
+ "brodeadside/external-overlay": [
+  "OVERLAY (ÖZGÜN)",
+  "External overlay şablonu — hile görselleştirmenin iskeleti."
+ ],
+ "JustasMasiulis/luce": [
+  "ARAÇ (luce, NADİR)",
+  "luce — memory scanning kütüphanesi (reverse için hafif araç)."
+ ],
+ "GuidedHacking/GuidedHacking-API-Loader": [
+  "EĞİTİM (GH, KANON)",
+  "GuidedHacking API loader — GH eğitim ekosisteminin kod şablonu; cheat-yapımı öğreten en büyük topluluk."
+ ],
+ "SunOner/sunone_aimbot": [
+  "AI AIMBOT (KANON!, 57 güç)",
+  "sunone_aimbot — TÜM FPS oyunları için AI aimbot (aktif, YOLOv8+TensorRT)! Ekran-yakalama tabanlı; AC-friend mimarinin en olgun örneği. sunone-aimbot-2'nin atası."
+ ],
+ "Kenyamo/BEACH-BUGGY-RACING-MOD-LAB": [
+  "Trainer (Beach Buggy Racing, ÖZGÜN)",
+  "BBR2 mod/trainer — mobil yarış oyununda hile; CASUAL mobil oyun hile sahnesi."
+ ],
+ "GintamaKagural/deadspace-ritual-injector": [
+  "Trainer (Dead Space Remake, ÖZGÜN)",
+  "Dead Space Remake trainer — godmode/injector; single-player trainer pazarının AAA kolu."
+ ],
+ "Brat1k7/BBR-THIRTEEN-MODS": [
+  "Trainer (BBR, ÖZGÜN)",
+  "Beach Buggy Racing gelişmiş mod trainer — mobil casual hile şablonu."
+ ],
+ "JPShag/PCILeech-DMA-Firmware": [
+  "DMA FIRMWARE (PCILeech!, ÖZGÜN, NADİR)",
+  "PCILeech DMA CFW rehberi — PCIE DMA kartı için custom firmware! Donanım hilesinin firmware katmanı; AC'lerin 'göremediği' PC'den okuma. DMA-FPGA ailesinin pratik rehberi."
+ ],
+ "zahin4/fivem-hwid-spoofer": [
+  "HWID SPOOFER (FiveM, ÖZGÜN)",
+  "FiveM HWID spoofer — ban atlatma donanım-kimliği taklidi; FiveM ekosisteminde ban kaçış ekonomisi."
+ ],
+ "theabhinavpal/new-war-thunder-catmint": [
+  "Hile Paketi (War Thunder, ÖZGÜN)",
+  "War Thunder hile paketi — HWID spoofer dahil; simülasyon oyununda tam paket."
+ ],
+ "promarkop/delta-force-brick": [
+  "Hile (Delta Force, HWID, ÖZGÜN)",
+  "Delta Force universal hile + HWID spoofer — yeni nesil FPS'te ban-kaçış entegrasyonu."
+ ],
+ "x86byte/RE-MA-Roadmap": [
+  "EĞİTİM (RE Yol Haritası, KANON)",
+  "RE + Malware Analysis yol haritası — oyun-hackleme becerilerinin kaynağı olan RE eğitimi."
+ ],
+ "brodeadside/external-overlay-teach": [
+  "OVERLAY ŞABLONU (ÖZGÜN)",
+  "External overlay öğretici şablonu — hile UI eğitim zinciri (brodeadside = bilinmiş GH eğitmeni)."
+ ]
+}
