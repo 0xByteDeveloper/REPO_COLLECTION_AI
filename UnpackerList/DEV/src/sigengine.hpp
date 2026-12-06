@@ -41,7 +41,7 @@ struct SigRecord {
     std::string name;
     std::vector<uint16_t> tokens;   // (değer,maske) kodlu — bkz. tokEncode
     bool epOnly = true, sectionStart = false;
-    bool elfOnly = false;           // '; format = elf' etiketi
+    std::string fmtGate;            // '; format = elf/macho/msdos/le' etiketi ("" = her biçim)
     std::string source;
 };
 
@@ -67,11 +67,15 @@ public:
     // section_start_only imzaları — bölüm başlarında (flaxa 3. ağaç)
     std::vector<Match> matchSectionStarts(const BinaryInfo& bin) const;
 
+    // THANOS_PLUS_HARDCORE: tam-dosya imzaları her modda tara (kripto sabit katmanı)
+    std::vector<Match> matchFullFile(const BinaryInfo& bin, size_t maxScan = 32 * 1024 * 1024) const;
+
     size_t count() const { return records_.size(); }
     size_t epCount() const { return epCount_; }
     size_t fullCount() const { return fullCount_; }
     size_t secCount() const { return secCount_; }
     size_t elfCount() const { return elfCount_; }
+    size_t machCount() const { return machCount_; }   // HARDCORE: Mach-O imzaları
     size_t maxDepth() const { return maxDepth_; }
     const std::vector<SigRecord>& records() const { return records_; }
 
@@ -85,14 +89,14 @@ private:
     std::unique_ptr<Node> fullRoot_ = std::make_unique<Node>();
     std::unique_ptr<Node> secRoot_ = std::make_unique<Node>();
     std::vector<SigRecord> records_;
-    size_t epCount_ = 0, fullCount_ = 0, secCount_ = 0, elfCount_ = 0, maxDepth_ = 0;
+    size_t epCount_ = 0, fullCount_ = 0, secCount_ = 0, elfCount_ = 0, machCount_ = 0, maxDepth_ = 0;
     // ilk-bayt kova optimizasyonu (neoz by_first): kök çocuk anahtar listesi
     std::vector<uint16_t> epRootKeys_, fullRootKeys_;
 
     void insert(const SigRecord& rec, int idx);
     // belirli offsetten trie yürüt (anahtar ön-elemeden sonra çocuklar denenir)
     void walk(const Node* root, const uint8_t* d, size_t n, size_t startOff,
-              const char* label, bool elfCtx, std::vector<Match>& out) const;
+              const char* label, const BinaryInfo* bin, std::vector<Match>& out) const;
     // EP-bölümü taraması (Deep/Hardcore ortak)
     void scanEntrySection(const BinaryInfo& bin, const char* label, size_t cap,
                           std::vector<Match>& out) const;

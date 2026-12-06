@@ -6,6 +6,7 @@ CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -Wno-unused-parameter
 LDFLAGS  := -pthread
 SRC      := src/parsers.cpp src/entropy.cpp src/sigengine.cpp src/heuristics.cpp \
             src/analyzer.cpp src/pe_meta.cpp src/rules.cpp src/fusion.cpp \
+            src/hardcore.cpp src/tools.cpp \
             src/httpserver.cpp src/web_assets.cpp src/main.cpp
 
 all: thanos thanos.exe

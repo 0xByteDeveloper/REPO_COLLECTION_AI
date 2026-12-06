@@ -354,10 +354,14 @@ EngineResult HeuristicsEngine::run(const BinaryInfo& bin) {
                 add("H.VIRTUAL_SECTION", "Yalnızca bellekte genişleyen bölüm", s.name + " (raw=0, vsize=" + std::to_string(s.vsize) + ")", Sev::HIGH, "", "pe-anomaly");
             if (s.peWrite && s.peExec && s.rawsize > 0)
                 add("H.RWX_SECTION", "Yazılabilir + Çalıştırılabilir (RWX) bölüm", s.name, s.peCode ? Sev::MEDIUM : Sev::HIGH, "", "pe-anomaly");
-            if (s.rawsize > 0 && s.vsize > s.rawsize * 10 && toLower(s.name) != ".bss" && s.vsize > 0x100000)
-                add("H.SIZE_MISMATCH", "Sanal boyut >> ham boyut", s.name + " vsize=" + std::to_string(s.vsize) + " raw=" + std::to_string(s.rawsize) + " (>10×, .bss değil)", Sev::MEDIUM, "", "pe-anomaly/DosX");
-            else if (s.rawsize > 0 && s.vsize > s.rawsize * 5 && s.vsize > 0x100000)
-                add("H.SIZE_MISMATCH2", "Sanal boyut > ham boyut (5×)", s.name + " vsize=" + std::to_string(s.vsize), Sev::LOW, "", "pe-anomaly");
+            // THANOS_PLUS_HARDCORE DÜZELTMESİ: pe-anomaly gerçek formülü 5×'tir
+            // (v1/v2'de 10× ana eşik konmuştu — kaynak scanner.py:236: vsize > raw*5 AND vsize > 1MB)
+            if (s.rawsize > 0 && s.vsize > s.rawsize * 5 && s.vsize > 0x100000)
+                add("H.SIZE_MISMATCH", "Sanal boyut > ham boyut (5×) ve >1MB",
+                    s.name + " vsize=" + std::to_string(s.vsize) + " raw=" + std::to_string(s.rawsize) + " (pe-anomaly formülü)", Sev::MEDIUM, "", "pe-anomaly");
+            else if (s.rawsize > 0 && s.vsize > s.rawsize * 10)
+                add("H.SIZE_MISMATCH_X10", "Sanal boyut >> ham boyut (>10×)",
+                    s.name + " vsize=" + std::to_string(s.vsize) + " raw=" + std::to_string(s.rawsize) + " (DosX şiddeti)", Sev::LOW, "", "DIE-DosX");
             if (s.rawsize > 0 && s.rawoff + s.rawsize > bin.data.size())
                 add("H.RAW_OOB", "Bölüm ham verisi dosya dışında", s.name, Sev::MEDIUM, "", "DIE-DosX");
             // DosX ExecutableDataSection

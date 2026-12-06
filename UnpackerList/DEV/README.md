@@ -1,14 +1,17 @@
-# THANOS+ v2.0
+# THANOS_PLUS_HARDCORE v3.0
 
 **T**he **H**euristic **AN**alyzer of **O**bfuscation **S**ignatures — Packer Tespit & Analiz Mega Motoru
 
 > "Thanos'un eldiveni gibi" — **95 GitHub packer-dedektör deposunun** tespit gücü,
-> tek bir eldivende, 6 taşta (motor) birleşti. Biri kaçırdığını öbürü yakalar.
+> tek bir eldivende birleşti. Biri kaçırdığını öbürü yakalar.
 >
-> **v2.0 (PLUS):** 40 deponun tamamı yeniden denetlendi; v1.0'daki 15 hata düzeltildi,
-> 6 hiç-alınmamış kaynak eklendi (DIE .sg desenleri, PackiD, tavris, ARTeam), ~50 yeni
-> algoritma taşındı. Dürüst denetim raporu: `docs/AUDIT_V1_FINDINGS.md`
-> — 24/24 test · 0/300 yanlış pozitif.
+> **v3.0 (HARDCORE):** 94 deponun TAMAMI yeniden indirilip satır-satır denetlendi
+> (15.419.900 satır — biri GitHub'dan silinmiş). v2.0'dan sonra eksik bulunan
+> **DosX sezgisel motoru (DIE .sg tam port'u)**, **import-hash kimliği (NFD, 540 kayıt)**,
+> **kripto-sabit katmanı (184)**, **şifreli-PE kriptoanalizi (XOR/ADD/SUB anahtar kurtarma)**,
+> **Go/Rust derleyici kimliği (FLOSS)** ve **binscope 0-100 risk modeli** eklendi;
+> 3 v2 hatası düzeltildi. Dürüst kapsama matrisi: `docs/HARDCORE_95_MATRIX.md`
+> — 40/40 test · 0/60 yanlış pozitif.
 
 ```
         T  ·  H  ·  A  ·  N  ·  O  ·  S
@@ -34,12 +37,14 @@ tespit kabiliyetleri 6 motorda birleştirildi:
 
 | Taş | Motor | Ne yapar | Kimden güç aldı |
 |---|---|---|---|
-| 🔷 **T** (Power) | Tespit İmzaları | **7.084 özgün imza** (15 kaynak + DIE .sg 1.190 EP deseni + ARTeam 35 UPX stub) · yarım-bayt joker · 3 ayrı trie · 3-mod tarama (normal/deep/hardcore) · ELF imza kapısı | packing-box/peid, neoz/peid-rs, horsicq/DIE **.sg compareEP ×4 fork**, K-atc peid.yar, PyPackerDetect, wesinator, AidoWedo, **mesaleh/PackiD**, **tavris×2**, **fatrolls/ARTeam** |
-| 🔴 **H** (Reality) | Heuristik Yapı | EP bölüm analizi (overlap dahil), packer bölüm sözlüğü (**küçük-harf duyarsız, 110+ girişli**), import azlığı, RWX, sanal bölüm, overlay, ELF UPX/ExecStack · **DosX 25+ başlık anomalisi** · **binscope 5 API kombinasyonu** · **10 ASCII işaret** · **neoz VMP3 sezgiseli** · PUSHAD-EP | PyPackerDetect (5 dedektör), pe-anomaly (14 kural), packlab, Spinel, PE-Informer, **DIE DosX YARA'ları**, **binscope**, **neoz section_db** |
+| 🔷 **T** (Power) | Tespit İmzaları | **9.423 özgün imza** (19 kaynak: +cylance long/short 6.043, DIE userdb tam, tüm DIE .sg 5 klon 2.446 desen) · yarım-bayt joker · 3 trie · 3-mod tarama · ELF/Mach-O/MSDOS kapısı · **<6 somut bayt FP-reddi** · **+184 kripto sabiti ayrı katman (AES/SHA/MD5/RC4...)** | packing-box/peid, neoz, horsicq/DIE ×5, K-atc, **cylance**, wesinator, AidoWedo, mesaleh/PackiD, tavris×2, fatrolls/ARTeam, **DIE crypto_signature.yar** |
+| 🔷 **T+** (Power+) | Import-Hash Kimliği | **CRC32C-custom (init 0, final ~) hash32/hash64/konum-hash** · 540 kayıt (206 NFD çift + 60 Armadillo + 274 konum) · NFD referansıyla doğrulandı | **SpecAbstract/NFD** (DIE-engine) + **DosX hash sözlüğü** |
+| 🔴 **H** (Reality) | Heuristik Yapı | EP bölüm analizi (overlap dahil), packer bölüm sözlüğü (**küçük-harf duyarsız, 110+ girişli**), import azlığı, RWX, sanal bölüm, overlay, ELF UPX/ExecStack · **DosX 45+ başlık anomalisi** · **binscope 5 API kombinasyonu** · **10 ASCII işaret** · **neoz VMP3 sezgiseli** · PUSHAD-EP · **pe-anomaly 5× formül (düzeltildi)** | PyPackerDetect (5 dedektör), pe-anomaly (14 kural), packlab, Spinel, PE-Informer, **DIE DosX YARA'ları**, **binscope**, **neoz section_db** |
+| 🔴 **H+** (Reality+) | DosX Derin Sezgisel | **227 girişli bölüm sözlüğü (regex)** · 11 kaynak + 16 .NET nesne + 9 sahte-bölüm · SFX (5 overlay + 19 EP) · 34 packer-EP · UPX-yaşı yapı · EP stack-op (x86/ARM/ARM64) · son-bölüm EP + IAT-thunk istisnası · yapısal bölüm kontrolleri · overlay (Authenticode düşümü) + **gömülü-PE doğrulayıcı** · kaynaklarda gömülü PE · **şifreli-PE kriptoanalizi (XOR/ADD/SUB, 1-20 anahtar uzunluğu, KPA)** · DRM (Denuvo/SteamStub) · ELF bölüm-tablosu-yok · Manalyze Rich-tutarlılık | **DIE __GenericHeuristicAnalysis_By_DosX.7.sg (18.433 satır — TAM PORT)** + FFRI Consideration + Malware-Triage-ELF |
 | 🟦 **A** (Space) | Entropi & İstatistik | Shannon + **artımlı kayan pencere** + bölge birleştirme + χ²/printable/zero + protector eşikleri (7.2/7.4/7.5/**7.8 şifre bandı**) · **gömülü-nesne carve motoru (18 magic)** · düşük-entropi boşlukları · 5-parça segment profili · blok entropi | Spinel (7.2, min 256, **kümülatif bütçe**), entropy-map (**carve**), PE-Informer (7.4), DIE, PacketDetector (log2 düzeltmesi), DIE-php |
-| 🟠 **N** (Time) | Nitelik & Metadata | Rich header çözümü + **3.849 girişli comp.id tablosu** + **linker sürüm fallback tablosu** + version-info/manifest imleri + PDB + ELF DT_NEEDED/PIE/stripped + koruma bayrakları (ASLR/NX/CFG) | PE-Informer (MIT — tablo birebir **+ fallback artık gerçek**), DIE, binscope, neoz |
+| 🟠 **N** (Time) | Nitelik & Metadata | Rich header çözümü + **3.849 girişli comp.id tablosu** + **linker sürüm fallback tablosu** + **MSVC build-ID** + version-info/manifest imleri + PDB + ELF DT_NEEDED/PIE/stripped + koruma bayrakları (ASLR/NX/CFG) + **Go pclntap (1.12-1.20 + obfuscate fallback)** + **Rust rustc-hash (117 DB)** + **çalışma-zamanı DLL bağlamı** | PE-Informer (MIT), DIE, binscope, neoz, **radoi-teodor/php**, **FLOSS (FLARE)** |
 | 🟡 **S** (Mind) | Sorgu Kuralları | **76 ThanosRule**: DIE EP/overlay desenleri, protector ASCII katmanı (SafeDisc/SecuROM/EXECryptor/Denuvo...), .NET obfuscator **n-of-m oylaması** (26 öznitelik), PyArmor/Python obfuscator, SalatStealer ≥5/7 oylama, MPRESS/VPacker/UPX tam imler | horsicq/DIE .sg, PackGenome (CCS'23), binscope, FFRI, **radoi-teodor 12 JSON DB**, **CusDec**, **DIE DosX** |
-| 🟢 **O** (Soul) | Ortak Akıl (Füzyon) | Ağırlıklı konsensüs + anlaşma bonusu + aile oylaması + **3 çapa ağırlığı** + **installer ayrımı** + **Yoda Crypter/Protector çözümü** + **imphash** | FFRI kanıtı: tek araçlar %80-95 TPR → OR-ensemble **%95.9 TPR**; FFRI 73 anahtarlı normalizasyon |
+| 🟢 **O** (Soul) | Ortak Akıl (Füzyon+Risk) | Ağırlıklı konsensüs + anlaşma bonusu (7 motor) + aile oylaması + **3 çapa ağırlığı** + **installer ayrımı** + **Yoda çözümü** + **linker-2.25/UPX ayrımı** + **imphash** + **binscope 0-100 risk skoru** + **IOC kazıma** + **461 anti-analizi işareti** | FFRI: tek araçlar %80-95 TPR → OR-ensemble **%95.9 TPR**; binscope risk modeli; K-atc Antidebug_AntiVM |
 
 ## Neden "biri kaçırdığını öbürü yakalar"?
 

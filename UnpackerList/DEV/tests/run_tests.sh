@@ -16,7 +16,7 @@ check() {  # check <beklenen> <açıklama> <gerçek çıktı dosyası>
     else FAIL=$((FAIL+1)); say "  ✗ HATA: $2 (beklenen: '$1')"; fi
 }
 
-say "=== THANOS+ v2.0 TEST PAKETİ ==="
+say "=== THANOS_PLUS_HARDCORE v3.0 TEST PAKETİ ==="
 
 # 1) derleme
 say "[1/6] Derleme (Linux)"
@@ -33,7 +33,8 @@ EOF
 g++ -O2 tests/samples/hello.c -o tests/samples/hello_clean.elf 2>/dev/null
 "$UPX" -q -o tests/samples/hello_upx.elf tests/samples/hello_clean.elf >/dev/null 2>&1
 python3 ../make_test_pes.py >/dev/null 2>&1 || python3 /home/z/my-project/scripts/make_test_pes.py >/dev/null 2>&1
-say "  ✓ örnekler hazır"
+python3 tools/make_hardcore_tests.py >/dev/null 2>&1
+say "  ✓ örnekler hazır (v2 + HARDCORE)"
 
 # 3) temel tespitler
 say "[3/6] Temel tespit doğrulamaları"
@@ -64,7 +65,8 @@ $THANOS --mode hardcore tests/samples/hello_upx.elf > /tmp/t_out.txt 2>&1
 check "PAKETLENMİŞ: UPX" "BUG-4 düzeltme: --mode hardcore çalışıyor" /tmp/t_out.txt
 # BUG-5: bölüm-başı imzaları hiç taranmıyordu (ölü kod)
 $THANOS --info > /tmp/t_out.txt 2>&1
-check "7084" "master DB v2 yüklendi (7.084 imza)" /tmp/t_out.txt
+check "İmza DB   : signatures/peid_master_v3.sig" "master DB v3 yüklendi" /tmp/t_out.txt
+check "kripto sabit" "kripto sabit DB yüklendi" /tmp/t_out.txt
 check "76 kural" "ThanosRules v2 (76 kural)" /tmp/t_out.txt
 # v2 yeni: neoz VMP 3.x sezgiseli
 $THANOS /tmp/thanos_plus_tests/pe_vmp3.exe > /tmp/t_out.txt 2>&1
@@ -75,6 +77,48 @@ grep -q '"imphash"' /tmp/t_out.txt && { PASS=$((PASS+1)); say "  ✓ v2 yeni: im
 # v2 yeni: UPX PE magic kuralı (DIE InterestingThings)
 $THANOS /tmp/thanos_plus_tests/pe_upx.exe > /tmp/t_out.txt 2>&1
 check "PAKETLENMİŞ: UPX" "v2 yeni: UPX PE tespiti" /tmp/t_out.txt
+
+# 4b) THANOS_PLUS_HARDCORE motor doğrulamaları
+say "[4b/6] HARDCORE motor doğrulamaları"
+# T+ import-hash: NFD referansı d4fdcab1 = UPX 0.59-0.93 (LoadLibraryA+GetProcAddress)
+$THANOS /tmp/thanos_plus_tests/pe_imphash_upx.exe > /tmp/t_out.txt 2>&1
+check "d4fdcab1" "HARDCORE T+: NFD-doğrulanmış import konum-hash (UPX 0.59-0.93)" /tmp/t_out.txt
+check "Import" "HARDCORE T+: import-hash motoru raporlanıyor" /tmp/t_out.txt
+# H+ DosX UPX-yaşı yapı kuralı
+$THANOS /tmp/thanos_plus_tests/pe_upxstruct.exe > /tmp/t_out.txt 2>&1
+check "UPX" "HARDCORE H+: DosX UPX-yaşı bölüm düzeni" /tmp/t_out.txt
+# pe-anomaly GERÇEK 5× formülü (v2'de 10× yanlıştı)
+$THANOS /tmp/thanos_plus_tests/pe_size_mismatch.exe > /tmp/t_out.txt 2>&1
+check "pe-anomaly formülü" "HARDCORE: pe-anomaly 5× formül düzeltmesi" /tmp/t_out.txt
+# şifreli-PE kriptoanalizi (XOR anahtar kurtarma)
+$THANOS /tmp/thanos_plus_tests/pe_encrypted.exe > /tmp/t_out.txt 2>&1
+check "XOR-XNOR" "HARDCORE H+: şifreli gömülü PE kriptoanalizi (anahtar kurtarma)" /tmp/t_out.txt
+check "kriptoanaliz" "HARDCORE H+: kriptoanaliz bulgusu" /tmp/t_out.txt
+# FLOSS Go pclntab tespiti
+$THANOS /tmp/thanos_plus_tests/go_pclntab.elf > /tmp/t_out.txt 2>&1
+check "Go 1.18" "HARDCORE N+: Go pclntap tespiti (FLOSS)" /tmp/t_out.txt
+# FLOSS Rust rustc tespiti
+$THANOS /tmp/thanos_plus_tests/rust_marker.elf > /tmp/t_out.txt 2>&1
+check "Rust 1.75.0" "HARDCORE N+: Rust rustc sürüm tespiti (FLOSS)" /tmp/t_out.txt
+# kripto sabit katmanı (AES S-box)
+$THANOS /tmp/thanos_plus_tests/crypto_aes.bin > /tmp/t_out.txt 2>&1
+check "Kripto sabitleri tespit edildi" "HARDCORE T: kripto sabit katmanı (AES)" /tmp/t_out.txt
+# DosX 227 girişli bölüm sözlüğü
+$THANOS /tmp/thanos_plus_tests/pe_dosx_themida.exe > /tmp/t_out.txt 2>&1
+check "PAKETLENMİŞ: Themida" "HARDCORE H+: DosX bölüm sözlüğü (.themida)" /tmp/t_out.txt
+# risk skoru raporlanıyor
+$THANOS /tmp/thanos_plus_tests/pe_upxstruct.exe > /tmp/t_out.txt 2>&1
+check "binscope modeli" "HARDCORE O+: binscope risk skoru" /tmp/t_out.txt
+# --diff (Spinel)
+$THANOS --diff tests/samples/hello_clean.elf tests/samples/hello_upx.elf > /tmp/t_out.txt 2>&1
+check "toplam-varyasyon" "HARDCORE: --diff Spinel histogram uzaklığı" /tmp/t_out.txt
+check "benzerlik" "HARDCORE: --diff blok raporu" /tmp/t_out.txt
+# --gen-sig (packing-box)
+$THANOS --gen-sig /tmp/thanos_plus_tests/pe_imphash_upx.exe /tmp/thanos_plus_tests/pe_imphash_upx.exe > /tmp/t_out.txt 2>&1
+check "ÖNERİLEN İMZA" "HARDCORE: --gen-sig packing-box imza üretimi" /tmp/t_out.txt
+# JSON'da HARDCORE alanları
+$THANOS --json /tmp/thanos_plus_tests/pe_imphash_upx.exe > /tmp/t_out.txt 2>&1
+python3 -c "import json; d=json.load(open('/tmp/t_out.txt')); assert d['risk_score']>=0 and 'T+' in d['engines'] and 'H+' in d['engines'] and len(d['votes'])==7" 2>/dev/null && { PASS=$((PASS+1)); say "  ✓ JSON HARDCORE alanları (risk/T+/H+/7 oy)"; } || { FAIL=$((FAIL+1)); say "  ✗ JSON HARDCORE alanları eksik"; }
 
 # 5) yanlış pozitif kontrolü (sistem binary'leri)
 say "[5/6] Yanlış pozitif kontrolü"

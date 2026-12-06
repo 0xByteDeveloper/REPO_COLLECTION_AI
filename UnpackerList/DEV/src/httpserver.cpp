@@ -73,13 +73,14 @@ std::string HttpServer::route(const std::string& method, const std::string& path
     if (path == "/api/health")
         return "{\"ok\":true,\"engine\":\"THANOS\"}";
     if (path == "/api/info") {
-        char buf[512];
+        char buf[640];
         snprintf(buf, sizeof buf,
-            "{\"name\":\"THANOS\",\"full\":\"The Heuristic ANalyzer of Obfuscation Signatures\","
-            "\"version\":\"2.0\",\"signatures\":%zu,\"rules\":%zu,"
-            "\"engines\":[\"T: Tespit İmzaları\",\"H: Heuristik\",\"A: Entropi Analizi\","
-            "\"N: Nitelik/Metadata\",\"S: Sorgu Kuralları\",\"O: Ortak Akıl (Füzyon)\"]}",
-            core_->sigCount(), core_->ruleCount());
+            "{\"name\":\"THANOS_PLUS_HARDCORE\",\"full\":\"The Heuristic ANalyzer of Obfuscation Signatures\","
+            "\"version\":\"3.0\",\"signatures\":%zu,\"rules\":%zu,\"crypto\":%zu,"
+            "\"engines\":[\"T: Tespit İmzaları\",\"T+: Import-Hash (NFD/DosX)\",\"H: Heuristik\","
+            "\"H+: DosX Derin Sezgisel\",\"A: Entropi Analizi\","
+            "\"N: Nitelik/Metadata (Go/Rust)\",\"S: Sorgu Kuralları\",\"O: Ortak Akıl + Risk\"]}",
+            core_->sigCount(), core_->ruleCount(), core_->cryptoCount());
         return buf;
     }
     if (path == "/api/scan" && method == "POST") {

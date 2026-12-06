@@ -79,6 +79,7 @@ inline std::string scanResultJson(const ScanResult& r, const EntropyDetail* ent 
       << ",\"family\":" << jstr(r.family) << ",\"family_candidates\":" << jstr(r.familyCandidates)
       << ",\"confidence\":" << r.confidence << ",\"score\":" << r.packedScore
       << ",\"summary\":" << jstr(r.summary)
+      << ",\"risk_score\":" << r.riskScore << ",\"risk_breakdown\":" << jstr(r.riskBreakdown)
       << ",\"error\":" << jstr(r.error)
       << ",\"time_ms\":" << jnum(r.ms);
     // motorlar
@@ -88,12 +89,31 @@ inline std::string scanResultJson(const ScanResult& r, const EntropyDetail* ent 
     o << ",\"A\":"; serializeEngine(o, r.eEnt);
     o << ",\"N\":"; serializeEngine(o, r.eMeta);
     o << ",\"S\":"; serializeEngine(o, r.eRules);
+    o << ",\"T+\":"; serializeEngine(o, r.eImpHash);   // HARDCORE: import-hash
+    o << ",\"H+\":"; serializeEngine(o, r.eDosX);      // HARDCORE: DosX derin sezgisel
     o << "}";
     // oylar
     o << ",\"votes\":[";
-    for (int i = 0; i < 5; ++i) {
-        const EngineResult* e = i == 0 ? &r.eSig : i == 1 ? &r.eHeur : i == 2 ? &r.eEnt : i == 3 ? &r.eMeta : &r.eRules;
-        o << (i ? "," : "") << "[\"" << e->stone << "\"," << jstr(verdictStr(e->verdict)) << "]";
+    {
+        const EngineResult* engs[7] = {&r.eSig, &r.eHeur, &r.eEnt, &r.eMeta, &r.eRules, &r.eImpHash, &r.eDosX};
+        for (int i = 0; i < 7; ++i) {
+            const EngineResult* e = engs[i];
+            std::string lbl = e->key == "importhash" ? "T+" : e->key == "dosx" ? "H+" : std::string(1, e->stone);
+            o << (i ? "," : "") << "[\"" << lbl << "\"," << jstr(verdictStr(e->verdict)) << "]";
+        }
+    }
+    o << "]";
+    // HARDCORE: IOC + anti-analizi
+    o << ",\"ioc\":[";
+    for (size_t i = 0; i < r.iocFindings.size(); ++i) {
+        const auto& f = r.iocFindings[i];
+        o << (i ? "," : "") << "{\"cat\":" << jstr(f.family) << ",\"value\":" << jstr(f.detail) << "}";
+    }
+    o << "]";
+    o << ",\"anti_analysis\":[";
+    for (size_t i = 0; i < r.antiFindings.size(); ++i) {
+        const auto& f = r.antiFindings[i];
+        o << (i ? "," : "") << jstr(f.detail);
     }
     o << "]";
     // bölümler

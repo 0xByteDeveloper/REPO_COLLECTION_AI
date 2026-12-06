@@ -1,89 +1,101 @@
-# THANOS+ v2.0 — Teslimat Raporu
+# THANOS_PLUS_HARDCORE v3.0 — Teslimat Raporu
 
-**T.H.A.N.O.S.+** (The Heuristic ANalyzer of Obfuscation Signatures — **PLUS**)
-Kategori 12 "Packer Tespit & Analiz" — 95 depo · THANOS v1.0'ın tam kapsamlı denetim + yükseltme sürümü.
+**T.H.A.N.O.S. PLUS HARDCORE** (The Heuristic ANalyzer of Obfuscation Signatures)
+Kategori 12 "Packer Tespit & Analiz" — 95 depo · v1.0 → v2.0 (PLUS) → **v3.0 (HARDCORE)**
 
 ---
 
-## Bu sürümde ne var?
+## Bu sürüm ne?
 
-v1.0 teslim edildikten sonra kullanıcı talebiyle **40 ilgili deponun tamamı yeniden indirildi
-ve 4 paralel derin-okuma ajanıyla motor-motor denetlendi**. Sonuç: v1.0'da **15 doğrulanmış
-hata** ve **6 hiç alınmamış kaynak** bulundu — hepsi bu sürümde giderildi. Kanıt dosyası:
-`docs/AUDIT_V1_FINDINGS.md`.
+Kullanıcı v2.0'ı denedikten sonra şunu söyledi: *"thanos+ yetersiz, THANOS_PLUS_HARDCORE'ye
+erişmeliyiz… bu 95 reponun hepsini indirip HER SATIRI bak… her algoritmayı, her kodu, her
+kelimeyi, her işlevi karşılaştır, eksikleri tamamla."*
 
-### Düzeltilen kritik hatalar (özet)
+Bunun için: **94 depo yeniden indirildi** (15.419.900 satır envanterlendi — biri GitHub'dan
+silinmiş), **55 depo ilk kez satır-satır denetlendi**, 40 bilinen depo eksik için yeniden
+okundu. Sonuç: v2.0'da eksik olan **bir DosX sezgisel motoru, bir import-hash modali­tesi,
+bir kripto-sabit katmanı, şifreli-PE kriptoanalizi, Go/Rust derleyici kimliği ve 3 düzeltilen
+hata** bulundu — hepsi bu sürümde. Kanıt: `docs/HARDCORE_95_MATRIX.md` (95 depo tek tek).
 
-1. `.vmp0/.vmp1/.vmp2` bölümleri **hiç** tespit edilemiyordu (off-by-one) → VMProtect tespiti
-2. Bölüm sözlüğü büyük/küçük harf duyarlıydı → **54 gerçek ad** kaçırıyordu (`themida`, `upx0`, `.mpress1`...)
-3. Yarım-bayt jokerli **55 imza bozuluyordu** (Aspack v2.12, Armadillo 4.40, Delphi 6-7...)
-4. `--deep` tarama **no-op**'tu (extraBytes=1 → döngü hiç dönmüyordu)
-5. Tam-dosya eşleşmeleri "EP imzası" etiketi alıyordu (FP riski)
-6. TLS callback sayımı yanlış alanlardan yapılıyordu
-7. Mach-O entropisi dosya başından okunuyordu (rawoff=0)
-8. Entropi bütçesi kümülatif değildi (kuadratik patlama koruması yoktu)
-9. Bölge sonları ilk pencerede takılı kalıyordu
-10. Bölüm-başı imzaları ölü koddular · +5 daha (raporda)
+## Sayısal karşılaştırma
 
-### Eklenen kaynaklar (v1.0'da hiç alınmamış)
+| Metrik | v1.0 | v2.0 PLUS | **v3.0 HARDCORE** |
+|---|---|---|---|
+| İmza | 6.074 | 7.084 | **9.423** (+184 kripto sabiti) |
+| İmza kaynağı | 10 | 15 | **19** |
+| Motor | 5 | 5 | **7** (T T+ H H+ A N S) |
+| Import-hash kaydı | 0 | 0 | **540** |
+| DosX sezgisel varlığı | ~6 desen | ~25 kural | **227+11+16+9+34+19+5 girişli 7 sözlük + 10 algoritma** |
+| Kural | 44 | 76 | 76 + kripto katmanı |
+| Derleyici kimliği | Rich | +linker | +**Go pclntap · Rust rustc · MSVC build-ID** |
+| Kriptoanaliz | — | — | **XOR/ADD/SUB şifreli-PE anahtar kurtarma** |
+| Risk modeli | — | — | **binscope 0-100 + IOC + 461 anti-analizi işareti** |
+| Araç | tarayıcı | +3 mod | +`--diff` +`--gen-sig` |
+| Test | 13/13 | 13/13 | **40/40** |
 
-| Kaynak | Katkı |
-|---|---|
-| **DIE .sg veritabanı** (4 fork) | **+1.190 EP deseni** (PE) + **95 ELF EP deseni** |
-| mesaleh/PackiD | 4.319 imzalık DB (doğrulama) + yarım-bayt joker modeli + 3-mod semantiği + EP hizalama |
-| tavris/Python-PEiD | 2 DB (5.424 kayıt — doğrulama) |
-| fatrolls (ARTeam) | 35 UPX stub EP imzası (0.50→3.0X + türevler) |
-| DIE DosX YARA'ları | ~25 başlık anomalisi (ImageBase/hizalama/sağlama/NOP-sled/INT3/PUSHAD-EP/DOS-stub...) |
-| binscope | 5 API kombinasyonu + 10 ASCII işaret + koruma bayrağı modeli |
-| neoz section_db | VMProtect 3.x sezgiseli + 48 girişli sözlük |
-| entropy-map carve | 18 gömülü-nesne magic'i + doğrulayıcılar (dropper yükü tespiti) |
-| PE-Informer | Linker fallback tablosu (v1'de stub idi!) |
-| FFRI | 73 anahtarlı normalizasyon + installer dersi + Yoda çözümü |
-| radoi-teodor / CusDec | Protector ASCII katmanı + .NET/Python obfuscator + n-of-m oylama |
+## Yeni motorlar
 
-### Sayısal karşılaştırma
+### T+ — Import-Hash Kimliği (NFD/DosX · SpecAbstract port'u)
+- `getStringCustomCRC32`: CRC32C (Castagnoli), init 0, final ~ — XBinary'den birebir
+- 3 model: `hash32` (tüm import birleşimi) · `hash64` (kayıt başına toplam) · konum-hash
+  (DLL sırası + fonksiyon birleşimi)
+- 540 kayıt: 206 NFD çift (FSG/DragonArmor/WinUpack…) + 60 Armadillo sürümü + 274 konum
+- **Doğrulama**: NFD referans verisi `d4fdcab1 = LoadLibraryA+GetProcAddress` birebir üretildi
+  (test: `pe_imphash_upx.exe → UPX v0.59-0.93 konum-hash eşleşmesi`)
 
-| Metrik | v1.0 | **v2.0 (PLUS)** |
-|---|---|---|
-| İmza | 6.074 (10 kaynak) | **7.084** (15 kaynak + DIE .sg + ARTeam) |
-| Kural | 44 | **76** |
-| H motoru bulguları | ~30 | **~60** (DosX + binscope + neoz dahil) |
-| A motoru bileşenleri | 6 | **11** (carve + gaps + segment + blok + bantlar) |
-| Test | 13/13 | **24/24** |
-| Yanlış pozitif | 0/60 | **0/300** |
-| Bilinen v1 bugları | 15 | **0** (regresyon testleriyle kanıtlandı) |
+### H+ — DosX Derin Sezgisel (DIE __GenericHeuristicAnalysis_By_DosX.7.sg tam port'u)
+- 227 girişli bölüm-adı sözlüğü (RegexLite mini-motoruyla JS regex alt kümesi)
+- 11 kaynak-adı + 16 .NET nesne-adı (ConfuserEx/CodeVeil/.NETZ…) + 9 sahte-bölüm dedektörü
+- .NET kripto/sıkıştırma sınıfları + RunPE/process-hollowing desenleri
+- SFX: overlay magic 5 + WinZip/WinRAR/Cabinet EP desenleri 19
+- 34 packer-EP deseni (ASPack E8000000005D81ED, kkrunchy BD..C745, mpress WVSQ RAP…)
+- UPX-yaşı yapı kuralı (3 bölüm + RWX deseni + kernel32 IAT deseni)
+- EP stack-op (PUSHAL/PUSHF x86 · POP/STMDB ARM · LDP ARM64)
+- son-bölüm EP + IAT-thunk istisnası (FF 25 JMP [IAT] ayrımı)
+- yapısal kontroller: '0'/'1' ad çakışması, yinelenen/kesişen ham ofsetler, exec-sıfır bölüm
+- overlay: Authenticode sertifika düşümü + garip-overlay + **doğrulanmış gömülü PE**
+  (findEmbeddedPeInRange — tam başlık/yerleşim doğrulaması, 32 aday bütçesi)
+- kaynaklarda gömülü PE (0x800000 bütçeli kaynak yürüyüşü)
+- **scanBufferForEncryptedPe**: XOR/ADD/SUB ile şifrelenmiş gömülü PE'yi DOS-header
+  sıfır-dolgu periyodundan anahtar uzunluğu çıkararak bulur (1-20), KPA ile 'PE\0\0' +
+  magic + bölüm sayısı + EXECUTABLE_IMAGE doğrular → "XOR-XNOR/ADD-SUB/SUB-REV"
+- DRM: Denuvo (Activation DLL / .ecode+.etext) + SteamStub (E800000000 + .bind)
+- ELF bölüm-tablosu-yok kuralı (UPX-ELF klasik görünümü) · Mach-O __upx/__packed
+- Manalyze Rich-tutarlılık kontrolü (FFRI Consideration)
 
-### Kullanım
+### O+ — Risk & İstihbarat
+- binscope `compute_risk_score` ağırlık modeli (entropi×10 max30, W+X +15, kombo
+  25/18/12/5, packer×15 max30, koruma eksikleri +8, ExecStack +6, tavan 100)
+- IOC dize kazıma (ASCII+UTF16: URL/registry/dosya-yolu/DLL)
+- K-atc Antidebug_AntiVM 461 dize işaretleyicisi (info düzeyi)
 
-```
-./thanos <dosya>                    # hızlı tarama (normal mod)
-./thanos --mode deep <dosya>        # EP + bölüm taraması
-./thanos --mode hardcore <dosya>    # EP + bölüm + tüm dosya
-./thanos --json <dosya>             # tam JSON (imphash, protections, seg_profile...)
-./thanos --serve                    # WebGUI (8780+, Infinity Gauntlet teması)
-```
+### N+ — Derleyici Kimliği (FLOSS'tan)
+- Go: pclntap magic ×4 (1.12/1.16/1.18/1.20) + pc_quantum/pointer_size doğrulama +
+  obfuscate-Go fallback (runtime.* adları)
+- Rust: `rustc/<40-hex>` çözümü (117 kayıtlı sürüm DB'si) + sürüm dizesi
+- radoi-teodor detaylı linker haritası + MSVC build-ID + çalışma-zamanı DLL tablosu
 
-Windows: `make thanos.exe` (x86_64-w64-mingw32-g++ ile) veya `bash build.sh`.
+## Düzeltilen hatalar (bu denetimde bulunan)
+1. pe-anomaly size-mismatch formülü 10× değil **5×** (scanner.py:236)
+2. `; format = elf` etiketi boşluk yüzünden hiç çalışmıyordu → ELF 95 + Mach-O 9 kapı açıldı
+3. Junk imzalar FP üretiyordu: 1-bayt `60` (yodas v1033) ve 2-somut-bayt `E9????FF` (tElock)
+   temiz Go/Delphi dosyalarında PACKED diyordu → **<6 somut bayt imza reddi**
+4. DIE derleyici imzaları FFRI tuzağına takılmıyordu (aile adı çözümlenmiyordu) → caddy gibi
+   Go ikilileri artık TEMİZ
 
-### Dürüst kapsam notu (kapsam dışı bırakılanlar)
+## Yeni araç modları
+- `thanos --diff <A> <B>` — Spinel diff.zig: histogram toplam-varyasyon uzaklığı,
+  differingBytes, 4KiB blok FNV-hash benzerlik raporu, bölüm farkı
+- `thanos --gen-sig <dosya...>` — packing-box find_ep_only_signature: EP baytlarından
+  en uzun ortak imza (64→16, ?? çakışma çözümü, ≥%50 somut bayt)
 
-Dinamik analiz gerektiren bileşenler (FrappierLab RNN izleri, elManto PANDA
-write-then-execute, ChanChanMan HPC sayaçları) ve scikit-learn .pkl modelleri
-(Minhduc ML) C++ sıfır-bağımlılık mimarisiyle bağdaşmadığı için alınmadı — statik
-eşdeğerleri (RWX, API kombinasyonları, özellik tabanlı heuristikler) eklendi.
-DIE script motorunun kendisi göçürülmedi; desenleri çıkarıldı (~%99'u).
-Detaylı liste: `docs/AUDIT_V1_FINDINGS.md` §4.
+## Test sonuçları (40/40)
+- v1 regresyonları 11 ✓ (VMP/themida-case/aspack-nibble/deep-hardcore/…)
+- v3 DB/kripto yükleme ✓ · T+ NFD-doğrulama ✓ · H+ UPX-yaşı ✓ · 5× formül ✓
+- şifreli-PE kriptoanalizi ✓ · Go 1.18 ✓ · Rust 1.75.0 ✓ · AES sabiti ✓
+- DosX sözlüğü ✓ · risk skoru ✓ · --diff ✓ · --gen-sig ✓ · JSON 7-motor ✓
+- 60 sistem ikilisi **0 yanlış pozitif** ✓ · 4 kenar-durumu crash-yok ✓
 
-### Dosyalar
-
-```
-thanos                    Linux binary (g++ -O2, sıfır bağımlılık)
-src/                      C++17 kaynak (12 dosya) — motor: T H A N S + O
-signatures/peid_master.sig   7.084 imza (15 kaynak, yarım-bayt jokerli)
-signatures/thanos_rules.conf 76 kural
-docs/AUDIT_V1_FINDINGS.md    DÜRÜST DENETİM RAPORU (15 bug + çözümler + kanıtlar)
-docs/ANALYSIS_95_REPOS.md    95-depo analiz haritası
-docs/SOURCES.md              kaynak-atıf tablosu (v2 ekleriyle)
-tests/run_tests.sh           24 testlik paket (regresyonlar dahil)
-web/                         Infinity Gauntlet WebGUI
-```
+## Bilinçli kapsam dışı (dokümante)
+Dinamik analiz (PANDA/QEMU), ML modelleri (RNN/sklearn/PMU), Windows sertifika
+ deposu, `file` komutu, derlenmiş .yarc — ayrıntı ve gerekçe: HARDCORE_95_MATRIX.md §6.

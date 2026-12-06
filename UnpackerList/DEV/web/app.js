@@ -2,12 +2,14 @@
 "use strict";
 
 const STONES = {
-  T: { cls: "sc-power",    name: "T — Tespit İmzaları",   desc: "PEiD Master DB v2 (7.084 imza · 15 kaynak · yarım-bayt joker)" },
-  H: { cls: "sc-reality",  name: "H — Heuristik Yapı",    desc: "PyPackerDetect + pe-anomaly + packlab + Spinel + DosX + binscope API-kombo + neoz VMP3" },
+  T: { cls: "sc-power",    name: "T — Tespit İmzaları",   desc: "PEiD Master DB v3 (9.423 imza · 19 kaynak · yarım-bayt joker · kripto sabit katmanı)" },
+  H: { cls: "sc-reality",  name: "H — Heuristik Yapı",    desc: "PyPackerDetect + pe-anomaly (5× formül) + packlab + Spinel + DosX + binscope + neoz VMP3" },
   A: { cls: "sc-space",    name: "A — Entropi Analizi",   desc: "Shannon + kayan pencere + chi² + carve (Spinel/entropy-map) + 7.8 şifre bandı" },
   N: { cls: "sc-time",     name: "N — Nitelik/Metadata",  desc: "Rich header + 3.849 comp.id + linker fallback + imphash + koruma bayrakları" },
-  S: { cls: "sc-mind",     name: "S — Sorgu Kuralları",   desc: "ThanosRules v2 (76 kural) — DIE desenleri + PackGenome + protector ASCII + .NET obfuscator" },
-  O: { cls: "sc-soul",     name: "O — Ortak Akıl",        desc: "Füzyon v2: ağırlıklı konsensüs + anlaşma bonusu + installer ayrımı (FFRI)" },
+  S: { cls: "sc-mind",     name: "S — Sorgu Kuralları",   desc: "ThanosRules (76 kural) — DIE desenleri + PackGenome + protector ASCII + .NET obfuscator" },
+  "T+": { cls: "sc-power", name: "T+ — Import-Hash Kimliği", desc: "NFD/DosX: CRC32C-custom hash32/hash64/konum-hash · 540 kayıt (206 çift + 60 Armadillo + 274 konum)" },
+  "H+": { cls: "sc-reality", name: "H+ — DosX Derin Sezgisel", desc: "DIE .sg motoru: 227 bölümlük sözlük + SFX + şifreli-PE kriptoanalizi + gömülü PE + DRM" },
+  O: { cls: "sc-soul",     name: "O — Ortak Akıl",        desc: "Füzyon + binscope 0-100 risk modeli + IOC + anti-analizi (K-atc 461 işaret)" },
 };
 
 const $ = (id) => document.getElementById(id);
@@ -17,8 +19,8 @@ async function apiInfo() {
     const r = await fetch("/api/info");
     const j = await r.json();
     $("dbInfo").innerHTML =
-      `<b>${j.signatures.toLocaleString("tr")}</b> PEiD imzası · <b>${j.rules}</b> ThanosRule<br>` +
-      `<b>6</b> motor aktif — v${j.version}`;
+      `<b>${j.signatures.toLocaleString("tr")}</b> imza · <b>${j.rules}</b> ThanosRule<br>` +
+      `<b>7</b> motor aktif (T T+ H H+ A N S) — v${j.version}`;
   } catch (e) { $("dbInfo").textContent = "API'ye ulaşılamadı"; }
 }
 
@@ -73,7 +75,7 @@ function render(j) {
   $("gaugeNum").textContent = conf;
 
   // eldiven taşları
-  const litMap = { T: false, H: false, A: false, N: false, S: false, O: false };
+  const litMap = { T: false, "T+": false, H: false, "H+": false, A: false, N: false, S: false, O: false };
   for (const [stone, verdict] of j.votes)
     if (verdict === "PACKED" || verdict === "SUSPICIOUS") litMap[stone] = true;
   if (j.verdict === "PACKED") litMap.O = true;
@@ -83,7 +85,7 @@ function render(j) {
   // 6 taş kartı
   const grid = $("stonesGrid");
   grid.innerHTML = "";
-  const engOrder = ["T", "H", "A", "N", "S"];
+  const engOrder = ["T", "T+", "H", "H+", "A", "N", "S"];
   for (const k of engOrder) {
     const e = j.engines[k];
     const s = STONES[k];
@@ -119,7 +121,7 @@ function render(j) {
   }
   const agree = j.votes.filter(v => v[1] === "PACKED").length;
   $("fusionNote").textContent =
-    `Füzyon: ${agree}/5 motor "PACKED" dedi → anlaşma bonusu uygulandı. ` +
+    `Füzyon: ${agree}/7 motor "PACKED" dedi → anlaşma bonusu uygulandı. ` +
     `FFRI/PackerDetectorConsideration bulgusu: tek araçlar %80-95 TPR'de kalırken OR-ensemble %95.9 TPR verir.`;
 
   // entropi profili

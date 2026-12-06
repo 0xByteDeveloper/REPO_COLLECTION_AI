@@ -1,4 +1,5 @@
 #include "fusion.hpp"
+#include "hardcore.hpp"
 #include "heuristics.hpp"
 #include "analyzer.hpp"
 #include "parsers.hpp"
@@ -168,7 +169,9 @@ static std::string computeImphash(const BinaryInfo& bin) {
 FusionOut FusionEngine::run(const BinaryInfo& bin, const EntropyDetail& detail,
                             const EngineResult& rSig, const EngineResult& rHeur,
                             const EngineResult& rEnt, const EngineResult& rMeta,
-                            const EngineResult& rRules) {
+                            const EngineResult& rRules,
+                            const EngineResult& rImpHash,
+                            const EngineResult& rDosX) {
     FusionOut out;
     int score = 0;
     std::map<std::string, double> famVotes;
@@ -206,6 +209,25 @@ FusionOut FusionEngine::run(const BinaryInfo& bin, const EntropyDetail& detail,
         if (!f.family.empty() && (f.sev == Sev::HIGH || f.sev == Sev::CRITICAL))
             famVotes[f.family] += 2.0;
 
+    // ---- THANOS_PLUS_HARDCORE: T+ import-hash oyları (NFD/DosX — kesin kimlik) ----
+    score += int(rImpHash.score * 0.55);
+    for (const auto& f : rImpHash.findings)
+        if (!f.family.empty() && f.sev >= Sev::HIGH)
+            famVotes[f.family] += 3.0;          // imza gücünde aile oyu
+    // ---- THANOS_PLUS_HARDCORE: adı taşıyan packer bölümü kesin kanıttır (+15) ----
+    for (const auto& fnd : rHeur.findings)
+        if (fnd.id == "H.PACKER_SECTION" && (fnd.sev == Sev::HIGH || fnd.sev == Sev::CRITICAL)) { score += 15; break; }
+
+
+    // ---- THANOS_PLUS_HARDCORE: H+ DosX derin sezgisel oyları ----
+    score += int(rDosX.score * 0.55);
+    for (const auto& f : rDosX.findings)
+        if (!f.family.empty() && (f.sev == Sev::HIGH || f.sev == Sev::CRITICAL))
+            famVotes[f.family] += 2.0;
+    // H.ENCRYPTED_PE — kriptoanaliz kanıtı: güçlü yer-zemini
+    for (const auto& f : rDosX.findings)
+        if (f.id == "H.ENCRYPTED_PE") score += 18;
+
     // ---- A: entropi ----
     score += int(rEnt.score * 0.5);
 
@@ -221,12 +243,17 @@ FusionOut FusionEngine::run(const BinaryInfo& bin, const EntropyDetail& detail,
         {'T', verdictStr(rSig.verdict)}, {'H', verdictStr(rHeur.verdict)},
         {'A', verdictStr(rEnt.verdict)}, {'N', verdictStr(rMeta.verdict)},
         {'S', verdictStr(rRules.verdict)},
+        // HARDCORE ek motorları
+        {'t', verdictStr(rImpHash.verdict)},   // T+ import-hash
+        {'h', verdictStr(rDosX.verdict)},      // H+ DosX
     };
     int agree = 0;
     if (rSig.verdict == Verdict::PACKED) ++agree;
     if (rHeur.verdict == Verdict::PACKED) ++agree;
     if (rEnt.verdict == Verdict::PACKED) ++agree;
     if (rRules.verdict == Verdict::PACKED) ++agree;
+    if (rImpHash.verdict == Verdict::PACKED) ++agree;   // HARDCORE
+    if (rDosX.verdict == Verdict::PACKED) ++agree;      // HARDCORE
     if (agree >= 2) score += (agree - 1) * 8;
 
     // ---- tek motorun güçlü oyu taban zemini ("biri kaçırdığını öbürü yakalar") ----
@@ -273,6 +300,23 @@ FusionOut FusionEngine::run(const BinaryInfo& bin, const EntropyDetail& detail,
         if (tEp == 0 && tSec == 0) score = std::min(score, 34);
     }
 
+    // THANOS_PLUS_HARDCORE: linker-2.25 UPX ayrımı (kotiramprasad/PEiD dersi —
+    // UPX MajorLinkerVersion 2.25 yazar; 2.25→Borland fallback'u UPX bağlamında yenilir)
+    if (out.family.find("Borland") != std::string::npos || out.family.find("Delphi") != std::string::npos) {
+        bool upxCtx = false;
+        for (const auto& s : bin.sections) {
+            std::string l = toLower(s.name);
+            if (l.rfind("upx", 0) == 0) { upxCtx = true; break; }
+        }
+        if (!upxCtx && bin.entryFileOff != (uint64_t)-1 && bin.entryFileOff < bin.data.size() &&
+            (bin.data[bin.entryFileOff] == 0x60 || bin.data[bin.entryFileOff] == 0xBE))
+            upxCtx = true;   // PUSHAD/MOV ESI deseni
+        if (upxCtx && bin.majorLinker == 2 && bin.minorLinker == 25) {
+            out.family = "UPX";
+            famVotes["UPX"] = std::max(famVotes["UPX"], 3.0);
+        }
+    }
+
     // ---- karar ----
     score = std::max(0, std::min(100, score));
     out.packedScore = score;
@@ -307,6 +351,9 @@ FusionOut FusionEngine::run(const BinaryInfo& bin, const EntropyDetail& detail,
 bool Thanos::init(const Config& cfg, std::string* err) {
     cfg_ = cfg;
     int n = sig_.load(cfg.sigdb);
+    // THANOS_PLUS_HARDCORE: çok-biçimli DIE desenleri (ELF/Mach-O/MSDOS/LE) ayrı yüklenir
+    int nf = sig_.load(cfg.fmtSigdb);
+    int nc = cryptoSigs_.load(cfg.cryptoSigdb);   // kripto sabit katmanı (ayrı trie)
     if (n < 0) { if (err) *err = "imza DB açılamadı: " + cfg.sigdb; return false; }
     int m = rules_.load(cfg.rules);
     if (m < 0) { if (err) *err = "kural dosyası açılamadı: " + cfg.rules; return false; }
@@ -350,10 +397,22 @@ ScanResult Thanos::scanInternal(const std::string& path, const Bytes& data, Entr
     res.eHeur = heur.run(res.bin);
     res.eMeta = meta.run(res.bin);
     res.eRules = rules_.run(res.bin);
+
+    // ---- THANOS_PLUS_HARDCORE: T+ import-hash motoru (NFD/DosX) ----
+    {
+        ImportHashEngine ih;
+        res.eImpHash = ih.run(res.bin);
+    }
+    // ---- THANOS_PLUS_HARDCORE: H+ DosX derin sezgisel motoru ----
+    {
+        DosXEngine dx;
+        res.eDosX = dx.run(res.bin);
+    }
+
     res.eSig = EngineResult{};
     res.eSig.stone = 'T';
     res.eSig.key = "signature";
-    res.eSig.name = "T — Tespit İmzaları (PEiD Master v2)";
+    res.eSig.name = "T — Tespit İmzaları (PEiD Master v3)";
     // THANOS+ v2: 3-mod tarama (PackiD MODE_* / neoz Mode::*)
     if (res.bin.isPE || res.bin.isELF) {
         auto t1 = nowMs();
@@ -394,16 +453,49 @@ ScanResult Thanos::scanInternal(const std::string& path, const Bytes& data, Entr
         res.eSig.findings.push_back({"T.SKIP", "PE/ELF değil — EP imza taraması atlandı", "T motoru PE/ELF'de EP imzası tarar", Sev::INFO, "", ""});
     }
 
+    // ---- THANOS_PLUS_HARDCORE: kripto sabit katmanı (crypto_signature.yar türevi) ----
+    std::vector<Finding> cryptoFindings;
+    if (cryptoSigs_.count() > 0) {
+        auto t1c = nowMs();
+        auto cm = cryptoSigs_.matchFullFile(res.bin, 16 * 1024 * 1024);
+        for (const auto& m : cm) {
+            cryptoFindings.push_back({"T.CRYPTO_CONST", "Kripto sabiti bulundu",
+                m.name + " — şifreleme kitaplığı/cryptor izi", Sev::INFO, "", "DIE crypto_signature.yar"});
+        }
+        if (!cm.empty()) {
+            std::string names;
+            for (size_t i = 0; i < cm.size() && i < 4; ++i) names += (i ? ", " : "") + cm[i].name;
+            res.eSig.findings.push_back({"T.CRYPTO_CONST", "Kripto sabitleri tespit edildi",
+                std::to_string(cm.size()) + " sabit: " + names + (cm.size() > 4 ? " …" : ""),
+                Sev::INFO, "", "DIE crypto_signature.yar"});
+        }
+        res.eSig.ms += nowMs() - t1c;
+    }
+
     FusionEngine fusion;
-    FusionOut fo = fusion.run(res.bin, detail, res.eSig, res.eHeur, res.eEnt, res.eMeta, res.eRules);
+    FusionOut fo = fusion.run(res.bin, detail, res.eSig, res.eHeur, res.eEnt, res.eMeta, res.eRules,
+                              res.eImpHash, res.eDosX);
     res.verdict = fo.verdict;
     res.family = fo.family;
     res.familyCandidates = fo.familyCandidates;
     res.confidence = fo.confidence;
     res.packedScore = fo.packedScore;
     res.summary = fo.summary;
+
+    // ---- THANOS_PLUS_HARDCORE: O+ binscope risk modeli + IOC + anti-analiz ----
+    {
+        std::vector<EngineResult> engs = {res.eSig, res.eHeur, res.eEnt, res.eMeta, res.eRules,
+                                          res.eImpHash, res.eDosX};
+        RiskReport rr = computeRisk(res.bin, engs, cryptoFindings);
+        res.riskScore = rr.score;
+        res.riskBreakdown = rr.breakdown;
+        res.iocFindings = std::move(rr.iocFindings);
+        res.antiFindings = std::move(rr.antiFindings);
+    }
+
     // tüm bulgular + motor oyları
-    for (auto* er : {&res.eSig, &res.eHeur, &res.eEnt, &res.eMeta, &res.eRules})
+    for (auto* er : {&res.eSig, &res.eHeur, &res.eEnt, &res.eMeta, &res.eRules,
+                     &res.eImpHash, &res.eDosX})
         res.allFindings.insert(res.allFindings.end(), er->findings.begin(), er->findings.end());
     res.ms = nowMs() - t0;
     return res;

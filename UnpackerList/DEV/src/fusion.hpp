@@ -29,17 +29,22 @@ struct FusionOut {
 class FusionEngine {
 public:
     // rSig/rHeur/rEnt/rMeta/rRules: T H A N S sonuçları; detail: entropi detayı
+    // HARDCORE: rImpHash (T+ import-hash) ve rDosX (H+ DosX derin sezgisel) ek oylar
     FusionOut run(const BinaryInfo& bin, const EntropyDetail& detail,
                   const EngineResult& rSig, const EngineResult& rHeur,
                   const EngineResult& rEnt, const EngineResult& rMeta,
-                  const EngineResult& rRules);
+                  const EngineResult& rRules,
+                  const EngineResult& rImpHash = EngineResult{},
+                  const EngineResult& rDosX = EngineResult{});
 };
 
 // tam tarama orkestrasyonu (main/http tarafından çağrılır)
 class Thanos {
 public:
     struct Config {
-        std::string sigdb = "signatures/peid_master.sig";
+        std::string sigdb = "signatures/peid_master_v3.sig";   // HARDCORE v3
+        std::string fmtSigdb = "signatures/die_fmt_sigs.sig";    // HARDCORE: ELF/Mach-O/MSDOS/LE
+        std::string cryptoSigdb = "signatures/crypto_constants.sig"; // HARDCORE: kripto sabitleri
         std::string rules = "signatures/thanos_rules.conf";
         // THANOS+ v2: 3-mod tarama (PackiD MODE_* / neoz Mode::*)
         //   NORMAL   → yalnız EP çapası (hızlı)
@@ -53,12 +58,15 @@ public:
     ScanResult scanBuffer(const std::string& name, const Bytes& data, EntropyDetail* outDetail = nullptr);
     size_t sigCount() const { return sig_.count(); }
     size_t sigElfCount() const { return sig_.elfCount(); }
+    size_t sigMachCount() const { return sig_.machCount(); }      // HARDCORE
+    size_t cryptoCount() const { return cryptoSigs_.count(); }    // HARDCORE
     size_t ruleCount() const { return rules_.count(); }
     const Config& config() const { return cfg_; }
 
 private:
     Config cfg_;
     SigEngine sig_;   // dolayısıyla sigengine.hpp dahil edilir
+    SigEngine cryptoSigs_;   // HARDCORE: ayrı trie — kripto sabit katmanı
     RuleEngine rules_;
     bool ok_ = false;
     ScanResult scanInternal(const std::string& path, const Bytes& data, EntropyDetail& detail);

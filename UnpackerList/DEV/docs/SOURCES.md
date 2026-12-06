@@ -99,3 +99,24 @@ Koleksiyonun tamamı için: [REPO_COLLECTION_AI/UnpackerList](https://github.com
 büyük/küçük harf duyarlıydı (54 ad kaçırıyordu); yarım-bayt jokerli 55 imza bozuluyordu;
 deep tarama no-op'tu; TLS callback alanları yanlıştı; Mach-O entropisi dosya başından
 okunuyordu; entropi bütçesi kümülatif değildi; linker fallback stub idi.
+
+---
+## v3.0 (HARDCORE) yeni kaynaklar
+
+| Kaynak | Ne alındı | Lisans |
+|---|---|---|
+| horsicq/Detect-It-Easy `db/PE/__GenericHeuristicAnalysis_By_DosX.7.sg` | 227'li bölüm sözlüğü + 11 kaynak + 16 .NET + 9 sahte-bölüm + SFX + 34 packer-EP + UPX-yaşı yapı + stack-op + IAT-thunk + yapısal kontroller + overlay kuralları + gömülü-PE doğrulayıcı + **şifreli-PE kriptoanalizi** + DRM | GPL-2.0 (alıntı-atıflı port) |
+| horsicq/SpecAbstract (NFD) + DIE-engine/Formats | import-hash: getStringCustomCRC32 + 206 çift + 60 Armadillo + 43 konum-hash | MIT |
+| DIE `yara_rules/crypto_signature.yar` | 184 kripto sabiti (AES/SHA/MD5/RC/BLAKE/Base64) | GPL-2.0 |
+| DIE `yara_rules/packer_compiler_signatures.yar` | derleyici desenleri | GPL-2.0 |
+| K-atc/PEiD `rules.zip Antidebug_AntiVM` | 461 anti-analizi dize işaretleyicisi | GPL |
+| cylance/PyPackerDetect `deps/peid/signatures_{long,short}.txt` | 4.287+1.832 imza | MIT |
+| horsicq/DIE `peid_rules/PE/userdb.txt` (tam) | ep_only=false dahil 532 tam-dosya imzası | MIT |
+| **FLARE-FLOSS** (detect-it-easy-software klonu) | Go pclntap tespiti + Rust rustc-hash çözümü + 117 sürüm DB | Apache-2.0 |
+| radoi-teodor/detect-it-easy-php | detaylı linker haritası + MSVC build-ID + çalışma-zamanı DLL tablosu | MIT |
+| FFRI/PackerDetectorConsideration (Manalyze) | Rich-tutarlılık kontrolü | MIT |
+| kotiramprasad (PEiD laboratuvarı) | linker-2.25/UPX ayrımı bilgisi | — |
+| abhinavkishor9/Malware-Triage-ELF | ELF bölüm-tablosu-yok kuralı | — |
+| binscope | compute_risk_score modeli + IOC dize kazıma + Mach-O __upx | MIT |
+| omakasekim/Spinel diff.zig | --diff yapısal-karşılaştırma modu | MIT |
+| packing-box/peid | --gen-sig imza üretimi (find_ep_only_signature) | GPL-3 |

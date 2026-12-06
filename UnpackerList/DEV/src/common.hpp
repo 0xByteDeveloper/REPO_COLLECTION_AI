@@ -202,6 +202,13 @@ struct ScanResult {
     std::string fmt;
     BinaryInfo bin;
     EngineResult eSig, eHeur, eEnt, eMeta, eRules;   // T H A N S
+    // THANOS_PLUS_HARDCORE ek motorları
+    EngineResult eImpHash;               // T+ — import-hash kimliği (NFD/DosX)
+    EngineResult eDosX;                  // H+ — DosX derin sezgisel (DIE .sg)
+    int riskScore = 0;                   // O+ — binscope 0-100 risk modeli
+    std::string riskBreakdown;
+    std::vector<Finding> iocFindings;    // O+ — IOC dizeleri (binscope strings.rs)
+    std::vector<Finding> antiFindings;   // O+ — anti-analizi işaretleyicileri (K-atc)
     // Füzyon (O — Soul)
     Verdict verdict = Verdict::UNKNOWN;
     std::string family, familyCandidates;

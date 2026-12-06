@@ -77,6 +77,28 @@ static const struct { const char* needle; const char* family; } FAMILY_DICT[] = 
 
 std::string normalizeFamily(const std::string& sigName) {
     std::string low = toLower(sigName);
+    // THANOS_PLUS_HARDCORE: DIE .sg turevi adlar - "DIE compiler_Go.4" -> "Go"
+    // (FFRI derleyici-imzasi tuglaminin yakalanabilmesi icin)
+    // THANOS_PLUS_HARDCORE: DIE turevi adlarda derleyici ailesi cozumle
+    // "DIE Go.4" / "DIE Go [compiler_Go.4]" / "DIE compiler_Go.4" → "Go"
+    if (low.rfind("die ", 0) == 0 || low.find("[compiler_") != std::string::npos ||
+        low.find("compiler_") != std::string::npos) {
+        if (low.find("compiler_go") != std::string::npos || low.rfind("die go", 0) == 0) return "Go";
+        if (low.find("compiler_rust") != std::string::npos || low.rfind("die rust", 0) == 0) return "Rust";
+        if (low.find("compiler_mingw") != std::string::npos || low.find("compiler_gcc") != std::string::npos) return "GCC";
+        if (low.find("compiler_delphi") != std::string::npos || low.find("compiler_borland") != std::string::npos) return "Delphi";
+    }
+    if (low.rfind("die compiler_", 0) == 0) {
+        std::string c = low.substr(13);
+        size_t dot = c.find('.');
+        if (dot != std::string::npos) c = c.substr(0, dot);
+        for (auto& ch : c) if (ch == '_') ch = ' ';
+        std::string up;
+        bool w = true;
+        for (char ch : c) { if (w && ch >= 'a' && ch <= 'z') ch -= 32; w = ch == ' ' || ch == '-'; up += ch; }
+        return up;
+    }
+    if (low.rfind("die ", 0) == 0) low = low.substr(4);
     for (const auto& e : FAMILY_DICT)
         if (low.find(e.needle) != std::string::npos) return e.family;
     std::string cut = sigName;
@@ -121,16 +143,25 @@ int SigEngine::load(const std::string& path) {
 
     std::string name, src;
     std::vector<uint16_t> toks;
-    bool epOnly = true, secStart = false, elfOnly = false, inBlock = false;
+    bool epOnly = true, secStart = false, inBlock = false;
+    std::string fmtGate;
 
     auto flush = [&]() {
         if (!inBlock || toks.empty()) return;
         while (!toks.empty() && toks.back() == tokEncode(0x00, 0xFF)) toks.pop_back();
         if (toks.empty()) return;
-        SigRecord rec{name, toks, epOnly, secStart, elfOnly, src.empty() ? "master" : src};
+        // THANOS_PLUS_HARDCORE FP korumasi: somut (joker-olmayan) bayt < 6 → reddet.
+        // ("tElock 1.0 E9????FF" = 2 somut bayt — Go EP'sinde bile eslesir; DOS "60" = 1 bayt)
+        size_t concrete = 0;
+        for (uint16_t t : toks)
+            if ((t >> 8) == 0x00) ++concrete;              // maske 0 = tamamen somut
+            else if ((t >> 8) != 0xFF) ++concrete;         // yarim joker = kismen somut
+        if (concrete < 6) return;
+        SigRecord rec{name, toks, epOnly, secStart, fmtGate, src.empty() ? "master" : src};
         int idx = (int)records_.size();
         if (rec.epOnly) ++epCount_; else if (rec.sectionStart) ++secCount_; else ++fullCount_;
-        if (rec.elfOnly) ++elfCount_;
+        if (rec.fmtGate == "elf") ++elfCount_;
+        else if (rec.fmtGate == "macho") ++machCount_;
         maxDepth_ = std::max(maxDepth_, toks.size());
         records_.push_back(std::move(rec));
         insert(records_.back(), idx);
@@ -142,13 +173,23 @@ int SigEngine::load(const std::string& path) {
         while (!s.empty() && (s.back() == '\n' || s.back() == '\r' || s.back() == ' ')) s.pop_back();
         if (s.empty() || s[0] == ';') {
             if (s.rfind("; src=", 0) == 0) src = s.substr(6);
-            else if (s.rfind("; format", 0) == 0) elfOnly = (s.find("elf") != std::string::npos);
+            else if (s.rfind("; format", 0) == 0) {
+                size_t eq = s.find('=');
+                if (eq != std::string::npos) {
+                    std::string fv = toLower(s.substr(eq + 1));
+                    // bash/CR budama + ÖNDEN boşluk (THANOS_PLUS_HARDCORE düzeltmesi:
+                    // "; format = elf" → " elf" oluyordu → kapı hiç eşleşmiyordu)
+                    while (!fv.empty() && (fv.back() == ' ' || fv.back() == '\r' || fv.back() == '\n')) fv.pop_back();
+                    while (!fv.empty() && fv.front() == ' ') fv.erase(fv.begin());
+                    fmtGate = fv;
+                }
+            }
             continue;
         }
         if (s.front() == '[' && s.back() == ']') {
             flush();
             name = s.substr(1, s.size() - 2);
-            toks.clear(); src.clear(); epOnly = true; secStart = false; elfOnly = false; inBlock = true;
+            toks.clear(); src.clear(); epOnly = true; secStart = false; fmtGate.clear(); inBlock = true;
             continue;
         }
         if (!inBlock) continue;
@@ -211,7 +252,18 @@ void SigEngine::insert(const SigRecord& rec, int idx) {
 
 // Belirli offsetten yürü: her düğümde çocuklar (değer,maske) testiyle denenir.
 void SigEngine::walk(const Node* root, const uint8_t* d, size_t n, size_t startOff,
-                     const char* label, bool elfCtx, std::vector<Match>& out) const {
+                     const char* label, const BinaryInfo* bin, std::vector<Match>& out) const {
+    // biçim kapısı: imza '; format = x' etiketliyse yalnız o biçimde eşleşir
+    auto fmtOk = [&](const SigRecord& r) {
+        if (r.fmtGate.empty()) return true;
+        if (!bin) return false;
+        if (r.fmtGate == "elf")    return bin->isELF;
+        if (r.fmtGate == "macho")  return bin->isMachO;
+        if (r.fmtGate == "msdos")  return bin->fmt == FileFormat::MSDOS;
+        if (r.fmtGate == "le")     return bin->fmt == FileFormat::MSDOS;   // LE/LX — MSDOS kapısı
+        if (r.fmtGate == "pe")     return bin->isPE;
+        return true;
+    };
     if (startOff >= n) return;
     struct Frame { const Node* node; size_t next; };
     std::vector<Frame> stack;
@@ -220,7 +272,7 @@ void SigEngine::walk(const Node* root, const uint8_t* d, size_t n, size_t startO
         if (kv.first == 0xFF00 || tokMatch(kv.first, d[startOff])) {   // 0xFF00 = tam joker
             for (int m : kv.second->matches) {
                 const SigRecord& r = records_[m];
-                if (r.elfOnly && !elfCtx) continue;
+                if (!fmtOk(r)) continue;
                 out.push_back({r.name, normalizeFamily(r.name),
                                60.0 + std::min(30.0, r.tokens.size() * 2.0),
                                startOff, r.tokens.size(), label});
@@ -236,7 +288,7 @@ void SigEngine::walk(const Node* root, const uint8_t* d, size_t n, size_t startO
             if (!(kv.first == 0xFF00 || tokMatch(kv.first, b))) continue;
             for (int m : kv.second->matches) {
                 const SigRecord& r = records_[m];
-                if (r.elfOnly && !elfCtx) continue;
+                if (!fmtOk(r)) continue;
                 out.push_back({r.name, normalizeFamily(r.name),
                                60.0 + std::min(30.0, r.tokens.size() * 2.0),
                                startOff, r.tokens.size(), label});
@@ -251,7 +303,7 @@ std::vector<Match> SigEngine::matchEP(const BinaryInfo& bin) const {
     const auto& d = bin.data;
     if (bin.entryFileOff == (uint64_t)-1 || bin.entryFileOff >= d.size()) return out;
     walk(epRoot_.get(), d.data(), d.size(), (size_t)bin.entryFileOff,
-         "EP imzası (peid_master v2)", false, out);
+         "EP imzası (peid_master v3)", &bin, out);
     return out;
 }
 
@@ -264,8 +316,8 @@ void SigEngine::scanEntrySection(const BinaryInfo& bin, const char* label, size_
     size_t lim = std::min<uint64_t>({s.rawsize, cap, d.size() - s.rawoff});
     for (size_t off = s.rawoff; off + 1 < s.rawoff + lim; ++off) {
         size_t before = out.size();
-        walk(epRoot_.get(), d.data(), d.size(), off, label, false, out);
-        walk(fullRoot_.get(), d.data(), d.size(), off, label, false, out);
+        walk(epRoot_.get(), d.data(), d.size(), off, label, &bin, out);
+        walk(fullRoot_.get(), d.data(), d.size(), off, label, &bin, out);
         if (out.size() > before && out.size() > 4000) break;   // aşırı eşleşme koruması
     }
 }
@@ -287,7 +339,7 @@ std::vector<Match> SigEngine::matchHardcore(const BinaryInfo& bin, size_t maxSca
         for (uint16_t k : fullRootKeys_) if (k == 0xFF00 || tokMatch(k, b)) { anyKey = true; break; }
         if (!anyKey) continue;
         size_t before = out.size();
-        walk(fullRoot_.get(), d.data(), d.size(), off, "tam-dosya imzası (Hardcore)", false, out);
+        walk(fullRoot_.get(), d.data(), d.size(), off, "tam-dosya imzası (Hardcore)", &bin, out);
         if (out.size() > before) {
             for (size_t i = before; i < out.size(); ) {
                 if (out[i].length <= 4) out.erase(out.begin() + i);   // çok kısa full imza = gürültü
@@ -300,13 +352,33 @@ std::vector<Match> SigEngine::matchHardcore(const BinaryInfo& bin, size_t maxSca
     return out;
 }
 
+// THANOS_PLUS_HARDCORE: tam-dosya imzaları her modda (kripto sabit katmanı ve
+// DIE çok-biçimli desenler için). Yalnız fullRoot_ taranır; EP imzaları karışmaz.
+std::vector<Match> SigEngine::matchFullFile(const BinaryInfo& bin, size_t maxScan) const {
+    std::vector<Match> out;
+    const auto& d = bin.data;
+    size_t n = std::min(d.size(), maxScan);
+    if (!n) return out;
+    // ilk-bayt kova ön-elemesi (neoz by_first): aday ofsetleri hızla filtrele
+    for (size_t off = 0; off + 1 < n; ++off) {
+        uint8_t b = d[off];
+        bool anyKey = false;
+        for (uint16_t k : fullRootKeys_) if (k == 0xFF00 || tokMatch(k, b)) { anyKey = true; break; }
+        if (!anyKey) continue;
+        walk(fullRoot_.get(), d.data(), n, off, "tam-dosya imzası", &bin, out);
+        if (out.size() > 512) break;
+    }
+    if (out.size() > 512) out.resize(512);
+    return out;
+}
+
 std::vector<Match> SigEngine::matchSectionStarts(const BinaryInfo& bin) const {
     std::vector<Match> out;
     const auto& d = bin.data;
     for (const auto& s : bin.sections) {
         if (!s.rawsize || s.rawoff >= d.size()) continue;
         walk(secRoot_.get(), d.data(), d.size(), (size_t)s.rawoff,
-             "bölüm-başı imzası", false, out);
+             "bölüm-başı imzası", &bin, out);
     }
     return out;
 }

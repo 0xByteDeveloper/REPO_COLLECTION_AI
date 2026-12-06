@@ -1,4 +1,5 @@
 #include "analyzer.hpp"
+#include "hardcore.hpp"
 #include "sigengine.hpp"
 #include <cstdio>
 #include <cmath>
@@ -21,12 +22,12 @@ static const CarveSig CARVE_SIGS[] = {
     {"Rar!\x1a\x07\x00", 7, "RAR4"}, {"Rar!\x1a\x07\x01\x00", 8, "RAR5"},
     {"\x1f\x8b\x08", 3, "gzip"},
     {"BZh9", 4, "bzip2"},
-    {"\xfd7zXZ\x00", 6, "xz"},
+    {"\xfd" "7zXZ\x00", 6, "xz"},
     {"%PDF-", 5, "PDF"},
     {"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1", 8, "OLE"},
     {"SQLite format 3\x00", 16, "SQLite"},
     {"MZ", 2, "PE"},           // doğrulama: PE\0\0 @ e_lfanew
-    {"\x7fELF", 4, "ELF"},     // doğrulama: class/data 1-2
+    {"\x7f" "ELF", 4, "ELF"},     // doğrulama: class/data 1-2
     {"dex\n", 4, "dex"},
     {"ustar", 5, "tar"},
 };
@@ -276,11 +277,16 @@ std::string MetadataEngine::linkerFromRich(const BinaryInfo& bin) {
 // Rich yokken Major.Minor linker sürümünden derleyici/linker kimliği.
 std::string MetadataEngine::linkerFromFallback(const BinaryInfo& bin) {
     int maj = bin.majorLinker, min = bin.minorLinker;
-    char buf[128];
-    if (maj == 2 && min == 25) return "Borland Delphi / C++ Builder (2.25)";
+    char buf[160];
+    // THANOS_PLUS_HARDCORE: radoi-teodor detect-it-easy-php detaylı linker haritası
+    // (14.10-19 → VS2017 · 14.20-29 → VS2019 · 14.30-49 → VS2022)
+    if (maj == 2 && min == 25) return "Borland Delphi / C++ Builder (2.25) — VEYA UPX (2.25 yazar!)";
     if (maj == 2 && min > 25)  { snprintf(buf, sizeof buf, "MinGW / GCC (GNU ld %d.%d)", maj, min); return buf; }
     if (maj == 3)              return "Go compiler";
     if (maj == 6 && min == 0)  return "Visual Studio 6.0";
+    if (maj == 14 && min >= 10 && min <= 19) { snprintf(buf, sizeof buf, "Visual Studio 2017 (linker 14.%d)", min); return buf; }
+    if (maj == 14 && min >= 20 && min <= 29) { snprintf(buf, sizeof buf, "Visual Studio 2019 (linker 14.%d)", min); return buf; }
+    if (maj == 14 && min >= 30)              { snprintf(buf, sizeof buf, "Visual Studio 2022 (linker 14.%d)", min); return buf; }
     if (maj >= 8)              { snprintf(buf, sizeof buf, "Microsoft Visual Studio (%d)", maj); return buf; }
     if (maj == 0 && min == 0)  return "";
     snprintf(buf, sizeof buf, "Unknown Linker (%d.%d)", maj, min);
@@ -300,6 +306,18 @@ EngineResult MetadataEngine::run(const BinaryInfo& bin) {
         if (id[0] == 'N' && id[2] == '-') negScore += 6;
         else score += sev == Sev::CRITICAL ? 30 : sev == Sev::HIGH ? 20 : sev == Sev::MEDIUM ? 10 : 4;
     };
+
+    // ---- THANOS_PLUS_HARDCORE: Go/Rust derleyici kimliği (FLOSS identify.py — biçim bağımsız) ----
+    {
+        CompilerDetect go = detectGoCompiler(bin);
+        if (!go.language.empty())
+            r.findings.push_back({"N.-GO_COMPILER", "Go ikilisi",
+                "Go " + go.version + " — " + go.detail, Sev::INFO, "Go", "FLOSS/identify.py"});
+        CompilerDetect rs = detectRustCompiler(bin);
+        if (!rs.language.empty())
+            r.findings.push_back({"N.-RUST_COMPILER", "Rust ikilisi",
+                "Rust " + rs.version + " — " + rs.detail, Sev::INFO, "Rust", "FLOSS/identify.py"});
+    }
 
     if (bin.isPE) {
         // ---- Rich header ----
@@ -360,6 +378,39 @@ EngineResult MetadataEngine::run(const BinaryInfo& bin) {
             add("N.TIMESTAMP_ANCIENT", "1990 öncesi zaman damgası", "PE biçimi 1993'ten önce yok — uydurma", Sev::LOW, "", "DIE-DosX");
         else if (bin.timestamp == 0)
             add("N.TIMESTAMP_ZERO", "Sıfır zaman damgası", "bazı packer'lar damgayı sıfırlar", Sev::LOW, "", "genel");
+        // ---- THANOS_PLUS_HARDCORE: MSVC build-ID → sürüm (radoi-teodor php) ----
+        if (bin.hasRich) {
+            uint32_t bestBuild = 0;
+            for (auto& [compid, build, count] : bin.richEntries) bestBuild = std::max<uint32_t>(bestBuild, build);
+            const char* vs = nullptr;
+            if (bestBuild == 50727) vs = "VS2005";
+            else if (bestBuild == 21022) vs = "VS2008";
+            else if (bestBuild == 30729) vs = "VS2008 SP1";
+            else if (bestBuild == 40219) vs = "VS2010 SP1";
+            else if (bestBuild >= 23026) vs = "VS2015+";
+            if (vs) r.findings.push_back({"N.-MSVC_BUILD", "MSVC build kimliği",
+                std::string(vs) + " (Rich build " + std::to_string(bestBuild) + ")", Sev::INFO, "", "radoi-teodor/php"});
+        }
+        // ---- THANOS_PLUS_HARDCORE: bilinen çalışma-zamanı DLL'leri (radoi-teodor) ----
+        {
+            static const struct { const char* dll; const char* runtime; } RT[] = {
+                {"python3", "CPython"}, {"python27", "CPython 2.7"}, {"lua5", "Lua"},
+                {"node.dll", "Node.js"}, {"qt5core", "Qt5"}, {"qt6core", "Qt6"},
+                {"wxmsw30u", "wxWidgets"}, {"wxmsw28u", "wxWidgets"},
+                {"libgcc_s_seh", "GCC (MinGW-w64)"}, {"libstdc++-6", "GCC (libstdc++)"},
+                {"libwinpthread", "MinGW pthreads"}, {"vcruntime", "MSVC CRT"},
+                {"mscoree", ".NET CLR"}, {"javavm", "Java"}, {"glib-2", "GLib"},
+            };
+            for (const auto& d : bin.imports) {
+                std::string l = toLower(d.name);
+                for (const auto& rt : RT)
+                    if (l.find(rt.dll) != std::string::npos) {
+                        r.findings.push_back({"N.-RUNTIME_DLL", "Çalışma-zamanı bağlamı",
+                            std::string(rt.runtime) + " (" + d.name + ")", Sev::INFO, "", "radoi-teodor/php"});
+                        break;
+                    }
+            }
+        }
         // ---- v2: koruma bayrakları raporu (binscope — bilgi) ----
         if (!bin.aslrOn) r.findings.push_back({"N.NO_ASLR", "ASLR kapalı", "DYNAMIC_BASE bayrağı yok", Sev::INFO, "", "binscope"});
         if (!bin.nxOn)  r.findings.push_back({"N.NO_NX", "NX/DEP kapalı", "NX_COMPAT bayrağı yok", Sev::INFO, "", "binscope"});
