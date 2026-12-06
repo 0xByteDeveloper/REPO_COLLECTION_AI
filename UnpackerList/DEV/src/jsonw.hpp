@@ -136,7 +136,13 @@ inline std::string scanResultJson(const ScanResult& r, const EntropyDetail* ent 
           << ",\"max_code\":" << jnum(ent->codeEntropy) << ",\"code_section\":" << jstr(ent->codeSection)
           << ",\"chi2\":" << jnum(ent->chiSquare) << ",\"printable\":" << jnum(ent->printable)
           << ",\"zero\":" << jnum(ent->zeroRatio)
-          << ",\"window\":" << ent->window << ",\"step\":" << ent->step << ",\"profile\":[";
+          << ",\"window\":" << ent->window << ",\"step\":" << ent->step
+          << ",\"seg_profile\":[";                          // v2: PacketDetector 5-parça
+        for (int i = 0; i < 5; ++i) o << (i ? "," : "") << jnum(ent->segProfile[i]);
+        o << "],\"block_min\":" << (ent->blockMin < 0 ? "-1" : jnum(ent->blockMin))
+          << ",\"block_max\":" << (ent->blockMax < 0 ? "-1" : jnum(ent->blockMax))
+          << ",\"budget_used\":" << ent->analyzedBytes
+          << ",\"profile\":[";
         // profili en fazla 2048 noktaya örnekle
         const auto& p = ent->windowEntropy;
         if (!p.empty()) {
@@ -153,8 +159,28 @@ inline std::string scanResultJson(const ScanResult& r, const EntropyDetail* ent 
               << ",\"end\":" << ent->hotRegions[i].end
               << ",\"mean\":" << jnum(ent->hotRegions[i].mean)
               << ",\"peak\":" << jnum(ent->hotRegions[i].peak) << "}";
+        o << "],\"gaps\":[";                                  // v2: entropy-map boşlukları
+        for (size_t i = 0; i < ent->gaps.size() && i < 32; ++i)
+            o << (i ? "," : "") << "{\"start\":" << ent->gaps[i].start
+              << ",\"end\":" << ent->gaps[i].end
+              << ",\"mean\":" << jnum(ent->gaps[i].mean) << "}";
         o << "]}";
     }
+    // v2: imphash + koruma bayrakları + PE başlık özeti (MCP/kevin4562 alan taksonomisi)
+    o << ",\"imphash\":" << jstr(r.bin.imphash)
+      << ",\"protections\":{\"aslr\":" << (r.bin.aslrOn ? "true" : "false")
+      << ",\"nx\":" << (r.bin.nxOn ? "true" : "false")
+      << ",\"cfg\":" << (r.bin.cfgOn ? "true" : "false")
+      << ",\"no_seh\":" << (r.bin.sehOff ? "true" : "false")
+      << ",\"exec_stack_elf\":" << (r.bin.elfExecStack ? "true" : "false")
+      << ",\"pie_elf\":" << (r.bin.elfPIE ? "true" : "false")
+      << ",\"relro_elf\":" << (r.bin.elfRelro ? "true" : "false")
+      << ",\"stripped_elf\":" << (r.bin.elfStripped ? "true" : "false") << "}"
+      << ",\"linker_version\":" << jnum(r.bin.majorLinker * 10 + r.bin.minorLinker)
+      << ",\"needed_libs\":[";
+    for (size_t i = 0; i < r.bin.neededLibs.size() && i < 16; ++i)
+        o << (i ? "," : "") << jstr(r.bin.neededLibs[i]);
+    o << "]";
     o << "}";
     return o.str();
 }

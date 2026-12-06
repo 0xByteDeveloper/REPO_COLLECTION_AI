@@ -142,6 +142,8 @@ size_t RuleEngine::findAny(const uint8_t* d, size_t n, const std::vector<uint16_
     // ilk somut baytı bul (Bucketing — neoz first-byte yaklaşımı)
     size_t first = 0;
     while (first < pat.size() && pat[first] == 0x100) ++first;
+    // v2 guard: TAMAMEN joker desenler (ilk somut bayt yok) yalnızca ≥8 baytsa anlamlı
+    if (first >= pat.size() && pat.size() < 8) return (size_t)-1;
     for (size_t off = from; off + pat.size() <= n; ++off) {
         size_t p = (first < pat.size()) ? (d[off + first] == pat[first] ? 0 : (size_t)-1) : 0;
         if (p == (size_t)-1) continue;

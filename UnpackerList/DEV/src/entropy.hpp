@@ -32,7 +32,12 @@ struct EntropyDetail {
     std::vector<double> windowEntropy; // kayan pencere (grafik için)
     size_t window = 0, step = 0;
     std::vector<EntropyRegion> hotRegions;
+    std::vector<EntropyRegion> gaps;   // THANOS+ v2 (entropy-map)
     double chiSquare = 0, printable = 0, zeroRatio = 0;
+    // THANOS+ v2 eklemleri
+    double segProfile[5] = {0,0,0,0,0};  // PacketDetector 5-parça entropi profili (log2 düzeltmesiyle)
+    double blockMin = -1, blockMax = -1; // DIE-php: ilk 64×256B blok entropi min/max
+    size_t analyzedBytes = 0;            // Spinel bütçe muhasebesi
 };
 
 // Tek aralık Shannon entropisi + yan istatistikler
@@ -43,8 +48,15 @@ EntropyStats entropyStats(const uint8_t* d, size_t n);
 std::vector<double> slidingWindowEntropy(const uint8_t* d, size_t n, size_t window, size_t step);
 
 // Komşu/dokunan pencereleri birleştirerek yüksek-entropi bölgeleri (Spinel findHighEntropyRegions)
+// THANOS+ v2 DÜZELTME: bölge 'end' her birleşen pencereyle güncellenir
+// (v1'de ilk pencerenin sonunda takılı kalıyordu — çok-pencereli bölgeler kısalıyordu)
 std::vector<EntropyRegion> findHighEntropyRegions(const std::vector<double>& win,
                                                   size_t window, size_t step, double threshold);
+
+// THANOS+ v2: düşük-entropi boşlukları (entropy-map gaps: ≤threshold, en az minSpan pencere)
+// — sıkıştırılmış dosyadaki hizalama/padding boşluklarını bulur
+std::vector<EntropyRegion> findLowEntropyGaps(const std::vector<double>& win,
+                                              size_t window, size_t step, double threshold, size_t minSpan);
 
 // Sınıflama bantları (Spinel + entropy-map birleşimi)
 const char* entropyClass(double e);   // "sparse" <1.0, "text", "structured" <5.5, "code" <7.2, "packed_or_encrypted" >=7.2

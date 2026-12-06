@@ -2,12 +2,12 @@
 "use strict";
 
 const STONES = {
-  T: { cls: "sc-power",    name: "T — Tespit İmzaları",   desc: "PEiD Master DB (6.074 imza · 10 kaynak birleşimi)" },
-  H: { cls: "sc-reality",  name: "H — Heuristik Yapı",    desc: "PyPackerDetect + pe-anomaly + packlab + Spinel kuralları" },
-  A: { cls: "sc-space",    name: "A — Entropi Analizi",   desc: "Shannon + kayan pencere + chi² (Spinel/entropy-map)" },
-  N: { cls: "sc-time",     name: "N — Nitelik/Metadata",  desc: "Rich header + 3.849 comp.id + linker + version info" },
-  S: { cls: "sc-mind",     name: "S — Sorgu Kuralları",   desc: "ThanosRules — DIE desenleri + PackGenome kapsamı" },
-  O: { cls: "sc-soul",     name: "O — Ortak Akıl",        desc: "Füzyon: ağırlıklı konsensüs + anlaşma bonusu (FFRI)" },
+  T: { cls: "sc-power",    name: "T — Tespit İmzaları",   desc: "PEiD Master DB v2 (7.084 imza · 15 kaynak · yarım-bayt joker)" },
+  H: { cls: "sc-reality",  name: "H — Heuristik Yapı",    desc: "PyPackerDetect + pe-anomaly + packlab + Spinel + DosX + binscope API-kombo + neoz VMP3" },
+  A: { cls: "sc-space",    name: "A — Entropi Analizi",   desc: "Shannon + kayan pencere + chi² + carve (Spinel/entropy-map) + 7.8 şifre bandı" },
+  N: { cls: "sc-time",     name: "N — Nitelik/Metadata",  desc: "Rich header + 3.849 comp.id + linker fallback + imphash + koruma bayrakları" },
+  S: { cls: "sc-mind",     name: "S — Sorgu Kuralları",   desc: "ThanosRules v2 (76 kural) — DIE desenleri + PackGenome + protector ASCII + .NET obfuscator" },
+  O: { cls: "sc-soul",     name: "O — Ortak Akıl",        desc: "Füzyon v2: ağırlıklı konsensüs + anlaşma bonusu + installer ayrımı (FFRI)" },
 };
 
 const $ = (id) => document.getElementById(id);

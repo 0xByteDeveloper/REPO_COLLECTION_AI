@@ -76,7 +76,7 @@ std::string HttpServer::route(const std::string& method, const std::string& path
         char buf[512];
         snprintf(buf, sizeof buf,
             "{\"name\":\"THANOS\",\"full\":\"The Heuristic ANalyzer of Obfuscation Signatures\","
-            "\"version\":\"1.0\",\"signatures\":%zu,\"rules\":%zu,"
+            "\"version\":\"2.0\",\"signatures\":%zu,\"rules\":%zu,"
             "\"engines\":[\"T: Tespit İmzaları\",\"H: Heuristik\",\"A: Entropi Analizi\","
             "\"N: Nitelik/Metadata\",\"S: Sorgu Kuralları\",\"O: Ortak Akıl (Füzyon)\"]}",
             core_->sigCount(), core_->ruleCount());

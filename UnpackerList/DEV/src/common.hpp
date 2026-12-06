@@ -97,6 +97,8 @@ struct OverlayInfo { bool present = false; uint64_t offset = 0, size = 0; double
 
 // ----------------------------------------------------------------------------
 // Ayrıştırılmış ikili — tüm motorların okuduğu ortak yapı
+// THANOS+ v2: PE başlık anomalileri için ek alanlar (DosX/DIE EnhancedHeuristics,
+// binscope koruma bayrakları, PackiD hizalama düzeltmeleri, neoz imphash girdileri)
 // ----------------------------------------------------------------------------
 struct BinaryInfo {
     std::string path;
@@ -126,6 +128,27 @@ struct BinaryInfo {
     // ELF ek alanları
     std::string elfComment;               // .comment içeriği (GCC/LDC imzaları)
     std::vector<std::string> neededLibs;
+    // ---- THANOS+ v2: PE başlık detayları (DosX anomalileri + binscope korumalar) ----
+    uint16_t machine = 0;
+    uint64_t imageBase = 0;               // ImageBase (0x400000 exe / 0x10000000 dll olağan)
+    uint32_t sizeOfImage = 0, sizeOfHeaders = 0, sizeOfCode = 0;
+    uint32_t sizeOfInitData = 0, sizeOfUninitData = 0;
+    uint32_t sectionAlignment = 0, fileAlignment = 0;
+    uint32_t checksum = 0, computedChecksum = 0;
+    uint16_t sizeOfOptHeader = 0;
+    uint8_t  majorLinker = 0, minorLinker = 0;
+    uint32_t baseOfCode = 0;
+    bool relocsPresent = false; size_t relocCount = 0;
+    bool securityDirPresent = false; uint64_t securityDirOff = 0, securityDirSize = 0;
+    bool hasResources = false; size_t rsrcSectionSize = 0;
+    size_t duplicateSectionNames = 0;
+    size_t emptySectionNames = 0;
+    // binscope koruma bayrakları (PE DllCharacteristics)
+    bool aslrOn = false, nxOn = false, cfgOn = false, sehOff = false;
+    // ELF dinamik
+    bool elfExecStack = false;            // PT_GNU_STACK X bayrağı (binscope ExecStack)
+    bool elfPIE = false, elfRelro = false, elfStripped = false;
+    std::string imphash;                  // Mandiant imphash (neoz rs referansı — fusion.cpp)
 };
 
 // ----------------------------------------------------------------------------

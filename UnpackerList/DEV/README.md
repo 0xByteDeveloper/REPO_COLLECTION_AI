@@ -1,9 +1,14 @@
-# THANOS
+# THANOS+ v2.0
 
 **T**he **H**euristic **AN**alyzer of **O**bfuscation **S**ignatures — Packer Tespit & Analiz Mega Motoru
 
 > "Thanos'un eldiveni gibi" — **95 GitHub packer-dedektör deposunun** tespit gücü,
 > tek bir eldivende, 6 taşta (motor) birleşti. Biri kaçırdığını öbürü yakalar.
+>
+> **v2.0 (PLUS):** 40 deponun tamamı yeniden denetlendi; v1.0'daki 15 hata düzeltildi,
+> 6 hiç-alınmamış kaynak eklendi (DIE .sg desenleri, PackiD, tavris, ARTeam), ~50 yeni
+> algoritma taşındı. Dürüst denetim raporu: `docs/AUDIT_V1_FINDINGS.md`
+> — 24/24 test · 0/300 yanlış pozitif.
 
 ```
         T  ·  H  ·  A  ·  N  ·  O  ·  S
@@ -29,12 +34,12 @@ tespit kabiliyetleri 6 motorda birleştirildi:
 
 | Taş | Motor | Ne yapar | Kimden güç aldı |
 |---|---|---|---|
-| 🔷 **T** (Power) | Tespit İmzaları | **6.074 özgün PEiD imzası** (10 kaynak birleşimi) trie motoruyla EP/tam-dosya/bölüm-başı taraması | packing-box/peid, neoz/peid-rs, horsicq/DIE, K-atc peid.yar (7.616 kural→userdb), PyPackerDetect DB'leri, wesinator, AidoWedo… |
-| 🔴 **H** (Reality) | Heuristik Yapı | EP bölüm analizi (overlap dahil), packer bölüm sözlüğü (80+), 74'lü beyaz liste, import azlığı, RWX, sanal bölüm, overlay, ELF UPX | PyPackerDetect (5 dedektör), pe-anomaly (9 kural), packlab, Spinel, PE-Informer |
-| 🟦 **A** (Space) | Entropi & İstatistik | Shannon + **artımlı kayan pencere** + yüksek-entropi bölge birleştirme + χ²/printable/zero + DIE protector eşikleri (7.2/7.4/7.5/7.6) | Spinel (7.2, min 256), entropy-map, PE-Informer (7.4), DIE kuralları |
-| 🟠 **N** (Time) | Nitelik & Metadata | Rich header çözümü + **3.849 girişli MSVC comp.id tablosu**, linker kimliği, version-info/manifest packer imleri, PDB | PE-Informer (MIT — tablo birebir), DIE |
-| 🟡 **S** (Mind) | Sorgu Kuralları | 44 ThanosRule: DIE'den gerçek EP/overlay desenleri (UPX/NSIS/InstallShield), protector marker'ları, .NET obfuscator imleri, PackGenome kapsamı (DIE'nin kaçırdığı aileler) | horsicq/DIE .sg, PackGenome (CCS'23), binscope, FFRI bulguları |
-| 🟢 **O** (Soul) | Ortak Akıl (Füzyon) | Ağırlıklı konsensüs + motor anlaşma bonusu + aile oylaması → tek karar | FFRI kanıtı: tek araçlar %80-95 TPR → OR-ensemble **%95.9 TPR** |
+| 🔷 **T** (Power) | Tespit İmzaları | **7.084 özgün imza** (15 kaynak + DIE .sg 1.190 EP deseni + ARTeam 35 UPX stub) · yarım-bayt joker · 3 ayrı trie · 3-mod tarama (normal/deep/hardcore) · ELF imza kapısı | packing-box/peid, neoz/peid-rs, horsicq/DIE **.sg compareEP ×4 fork**, K-atc peid.yar, PyPackerDetect, wesinator, AidoWedo, **mesaleh/PackiD**, **tavris×2**, **fatrolls/ARTeam** |
+| 🔴 **H** (Reality) | Heuristik Yapı | EP bölüm analizi (overlap dahil), packer bölüm sözlüğü (**küçük-harf duyarsız, 110+ girişli**), import azlığı, RWX, sanal bölüm, overlay, ELF UPX/ExecStack · **DosX 25+ başlık anomalisi** · **binscope 5 API kombinasyonu** · **10 ASCII işaret** · **neoz VMP3 sezgiseli** · PUSHAD-EP | PyPackerDetect (5 dedektör), pe-anomaly (14 kural), packlab, Spinel, PE-Informer, **DIE DosX YARA'ları**, **binscope**, **neoz section_db** |
+| 🟦 **A** (Space) | Entropi & İstatistik | Shannon + **artımlı kayan pencere** + bölge birleştirme + χ²/printable/zero + protector eşikleri (7.2/7.4/7.5/**7.8 şifre bandı**) · **gömülü-nesne carve motoru (18 magic)** · düşük-entropi boşlukları · 5-parça segment profili · blok entropi | Spinel (7.2, min 256, **kümülatif bütçe**), entropy-map (**carve**), PE-Informer (7.4), DIE, PacketDetector (log2 düzeltmesi), DIE-php |
+| 🟠 **N** (Time) | Nitelik & Metadata | Rich header çözümü + **3.849 girişli comp.id tablosu** + **linker sürüm fallback tablosu** + version-info/manifest imleri + PDB + ELF DT_NEEDED/PIE/stripped + koruma bayrakları (ASLR/NX/CFG) | PE-Informer (MIT — tablo birebir **+ fallback artık gerçek**), DIE, binscope, neoz |
+| 🟡 **S** (Mind) | Sorgu Kuralları | **76 ThanosRule**: DIE EP/overlay desenleri, protector ASCII katmanı (SafeDisc/SecuROM/EXECryptor/Denuvo...), .NET obfuscator **n-of-m oylaması** (26 öznitelik), PyArmor/Python obfuscator, SalatStealer ≥5/7 oylama, MPRESS/VPacker/UPX tam imler | horsicq/DIE .sg, PackGenome (CCS'23), binscope, FFRI, **radoi-teodor 12 JSON DB**, **CusDec**, **DIE DosX** |
+| 🟢 **O** (Soul) | Ortak Akıl (Füzyon) | Ağırlıklı konsensüs + anlaşma bonusu + aile oylaması + **3 çapa ağırlığı** + **installer ayrımı** + **Yoda Crypter/Protector çözümü** + **imphash** | FFRI kanıtı: tek araçlar %80-95 TPR → OR-ensemble **%95.9 TPR**; FFRI 73 anahtarlı normalizasyon |
 
 ## Neden "biri kaçırdığını öbürü yakalar"?
 

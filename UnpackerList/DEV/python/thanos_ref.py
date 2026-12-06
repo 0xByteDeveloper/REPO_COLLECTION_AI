@@ -16,6 +16,20 @@ Kullanım:
 """
 import sys, os, json, math, struct
 
+# THANOS+ v2: küçük-harf duyarsız eşleşme + Spinel .vmp+digit kuralı
+def _family_for_section(name):
+    low = name.lower()
+    if len(low) > 4 and low.startswith(".vmp") and low[4].isdigit():
+        return "VMProtect"
+    for k, v in PACKER_SECTIONS.items():
+        if k.startswith("."):
+            if low == k or low.startswith(k):
+                return v
+        else:
+            if k in low:
+                return v
+    return ""
+
 PACKER_SECTIONS = {
     "upx0": "UPX", "upx1": "UPX", "upx2": "UPX", "upx!": "UPX",
     ".aspack": "ASPack", ".adata": "ASPack",

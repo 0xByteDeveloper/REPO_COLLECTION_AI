@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# THANOS hızlı derleme (Linux + Windows çapraz)
+# THANOS+ v2.0 hızlı derleme (Linux + Windows çapraz)
 set -e
 cd "$(dirname "$0")"
 echo "[1/3] Web varlıkları gömülüyor..."

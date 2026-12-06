@@ -70,3 +70,32 @@ WebGUI "Infinity Gauntlet" teması, projenin 6-motor/6-taş mimarisinin görsell
 
 Koleksiyonun tamamı için: [REPO_COLLECTION_AI/UnpackerList](https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/tree/main/UnpackerList)
 · 95-depo analiz detayları: [ANALYSIS_95_REPOS.md](ANALYSIS_95_REPOS.md)
+
+---
+
+## THANOS+ v2.0 EK KAYNAKLARI (denetim sonrası)
+
+| Motor | Kaynak | Kullanım | Lisans |
+|---|---|---|---|
+| T | [mesaleh/PackiD](https://github.com/mesaleh/PackiD) `userdb.txt` | 4.319 imzalık özgün soy DB birleşimi (BobSoft alt kümesi çıktı — doğrulama) + CHUNK (değer,maske) yarım-bayt joker modeli + MODE_NORMAL/DEEP/HARDCORE semantiği + EP hizalama (roundDown/roundUp) | GPL |
+| T | [tavris/Python-PEiD](https://github.com/tavris/Python-PEiD) `data/*.txt` | 2 DB (1.832 + 3.592) — mevcut soyun alt kümesi (doğrulandı) | MIT |
+| T | [fatrolls/UpxPackerDetector](https://github.com/fatrolls/UpxPackerDetector) `UPXSignatures.h` | 35 UPX stub EP imzası (ARTeam: UPX 0.50→3.0X + Scrambler/Shit/Freak/Lock türevleri) | — |
+| T | horsicq/0netdbg/JNACHO2001/sunzu94 **DIE .sg** `db/PE+db/ELF` | 1.190 yeni EP deseni (compareEP çıkarımı, 4 fork birleşimi) + 95 ELF EP deseni (biçim kapılı) | MIT |
+| H | [0netdbg/DIE yara_rules](https://github.com/0netdbg/Detect-It-Easy) `DiE_*Heuristics_by_DosX.yar` | ~25 başlık/bölüm/EP anomali kuralı (ImageBase, hizalama, sağlama, NOP-sled, INT3, PUSHAD-EP, yinelenen adlar, DOS stub, Authenticode, TinyPE...) | GNU-GPLv2 (DosX) |
+| H | [AtharvaG109/binscope](https://github.com/AtharvaG109/binscope) | 5 API kombinasyonu (injector/shellcode_loader/process_hollowing/credential_dumping/dynamic_resolution) + 10 ASCII işaret + ExecStack koruma bayrağı modeli | MIT |
+| H | [neoz/peid-rs](https://github.com/neoz/peid-rs) `section_db.rs` | VMProtect 3.x sezgiseli (≥2 tuhaf kısa bölüm + ≥100KiB) + 48 girişli bölüm sözlüğü (birleşime dahil) + imphash referansı | MIT |
+| A | [broskieking/entropy-map](https://github.com/broskieking/entropy-map) `carve.py` | Gömülü-nesne carve motoru: 18 magic + doğrulayıcılar + boşluk tespiti | MIT |
+| A | [sibashreeta/PacketDetector](https://github.com/sibashreeta/PacketDetector) | 5-parça segment profili (ln→log2 düzeltmesiyle) | — |
+| A | [radoi-teodor/detect-it-easy-php](https://github.com/radoi-teodor/detect-it-easy-php) | 7.8 "şifreleme" bandı + 64×256B blok entropisi + protector/packer ASCII DB'leri | — |
+| N | [usevel/PE-Informer](https://github.com/usevel/PE-Informer) `GetLinkerStringWithoutRich` | Linker sürüm fallback tablosu (2.25→Borland, 2.x→MinGW, 3→Go, 6.0→VS6, ≥8→VS) | MIT |
+| S | [CusDec-dev/My-Detect-It-Easy-Signs](https://github.com/CusDec-dev/My-Detect-It-Easy-Signs) | n-of-m marker oylaması (SalatStealer ≥5/7) + PyArmor/Python obfuscator imleri | — |
+| O | FFRI/PackerDetectionToolEvaluation `rce_label_convert.json` | 73 anahtarlı aile normalizasyon sözlüğü (tamamı) + installer dersi + Yoda karışıklığı verisi | Apache-2.0 |
+| O | [Kevin4562/Detect-It-Easy-MCP](https://github.com/Kevin4562/Detect-It-Easy-MCP) | JSON API alan taksonomisi (protections/detection record alanları) | — |
+
+## v1.0 → v2.0 Hata Düzeltmeleri
+
+15 doğrulanmış hata listesi ve test kanıtları: `docs/AUDIT_V1_FINDINGS.md`.
+Öne çıkanlar: `.vmp0-2` bölüm adları hiç eşleşmiyordu (off-by-one); bölüm sözlüğü
+büyük/küçük harf duyarlıydı (54 ad kaçırıyordu); yarım-bayt jokerli 55 imza bozuluyordu;
+deep tarama no-op'tu; TLS callback alanları yanlıştı; Mach-O entropisi dosya başından
+okunuyordu; entropi bütçesi kümülatif değildi; linker fallback stub idi.

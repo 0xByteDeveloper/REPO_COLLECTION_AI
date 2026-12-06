@@ -71,16 +71,49 @@ std::vector<EntropyRegion> findHighEntropyRegions(const std::vector<double>& win
     std::vector<EntropyRegion> regs;
     bool in = false;
     double sum = 0.0; size_t cnt = 0, startIdx = 0; double peak = 0.0;
+    size_t curEnd = 0;                                  // v2: her pencereyle güncellenen gerçek son
     for (size_t i = 0; i < win.size(); ++i) {
+        size_t start = i * step;
         bool hot = win[i] >= threshold;
-        if (hot && !in) { in = true; sum = win[i]; cnt = 1; startIdx = i; peak = win[i]; }
-        else if (hot)   { sum += win[i]; cnt++; if (win[i] > peak) peak = win[i]; }
-        else if (in) {
-            regs.push_back({ startIdx * step, startIdx * step + window, sum / double(cnt), peak });
+        if (hot && !in) {
+            in = true; sum = win[i]; cnt = 1; startIdx = i; peak = win[i];
+            curEnd = start + window;
+        } else if (hot) {
+            sum += win[i]; cnt++; if (win[i] > peak) peak = win[i];
+            curEnd = start + window;                    // Spinel cur_end güncellemesi
+        } else if (in) {
+            regs.push_back({ startIdx * step, curEnd, sum / double(cnt), peak });
             in = false;
         }
     }
-    if (in) regs.push_back({ startIdx * step, startIdx * step + window, sum / double(cnt), peak });
+    if (in) regs.push_back({ startIdx * step, curEnd, sum / double(cnt), peak });
+    return regs;
+}
+
+std::vector<EntropyRegion> findLowEntropyGaps(const std::vector<double>& win,
+                                              size_t window, size_t step, double threshold, size_t minSpan) {
+    std::vector<EntropyRegion> regs;
+    bool in = false;
+    double sum = 0.0; size_t cnt = 0, startIdx = 0; double peak = 0.0;
+    size_t curEnd = 0;
+    auto flush = [&]() {
+        if (cnt >= minSpan)
+            regs.push_back({ startIdx * step, curEnd, sum / double(cnt), peak });
+    };
+    for (size_t i = 0; i < win.size(); ++i) {
+        size_t start = i * step;
+        bool cold = win[i] <= threshold;
+        if (cold && !in) {
+            in = true; sum = win[i]; cnt = 1; startIdx = i; peak = win[i];
+            curEnd = start + window;
+        } else if (cold) {
+            sum += win[i]; cnt++; if (win[i] > peak) peak = win[i];
+            curEnd = start + window;
+        } else if (in) {
+            flush(); in = false;
+        }
+    }
+    if (in) flush();
     return regs;
 }
 

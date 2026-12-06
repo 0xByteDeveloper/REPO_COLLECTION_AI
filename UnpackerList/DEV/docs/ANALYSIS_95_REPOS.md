@@ -1,4 +1,4 @@
-# THANOS — 95 Depo Analiz Raporu
+# THANOS — 95 Depo Analiz Raporu (v2.0 güncellemeli)
 
 > **Kategori 12 "Packer Tespit & Analiz"** (`unpackerlist.md`, WebGUI `#/cat/11`) — 95 depo
 > Her depo ayrıştırıldı, içeriği sınıflandırıldı ve THANOS motorlarına katkısı haritalandı.
@@ -153,3 +153,22 @@
 - PackGenome kaynak .yar üretimi (derlenmiş .yarc — Docker+angr gerekli; kurallar elden yazıldı)
 - FrappierLab RNN iz-sınıflandırma (930MB trace dataset — v2'de dinamik modül)
 - PANDA dinamik analiz (elManto) — v2 yolu
+
+---
+
+## 8. THANOS+ v2.0 EKLEMESİ — v1.0 analizin kaçırdıkları (dürüst düzeltme)
+
+v1.0 analizinde **hiç değinilmemiş 4 gerçek katkı deposu** ve **DIE .sg desen havuzu**
+tespit edildi (bkz. `AUDIT_V1_FINDINGS.md`):
+
+| Depo | Sınıf | v1.0 durumu | v2.0 katkısı |
+|---|---|---|---|
+| mesaleh/PackiD | gerçek dedektör | **analiz edilmemiş** | C++ PEiD aracı: (değer,maske) yarım-bayt joker modeli + MODE_NORMAL/DEEP/HARDCORE semantiği + EP hizalama düzeltmesi + 4.319 imzalık özgün soy DB |
+| tavris/Python-PEiD | imza DB'si | **analiz edilmemiş** | 2 DB (1.832 Neil/BobSoft + 3.592 SANS) — mevcut soyun alt kümesi olduğu doğrulandı |
+| bennyhat/peid-finder | araç | **analiz edilmemiş** | EP-dizgi özet tekniği (tanımlama amaçlı — rapor alanları sha256/imphash ile kapsanıyor) |
+| DIE fork'ları (0netdbg/JNACHO2001/sunzu94) | DB anlık görüntüsü | yalnız "DB büyüme ölçümü" notu | **1.457 özgün compareEP deseni** çıkarıldı → 1.190'sı master DB'ye girdi + DosX YARA heuristik seti (60+ kural) motorlara taşındı |
+
+Ayrıca v1.0'da "sarmalayıcı" sınıfına atılan **binscope**'un API kombinasyonları ve
+**radoi-teodor/detect-it-easy-php**'nin 12 JSON imza DB'sinin alınamadığı, v2.0'da
+tamamının eklendiği belgelenir. Sınıflandırma tablosundaki "12 imza DB'si" sayısı v2.0'da
+15'tir (PackiD + tavris×2 eklendi).

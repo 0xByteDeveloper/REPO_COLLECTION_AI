@@ -41,12 +41,18 @@ public:
     struct Config {
         std::string sigdb = "signatures/peid_master.sig";
         std::string rules = "signatures/thanos_rules.conf";
-        bool deepScan = false;       // tam-dosya imza taraması (Hardcore)
+        // THANOS+ v2: 3-mod tarama (PackiD MODE_* / neoz Mode::*)
+        //   NORMAL   → yalnız EP çapası (hızlı)
+        //   DEEP     → EP + EP bölümünün tamamı
+        //   HARDCORE → EP + bölüm + tüm dosya (yavaş, FP riskli)
+        ScanMode mode = ScanMode::NORMAL;
+        bool deepScan = false;       // geri uyumluluk: true → HARDCORE
     };
     bool init(const Config& cfg, std::string* err = nullptr);
     ScanResult scanFile(const std::string& path, EntropyDetail* outDetail = nullptr);
     ScanResult scanBuffer(const std::string& name, const Bytes& data, EntropyDetail* outDetail = nullptr);
     size_t sigCount() const { return sig_.count(); }
+    size_t sigElfCount() const { return sig_.elfCount(); }
     size_t ruleCount() const { return rules_.count(); }
     const Config& config() const { return cfg_; }
 

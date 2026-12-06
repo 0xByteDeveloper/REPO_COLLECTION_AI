@@ -1,5 +1,5 @@
 // ============================================================================
-// THANOS — main.cpp — CLI girişi + rapor çıktısı + HTTP sunucu modu
+// THANOS+ — main.cpp — CLI girişi + rapor çıktısı + HTTP sunucu modu
 //
 // Kullanım:
 //   thanos [seçenekler] <dosya|dizin> ...     → tarar, rapor basar
@@ -8,6 +8,7 @@
 // Seçenekler:
 //   --json            JSON çıktı
 //   --deep            Hardcore tarama (tam-dosya imza arama — yavaş, FP riskli)
+//   --mode <M>        tarama modu: normal | deep | hardcore (PackiD/neoz semantiği)
 //   --sigdb <yol>     imza DB (varsayılan: signatures/peid_master.sig)
 //   --rules <yol>     kural dosyası (varsayılan: signatures/thanos_rules.conf)
 //   --port <N>        HTTP temel portu (doluysa otomatik artar)
@@ -26,10 +27,11 @@
 using namespace thanos;
 
 static void printReport(const ScanResult& r) {
-    printf("\n\033[1mTHANOS v1.0\033[0m — %s\n", r.fileName.c_str());
+    printf("\n\033[1mTHANOS+ v2.0\033[0m — %s\n", r.fileName.c_str());
     printf("  Biçim  : %s (%s)%s%s\n", r.fmt.c_str(), r.bin.arch.c_str(),
            r.bin.isDotNet ? " [.NET]" : "", r.bin.isDLL ? " [DLL]" : "");
     printf("  Boyut  : %zu bayt   SHA256: %s\n", r.fileSize, r.sha256.c_str());
+    if (!r.bin.imphash.empty()) printf("  imphash: %s\n", r.bin.imphash.c_str());
     if (!r.bin.error.empty()) printf("  Uyarı  : %s\n", r.bin.error.c_str());
     const char* vcol = r.verdict == Verdict::PACKED ? "\033[31m" : r.verdict == Verdict::SUSPICIOUS ? "\033[33m" : "\033[32m";
     printf("  KARAR  : %s%s\033[0m — %s\n", vcol, verdictStr(r.verdict), r.summary.c_str());
@@ -108,14 +110,22 @@ int main(int argc, char** argv) {
     for (int i = 1; i < argc; ++i) {
         std::string a = argv[i];
         if (a == "--json") json = true;
-        else if (a == "--deep") cfg.deepScan = true;
+        else if (a == "--deep") cfg.deepScan = true;               // geri uyumlu: Hardcore
+        else if (a == "--hardcore") cfg.mode = ScanMode::HARDCORE;
+        else if (a == "--mode" && i + 1 < argc) {
+            std::string m = argv[++i];
+            if (m == "deep") cfg.mode = ScanMode::DEEP;
+            else if (m == "hardcore") cfg.mode = ScanMode::HARDCORE;
+            else if (m == "normal") cfg.mode = ScanMode::NORMAL;
+            else { fprintf(stderr, "--mode: normal|deep|hardcore\n"); return 1; }
+        }
         else if (a == "--serve") serve = true;
         else if (a == "--info") info = true;
         else if (a == "--sigdb" && i + 1 < argc) cfg.sigdb = argv[++i];
         else if (a == "--rules" && i + 1 < argc) cfg.rules = argv[++i];
         else if (a == "--port" && i + 1 < argc) basePort = atoi(argv[++i]);
         else if (a == "-h" || a == "--help") {
-            printf("Kullanım: thanos [--json] [--deep] [--sigdb YOL] [--rules YOL] [--port N] [--serve] <dosya|dizin>...\n");
+            printf("Kullanım: thanos [--json] [--deep|--mode normal|deep|hardcore] [--sigdb YOL] [--rules YOL] [--port N] [--serve] <dosya|dizin>...\n");
             return 0;
         }
         else targets.push_back(a);
@@ -130,10 +140,11 @@ int main(int argc, char** argv) {
         return 2;
     }
     if (info) {
-        printf("THANOS v1.0 — The Heuristic ANalyzer of Obfuscation Signatures\n");
-        printf("  İmza DB : %s (%zu imza)\n", cfg.sigdb.c_str(), core.sigCount());
+        printf("THANOS+ v2.0 — The Heuristic ANalyzer of Obfuscation Signatures (PLUS)\n");
+        printf("  İmza DB : %s (%zu imza, %zu ELF)\n", cfg.sigdb.c_str(), core.sigCount(), core.sigElfCount());
         printf("  Kurallar: %s (%zu kural)\n", cfg.rules.c_str(), core.ruleCount());
         printf("  Motorlar: T(İmza) H(Heuristik) A(Entropi) N(Metadata) S(Kurallar) + O(Füzyon)\n");
+        printf("  Modlar  : normal (EP) | deep (EP+bölüm) | hardcore (EP+bölüm+tüm dosya)\n");
         return 0;
     }
     if (serve) {

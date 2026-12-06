@@ -5,16 +5,17 @@
 namespace thanos {
 
 // ----------------------------------------------------------------------------
-// Aile normalizasyonu — "VMProtect v1.25 --> PolyTech" → "VMProtect"
-// Sözlük kaynakları: PyPackerDetect PackerSectionNameDetector (56),
-// FFRI/PackerDetectionToolEvaluation rce_label_convert.json, DIE meta adları,
-// PackGenome 25 aile listesi (Upx, VMProtect, Obsidium, PECompact, Themida...)
+// Aile normalizasyonu — THANOS+ v2
+// Kaynaklar: PyPackerDetect PackerSectionNameDetector (75), FFRI rce_label_convert.json
+// (73 anahtarın tamamı), DIE meta adları, PackGenome 25 aile, neoz section_db,
+// radoi-teodor/detect-it-easy-php DB adları
 // ----------------------------------------------------------------------------
 static const struct { const char* needle; const char* family; } FAMILY_DICT[] = {
     {"vmprotect", "VMProtect"}, {"vmp", "VMProtect"},
     {"upx", "UPX"}, {"upolyx", "UPolyX"}, {"upack", "Upack"}, {"winupack", "Upack"},
+    {"(win)upack", "Upack"}, {"upack mutant", "Upack"},
     {"aspack", "ASPack"}, {"asprotect", "ASProtect"}, {"adata", "ASPack"},
-    {"themida", "Themida"}, {"winlic", "WinLicense"},
+    {"themida", "Themida"}, {"winlic", "WinLicense"}, {"winlice", "WinLicense"},
     {"enigma", "Enigma Protector"}, {"enigmaprot", "Enigma Protector"},
     {"mpress", "MPRESS"}, {"pecompact", "PECompact"}, {"pec2", "PECompact"},
     {"nspack", "NSPack"}, {"nsp", "NSPack"},
@@ -22,32 +23,62 @@ static const struct { const char* needle; const char* family; } FAMILY_DICT[] = 
     {"rlpack", "RLPack"}, {"obsidium", "Obsidium"}, {"pelock", "PELock"},
     {"telock", "TELock"}, {"armadillo", "Armadillo"}, {"molebox", "MoleBox"},
     {"neolite", "NeoLite"}, {"expressor", "eXpressor"}, {"exe32pack", "exe32pack"},
-    {"jdpack", "JDPack"}, {"bero", "BeRoEXEPacker"}, {"packman", "Packman"},
-    {"yoda", "Yoda"}, {"pespin", "PESpin"}, {"starforce", "StarForce"},
-    {"svkp", "SVKP"}, {"wwpack", "WWPack"}, {"pebundle", "PEBundle"},
-    {"pepack", "PEPack"}, {"pelocknt", "PELock"}, {"epack", "EPack"},
-    {"nsis", "NSIS"}, {"nullsoft", "NSIS"}, {"installshield", "InstallShield"},
-    {"inno setup", "Inno Setup"}, {"autoit", "AutoIt"},
+    {"jdpack", "JDPack"}, {"jdprotect", "JDPack"}, {"bero", "BeRoEXEPacker"},
+    {"packman", "Packman"}, {"yoda", "Yoda"}, {"pespin", "PESpin"}, {"spin", "PESpin"},
+    {"starforce", "StarForce"}, {"svkp", "SVKP"}, {"wwpack", "WWPack"}, {"wwp32", "WWPack32"},
+    {"pebundle", "PEBundle"}, {"pepack", "PEPack"}, {"pelocknt", "PELock"},
+    {"epack", "EPack"}, {"acprotect", "ACProtect"}, {"anticrack", "ACProtect"},
+    {"zprotect", "ZProtect"}, {"execryptor", "EXECryptor"}, {"execrypt", "EXECryptor"},
+    {"asr crypt", "AR Crypt"}, {"safedisc", "SafeDisc"}, {"securom", "SecuROM"},
     {"confuserex", "ConfuserEx"}, {"confuser", "ConfuserEx"},
     {"smartassembly", "SmartAssembly"}, {"reactor", ".NET Reactor"},
-    {"eazfuscator", "Eazfuscator"}, {"agile", "Agile.NET"},
+    {"eazfuscator", "Eazfuscator"}, {"agile", "Agile.NET"}, {"clisecure", "Agile.NET"},
     {"babelobf", "Babel"}, {"babel", "Babel"}, {"crypto obfuscator", "Crypto Obfuscator"},
     {"spices", "Spices.Net"}, {"goliath", "Goliath.NET"}, {"dotnetsvc", ".NET (svc)"},
+    {"dnguard", "DNGuard"}, {"dotfuscator", "Dotfuscator"}, {"skater", "Skater"},
+    {"dotnetz", ".NETZ"}, {"netshrink", ".netshrink"},
     {"crypter", "Unknown Crypter"}, {"protector", "Unknown Protector"},
     {"packer", "Unknown Packer"}, {"joiner", "Joiner"}, {"bundle", "Bundler"},
-    {"nsis", "NSIS"}, {"7-zip", "7-Zip SFX"}, {"winzip", "WinZip SFX"},
+    {"nsis", "NSIS"}, {"nullsoft", "NSIS"}, {"installshield", "InstallShield"},
+    {"inno setup", "Inno Setup"}, {"inno", "Inno Setup"}, {"wise", "Wise Installer"},
+    {"autoit", "AutoIt"}, {"autohotkey", "AutoHotKey"},
+    {"7-zip", "7-Zip SFX"}, {"winzip", "WinZip SFX"},
     {"winrar", "WinRAR SFX"}, {"rar sfx", "WinRAR SFX"},
-    {"petite", "Petite"}, {"krunchy", "kkrunchy"}, {"kkrun", "kkrunchy"},
+    {"krunchy", "kkrunchy"}, {"kkrun", "kkrunchy"},
     {"msvc", "MSVC"}, {"visual c", "MSVC"}, {"delphi", "Delphi"}, {"borland", "Borland"},
     {"mingw", "MinGW"}, {"gcc", "GCC"}, {"rust", "Rust"}, {"go compiler", "Go"},
     {"golang", "Go"}, {"nim", "Nim"}, {"autohotkey", "AutoHotKey"},
+    {"pyinstaller", "PyInstaller"}, {"py2exe", "py2exe"}, {"cx_freeze", "cx_Freeze"},
+    {"pyarmor", "PyArmor"}, {"nuitka", "Nuitka"},
+    {"upx scrambler", "UPX Scrambler"}, {"upx-shit", "UPX-Shit"}, {"upxfreak", "UPXFreak"},
+    {"upx-lock", "UPX-Lock"}, {"upxcrypter", "UPXcrypter"}, {"upx$hit", "UPX$HiT"},
+    {"upx protector", "UPX Protector"}, {"upx inline", "UPX Inline"},
+    {"upxmutanter", "UPX"}, {"upx mutanter", "UPX"},
+    {"mpress", "MPRESS"}, {"mpress", "MPRESS"},
+    {"molebox", "MoleBox"}, {"thinstall", "Thinstall"}, {"boxedapp", "BoxedApp"},
+    {"enigmavb", "Enigma Virtual Box"}, {"enigma virtual box", "Enigma Virtual Box"},
+    {"xvolkolak", "XVolkolak"}, {"vpacker", "VPacker"}, {"xpack", "XPack"},
+    {"simple pack", "Simple Pack"}, {"spack", "Simple Pack"},
+    {"rpcrypt", "RPCrypt"}, {"rcryptor", "RPCrypt"},
+    {"pcguard", "PCGuard"}, {"pc guard", "PCGuard"}, {"pcshrink", "PCShrink"},
+    {"hasp", "Hasp HL/SRM"}, {"tinstall", "TInstall"}, {"tsetup", "TSetup"},
+    {"privateexe", "Private EXE Protector"}, {"private exe", "Private EXE Protector"},
+    {"pe Diminisher", "PEDiminisher"}, {"fishpe", "FishPE Packer"}, {"fish pe", "FishPE Packer"},
+    {"shiva", "Shiva"}, {"elfcrypt", "ELFCrypt"}, {"burneye", "Burneye"},
+    {"morpheus", "Morpheus ELF Encryptor"},
+    {"msvbvm", "Visual Basic"}, {"visual basic", "Visual Basic"}, {"vb5", "Visual Basic"},
+    {"vb6", "Visual Basic"}, {"masm", "MASM"}, {"tasm", "TASM"}, {"nasm", "NASM"},
+    {"watcom", "Watcom"}, {"purebasic", "PureBasic"}, {"fpc", "FreePascal"},
+    {"freepascal", "FreePascal"}, {"lazarus", "Lazarus"}, {"fasm", "FASM"},
+    {"intel c++", "Intel C++"}, {"codewarrior", "CodeWarrior"}, {"pellesc", "PellesC"},
+    {"zig", "Zig"}, {"swift", "Swift"}, {"clang", "Clang/LLVM"}, {"llvm", "Clang/LLVM"},
+    {"watcom", "Watcom"}, {"turbolinker", "Turbo Linker"}, {"turbo linker", "Turbo Linker"},
 };
 
 std::string normalizeFamily(const std::string& sigName) {
     std::string low = toLower(sigName);
     for (const auto& e : FAMILY_DICT)
         if (low.find(e.needle) != std::string::npos) return e.family;
-    // adın sürüm/yazardan arındırılmış ilk kesimi
     std::string cut = sigName;
     for (const char* sep : {"->", " - ", " (", " [", " v", " V"}) {
         size_t p = cut.find(sep);
@@ -59,59 +90,65 @@ std::string normalizeFamily(const std::string& sigName) {
 }
 
 // ----------------------------------------------------------------------------
-// userdb yükleme — packing-box regex yapısının C++ karşılığı
+// userdb yükleme — v2: (değer,maske) tokenler + biçim etiketi
 // ----------------------------------------------------------------------------
 static bool hexToken(const std::string& t, uint16_t& out) {
     if (t.size() != 2) return false;
-    if (t[0] == '?' && t[1] == '?') { out = 0x100; return true; }   // tam joker
-    int v = 0;
-    for (char c : t) {
-        v <<= 4;
-        if (c >= '0' && c <= '9') v |= c - '0';
-        else if (c >= 'a' && c <= 'f') v |= c - 'a' + 10;
-        else if (c >= 'A' && c <= 'F') v |= c - 'A' + 10;
-        else return false;
-    }
-    out = (uint16_t)v;
+    auto nib = [](char c, int& v) -> bool {
+        if (c >= '0' && c <= '9') { v = c - '0'; return true; }
+        if (c >= 'a' && c <= 'f') { v = c - 'a' + 10; return true; }
+        if (c >= 'A' && c <= 'F') { v = c - 'A' + 10; return true; }
+        return false;
+    };
+    // tam joker
+    if (t[0] == '?' && t[1] == '?') { out = tokEncode(0x00, 0xFF); return true; }
+    int hi = -1, lo = -1;
+    bool hiW = t[0] == '?', loW = t[1] == '?';
+    if (!hiW && !nib(t[0], hi)) return false;
+    if (!loW && !nib(t[1], lo)) return false;
+    if (hiW && loW) { out = tokEncode(0x00, 0xFF); return true; }   // '??' (tekrar, güvenlik)
+    uint8_t val = 0, mask = 0;
+    if (hiW)      { val = uint8_t((lo & 0xF));            mask = 0xF0; }  // '?X'
+    else if (loW) { val = uint8_t((hi & 0xF) << 4);       mask = 0x0F; }  // 'X?'
+    else          { val = uint8_t((hi << 4) | lo);        mask = 0x00; }  // 'XX'
+    out = tokEncode(val, mask);
     return true;
 }
 
 int SigEngine::load(const std::string& path) {
     FILE* f = fopen(path.c_str(), "r");
     if (!f) return -1;
-    records_.clear();
-    root_ = std::make_unique<Node>();
-    epCount_ = fullCount_ = maxDepth_ = 0;
 
     std::string name, src;
     std::vector<uint16_t> toks;
-    bool epOnly = true, secStart = false, inBlock = false;
+    bool epOnly = true, secStart = false, elfOnly = false, inBlock = false;
 
     auto flush = [&]() {
         if (!inBlock || toks.empty()) return;
-        // sondaki jokerleri at (packing-box davranışı — trie prefix eşleşmesi zaten kapsar)
-        while (!toks.empty() && toks.back() == 0x100) toks.pop_back();
+        while (!toks.empty() && toks.back() == tokEncode(0x00, 0xFF)) toks.pop_back();
         if (toks.empty()) return;
-        SigRecord rec{name, toks, epOnly, secStart, src.empty() ? "master" : src};
+        SigRecord rec{name, toks, epOnly, secStart, elfOnly, src.empty() ? "master" : src};
         int idx = (int)records_.size();
-        if (rec.epOnly) ++epCount_; else ++fullCount_;
+        if (rec.epOnly) ++epCount_; else if (rec.sectionStart) ++secCount_; else ++fullCount_;
+        if (rec.elfOnly) ++elfCount_;
         maxDepth_ = std::max(maxDepth_, toks.size());
         records_.push_back(std::move(rec));
         insert(records_.back(), idx);
     };
 
-    char line[8192];
+    char line[16384];
     while (fgets(line, sizeof line, f)) {
         std::string s(line);
         while (!s.empty() && (s.back() == '\n' || s.back() == '\r' || s.back() == ' ')) s.pop_back();
         if (s.empty() || s[0] == ';') {
             if (s.rfind("; src=", 0) == 0) src = s.substr(6);
+            else if (s.rfind("; format", 0) == 0) elfOnly = (s.find("elf") != std::string::npos);
             continue;
         }
         if (s.front() == '[' && s.back() == ']') {
             flush();
             name = s.substr(1, s.size() - 2);
-            toks.clear(); src.clear(); epOnly = true; secStart = false; inBlock = true;
+            toks.clear(); src.clear(); epOnly = true; secStart = false; elfOnly = false; inBlock = true;
             continue;
         }
         if (!inBlock) continue;
@@ -120,13 +157,20 @@ int SigEngine::load(const std::string& path) {
             if (eq == std::string::npos) continue;
             std::string hexpart = s.substr(eq + 1);
             uint16_t t;
+            bool badTok = false;
+            std::vector<uint16_t> newToks;
             for (size_t i = 0; i < hexpart.size();) {
                 while (i < hexpart.size() && hexpart[i] == ' ') ++i;
                 size_t j = i;
                 while (j < hexpart.size() && hexpart[j] != ' ') ++j;
-                if (j > i && hexToken(hexpart.substr(i, j - i), t)) toks.push_back(t);
+                if (j > i) {
+                    if (!hexToken(hexpart.substr(i, j - i), t)) badTok = true;  // v2: bozuk token → imza reddi
+                    else newToks.push_back(t);
+                }
                 i = j;
             }
+            if (badTok) { toks.clear(); }  // neoz/PackiD davranışı: kayıt tümüyle atılır (bayt kaydırma YOK)
+            else toks = std::move(newToks);
             continue;
         }
         if (s.rfind("ep_only", 0) == 0) {
@@ -143,11 +187,19 @@ int SigEngine::load(const std::string& path) {
     }
     flush();
     fclose(f);
+    // kök anahtar listeleri (ilk-bayt kova — neoz by_first)
+    auto collect = [](Node* r, std::vector<uint16_t>& keys) {
+        keys.clear();
+        for (auto& kv : r->children) keys.push_back(kv.first);
+    };
+    collect(epRoot_.get(), epRootKeys_);
+    collect(fullRoot_.get(), fullRootKeys_);
     return (int)records_.size();
 }
 
 void SigEngine::insert(const SigRecord& rec, int idx) {
-    Node* cur = root_.get();
+    Node* root = rec.sectionStart ? secRoot_.get() : (rec.epOnly ? epRoot_.get() : fullRoot_.get());
+    Node* cur = root;
     for (uint16_t t : rec.tokens) {
         auto it = cur->children.find(t);
         if (it == cur->children.end())
@@ -157,93 +209,104 @@ void SigEngine::insert(const SigRecord& rec, int idx) {
     cur->matches.push_back(idx);
 }
 
-// EP'den itibaren: her adımda hem gerçek bayt çocuğu hem joker çocuğu yürütülür
-void SigEngine::walk(const uint8_t* d, size_t n, size_t startOff, std::vector<Match>& out) const {
-    // yığın tabanlı DFS (derinlik ≤ 1024)
+// Belirli offsetten yürü: her düğümde çocuklar (değer,maske) testiyle denenir.
+void SigEngine::walk(const Node* root, const uint8_t* d, size_t n, size_t startOff,
+                     const char* label, bool elfCtx, std::vector<Match>& out) const {
+    if (startOff >= n) return;
     struct Frame { const Node* node; size_t next; };
     std::vector<Frame> stack;
-    if (startOff >= n) return;
-    // kökten: ilk bayt için iki dal
-    for (int pass = 0; pass < 2; ++pass) {
-        uint16_t first = pass == 0 ? d[startOff] : (uint16_t)0x100;
-        auto it = root_->children.find(first);
-        if (it == root_->children.end()) continue;
-        stack.clear();
-        for (int m : it->second->matches)
-            out.push_back({records_[m].name, normalizeFamily(records_[m].name),
-                           60.0 + std::min(30.0, records_[m].tokens.size() * 2.0),
-                           startOff, records_[m].tokens.size(), "EP imzası (peid_master)"});
-        stack.push_back({it->second.get(), startOff + 1});
-        while (!stack.empty()) {
-            Frame fr = stack.back(); stack.pop_back();
-            if (fr.next >= n) continue;
-            uint8_t b = d[fr.next];
-            for (int pass2 = 0; pass2 < 2; ++pass2) {
-                uint16_t key = pass2 == 0 ? b : (uint16_t)0x100;
-                auto ch = fr.node->children.find(key);
-                if (ch == fr.node->children.end()) continue;
-                for (int m : ch->second->matches)
-                    out.push_back({records_[m].name, normalizeFamily(records_[m].name),
-                                   60.0 + std::min(30.0, records_[m].tokens.size() * 2.0),
-                                   startOff, records_[m].tokens.size(), "EP imzası (peid_master)"});
-                if (fr.next + 1 < n) stack.push_back({ch->second.get(), fr.next + 1});
+    // kök: eşleşen tüm çocuk anahtarları
+    for (const auto& kv : root->children) {
+        if (kv.first == 0xFF00 || tokMatch(kv.first, d[startOff])) {   // 0xFF00 = tam joker
+            for (int m : kv.second->matches) {
+                const SigRecord& r = records_[m];
+                if (r.elfOnly && !elfCtx) continue;
+                out.push_back({r.name, normalizeFamily(r.name),
+                               60.0 + std::min(30.0, r.tokens.size() * 2.0),
+                               startOff, r.tokens.size(), label});
             }
+            stack.push_back({kv.second.get(), startOff + 1});
+        }
+    }
+    while (!stack.empty()) {
+        Frame fr = stack.back(); stack.pop_back();
+        if (fr.next >= n || fr.node->children.empty()) continue;
+        uint8_t b = d[fr.next];
+        for (const auto& kv : fr.node->children) {
+            if (!(kv.first == 0xFF00 || tokMatch(kv.first, b))) continue;
+            for (int m : kv.second->matches) {
+                const SigRecord& r = records_[m];
+                if (r.elfOnly && !elfCtx) continue;
+                out.push_back({r.name, normalizeFamily(r.name),
+                               60.0 + std::min(30.0, r.tokens.size() * 2.0),
+                               startOff, r.tokens.size(), label});
+            }
+            if (fr.next + 1 < n) stack.push_back({kv.second.get(), fr.next + 1});
         }
     }
 }
 
-std::vector<Match> SigEngine::matchEP(const BinaryInfo& bin, size_t extraBytes) const {
+std::vector<Match> SigEngine::matchEP(const BinaryInfo& bin) const {
     std::vector<Match> out;
     const auto& d = bin.data;
     if (bin.entryFileOff == (uint64_t)-1 || bin.entryFileOff >= d.size()) return out;
-    // EP'den maxDepth bayt yürüt (padding güvenli)
-    walk(d.data(), d.size(), (size_t)bin.entryFileOff, out);
-    // Deep modu: EP'yi içeren bölümün tamamı (neoz Mode::Deep)
-    if (extraBytes && bin.entrySection >= 0 && (size_t)bin.entrySection < bin.sections.size()) {
-        const auto& s = bin.sections[bin.entrySection];
-        if (s.rawsize && s.rawoff < d.size()) {
-            size_t lim = std::min<uint64_t>(s.rawsize, extraBytes);
-            for (size_t off = s.rawoff; off + 1 < s.rawoff + lim; ++off) {
-                size_t before = out.size();
-                walk(d.data(), d.size(), off, out);
-                if (out.size() > before) break;   // ilk eşleşme yeter (bölüm taraması pahalı)
-            }
-        }
-    }
+    walk(epRoot_.get(), d.data(), d.size(), (size_t)bin.entryFileOff,
+         "EP imzası (peid_master v2)", false, out);
     return out;
 }
 
-std::vector<Match> SigEngine::matchFull(const BinaryInfo& bin, size_t maxScan) const {
-    std::vector<Match> out;
+void SigEngine::scanEntrySection(const BinaryInfo& bin, const char* label, size_t cap,
+                                 std::vector<Match>& out) const {
     const auto& d = bin.data;
-    if (!fullCount_) return out;
+    if (bin.entrySection < 0 || (size_t)bin.entrySection >= bin.sections.size()) return;
+    const auto& s = bin.sections[(size_t)bin.entrySection];
+    if (!s.rawsize || s.rawoff >= d.size()) return;
+    size_t lim = std::min<uint64_t>({s.rawsize, cap, d.size() - s.rawoff});
+    for (size_t off = s.rawoff; off + 1 < s.rawoff + lim; ++off) {
+        size_t before = out.size();
+        walk(epRoot_.get(), d.data(), d.size(), off, label, false, out);
+        walk(fullRoot_.get(), d.data(), d.size(), off, label, false, out);
+        if (out.size() > before && out.size() > 4000) break;   // aşırı eşleşme koruması
+    }
+}
+
+std::vector<Match> SigEngine::matchDeep(const BinaryInfo& bin, size_t maxSection) const {
+    std::vector<Match> out = matchEP(bin);
+    scanEntrySection(bin, "bölüm taraması (Deep)", maxSection, out);
+    return out;
+}
+
+std::vector<Match> SigEngine::matchHardcore(const BinaryInfo& bin, size_t maxScan) const {
+    std::vector<Match> out = matchDeep(bin);
+    const auto& d = bin.data;
     size_t lim = std::min(d.size(), maxScan);
     for (size_t off = 0; off + 1 < lim; ++off) {
-        // ilk bayt kök kontrolü — bucket optimizasyonu (neoz by_first)
-        auto a = root_->children.find(d[off]);
-        auto w = root_->children.find(0x100);
-        if (a == root_->children.end() && w == root_->children.end()) continue;
+        // ilk-bayt kova: hiçbir kök anahtarı uymuyorsa hızlı geç
+        uint8_t b = d[off];
+        bool anyKey = false;
+        for (uint16_t k : fullRootKeys_) if (k == 0xFF00 || tokMatch(k, b)) { anyKey = true; break; }
+        if (!anyKey) continue;
         size_t before = out.size();
-        walk(d.data(), d.size(), off, out);
-        // tam-dosya imzaları: off != EP ve bölüm-başı olanları süz — sadece gerçek "anywhere" eşleşmeleri
+        walk(fullRoot_.get(), d.data(), d.size(), off, "tam-dosya imzası (Hardcore)", false, out);
         if (out.size() > before) {
             for (size_t i = before; i < out.size(); ) {
-                // çok kısa (≤4 bayt) full-file imzaları gürültüdür → at (FFRI: PEiD FP %54.8)
-                if (out[i].length <= 4) out.erase(out.begin() + i);
+                if (out[i].length <= 4) out.erase(out.begin() + i);   // çok kısa full imza = gürültü
                 else ++i;
             }
         }
+        if (out.size() > 2000) break;
     }
-    // azami 200 eşleşme
-    if (out.size() > 200) out.resize(200);
+    if (out.size() > 2000) out.resize(2000);
     return out;
 }
 
 std::vector<Match> SigEngine::matchSectionStarts(const BinaryInfo& bin) const {
     std::vector<Match> out;
+    const auto& d = bin.data;
     for (const auto& s : bin.sections) {
-        if (!s.rawsize || s.rawoff >= bin.data.size()) continue;
-        walk(bin.data.data(), bin.data.size(), (size_t)s.rawoff, out);
+        if (!s.rawsize || s.rawoff >= d.size()) continue;
+        walk(secRoot_.get(), d.data(), d.size(), (size_t)s.rawoff,
+             "bölüm-başı imzası", false, out);
     }
     return out;
 }
