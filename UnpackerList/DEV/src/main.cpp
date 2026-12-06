@@ -1,0 +1,184 @@
+// ============================================================================
+// THANOS — main.cpp — CLI girişi + rapor çıktısı + HTTP sunucu modu
+//
+// Kullanım:
+//   thanos [seçenekler] <dosya|dizin> ...     → tarar, rapor basar
+//   thanos --serve [--port 8780]              → WebGUI + REST API
+//   thanos --info                             → motor/DB bilgisi
+// Seçenekler:
+//   --json            JSON çıktı
+//   --deep            Hardcore tarama (tam-dosya imza arama — yavaş, FP riskli)
+//   --sigdb <yol>     imza DB (varsayılan: signatures/peid_master.sig)
+//   --rules <yol>     kural dosyası (varsayılan: signatures/thanos_rules.conf)
+//   --port <N>        HTTP temel portu (doluysa otomatik artar)
+// ============================================================================
+#include "fusion.hpp"
+#include "heuristics.hpp"
+#include "analyzer.hpp"
+#include "jsonw.hpp"
+#include "httpserver.hpp"
+#include <cstdio>
+#include <thread>
+#include <chrono>
+#include <cstring>
+#include <sys/stat.h>
+
+using namespace thanos;
+
+static void printReport(const ScanResult& r) {
+    printf("\n\033[1mTHANOS v1.0\033[0m — %s\n", r.fileName.c_str());
+    printf("  Biçim  : %s (%s)%s%s\n", r.fmt.c_str(), r.bin.arch.c_str(),
+           r.bin.isDotNet ? " [.NET]" : "", r.bin.isDLL ? " [DLL]" : "");
+    printf("  Boyut  : %zu bayt   SHA256: %s\n", r.fileSize, r.sha256.c_str());
+    if (!r.bin.error.empty()) printf("  Uyarı  : %s\n", r.bin.error.c_str());
+    const char* vcol = r.verdict == Verdict::PACKED ? "\033[31m" : r.verdict == Verdict::SUSPICIOUS ? "\033[33m" : "\033[32m";
+    printf("  KARAR  : %s%s\033[0m — %s\n", vcol, verdictStr(r.verdict), r.summary.c_str());
+    if (!r.family.empty() && r.verdict != Verdict::CLEAN) {
+        printf("  Aile   : %s%s\n", r.family.c_str(),
+               r.familyCandidates.empty() ? "" : ("  (adaylar: " + r.familyCandidates + ")").c_str());
+    }
+    printf("  Süre   : %.1f ms\n", r.ms);
+
+    static const char* STONEN[] = {"T — Tespit İmzaları (PEiD Master)", "H — Heuristik Yapı Analizi",
+                                   "A — Entropi & İstatistik", "N — Nitelik & Metadata",
+                                   "S — Sorgu Kuralları (ThanosRules)"};
+    const EngineResult* engs[5] = {&r.eSig, &r.eHeur, &r.eEnt, &r.eMeta, &r.eRules};
+    for (int i = 0; i < 5; ++i) {
+        const auto& e = *engs[i];
+        const char* ec = e.verdict == Verdict::PACKED ? "\033[31m" : e.verdict == Verdict::SUSPICIOUS ? "\033[33m"
+                        : e.verdict == Verdict::CLEAN ? "\033[32m" : "\033[90m";
+        printf("  [%c] %-38s : %s%-10s\033[0m skor=%-3d %.1fms", e.stone, STONEN[i], ec, verdictStr(e.verdict), e.score, e.ms);
+        if (!e.matches.empty()) printf("  (%zu eşleşme)", e.matches.size());
+        if (!e.findings.empty()) printf("  (%zu bulgu)", e.findings.size());
+        printf("\n");
+        for (const auto& m : e.matches) {
+            printf("       * %s%s%s  (%s, güven %%%d)\n",
+                   "\033[36m", m.name.substr(0, 70).c_str(), "\033[0m", m.detail.c_str(), (int)m.confidence);
+        }
+        for (const auto& f : e.findings) {
+            const char* fc = f.sev == Sev::CRITICAL || f.sev == Sev::HIGH ? "\033[31m" : f.sev == Sev::MEDIUM ? "\033[33m" : "\033[90m";
+            printf("       %s•[%s]%s %s — %s\n", fc, sevStr(f.sev), "\033[0m", f.title.c_str(), f.detail.c_str());
+            if (!f.source.empty()) printf("         (kaynak: %s)\n", f.source.c_str());
+        }
+    }
+    // bölüm tablosu
+    if (!r.bin.sections.empty()) {
+        printf("  Bölümler:\n");
+        for (const auto& s : r.bin.sections) {
+            std::string flags;
+            if (s.peRead) flags += "R"; if (s.peWrite) flags += "W"; if (s.peExec) flags += "X";
+            char ent[16] = "  -  ";
+            if (s.entropy >= 0) snprintf(ent, sizeof ent, "%.3f", s.entropy);
+            printf("       %-16s %s  %-10s vsize=%-8llu raw=%-8llu %s\n",
+                   s.name.substr(0, 16).c_str(), ent, flags.c_str(),
+                   (unsigned long long)s.vsize, (unsigned long long)s.rawsize,
+                   s.truncated ? "(kesik)" : "");
+        }
+    }
+    printf("\n");
+}
+
+// argv[0]'ın dizinine göre imza/kural yollarını çözümle (Windows çift-tıklama desteği)
+static void resolveAssetPaths(std::string& sigdb, std::string& rules, const char* argv0) {
+    auto tryPath = [](const std::string& p) { FILE* f = fopen(p.c_str(), "rb"); if (f) { fclose(f); return true; } return false; };
+    std::string exeDir = ".";
+    if (argv0) {
+        std::string a = argv0;
+        size_t s = a.find_last_of("/\\");
+        if (s != std::string::npos) exeDir = a.substr(0, s);
+    }
+    if (!tryPath(sigdb)) {
+        std::string alt = exeDir + "/signatures/" + (sigdb.find('/') != std::string::npos ? sigdb.substr(sigdb.find_last_of('/') + 1) : sigdb);
+        if (tryPath(alt)) sigdb = alt;
+        else { alt = "./signatures/" + (sigdb.find('/') != std::string::npos ? sigdb.substr(sigdb.find_last_of('/') + 1) : sigdb); if (tryPath(alt)) sigdb = alt; }
+    }
+    if (!tryPath(rules)) {
+        std::string alt = exeDir + "/signatures/" + (rules.find('/') != std::string::npos ? rules.substr(rules.find_last_of('/') + 1) : rules);
+        if (tryPath(alt)) rules = alt;
+        else { alt = "./signatures/" + (rules.find('/') != std::string::npos ? rules.substr(rules.find_last_of('/') + 1) : rules); if (tryPath(alt)) rules = alt; }
+    }
+}
+
+int main(int argc, char** argv) {
+    Thanos::Config cfg;
+    bool json = false, serve = false, info = false;
+    int basePort = 8780;
+    std::vector<std::string> targets;
+
+    for (int i = 1; i < argc; ++i) {
+        std::string a = argv[i];
+        if (a == "--json") json = true;
+        else if (a == "--deep") cfg.deepScan = true;
+        else if (a == "--serve") serve = true;
+        else if (a == "--info") info = true;
+        else if (a == "--sigdb" && i + 1 < argc) cfg.sigdb = argv[++i];
+        else if (a == "--rules" && i + 1 < argc) cfg.rules = argv[++i];
+        else if (a == "--port" && i + 1 < argc) basePort = atoi(argv[++i]);
+        else if (a == "-h" || a == "--help") {
+            printf("Kullanım: thanos [--json] [--deep] [--sigdb YOL] [--rules YOL] [--port N] [--serve] <dosya|dizin>...\n");
+            return 0;
+        }
+        else targets.push_back(a);
+    }
+
+    Thanos core;
+    resolveAssetPaths(cfg.sigdb, cfg.rules, argc ? argv[0] : nullptr);
+    std::string err;
+    if (!core.init(cfg, &err)) {
+        // imza DB yanında aranabilir: exe'nin kendi dizini
+        fprintf(stderr, "HATA: %s\n", err.c_str());
+        return 2;
+    }
+    if (info) {
+        printf("THANOS v1.0 — The Heuristic ANalyzer of Obfuscation Signatures\n");
+        printf("  İmza DB : %s (%zu imza)\n", cfg.sigdb.c_str(), core.sigCount());
+        printf("  Kurallar: %s (%zu kural)\n", cfg.rules.c_str(), core.ruleCount());
+        printf("  Motorlar: T(İmza) H(Heuristik) A(Entropi) N(Metadata) S(Kurallar) + O(Füzyon)\n");
+        return 0;
+    }
+    if (serve) {
+        HttpServer srv(&core);
+        int p = srv.start(basePort);
+        if (p < 0) { fprintf(stderr, "HATA: %d-%d portları bağlanamadı\n", basePort, basePort + 49); return 3; }
+        printf("[THANOS] Çıkmak için Ctrl+C\n");
+        fflush(stdout);
+        while (true) { std::this_thread::sleep_for(std::chrono::seconds(3600)); }
+    }
+    if (targets.empty()) {
+        fprintf(stderr, "Kullanım: thanos [--json] [--deep] [--serve] <dosya|dizin>...\n");
+        return 1;
+    }
+    int exitCode = 0;
+    for (const auto& t : targets) {
+        struct stat st{};
+        if (stat(t.c_str(), &st) == 0 && (st.st_mode & S_IFDIR)) {
+            // dizin tara
+            std::string cmd = "ls -1 " + t;
+            FILE* pipe = popen(cmd.c_str(), "r");   // basit dizin listeleme (POSIX)
+            if (!pipe) { fprintf(stderr, "dizin okunamadı: %s\n", t.c_str()); continue; }
+            char line[1024];
+            while (fgets(line, sizeof line, pipe)) {
+                std::string fn(line); while (!fn.empty() && (fn.back()=='\n'||fn.back()=='\r')) fn.pop_back();
+                std::string full = t + (t.back()=='/' ? "" : "/") + fn;
+                struct stat st2{};
+                if (stat(full.c_str(), &st2) == 0 && (st2.st_mode & S_IFREG)) {
+                    ScanResult r = core.scanFile(full);
+                    if (json) { printf("%s\n", scanResultJson(r).c_str()); continue; }
+                    if (!r.error.empty()) { fprintf(stderr, "HATA: %s\n", r.error.c_str()); continue; }
+                    printf("%-9s %-28s %s\n", verdictStr(r.verdict),
+                           (r.family.empty() ? "-" : r.family).c_str(), fn.c_str());
+                    exitCode = r.verdict == Verdict::PACKED ? 1 : exitCode;
+                }
+            }
+            pclose(pipe);
+        } else {
+            EntropyDetail ed;
+            ScanResult r = core.scanFile(t, &ed);
+            if (json) { printf("%s\n", scanResultJson(r, &ed).c_str()); return r.error.empty() ? 0 : 2; }
+            if (!r.error.empty()) { fprintf(stderr, "HATA: %s\n", r.error.c_str()); return 2; }
+            printReport(r);
+            exitCode = r.verdict == Verdict::PACKED ? 1 : exitCode;
+        }
+    }
+    return exitCode;
+}

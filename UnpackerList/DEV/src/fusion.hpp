@@ -1,0 +1,61 @@
+// ============================================================================
+// THANOS — fusion.hpp / fusion.cpp   [O — Soul Stone]
+// Füzyon motoru: 5 tespit motorunun (T-H-A-N-S) sonucunu tek kararda birleştirir.
+//
+// Bilimsel dayanak (docs/ANALYSIS_95_REPOS.md §FFRI):
+//  - FFRI/PackerDetectorConsideration: tek sezgisel araçlar %80-95 TPR'de kalırken
+//    OR-ensemble %95.9 TPR verir → "biri kaçırdığını öbürü yakalar" mimarisi
+//  - FFRI/PackerDetectionToolEvaluation: ham PEiD imzaları temiz dosyalarda %54.8 FPR
+//    → tam-dosya imzaları düşük, EP imzaları yüksek ağırlıklı
+//  - packlab verdict eşikleri: ≥70 packed-likely, ≥35 suspicious
+//  - binscope ağırlık modeli: imza×15, W+X +15, entropy×10...
+// ============================================================================
+#pragma once
+#include "common.hpp"
+#include "entropy.hpp"
+#include "sigengine.hpp"
+#include "rules.hpp"
+
+namespace thanos {
+
+struct FusionOut {
+    Verdict verdict = Verdict::UNKNOWN;
+    std::string family, familyCandidates, type;
+    int confidence = 0, packedScore = 0;
+    std::vector<std::pair<char, std::string>> engineVotes;   // (stone, verdict) — WebGUI matrisi
+    std::string summary;
+};
+
+class FusionEngine {
+public:
+    // rSig/rHeur/rEnt/rMeta/rRules: T H A N S sonuçları; detail: entropi detayı
+    FusionOut run(const BinaryInfo& bin, const EntropyDetail& detail,
+                  const EngineResult& rSig, const EngineResult& rHeur,
+                  const EngineResult& rEnt, const EngineResult& rMeta,
+                  const EngineResult& rRules);
+};
+
+// tam tarama orkestrasyonu (main/http tarafından çağrılır)
+class Thanos {
+public:
+    struct Config {
+        std::string sigdb = "signatures/peid_master.sig";
+        std::string rules = "signatures/thanos_rules.conf";
+        bool deepScan = false;       // tam-dosya imza taraması (Hardcore)
+    };
+    bool init(const Config& cfg, std::string* err = nullptr);
+    ScanResult scanFile(const std::string& path, EntropyDetail* outDetail = nullptr);
+    ScanResult scanBuffer(const std::string& name, const Bytes& data, EntropyDetail* outDetail = nullptr);
+    size_t sigCount() const { return sig_.count(); }
+    size_t ruleCount() const { return rules_.count(); }
+    const Config& config() const { return cfg_; }
+
+private:
+    Config cfg_;
+    SigEngine sig_;   // dolayısıyla sigengine.hpp dahil edilir
+    RuleEngine rules_;
+    bool ok_ = false;
+    ScanResult scanInternal(const std::string& path, const Bytes& data, EntropyDetail& detail);
+};
+
+} // namespace thanos

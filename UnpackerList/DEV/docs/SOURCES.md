@@ -1,0 +1,72 @@
+# THANOS — Kaynaklar ve Atıflar (SOURCES)
+
+THANOS, Kategori 12 "Packer Tespit & Analiz" (95 depo) koleksiyonundan türetildi.
+Kod **yeniden implementasyondur** (kaynak kod kopyalanmadı); veri dosyaları ve tablolar
+lisanslarıyla birlikte, atıf verilerek kullanılmıştır.
+
+## İmza Veritabanı (`signatures/peid_master.sig`)
+
+6.074 özgün imza — 10 kaynaktan `tools/merge_userdb.py` ile birleştirildi (49.570 kayıt → dedup):
+
+| Öncelik | Kaynak repo | Ayrıştırılan | Özgün katkı | Lisans notu |
+|---|---|---|---|---|
+| 10 | [packing-box/peid](https://github.com/packing-box/peid) `src/peid/db/userdb.txt` | 5.591 | 5.587 | GPL-3.0 — veri: BobSoft, BobSoft_big, PEiDTab, ExeinfoPe, PEV topluluk DB'leri |
+| 9 | [neoz/peid-rs](https://github.com/neoz/peid-rs) `userdb.txt` | 4.457 | 34 | BobSoft 2023 revizyonu |
+| 8 | [horsicq/Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) `peid_rules/PE/*.userdb.txt` | 4.445 | 134 | MIT — kategori etiketli (packer/protector/…) |
+| 7 | [wesinator/PEiD-signature-improved](https://github.com/wesinator/PEiD-signature-improved) `userdb.ini` | 4.276 | 0 | temizlenmiş userdb |
+| 6 | [AidoWedo/PEid-Updated-Userdb](https://github.com/AidoWedo/PEid-Updated-Userdb) `userdb.txt` | 3.712 | 5 | SANS güncellemesi |
+| 5 | [wolfram77web/app-peid](https://github.com/wolfram77web/app-peid) `userdb.txt` | 4.445 | 0 | orijinal PEiD v0.95 (2008) |
+| 5 | [ynadji/peid](https://github.com/ynadji/peid) `userdb.txt` | 4.445 | 0 | BobSoft hattı |
+| 4 | [libcrack/python-peid](https://github.com/libcrack/python-peid) `data/userdb.txt` | 3.590 | 0 | SANS jclausing |
+| 3 | [cylance/PyPackerDetect](https://github.com/cylance/PyPackerDetect) `signatures_short/long.txt` | 6.118 | 1 | AGPL-3.0 — yalnız veri |
+| 1 | [K-atc/PEiD](https://github.com/K-atc/PEiD) `rules.zip → Packers/peid.yar` | 7.616 kural → 8.451 imza | 313 | peid2yara (Jaume Martin) — 11 kaynak sentezi |
+
+İmza verileri kökeni itibarıyla 2000'lerden beri topluluk tarafından toplanan PEiD
+userdb ailesidir (BobSoft Add Signature v2.00 başlığı korunmuştur). Her imza bloğunda
+`; src=` yorum satırıyla kaynak repo etiketi taşınır.
+
+## Rich Header comp.id Tablosu (`src/compid_table.inc`)
+
+- **Kaynak:** [usevel/PE-Informer](https://github.com/usevel/PE-Informer) → `PEInformer/source/PEParser/CompId.h`
+- **Lisans:** MIT License, Copyright (c) 2026 usevel — birebir korunmuştur (3.849 giriş).
+- Dönüşüm: `tools/` altında otomatik (unordered_map → pair dizisi). Orijinal dosyadaki
+  Rich okuma döngüsündeki hata (`while` koşulu ölü kod) THANOS'ta düzeltildi.
+
+## Davranışsal Referanslar (kod kopyası YOK — algoritma yeniden implementasyonu)
+
+| Motor | Kaynak davranış | Repo | Lisans |
+|---|---|---|---|
+| T — trie eşleştirme, 3 mod | `db/__init__.py` SignaturesTree | packing-box/peid | GPL-3.0 |
+| T — first-byte bucket, VMProtect 3.x sezgiseli | `signature.rs`, `section_db.rs` | neoz/peid-rs | MIT |
+| H — 5 dedektör, bölüm sözlükleri, beyaz liste | `DetectPacker.py` + dedektörler | cylance/PyPackerDetect | AGPL-3.0 |
+| H — 9 anomali kuralı | `scanner.py` | songshiyu777/pe-anomaly | MIT |
+| H — overlay, debug muafiyeti, skor/verdict | `analyzer.go` | 1v4mp1r3/binary-packer-analysis-lab | — |
+| H — ELF UPX! kuralı, .vmp-digit, bütçe | `sections.zig`, `entropy.zig` | omakasekim/Spinel | MIT |
+| A — artımlı kayan pencere, bölgeler | `entropy.zig` WindowIterator | omakasekim/Spinel | MIT |
+| A — chi², printable/zero, sınıflama | `scan.py`, `binformats.py` | broskieking/entropy-map | MIT |
+| A — bölüm entropisi, .rsrc muafiyeti | `PEParser.cpp` | usevel/PE-Informer | MIT |
+| N — Rich çözümü, linker fallback | `PEParser.cpp` | usevel/PE-Informer | MIT |
+| S — UPX/NSIS/InstallShield EP+overlay desenleri | `db/PE/*.sg` | horsicq/Detect-It-Easy | MIT |
+| S — API kombo + skor ağırlıkları | `analyzer.rs` | AtharvaG109/binscope | MIT |
+| S — marker listeleri | binscope + PyPackerDetect sözlükleri | — | — |
+| O — ensemble gerekçesi, FP bulguları | değerlendirme JSONL'leri | FFRI/PackerDetectionToolEvaluation (+Consideration) | Apache-2.0 |
+| O — ad normalizasyon sözlüğü | `rce_label_convert.json` | FFRI/PackerDetectionToolEvaluation | Apache-2.0 |
+| O — verdict eşikleri (70/35) | `analyzer.go` | packlab | — |
+
+## THANOS Rules (`signatures/thanos_rules.conf`)
+
+44 kural — her kuralın `REF` satırında köken depo belirtilir. Hex desenleri DIE
+`.sg` dosyalarından birebir alıntıdır (UPX EP ×3, NSIS overlay ×2 + EP, InstallShield).
+Kalan kurallar belgelenmiş marker'lar (binscope, de4dot ekosistemi, PyPackerDetect
+sözlükleri) ve PackGenome aile kapsamı (BeRo, NeoLite, Yoda — DIE'nin kaçırdıkları)
+temelinde yazılmıştır.
+
+## Görsel Tema
+
+WebGUI "Infinity Gauntlet" teması, projenin 6-motor/6-taş mimarisinin görselleştirmesidir
+(kullanıcının "Thanos'un eldiveni gibi mega proje" vizyonu).
+
+## Teşekkürler
+
+Koleksiyonun tamamı için: [REPO_COLLECTION_AI/UnpackerList](https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/tree/main/UnpackerList)
+· 95-depo analiz detayları: [ANALYSIS_95_REPOS.md](ANALYSIS_95_REPOS.md)

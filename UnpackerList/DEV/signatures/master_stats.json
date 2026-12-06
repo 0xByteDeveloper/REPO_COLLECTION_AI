@@ -1,0 +1,218 @@
+{
+ "total_unique": 6074,
+ "ep_only": 6033,
+ "section_start": 0,
+ "full_file": 41,
+ "max_sig_len": 1017,
+ "dup_merged": 43496,
+ "total_parsed": 49570,
+ "families": {
+  "(diğer)": 3599,
+  "vmprotect": 839,
+  "upx": 159,
+  "crypto": 147,
+  "aspack": 125,
+  "fsg": 124,
+  "armadillo": 113,
+  "obsidium": 94,
+  "upack": 90,
+  "pecompact": 87,
+  "rlpack": 78,
+  "expressor": 58,
+  "yoda": 56,
+  "asprotect": 53,
+  "telock": 50,
+  "nspack": 49,
+  "petite": 45,
+  "pespin": 43,
+  "mpress": 41,
+  "themida": 37,
+  "enigma": 31,
+  "mew": 26,
+  "neolite": 18,
+  "exe32pack": 15,
+  "molebox": 15,
+  "bero": 14,
+  "wwpack": 14,
+  "packman": 12,
+  "installshield": 9,
+  "starforce": 8,
+  "svkp": 7,
+  "pelock": 7,
+  "jdpack": 6,
+  "nsis": 3,
+  "smartassembly": 2
+ },
+ "sources": [
+  {
+   "label": "packing-box/peid",
+   "file": "userdb.txt",
+   "parsed": 5591,
+   "bad_tokens": 35,
+   "new_unique": 5587,
+   "priority": 10,
+   "license": "GPL-3.0 (data: BobSoft/PEiDTab/ExeinfoPe/PEV community DBs)"
+  },
+  {
+   "label": "neoz/peid-rs",
+   "file": "userdb.txt",
+   "parsed": 4457,
+   "bad_tokens": 45,
+   "new_unique": 34,
+   "priority": 9,
+   "license": "userdb, BobSoft 2023 rev"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "packer.userdb.txt",
+   "parsed": 992,
+   "bad_tokens": 37,
+   "new_unique": 28,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "protector.userdb.txt",
+   "parsed": 1784,
+   "bad_tokens": 21,
+   "new_unique": 11,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "protection.userdb.txt",
+   "parsed": 943,
+   "bad_tokens": 102,
+   "new_unique": 83,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "installer.userdb.txt",
+   "parsed": 90,
+   "bad_tokens": 0,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "compiler.userdb.txt",
+   "parsed": 429,
+   "bad_tokens": 12,
+   "new_unique": 8,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "file_format.userdb.txt",
+   "parsed": 97,
+   "bad_tokens": 1,
+   "new_unique": 1,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "joiner.userdb.txt",
+   "parsed": 57,
+   "bad_tokens": 1,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "overlay.userdb.txt",
+   "parsed": 15,
+   "bad_tokens": 3,
+   "new_unique": 3,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "sfx_archive.userdb.txt",
+   "parsed": 38,
+   "bad_tokens": 0,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "wesinator/PEiD-signature-improved",
+   "file": "userdb.ini",
+   "parsed": 4276,
+   "bad_tokens": 17,
+   "new_unique": 0,
+   "priority": 7,
+   "license": "cleaned userdb"
+  },
+  {
+   "label": "AidoWedo/PEid-Updated-Userdb",
+   "file": "userdb.txt",
+   "parsed": 3712,
+   "bad_tokens": 148,
+   "new_unique": 5,
+   "priority": 6,
+   "license": "SANS update"
+  },
+  {
+   "label": "wolfram77web/app-peid",
+   "file": "userdb.txt",
+   "parsed": 4445,
+   "bad_tokens": 177,
+   "new_unique": 0,
+   "priority": 5,
+   "license": "PEiD v0.95 original"
+  },
+  {
+   "label": "ynadji/peid",
+   "file": "userdb.txt",
+   "parsed": 4445,
+   "bad_tokens": 177,
+   "new_unique": 0,
+   "priority": 5,
+   "license": "BobSoft lineage"
+  },
+  {
+   "label": "libcrack/python-peid",
+   "file": "userdb.txt",
+   "parsed": 3590,
+   "bad_tokens": 26,
+   "new_unique": 0,
+   "priority": 4,
+   "license": "SANS jclausing"
+  },
+  {
+   "label": "cylance/PyPackerDetect short",
+   "file": "signatures_short.txt",
+   "parsed": 1831,
+   "bad_tokens": 0,
+   "new_unique": 1,
+   "priority": 3,
+   "license": "AGPL-3.0"
+  },
+  {
+   "label": "cylance/PyPackerDetect long",
+   "file": "signatures_long.txt",
+   "parsed": 4287,
+   "bad_tokens": 18,
+   "new_unique": 0,
+   "priority": 2,
+   "license": "AGPL-3.0"
+  },
+  {
+   "label": "K-atc/PEiD peid.yar",
+   "parsed": 8491,
+   "rules_total": 7616,
+   "rules_converted": 7616,
+   "rules_skipped": 0,
+   "new_unique": 313
+  }
+ ]
+}

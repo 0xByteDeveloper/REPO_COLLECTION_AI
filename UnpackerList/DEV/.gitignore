@@ -1,0 +1,5 @@
+thanos
+thanos.exe
+*.o
+__pycache__/
+tests/samples/hello_*
