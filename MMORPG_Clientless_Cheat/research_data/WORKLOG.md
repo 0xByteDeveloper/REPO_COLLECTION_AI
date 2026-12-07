@@ -325,3 +325,12 @@
 - KRİTİK DÜZELTME: analyze.py OOM (572MB ham veri > 4GB RAM) → analyze_stream.py akış-bazlı çözüm (19sn, bellek dostu)
 - KATALOG: 67.814 → 104.454 (+36.640!) | 1.268 oyun bölümü | kayıt-union koruması çalıştı (34.440 eski kayıt geri)
 - Sıradaki: kombi-4/5/6 devam (state'lerde yüzlerce sorgu), FL13+, code-search derin tur
+
+## [OTURUM 16 / KAPANIŞ-4] 2026-12-07T23:55Z — CODE MOTORU + ÇOK DİLLİ DALGA-2
+- KOMBI-7 CODE MOTORU: eski REST /search/code OR desteklemiyor (test edildi: 5+ terim → 0) → v2 tek-terim motoru kuruldu
+- CODE kazançları: 外挂 +180, 透视 +143... toplam +1.350 KOD-KANITLI depo (core API kartlarıyla) — state'te kalan ~90 sorgu
+- KOMBI-6 çok dilli: K6-restart Faz B/C'ye geçti; VI "tool auto" bandı 1000!, 封包 399, KR/JP/RU terimleri tamam — +6.836+ bu dilimde
+- KOMBI-5 tur: +25.370 (177 sorgu; pattern-scan 1000, ghost client 720, cheat engine 899, memory hack bantları)
+- KOMBI-4 tur-3: +4.533 (23 sorgu, 90dk bütçe doldu)
+- HAM VERİ: 3.330 sorgu-blok (572MB+); analyze_stream OOM'suz çalıştı
+- Katalog ve deliverable'lar bu kapanışta yenilendi
