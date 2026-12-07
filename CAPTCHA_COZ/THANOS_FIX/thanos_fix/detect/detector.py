@@ -237,3 +237,48 @@ def detect_cookies(cookies: Dict[str, str]) -> DetectResult:
                     best = cand
                 break
     return best or DetectResult(kind=CaptchaKind.UNKNOWN, source="cookies")
+
+
+# ===========================================================================
+# v2.0 GOD MOD — KB-boosted detection
+# ===========================================================================
+def detect_html_kb(html: str) -> DetectResult:
+    """KB-boosted classify: run the static rule battery first, then the
+    harvest knowledge base's evidence-ranked family markers. A KB hit
+    only overrides when the static rules are unknown or weaker AND the
+    family carries real corpus evidence (evidence_repos > 0)."""
+    base = detect_html(html)
+    if not html:
+        return base
+    try:
+        from ..kb import evidence_ranked_markers
+    except ImportError:
+        return base
+    low = html.lower()
+    best_kb: Optional[DetectResult] = None
+    for fam, markers, evidence in evidence_ranked_markers():
+        if not markers or evidence <= 0:
+            continue
+        for mark in markers:
+            m = mark.lower()
+            if m and m in low:
+                try:
+                    kind = CaptchaKind(fam)
+                except ValueError:
+                    continue
+                cand = DetectResult(
+                    kind=kind,
+                    confidence=min(0.99, 0.55 + min(evidence, 400) / 1000),
+                    evidence={"kb_marker": mark, "kb_evidence_repos": evidence},
+                    source="kb")
+                if best_kb is None or cand.confidence > best_kb.confidence:
+                    best_kb = cand
+                break
+    if best_kb is None:
+        return base
+    # KB overrides when static is unknown, or static confidence is weak
+    # (a generic img-captcha fallback at 0.55 says nothing about family)
+    if base.kind == CaptchaKind.UNKNOWN or base.confidence < 0.7:
+        if best_kb.confidence > base.confidence:
+            return best_kb
+    return base

@@ -1,1 +1,5 @@
-from .cli import main  # noqa: F401
+import sys
+
+from .cli import main
+
+sys.exit(main())

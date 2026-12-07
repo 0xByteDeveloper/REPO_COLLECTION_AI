@@ -428,3 +428,137 @@ class TestV11Providers:
         from thanos_fix.providers import services as S
         t = S.task_turnstile("0x4A", "https://x.site")
         assert t["type"] == "TurnstileTaskProxyless"
+
+
+# ================================================================== v2.0 GOD MOD
+class TestV20KnowledgeBase:
+    def test_kb_loads(self):
+        from thanos_fix import kb
+        assert len(kb.all_families()) >= 20
+        assert kb.total_techniques() >= 50
+        assert len(kb.all_providers()) >= 8
+
+    def test_kb_markers_have_evidence(self):
+        from thanos_fix import kb
+        # the big families must carry real corpus evidence
+        assert kb.family_evidence("slider_captcha") > 0
+        assert kb.family_evidence("recaptcha") > 0
+        # every family record has markers
+        for fam in kb.all_families():
+            assert kb.family_markers(fam), f"{fam} has no markers"
+
+    def test_kb_technique_mapping(self):
+        from thanos_fix import kb
+        rec = kb.technique_info("template_match")
+        assert rec and "slider" in rec["implementation"]
+        sl = kb.techniques_for("solve.slider")
+        assert "template_match" in sl and "ssim" in sl
+
+    def test_kb_endpoints(self):
+        from thanos_fix import kb
+        urls = kb.provider_urls("twocaptcha")
+        assert any("2captcha" in u for u in urls)
+        assert kb.provider_evidence("twocaptcha") >= 0
+
+    def test_kb_stats_summary(self):
+        from thanos_fix import kb
+        s = kb.stats()
+        assert s.get("evidence_rows", 0) > 0
+        assert "GOD MOD" in kb.summary()
+
+    def test_kb_reload(self):
+        from thanos_fix import kb
+        n = kb.total_techniques()
+        kb.reload_kb()
+        assert kb.total_techniques() == n
+
+
+class TestV20KbDetector:
+    def test_kb_boosts_unknown_page(self):
+        from thanos_fix.detect import detect_html_kb
+        # altcha has corpus evidence; static rules don't know this marker
+        r = detect_html_kb('<input type="hidden" name="altcha" value="x">')
+        assert r.kind.value == "altcha"
+        assert r.evidence.get("kb_evidence_repos", 0) > 0
+
+    def test_kb_does_not_override_strong_static(self):
+        from thanos_fix.detect import detect_html_kb
+        r = detect_html_kb(
+            '<div class="cf-turnstile" data-sitekey="0x4AAA"></div>')
+        assert r.kind.value == "turnstile"
+        assert r.confidence >= 0.9
+        assert r.source != "kb"
+
+    def test_kb_ignores_zero_evidence_families(self):
+        from thanos_fix.detect import detect_html_kb
+        # mtcaptcha marker exists in KB but (currently) zero evidence ->
+        # KB must not claim it; result falls back to static (text) or unknown
+        r = detect_html_kb('<script src="https://client.mtcaptcha.com/x.js">')
+        assert r.source != "kb" or r.evidence.get("kb_evidence_repos", 0) > 0
+
+    def test_plain_page_stays_unknown(self):
+        from thanos_fix.detect import detect_html_kb
+        r = detect_html_kb("<html><body>hello</body></html>")
+        assert r.kind.value == "unknown"
+
+
+class TestV20HarvesterLogic:
+    """Unit-test the GOD MOD sweep logic without network."""
+
+    def test_scan_bytes_finds_signals(self):
+        import sys, os
+        sys.path.insert(0, os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "..", "scripts", "thanos"))
+        try:
+            import god_harvest as gh
+        except ImportError:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location(
+                "god_harvest", "/home/z/my-project/scripts/thanos/god_harvest.py")
+            gh = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(gh)
+        found = {}
+        details = []
+        gh.scan_bytes("import ddddocr\nocr = ddddocr.DdddOcr()",
+                      found, details, "test/repo")
+        assert "ddddocr" in found
+        gh.scan_bytes("cv2.matchTemplate(bg, piece, cv2.TM_CCOEFF_NORMED)",
+                      found, details, "test/repo")
+        assert "template_match" in found
+        gh.scan_bytes("requests.get('https://api.2captcha.com/in.php?key=')",
+                      found, details, "test/repo")
+        assert "twocaptcha" in found
+
+    def test_fingerprint_dedup_deterministic(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "god_harvest", "/home/z/my-project/scripts/thanos/god_harvest.py")
+        gh = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(gh)
+        a = gh.hashlib_str("main.py:100|util.py:50")
+        b = gh.hashlib_str("main.py:100|util.py:50")
+        c = gh.hashlib_str("main.py:200|util.py:50")
+        assert a == b and a != c
+
+    def test_queue_priority_bands(self):
+        import importlib.util, tempfile, os, json
+        spec = importlib.util.spec_from_file_location(
+            "god_harvest", "/home/z/my-project/scripts/thanos/god_harvest.py")
+        gh = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(gh)
+        rows = [
+            {"n": "a/big-star", "s": 500, "a": 0, "fam": ""},
+            {"n": "b/zero-spam", "s": 0, "a": 0, "fam": "", "d": "", "t": []},
+            {"n": "c/captcha-hint", "s": 0, "a": 0, "fam": "", "d": "captcha solver", "t": []},
+        ]
+        with tempfile.NamedTemporaryFile("w", suffix=".jsonl",
+                                         delete=False) as f:
+            for r in rows:
+                f.write(json.dumps(r) + "\n")
+            path = f.name
+        gh.CORPUS = path
+        q, bands = gh.build_queue()
+        os.unlink(path)
+        assert q.index("a/big-star") < q.index("b/zero-spam")   # stars first
+        assert q.index("c/captcha-hint") < q.index("b/zero-spam")  # hints beat spam

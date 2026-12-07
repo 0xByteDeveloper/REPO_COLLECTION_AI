@@ -125,6 +125,37 @@ def cmd_turnstile(args) -> int:
     return 0 if r.ok else 2
 
 
+def cmd_kb(args) -> int:
+    """GOD MOD SSS knowledge base inspector."""
+    from thanos_fix import kb as kbmod
+    if args.family:
+        rec = kbmod._MARKERS.get(args.family)
+        if not rec:
+            print(f"unknown family: {args.family}")
+            return 1
+        print(json.dumps({"family": args.family, **rec},
+                         ensure_ascii=False, indent=2))
+        return 0
+    if args.technique:
+        rec = kbmod.technique_info(args.technique)
+        if not rec:
+            print(f"unknown technique: {args.technique}")
+            return 1
+        print(json.dumps({"signal": args.technique, **rec},
+                         ensure_ascii=False, indent=2))
+        return 0
+    print(kbmod.summary())
+    print("\ntop families by corpus evidence:")
+    for fam, marks, ev in kbmod.evidence_ranked_markers()[:args.top]:
+        if ev > 0:
+            print(f"  {fam:<22} {ev:>5} repos   markers: {', '.join(marks[:3])}")
+    sw = kbmod.sweep_progress()
+    if sw:
+        print(f"\nsweep: {sw.get('events_total', 0)} repos streamed, "
+              f"{sw.get('stat', {}).get('signals', 0)} signals")
+    return 0
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(
         prog="thanos", description="THANOS_FIX — universal captcha solver "
@@ -177,6 +208,12 @@ def main(argv=None) -> int:
     sv.add_argument("--host", default="0.0.0.0")
     sv.add_argument("--port", type=int, default=8666)
     sv.set_defaults(fn=cmd_serve)
+
+    kb = sub.add_parser("kb", help="GOD MOD knowledge base: stats, families, techniques")
+    kb.add_argument("--family", help="show markers + evidence for one family")
+    kb.add_argument("--technique", help="show KB record for one technique signal")
+    kb.add_argument("--top", type=int, default=10, help="top families by evidence")
+    kb.set_defaults(fn=cmd_kb)
 
     args = p.parse_args(argv)
     return args.fn(args)

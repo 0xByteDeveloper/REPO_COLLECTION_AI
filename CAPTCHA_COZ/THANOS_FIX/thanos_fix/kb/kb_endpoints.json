@@ -1,0 +1,110 @@
+{
+ "twocaptcha": {
+  "urls": [
+   "https://2captcha.com/in.php",
+   "https://2captcha.com/res.php"
+  ],
+  "evidence_repos": 11,
+  "example_repos": [
+   "projectdiscovery/katana",
+   "tiagozip/cap",
+   "berstend/puppeteer-extra",
+   "VeNoMouS/cloudscraper",
+   "pyload/pyload"
+  ]
+ },
+ "anticaptcha": {
+  "urls": [
+   "https://api.anti-captcha.com/createTask",
+   "https://api.anti-captcha.com/getTaskResult"
+  ],
+  "evidence_repos": 3,
+  "example_repos": [
+   "Fosowl/agenticSeek",
+   "VeNoMouS/cloudscraper",
+   "pyload/pyload"
+  ]
+ },
+ "capmonster": {
+  "urls": [
+   "https://api.capmonster.cloud/createTask",
+   "https://api.capmonster.cloud/getTaskResult"
+  ],
+  "evidence_repos": 2,
+  "example_repos": [
+   "VeNoMouS/cloudscraper",
+   "TheSmallHanCat/flow2api"
+  ]
+ },
+ "capsolver": {
+  "urls": [
+   "https://api.capsolver.com/createTask",
+   "https://api.capsolver.com/getTaskResult"
+  ],
+  "evidence_repos": 4,
+  "example_repos": [
+   "projectdiscovery/katana",
+   "VeNoMouS/cloudscraper",
+   "lxf746/any-auto-register",
+   "TheSmallHanCat/flow2api"
+  ]
+ },
+ "yescaptcha": {
+  "urls": [
+   "https://api.yescaptcha.com/createTask",
+   "https://api.yescaptcha.com/getTaskResult"
+  ],
+  "evidence_repos": 5,
+  "example_repos": [
+   "sml2h3/ddddocr",
+   "lexiforest/curl_cffi",
+   "zc-zhangchen/any-auto-register",
+   "lxf746/any-auto-register",
+   "TheSmallHanCat/flow2api"
+  ]
+ },
+ "nopecha": {
+  "urls": [
+   "https://api.nopecha.com/token/",
+   "https://api.nopecha.com/ocr/"
+  ],
+  "evidence_repos": 4,
+  "example_repos": [
+   "Fosowl/agenticSeek",
+   "omkarcloud/botasaurus",
+   "vogler/free-games-claimer",
+   "sarperavci/CloudflareBypassForScraping"
+  ]
+ },
+ "ezcaptcha": {
+  "urls": [
+   "https://api.ez-captcha.com/createTask",
+   "https://api.ez-captcha.com/getTaskResult"
+  ],
+  "evidence_repos": 1,
+  "example_repos": [
+   "TheSmallHanCat/flow2api"
+  ]
+ },
+ "deathbycaptcha": {
+  "urls": [
+   "http://api.dbcapi.me/api/captcha"
+  ],
+  "evidence_repos": 2,
+  "example_repos": [
+   "VeNoMouS/cloudscraper",
+   "pyload/pyload"
+  ]
+ },
+ "endpoints": {
+  "urls": [],
+  "evidence_repos": 62,
+  "example_repos": [
+   "ZhuLinsen/daily_stock_analysis",
+   "lyswhut/lx-music-desktop",
+   "YunaiV/ruoyi-vue-pro",
+   "citrolabs/ego-lite",
+   "eip-work/kuboard-press"
+  ]
+ }
+}

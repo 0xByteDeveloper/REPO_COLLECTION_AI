@@ -1,0 +1,278 @@
+{
+ "ddddocr": {
+  "markers": [
+   "ddddocr",
+   "DdddOcr"
+  ],
+  "evidence_repos": 4,
+  "example_repos": [
+   "NaiboWang/EasySpider",
+   "sml2h3/ddddocr",
+   "qd-today/qd",
+   "NanmiCoder/CrawlerTutorial"
+  ]
+ },
+ "geetest": {
+  "markers": [
+   "geetest",
+   "gee-test",
+   "gt.js",
+   "\u6781\u9a8c"
+  ],
+  "evidence_repos": 21,
+  "example_repos": [
+   "Yuan1z0825/nature-skills",
+   "Jack-Cherish/python-spider",
+   "Kr1s77/awesome-python-login-model",
+   "ScottSloan/Bili23-Downloader",
+   "loks666/get_jobs"
+  ]
+ },
+ "arkose": {
+  "markers": [
+   "arkose",
+   "funcaptcha",
+   "arkoselabs"
+  ],
+  "evidence_repos": 4,
+  "example_repos": [
+   "sml2h3/ddddocr",
+   "3441293738/creatorhub",
+   "lanqian528/chat2api",
+   "botswin/BotBrowser"
+  ]
+ },
+ "datadome": {
+  "markers": [
+   "datadome",
+   "__ddg",
+   "ddg9"
+  ],
+  "evidence_repos": 11,
+  "example_repos": [
+   "D4Vinci/Scrapling",
+   "CloakHQ/CloakBrowser",
+   "browser-use/browser-harness",
+   "projectdiscovery/katana",
+   "seleniumbase/SeleniumBase"
+  ]
+ },
+ "perimeterx": {
+  "markers": [
+   "perimeterx",
+   "_pxhd",
+   "human-security",
+   "px-cdn"
+  ],
+  "evidence_repos": 7,
+  "example_repos": [
+   "projectdiscovery/katana",
+   "seleniumbase/SeleniumBase",
+   "EnableSecurity/wafw00f",
+   "omkarcloud/botasaurus",
+   "remorses/playwriter"
+  ]
+ },
+ "incapsula": {
+  "markers": [
+   "incapsula",
+   "visid_incap",
+   "incap_ses"
+  ],
+  "evidence_repos": 11,
+  "example_repos": [
+   "D4Vinci/Scrapling",
+   "soxoj/maigret",
+   "codelucas/newspaper",
+   "seleniumbase/SeleniumBase",
+   "EnableSecurity/wafw00f"
+  ]
+ },
+ "kasada": {
+  "markers": [
+   "kasada",
+   "kpsdk",
+   "x-kpsdk-ct"
+  ],
+  "evidence_repos": 4,
+  "example_repos": [
+   "D4Vinci/Scrapling",
+   "seleniumbase/SeleniumBase",
+   "autoscrape-labs/pydoll",
+   "botswin/BotBrowser"
+  ]
+ },
+ "awswaf": {
+  "markers": [
+   "awswaf",
+   "aws-waf",
+   "challenge.js"
+  ],
+  "evidence_repos": 2,
+  "example_repos": [
+   "EnableSecurity/wafw00f",
+   "remorses/playwriter"
+  ]
+ },
+ "cloudflare_turnstile": {
+  "markers": [
+   "challenges.cloudflare.com/turnstile",
+   "cf-turnstile",
+   "turnstile.js"
+  ],
+  "evidence_repos": 52,
+  "example_repos": [
+   "D4Vinci/Scrapling",
+   "Yuan1z0825/nature-skills",
+   "soxoj/maigret",
+   "songquanpeng/one-api",
+   "CloakHQ/CloakBrowser"
+  ]
+ },
+ "hcaptcha": {
+  "markers": [
+   "hcaptcha.com",
+   "h-captcha",
+   "hcaptcha"
+  ],
+  "evidence_repos": 39,
+  "example_repos": [
+   "browser-use/browser-use",
+   "browser-use/browser-harness",
+   "projectdiscovery/katana",
+   "FlareSolverr/FlareSolverr",
+   "fish2018/pansou"
+  ]
+ },
+ "recaptcha": {
+  "markers": [
+   "google.com/recaptcha",
+   "g-recaptcha",
+   "grecaptcha"
+  ],
+  "evidence_repos": 58,
+  "example_repos": [
+   "browser-use/browser-use",
+   "Yuan1z0825/nature-skills",
+   "soxoj/maigret",
+   "CloakHQ/CloakBrowser",
+   "mikf/gallery-dl"
+  ]
+ },
+ "mtcaptcha": {
+  "markers": [
+   "mtcaptcha",
+   "mtcv1"
+  ],
+  "evidence_repos": 1,
+  "example_repos": [
+   "botswin/BotBrowser"
+  ]
+ },
+ "friendly_captcha": {
+  "markers": [
+   "friendlycaptcha",
+   "friendly-challenge",
+   "frc-captcha"
+  ],
+  "evidence_repos": 4,
+  "example_repos": [
+   "seleniumbase/SeleniumBase",
+   "pk910/PoWFaucet",
+   "divinelabio/Argus",
+   "botswin/BotBrowser"
+  ]
+ },
+ "keycaptcha": {
+  "markers": [
+   "keycaptcha"
+  ],
+  "evidence_repos": 1,
+  "example_repos": [
+   "pyload/pyload"
+  ]
+ },
+ "altcha": {
+  "markers": [
+   "altcha"
+  ],
+  "evidence_repos": 9,
+  "example_repos": [
+   "dromara/Sa-Token",
+   "HIllya51/LunaTranslator",
+   "bunkerity/bunkerweb",
+   "LifeArchiveProject/WeChatDataAnalysis",
+   "qaiu/netdisk-fast-download"
+  ]
+ },
+ "slider_captcha": {
+  "markers": [
+   "slider",
+   "jigsaw",
+   "\u6ed1\u5757"
+  ],
+  "evidence_repos": 111,
+  "example_repos": [
+   "Ebony-Vinyl/dsh-our-free-model",
+   "sansan0/TrendRadar",
+   "Yuan1z0825/nature-skills",
+   "BigPizzaV3/CodexPlusPlus",
+   "LibreSpark/LibreTV"
+  ]
+ },
+ "click_captcha": {
+  "markers": [
+   "\u70b9\u9009",
+   "\u6587\u5b57\u70b9\u9009",
+   "click-captcha"
+  ],
+  "evidence_repos": 75,
+  "example_repos": [
+   "Ebony-Vinyl/dsh-our-free-model",
+   "sansan0/TrendRadar",
+   "NaiboWang/EasySpider",
+   "HBAI-Ltd/Toonflow-app",
+   "Renhuai123/ziwei-doushu"
+  ]
+ },
+ "rotate_captcha": {
+  "markers": [
+   "rotate-captcha",
+   "\u65cb\u8f6c\u9a8c\u8bc1\u7801",
+   "rotcaptcha"
+  ],
+  "evidence_repos": 0,
+  "example_repos": []
+ },
+ "audio_captcha": {
+  "markers": [
+   "audio-captcha",
+   "\u8bed\u97f3\u9a8c\u8bc1\u7801"
+  ],
+  "evidence_repos": 4,
+  "example_repos": [
+   "bailicangdu/vue2-elm",
+   "pjialin/py12306",
+   "bailicangdu/node-elm",
+   "cosmicstack-labs/mercury-agent"
+  ]
+ },
+ "math_captcha": {
+  "markers": [
+   "math-captcha",
+   "\u8ba1\u7b97\u9a8c\u8bc1\u7801"
+  ],
+  "evidence_repos": 1,
+  "example_repos": [
+   "chinabugotech/hutool"
+  ]
+ },
+ "chinese_ocr": {
+  "markers": [
+   "\u4e2d\u6587\u9a8c\u8bc1\u7801",
+   "\u6c49\u5b57\u9a8c\u8bc1\u7801"
+  ],
+  "evidence_repos": 0,
+  "example_repos": []
+ }
+}

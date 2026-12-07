@@ -1,0 +1,576 @@
+{
+ "template_match": {
+  "implementation": "solve.slider.slide_match",
+  "description": "cv2.matchTemplate piece-on-background",
+  "evidence_repos": 10,
+  "example_repos": [
+   "sml2h3/ddddocr",
+   "lsdefine/GenericAgent",
+   "OneDragon-Anything/ZenlessZoneZero-OneDragon",
+   "ArvinLovegood/go-stock",
+   "SuperMonster003/AutoJs6"
+  ]
+ },
+ "absdiff": {
+  "implementation": "solve.slider.slide_comparison",
+  "description": "absdiff two-frame gap location",
+  "evidence_repos": 11,
+  "example_repos": [
+   "Yuan1z0825/nature-skills",
+   "alchaincyf/huashu-design",
+   "Anionex/banana-slides",
+   "sml2h3/ddddocr",
+   "lsdefine/GenericAgent"
+  ]
+ },
+ "canny": {
+  "implementation": "solve.slider (edge variant)",
+  "description": "Canny edge template matching",
+  "evidence_repos": 5,
+  "example_repos": [
+   "sml2h3/ddddocr",
+   "PaddlePaddle/PaddleSeg",
+   "alchaincyf/huashu-art-motion",
+   "NanmiCoder/CrawlerTutorial",
+   "hgmzhn/manga-translator-ui"
+  ]
+ },
+ "sobel": {
+  "implementation": "solve.slider.gap_from_gradient",
+  "description": "column Sobel energy notch detection",
+  "evidence_repos": 1,
+  "example_repos": [
+   "alchaincyf/huashu-art-motion"
+  ]
+ },
+ "ssim": {
+  "implementation": "solve.slider.refine_with_ssim",
+  "description": "windowed SSIM refinement (dual-mode)",
+  "evidence_repos": 42,
+  "example_repos": [
+   "sansan0/TrendRadar",
+   "Caldis/Mos",
+   "kingcharleslzy-ai/dsh-purge",
+   "jindongwang/transferlearning",
+   "ibireme/YYKit"
+  ]
+ },
+ "orb": {
+  "implementation": "solve.slider.gap_from_orb",
+  "description": "ORB feature matching fallback",
+  "evidence_repos": 4,
+  "example_repos": [
+   "PaddlePaddle/PaddleDetection",
+   "OneDragon-Anything/ZenlessZoneZero-OneDragon",
+   "SuperMonster003/AutoJs6",
+   "MaaXYZ/MaaFramework"
+  ]
+ },
+ "hough": {
+  "implementation": "solve.slider.gap_from_hough",
+  "description": "Hough vertical-line gap detection",
+  "evidence_repos": 3,
+  "example_repos": [
+   "PaddlePaddle/PaddleDetection",
+   "mindoc-org/mindoc",
+   "zhblue/hustoj"
+  ]
+ },
+ "morphology": {
+  "implementation": "solve.slider.slide_comparison",
+  "description": "morphological cleanup of diff mask",
+  "evidence_repos": 4,
+  "example_repos": [
+   "Renhuai123/ziwei-doushu",
+   "sml2h3/ddddocr",
+   "OneDragon-Anything/ZenlessZoneZero-OneDragon",
+   "alchaincyf/huashu-art-motion"
+  ]
+ },
+ "contours": {
+  "implementation": "solve.click.find_targets",
+  "description": "contour-based icon detection",
+  "evidence_repos": 12,
+  "example_repos": [
+   "Anionex/banana-slides",
+   "sml2h3/ddddocr",
+   "HIllya51/LunaTranslator",
+   "PaddlePaddle/PaddleDetection",
+   "PaddlePaddle/PaddleSeg"
+  ]
+ },
+ "otsu": {
+  "implementation": "common.images",
+  "description": "Otsu binarization preprocessing",
+  "evidence_repos": 3,
+  "example_repos": [
+   "sml2h3/ddddocr",
+   "OneDragon-Anything/ZenlessZoneZero-OneDragon",
+   "hgmzhn/manga-translator-ui"
+  ]
+ },
+ "trajectory": {
+  "implementation": "solve.slider.human_trajectory",
+  "description": "humanized slider trajectory",
+  "evidence_repos": 314,
+  "example_repos": [
+   "ytdl-org/youtube-dl",
+   "D4Vinci/Scrapling",
+   "thedaviddias/Front-End-Checklist",
+   "Ebony-Vinyl/dsh-our-free-model",
+   "sansan0/TrendRadar"
+  ]
+ },
+ "bezier": {
+  "implementation": "browser.stealth.human_move",
+  "description": "bezier-arc mouse paths",
+  "evidence_repos": 175,
+  "example_repos": [
+   "Snailclimb/JavaGuide",
+   "Ebony-Vinyl/dsh-our-free-model",
+   "sansan0/TrendRadar",
+   "Yuan1z0825/nature-skills",
+   "bailicangdu/vue2-elm"
+  ]
+ },
+ "ctc": {
+  "implementation": "solve.ocr_engine.CustomOnnxOcr",
+  "description": "CTC greedy decoding for CRNN models",
+  "evidence_repos": 5,
+  "example_repos": [
+   "sml2h3/ddddocr",
+   "HaujetZhao/CapsWriter-Offline",
+   "datawhalechina/competition-baseline",
+   "kerlomz/captcha_trainer",
+   "anliyuan/Ultralight-Digital-Human"
+  ]
+ },
+ "crnn": {
+  "implementation": "solve.ocr_engine.CustomOnnxOcr",
+  "description": "CRNN ONNX inference hook",
+  "evidence_repos": 1,
+  "example_repos": [
+   "datawhalechina/competition-baseline"
+  ]
+ },
+ "siamese": {
+  "implementation": "solve.click (similarity hook)",
+  "description": "Siamese icon-similarity ranking",
+  "evidence_repos": 2,
+  "example_repos": [
+   "wechat-miniprogram/miniprogram-demo",
+   "qianyiai/KuroCat"
+  ]
+ },
+ "cnn": {
+  "implementation": "solve.ocr_engine (onnxruntime)",
+  "description": "CNN inference via onnxruntime",
+  "evidence_repos": 39,
+  "example_repos": [
+   "liguodongiot/llm-action",
+   "MLEveryday/100-Days-Of-ML-Code",
+   "jindongwang/transferlearning",
+   "PaddlePaddle/PaddleDetection",
+   "chthollyphile/folia-major"
+  ]
+ },
+ "pow_sha256": {
+  "implementation": "solve.pow_solver.aws_waf",
+  "description": "sha256 leading-zero PoW",
+  "evidence_repos": 114,
+  "example_repos": [
+   "D4Vinci/Scrapling",
+   "thedaviddias/Front-End-Checklist",
+   "halo-dev/halo",
+   "chinabugotech/hutool",
+   "fanmingming/live"
+  ]
+ },
+ "pow_scrypt": {
+  "implementation": "solve.pow_solver (scrypt variant)",
+  "description": "scrypt memory-hard PoW",
+  "evidence_repos": 39,
+  "example_repos": [
+   "wistbean/learn_python3_spider",
+   "myhhub/stock",
+   "bin456789/reinstall",
+   "ory/kratos",
+   "Wei-Shaw/claude-relay-service"
+  ]
+ },
+ "tls_impersonate": {
+  "implementation": "transport.http_stealth.make_session",
+  "description": "curl_cffi TLS impersonation",
+  "evidence_repos": 98,
+  "example_repos": [
+   "browser-use/browser-use",
+   "D4Vinci/Scrapling",
+   "Ebony-Vinyl/dsh-our-free-model",
+   "soxoj/maigret",
+   "hsliuping/TradingAgents-CN"
+  ]
+ },
+ "patchright": {
+  "implementation": "browser.stealth",
+  "description": "patchright patched-Playwright backend",
+  "evidence_repos": 15,
+  "example_repos": [
+   "D4Vinci/Scrapling",
+   "CloakHQ/CloakBrowser",
+   "dreammis/social-auto-upload",
+   "loks666/get_jobs",
+   "Kaliiiiiiiiii-Vinyzu/patchright"
+  ]
+ },
+ "camoufox": {
+  "implementation": "browser.stealth",
+  "description": "camoufox anti-fp Firefox backend",
+  "evidence_repos": 6,
+  "example_repos": [
+   "JenkinWoo/sheeridVerify",
+   "imraywang/wewrite",
+   "Anakin-Inc/anakin",
+   "zc-zhangchen/any-auto-register",
+   "lxf746/any-auto-register"
+  ]
+ },
+ "undetected_chromedriver": {
+  "implementation": "browser.stealth",
+  "description": "undetected-chromedriver fallback",
+  "evidence_repos": 6,
+  "example_repos": [
+   "NaiboWang/EasySpider",
+   "CloakHQ/CloakBrowser",
+   "Fosowl/agenticSeek",
+   "FlareSolverr/FlareSolverr",
+   "ultrafunkamsterdam/undetected-chromedriver"
+  ]
+ },
+ "stealth_js": {
+  "implementation": "browser.stealth.EVASION_JS",
+  "description": "stealth evasion script battery",
+  "evidence_repos": 7,
+  "example_repos": [
+   "projectdiscovery/katana",
+   "browserless/browserless",
+   "berstend/puppeteer-extra",
+   "NanmiCoder/CrawlerTutorial",
+   "vogler/free-games-claimer"
+  ]
+ },
+ "webdriver_patch": {
+  "implementation": "browser.stealth.EVASION_JS",
+  "description": "navigator.webdriver removal",
+  "evidence_repos": 31,
+  "example_repos": [
+   "NaiboWang/EasySpider",
+   "CloakHQ/CloakBrowser",
+   "Fosowl/agenticSeek",
+   "Usagi-org/ai-goofish-monitor",
+   "projectdiscovery/katana"
+  ]
+ },
+ "route_fulfill": {
+  "implementation": "browser.stealth.TurnstileWidgetSolver",
+  "description": "route.fulfill widget hosting",
+  "evidence_repos": 41,
+  "example_repos": [
+   "D4Vinci/Scrapling",
+   "thedaviddias/Front-End-Checklist",
+   "Ebony-Vinyl/dsh-our-free-model",
+   "ZhuLinsen/daily_stock_analysis",
+   "alchaincyf/huashu-design"
+  ]
+ },
+ "iframe_shadow": {
+  "implementation": "browser.stealth.find_in_shadow_roots",
+  "description": "shadow-DOM piercing",
+  "evidence_repos": 79,
+  "example_repos": [
+   "browser-use/browser-use",
+   "D4Vinci/Scrapling",
+   "Yuan1z0825/nature-skills",
+   "soxoj/maigret",
+   "NaiboWang/EasySpider"
+  ]
+ },
+ "proto_encode": {
+  "implementation": "solve.crypto_kit.pb_encode_fields",
+  "description": "protobuf wire encoding",
+  "evidence_repos": 83,
+  "example_repos": [
+   "NaiboWang/EasySpider",
+   "YunaiV/ruoyi-vue-pro",
+   "CloakHQ/CloakBrowser",
+   "the1812/Bilibili-Evolved",
+   "Fosowl/agenticSeek"
+  ]
+ },
+ "rsa_blob": {
+  "implementation": "solve.crypto_kit.rsa_encrypt_pkcs1",
+  "description": "RSA PKCS1 blob encryption",
+  "evidence_repos": 596,
+  "example_repos": [
+   "ytdl-org/youtube-dl",
+   "browser-use/browser-use",
+   "Panniantong/Agent-Reach",
+   "Snailclimb/JavaGuide",
+   "D4Vinci/Scrapling"
+  ]
+ },
+ "rc4_stream": {
+  "implementation": "solve.crypto_kit.rc4_crypt",
+  "description": "RC4 stream cipher payloads",
+  "evidence_repos": 40,
+  "example_repos": [
+   "coolsnowwolf/lede",
+   "akfamily/akshare",
+   "wistbean/learn_python3_spider",
+   "mikf/gallery-dl",
+   "ginuerzh/gost"
+  ]
+ },
+ "ddddocr": {
+  "implementation": "solve.ocr_engine (ddddocr backend)",
+  "description": "ddddocr ONNX OCR engine",
+  "evidence_repos": 4,
+  "example_repos": [
+   "NaiboWang/EasySpider",
+   "sml2h3/ddddocr",
+   "qd-today/qd",
+   "NanmiCoder/CrawlerTutorial"
+  ]
+ },
+ "onnxruntime": {
+  "implementation": "solve.ocr_engine",
+  "description": "direct onnxruntime inference",
+  "evidence_repos": 35,
+  "example_repos": [
+   "NaiboWang/EasySpider",
+   "chatchat-space/Langchain-Chatchat",
+   "HBAI-Ltd/Toonflow-app",
+   "kingcharleslzy-ai/dsh-purge",
+   "Anionex/banana-slides"
+  ]
+ },
+ "opencv": {
+  "implementation": "solve.slider + solve.click + solve.rotation",
+  "description": "OpenCV CV core",
+  "evidence_repos": 97,
+  "example_repos": [
+   "Ebony-Vinyl/dsh-our-free-model",
+   "NaiboWang/EasySpider",
+   "chatchat-space/Langchain-Chatchat",
+   "eip-work/kuboard-press",
+   "Renhuai123/ziwei-doushu"
+  ]
+ },
+ "rotatenet": {
+  "implementation": "solve.rotation",
+  "description": "RotNet ResNet angle regression",
+  "evidence_repos": 0,
+  "example_repos": []
+ },
+ "tesseract": {
+  "implementation": "solve.ocr_engine (tesseract fallback)",
+  "description": "pytesseract fallback OCR",
+  "evidence_repos": 16,
+  "example_repos": [
+   "NaiboWang/EasySpider",
+   "Anionex/banana-slides",
+   "HIllya51/LunaTranslator",
+   "shy3130/tick-stock-panel",
+   "lining0806/PythonSpiderNotes"
+  ]
+ },
+ "easyocr": {
+  "implementation": "solve.ocr_engine (easyocr fallback)",
+  "description": "easyocr fallback OCR",
+  "evidence_repos": 1,
+  "example_repos": [
+   "vector4wang/spring-boot-quick"
+  ]
+ },
+ "paddleocr": {
+  "implementation": "solve.ocr_engine (paddle fallback)",
+  "description": "paddleocr fallback OCR",
+  "evidence_repos": 18,
+  "example_repos": [
+   "Yuan1z0825/nature-skills",
+   "NaiboWang/EasySpider",
+   "Anionex/banana-slides",
+   "HIllya51/LunaTranslator",
+   "PaddlePaddle/PaddleFormers"
+  ]
+ },
+ "endpoints": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 62,
+  "example_repos": [
+   "ZhuLinsen/daily_stock_analysis",
+   "lyswhut/lx-music-desktop",
+   "YunaiV/ruoyi-vue-pro",
+   "citrolabs/ego-lite",
+   "eip-work/kuboard-press"
+  ]
+ },
+ "sitekey": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 46,
+  "example_repos": [
+   "Yuan1z0825/nature-skills",
+   "songquanpeng/one-api",
+   "LibreSpark/LibreTV",
+   "Caldis/Mos",
+   "projectdiscovery/katana"
+  ]
+ },
+ "challenge_page": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 32,
+  "example_repos": [
+   "Panniantong/Agent-Reach",
+   "D4Vinci/Scrapling",
+   "Yuan1z0825/nature-skills",
+   "soxoj/maigret",
+   "akfamily/akshare"
+  ]
+ },
+ "cookie_wall": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 26,
+  "example_repos": [
+   "D4Vinci/Scrapling",
+   "CloakHQ/CloakBrowser",
+   "browser-use/browser-harness",
+   "projectdiscovery/katana",
+   "MatrixTM/MHDDoS"
+  ]
+ },
+ "recaptcha_audio": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 16,
+  "example_repos": [
+   "citrolabs/ego-lite",
+   "RealKai42/qwerty-learner",
+   "HIllya51/LunaTranslator",
+   "chthollyphile/folia-major",
+   "XxHuberrr/Mineradio-paused"
+  ]
+ },
+ "header_wall": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 12,
+  "example_repos": [
+   "soxoj/maigret",
+   "RealKai42/qwerty-learner",
+   "projectdiscovery/katana",
+   "xbtlin/ai-berkshire",
+   "basketikun/infinite-canvas"
+  ]
+ },
+ "twocaptcha": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 11,
+  "example_repos": [
+   "projectdiscovery/katana",
+   "tiagozip/cap",
+   "berstend/puppeteer-extra",
+   "VeNoMouS/cloudscraper",
+   "pyload/pyload"
+  ]
+ },
+ "yescaptcha": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 5,
+  "example_repos": [
+   "sml2h3/ddddocr",
+   "lexiforest/curl_cffi",
+   "zc-zhangchen/any-auto-register",
+   "lxf746/any-auto-register",
+   "TheSmallHanCat/flow2api"
+  ]
+ },
+ "capsolver": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "projectdiscovery/katana",
+   "VeNoMouS/cloudscraper",
+   "lxf746/any-auto-register",
+   "TheSmallHanCat/flow2api"
+  ]
+ },
+ "nopecha": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "Fosowl/agenticSeek",
+   "omkarcloud/botasaurus",
+   "vogler/free-games-claimer",
+   "sarperavci/CloudflareBypassForScraping"
+  ]
+ },
+ "anticaptcha": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "Fosowl/agenticSeek",
+   "VeNoMouS/cloudscraper",
+   "pyload/pyload"
+  ]
+ },
+ "capmonster": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 2,
+  "example_repos": [
+   "VeNoMouS/cloudscraper",
+   "TheSmallHanCat/flow2api"
+  ]
+ },
+ "deathbycaptcha": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 2,
+  "example_repos": [
+   "VeNoMouS/cloudscraper",
+   "pyload/pyload"
+  ]
+ },
+ "captcha_trainer": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "kerlomz/captcha_trainer"
+  ]
+ },
+ "dddd_det": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "qd-today/qd"
+  ]
+ },
+ "ezcaptcha": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "TheSmallHanCat/flow2api"
+  ]
+ }
+}

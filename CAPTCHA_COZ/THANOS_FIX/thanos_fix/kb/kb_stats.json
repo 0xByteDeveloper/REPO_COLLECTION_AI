@@ -1,0 +1,42 @@
+{
+ "built_at": 1796685989.3457346,
+ "evidence_rows": 3061,
+ "repos_with_signals": 735,
+ "distinct_signals": 69,
+ "top_signals": {
+  "rsa_blob": 596,
+  "trajectory": 314,
+  "bezier": 175,
+  "pow_sha256": 114,
+  "slider_captcha": 111,
+  "tls_impersonate": 98,
+  "opencv": 97,
+  "proto_encode": 83,
+  "iframe_shadow": 79,
+  "click_captcha": 75,
+  "endpoints": 62,
+  "recaptcha": 58,
+  "cloudflare_turnstile": 52,
+  "sitekey": 46,
+  "ssim": 42,
+  "route_fulfill": 41,
+  "rc4_stream": 40,
+  "cnn": 39,
+  "hcaptcha": 39,
+  "pow_scrypt": 39
+ },
+ "sweep": {
+  "processed_total": 1200,
+  "done_repos": 1200,
+  "stat": {
+   "ok": 168,
+   "dup": 26,
+   "toobig": 6,
+   "http404": 0,
+   "http403": 0,
+   "other_fail": 0,
+   "signals": 426
+  },
+  "events_total": 1424
+ }
+}

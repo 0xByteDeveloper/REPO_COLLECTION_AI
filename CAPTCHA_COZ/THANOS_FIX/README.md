@@ -1,6 +1,6 @@
 # THANOS_FIX 🫱⚡
 
-**Universal CAPTCHA Detector + Solver — the Gauntlet of the 1,008,272-repo universe.**
+**Universal CAPTCHA Detector + Solver — GOD MOD SSS TIER, the Gauntlet of the 1,008,272-repo universe.**
 
 > **v1.1.0** — expanded after a second analysis pass over **1,750 downloaded repos**
 > (1,650 tarballs + 100 clones, 8-category / 120-signature line-by-line scan).
@@ -159,13 +159,43 @@ Every module documents its lineage. Highlights:
 | `providers/services.py` | CapSolver, EzCaptcha, NopeCHA, DeathByCaptcha | 85/13/18/36 repos |
 | `detect/detector.py` | `detect_cookies` — cookie-marker wall detection (datadome/px/incapsula/cf/kasada/awswaf) | cookie_marker 128 repos |
 
+
+## v2.0.0 — GOD MOD SSS TIER (continuous 1M deep sweep)
+
+The deep sweep streams **every repo in the 1,008,272-repo universe**:
+tarball -> in-memory line scan (no disk writes) -> signal evidence ->
+live knowledge base. Identical forks collapse via content fingerprints;
+the sweep state persists and resumes exactly where it stopped.
+
+**What it adds:**
+
+| Piece | What it does |
+|---|---|
+| `thanos_fix/kb/` | The distilled knowledge base: `kb_markers.json` (per-family detection markers **with corpus evidence counts**), `kb_techniques.json` (signal -> implementation mapping), `kb_endpoints.json` (provider endpoints), `kb_stats.json` (live sweep stats) |
+| `detect.detect_html_kb` | KB-boosted detection: static rule battery first, then evidence-ranked KB markers; high-evidence families override weak static guesses, zero-evidence entries are held back |
+| `python -m thanos_fix kb` | Inspect the KB: `--top N` (families by evidence), `--family X`, `--technique Y` |
+| `FULL_DEEP_SWEEP.md` | Live proof document regenerated from real sweep data — repos streamed, dedup ratio, evidence rows, top signals, per-family evidence |
+
+Every KB entry carries `evidence_repos` (how many universe repos actually
+contain the signal) and `example_repos` (live witnesses). The sweep is
+continuous — the KB keeps growing as more of the universe is streamed.
+
+```python
+from thanos_fix.detect import detect_html_kb
+r = detect_html_kb(html)          # evidence-ranked family detection
+
+from thanos_fix import kb
+kb.family_evidence("slider_captcha")   # -> repo count from the sweep
+kb.techniques_for("solve.slider")      # -> all slider techniques known
+```
+
 ## Testing
 
 ```bash
 python -m pytest tests/ -v
 ```
 
-53 synthetic challenges (generated with the same visual construction real
+66 synthetic challenges + KB/dedup/priority unit tests (generated with the same visual construction real
 sites use): OCR text, math expressions, 4 slider strategies + SSIM/ORB/Hough
 refinements, 5 rotation angles, AWS WAF PoW, ALTCHA hashcash, click-order +
 icon-histogram matching, audio digit mapping + backend ladder, 15 detector
