@@ -1,13 +1,22 @@
 #!/usr/bin/env bash
 # ============================================================================
-# THANOS+ v2 test paketi — derleme + örnek üretimi + v1-bug regresyonları + doğrulama
+# THANOS_PLUS_HARDCORE_FULL_C++ v4.0 test paketi — %100 Python'sız
+#   1) Derleme (thanos + thanos_pipe — ikisi de C++)
+#   2) Test örnekleri (thanos_pipe make-tests — MT19937 birebir Python random)
+#   3) Temel tespitler + v1-bug regresyonları
+#   4) HARDCORE motor doğrulamaları (T+/H+/A/N/S/O)
+#   5) YANLIŞ POZİTİF kontrolü (sistem binary'leri)
+#   6) Kenar durumları (crash koruması)
+#   7) SÜREKLİLİK: thanos_pipe'ın imza DB'lerini bayt-özdeş yeniden ürettiğini
+#      KANITLAR (yerleşik .sig/.inc dosyalarıyla cmp) — Python oracle'a gerek yok
 # Kullanım: bash tests/run_tests.sh
-# Gereksinimler: g++, python3, upx (PATH'te veya /tmp/upx-*/), thanos (kök dizinde)
+# Gereksinimler: g++, upx (PATH'te veya tools altında) — Python GEREKMEZ
 # ============================================================================
 set -u
 cd "$(dirname "$0")/.."
 THANOS=./thanos
-UPX=$(command -v upx || echo /tmp/upx-4.2.4-amd64_linux/upx)
+PIPE=./thanos_pipe
+UPX=$(command -v upx || echo /home/z/my-project/scripts/upx-bin/upx)
 PASS=0; FAIL=0
 
 say() { printf "%s\n" "$*"; }
@@ -16,15 +25,17 @@ check() {  # check <beklenen> <açıklama> <gerçek çıktı dosyası>
     else FAIL=$((FAIL+1)); say "  ✗ HATA: $2 (beklenen: '$1')"; fi
 }
 
-say "=== THANOS_PLUS_HARDCORE v3.0 TEST PAKETİ ==="
+say "=== THANOS_PLUS_HARDCORE_FULL_C++ v4.0 TEST PAKETİ ==="
 
 # 1) derleme
-say "[1/6] Derleme (Linux)"
-make thanos >/dev/null 2>&1 || { say "  ✗ derleme hatası"; exit 1; }
-say "  ✓ thanos+ derlendi"
+say "[1/7] Derleme (Linux — thanos + thanos_pipe)"
+make thanos >/dev/null 2>&1 || { say "  ✗ thanos derleme hatası"; exit 1; }
+make thanos_pipe >/dev/null 2>&1 || { say "  ✗ thanos_pipe derleme hatası"; exit 1; }
+say "  ✓ thanos (çözümleyici) derlendi"
+say "  ✓ thanos_pipe (veri hattı) derlendi — saf C++, Python yok"
 
-# 2) örnek üretimi
-say "[2/6] Test örnekleri"
+# 2) örnek üretimi (C++ MT19937 — Python random.seed(42) birebir)
+say "[2/7] Test örnekleri (thanos_pipe make-tests)"
 mkdir -p tests/samples
 [ -f tests/samples/hello.c ] || cat > tests/samples/hello.c <<'EOF'
 #include <stdio.h>
@@ -32,12 +43,11 @@ int main(void){ printf("THANOS test\n"); return 0; }
 EOF
 g++ -O2 tests/samples/hello.c -o tests/samples/hello_clean.elf 2>/dev/null
 "$UPX" -q -o tests/samples/hello_upx.elf tests/samples/hello_clean.elf >/dev/null 2>&1
-python3 ../make_test_pes.py >/dev/null 2>&1 || python3 /home/z/my-project/scripts/make_test_pes.py >/dev/null 2>&1
-python3 tools/make_hardcore_tests.py >/dev/null 2>&1
-say "  ✓ örnekler hazır (v2 + HARDCORE)"
+$PIPE make-tests --v2 --hardcore --out /tmp/thanos_plus_tests >/dev/null 2>&1
+say "  ✓ örnekler hazır (v2 + HARDCORE — C++ MT19937 üretimi)"
 
 # 3) temel tespitler
-say "[3/6] Temel tespit doğrulamaları"
+say "[3/7] Temel tespit doğrulamaları"
 for f in tests/samples/hello_clean.elf /bin/ls; do
     [ -f "$f" ] && { $THANOS "$f" > /tmp/t_out.txt 2>&1; check "CLEAN" "temiz dosya: $f" /tmp/t_out.txt; }
 done
@@ -45,8 +55,8 @@ $THANOS tests/samples/hello_upx.elf > /tmp/t_out.txt 2>&1
 check "PAKETLENMİŞ: UPX" "UPX paketli ELF tespiti" /tmp/t_out.txt
 check "UPX" "UPX aile adı (ELF)" /tmp/t_out.txt
 
-# 4) v1-bug regresyonları (PLUS denetiminde bulunan ve düzeltilen hatalar)
-say "[4/6] v1 bug regresyonları"
+# 4) v1-bug regresyonları + HARDCORE motorları
+say "[4/7] v1 bug regresyonları + HARDCORE motor doğrulamaları"
 # BUG-1: .vmp0/.vmp1/.vmp2 bölümleri hiç eşleşmiyordu (off-by-one)
 $THANOS /tmp/thanos_plus_tests/pe_vmp.exe > /tmp/t_out.txt 2>&1
 check "PAKETLENMİŞ: VMProtect" "BUG-1 düzeltme: .vmp0 bölümü → VMProtect" /tmp/t_out.txt
@@ -71,15 +81,15 @@ check "76 kural" "ThanosRules v2 (76 kural)" /tmp/t_out.txt
 # v2 yeni: neoz VMP 3.x sezgiseli
 $THANOS /tmp/thanos_plus_tests/pe_vmp3.exe > /tmp/t_out.txt 2>&1
 check "VMProtect 3.x şüphesi" "v2 yeni: neoz VMP3 sezgiseli" /tmp/t_out.txt
-# v2 yeni: imphash hesaplanıyor (JSON alanı — import'u olmayan sentetik PE'de boş olabilir)
+# v2 yeni: imphash hesaplanıyor
 $THANOS --json /tmp/thanos_plus_tests/pe_upx.exe > /tmp/t_out.txt 2>&1
 grep -q '"imphash"' /tmp/t_out.txt && { PASS=$((PASS+1)); say "  ✓ v2 yeni: imphash raporlanıyor"; } || { FAIL=$((FAIL+1)); say "  ✗ HATA: imphash yok"; }
 # v2 yeni: UPX PE magic kuralı (DIE InterestingThings)
 $THANOS /tmp/thanos_plus_tests/pe_upx.exe > /tmp/t_out.txt 2>&1
 check "PAKETLENMİŞ: UPX" "v2 yeni: UPX PE tespiti" /tmp/t_out.txt
 
-# 4b) THANOS_PLUS_HARDCORE motor doğrulamaları
-say "[4b/6] HARDCORE motor doğrulamaları"
+# 4b) HARDCORE motor doğrulamaları
+say "[4b/7] HARDCORE motor doğrulamaları"
 # T+ import-hash: NFD referansı d4fdcab1 = UPX 0.59-0.93 (LoadLibraryA+GetProcAddress)
 $THANOS /tmp/thanos_plus_tests/pe_imphash_upx.exe > /tmp/t_out.txt 2>&1
 check "d4fdcab1" "HARDCORE T+: NFD-doğrulanmış import konum-hash (UPX 0.59-0.93)" /tmp/t_out.txt
@@ -92,7 +102,7 @@ $THANOS /tmp/thanos_plus_tests/pe_size_mismatch.exe > /tmp/t_out.txt 2>&1
 check "pe-anomaly formülü" "HARDCORE: pe-anomaly 5× formül düzeltmesi" /tmp/t_out.txt
 # şifreli-PE kriptoanalizi (XOR anahtar kurtarma)
 $THANOS /tmp/thanos_plus_tests/pe_encrypted.exe > /tmp/t_out.txt 2>&1
-check "XOR-XNOR" "HARDCORE H+: şifreli gömülü PE kriptoanalizi (anahtar kurtarma)" /tmp/t_out.txt
+check "XOR-XNOR" "HARDCORE H+: şifreli gömülü PE kriptoanaliz (anahtar kurtarma)" /tmp/t_out.txt
 check "kriptoanaliz" "HARDCORE H+: kriptoanaliz bulgusu" /tmp/t_out.txt
 # FLOSS Go pclntab tespiti
 $THANOS /tmp/thanos_plus_tests/go_pclntab.elf > /tmp/t_out.txt 2>&1
@@ -116,12 +126,14 @@ check "benzerlik" "HARDCORE: --diff blok raporu" /tmp/t_out.txt
 # --gen-sig (packing-box)
 $THANOS --gen-sig /tmp/thanos_plus_tests/pe_imphash_upx.exe /tmp/thanos_plus_tests/pe_imphash_upx.exe > /tmp/t_out.txt 2>&1
 check "ÖNERİLEN İMZA" "HARDCORE: --gen-sig packing-box imza üretimi" /tmp/t_out.txt
-# JSON'da HARDCORE alanları
+# JSON'da HARDCORE alanları — thanos_pipe jsoncheck (python3 -c karşılığı)
 $THANOS --json /tmp/thanos_plus_tests/pe_imphash_upx.exe > /tmp/t_out.txt 2>&1
-python3 -c "import json; d=json.load(open('/tmp/t_out.txt')); assert d['risk_score']>=0 and 'T+' in d['engines'] and 'H+' in d['engines'] and len(d['votes'])==7" 2>/dev/null && { PASS=$((PASS+1)); say "  ✓ JSON HARDCORE alanları (risk/T+/H+/7 oy)"; } || { FAIL=$((FAIL+1)); say "  ✗ JSON HARDCORE alanları eksik"; }
+$PIPE jsoncheck /tmp/t_out.txt --has risk_score --ge risk_score 0 --in-array engines key T+ --in-array engines key H+ --len votes 7 2>/dev/null \
+    && { PASS=$((PASS+1)); say "  ✓ JSON HARDCORE alanları (risk/T+/H+/7 oy)"; } \
+    || { FAIL=$((FAIL+1)); say "  ✗ JSON HARDCORE alanları eksik"; }
 
 # 5) yanlış pozitif kontrolü (sistem binary'leri)
-say "[5/6] Yanlış pozitif kontrolü"
+say "[5/7] Yanlış pozitif kontrolü"
 FP=0; N=0
 for f in $(ls /usr/bin/* 2>/dev/null | head -60); do
     [ -f "$f" ] && { N=$((N+1)); c=$($THANOS "$f" 2>/dev/null | grep -c "PAKETLENMİŞ"); FP=$((FP+c)); }
@@ -130,7 +142,7 @@ if [ "$FP" -eq 0 ]; then PASS=$((PASS+1)); say "  ✓ sıfır yanlış pozitif (
 else FAIL=$((FAIL+1)); say "  ✗ HATA: $FP yanlış pozitif / $N dosya"; fi
 
 # 6) kenar durumları
-say "[6/6] Kenar durumları (crash koruması)"
+say "[6/7] Kenar durumları (crash koruması)"
 printf '' > /tmp/t_empty.bin
 head -c 100 /dev/urandom > /tmp/t_rand.bin
 echo "metin" > /tmp/t_text.txt
@@ -140,13 +152,37 @@ for f in /tmp/t_empty.bin /tmp/t_rand.bin /tmp/t_text.txt /tmp/t_big.bin; do
     if [ $? -le 2 ]; then PASS=$((PASS+1)); say "  ✓ crash yok: $(basename $f)"
     else FAIL=$((FAIL+1)); say "  ✗ HATA: $(basename $f) crash"; fi
 done
-# JSON çıktı geçerliliği
+# JSON çıktı geçerliliği — thanos_pipe jsoncheck (Python'sız)
 $THANOS --json tests/samples/hello_upx.elf > /tmp/t_out.txt 2>&1
-python3 -c "import json; json.load(open('/tmp/t_out.txt'))" 2>/dev/null && { PASS=$((PASS+1)); say "  ✓ JSON çıktısı geçerli"; } || { FAIL=$((FAIL+1)); say "  ✗ JSON bozuk"; }
-# JSON'da v2 alanları
+$PIPE jsoncheck /tmp/t_out.txt 2>/dev/null && { PASS=$((PASS+1)); say "  ✓ JSON çıktısı geçerli (thanos_pipe jsoncheck)"; } || { FAIL=$((FAIL+1)); say "  ✗ JSON bozuk"; }
 grep -q "imphash" /tmp/t_out.txt && { PASS=$((PASS+1)); say "  ✓ JSON v2 alanları (imphash)"; } || { FAIL=$((FAIL+1)); say "  ✗ JSON'da imphash yok"; }
 grep -q "seg_profile" /tmp/t_out.txt && { PASS=$((PASS+1)); say "  ✓ JSON v2 alanları (seg_profile)"; } || { FAIL=$((FAIL+1)); say "  ✗ JSON'da seg_profile yok"; }
 grep -q "protections" /tmp/t_out.txt && { PASS=$((PASS+1)); say "  ✓ JSON v2 alanları (protections)"; } || { FAIL=$((FAIL+1)); say "  ✗ JSON'da protections yok"; }
+
+# 7) SÜREKLİLİK KANITI: C++ veri hattı yerleşik DB'leri birebir üretiyor mu?
+#    (95 depo erişimi yoksa bu bölüm atlanır — PASS sayısını etkilemez)
+say "[7/7] Süreklilik: saf C++ hattı ↔ yerleşik imza DB'leri"
+if [ -d "${THANOS_DEV:-/nonexistent}" ]; then
+    TMPD=$(mktemp -d)
+    THANOS_DEV="$THANOS_DEV" $PIPE merge-userdb --dev "$THANOS_DEV" --thanos "$TMPD" \
+        --yara-zip "$THANOS_DEV/K-atc__PEiD/data/rules.zip" >/dev/null 2>&1
+    THANOS_DEV="$THANOS_DEV" $PIPE die-ep --dev "$THANOS_DEV" \
+        --master "$TMPD/signatures/peid_master.sig" --out "$TMPD/signatures/die_ep_sigs.txt" >/dev/null 2>&1
+    THANOS_DEV="$THANOS_DEV" $PIPE merge-userdb --dev "$THANOS_DEV" --thanos "$TMPD" \
+        --yara-zip "$THANOS_DEV/K-atc__PEiD/data/rules.zip" >/dev/null 2>&1
+    ok=1; n=0
+    for f in die_ep_sigs.txt master_stats.json peid_master.sig; do
+        n=$((n+1))
+        cmp -s "$TMPD/signatures/$f" "signatures/$f" \
+            || { ok=0; say "  ✗ süreklilik: $f farklı"; }
+    done
+    [ "$ok" = "1" ] && { PASS=$((PASS+n)); say "  ✓ $n DB bayt-özdeş yeniden üretildi (saf C++ hattı)"; } \
+        || FAIL=$((FAIL+n))
+    rm -rf "$TMPD"
+else
+    say "  (THANOS_DEV ayarlı değil — imza yeniden üretim kanıtı atlandı)"
+    say "  (NOT: bayt-özdeşlik docs/FULL_CPP_MIGRATION.md'de Python-oracle'e karşı kanıtlandı)"
+fi
 
 say ""
 say "=== SONUÇ: $PASS geçti, $FAIL kaldı ==="

@@ -4279,6 +4279,82 @@ ep_only = true
 signature = FD 8A ?? ?? ?? ?? 80 ?? ?? ?? ?? 1E 80
 ep_only = true
 ; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 00 00 FF FF F0 FF 00 00 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 00 00 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 92 4B
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 00 00 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 20 20 20 20
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 00 00 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 4D 45 53 53
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 00 00 FF FF F0 FF FE FF ?? ?? ?? ?? 00 01 F0 FF 1C 00 00 00 00 00 00 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 00 10 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 8F 0D AA AA F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 52 4F
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 ?? ?? ?? ?? FF FF F0 FF 64 84 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 ?? ?? ?? ?? FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 AA AA FF FF F0 FF 00 00 00 00 00 01 F0 FF 1C 00 00 00 50 48 41 58
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 AA AA FF FF F0 FF FE FF 00 00 00 01 F0 FF 00 00 45 4C 49 54 45 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 02 00 D7 0D FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 54 72 69 6C 6C
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 04 00 00 10 00 10 F0 FF FE FF 00 00 00 01 F0 FF ?? ?? 00 00 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 04 00 01 00 FF FF F0 FF FE FF AA AA AA 02 00 00 1C 00 00 00 AA 02 00 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 04 00 AA AA FF FF 00 00 FE FF 00 00 00 01 F0 FF 40 00 00 00 53 54 55 42
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 05 00 AA AA FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 18 00 00 00 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 20 20 20 20
+ep_only = false
+; format = msdos
+[DIE converter_com2exe.2 @0x8]
+signature = 20 00 AA 00 FF FF AA AA 00 AA 00 00 00 01 F0 FF 00 00 00 00 00 00 00 00
+ep_only = false
+; format = msdos
+[DIE packer_ExeLITE.2 @26]
+signature = 45 4C 49 54 45 00
+ep_only = false
+; format = msdos
 [DIE sfx_C64S.1 @0x1C]
 signature = 59 19 31 64
 ep_only = false
@@ -4291,96 +4367,8 @@ ep_only = false
 signature = E9 85 00 CD 21 B8 00 4B BA 27 00 BB 18 01 CD 21 B4 4D CD 21 B4 4C CD 21
 ep_only = false
 ; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 00 00 FF FF F0 FF FE FF ?? ?? ?? ?? 00 01 F0 FF 1C 00 00 00 00 00 00 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 04 00 00 10 00 10 F0 FF FE FF 00 00 00 01 F0 FF ?? ?? 00 00 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 00 00 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 92 4B
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 ?? ?? ?? ?? FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 00 00 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 20 20 20 20
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 05 00 AA AA FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 04 00 AA AA FF FF 00 00 FE FF 00 00 00 01 F0 FF 40 00 00 00 53 54 55 42
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 AA AA FF FF F0 FF FE FF 00 00 00 01 F0 FF 00 00 45 4C 49 54 45 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 00 10 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 00 00 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 4D 45 53 53
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 AA AA FF FF F0 FF 00 00 00 00 00 01 F0 FF 1C 00 00 00 50 48 41 58
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 20 00 AA 00 FF FF AA AA 00 AA 00 00 00 01 F0 FF 00 00 00 00 00 00 00 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 8F 0D AA AA F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 00 00 52 4F
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 D7 0D FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 54 72 69 6C 6C
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 00 00 FF FF F0 FF 00 00 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 04 00 01 00 FF FF F0 FF FE FF AA AA AA 02 00 00 1C 00 00 00 AA 02 00 00
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 18 00 00 00 FF FF F0 FF FE FF 00 00 00 01 F0 FF 1C 00 00 00 20 20 20 20
-ep_only = false
-; format = msdos
-[DIE converter_com2exe.2 @0x8]
-signature = 02 00 ?? ?? ?? ?? FF FF F0 FF 64 84 00 00 00 01 F0 FF 1C 00 00 00 00 00 00 00
-ep_only = false
-; format = msdos
-[DIE packer_ExeLITE.2 @26]
-signature = 45 4C 49 54 45 00
-ep_only = false
-; format = msdos
-[DIE packer_WinUpack.2 @0x18]
-signature = BE ?? ?? ?? ?? ?? ?? ?? ?? AD 50 FF 76 34 EB 7C 48 01
-ep_only = false
-; format = pe
-[DIE packer_WinUpack.2 @0x18]
-signature = BE ?? ?? ?? ?? ?? ?? ?? ?? FF 36 E9 C3 00 00 00
-ep_only = false
-; format = pe
 [DIE protector_NFD_parity_N-Z.8 @0]
 signature = 4D 5A 50 00 02 00 00 00 04 00 0F 00 FF FF 00 00 B8 00 00 00 00 00 00 00 40 00 1A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ?? ?? ?? ?? 00 00 BA 10 00 0E 1F B4 09 CD 21 B8 01 4C CD 21 90 90 54 68 69 73 20 70 72 6F 67 72 61 6D 20 6D 75 73 74 20 62 65 20 72 75 6E 20 75 6E 64 65 72 20 57 69 6E ?? ?? ?? ?? 0D 0A 24 37 00 00 00 00 00
-ep_only = false
-; format = pe
-[DIE protector_NFD_parity_N-Z.8 @0x40]
-signature = BA 10 00 0E 1F B4 09 CD 21 B8 01 4C CD 21 90 90 54 68 69 73 20 70 72 6F 67 72 61 6D 20 6D 75 73 74 20 62 65 20 72 75 6E 20 75 6E 64 65 72 20 57 69 6E ?? ?? ?? ?? 0D 0A 24 37 00 00 00 00 00
 ep_only = false
 ; format = pe
 [DIE compiler_EuroASM.4 @2]
@@ -4389,5 +4377,17 @@ ep_only = false
 ; format = pe
 [DIE compiler_EuroASM.4 @2]
 signature = 89 00 01 00 00 00 04 00 21 00 FF FF 05 00 00 02 BF A2 00 00 00 00 40 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 90 00 00 00 0E 1F BA 0E 00 B4 09 CD 21 B8 08 4C CD 21
+ep_only = false
+; format = pe
+[DIE protector_NFD_parity_N-Z.8 @0x40]
+signature = BA 10 00 0E 1F B4 09 CD 21 B8 01 4C CD 21 90 90 54 68 69 73 20 70 72 6F 67 72 61 6D 20 6D 75 73 74 20 62 65 20 72 75 6E 20 75 6E 64 65 72 20 57 69 6E ?? ?? ?? ?? 0D 0A 24 37 00 00 00 00 00
+ep_only = false
+; format = pe
+[DIE packer_WinUpack.2 @0x18]
+signature = BE ?? ?? ?? ?? ?? ?? ?? ?? AD 50 FF 76 34 EB 7C 48 01
+ep_only = false
+; format = pe
+[DIE packer_WinUpack.2 @0x18]
+signature = BE ?? ?? ?? ?? ?? ?? ?? ?? FF 36 E9 C3 00 00 00
 ep_only = false
 ; format = pe

@@ -1,0 +1,7490 @@
+{
+"dosx_hashes": [
+{
+"name": "UPX",
+"ver": "0.59-0.93",
+"sigs_raw": "0, 0xd4fdcab1, 0"
+},
+{
+"name": "UPX",
+"ver": "0.94-1.93",
+"sigs_raw": "0, 0x1d51299a, 0"
+},
+{
+"name": "UPX",
+"ver": "1.94-2.03",
+"sigs_raw": "0, [0xb3318086, 0x3778aab9], 0"
+},
+{
+"name": "UPX",
+"ver": "2.90-3.XX",
+"sigs_raw": "0, 0xf375ee03, 0"
+},
+{
+"name": "UPX",
+"ver": "2.90-3.XX",
+"sigs_raw": "-1, 0xf737d853, 0"
+},
+{
+"name": "UPX",
+"ver": "3.91+",
+"sigs_raw": "-1, [0x82a048fc, 0x554a1748], 0"
+},
+{
+"name": "PESpin",
+"ver": null,
+"sigs_raw": "2, 0xd4fdcab1, 0"
+},
+{
+"name": "NsPack",
+"ver": null,
+"sigs_raw": "-1, 0xf375ee03, 0"
+},
+{
+"name": "NsPack",
+"ver": "3.X",
+"sigs_raw": "0, 0x86111e49, 0"
+},
+{
+"name": "ASPack",
+"ver": "1.XX-2.XX",
+"sigs_raw": "0, 0x1272f45b, 0"
+},
+{
+"name": "ASPack",
+"ver": null,
+"sigs_raw": "0, 0xee6ea174, 0"
+},
+{
+"name": "MKFPACK",
+"ver": null,
+"sigs_raw": "0, 0x42b3e7f9, 0"
+},
+{
+"name": "MPRESS",
+"ver": null,
+"sigs_raw": "0, 0x174efb84, 0"
+},
+{
+"name": "Packman",
+"ver": "0.0.0.1",
+"sigs_raw": "0, 0x174efb84, 0"
+},
+{
+"name": "Packman",
+"ver": "1.0",
+"sigs_raw": "0, 0x69076a83, 0"
+},
+{
+"name": "PECompact",
+"ver": "0.90-0.91",
+"sigs_raw": "-1, 0xbea416d1, 0"
+},
+{
+"name": "PECompact",
+"ver": "0.92-0.94",
+"sigs_raw": "-1, 0x93312c2e, 0"
+},
+{
+"name": "PECompact",
+"ver": "0.97-0.971b",
+"sigs_raw": "-1, 0xe6aa8495, 0"
+},
+{
+"name": "PECompact",
+"ver": "1.10b7-1.34",
+"sigs_raw": "-1, 0xe4c11305, 0"
+},
+{
+"name": "PECompact",
+"ver": "1.30-1.40",
+"sigs_raw": "0, 0x9b3305ed, 0"
+},
+{
+"name": "PECompact",
+"ver": "1.40-1.84",
+"sigs_raw": "0, 0xcc5b2a3c, 0"
+},
+{
+"name": "PECompact",
+"ver": "2.40-3.XX",
+"sigs_raw": "0, 0x2652ce4f, 0"
+},
+{
+"name": "PECompact",
+"ver": "2.40-3.XX",
+"sigs_raw": "-1, 0xdb8fbb75, 0"
+},
+{
+"name": "tElock",
+"ver": "1.0",
+"sigs_raw": "-1, 0x051946f7, 0"
+},
+{
+"name": "JDPack",
+"ver": "1.01",
+"sigs_raw": "0, 0xd9380ce5, 0"
+},
+{
+"name": "JDPack",
+"ver": "2.00",
+"sigs_raw": "0, 0xc002db0e, 0"
+},
+{
+"name": "CRINKLER",
+"ver": null,
+"sigs_raw": "0, 0x0b0e1fbf, 0"
+},
+{
+"name": "XComp",
+"ver": "0.97-0.98",
+"sigs_raw": "-1, 0xea1e66e4, 0"
+},
+{
+"name": "XPack",
+"ver": null,
+"sigs_raw": "-1, [0x2ac44dd2, 0x6c170ab3], 0"
+},
+{
+"name": "kkrunchy",
+"ver": null,
+"sigs_raw": "0, 0x29188619, 0"
+},
+{
+"name": "ANDPakk",
+"ver": "0.18",
+"sigs_raw": "-1, 0x29188619, 0"
+},
+{
+"name": "RLPack",
+"ver": "1.1-1.2",
+"sigs_raw": "0, 0x5bd1d713, 0"
+},
+{
+"name": "RLPack",
+"ver": "1.16+",
+"sigs_raw": "0, 0x6889715b, 0"
+},
+{
+"name": "Petite",
+"ver": "2.1",
+"sigs_raw": "-1, [0x69a2b86d, 0x69a2b86d, 0xaf362d6a], 0"
+},
+{
+"name": "Petite",
+"ver": "2.2",
+"sigs_raw": "-1, 0x61e53682, 0"
+},
+{
+"name": "Petite",
+"ver": "2.X",
+"sigs_raw": "0, 0x6d73bcd2, 0"
+},
+{
+"name": "Petite",
+"ver": "2.X",
+"sigs_raw": "-1, 0x61088397, 0"
+},
+{
+"name": "bambam",
+"ver": "0.1-0.4",
+"sigs_raw": "0, 0xb5b153cd, 0"
+},
+{
+"name": "py2exe",
+"ver": null,
+"sigs_raw": "2, 0xe5907ffa, 0"
+},
+{
+"name": "py2exe",
+"ver": null,
+"sigs_raw": "-1, 0xc544ca52, 0"
+},
+{
+"name": "MEW",
+"ver": null,
+"sigs_raw": "0, 0x87214e52, 0"
+},
+{
+"name": "nPack",
+"ver": "1.1+",
+"sigs_raw": "0, 0xba8bf4be, 0"
+},
+{
+"name": "CExe",
+"ver": "1.0a",
+"sigs_raw": "0, 0xdcf764d2, 0"
+},
+{
+"name": "PE-PACK",
+"ver": "1.0",
+"sigs_raw": "0, 0xa4d96677, 0"
+},
+{
+"name": "BoxedApp",
+"ver": null,
+"sigs_raw": "0, 0x6206c0c2, 0"
+},
+{
+"name": "VPacker",
+"ver": "0.02.X",
+"sigs_raw": "0, 0xebc3bc90, 0"
+},
+{
+"name": "PKLITE32",
+"ver": "1.1",
+"sigs_raw": "0, [0x621f19fb, 0xee04c332], 0"
+},
+{
+"name": "PKLITE32",
+"ver": "1.1",
+"sigs_raw": "1, 0x184539e7, 0"
+},
+{
+"name": "PeX",
+"ver": "0.99",
+"sigs_raw": "0, 0x5fbf5fd8, 0"
+},
+{
+"name": "XComp",
+"ver": null,
+"sigs_raw": "0, 0x4bc52e77, 0"
+},
+{
+"name": "Fatpack",
+"ver": null,
+"sigs_raw": "0, 0x74244911, 0"
+},
+{
+"name": "NTPacker",
+"ver": "1.0",
+"sigs_raw": "0, 0x1a721d2d, 0"
+},
+{
+"name": "NakedPacker",
+"ver": "1.0",
+"sigs_raw": "0, 0x64910c88, 0"
+},
+{
+"name": "ezip",
+"ver": "1.X",
+"sigs_raw": "1, 0x174efb84, 0"
+},
+{
+"name": "Rusty",
+"ver": null,
+"sigs_raw": "10, 0xa2260c1d, 0"
+},
+{
+"name": "SimpleDpack",
+"ver": null,
+"sigs_raw": "0, [0x6facb4b4, 0x47bc97fd], 0"
+},
+{
+"name": "nexe",
+"ver": "2026",
+"sigs_raw": "0, 0xce10417c, 0"
+},
+{
+"name": "Atyonekilla Native-Cryptor",
+"ver": null,
+"sigs_raw": "0, 0x4d0979fc, 1"
+},
+{
+"name": "Huan",
+"ver": null,
+"sigs_raw": "0, [0x66bc5f20, 0x4b3d7cea], 1"
+},
+{
+"name": "Daemon Crypt",
+"ver": "2.0",
+"sigs_raw": "0, [0x2c52a22e, 0xa253d95d], 1"
+},
+{
+"name": "Strongbit EXECryptor",
+"ver": "1.4-1.5",
+"sigs_raw": "-1, 0xd1de53b5, 1"
+},
+{
+"name": "Yoda's Crypter",
+"ver": "1.X",
+"sigs_raw": "-1, 0x1303a51b, 1"
+},
+{
+"name": "Strongbit EXECryptor",
+"ver": "2.X",
+"sigs_raw": "-1, 0xf51b2817, 1"
+},
+{
+"name": "Amber",
+"ver": null,
+"sigs_raw": "-1, 0x97c72051, 1"
+},
+{
+"name": "Lumy",
+"ver": null,
+"sigs_raw": "-1, 0x821669d5, 1"
+},
+{
+"name": "ASProtect",
+"ver": "1.XX-2.XX",
+"sigs_raw": "0, 0x1272f45b, 2"
+},
+{
+"name": "Shrinker",
+"ver": "3.2",
+"sigs_raw": "0, [0xb2a64858, 0x158af2d0, 0x49e8aa1f], 2"
+},
+{
+"name": "Shrinker",
+"ver": "3.5",
+"sigs_raw": "0, [0xe9ea0851, 0x3344b95d, 0x586088f3], 2"
+},
+{
+"name": "Enigma",
+"ver": "1.00-3.60",
+"sigs_raw": "0, 0xc002db0e, 2"
+},
+{
+"name": "Enigma",
+"ver": "2.XX",
+"sigs_raw": "0, 0xdd92de10, 2"
+},
+{
+"name": "Enigma",
+"ver": "3.70+",
+"sigs_raw": "0, 0xd04c7a50, 2"
+},
+{
+"name": "PCGUARD",
+"ver": "5.04-5.05",
+"sigs_raw": "0, [0x5a169c7a, 0x0b0b2965], 2"
+},
+{
+"name": "Vbs To Exe",
+"ver": null,
+"sigs_raw": "1, [0x2bc5f1f9, 0x009a2869, 0x5a7ce7d6, 0xe513a67d, 0x4d65f922], 2"
+},
+{
+"name": "eXPressor",
+"ver": "1.2",
+"sigs_raw": "-1, [0x66b35c6e, 0x32f4466c], 2"
+},
+{
+"name": "eXPressor",
+"ver": "1.3",
+"sigs_raw": "-1, [0x921d0280, 0xf51eba68, 0xbc84ce09], 2"
+},
+{
+"name": "eXPressor",
+"ver": "1.4.5.X",
+"sigs_raw": "0, [0x427816ab, 0x3c705cae, 0x4d02e093, 0x958a9ea2], 2"
+},
+{
+"name": "eXPressor",
+"ver": "1.5.0.X",
+"sigs_raw": "-1, [0x7ababb5a, 0x95ca15e4, 0xbd41da20], 2"
+},
+{
+"name": "eXPressor",
+"ver": "1.6",
+"sigs_raw": "-1, 0xca58fa0c, 2"
+},
+{
+"name": "eXPressor",
+"ver": "1.6",
+"sigs_raw": "0, 0x30bc0039, 2"
+},
+{
+"name": "eXPressor",
+"ver": "1.6.1",
+"sigs_raw": "0, 0xa5792a26, 2"
+},
+{
+"name": "eXPressor",
+"ver": "1.6.1",
+"sigs_raw": "-1, 0x48ffd359, 2"
+},
+{
+"name": "VMProtect",
+"ver": "1.70",
+"sigs_raw": "-1, 0x1ff3103f, 2"
+},
+{
+"name": "VMProtect",
+"ver": "2.0.3-2.13",
+"sigs_raw": "-1, 0x9d12b153, 2"
+},
+{
+"name": "VMProtect",
+"ver": "3.0.0",
+"sigs_raw": "-1, 0x1e5500c1, 2"
+},
+{
+"name": "VMProtect",
+"ver": "3.0.9",
+"sigs_raw": "-1, 0xc5fb6a4b, 2"
+},
+{
+"name": "VMProtect",
+"ver": "3.2.0-3.5.0",
+"sigs_raw": "-1, 0x5caa99c7, 2"
+},
+{
+"name": "VMProtect",
+"ver": "3.6.0+",
+"sigs_raw": "-1, [0x66e03954, 0xdae9f570], 2"
+},
+{
+"name": "YodasProtector",
+"ver": "1.0b",
+"sigs_raw": "-1, 0x1303a51b, 2"
+},
+{
+"name": "ASM Guard",
+"ver": "2.XX+",
+"sigs_raw": "-1, 0xf1e0d63b, 2"
+},
+{
+"name": "Themida",
+"ver": "2.XX-3.XX",
+"sigs_raw": "0, 0x3ffccc8a, 2"
+},
+{
+"name": "Themida",
+"ver": null,
+"sigs_raw": "0, 0xad97c503, 2"
+},
+{
+"name": ".NET Reactor",
+"ver": null,
+"sigs_raw": "0, 0x96be8e26, 2"
+},
+{
+"name": ".NET Reactor",
+"ver": null,
+"sigs_raw": "1, 0xb4cda32f, 2"
+},
+{
+"name": "Bat To Exe Converter",
+"ver": null,
+"sigs_raw": "0, 0x72a2ca64, 2"
+},
+{
+"name": "Vbs To Exe Converter",
+"ver": null,
+"sigs_raw": "0, 0x182aac68, 2"
+},
+{
+"name": "DNGuard",
+"ver": null,
+"sigs_raw": "0, 0x38432571, 2"
+},
+{
+"name": "DNGuard",
+"ver": "4.9+",
+"sigs_raw": "0, 0x99f8b58e, 2"
+},
+{
+"name": "obfus.h",
+"ver": null,
+"sigs_raw": "-1, 0x02f4771f, 2"
+},
+{
+"name": "Private EXE Protector",
+"ver": null,
+"sigs_raw": "0, 0xd89af68d, 2"
+},
+{
+"name": "CodeVirtualizer",
+"ver": null,
+"sigs_raw": "4, 0x4fbeea23, 2"
+},
+{
+"name": "PELock",
+"ver": null,
+"sigs_raw": "0, [0x6eb8f6f1, 0xe571f715], 2"
+},
+{
+"name": "PELock",
+"ver": "2.X",
+"sigs_raw": "0, 0xe1689d7c, 2"
+},
+{
+"name": "CrypToCrack",
+"ver": "0.9.X",
+"sigs_raw": "0, 0x8b28bb4e, 2"
+},
+{
+"name": "DBPE",
+"ver": null,
+"sigs_raw": "0, [0x301ad755, 0x33406ae3], 2"
+},
+{
+"name": "Virbox",
+"ver": null,
+"sigs_raw": "0, 0xe6eb008d, 2"
+},
+{
+"name": "Quick Batch File Compiler",
+"ver": null,
+"sigs_raw": "-1, 0x347060fa, 2"
+},
+{
+"name": "CodeVeil",
+"ver": null,
+"sigs_raw": "0, 0xd2c88a9c, 2"
+},
+{
+"name": "VCasm-Protector",
+"ver": "1.1-1.2",
+"sigs_raw": "0, 0xcfed7c1e, 2"
+},
+{
+"name": "Excalibur",
+"ver": "1.0X",
+"sigs_raw": "0, 0x7f364e1f, 2"
+}
+],
+"dosx_sections": [
+{
+"name": "Ramnit (infected)",
+"ver": null,
+"sigs_raw": "\".rmnet\""
+},
+{
+"name": "Parite (infected)",
+"ver": null,
+"sigs_raw": "/\\.[a-z]{3}[\\u0006\\u0007\\u0009]$/"
+},
+{
+"name": "Win9X.Dupator (infected)",
+"ver": null,
+"sigs_raw": "\"DUPATOR!\""
+},
+{
+"name": "Mars Stealer (payload)",
+"ver": null,
+"sigs_raw": "\"LLCPPC\""
+},
+{
+"name": "Themida",
+"ver": "2.XX",
+"sigs_raw": "\"   \""
+},
+{
+"name": "Themida",
+"ver": "3.XX",
+"sigs_raw": "[\".loadcon\", \".themida\", \".winlice\"]"
+},
+{
+"name": "Themida",
+"ver": null,
+"sigs_raw": "[\".stub01\", \"WinLicen\", \".v-lizer\", \"Themida \"]"
+},
+{
+"name": "DBPE",
+"ver": null,
+"sigs_raw": "\"        \""
+},
+{
+"name": "PEBundle",
+"ver": null,
+"sigs_raw": "/^(?:PEB|peb)undle$/"
+},
+{
+"name": "DZA Patcher",
+"ver": null,
+"sigs_raw": "\"yoda\""
+},
+{
+"name": "UPX",
+"ver": null,
+"sigs_raw": "/^UPX[0-3]$/"
+},
+{
+"name": "VMProtect",
+"ver": null,
+"sigs_raw": "/^\\.vmp[0-3]$/"
+},
+{
+"name": ".NET Reactor",
+"ver": "2.XX",
+"sigs_raw": "\".reacto\""
+},
+{
+"name": "ACProtect",
+"ver": null,
+"sigs_raw": "\".perplex\""
+},
+{
+"name": "ANDpakk",
+"ver": "2.0",
+"sigs_raw": "\"ANDpakk2\""
+},
+{
+"name": "ASM Guard",
+"ver": "2.XX",
+"sigs_raw": "[\".asmg\", \"ASMGUARD\"]"
+},
+{
+"name": "ASPack",
+"ver": "1.08-2.XX",
+"sigs_raw": "\".adata\""
+},
+{
+"name": "ASPack",
+"ver": "2.XX",
+"sigs_raw": "\".aspack\""
+},
+{
+"name": "ASPack",
+"ver": null,
+"sigs_raw": "/^(?:\\.)?ASPack$/"
+},
+{
+"name": "Alienyze",
+"ver": null,
+"sigs_raw": "\".alien\""
+},
+{
+"name": "BoxedApp",
+"ver": null,
+"sigs_raw": "\".bxpck\""
+},
+{
+"name": "CodeVirtualizer",
+"ver": null,
+"sigs_raw": "\".vlizer\""
+},
+{
+"name": "CompotProtector",
+"ver": null,
+"sigs_raw": "\".compot\""
+},
+{
+"name": "Enigma",
+"ver": null,
+"sigs_raw": "/^\\.enigma[12]$/"
+},
+{
+"name": "Eronana",
+"ver": null,
+"sigs_raw": "\".packer\""
+},
+{
+"name": "MPRESS",
+"ver": "2.XX",
+"sigs_raw": "/^\\.MPRESS[12]$/"
+},
+{
+"name": "NsPack",
+"ver": null,
+"sigs_raw": "[/^(?:\\.)?nsp[01]$/, /^PE[Pp][01]$/, \".Packer!\"]"
+},
+{
+"name": "PE Diminisher",
+"ver": null,
+"sigs_raw": "\".teraphy\""
+},
+{
+"name": "PE-SHiELD",
+"ver": null,
+"sigs_raw": "[\"PESHiELD\", \"ANAKiN98\"]"
+},
+{
+"name": "PECompact",
+"ver": null,
+"sigs_raw": "[\"PEC2MO\", /^pec[12]?$/]"
+},
+{
+"name": "PELock",
+"ver": null,
+"sigs_raw": "[\"PELOCKnt\", \".pelock\"]"
+},
+{
+"name": "Petite",
+"ver": null,
+"sigs_raw": "/^(?:\\.)?petite$/"
+},
+{
+"name": "Pepsi Ressurrection",
+"ver": null,
+"sigs_raw": "\".pepsi\""
+},
+{
+"name": "SecuROM",
+"ver": null,
+"sigs_raw": "[/^\\.cms_[dt]$/, \".securom\", \".dsstext\"]"
+},
+{
+"name": "StarForce",
+"ver": "3.X",
+"sigs_raw": "[\".sforce3\", \".brick\"]"
+},
+{
+"name": "Wise Installer",
+"ver": null,
+"sigs_raw": "[\".wise\", \".WISE\"]"
+},
+{
+"name": "Gentee Installer",
+"ver": null,
+"sigs_raw": "\".gentee\""
+},
+{
+"name": "Nullsoft Installer",
+"ver": null,
+"sigs_raw": "\".ndata\""
+},
+{
+"name": "WiX Installer",
+"ver": null,
+"sigs_raw": "\".wixburn\""
+},
+{
+"name": "BeRoEXEPacker",
+"ver": null,
+"sigs_raw": "[\"packerBY\", \"bero^fr \"]"
+},
+{
+"name": "Warbird",
+"ver": null,
+"sigs_raw": "[\"?g_Encry\", \"PROTDATA\", /^PAGE(?:VRFY|wx[1-6])$/]"
+},
+{
+"name": "YodasCrypter",
+"ver": "1.X",
+"sigs_raw": "\"yC\""
+},
+{
+"name": "eXPressor",
+"ver": null,
+"sigs_raw": "/^\\.ex_(?:cod|rsc)$/"
+},
+{
+"name": "kkrunchy",
+"ver": null,
+"sigs_raw": "\"kkrunchy\""
+},
+{
+"name": "tElock",
+"ver": null,
+"sigs_raw": "\"UPX!\""
+},
+{
+"name": "Private EXE Protector",
+"ver": null,
+"sigs_raw": "[\".-PEP-\", \".TRIAL!\", \".const\"]"
+},
+{
+"name": "AtomPePacker",
+"ver": null,
+"sigs_raw": "\".ATOM\""
+},
+{
+"name": "ExeStealth",
+"ver": null,
+"sigs_raw": "\"ExeS\""
+},
+{
+"name": "RLPack",
+"ver": null,
+"sigs_raw": "[\".RLPack\", \".packed\", \".Shield\"]"
+},
+{
+"name": "RLPack",
+"ver": null,
+"sigs_raw": "\"Obsidium\""
+},
+{
+"name": "BattlEye",
+"ver": null,
+"sigs_raw": "/^\\.be[0-2]$/"
+},
+{
+"name": "YodasProtector",
+"ver": "1.0b",
+"sigs_raw": "[\".y0da\", \".yP\"]"
+},
+{
+"name": "obfus.h",
+"ver": null,
+"sigs_raw": "/^\\.obfh(?:[0-9]{2})?$/"
+},
+{
+"name": "Windows PE Packer by Chenzs108",
+"ver": null,
+"sigs_raw": "\".shell\""
+},
+{
+"name": "SoftSentry",
+"ver": null,
+"sigs_raw": "[/^_(?:stext|rdata|data|idata|rsrc|reloc)$/, \".prdata\"]"
+},
+{
+"name": "PE Lock Phantasm",
+"ver": "1.X",
+"sigs_raw": "[\"DINGBOY\", \".Sign\"]"
+},
+{
+"name": "XComp",
+"ver": null,
+"sigs_raw": "/^\\.XComp(?:0)?$/"
+},
+{
+"name": "XVolkolak [unpacked]",
+"ver": null,
+"sigs_raw": "\".xvlk\""
+},
+{
+"name": "XVolkolak [unpacked]",
+"ver": "1.0.0",
+"sigs_raw": "/^\\.sec[0-9][0-9]$/"
+},
+{
+"name": "Intel PIN [unpacked]",
+"ver": null,
+"sigs_raw": "[\".charmve\", \".pinclie\"]"
+},
+{
+"name": "ClamAV [unpacked]",
+"ver": null,
+"sigs_raw": "/^\\.clam0[1-9]$/"
+},
+{
+"name": "Scylla [dumped]",
+"ver": null,
+"sigs_raw": "[\"unpacked\", \".SCY\", \".newimp\"]"
+},
+{
+"name": "ImpRec [dumped]",
+"ver": null,
+"sigs_raw": "\".mackt\""
+},
+{
+"name": "OllyDump [dumped]",
+"ver": null,
+"sigs_raw": "/^\\.[Nn]ewIID$/"
+},
+{
+"name": "Process Dump [dumped]",
+"ver": null,
+"sigs_raw": "/^pd_rec[0-9]$/"
+},
+{
+"name": "LordPE [edited]",
+"ver": null,
+"sigs_raw": "\".NewSec\""
+},
+{
+"name": "DeDe [dumped]",
+"ver": null,
+"sigs_raw": "\".dafixer\""
+},
+{
+"name": "PE-Add-Imports",
+"ver": null,
+"sigs_raw": "\".at4re\""
+},
+{
+"name": "NetShield",
+"ver": null,
+"sigs_raw": "\"!Sugar\""
+},
+{
+"name": "Fatpack",
+"ver": null,
+"sigs_raw": "\".fpack  \""
+},
+{
+"name": "Safengine Shielden",
+"ver": null,
+"sigs_raw": "\".sedat\""
+},
+{
+"name": "Inquartos Obfuscator",
+"ver": null,
+"sigs_raw": "\".inq\""
+},
+{
+"name": "WinUPack",
+"ver": null,
+"sigs_raw": "[\".ByDwing\", \".Upack\"]"
+},
+{
+"name": "Xenocode",
+"ver": null,
+"sigs_raw": "\".xcpad\""
+},
+{
+"name": "Denuvo",
+"ver": null,
+"sigs_raw": "[/^\\.[ex](?:code|text)$/, /^(?:\\.)?v(?:3[5-9]|40)$/, \".xtls\", \".arch\", \".ooa\"]"
+},
+{
+"name": "SteamStub",
+"ver": null,
+"sigs_raw": "\".bind\""
+},
+{
+"name": "Huan",
+"ver": null,
+"sigs_raw": "\".huan\""
+},
+{
+"name": "inject2pe",
+"ver": null,
+"sigs_raw": "\".inj\""
+},
+{
+"name": "Helios",
+"ver": null,
+"sigs_raw": "[\".helios\", \".htext\"]"
+},
+{
+"name": "XerinFuscator",
+"ver": null,
+"sigs_raw": "\".Xerin\""
+},
+{
+"name": "XerinFuscator",
+"ver": "8.X.X",
+"sigs_raw": "\".xerin\""
+},
+{
+"name": "Eclipse-Protector",
+"ver": "1.X.X",
+"sigs_raw": "\".eclipse\""
+},
+{
+"name": "packerPE32",
+"ver": null,
+"sigs_raw": "[\".pack3\", \".pack4\"]"
+},
+{
+"name": "PE Packer by levanvn",
+"ver": null,
+"sigs_raw": "\"packed\""
+},
+{
+"name": "SimpleDPack",
+"ver": null,
+"sigs_raw": "\".dpack\""
+},
+{
+"name": "Obsidian-Packer",
+"ver": null,
+"sigs_raw": "\".obsram\""
+},
+{
+"name": "xor_packer",
+"ver": null,
+"sigs_raw": "\".new\""
+},
+{
+"name": "Packed-Infected-PE",
+"ver": null,
+"sigs_raw": "\".infect\""
+},
+{
+"name": "SafeDisc",
+"ver": null,
+"sigs_raw": "/^stxt(?:774|371)$/"
+},
+{
+"name": "Origami",
+"ver": null,
+"sigs_raw": "\".origami\""
+},
+{
+"name": "notcpuid",
+"ver": null,
+"sigs_raw": "\".ptext\""
+},
+{
+"name": "WinZip SFX",
+"ver": null,
+"sigs_raw": "\"_winzip_\""
+},
+{
+"name": "RDG Tejon Crypter",
+"ver": "1.3",
+"sigs_raw": "\"RDGMax\""
+},
+{
+"name": "EsProtect",
+"ver": "1.3-3.9",
+"sigs_raw": "[/^Esp[01]$/, /^\\.Esp[! ]$/]"
+},
+{
+"name": "troglodyte9",
+"ver": null,
+"sigs_raw": "\".pkr\""
+},
+{
+"name": "xObf",
+"ver": null,
+"sigs_raw": "\".xObf\""
+},
+{
+"name": "Ryujin",
+"ver": null,
+"sigs_raw": "\".Ryujin\""
+},
+{
+"name": "RPacked",
+"ver": "1.0",
+"sigs_raw": "\".kek\""
+},
+{
+"name": "Alcatraz",
+"ver": null,
+"sigs_raw": "\".0Dev\""
+},
+{
+"name": "ReWolf Virtualizer",
+"ver": null,
+"sigs_raw": "\".VM\""
+},
+{
+"name": "TinyLoad",
+"ver": "7.X",
+"sigs_raw": "\".pxkey\""
+},
+{
+"name": "Wibu CodeMeter",
+"ver": null,
+"sigs_raw": "/^__wibu0[01]$/"
+},
+{
+"name": "AverCryptor",
+"ver": "1.0-1.02",
+"sigs_raw": "[\".avc\", \".Polyene\"]"
+},
+{
+"name": "StarForce",
+"ver": "4.X-5.X",
+"sigs_raw": "\".ps4\""
+},
+{
+"name": "ExeShield",
+"ver": null,
+"sigs_raw": "\".shield\""
+},
+{
+"name": "NoodleCrypt",
+"ver": "2.X",
+"sigs_raw": "[\".Ncryo  \", \".De-vir \"]"
+},
+{
+"name": "hmimys",
+"ver": "1.3",
+"sigs_raw": "\"hmimys\""
+},
+{
+"name": "NakedPacker",
+"ver": null,
+"sigs_raw": "[/^\\.naked[12]$/, /^\\.Kaos(?:2 |12)$/]"
+},
+{
+"name": "TSULoader",
+"ver": null,
+"sigs_raw": "/^\\.tsu(?:stub|arch)$/"
+},
+{
+"name": "ARM Protector",
+"ver": null,
+"sigs_raw": "\".armp\""
+},
+{
+"name": "pinkie-pie",
+"ver": "0.4",
+"sigs_raw": "\".kucd\""
+},
+{
+"name": "Packman",
+"ver": "1.X",
+"sigs_raw": "\".PACKMAN\""
+},
+{
+"name": "BinstyShield",
+"ver": null,
+"sigs_raw": "\".binshld\""
+},
+{
+"name": "WProtect",
+"ver": null,
+"sigs_raw": "\".WProtec\""
+},
+{
+"name": "UPX-Patcher",
+"ver": null,
+"sigs_raw": "[\".dosx\", \".fish\"]"
+},
+{
+"name": "ExeSafeGuard",
+"ver": "1.0",
+"sigs_raw": "\".sg\""
+},
+{
+"name": "Ahri",
+"ver": null,
+"sigs_raw": "\".ahri\""
+},
+{
+"name": "PE64shell",
+"ver": null,
+"sigs_raw": "\".coleak\""
+},
+{
+"name": "theArk",
+"ver": null,
+"sigs_raw": "[\"30cm\", \".tw\"]"
+},
+{
+"name": "SeauSFX",
+"ver": null,
+"sigs_raw": "\".seau\""
+},
+{
+"name": "Code Entanglement Model",
+"ver": null,
+"sigs_raw": "\".vmdata\""
+},
+{
+"name": "vQPU Protection Tech",
+"ver": null,
+"sigs_raw": "[\".vQPU\", \".vqmeta\"]"
+},
+{
+"name": "Rockey4nd Enveloper",
+"ver": "2.XX",
+"sigs_raw": "\"RY4SHL\""
+},
+{
+"name": "Rockey4nd Feitian Shell Protect Center",
+"ver": "1.X",
+"sigs_raw": "\".ftsafe\""
+},
+{
+"name": "Alloy",
+"ver": null,
+"sigs_raw": "\".alloy32\""
+},
+{
+"name": "Crinkler",
+"ver": null,
+"sigs_raw": "\"lz32.dll\""
+},
+{
+"name": "Crunch",
+"ver": "2.0",
+"sigs_raw": "\"BitArts\""
+},
+{
+"name": "CrypToCrack",
+"ver": null,
+"sigs_raw": "\".ccp3p\""
+},
+{
+"name": "DxPack",
+"ver": "1.0",
+"sigs_raw": "[\"coderpub\", \".reloc1\"]"
+},
+{
+"name": "ExE Pack",
+"ver": "1.0-1.2",
+"sigs_raw": "\"!EPack\""
+},
+{
+"name": "FishPE Shield",
+"ver": null,
+"sigs_raw": "\".FishPE\""
+},
+{
+"name": "FishPE",
+"ver": null,
+"sigs_raw": "\".FISHPEP\""
+},
+{
+"name": "G!X Protector",
+"ver": null,
+"sigs_raw": "[\".g!x\", \".guruX\"]"
+},
+{
+"name": "JDPack",
+"ver": null,
+"sigs_raw": "\".jdpack\""
+},
+{
+"name": "karity-protector",
+"ver": null,
+"sigs_raw": "\".kvm\""
+},
+{
+"name": "Krypton",
+"ver": null,
+"sigs_raw": "[\"krypton\", \"YADO\", \"_!_!_!_\"]"
+},
+{
+"name": "MEW",
+"ver": null,
+"sigs_raw": "[\"MEW\", \".decode\"]"
+},
+{
+"name": "MaskPE",
+"ver": null,
+"sigs_raw": "\".MaskPE\""
+},
+{
+"name": "Morphnah",
+"ver": "1.0.X",
+"sigs_raw": "\".nah\""
+},
+{
+"name": "MrF-31337",
+"ver": null,
+"sigs_raw": "\".centry\""
+},
+{
+"name": "NativeCryptor",
+"ver": null,
+"sigs_raw": "/^(?:NATIVES|CONFIG|(?:F)?CRYPT)~$/"
+},
+{
+"name": "NeoLite",
+"ver": null,
+"sigs_raw": "\".neolite\""
+},
+{
+"name": "PE-PACK",
+"ver": "1.0",
+"sigs_raw": "\"PEPACK!!\""
+},
+{
+"name": "RLP",
+"ver": null,
+"sigs_raw": "\".rlp\""
+},
+{
+"name": "obsidian-protector",
+"ver": null,
+"sigs_raw": "\".nexus\""
+},
+{
+"name": "ORiEN",
+"ver": "2.XX",
+"sigs_raw": "\".loader\""
+},
+{
+"name": "SC Pack",
+"ver": null,
+"sigs_raw": "\".scpack\""
+},
+{
+"name": "SVK Protector",
+"ver": null,
+"sigs_raw": "[\"SVKP\", /\\.svkp(?: )?/]"
+},
+{
+"name": "SafeNet",
+"ver": null,
+"sigs_raw": "/^\\.AKS[1-3]$/"
+},
+{
+"name": "Shrinker",
+"ver": null,
+"sigs_raw": "\".shrink1\""
+},
+{
+"name": "Simple Pack",
+"ver": null,
+"sigs_raw": "\".spack\""
+},
+{
+"name": "Software Compress",
+"ver": null,
+"sigs_raw": "\"SoftComp\""
+},
+{
+"name": "VCL",
+"ver": null,
+"sigs_raw": "\".vcl\""
+},
+{
+"name": "VirtualizeProtect",
+"ver": null,
+"sigs_raw": "\"VProtect\""
+},
+{
+"name": "WWPack",
+"ver": null,
+"sigs_raw": "\".WWPACK\""
+},
+{
+"name": "WWPack32",
+"ver": null,
+"sigs_raw": "\".WWP32\""
+},
+{
+"name": "dePack",
+"ver": "1.3.5",
+"sigs_raw": "\".depack\""
+},
+{
+"name": "nPack",
+"ver": null,
+"sigs_raw": "\".nPack\""
+},
+{
+"name": "yzPack",
+"ver": null,
+"sigs_raw": "\".yzpack2\""
+},
+{
+"name": "NeoLite",
+"ver": null,
+"sigs_raw": "\".neolit\""
+},
+{
+"name": "bambam",
+"ver": null,
+"sigs_raw": "\".bedrock\""
+},
+{
+"name": "WibuKey",
+"ver": null,
+"sigs_raw": "\".wibu\""
+},
+{
+"name": "RPCrypt",
+"ver": null,
+"sigs_raw": "/^(?:\\.)?R(Cryptor|PCrypt)$/"
+},
+{
+"name": "ExE Pack",
+"ver": null,
+"sigs_raw": "[\"!EPack\", \".!ep\"]"
+},
+{
+"name": "AZProtect 0001",
+"ver": null,
+"sigs_raw": "\"AZPR0001\""
+},
+{
+"name": "XPack",
+"ver": null,
+"sigs_raw": "/^\\.XPack(?:0)?$/"
+},
+{
+"name": "KByS",
+"ver": null,
+"sigs_raw": "\".shoooo\""
+},
+{
+"name": "HyperTech Crackproof",
+"ver": null,
+"sigs_raw": "\"peC\""
+},
+{
+"name": "Byfron",
+"ver": null,
+"sigs_raw": "/^\\.byfron(?:1)?$/"
+},
+{
+"name": "DYAMAR",
+"ver": "1.3.X",
+"sigs_raw": "/^\\.dyamar[CD]$/"
+},
+{
+"name": "Squishy",
+"ver": null,
+"sigs_raw": "\"logicoma\""
+},
+{
+"name": "DragonArmor",
+"ver": "0.0.4.1",
+"sigs_raw": "/^(?:\\.)?DAStub$/"
+},
+{
+"name": "EXECrypt",
+"ver": "1.0",
+"sigs_raw": "\"CRPT\""
+},
+{
+"name": "N-Code",
+"ver": "0.2",
+"sigs_raw": "[\".pepsi\", \"n-coded\", \".vrs\"]"
+},
+{
+"name": "Virbox",
+"ver": null,
+"sigs_raw": "/^\\.v(?:data[1-9]|irbox[1-9]?)$/"
+},
+{
+"name": "ElecKey",
+"ver": null,
+"sigs_raw": "\".sstb\""
+},
+{
+"name": "PKLITE32",
+"ver": "1.1",
+"sigs_raw": "\".pklstb\""
+},
+{
+"name": ".BJFnt",
+"ver": "1.X",
+"sigs_raw": "\".BJFnt\""
+},
+{
+"name": "Goliath",
+"ver": null,
+"sigs_raw": "\".GOLIATH\""
+},
+{
+"name": "PE Encrypt",
+"ver": null,
+"sigs_raw": "[\".ice\", \".lea\"]"
+},
+{
+"name": "PECRYPT32",
+"ver": null,
+"sigs_raw": "\".ficken\""
+},
+{
+"name": "PolyCrypt",
+"ver": "2.8",
+"sigs_raw": "/^sec[0-9]$/"
+},
+{
+"name": "SDProtector",
+"ver": null,
+"sigs_raw": "\".data \""
+},
+{
+"name": "Shielden",
+"ver": null,
+"sigs_raw": "\".sedata\""
+},
+{
+"name": "SimbiOZ",
+"ver": null,
+"sigs_raw": "\".ximera\""
+},
+{
+"name": "LARP",
+"ver": "2.X",
+"sigs_raw": "[\"SnD \", \"LARP64\"]"
+},
+{
+"name": "DalKrypt",
+"ver": "1.X",
+"sigs_raw": "\".DalKiT\""
+},
+{
+"name": "Fish PE",
+"ver": "1.2-1.4",
+"sigs_raw": "\".PEDATA\""
+},
+{
+"name": "NoobyProtect (Safengine)",
+"ver": null,
+"sigs_raw": "\"SE\""
+},
+{
+"name": "KeySec",
+"ver": null,
+"sigs_raw": "\".ksec\""
+},
+{
+"name": "Lumy",
+"ver": null,
+"sigs_raw": "\".lumy\""
+},
+{
+"name": "TomatoX",
+"ver": null,
+"sigs_raw": "\".tomato\""
+},
+{
+"name": "PwdProtect",
+"ver": null,
+"sigs_raw": "\".pwdprot\""
+},
+{
+"name": "ID Application",
+"ver": null,
+"sigs_raw": "/^\\.Prt(?:1)?$/"
+},
+{
+"name": "PETetris",
+"ver": null,
+"sigs_raw": "\"PETETRIS\""
+},
+{
+"name": "VCasm-Protector",
+"ver": null,
+"sigs_raw": "\"vcasm\""
+},
+{
+"name": "Pandora Obfuscator",
+"ver": null,
+"sigs_raw": "\".pandora\""
+},
+{
+"name": "SafeGuard",
+"ver": null,
+"sigs_raw": "/^\\.safe[0-9]$/"
+},
+{
+"name": "SexCrypt",
+"ver": null,
+"sigs_raw": "\".sex\""
+},
+{
+"name": "PEBizo",
+"ver": null,
+"sigs_raw": "\".pebizo\""
+},
+{
+"name": "BlackMirror",
+"ver": null,
+"sigs_raw": "/^\\.bl(?:a)?ck$/"
+},
+{
+"name": "FUD Cryptor",
+"ver": null,
+"sigs_raw": "\".fud\""
+},
+{
+"name": "Anskya NTPacker",
+"ver": null,
+"sigs_raw": "\"Anskya\""
+},
+{
+"name": "Bad UPX Patcher",
+"ver": null,
+"sigs_raw": "/^BAD[0-1]$/"
+},
+{
+"name": "Feoktist Packer",
+"ver": null,
+"sigs_raw": "\"Feokt.\""
+},
+{
+"name": "Snaker",
+"ver": null,
+"sigs_raw": "\".snaker\""
+},
+{
+"name": "NEzZ Patcher",
+"ver": null,
+"sigs_raw": "[\".HACK\", \".NEzZ\"]"
+},
+{
+"name": "zstd-pe-packer",
+"ver": null,
+"sigs_raw": "\".zpp\""
+},
+{
+"name": "Zprotect",
+"ver": "1.X",
+"sigs_raw": "[\"PackedBy\", \".Shadowz\"]"
+},
+{
+"name": "Guy UPX Mod",
+"ver": null,
+"sigs_raw": "[\"Hello\", \"Guy !\"]"
+},
+{
+"name": "AiR Cryptor",
+"ver": null,
+"sigs_raw": "\"TEAM AiR\""
+},
+{
+"name": "Stone's PE Encrypter",
+"ver": "1.13-2.0",
+"sigs_raw": "/^\\.Stone(?:r)?$/"
+},
+{
+"name": "RedWolf",
+"ver": null,
+"sigs_raw": "[\".!rc!\", \".redwolf\"]"
+},
+{
+"name": "SIS Cryptor",
+"ver": null,
+"sigs_raw": "\"SISCrypt\""
+},
+{
+"name": "ProCrypt",
+"ver": null,
+"sigs_raw": "\"ProCrypt\""
+},
+{
+"name": "YaWiGonaDown Team's Cryptor",
+"ver": null,
+"sigs_raw": "\".WeGonaD\""
+},
+{
+"name": "BinPakker",
+"ver": null,
+"sigs_raw": "\".pk00\""
+},
+{
+"name": "Triloxy",
+"ver": null,
+"sigs_raw": "\".triex\""
+},
+{
+"name": "CCG Packer",
+"ver": null,
+"sigs_raw": "\".ccg\""
+},
+{
+"name": "LZ4Loader",
+"ver": null,
+"sigs_raw": "\".lz4\""
+},
+{
+"name": "KittyKat",
+"ver": null,
+"sigs_raw": "\".meow\""
+},
+{
+"name": "!EProt",
+"ver": null,
+"sigs_raw": "\"!eprort\""
+},
+{
+"name": "Backdoor PE",
+"ver": null,
+"sigs_raw": "\".BCPack\""
+},
+{
+"name": "TTProtect",
+"ver": null,
+"sigs_raw": "\".TTP\""
+},
+{
+"name": "Xtreme-Protector",
+"ver": null,
+"sigs_raw": "\"CODE    \""
+},
+{
+"name": "Soft Defender",
+"ver": null,
+"sigs_raw": "/^SDP[CDI]$/"
+},
+{
+"name": "pepack's Protect",
+"ver": null,
+"sigs_raw": "\"okpack\""
+}
+],
+"dosx_resources": [
+{
+"name": "Bat To Exe Converter",
+"ver": null,
+"sigs_raw": "/^(?=[0-9A-F]{40}$)(?=.*[0-9])(?=.*[A-F])[0-9A-F]{40}$/"
+},
+{
+"name": "ASM Guard",
+"ver": null,
+"sigs_raw": "/^(?:ASMG\\.DLL$|ASM_GUARD)/"
+},
+{
+"name": "Fatpack",
+"ver": null,
+"sigs_raw": "\"FPACK\""
+},
+{
+"name": "Quick Batch File Compiler",
+"ver": null,
+"sigs_raw": "\"PLATFORMTARGETS\""
+},
+{
+"name": "ScriptCryptor",
+"ver": null,
+"sigs_raw": "\"AOPT\""
+},
+{
+"name": "ExeStealth",
+"ver": null,
+"sigs_raw": "\"TN\""
+},
+{
+"name": ".NET Reactor",
+"ver": null,
+"sigs_raw": "\"__\""
+},
+{
+"name": "SoftEntry",
+"ver": null,
+"sigs_raw": "\"SENTRYABORTDLG\""
+},
+{
+"name": "UPX Protector",
+"ver": null,
+"sigs_raw": "\"SCAREBYTE\""
+},
+{
+"name": "Vbs To Exe",
+"ver": null,
+"sigs_raw": "\"B\""
+},
+{
+"name": "QQProtect",
+"ver": null,
+"sigs_raw": "\"QQPROTECT\""
+}
+],
+"dosx_netobj": [
+{
+"name": "ConfuserEx",
+"ver": null,
+"sigs_raw": "[\"Decrypt\", \"LzmaDecoder\", \"BitTreeDecoder\", \"LenDecoder\", \"Resolve\", \"OutWindow\"]"
+},
+{
+"name": "CodeVeil (demo)",
+"ver": null,
+"sigs_raw": "[\"CodeWallTrialVersion\", \"CodeWallTrialVersion\\u0001\", \"CodeWallTrialVersion\\u0002\"]"
+},
+{
+"name": "BatchToApp",
+"ver": null,
+"sigs_raw": "[\"RunApplication\", \"ReadResource\", \"Decompress\", \"embeddedBatchScript\"]"
+},
+{
+"name": ".NETZ",
+"ver": null,
+"sigs_raw": "[\"NetzStarter\", \"StartApp\"]"
+},
+{
+"name": "MPRESS",
+"ver": "2.XX",
+"sigs_raw": "[\"mpress\", \"lzmat\"]"
+},
+{
+"name": "Costura.Fody",
+"ver": null,
+"sigs_raw": "[\"Costura\", \"AssemblyLoader\"]"
+},
+{
+"name": "Phoenix",
+"ver": "1.7-1.8",
+"sigs_raw": "[\"?0?\", \"?3?\", \"?5?\"]"
+},
+{
+"name": "Phoenix",
+"ver": "1.7-1.8",
+"sigs_raw": "[\"?0?\", \"?1?\", \"?7?\"]"
+},
+{
+"name": "netcrypt",
+"ver": "1.1",
+"sigs_raw": "[\"stub\", \"program\", \"key\", \"IV\", \"GENERIC_ERROR\"]"
+},
+{
+"name": "NETPacker",
+"ver": "1.0",
+"sigs_raw": "[\"Stub\", \"Decrypt\", \"Decompress\", \"Stub.Properties.Resources.resources\"]"
+},
+{
+"name": "DotNetPatcher",
+"ver": "4.X.X",
+"sigs_raw": "[\"SevenZipHelper\", \"pKey\", \"hash_table\"]"
+},
+{
+"name": "DekkCrypt",
+"ver": null,
+"sigs_raw": "[\"frmOne\", \"IX\", \"Reader\", \"CreateAPI\"]"
+},
+{
+"name": "L-Crypt",
+"ver": null,
+"sigs_raw": "[\"DoMain\", \"Decrypt\", \"Decompress\", \"SkipsCheck\"]"
+},
+{
+"name": "BorrCod",
+"ver": null,
+"sigs_raw": "[\"StubEch\", \"DAR\", \"RC4\"]"
+},
+{
+"name": "ReNET-pack",
+"ver": null,
+"sigs_raw": "[\"GetStreamAsByteArray\", \"Aced.Compression\", \"AcedInflator\"]"
+},
+{
+"name": "NecroVM",
+"ver": null,
+"sigs_raw": "[\"VmLoad\", \"necro\", \"lz\"]"
+}
+],
+"dosx_generic": [],
+"dosx_sfx_overlay": [
+"'Rar!'",
+"'PK'03",
+"';!@Install@!UTF-8!'",
+"'7z'BCAF271C",
+"efbbbf';!@Install@!UTF-8!'"
+],
+"dosx_sfx_ep": [
+"83EC..5657FF15........8BF08D4424..50C74424..........FF15........8A068B3D........3C..75..56FFD7",
+"E9$$$$$$$$558BEC81EC........830D..........5356576A..33DBBF........68........895D..881D",
+"558BEC83EC..56FF15........8BF08A003C..75..84C074..803E..74..46803E..75..803E..75..46EB",
+"6A..33C0505050FF15........50E8$$$$$$$$55B8........8BECE8........53B9........5657BE",
+"6A..68........E8........66813D............75..A1........81B8................75..",
+"558BEC83EC..565733FFFF15........8BF0897D..8D45..50FF15........8A063C..75..56FF15",
+"51526A..2EFF15........506A..6A..2EFF15........50E8........502EFF15........5A59C3",
+"558BEC81EC........535657FF15........A3........FF15........A1........6625....3D",
+"558BECB8........E8........5356BE........578D45..5633DB5053FF15........85C00F84",
+"A1........C1E0..A3........575133C0BF........B9........3BCF76..2BCFFCF3AA595F",
+"558BEC83C4..5356E8$$$$$$$$E8........6A..E8........8905........E8........8905",
+"FF15........B1..380874..B1..4080....74..380874..4080....75..80....74..4033",
+"53FF15........B3..38..74..80C3..4033D28A083ACA74..3ACB74..408A083ACA75",
+"558BEC83C4..535657E8........E8........33C05568........64FF30648920E8",
+"53FF15........B3..38..74..80C3..8A48..4033D23ACA74..3ACB74..8A48..40",
+"E8$$$$$$$$53BB........E8........85C074..33D28A1083FA..75..40EB",
+"FFFE2A002A002A006D0065007300730061006700650073002A002A002A00",
+"E8$$$$$$$$558BEC83C4..B8........53",
+"8A48014033D23ACA740A3ACB74068A4801"
+],
+"dosx_packer_ep": [
+[
+"53565755488D35........488DBE",
+"UPX (x64)"
+],
+[
+"6A6068........E8........BF94",
+"PELock (x32)"
+],
+[
+"68........E8........C3C3",
+"KByS (x32)"
+],
+[
+"B8........68........64",
+"Petite (x32)"
+],
+[
+"60..................E8",
+"Anticrack Software (x32)"
+],
+[
+"33C08BC068........68",
+"ExE Pack (x32)"
+],
+[
+"74..E9........60E8",
+"PE-PACK"
+],
+[
+"EB0668........C39C",
+"PECompact (x32)"
+],
+[
+"93071F05....8ED0BC",
+"aPack (x32)"
+],
+[
+"558BEC83C4E05333C0",
+"NTPacker (x32)"
+],
+[
+"60BE........8DBE",
+"UPX (x32)"
+],
+[
+"B8........6A..68",
+"Petite (x32)"
+],
+[
+"BE........AD8BF8",
+"WinUPack (x32)"
+],
+[
+"68........9C60E8",
+"XComp, XPACK (x32)"
+],
+[
+"53558BE833DBEB60",
+"WWPack (x32)"
+],
+[
+"E8000000005D81ED",
+"ASPack (x32), TTP Pack (x32)"
+],
+[
+"BD........C745",
+"kkrunchy (x32)"
+],
+[
+"57565351524150",
+"mpress (x64)"
+],
+[
+"B8........5064",
+"PECompact (x32)"
+],
+[
+"8CCBBA....03DA",
+"aPack (x32)"
+],
+[
+"B8........669C",
+"Petite, Themida (x32)"
+],
+[
+"E8........53",
+"Themida (x32), Safengine Shielden"
+],
+[
+"8CC0FA8ED0BC",
+"PACKWIN (x32)"
+],
+[
+"B8........60",
+"Petite, Themida (x32)"
+],
+[
+"60FC0FB605",
+"NakedPacker (x32)"
+],
+[
+"8B44240456",
+"ASDPack (x32)"
+],
+[
+"1E068CC88E",
+"aPack (x32)"
+],
+[
+"1E068CCBBA",
+"aPack (x32)"
+],
+[
+"EB..9C60E8",
+"PECompact (x32)"
+],
+[
+"9C60E8CA",
+"Petite (x??)"
+],
+[
+"60FCBED4",
+"ANDPakk (x32)"
+],
+[
+"60EB..5D",
+"ASPack (x32)"
+],
+[
+"60EB..E8",
+"G!X Protector"
+],
+[
+"64FF35",
+"Petite (x32)"
+],
+[
+"6033C0",
+"yzPack (x32)"
+],
+[
+"669C60",
+"Petite (x??)"
+],
+[
+"EB..60",
+"kkryptor, dePACK (x32)"
+],
+[
+"60E8",
+"mpress, Packman, Pack Master, Yodas Crypter, DxPack, ASPack, MSLRH, tElock (x32), WinUPack"
+],
+[
+"6068",
+"BeRo, ExE Pack, AHPacker (x32)"
+],
+[
+"60B8",
+"NakedPacker (x32)"
+]
+],
+"dosx_fake_sections": [
+{
+"name": "Themida",
+"sig": "[/^themida$/i, \".Themida\"]"
+},
+{
+"name": "Enigma",
+"sig": "/^(?:\\.)?enigma$/i"
+},
+{
+"name": "UPX",
+"sig": "[/^\\.upx/i, /^upx/]"
+},
+{
+"name": "VMProtect",
+"sig": "/^(?:\\.)?vmp$/i"
+},
+{
+"name": "ACProtect",
+"sig": "/^perplex/i"
+},
+{
+"name": "PE-SHiELD",
+"sig": "\"peshield\""
+},
+{
+"name": "Alienyze",
+"sig": "/^alien$/i"
+},
+{
+"name": "MPRESS",
+"sig": "/^mpress/i"
+},
+{
+"name": "Denuvo",
+"sig": "/denuvo|irdeto/i"
+}
+],
+"net_crypto": [
+"TripleDESCryptoServiceProvider",
+"RSACryptoServiceProvider",
+"DSACryptoServiceProvider",
+"DESCryptoServiceProvider",
+"AesCryptoServiceProvider",
+"Rfc2898DeriveBytes",
+"TripleDES",
+"Rijndael",
+"ECDsaCng",
+"AesAEAD",
+"Aes192Cbc",
+"Aes256Cbc",
+"Aes128Cbc",
+"AesManaged",
+"AesCng",
+"RC2CryptoServiceProvider",
+"RNGCryptoServiceProvider"
+],
+"net_comp": [
+"DeflateStream",
+"GZipStream"
+],
+"nfd_importhash": [
+{
+"name": "KCRYPTOR",
+"ver": "0.11",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 3049333212,
+"hash32": 1304379521
+},
+{
+"name": "KKRUNCHY",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5180542238,
+"hash32": 689473049
+},
+{
+"name": "ANDPAKK2",
+"ver": "0.18",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5180542238,
+"hash32": 689473049
+},
+{
+"name": "WINUPACK",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5180542238,
+"hash32": 689473049
+},
+{
+"name": "FSG",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 4002199610,
+"hash32": 2752003928
+},
+{
+"name": "DRAGONARMOR",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 4002199610,
+"hash32": 2752003928
+},
+{
+"name": "SCPACK",
+"ver": "0.2",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 6511725183,
+"hash32": 263123547
+},
+{
+"name": "KBYS",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 8240197474,
+"hash32": 3683629941
+},
+{
+"name": "CRYPTOCRACKPEPROTECTOR",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 4174519112,
+"hash32": 135494242
+},
+{
+"name": "ACPROTECT",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 10425535904,
+"hash32": 587326620
+},
+{
+"name": "AHPACKER",
+"ver": "0.1",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 10266450778,
+"hash32": 293570922
+},
+{
+"name": "ASDPACK",
+"ver": "1.00",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 1433431570,
+"hash32": 209383862
+},
+{
+"name": "ASDPACK",
+"ver": "2.00",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 3271986526,
+"hash32": 1063270181
+},
+{
+"name": "FISHPEPACKER",
+"ver": "1.02",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 8240197474,
+"hash32": 3683629941
+},
+{
+"name": "FISHPEPACKER",
+"ver": "1.03",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5337340499,
+"hash32": 234078688
+},
+{
+"name": "MEW10",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5337340499,
+"hash32": 941272717
+},
+{
+"name": "MEW11SE",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5337340499,
+"hash32": 234078688
+},
+{
+"name": "BEROEXEPACKER",
+"ver": "1.00",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5337340499,
+"hash32": 234078688
+},
+{
+"name": "EXECRYPT",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 5337340499,
+"hash32": 234078688
+},
+{
+"name": "EXESTEALTH",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 5337340499,
+"hash32": 234078688
+},
+{
+"name": "EXEFOG",
+"ver": "1.1",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5337340499,
+"hash32": 234078688
+},
+{
+"name": "EXEFOG",
+"ver": "1.2",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5180542238,
+"hash32": 689473049
+},
+{
+"name": "ALEXPROTECTOR",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 7901236006,
+"hash32": 1677611001
+},
+{
+"name": "CRUNCH",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 38857587723,
+"hash32": 1583856605
+},
+{
+"name": "ALLOY",
+"ver": "4.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 29128889510,
+"hash32": 3306020403
+},
+{
+"name": "KRYPTON",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 14091612396,
+"hash32": 1255139564
+},
+{
+"name": "DYAMAR",
+"ver": "1.3.5",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 48283381178,
+"hash32": 2470898637
+},
+{
+"name": "PEX",
+"ver": "0.99",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 13198167043,
+"hash32": 3162076058
+},
+{
+"name": "REVPROT",
+"ver": "0.1a",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 13198167043,
+"hash32": 3162076058
+},
+{
+"name": "SVKPROTECTOR",
+"ver": "1.3X-1.4X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 9163819314,
+"hash32": 3371411823
+},
+{
+"name": "TPPPACK",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 1059620950,
+"hash32": 193595340
+},
+{
+"name": "YODASCRYPTER",
+"ver": "1.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 2805476726,
+"hash32": 319005979
+},
+{
+"name": "YODASPROTECTOR",
+"ver": "1.0b",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 2805476726,
+"hash32": 319005979
+},
+{
+"name": "FISHPESHIELD",
+"ver": "1.12-1.16",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 3297102306,
+"hash32": 4281165305
+},
+{
+"name": "FISHPESHIELD",
+"ver": "1.12-1.16",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 3297102306,
+"hash32": 2248908016
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.2",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 24427672210,
+"hash32": 1723030638
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.2",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 29886631971,
+"hash32": 854869612
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.3",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 24865664176,
+"hash32": 2451374720
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.3",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 31207610758,
+"hash32": 4112431720
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.3",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 31439731297,
+"hash32": 3162820105
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.4.5.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 21669074266,
+"hash32": 1013996718
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.4.5.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 28424379035,
+"hash32": 1292034195
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.4.5.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 25867612268,
+"hash32": 2508889762
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.5.0.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 21669074266,
+"hash32": 2059058010
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.5.0.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 30785232207,
+"hash32": 2513049060
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.5.0.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 31844853157,
+"hash32": 3175209504
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.6",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 25057382442,
+"hash32": 3394828812
+},
+{
+"name": "EXPRESSOR",
+"ver": "1.6.1",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 6304579828,
+"hash32": 1224725337
+},
+{
+"name": "BACKDOORPECOMPRESSPROTECTOR",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 13963799195,
+"hash32": 931774744
+},
+{
+"name": "BACKDOORPECOMPRESSPROTECTOR",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 9414582158,
+"hash32": 2556438719
+},
+{
+"name": "BAMBAM",
+"ver": "0.1-0.4",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 9693279910,
+"hash32": 2174998123
+},
+{
+"name": "DOTFIXNICEPROTECT",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 10266450778,
+"hash32": 293570922
+},
+{
+"name": "HMIMYSPROTECTOR",
+"ver": "0.1",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 7969344970,
+"hash32": 1355437052
+},
+{
+"name": "PEPACKSPROTECT",
+"ver": "2.3",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 7969344970,
+"hash32": 1355437052
+},
+{
+"name": "JDPACK",
+"ver": "1.01",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 9677928098,
+"hash32": 281508891
+},
+{
+"name": "NAKEDPACKER",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 9693279910,
+"hash32": 3208003332
+},
+{
+"name": "KAOSPEDLLEXECUTABLEUNDETECTER",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 9693279910,
+"hash32": 3208003332
+},
+{
+"name": "VCASMPROTECTOR",
+"ver": "1.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 42031543508,
+"hash32": 1836289312
+},
+{
+"name": "EPEXEPACK",
+"ver": "1.0-1.4",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 10266450778,
+"hash32": 293570922
+},
+{
+"name": "AFFILLIATEEXE",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 733743836820,
+"hash32": 3875825297
+},
+{
+"name": "LARP64",
+"ver": "1.0.3",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE64",
+"hash64": 7123721999,
+"hash32": 4098168792
+},
+{
+"name": "VPACKER",
+"ver": "0.02.10",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 13963799195,
+"hash32": 931774744
+},
+{
+"name": "XCOMP",
+"ver": "0.97-0.98",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 12728644664,
+"hash32": 3927860964
+},
+{
+"name": "THEMIDAWINLICENSE",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 6077924165,
+"hash32": 277798678
+},
+{
+"name": "NPACK",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE",
+"hash64": 12221053937,
+"hash32": 3502555768
+},
+{
+"name": "PEPACK",
+"ver": "0.99",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 13991409385,
+"hash32": 3941599753
+},
+{
+"name": "PEPACK",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 16079490514,
+"hash32": 1097894469
+},
+{
+"name": "SIMPLEPACK",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 17973638330,
+"hash32": 13689453
+},
+{
+"name": "SIMPLEPACK",
+"ver": "1.11",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 15127163046,
+"hash32": 3253208996
+},
+{
+"name": "SIMPLEPACK",
+"ver": "1.2-1.3",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 19109391991,
+"hash32": 2850185634
+},
+{
+"name": "XPACK",
+"ver": "0.97-0.98",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 9162771183,
+"hash32": 717508050
+},
+{
+"name": "ORIEN",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 6171817450,
+"hash32": 3029482339
+},
+{
+"name": "SDPROTECTORPRO",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 6775071123,
+"hash32": 3454015932
+},
+{
+"name": "SOFTDEFENDER",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 6775071123,
+"hash32": 3454015932
+},
+{
+"name": "HMIMYSPACKER",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 10643944593,
+"hash32": 3470961806
+},
+{
+"name": "SOFTWARECOMPRESS",
+"ver": "1.2-1.4",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 11662563060,
+"hash32": 1811703409
+},
+{
+"name": "32LITE",
+"ver": "0.03a",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 8746415719,
+"hash32": 4032033794
+},
+{
+"name": "RLPACK",
+"ver": "1.16",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 10852312782,
+"hash32": 1328344408
+},
+{
+"name": "RLPACK",
+"ver": "1.17",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 8240197474,
+"hash32": 3683629941
+},
+{
+"name": "RLPACK",
+"ver": "1.19-1.21",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 9414582158,
+"hash32": 2556438719
+},
+{
+"name": "RLPACK",
+"ver": "1.20.1",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 10852312782,
+"hash32": 1776306278
+},
+{
+"name": "YZPACK",
+"ver": "1.1",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 3052178113,
+"hash32": 1425347961
+},
+{
+"name": "YZPACK",
+"ver": "1.2",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 1320261892,
+"hash32": 1223299585
+},
+{
+"name": "YZPACK",
+"ver": "2.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 3338075849,
+"hash32": 590560151
+},
+{
+"name": "QUICKPACKNT",
+"ver": "0.1",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 9162771183,
+"hash32": 930654905
+},
+{
+"name": "RLP",
+"ver": "0.7.4b",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 6775071123,
+"hash32": 818298264
+},
+{
+"name": "PECOMPACT",
+"ver": "0.90-0.91",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 6554465922,
+"hash32": 3198424785
+},
+{
+"name": "PECOMPACT",
+"ver": "0.92-0.94",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 6735739646,
+"hash32": 2469473326
+},
+{
+"name": "PECOMPACT",
+"ver": "0.97-0.971b",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5339627364,
+"hash32": 3869934741
+},
+{
+"name": "PECOMPACT",
+"ver": "0.975-1.10b3",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 5180542238,
+"hash32": 689473049
+},
+{
+"name": "PECOMPACT",
+"ver": "1.10b7-1.34",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 8905500845,
+"hash32": 3837858565
+},
+{
+"name": "PEBUNDLE",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 32089124584,
+"hash32": 1865168510
+},
+{
+"name": "BLADEJOINER",
+"ver": "1.5",
+"opts": "",
+"type": "joiner",
+"ft": "PE32",
+"hash64": 114091338747,
+"hash32": 92764562
+},
+{
+"name": "CELESTYFILEBINDER",
+"ver": "1.0",
+"opts": "C++ Dynamic library",
+"type": "joiner",
+"ft": "PE32",
+"hash64": 163840645919,
+"hash32": 2088125578
+},
+{
+"name": "CELESTYFILEBINDER",
+"ver": "1.0",
+"opts": "C++ Static library",
+"type": "joiner",
+"ft": "PE32",
+"hash64": 155981510052,
+"hash32": 2320541534
+},
+{
+"name": "PESHIELD",
+"ver": "0.25-0.26",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 5973784580,
+"hash32": 4179818276
+},
+{
+"name": "POLYCRYPTPE",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 678467627,
+"hash32": 364890824
+},
+{
+"name": "PUNISHER",
+"ver": "1.5 demo",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 8487417761,
+"hash32": 316758988
+},
+{
+"name": "SECURESHADE",
+"ver": "1.8",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 37748194760,
+"hash32": 567166349
+},
+{
+"name": "INQUARTOSOBFUSCATOR",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 4369023017,
+"hash32": 4092929865
+},
+{
+"name": "YODASPROTECTOR",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 4369023017,
+"hash32": 4092929865
+},
+{
+"name": "NOODLECRYPT",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 4369023017,
+"hash32": 4092929865
+},
+{
+"name": "NJOINER",
+"ver": "0.1",
+"opts": "",
+"type": "joiner",
+"ft": "PE32",
+"hash64": 31862604762,
+"hash32": 2353173564
+},
+{
+"name": "HIDEANDPROTECT",
+"ver": "1.016",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 167489185847,
+"hash32": 2973166421
+},
+{
+"name": "MPACK",
+"ver": "0.0.3",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 124686781091,
+"hash32": 1544173392
+},
+{
+"name": "ENCRYPTPE",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 20727931238,
+"hash32": 1432783032
+},
+{
+"name": "ENCRYPTPE",
+"ver": "2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 20953457281,
+"hash32": 2273670022
+},
+{
+"name": "EXEJOINER",
+"ver": "1.0",
+"opts": "",
+"type": "joiner",
+"ft": "PE32",
+"hash64": 27653870674,
+"hash32": 699048855
+},
+{
+"name": "XTREMEPROTECTOR",
+"ver": "1.06",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 4871797980,
+"hash32": 2825428357
+},
+{
+"name": "CEXE",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 55206737312,
+"hash32": 1792406433
+},
+{
+"name": "CEXE",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 58372418613,
+"hash32": 2500221844
+},
+{
+"name": "CEXE",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"hash64": 52712246922,
+"hash32": 1441162578
+},
+{
+"name": "PEARMOR",
+"ver": "0.7X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 5406745616,
+"hash32": 2956188166
+},
+{
+"name": "MORPHNAH",
+"ver": "1.0.7",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 5812189379,
+"hash32": 875885053
+},
+{
+"name": "PCSHRINK",
+"ver": "0.71",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 6554465922,
+"hash32": 3198424785
+},
+{
+"name": "PEDIMINISHER",
+"ver": "0.1",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 5406745616,
+"hash32": 3133589464
+},
+{
+"name": "EXCELSIORJET",
+"ver": "",
+"opts": "",
+"type": "compiler",
+"ft": "PE32",
+"hash64": 42784900531,
+"hash32": 478969978
+},
+{
+"name": "DOTNETREACTOR",
+"ver": "4.2",
+"opts": "Native",
+"type": "protector",
+"ft": "PE32",
+"hash64": 198382170952,
+"hash32": 1340713505
+},
+{
+"name": "DOTNETREACTOR",
+"ver": "4.2",
+"opts": "Native",
+"type": "protector",
+"ft": "PE32",
+"hash64": 198382170952,
+"hash32": 3628117875
+},
+{
+"name": "PECRYPT32",
+"ver": "1.02",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 5973784580,
+"hash32": 2635712890
+},
+{
+"name": "EXECRYPTOR",
+"ver": "2.1",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 8898335700,
+"hash32": 3719154838
+},
+{
+"name": "EXECRYPTOR",
+"ver": "2.2-2.4",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 11801192675,
+"hash32": 4061789074
+},
+{
+"name": "CODEVEIL",
+"ver": "1.2",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 378737783,
+"hash32": 4239466143
+},
+{
+"name": "PENGUINCRYPT",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 9162771183,
+"hash32": 3059481923
+},
+{
+"name": "EXEPASSWORDPROTECTOR",
+"ver": "1.1",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 206974118094,
+"hash32": 1456379454
+},
+{
+"name": "QRYPT0R",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 0,
+"hash32": 4294967295
+},
+{
+"name": "DBPE",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 14444163799,
+"hash32": 42639716
+},
+{
+"name": "ARCRYPT",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 25915935327,
+"hash32": 670617631
+},
+{
+"name": "AGAINNATIVITYCRYPTER",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 144869494177,
+"hash32": 2878555222
+},
+{
+"name": "WINGSCRYPT",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 143495931418,
+"hash32": 2262250352
+},
+{
+"name": "CRYPTRROADS",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 143495931418,
+"hash32": 2262250352
+},
+{
+"name": "TSTCRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 143495931418,
+"hash32": 2262250352
+},
+{
+"name": "TURKOJANCRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 143495931418,
+"hash32": 2262250352
+},
+{
+"name": "WHITELLCRYPT",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 171318453274,
+"hash32": 1769212472
+},
+{
+"name": "MORTALTEAMCRYPTER2",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 171318453274,
+"hash32": 1769212472
+},
+{
+"name": "PUSSYCRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 171318453274,
+"hash32": 1769212472
+},
+{
+"name": "ZELDACRYPT",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 171318453274,
+"hash32": 4289508611
+},
+{
+"name": "BIOHAZARDCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 223830147080,
+"hash32": 1280429804
+},
+{
+"name": "CRYPTABLESEDUCATION",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 238851626374,
+"hash32": 1232745387
+},
+{
+"name": "CRYPTIC",
+"ver": "2.1",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 160273357775,
+"hash32": 686720972
+},
+{
+"name": "CRYPTOZ",
+"ver": "3",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 217560110859,
+"hash32": 2632563869
+},
+{
+"name": "DIRTYCRYPTOR",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 194620160289,
+"hash32": 309917172
+},
+{
+"name": "KIAMSCRYPTOR",
+"ver": "1.4",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 194620160289,
+"hash32": 309917172
+},
+{
+"name": "FAKUSCRYPTOR",
+"ver": "1.4",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 121745361925,
+"hash32": 1711974406
+},
+{
+"name": "FASTFILECRYPT",
+"ver": "1.6",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 22815378972,
+"hash32": 303193754
+},
+{
+"name": "FILESHIELD",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 234525912091,
+"hash32": 2424129322
+},
+{
+"name": "GHAZZACRYPTER",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 197082150536,
+"hash32": 487801740
+},
+{
+"name": "H4CKY0UORGCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 28164758004,
+"hash32": 404947941
+},
+{
+"name": "HACCREWCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 212092185933,
+"hash32": 47774426
+},
+{
+"name": "HALVCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 16259769511,
+"hash32": 421639353
+},
+{
+"name": "KGBCRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 38619979908,
+"hash32": 317124905
+},
+{
+"name": "KRATOSCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 1099511627775,
+"hash32": 4294967295
+},
+{
+"name": "KUR0KX2TO",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 235492003632,
+"hash32": 3476555251
+},
+{
+"name": "LIGHTNINGCRYPTERPRIVATE",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 161737084389,
+"hash32": 546051608
+},
+{
+"name": "LIGHTNINGCRYPTERSCANTIME",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 157835850065,
+"hash32": 3934575282
+},
+{
+"name": "LUCYPHER",
+"ver": "1.1",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 138204836603,
+"hash32": 860045406
+},
+{
+"name": "MONEYCRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 228619691699,
+"hash32": 1401980211
+},
+{
+"name": "NOXCRYPT",
+"ver": "1.1",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 235462401288,
+"hash32": 2605934167
+},
+{
+"name": "RDGTEJONCRYPTER",
+"ver": "0.1",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 1099511627775,
+"hash32": 4294967295
+},
+{
+"name": "RDGTEJONCRYPTER",
+"ver": "0.8",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 189105274502,
+"hash32": 1009946380
+},
+{
+"name": "SMOKESCREENCRYPTER",
+"ver": "2.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 36339884733,
+"hash32": 3487878472
+},
+{
+"name": "SNOOPCRYPT",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 37504637653,
+"hash32": 578961112
+},
+{
+"name": "STASFODIDOCRYPTOR",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 13850116358,
+"hash32": 3900723224
+},
+{
+"name": "TURKISHCYBERSIGNATURE",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 143595476082,
+"hash32": 4205620197
+},
+{
+"name": "UNDOCRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 14957989210,
+"hash32": 2864262220
+},
+{
+"name": "WLCRYPT",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 63064152642,
+"hash32": 252068526
+},
+{
+"name": "WOUTHRSEXECRYPTER",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 126879686176,
+"hash32": 3386936712
+},
+{
+"name": "ROGUEPACK",
+"ver": "1.1",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 50217527149,
+"hash32": 3795031208
+},
+{
+"name": "ROGUEPACK",
+"ver": "3.3.1",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 35800053900,
+"hash32": 2532123473
+},
+{
+"name": "TELOCK",
+"ver": "0.5X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 15278647382,
+"hash32": 937387562
+},
+{
+"name": "ELECKEY",
+"ver": "2.00.X",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 14314034324,
+"hash32": 3438905378
+},
+{
+"name": "ASSCRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 80955091032,
+"hash32": 922454217
+},
+{
+"name": "AASE",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 51651526906,
+"hash32": 1996708496
+},
+{
+"name": "ANSKYAPOLYMORPHICPACKER",
+"ver": "1.3",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 77506935916,
+"hash32": 1350709184
+},
+{
+"name": "ANSLYMPACKER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 752398665339,
+"hash32": 1369752619
+},
+{
+"name": "CIGICIGICRYPTER",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 79885614553,
+"hash32": 4149625766
+},
+{
+"name": "FEARZCRYPTER",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 107310344097,
+"hash32": 3127357399
+},
+{
+"name": "FEARZPACKER",
+"ver": "0.3",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 51191794163,
+"hash32": 4154977827
+},
+{
+"name": "GKRIPTO",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 70296117108,
+"hash32": 761458013
+},
+{
+"name": "HOUNDHACKCRYPTER",
+"ver": "1.0.4",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 52800458968,
+"hash32": 1816849983
+},
+{
+"name": "ICRYPT",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 90720387658,
+"hash32": 3698017400
+},
+{
+"name": "INFCRYPTOR",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 88350909817,
+"hash32": 115339019
+},
+{
+"name": "UNDERGROUNDCRYPTER",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 88350909817,
+"hash32": 115339019
+},
+{
+"name": "MALPACKER",
+"ver": "1.2",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 55994206730,
+"hash32": 3089776508
+},
+{
+"name": "MINKE",
+"ver": "1.01",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 94955385315,
+"hash32": 2974025304
+},
+{
+"name": "OPENSOURCECODECRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 131067224749,
+"hash32": 1617028361
+},
+{
+"name": "MORTALTEAMCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 131067224749,
+"hash32": 1617028361
+},
+{
+"name": "MORUKCREWCRYPTERPRIVATE",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 131067224749,
+"hash32": 1617028361
+},
+{
+"name": "MRUNDECTETABLE",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 88507442045,
+"hash32": 722650271
+},
+{
+"name": "NIDHOGG",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 58616691487,
+"hash32": 2771265484
+},
+{
+"name": "NME",
+"ver": "1.1",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 35485061227,
+"hash32": 2373166516
+},
+{
+"name": "OSCCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 130593434216,
+"hash32": 3294529743
+},
+{
+"name": "P0KESCRAMBLER",
+"ver": "1.2",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 85924301911,
+"hash32": 1734751774
+},
+{
+"name": "PANDORA",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 114371454954,
+"hash32": 1592303547
+},
+{
+"name": "PFECX",
+"ver": "0.1",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 239593042407,
+"hash32": 370979828
+},
+{
+"name": "PICRYPTOR",
+"ver": "3.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 149652131761,
+"hash32": 4242444528
+},
+{
+"name": "POKECRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 252323956482,
+"hash32": 3113929676
+},
+{
+"name": "PUBCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 1099511627775,
+"hash32": 4294967295
+},
+{
+"name": "SEXECRYPTER",
+"ver": "1.1",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 87179314161,
+"hash32": 2972753892
+},
+{
+"name": "SIMCRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 72051196240,
+"hash32": 812688689
+},
+{
+"name": "SIMPLECRYPTER",
+"ver": "1.2",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 152793166507,
+"hash32": 31798143
+},
+{
+"name": "TGRCRYPTER",
+"ver": "1.0",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 111851375681,
+"hash32": 3261985701
+},
+{
+"name": "THEZONECRYPTER",
+"ver": "",
+"opts": "TEST",
+"type": "protector",
+"ft": "PE32",
+"hash64": 212308330102,
+"hash32": 1736771873
+},
+{
+"name": "UNKOWNCRYPTER",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 110926018858,
+"hash32": 3948003922
+},
+{
+"name": "WINDOFCRYPT",
+"ver": "1.0",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 78585613191,
+"hash32": 4157197281
+},
+{
+"name": "WLGROUPCRYPTER",
+"ver": "",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"hash64": 84809836320,
+"hash32": 2968881677
+}
+],
+"nfd_armadillo": [
+{
+"name": "ARMADILLO",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 178023369523,
+"hash32": 437028956
+},
+{
+"name": "ARMADILLO",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 202653954513,
+"hash32": 2250493780
+},
+{
+"name": "ARMADILLO",
+"ver": "2.XX-3.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 206441665950,
+"hash32": 2202697423
+},
+{
+"name": "ARMADILLO",
+"ver": "2.XX-3.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 312486933205,
+"hash32": 1059412411
+},
+{
+"name": "ARMADILLO",
+"ver": "2.50Beta3",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 214556443495,
+"hash32": 1507144262
+},
+{
+"name": "ARMADILLO",
+"ver": "2.51",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 217901673214,
+"hash32": 1510175586
+},
+{
+"name": "ARMADILLO",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 218098119535,
+"hash32": 1734540397
+},
+{
+"name": "ARMADILLO",
+"ver": "2.52",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 223662888665,
+"hash32": 2992022127
+},
+{
+"name": "ARMADILLO",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 231428522602,
+"hash32": 1100738856
+},
+{
+"name": "ARMADILLO",
+"ver": "2.52",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 232037831193,
+"hash32": 495610286
+},
+{
+"name": "ARMADILLO",
+"ver": "2.52",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 232037831193,
+"hash32": 353452440
+},
+{
+"name": "ARMADILLO",
+"ver": "1.74-1.84",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 232831013243,
+"hash32": 3872295582
+},
+{
+"name": "ARMADILLO",
+"ver": "1.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 254033201808,
+"hash32": 3837576568
+},
+{
+"name": "ARMADILLO",
+"ver": "1.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 255224102011,
+"hash32": 1615512079
+},
+{
+"name": "ARMADILLO",
+"ver": "1.90",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 255258456672,
+"hash32": 2457721819
+},
+{
+"name": "ARMADILLO",
+"ver": "1.91c",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 259328744233,
+"hash32": 1903649403
+},
+{
+"name": "ARMADILLO",
+"ver": "2.00",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 259328744233,
+"hash32": 1093543626
+},
+{
+"name": "ARMADILLO",
+"ver": "2.53",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 262848059866,
+"hash32": 2649044109
+},
+{
+"name": "ARMADILLO",
+"ver": "2.XX-3.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 264547129392,
+"hash32": 2786793336
+},
+{
+"name": "ARMADILLO",
+"ver": "2.60",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 273410080986,
+"hash32": 2932768409
+},
+{
+"name": "ARMADILLO",
+"ver": "2.60c",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 276162921978,
+"hash32": 1148243616
+},
+{
+"name": "ARMADILLO",
+"ver": "2.XX-3.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 273622136335,
+"hash32": 1916116032
+},
+{
+"name": "ARMADILLO",
+"ver": "2.XX-3.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 273622136335,
+"hash32": 4193350651
+},
+{
+"name": "ARMADILLO",
+"ver": "3.00-3.10",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 276596236032,
+"hash32": 1690533521
+},
+{
+"name": "ARMADILLO",
+"ver": "3.05",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 291283060015,
+"hash32": 2886051480
+},
+{
+"name": "ARMADILLO",
+"ver": "3.30a",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 291283060015,
+"hash32": 2189963656
+},
+{
+"name": "ARMADILLO",
+"ver": "3.40",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 296769166902,
+"hash32": 4284280859
+},
+{
+"name": "ARMADILLO",
+"ver": "3.60",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 296769166902,
+"hash32": 579010985
+},
+{
+"name": "ARMADILLO",
+"ver": "3.61",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 296769166902,
+"hash32": 3080583678
+},
+{
+"name": "ARMADILLO",
+"ver": "3.70",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 296769166902,
+"hash32": 2001025255
+},
+{
+"name": "ARMADILLO",
+"ver": "3.75 Beta-1.3",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 298516265308,
+"hash32": 909879945
+},
+{
+"name": "ARMADILLO",
+"ver": "3.75a",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 300930457626,
+"hash32": 1518020069
+},
+{
+"name": "ARMADILLO",
+"ver": "3.76a",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 323519636332,
+"hash32": 1600840399
+},
+{
+"name": "ARMADILLO",
+"ver": "3.76",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 326666349034,
+"hash32": 622273255
+},
+{
+"name": "ARMADILLO",
+"ver": "3.78",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 326666349034,
+"hash32": 3436849308
+},
+{
+"name": "ARMADILLO",
+"ver": "3.78",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 325868605985,
+"hash32": 570378839
+},
+{
+"name": "ARMADILLO",
+"ver": "4.20",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 342650241040,
+"hash32": 75387874
+},
+{
+"name": "ARMADILLO",
+"ver": "4.00-4.40",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 342650241040,
+"hash32": 2155722392
+},
+{
+"name": "ARMADILLO",
+"ver": "4.42-4.54",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 345769365518,
+"hash32": 3037683944
+},
+{
+"name": "ARMADILLO",
+"ver": "4.48",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 345769365518,
+"hash32": 2956228396
+},
+{
+"name": "ARMADILLO",
+"ver": "4.66",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 345769365518,
+"hash32": 1554286862
+},
+{
+"name": "ARMADILLO",
+"ver": "4.66",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 345769365518,
+"hash32": 437561986
+},
+{
+"name": "ARMADILLO",
+"ver": "4.66",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 345366509533,
+"hash32": 3499773383
+},
+{
+"name": "ARMADILLO",
+"ver": "5.02",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 373568430590,
+"hash32": 3680622601
+},
+{
+"name": "ARMADILLO",
+"ver": "5.02",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 373165574605,
+"hash32": 3612783553
+},
+{
+"name": "ARMADILLO",
+"ver": "5.20Beta1",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 371257633526,
+"hash32": 504860626
+},
+{
+"name": "ARMADILLO",
+"ver": "5.20",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 371257633526,
+"hash32": 3348215563
+},
+{
+"name": "ARMADILLO",
+"ver": "5.20",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 371138178647,
+"hash32": 1454970577
+},
+{
+"name": "ARMADILLO",
+"ver": "5.40",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 373568430590,
+"hash32": 2068074875
+},
+{
+"name": "ARMADILLO",
+"ver": "5.42",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 373568430590,
+"hash32": 1345463758
+},
+{
+"name": "ARMADILLO",
+"ver": "6.00Beta1",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 373568430590,
+"hash32": 4082876353
+},
+{
+"name": "ARMADILLO",
+"ver": "6.00",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 375659123147,
+"hash32": 3629145239
+},
+{
+"name": "ARMADILLO",
+"ver": "6.04",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 375659123147,
+"hash32": 1710673519
+},
+{
+"name": "ARMADILLO",
+"ver": "6.60-7.00",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 399140113267,
+"hash32": 2801023853
+},
+{
+"name": "ARMADILLO",
+"ver": "6.24",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 412410497390,
+"hash32": 2902926659
+},
+{
+"name": "ARMADILLO",
+"ver": "6.40",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 410074015499,
+"hash32": 248241959
+},
+{
+"name": "ARMADILLO",
+"ver": "6.40",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 410074015499,
+"hash32": 2924127328
+},
+{
+"name": "ARMADILLO",
+"ver": "6.60-7.00",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 399542969252,
+"hash32": 877732162
+},
+{
+"name": "ARMADILLO",
+"ver": "7.20",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 523427308516,
+"hash32": 708192183
+},
+{
+"name": "ARMADILLO",
+"ver": "8.60",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"hash64": 10266450778,
+"hash32": 2152494738
+}
+],
+"nfd_poshash": [
+{
+"name": "UPX",
+"ver": "0.59-0.93",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 3573402289
+},
+{
+"name": "UPX",
+"ver": "0.94-1.93",
+"opts": "exe",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 491858330
+},
+{
+"name": "UPX",
+"ver": "1.94-2.03",
+"opts": "exe",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 3006365830
+},
+{
+"name": "UPX",
+"ver": "1.94-2.03",
+"opts": "dll",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 930654905
+},
+{
+"name": "UPX",
+"ver": "2.90-3.XX",
+"opts": "exe",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 4084592131
+},
+{
+"name": "UPX",
+"ver": "2.90-3.XX",
+"opts": "dll",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 4147632211
+},
+{
+"name": "UPX",
+"ver": "3.91+",
+"opts": "dll",
+"type": "packer",
+"ft": "PE64",
+"idx": 0,
+"hash": 4147632211
+},
+{
+"name": "UPX",
+"ver": "3.91+",
+"opts": "exe",
+"type": "packer",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 2191542524
+},
+{
+"name": "UPX",
+"ver": "3.91+",
+"opts": "dll",
+"type": "packer",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 1430918984
+},
+{
+"name": "NSPACK",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE",
+"idx": 0,
+"hash": 4084592131
+},
+{
+"name": "ASPACK",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 309523547
+},
+{
+"name": "ASPROTECT",
+"ver": "1.XX-2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 0,
+"hash": 309523547
+},
+{
+"name": "MKFPACK",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 1119086585
+},
+{
+"name": "MPRESS",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 391052164
+},
+{
+"name": "PACKMAN",
+"ver": "0.0.0.1",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 391052164
+},
+{
+"name": "PACKMAN",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 1762093699
+},
+{
+"name": "PECOMPACT",
+"ver": "1.30-1.40",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 2603812333
+},
+{
+"name": "PECOMPACT",
+"ver": "1.40-1.84",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 3428526652
+},
+{
+"name": "PECOMPACT",
+"ver": "2.40-3.XX",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 642960975
+},
+{
+"name": "EXE32PACK",
+"ver": "1.3X-1.4X",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 391052164
+},
+{
+"name": "EZIP",
+"ver": "1.0",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 4294967295,
+"hash": 85542647
+},
+{
+"name": "JDPACK",
+"ver": "2.00",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 3221412622
+},
+{
+"name": "SHRINKER",
+"ver": "3.2",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 0,
+"hash": 2997241944
+},
+{
+"name": "SHRINKER",
+"ver": "3.2",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 0,
+"hash": 361427664
+},
+{
+"name": "SHRINKER",
+"ver": "3.2",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 0,
+"hash": 1239984671
+},
+{
+"name": "SHRINKER",
+"ver": "3.5",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 0,
+"hash": 3924428881
+},
+{
+"name": "SHRINKER",
+"ver": "3.5",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 0,
+"hash": 860141917
+},
+{
+"name": "SHRINKER",
+"ver": "3.5",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 0,
+"hash": 1482721523
+},
+{
+"name": "ENIGMA",
+"ver": "1.00-3.60",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"idx": 0,
+"hash": 3221412622
+},
+{
+"name": "ENIGMA",
+"ver": "2.XX",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"idx": 0,
+"hash": 3717389840
+},
+{
+"name": "ENIGMA",
+"ver": "3.70+",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"idx": 0,
+"hash": 3494672976
+},
+{
+"name": "CRINKLER",
+"ver": "",
+"opts": "",
+"type": "packer",
+"ft": "PE32",
+"idx": 0,
+"hash": 185475007
+},
+{
+"name": "PCGUARD",
+"ver": "5.04-5.05",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"idx": 0,
+"hash": 1511431290
+},
+{
+"name": "PCGUARD",
+"ver": "5.04-5.05",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"idx": 0,
+"hash": 185280869
+},
+{
+"name": "EXPRESSOR_KERNEL32",
+"ver": "1.4.5.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"idx": 0,
+"hash": 1115166379
+},
+{
+"name": "EXPRESSOR_USER32",
+"ver": "1.4.5.X",
+"opts": "",
+"type": "protector",
+"ft": "PE32",
+"idx": 1,
+"hash": 202825517
+},
+{
+"name": "VMPROTECT",
+"ver": "1.70",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 536023103
+},
+{
+"name": "VMPROTECT",
+"ver": "1.70",
+"opts": "Max protection",
+"type": "protector",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 202825517
+},
+{
+"name": "VMPROTECT",
+"ver": "2.0.3-2.13",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 2635247955
+},
+{
+"name": "VMPROTECT",
+"ver": "3.0.0",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 508887233
+},
+{
+"name": "VMPROTECT",
+"ver": "3.0.9",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 3321588299
+},
+{
+"name": "VMPROTECT",
+"ver": "3.2.0-3.5.0",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 1554684359
+},
+{
+"name": "VMPROTECT",
+"ver": "3.8",
+"opts": "",
+"type": "protector",
+"ft": "PE",
+"idx": 4294967295,
+"hash": 1725970772
+}
+],
+"crypto_rules": [
+{
+"rule": "Prime_Constants_char",
+"desc": "List of primes [char]",
+"hex": [
+"0305070B0D1113171D1F25292B2F353B3D4347494F53596165676B6D717F83898B95979DA3A7ADB3B5BFC1C5C7D3DFE3E5E9EFF1FB"
+],
+"strs": []
+},
+{
+"rule": "Prime_Constants_long",
+"desc": "List of primes [long]",
+"hex": [
+"0300000005000000070000000B0000000D0000001100000013000000170000001D0000001F00000025000000290000002B0000002F000000350000003B0000003D0000004300000047000000490000004F00000053000000590000006100000065000000670000006B0000006D000000710000007F00000083000000890000008B00000095000000970000009D000000A3000000A7000000AD000000B3000000B5000000BF000000C1000000C5000000C7000000D3000000DF000000E3000000E5000000E9000000EF000000F1000000FB000000"
+],
+"strs": []
+},
+{
+"rule": "Advapi_Hash_API",
+"desc": "Looks for advapi API functions",
+"hex": [],
+"strs": [
+"advapi32.dll",
+"CryptCreateHash",
+"CryptHashData",
+"CryptAcquireContext"
+]
+},
+{
+"rule": "Crypt32_CryptBinaryToString_API",
+"desc": "Looks for crypt32 CryptBinaryToStringA function",
+"hex": [],
+"strs": [
+"crypt32.dll",
+"CryptBinaryToStringA"
+]
+},
+{
+"rule": "CRC32c_poly_Constant",
+"desc": "Look for CRC32c (Castagnoli) [poly]",
+"hex": [
+"783BF682"
+],
+"strs": []
+},
+{
+"rule": "CRC32_poly_Constant",
+"desc": "Look for CRC32 [poly]",
+"hex": [
+"2083B8ED"
+],
+"strs": []
+},
+{
+"rule": "CRC32_table",
+"desc": "Look for CRC32 table",
+"hex": [
+"00000000963007772C610EEEBA51099919C46D07"
+],
+"strs": []
+},
+{
+"rule": "CRC32_table_lookup",
+"desc": "CRC32 table lookup",
+"hex": [
+"8B54240885D27F0333C0C383C8FF33C985D27E29568B742408578D9B000000000FB63C3133F881E7FF000000C1E8083304BD????????413BCA7CE55F5EF7D0C3"
+],
+"strs": []
+},
+{
+"rule": "CRC32b_poly_Constant",
+"desc": "Look for CRC32b [poly]",
+"hex": [
+"B71DC104"
+],
+"strs": []
+},
+{
+"rule": "CRC16_table",
+"desc": "Look for CRC16 table",
+"hex": [
+"00002110422063308440A550C660E770088129914AA16BB18CC1ADD1CEE1EFF13112100273325222B5529442F772D662399318837BB35AA3BDD39CC3FFF3DEE3"
+],
+"strs": []
+},
+{
+"rule": "FlyUtilsCnDES_ECB_Encrypt",
+"desc": "Look for FlyUtils.CnDES Encrypt ECB function",
+"hex": [
+"558BEC83C4E853565733DB895DE8895DEC8BD98955F88945FC8B7D088B75208B45FCE8????????8B45F8E8????????33C05568????????64FF30648920807D1800741A0FB655188D4DEC8B45F8E8????????8B55EC8D45F8E8????????807D1C00741A0FB6551C8D4DE88B45FCE8????????8B55E88D45FCE8????????85DB7507E8????????8BD885F67507E8????????8BF0536A008B4DFCB201A1????????E8????????8945F433D25568????????64FF326489226A006A008B45F4E8????????E8????????506A0033C9B201A1????????E8????????8945F033D25568????????64FF326489226A006A0056"
+],
+"strs": []
+},
+{
+"rule": "FlyUtilsCnDES_ECB_Decrypt",
+"desc": "Look for FlyUtils.CnDES Decrypt ECB function",
+"hex": [
+"558BEC83C4E853565733DB895DE8895DEC8BF98955F88945FC8B5D188B75208B45FCE8????????8B45F8E8????????33C05568????????64FF3064892084DB74188BD38D4DEC8B45F8E8????????8B55EC8D45F8E8????????85FF7507E8????????8BF885F67507E8????????8BF08B4DFCB201A1????????E8????????8945F433D25568????????64FF32648922576A0033C9B201A1????????E8????????8945F033D25568????????64FF326489226A006A0056E8????????E8????????50FF7514FF75108B450C508B4DF88B55F08B45F4E8????????6A006A008B45F0E8????????33C05568????????64FF306489208B55088B45F0E8????????33C05A5959648910EB12E9????????8B4508E8????????E8????????33C05A595964891068????????8B45F033D28955F0E8????????C3"
+],
+"strs": []
+},
+{
+"rule": "Elf_Hash",
+"desc": "Look for ElfHash",
+"hex": [
+"535633C98BDA4B85DB7C2543C1E10433D28A1003CA8BD181E2000000F085D274078BF2C1EE1833CEF7D223CA404B75DC8BC15E5BC3",
+"5333D285C0742BEB23C1E20481E1FF00000003D18BCA81E1000000F085C974078BD9C1EB1833D3F7D123D1408A0884C975D78BC25BC3",
+"535633C98BD885D27623C1E10433C08A0303C88BC125000000F085C074078BF0C1EE1833CEF7D023C8434A75DD8BC15E5BC3",
+"5356578BF28BD88BFB53E8????????6BC0027105E8????????8BD733C98BD883EB017105E8????????85DB7C2C43C1E1040FB60203C87105E8????????83C201B8000000F023C185C074078BF8C1EF1833CFF7D023C84B75D58BC199F7FE8BC285C07D0903C67105E8????????5F5E5BC3",
+"5333D2EB2C8BD980C3BF80EB1A730380C120C1E20481E1FF00000003D18BCA81E1000000F08BD9C1EB1833D3F7D123D1408A0884C975CE8BC25BC3",
+"89C231C085D274302B42FC742B89C129C231C0530FB61C1101C38D041BC1EB148D04C50000000081E3000F000031D883C10175E0C1E8045BC3",
+"5333D285C07438EB308BD980C3BF80EB1A730380C120C1E20481E1FF00000003D18BCA81E1000000F085C974078BD9C1EB1833D3F7D123D1408A0884C975CA8BC25BC3"
+],
+"strs": []
+},
+{
+"rule": "BLOWFISH_Constants",
+"desc": "Look for Blowfish constants",
+"hex": [
+"D1310BA6",
+"A60B31D1",
+"98DFB5AC",
+"ACB5DF98",
+"2FFD72DB",
+"DB72FD2F",
+"D01ADFB7",
+"B7DF1AD0",
+"4B7A70E9",
+"E9707A4B",
+"F64C261C",
+"1C264CF6"
+],
+"strs": []
+},
+{
+"rule": "MD5_Constants",
+"desc": "Look for MD5 constants",
+"hex": [
+"67452301",
+"EFCDAB89",
+"98BADCFE",
+"10325476",
+"01234567",
+"89ABCDEF",
+"FEDCBA98",
+"76543210",
+"F4D50D87",
+"78A46AD7"
+],
+"strs": []
+},
+{
+"rule": "MD5_API",
+"desc": "Looks for MD5 API",
+"hex": [],
+"strs": [
+"advapi32.dll",
+"cryptdll.dll",
+"MD5Init",
+"MD5Update",
+"MD5Final"
+]
+},
+{
+"rule": "RC6_Constants",
+"desc": "Look for RC6 magic constants in binary",
+"hex": [
+"B7E15163",
+"9E3779B9",
+"6351E1B7",
+"B979379E"
+],
+"strs": []
+},
+{
+"rule": "RIPEMD160_Constants",
+"desc": "Look for RIPEMD-160 constants",
+"hex": [
+"67452301",
+"EFCDAB89",
+"98BADCFE",
+"10325476",
+"C3D2E1F0",
+"01234567",
+"89ABCDEF",
+"FEDCBA98",
+"76543210",
+"F0E1D2C3"
+],
+"strs": []
+},
+{
+"rule": "SHA1_Constants",
+"desc": "Look for SHA1 constants",
+"hex": [
+"67452301",
+"EFCDAB89",
+"98BADCFE",
+"10325476",
+"C3D2E1F0",
+"01234567",
+"89ABCDEF",
+"FEDCBA98",
+"76543210",
+"F0E1D2C3",
+"D6C162CA"
+],
+"strs": []
+},
+{
+"rule": "SHA512_Constants",
+"desc": "Look for SHA384/SHA512 constants",
+"hex": [
+"428A2F98",
+"982F8A42",
+"71374491",
+"91443771",
+"B5C0FBCF",
+"CFFBC0B5",
+"E9B5DBA5",
+"A5DBB5E9",
+"D728AE22",
+"22AE28D7"
+],
+"strs": []
+},
+{
+"rule": "SHA2_BLAKE2_IVs",
+"desc": "Look for SHA2/BLAKE2/Argon2 IVs",
+"hex": [
+"67E6096A",
+"85AE67BB",
+"72F36E3C",
+"3AF54FA5",
+"7F520E51",
+"8C68059B",
+"ABD9831F",
+"19CDE05B"
+],
+"strs": []
+},
+{
+"rule": "TEAN",
+"desc": "Look for TEA Encryption",
+"hex": [
+"2037EFC6"
+],
+"strs": []
+},
+{
+"rule": "WHIRLPOOL_Constants",
+"desc": "Look for WhirlPool constants",
+"hex": [
+"18186018C07830D8",
+"D83078C018601818",
+"23238C2305AF4626",
+"2646AF05238C2323"
+],
+"strs": []
+},
+{
+"rule": "DarkEYEv3_Cryptor",
+"desc": "Rule to detect DarkEYEv3 encrypted executables (often malware)",
+"hex": [],
+"strs": [
+"\\\\DarkEYEV3-"
+]
+},
+{
+"rule": "Miracl_powmod",
+"desc": "Miracl powmod",
+"hex": [
+"53555657E8????????8BF08B861802000085C00F85EC0100008B561C428BC289561C83F8187D17C7448620120000008B862C02000085C07405E8????????8B068B4E103BC1742E8B7C241C57E8????????83C40483F8027C338B57048B0E518B0250E8????????83C40883F8010F8458010000EB178B7C241C6A0257E8????????83C40885C00F843F0100008B8EC40100008B5424185152E8????????8B86CC"
+],
+"strs": []
+},
+{
+"rule": "Miracl_crt",
+"desc": "Miracl crt",
+"hex": [
+"515657E8????????8B7424108BF8897C2408837E0C020F8C990100008B871802000085C00F858B0100008B571C428BC289571C83F8187D17C74487204A0000008B872C02000085C07405E8????????8B46048B54241453558B088B025150E8????????8B4E0CB80100000083C40833ED3BC8894424180F8EC5000000BF040000008B46048B0C078B108B44241C51528B0C0751E8????????8B56048B4E088B04"
+],
+"strs": []
+},
+{
+"rule": "CryptoPP_a_exp_b_mod_c",
+"desc": "CryptoPP a_exp_b_mod_c",
+"hex": [
+"6AFF68????????64A100000000506489250000000081EC??000000568BB424B0000000576A008BCEC744240C00000000E8????????84C00F85160100008D4C2424E8????????BF01000000568D4C243489BC24A4000000E8????????8B068D4C243C506A00C68424A800000002E8????????8D4C2448C68424A000000003E8????????C7442424????????8B8C24AC0000008D54240C51528D4C242CC78424A8",
+"6AFF68????????64A100000000506489250000000083EC4C565733FF8D44240C897C2408C7442410????????C744240C????????894424148B7424708D4C241856897C2460E8????????8B76088D4C242C5657C644246401E8????????8D4C2440C644245C02E8????????C744240C????????8B4C246C8B5424688B7424645152568D4C2418C744246803000000E8????????8B7C244C8B4C24488BD733C0F3",
+"6AFF68????????64A100000000506489250000000083EC34565733FF8D44240C897C2408C7442410????????C744240C????????894424148B7424588D4C241856897C2448E8????????8B0EC64424440151578D4C242CE8????????8D4C2430C644244402E8????????C744240C????????8B5424548B4424508B74244C5250568D4C2418C744245003000000E8????????8B4C24308B7C243433C0F3AB8B4C"
+],
+"strs": []
+},
+{
+"rule": "CryptoPP_modulo",
+"desc": "CryptoPP modulo",
+"hex": [
+"83EC2053558B6C242C8BD985ED895C240875188D4C240CE8????????8D44240C68????????50E8????????8D4DFF5685CD5775098B53048B0223C1EB768BCBE8????????83FD058BC8772D33F633FF4985C074188B53048D41018D148A8B0A03F183D7004883EA0485C077F16A00555756E8????????EB3B33C08BD14985D274328B54241033DB8D71018B52048D3C8A8B1733ED0BC58B6C243433C9530BCA55",
+"6AFF68????????64A100000000506489250000000083EC2C56578BF133FF8D4C2420897C2408E8????????8D4C240C897C243CE8????????8B4424488D4C240C50568D5424285152C644244C01E8????????8B74245483C4108D4424208BCE50E8????????8B7C24188B4C24148BD733C0F3AB52E8????????8B7C24308B4C242C8BD733C0C7442410????????52F3ABE8????????8B4C243C83C4088BC66489",
+"83EC2453558B6C24308BD985ED895C240875188D4C240CE8????????8D44240C68????????50E8????????8D4DFF5685CD5775098B530C8B0223C1EB768BCBE8????????83FD058BC8772D33F633FF4985C074188B530C8D41018D148A8B0A03F183D7004883EA0485C077F16A00555756E8????????EB3B33C08BD14985D274328B54241033DB8D71018B520C8D3C8A8B1733ED0BC58B6C243833C9530BCA55",
+"6AFF68????????64A100000000506489250000000083EC1C56578BF133FF8D4C240C897C2408E8????????8D4C2418897C242CE8????????8B4424388D4C241850568D5424145152C644243C01E8????????8B74244483C4108D44240C8BCE50E8????????8B4C24188B7C241C33C0F3AB8B4C241C51E8????????8B4C24108B7C241433C0F3AB8B54241452E8????????8B4C242C83C4088BC664890D000000"
+],
+"strs": []
+},
+{
+"rule": "FGint_MontgomeryModExp",
+"desc": "FGint MontgomeryModExp",
+"hex": [
+"558BEC83C4??53565733DB895D??8BF18BDA8945??8B7D088D45F48B15????????E8????????8D45EC8B15????????E8????????8D45E48B15????????E8????????8D45DC8B15????????E8????????8D45??8B15????????E8????????33C05568????????64FF306489208D55D4B8????????E8????????8BCF8BD68B45FCE8????????8D55D48BC7E8????????3C02750D8D45D4E8????????E9",
+"558BEC83C4??53565733DB895D??8BF18BDA8945??8D45F48B15????????E8????????8D45EC8B15????????E8????????8D45E48B15????????E8????????8D45DC8B15????????E8????????8D45D48B15????????E8????????33C05568????????64FF306489208D55D4B8????????E8????????8BCF8BD68B45FCE8????????8D55D48BC7E8????????3C02750D8D45D4E8????????E9",
+"558BEC83C4??53565733DB895D??8BF18BDA8945??8B7D088D45F48B15????????E8????????8D45EC8B15????????E8????????8D45E48B15????????E8????????8D45DC8B15????????E8????????8D45??8B15????????E8????????8D45??8B15????????E8????????8D45??8B15????????E8????????33C05568????????64FF306489208D55D4B8????????E8????????8BCF8BD68B45??E8????????8D55D48BC7E8????????3C02750D8D45D4E8????????E9",
+"558BEC83C4??53565733DB895D??8BF18BDA8945D08B7D088D45F48B15????????E8????????8D45EC8B15????????E8????????8D45E48B15????????E8????????8D45DC8B15????????E8????????8D45D48B15????????E8????????33C05568474C470064FF306489208D55D4B8????????E8????????8BCF8BD68B45D0E8????????8D55D48BC7E8????????3C02750D8D45D4E8????????E902020000"
+],
+"strs": []
+},
+{
+"rule": "FGint_FGIntModExp",
+"desc": "FGint FGIntModExp",
+"hex": [
+"558BEC83C4E853565733DB895D??8BF18955??8BD88B7D088D45F48B15????????E8????????8D45EC8B15????????E8????????33C05568????????64FF306489208B46048B400483E00183F801750F578BCE8B55??8BC3E8????????EB??8D55??8B45??E8????????8BD7B8????????E8????????8D55F48BC3E8????????8B45"
+],
+"strs": []
+},
+{
+"rule": "FGint_MulByInt",
+"desc": "FGint MulByInt",
+"hex": [
+"5356575583C4E8894C24048BEA8904248B04248B40048B00894424088B44240883C002508D4504B9010000008B15??????????????????83C40433F68B7C240885FF766DBB010000008B04248B40048B049833D289442410895424148B44240433D252508B4424188B54241C??????????89442410895424148BC633D2034424101354241489442410895424148B44241025FFFFFF7F8B550489049A8B4424108B5424140FACD01FC1EA1F8BF0434F7598"
+],
+"strs": []
+},
+{
+"rule": "FGint_DivMod",
+"desc": "FGint FGIntDivMod",
+"hex": [
+"558BEC83C4BC5356578BF18955F88945FC8B5D088D45F08B15????????E8????????8D45E88B15????????E8????????8D45E08B15????????E8????????8D45D88B15????????E8????????33C05568????????64FF306489208B45FC8A008845D78B45F88A008845D68B45FCE8????????8B45F8E8????????8BD38B45FCE8????????8D55E08B45F8E8????????8B55F88B45FC"
+],
+"strs": []
+},
+{
+"rule": "FGint_FGIntDestroy",
+"desc": "FGint FGIntDestroy",
+"hex": [
+"538BD88D43048B15????????E8????????5BC3"
+],
+"strs": []
+},
+{
+"rule": "FGint_Base10StringToGInt",
+"desc": "FGint Base10StringToGInt",
+"hex": [
+"558BECB9040000006A006A004975F9515356578BDA8945FC8B45FC??????????33C055??????????64FF30648920EB128D45FCB901000000BA01000000??????????8B45FC8A002C2D741104FD2C0A720B8B45FC??????????487FD48D45E450B901000000BA010000008B45FC??????????8B45??????????????????????7518C645EB008D45FCB901000000BA01000000??????????EB18C645EB01EB128D45FC",
+"558BEC83C4D853565733C9894DD8894DDC894DE0894DE4894DEC8BDA8945FC8B45FCE8????????33C055680F42450064FF30648920EB128D45FCB901000000BA01000000E8????????8B45FC8A002C2D741104FD2C0A720B8B45FCE8????????487FD48D45E450B901000000BA010000008B45FCE8????????8B45E4BA28424500E8????????7518C645EB008D45FCB901000000BA01000000E8????????EB18C645EB01",
+"558BEC83C4D8535633C9894DD8894DDC894DE0894DF8894DF48BDA8945FC8B45FCE8????????33C05568A632470064FF30648920EB128D45FCB901000000BA01000000E8????????8B45FC0FB6002C2D741104FD2C0A720B8B45FCE8????????487FD38D45E050B901000000BA010000008B45FCE8????????8B45E0BABC324700E8????????7518C645E9008D45FCB901000000BA01000000E8????????EB18C645E901"
+],
+"strs": []
+},
+{
+"rule": "FGint_ConvertBase256to64",
+"desc": "FGint ConvertBase256to64",
+"hex": [
+"558BEC81C4ECFBFFFF53565733C9898DECFBFFFF898DF0FBFFFF894DF88BFA8945FCB9000100008D85F4FBFFFF8B15????????E8????????33C05568????????64FF306489208D85F4FBFFFFBAFF000000E8????????8D45F8E8????????8B45FCE8????????8BD885DB7E2FBE010000008D45F88B55FC0FB65432FF8B9495F4FBFFFFE8????????464B75E5EB"
+],
+"strs": []
+},
+{
+"rule": "FGint_ConvertHexStringToBase256String",
+"desc": "FGint ConvertHexStringToBase256String",
+"hex": [
+"558BEC83C4F0535633C9894DF08955F88945FC8B45FCE8????????33C05568????????64FF306489208B45F8E8????????8B45FCE8????????D1F8790383D00085C07E5F8945F4BE010000008BC603C08B55FC8A5402FF8B4DFC8A4401FE3C3A730A8BD880EB30C1E304EB088BD880EB37C1E30480FA3A730780EA300ADAEB0580EA370ADA8D45F08BD3"
+],
+"strs": []
+},
+{
+"rule": "FGint_Base256StringToGInt",
+"desc": "FGint Base256StringToGInt",
+"hex": [
+"558BEC81C4F8FBFFFF53565733C9894DF88BFA8945FC8B45FC??????????B9000100008D85F8FBFFFF8B15??????????????????33C055??????????64FF306489208D45F8??????????8D85F8FBFFFFBAFF000000??????????8B45FC??????????8BD885DB7E34BE010000008D45F88B55FC0FB65432FF8B9495F8FBFFFF??????????464B75E5EB128D45F8B901000000BA01000000??????????8B45F8803830750F"
+],
+"strs": []
+},
+{
+"rule": "FGint_FGIntToBase256String",
+"desc": "FGint FGIntToBase256String",
+"hex": [
+"558BEC33C95151515153568BF233D25568????????64FF326489228D55FCE8????????EB108D45FC8B4DFCBA????????E8????????8B45FCE8????????250700008079054883C8F84085C075D88B45FCE8????????8BD885DB790383C307C1FB038BC6E8????????85DB764B8D45F450B908000000BA010000008B45FCE8????????8B55F48D45FBE8????????8D45F08A55FBE8????????8B55F08BC6E8????????8D45FCB908000000BA01000000E8????????4B75B5",
+"558BEC33C95151515153568BF233D25568????????64FF326489228D55FCE8????????EB108D45FC8B4DFCBA????????E8????????8B45FCE8????????250700008079054883C8F84085C075D88B45FC85C0740583E8048B008BD885DB790383C307C1FB038BC6E8????????85DB764C8D45F450B908000000BA010000008B45FCE8????????8B55F48D45FBE8????????8D45F00FB655FBE8????????8B55F08BC6E8????????8D45FCB908000000BA01000000E8"
+],
+"strs": []
+},
+{
+"rule": "FGint_ConvertBase256StringToHexString",
+"desc": "FGint ConvertBase256StringToHexString",
+"hex": [
+"558BEC33C95151515151515356578BF28945FC8B45FCE8????????33C05568????????64FF306489208BC6E8????????8B45FCE8????????8BF885FF0F8EAB000000C745F8010000008B45FC8B55F88A5C10FF33C08AC3C1E80483F80A731E8D45F433D28AD3C1EA0483C230E8????????8B55F48BC6E8????????EB1C8D45F033D28AD3C1EA0483C237E8????????8B55F08BC6E8????????8BC3240F3C0A73228D45EC8BD380E20F81E2FF00000083C230E8????????8B55EC8BC6E8????????EB208D45E88BD380E20F81E2FF00000083C237"
+],
+"strs": []
+},
+{
+"rule": "FGint_PGPConvertBase256to64",
+"desc": "FGint PGPConvertBase256to64",
+"hex": [
+"558BEC81C4E8FBFFFF53565733C9898DE8FBFFFF894DF8894DF4894DF08BFA8945FCB9000100008D85ECFBFFFF8B15????????E8????????33C05568????????64FF306489208D85ECFBFFFFBAFF000000E8????????8D45F8E8????????8B45FC8B00E8????????8BD885DB7E22BE010000008D45F88B55FC8B120FB65432FF8B9495ECFBFFFFE8????????464B75E38B45F8E8????????B90600000099F7F985D2750A8D45F0E8????????EB4B8B45F8E8????????B90600000099F7F983FA04751C8D45F8BA4C334000E8????????8D45F0BA58334000E8????????EB1A8D45F8BA????????E8????????8D45F0BA????????E8????????8BC7E8????????8B45F8E8????????B90600000099F7F98BD885DB7E578D45F450B906000000BA010000008B45F8E8????????8D45EC8B55F4E8????????8D85E8FBFFFF8B55EC8A92????????E8"
+],
+"strs": []
+},
+{
+"rule": "FGint_RSAEncrypt",
+"desc": "FGint RSAEncrypt",
+"hex": [
+"558BEC83C4D053565733DB895DD0895DDC895DD8895DD48BF98955F88945FC8B45FCE8????????8D45F08B15????????E8????????8D45E88B15????????E8????????8D45E08B15????????E8????????33C05568????????64FF306489208D55E0B8????????E8????????8D55DC8BC7E8????????8B45DCE8????????8BD88D55DC8B45FCE8????????8D45DC8B4DDCBA????????E8????????8BF34EEB10"
+],
+"strs": []
+},
+{
+"rule": "FGint_RsaDecrypt",
+"desc": "FGint RsaDecrypt",
+"hex": [
+"558BEC83C4A053565733DB895DA0895DA4895DA8895DB4895DB0895DAC894DF88BFA8945FC8B45FCE8????????8D45F08B15????????E8????????8D45E88B15????????E8????????8D45E08B15????????E8????????8D45D88B15????????E8????????8D45D08B15????????E8????????8D45C88B15????????E8????????8D45C08B15????????E8????????8D45B88B15????????E8????????33C055"
+],
+"strs": []
+},
+{
+"rule": "FGint_RSAVerify",
+"desc": "FGint RSAVerify",
+"hex": [
+"558BEC83C4E053568BF18955F88945FC8B5D0C8B45FCE8????????8B45F8E8????????8D45F08B15????????E8????????8D45E88B15????????E8????????8D45E08B15????????E8????????33C05568????????64FF306489208D55E88B45F8E8????????8D55F08B45FCE8????????8D4DE08BD38D45F0E8????????8D55F08D45E0E8????????8D45E0508BCB8BD68D45E8E8????????8D55E88D45E0E8????????8D55F08D45E8E8????????3C028B45080F94008D45E8E8????????8D45F0E8????????33C05A595964891068????????8D45E08B15????????B903000000E8????????8D45F8BA02000000E8????????C3"
+],
+"strs": []
+},
+{
+"rule": "FGint_FindPrimeGoodCurveAndPoint",
+"desc": "FGint FindPrimeGoodCurveAndPoint",
+"hex": [
+"558BEC83C4F453565733DB895DF4894DFC8BFA8BF033C055"
+],
+"strs": []
+},
+{
+"rule": "FGint_ECElGamalEncrypt",
+"desc": "FGint ECElGamalEncrypt",
+"hex": [
+"558BEC81C43CFFFFFF53565733DB895DD8895DD4895DD08B75108D7D8CA5A5A5A5A58B75148D7DA0A5A5A5A5A58B75188D7DDCA5A58B751C8D7DE4A5A58BF18D7DECA5A58BF28D7DF4A5A58945FC8B45FCE8????????8D45F48B15????????E8????????8D45EC8B15????????E8????????8D45E48B15????????E8????????8D45DC8B15????????E8????????8D45A08B15????????E8????????8D458C8B15????????E8????????8D8578FFFFFF8B15????????E8????????8D8564FFFFFF8B15????????E8????????8D8550FFFFFF8B15????????E8????????8D853CFFFFFF8B15????????E8????????8D45C48B15????????E8????????8D45BC8B15????????E8????????8D45B48B15????????E8????????8D7DCF",
+"558BEC83C4A853565733DB895DA8895DAC895DBC895DB8895DB4894DF48955F88945FC8B750C8B45FCE8????????8D45E88B15????????E8????????8D45E08B15????????E8????????8D45D88B15????????E8????????8D45D08B15????????E8????????8D45C88B15????????E8????????8D45C08B15????????E8????????33C055687114410064FF306489208D55BC8BC6E8????????8B45BCE8????????8BD88D55BC8B45FCE8????????8D45BC8B4DBCBA8C144100E8????????8BFB4FEB108D45BC8B4DBCBA98144100E8????????8B45BC"
+],
+"strs": []
+},
+{
+"rule": "FGint_ECAddPoints",
+"desc": "FGint ECAddPoints",
+"hex": [
+"558BEC83C4A85356578B750C8D7DF0A5A58BF18D7DF8A5A58BF28D7DA8A5A5A5A5A58BF08D7DBCA5A5A5A5A58B5D088D45BC8B15????????E8????????8D45A88B15????????E8????????8D45F88B15????????E8????????8D45F08B15????????E8????????8D45E88B15????????E8????????8D45E08B15????????E8????????8D45D88B15????????E8"
+],
+"strs": []
+},
+{
+"rule": "FGint_ECPointKMultiple",
+"desc": "FGint ECPointKMultiple",
+"hex": [
+"558BEC83C4BC53565733DB895DE48B750C8D7DE8A5A58BF18D7DF0A5A58BF28D7DF8A5A58BF08D7DD0A5A5A5A5A58B5D088D45D08B15??????00E8????????8D45F88B15????????E8????????8D45F08B15????????E8????????8D45E88B15????????E8????????8D45BC8B15????????E8????????33C05568"
+],
+"strs": []
+},
+{
+"rule": "FGint_ECPointDestroy",
+"desc": "FGint ECPointDestroy",
+"hex": [
+"538BD88BC3E8????????8D4308E8????????5BC3"
+],
+"strs": []
+},
+{
+"rule": "FGint_DSAPrimeSearch",
+"desc": "FGint DSAPrimeSearch",
+"hex": [
+"558BEC83C4DC53568BDA8BF08D45F88B15????????E8????????8D45F08B15????????E8????????8D45E88B15????????E8????????8D45E08B15????????E8????????33C05568????????64FF306489208D4DF88BD68BC6E8????????8D4DE88BD68BC3E8????????8D55F0B8????????E8????????8D4DE08D55E88BC3E8????????8D45E8E8????????8D4DE88D55F08D45E0E8????????8D45E0E8????????8D45F0E8????????8B45EC8B400483E00185C075188D4DE08BD68D45E8E8????????8D55E88D45E0E8????????8BD38D45E8E8????????C645DF00EB268D4DE88D55F88BC3E8????????8BD38D45E8E8????????8D4DDF8BC3BA05000000E8????????807DDF0074D48D45F8E8????????33C05A595964891068????????8D45E08B15????????B904000000E8????????C3"
+],
+"strs": []
+},
+{
+"rule": "FGint_DSASign",
+"desc": "FGint DSASign",
+"hex": [
+"558BEC83C4CC535657894DFC8BDA8BF88B75148B4510E8????????8D45F48B15????????E8????????8D45EC8B15????????E8????????8D45E48B15????????E8????????8D45DC8B15????????E8????????8D45D48B15????????E8????????8D45CC8B15????????E8????????33C05568????????64FF306489208D45F4508BCF8BD68B45FCE8????????8D4DD48BD38D45F4E8????????8D45F4E8????????8D4DF48BD38BC6E8????????8D55EC8B4510E8????????8D45E4508BCB8D55D48B4518E8????????8D4DDC8D55E48D45ECE8????????8D45ECE8????????8D45E4E8????????8D45CC508BCB8D55DC8D45F4E8????????8D45F4E8????????8D45DCE8????????8B550C8D45D4E8????????8B55088D45CCE8????????8D45D4E8????????8D45CCE8????????33C05A595964891068????????8D45CC8B15????????B906000000E8"
+],
+"strs": []
+},
+{
+"rule": "FGint_DSAVerify",
+"desc": "FGint DSAVerify",
+"hex": [
+"558BEC83C4B4535657894DFC8BDA8BF08B7D088B4514E8????????8B4510E8????????8B450CE8????????8D45F48B15????????E8????????8D45EC8B15????????E8????????8D45E48B15????????E8????????8D45DC8B15????????E8????????8D45D48B15????????E8????????8D45CC8B15????????E8????????8D45C48B15????????E8????????8D45BC8B15????????E8????????8D45B48B15????????E8????????33C05568????????64FF306489208D55CC8B450CE8????????8D4DF48BD38D45CCE8????????8D55C48B4514E8????????8D45EC508BCB8D55F48D45C4E8????????8D45C4E8????????8D55D48B4510E8????????8D45E4508BCB8D55F48D45D4E8????????8D45F4E8????????8D45C4508BCE8D55EC8B45FCE8????????8D45BC508BCE8D55E48B4518E8????????8D45B4508BCE8D55BC8D45C4E8????????8D45C4E8"
+],
+"strs": []
+},
+{
+"rule": "DES_Long",
+"desc": "DES [long]",
+"hex": [
+"10801040000000000080100000001040100000401080000000800040008010000080000010001040100000000080004010001000008010400000104010000000"
+],
+"strs": []
+},
+{
+"rule": "DES_sbox",
+"desc": "DES [sbox]",
+"hex": [
+"00040101000000000000010004040101040001010404010004000000000001000004000000040101040401010004000004040001040001010000000104000000"
+],
+"strs": []
+},
+{
+"rule": "DES_pbox_long",
+"desc": "DES [pbox] [long]",
+"hex": [
+"0F0000000600000013000000140000001C0000000B0000001B00000010000000000000000E000000160000001900000004000000110000001E000000090000000100000007000000170000000D0000001F0000001A0000000200000008000000120000000C0000001D00000005000000"
+],
+"strs": []
+},
+{
+"rule": "OpenSSL_BN_mod_exp2_mont",
+"desc": "OpenSSL BN_mod_exp2_mont",
+"hex": [
+"B830050000E8????????8B8424480500005333DB568B0857895C2424895C24308A01895C2428A801895C240C7524688900000068????????6A666A766A03E8????????83C41433C05F5E5B81C430050000C38B94244805000052E8????????8BF08B84245405000050E8????????83C4083BF38BF875203BFB751C8B8C24400500006A0151E8????????83C4085F5E5B81C430050000C33BF7897424187F0489"
+],
+"strs": []
+},
+{
+"rule": "OpenSSL_BN_mod_exp_mont",
+"desc": "OpenSSL BN_mod_exp_mont",
+"hex": [
+"B8A0020000E8????????5356578BBC24BC02000033F68B0789742424897424208974240CF600017524687201000068????????6A666A6D6A03E8????????83C41433C05F5E5B81C4A0020000C38B8C24B802000051E8????????8BD883C4043BDE895C2418751C8B9424B00200006A0152E8????????83C4085F5E5B81C4A0020000C3558BAC24C402000055E8????????55E8????????8BF05589742424E8"
+],
+"strs": []
+},
+{
+"rule": "OpenSSL_BN_mod_exp_recp",
+"desc": "OpenSSL BN_mod_exp_recp",
+"hex": [
+"B8C8020000E8????????8B8424D4020000555633F6508974241C89742418E8????????8BE883C4043BEE896C240C751B8B8C24D40200006A0151E8????????83C4085E5D81C4C8020000C353578BBC24EC02000057E8????????57E8????????8BD883C4083BDE0F84E70200008D54242452E8????????8BB424EC02000083C4048B460C85C074325653E8????????83C40885C00F84BA020000578D44242853"
+],
+"strs": []
+},
+{
+"rule": "OpenSSL_BN_mod_exp_simple",
+"desc": "OpenSSL BN_mod_exp_simple",
+"hex": [
+"B898020000E8????????8B8424A4020000555633ED50896C241C896C2418E8????????8BF083C4043BF58974240C751B8B8C24A40200006A0151E8????????83C4085E5D81C498020000C353578BBC24BC02000057E8????????57E8????????8BD883C4083BDD0F84710200008D54242852E8????????8BAC24BC0200008B8424B402000057558D4C24345051C744243001000000E8????????83C41485C00F"
+],
+"strs": []
+},
+{
+"rule": "OpenSSL_BN_mod_exp_inverse",
+"desc": "OpenSSL BN_mod_exp_inverse",
+"hex": [
+"B818000000E8????????535556578B7C243833C0578944242089442424E8????????57E8????????578944241CE8????????578BF0E8????????5789442428E8????????578BE8E8????????578BD8E8????????8BF88B44245450897C2438E8????????83C4208944242485C08B44242C0F847805000085C07505E8????????85C08944241C0F84630500008B4C24146A0151E8????????6A0057E8"
+],
+"strs": []
+},
+{
+"rule": "OpenSSL_DSA",
+"desc": "",
+"hex": [],
+"strs": [
+"bignum_data",
+"DSA_METHOD",
+"PDSA",
+"dsa_mod_exp",
+"bn_mod_exp",
+"dsa_do_verify",
+"dsa_sign_setup",
+"dsa_do_sign",
+"dsa_paramgen",
+"BN_MONT_CTX"
+]
+},
+{
+"rule": "FGint_RsaSign",
+"desc": "FGint RsaSign",
+"hex": [
+"558BEC83C4B8535657894DF88BFA8945FC8B750C8B5D108B45FCE8????????8D45F08B15????????E8????????8D45E88B15????????E8????????8D45E08B15????????E8????????8D45D88B15????????E8????????8D45D08B15????????E8????????8D45C88B15????????E8????????8D45C08B15????????E8????????8D45B88B15????????E8????????33C05568????????64FF306489208D55F0"
+],
+"strs": []
+},
+{
+"rule": "LockBox_RsaEncryptFile",
+"desc": "LockBox RsaEncryptFile",
+"hex": [
+"558BEC83C4F853568BF18BDA6A208BC8B201A1????????E8????????8945FC33C05568????????64FF3064892068FFFF00008BCBB201A1????????E8????????8945F833C05568????????64FF306489208A4508508BCE8B55F88B45FCE8????????33C05A595964891068????????8B45F8E8????????C3"
+],
+"strs": []
+},
+{
+"rule": "LockBox_DecryptRsaEx",
+"desc": "LockBox DecryptRsaEx",
+"hex": [
+"558BEC83C4F4535657894DF88955FC8BD833C08A43040FB73445????????0FB73C45????????8BCEB201A1????????E8????????8945F433C05568????????64FF306489208B55FC8BCE8B45F4E8????????6A00B1028BD38B45F4E8????????8B45F4E8????????3BC77E16B9????????B201A1????????E8????????E8????????8B45F4E8????????8BC88B55F88B45F4E8????????33C05A595964891068"
+],
+"strs": []
+},
+{
+"rule": "LockBox_EncryptRsaEx",
+"desc": "LockBox EncryptRsaEx",
+"hex": [
+"558BEC83C4F8535657894DFC8BFA8BF033C08A46040FB71C45????????8BCBB201A1????????E8????????8945F833C05568????????64FF306489208BD78B4D088B45F8E8????????6A01B1028BD68B45F8E8????????8B45F8E8????????3BC37E16B9????????B201A1????????E8????????E8????????8B45F8E8????????8BC88B55FC8B45F8E8????????33C05A595964891068????????8B45F8E8"
+],
+"strs": []
+},
+{
+"rule": "LockBox_TlbRsaKey",
+"desc": "LockBox TlbRsaKey",
+"hex": [
+"535684D2740883C4F0E8????????8BDA8BF033D28BC6E8????????33C08A46048B15????????0FB70C42B201A1????????E8????????89460C33C08A46048B15????????0FB70C42B201A1????????E8????????8946108BC684DB740FE8????????648F050000000083C40C8BC65E5BC3"
+],
+"strs": []
+},
+{
+"rule": "BigDig_bpInit",
+"desc": "BigDig bpInit",
+"hex": [
+"568B74240C6A0456E8????????8BC88B44241083C40885C98908750433C05EC3897008C74004000000005EC3"
+],
+"strs": []
+},
+{
+"rule": "BigDig_mpModExp",
+"desc": "BigDig mpModExp",
+"hex": [
+"568B74241885F6750583C8FF5EC353558B6C2418575655E8????????8BD883C408BF000000808B449DFC85C77504D1EF75F883FF017508BF000000804BEB02D1EF8B442418568B7424185056E8????????83C40C85DB744F8D6C9DFC8B4C24248B5424205152565656E8????????8B450083C41485C774198B4424248B4C24208B5424185051525656E8????????83C41483FF01750B4BBF0000008083ED04EB"
+],
+"strs": []
+},
+{
+"rule": "BigDig_mpModInv",
+"desc": "BigDig mpModInv",
+"hex": [
+"81EC2C0700008D8424CC00000053568BB4244407000057566A0150E8????????8B8C244C070000568D9424800200005152E8????????8D8424BC0100005650E8????????8B9C2464070000568D4C24305351E8????????8D5424385652BF01000000E8????????83C43485C00F85ED0000008D44240C56508D8C2478020000568D942448030000518D8424180400005250E8????????8D8C24BC010000568D94"
+],
+"strs": []
+},
+{
+"rule": "BigDig_mpModMult",
+"desc": "BigDig mpModMult",
+"hex": [
+"8B44240C8B4C240881EC980100008D542400568BB424B00100005756505152E8????????8B8424C00100008B9424B40100008D3C3656508D4C2420575152E8????????8D44242C5750E8????????83C42C33C05F5E81C498010000C3"
+],
+"strs": []
+},
+{
+"rule": "BigDig_mpModulo",
+"desc": "BigDig mpModulo",
+"hex": [
+"8B44241081EC300300008B8C24380300008D542400568BB42440030000578BBC244C030000575056518D8424B00100005250E8????????8B9424540300008D4C2420575152E8????????8D44242C5650E8????????8D8C24CC0100005651E8????????83C43433C05F5E81C430030000C3"
+],
+"strs": []
+},
+{
+"rule": "BigDig_spModExpB",
+"desc": "BigDig spModExpB",
+"hex": [
+"538B5C24105556BE0000008085F37504D1EE75F88B6C24148BC5D1EE894424187448578B7C2420EB048B44241C5750508D44242850E8????????83C41085F374148B4C241C57558D5424245152E8????????83C410D1EE75D08B4424148B4C241C5F5E89085D33C05BC38B5424105E5D5B890233C0C3"
+],
+"strs": []
+},
+{
+"rule": "BigDig_spModInv",
+"desc": "BigDig spModInv",
+"hex": [
+"518B4C24105556BD0100000033F6578B7C2418896C240C85C97442538BC733D2F7F18BC78BF98BDA33D2F7F18BCB0FAFC603C58BEE8BF08B442410F7D885DB8944241075D785C05B7D138B44241C8B4C24142BC55F89015E33C05D59C38B5424145F5E33C0892A5D59C3"
+],
+"strs": []
+},
+{
+"rule": "BigDig_spModMult",
+"desc": "BigDig spModMult",
+"hex": [
+"8B44240C8B4C240883EC088D542400505152E8????????8B4424246A028D4C24105051E8????????8B542424890233C083C420C3"
+],
+"strs": []
+},
+{
+"rule": "CryptoPP_ApplyFunction",
+"desc": "CryptoPP ApplyFunction",
+"hex": [
+"518D41E4568B74240C83C1F050518B4C2418C744240C000000005156E8????????83C4108BC65E59C20800",
+"5153568BF1576A00C7442410000000008B46048B48048B5C31048D7C3104E8????????508BCFFF53108B4424188D560883C61C52568B74241C5056E8????????83C4108BC65F5E5B59C20800"
+],
+"strs": []
+},
+{
+"rule": "CryptoPP_RsaFunction",
+"desc": "CryptoPP RsaFunction",
+"hex": [
+"6AFF68????????64A100000000506489250000000081EC9C0000008B8424B000000053555633ED8BF1573BC589B424A8000000896C2410BF010000007418C706????????C74620????????897C241089AC24B40000008D4E04E8????????8D4E1089BC24B4000000E8????????8B06BB????????BF????????8B4804C70431????????8B168B42048B54241083CA028D48E089542410894C30FC895C2418897C",
+"6AFF68????????64A100000000506489250000000083EC088B44241C538B5C241C568BF15733C9897424103BC1894C240C747BC74604????????C7463C????????C74630????????C74634????????3BD97506894C2428EB0E8B43048B500C8D441A04894424288B563CC744240C070000008B4204C744303C????????8B563C8B4208C744303C????????8B563CC74638????????8B4204C744303C",
+"6AFF68????????64A100000000506489250000000083EC088B442418568BF15785C08974240CC7442408000000007463C74604????????C7463C????????C74630????????C74634????????8B463CC7442408070000008B4804C744313C????????8B563C8B4208C744303C????????8B4E3CC74638????????8B5104C744323C????????8B463C8B4808C744313C????????C706????????8D7E046A008BCF"
+],
+"strs": []
+},
+{
+"rule": "CryptoPP_Integer_constructor",
+"desc": "CryptoPP Integer constructor",
+"hex": [
+"8B4424085683F8088BF177098B1485????????EB3783F8107707BA10000000EB2B83F8207707BA20000000EB1F83F8407707BA40000000EB134850E8????????BA010000008BC883C404D3E28D049500000000891650E8????????8B4C240C894604C746080000000089088B0E8B460483C40449740F578D780433C0F3AB8BC65F5EC208008BC65EC20800",
+"6AFF68????????64A100000000506489250000000051568BF189742404C706????????6A08C744241400000000C7460802000000E8????????89460CC7461000000000C706????????8B460C83C404C74004000000008B4E0C8BC65EC701000000008B4C240464890D0000000083C410C3",
+"6AFF68????????64A100000000506489250000000051568BF15789742408C706????????8B7C241CC7442414000000008BCFE8????????83F80877098B1485????????EB3783F8107707BA10000000EB2B83F8207707BA20000000EB1F83F8407707BA40000000EB134850E8????????BA010000008BC883C404D3E285D289560876128D04950000000050E8????????83C404EB0233C089460C8B4F10894E10",
+"56578B7C240C8BF18BCFE8????????83F80877098B1485????????EB3783F8107707BA10000000EB2B83F8207707BA20000000EB1F83F8407707BA40000000EB134850E8????????BA010000008BC883C404D3E28D049500000000891650E8????????8B168946048B4F0883C404894E088B4F0485D2760D2BC88B3C01893883C0044A75F58BC65F5EC20400"
+],
+"strs": []
+},
+{
+"rule": "RijnDael_AES",
+"desc": "RijnDael AES",
+"hex": [
+"A56363C6847C7CF8"
+],
+"strs": []
+},
+{
+"rule": "RijnDael_AES_CHAR",
+"desc": "RijnDael AES (check2) [char]",
+"hex": [
+"637C777BF26B6FC53001672BFED7AB76CA82C97DFA5947F0ADD4A2AF9CA472C0"
+],
+"strs": []
+},
+{
+"rule": "ARIA_SB2",
+"desc": "Aria SBox 2",
+"hex": [
+"E24E54FC94C24ACC620D6A463C4D8BD15EFA64CBB497BE2BBC772E03D31959C1"
+],
+"strs": []
+},
+{
+"rule": "RijnDael_AES_CHAR_inv",
+"desc": "RijnDael AES S-inv [char]",
+"hex": [
+"48384700881733D28A560D8A924838470088570133D28A560A8A924838470088570233D28A56078A924838470088570333D28A56048A92"
+],
+"strs": []
+},
+{
+"rule": "RsaRef2_NN_modExp",
+"desc": "RsaRef2 NN_modExp",
+"hex": [
+"81EC1C0200005355568BB42430020000578BBC2444020000578D8424A40000005650E8????????8B9C244C02000057538D8C24B4000000568D94243C0100005152E8????????57538D84244C010000568D8C24D40100005051E8????????8D5424505752E8????????8B8424780200008BB424740200005056C744246001000000E8????????8D48FF83C4448BE9894C241885ED0F8CAF0000008D34AE897424"
+],
+"strs": []
+},
+{
+"rule": "RsaRef2_NN_modInv",
+"desc": "RsaRef2 NN_modInv",
+"hex": [
+"81ECA404000053568BB424BC040000578D8424??0000005650E8????????8D8C241C010000BF01000000565189BC24A0000000E8????????8B9424C8040000568D8424AC0100005250E8????????8B9C24D8040000568D4C242C5351E8????????8D5424345652E8????????83C43085C00F85ED0000008D44240C56508D8C24A0010000568D9424AC020000518D8424340300005250E8????????8D8C242C01"
+],
+"strs": []
+},
+{
+"rule": "RsaRef2_NN_modMult",
+"desc": "RsaRef2 NN_modMult",
+"hex": [
+"8B44240C8B4C240881EC080100008D542400568BB4242001000056505152E8????????8B84242C010000568D0C36508B8424280100008D54241C515250E8????????68080100008D4C242C6A0051E8????????83C4305E81C408010000C3"
+],
+"strs": []
+},
+{
+"rule": "RsaRef2_RsaPrivateDecrypt",
+"desc": "RsaRef2 RsaPrivateDecrypt",
+"hex": [
+"8B44241481EC840000008B8C2494000000568B3083C607C1EE033BCE760DB8060400005E81C484000000C3508B842498000000518D4C240C508D5424145152E8????????83C41485C00F858B00000039742404740DB8060400005E81C484000000C38A44240884C0756B8A4C2409B8020000003AC8755E8D4EFF3BC8760D8A54040884D27405403BC172F3403BC673458B9424??0000008BCE2BC8890A8D510B"
+],
+"strs": []
+},
+{
+"rule": "RsaRef2_RsaPrivateEncrypt",
+"desc": "RsaRef2 RsaPrivateEncrypt",
+"hex": [
+"8B4424148B54241081EC800000008D4A0B568B3083C607C1EE033BCE760DB8060400005E81C480000000C38BCEB8020000002BCAC64424040049C6442405013BC8762353558D69FE578BCD83C8FF8BD98D7C2412C1E902F3AB8BCB83E103F3AA8D45025F5D5B528B942494000000C6440408008D4404095250E8????????8B8C24A40000008B842498000000518B8C24980000008D54241456525051E8"
+],
+"strs": []
+},
+{
+"rule": "RsaRef2_RsaPublicDecrypt",
+"desc": "RsaRef2 RsaPublicDecrypt",
+"hex": [
+"8B44241481EC840000008B8C2494000000568B3083C607C1EE033BCE760DB8060400005E81C484000000C3508B842498000000518D4C240C508D5424145152E8????????83C41485C00F858E00000039742404740DB8060400005E81C484000000C38A44240884C0756E807C2409017567B8020000008D4EFF3BC8760DB2FF385404087505403BC172F58A4C04084084C975458B9424??0000008BCE2BC8890A"
+],
+"strs": []
+},
+{
+"rule": "RsaRef2_RsaPublicEncrypt",
+"desc": "RsaRef2 RsaPublicEncrypt",
+"hex": [
+"8B44241481EC84000000538B9C2498000000578B3883C7078D4B0BC1EF033BCF760E5FB8060400005B81C484000000C38BD7552BD356BE02000000C6442414008D6AFFC6442415023BEE76288B8424AC0000008D4C2413506A0151E8????????8A44241F83C40C84C074E188443414463BF572D88B9424A0000000538D4434195250C644342000E8????????8B8C24B40000008B8424A8000000518B8C24A800"
+],
+"strs": []
+},
+{
+"rule": "RsaEuro_NN_modInv",
+"desc": "RsaEuro NN_modInv",
+"hex": [
+"81ECA404000053568BB424BC040000578D44240C5650E8????????8D8C241C010000BF010000005651897C241CE8????????8B9424C8040000568D8424AC0100005250E8????????8B9C24D8040000568D8C24B00000005351E8????????8D9424B80000005652E8????????83C43085C00F85F80000008D8424??00000056508D8C24A0010000568D9424AC020000518D8424340300005250E8????????8D8C"
+],
+"strs": []
+},
+{
+"rule": "RsaEuro_NN_modMult",
+"desc": "RsaEuro NN_modMult",
+"hex": [
+"8B44240C8B4C240881EC080100008D542400568BB4242001000056505152E8????????8B84242C010000568D0C36508B8424280100008D54241C515250E8????????83C4245E81C408010000C3"
+],
+"strs": []
+},
+{
+"rule": "Miracl_Big_constructor",
+"desc": "Miracl Big constructor",
+"hex": [
+"568BF16A00E8????????83C40489068BC65EC3"
+],
+"strs": []
+},
+{
+"rule": "Miracl_mirvar",
+"desc": "Miracl mirvar",
+"hex": [
+"56E8????????8B881802000085C9740433C05EC38B888C00000085C9750E6A12E8????????83C40433C05EC38B80380200006A0150E8????????8BF083C40885F675025EC38D46048BC88BD083E1032BD183C20889108B44240885C0740A5650E8????????83C4088BC65EC3",
+"5657E8????????8BF08B862C02000085C074055F33C05EC38B561C428BC289561C83F8187D17C7448620170000008B864002000085C07405E8????????8B868C00000085C075166A12E8????????8B461C83C4044889461C5F33C05EC38B46186A018D0C850C00000051E8????????8BF883C40885FF750C8B461C5F4889461C33C05EC38D47048BD08BC883E2032BCA83C10889088B44240C85C0740A5750E8",
+"5657E8????????8BF08B861802000085C074055F33C05EC38B561C428BC289561C83F8187D17C7448620170000008B862C02000085C07405E8????????8B868C00000085C075166A12E8????????8B461C83C4044889461C5F33C05EC38B86A40200006A0150E8????????8BF883C40885FF750C8B461C5F4889461C33C05EC38D47048BC88BD083E1032BD183C20889108B44240C85C0740A5750E8"
+],
+"strs": []
+},
+{
+"rule": "Miracl_mirsys_init",
+"desc": "Miracl mirsys init",
+"hex": [
+"535557E8????????A3????????E8????????33DBA3????????3BC375065F5D33C05BC389581CA1????????BD01000000895820A1????????8B501C4289501CA1????????8B481CC74488201D0000008B15????????899A14020000A1????????8998700100008B0D????????8999780100008B15????????899A98010000A1????????8958148B4424143BC50F846C0500003D000000800F876105000050E8"
+],
+"strs": []
+},
+{
+"rule": "x509_public_key_infrastructure_cert",
+"desc": "",
+"hex": [
+"3082????3082????"
+],
+"strs": []
+},
+{
+"rule": "pkcs8_private_key_information_syntax_standard",
+"desc": "",
+"hex": [
+"3082????020100"
+],
+"strs": []
+},
+{
+"rule": "BASE64_table",
+"desc": "Look for Base64 table",
+"hex": [
+"4142434445464748494A4B4C4D4E4F505152535455565758595A6162636465666768696A6B6C6D6E6F707172737475767778797A303132333435363738392B2F"
+],
+"strs": []
+},
+{
+"rule": "Delphi_Random",
+"desc": "Look for Random function",
+"hex": [
+"5331DB6993????????05840808428993????????F7E289D05BC3",
+"8B05????????69C00584080883C0018905????????8BC98BC0480FAFC848C1E92089C8C3"
+],
+"strs": []
+},
+{
+"rule": "Delphi_RandomRange",
+"desc": "Look for RandomRange function",
+"hex": [
+"568BF28BD83BF37D0E8BC32BC6E8????????03C65E5BC38BC62BC3E8????????03C35E5BC3"
+],
+"strs": []
+},
+{
+"rule": "Delphi_FormShow",
+"desc": "Look for Form.Show function",
+"hex": [
+"538BD8B2018BC3E8????????8BC3E8????????5BC3",
+"534883EC204889CB4889D9B201E8????????4889D9E8????????4883C4205BC3"
+],
+"strs": []
+},
+{
+"rule": "Delphi_CompareCall",
+"desc": "Look for Compare string function",
+"hex": [
+"53565789C689D739D00F848F00000085F6746885FF746B8B46FC8B57FC29D0770201C252C1EA0274268B0E8B1F39D975584A74158B4E048B5F0439D9754B83C60883C7084A75E2EB0683C60483C7045A83E20374228B0E8B1F38D975414A741738FD753A4A741081E30000FF0081E10000FF0039D9752701C0EB238B57FC29D0EB1C8B46FC29D0EB155A38D9751038FD750CC1E910C1EB1038D9750238FD5F5E5BC3",
+"39D0743085D074228B48FC3B4AFC752401C901C801CAF7D9538B1C013B1C11750783C10478F331C05BC3",
+"415641555756534883EC204889D3483BCB75054833C0EB744885C975078B43FCF7D8EB684885DB75058B41FCEB5E8B79FC448B6BFC89FE413BF57E034489EEE8????????4989C64889D9E8????????4889C185F67E30410FB7060FB7112BC285C0752983FE01741E410FB746020FB751022BC285C075154983C6044883C10483EE0285F67FD0908BC7412BC54883C4205B5E5F415D415EC3"
+],
+"strs": []
+},
+{
+"rule": "Delphi_Copy",
+"desc": "Look for Copy function",
+"hex": [
+"5385C0742D8B58FC85DB74264A7C1B39DA7D1F29D385C97C1939D97F1101C28B442408E8????????EB1131D2EBE589D9EBEB8B442408E8????????5BC20400",
+"534883EC204889CB4489C04833C94885D274038B4AFC83F8017D054833C0EB0983E8013BC17E0289C84585C97D054833C9EB0A2BC8413BC97E034489C94989D84863C0488D144289C84C89C14189C0E8????????4889D84883C4205BC3"
+],
+"strs": []
+},
+{
+"rule": "Delphi_IntToStr",
+"desc": "Look for IntToStr function",
+"hex": [
+"558BEC81C400FFFFFF53568BF28BD8FF750CFF75088D8500FFFFFFE8????????8D9500FFFFFF8BC6E8????????EB0E8B0E8BC6BA????????E8????????8B06E8????????33D28AD33BC272E35E5B8BE55DC20800",
+"534883EC204889CB4885D27D104889D948F7DA41B001E8????????EB0B4889D94D33C0E8????????4889D84883C4205BC3"
+],
+"strs": []
+},
+{
+"rule": "Delphi_StrToInt",
+"desc": "Look for StrToInt function",
+"hex": [
+"535683C4F48BD88BD48BC3E8????????8BF0833C24007419895C2404C64424080B8D542404A1????????33C9E8????????8BC683C40C5E5BC3",
+"5556534883EC40488BEC4889CB4889D9488D553CE8????????89C6837D3C00741B48895D20C6452811488B0D????????488D55204D33C0E8????????89F0488D65405B5E5DC3"
+],
+"strs": []
+},
+{
+"rule": "Delphi_DecodeDate",
+"desc": "Look for DecodeDate (DecodeDateFully) function",
+"hex": [
+"558BEC83C4E85356894DF48955F88945FC8B5D08FF7510FF750C8D45E8E8????????8B4DEC85C97F248B45FC66C70000008B45F866C70000008B45F466C700000066C703000033D2E9F20000008BC1BE0700000099F7FE426689134966BB010081F9B13A02007C1381E9B13A02006681C3900181F9B13A02007DED8D45F2508D45F066BAAC8E91E8????????66837DF004750A66FF4DF0668145F2AC8E666B45F0646603D88D45F2508D4DF00FB745F266BAB505E8????????668B45F0C1E0026603D88D45F2508D4DF00FB745F266BA6D01E8????????66837DF004750A66FF4DF0668145F26D0166035DF08BC3E8????????8BD033C08AC28D04408D34C5????????66B801000FB7C8668B4C4EFE66894DF0668B4DF2663B4DF0720B668B4DF066294DF240EBDF8B4DFC6689198B4DF8668901668B45F2408B4DF46689018BC25E5B8BE55DC20C00",
+"5541555756534883EC30488BEC4889D34C89C64C89CFE8????????488BC848C1E92085C97F2366C703000066C706000066C7070000488B858000000066C70000004833C0E9190100004C8B858000000041C7C1070000008BC19941F7F96683C2016641891083E9016641BD010081F9B13A02007C1481E9B13A0200664181C5900181F9B13A02007DEC9066BAAC8E4C8D452C4C8D4D2EE8????????66837D2C04750B66836D2C016681452EAC8E666B452C64664403E80FB74D2E66BAB5054C8D452C4C8D4D2EE8????????480FB7452C03C003C0664403E80FB74D2E66BA6D014C8D452C4C8D4D2EE8????????66837D2C04750B66836D2C016681452E6D016644036D2C4489E9E8????????488D0D????????480FB6D0488D1452488D14D166B901004C0FB7C14E0FB74442FE664489452C4C0FB7452E66443B452C72104C0FB7452C664429452E66"
+],
+"strs": []
+},
+{
+"rule": "Unknown_Random",
+"desc": "Look for Random function",
+"hex": [
+"558BEC528B45086915????????05840808428915????????F7E28BC25AC9C20400"
+],
+"strs": []
+},
+{
+"rule": "VC6_Random",
+"desc": "Look for Random function",
+"hex": [
+"A1????????69C0FD43030005C39E2600A3????????C1F81025FF7F0000C3"
+],
+"strs": []
+},
+{
+"rule": "VC8_Random",
+"desc": "Look for Random function",
+"hex": [
+"E8????????8B481469C9FD43030081C1C39E26008948148BC1C1E81025FF7F0000C3"
+],
+"strs": []
+},
+{
+"rule": "DCP_RIJNDAEL_Init",
+"desc": "Look for DCP RijnDael Init",
+"hex": [
+"558BEC51535657894DFC8BFA8BD88B7508568BD78B4DFC8BC3E8????????8BD78B4DFC8BC38B38FF57??85F675258D433833C9BA10000000E8????????8D4B388D53388BC38B30FF56??8BC38B10FF52??EB168D53388BC6B910000000E8????????8BC38B10FF52??5F5E5B595DC20400"
+],
+"strs": []
+},
+{
+"rule": "DCP_RIJNDAEL_EncryptECB",
+"desc": "Look for DCP RijnDael EncryptECB",
+"hex": [
+"5356575583C4B4890C248D7424088D7C2428807830007516B9????????B201A1????????E8????????E8????????8B0A890F8BCA83C1048B098D5F04890B8BCA83C1088B098D5F08890B83C20C8B128D4F0C89118B505883EA0285D20F823B010000428954240433D28B0F8BDAC1E302334CD85C890E8D4F048B09334CD8608D6E04894D008D4F088B09334CD8648D6E08894D008D4F0C8B09334CD8688D5E0C890B33C98A0E8D0C8D"
+],
+"strs": []
+},
+{
+"rule": "DCP_BLOWFISH_Init",
+"desc": "Look for DCP Blowfish Init",
+"hex": [
+"535657558BF28BF88BCFB201A1????????E8????????8BD88BC38B10FF52348BC6E8????????508BC6E8????????8BD08BC3598B30FF563C8B433C85C0790383C007C1F803E8????????8BF08BD68BC38B08FF51408B47408B6B3C3BC57D0F6A008BC88BD68BC78B38FF5730EB0D6A008BD68BCD8BC78B38FF57308B533C85D2790383C207C1FA038BC6B9FF000000E8????????8B533C85D2790383C207C1FA038BC6E8????????8BC3E8????????5D5F5E5BC3"
+],
+"strs": []
+},
+{
+"rule": "DCP_BLOWFISH_EncryptCBC",
+"desc": "Look for DCP Blowfish EncryptCBC",
+"hex": [
+"558BEC83C4F0535657894DF88955FC8BD8807B34007516B9????????B201A1????????E8????????E8????????8B7D0885FF790383C707C1FF0385FF7E56BE010000006A088B45FC8BD64AC1E20303C28D4DF08D5354E8????????8D4DF08D55F08BC3E8????????8B55F88BC648C1E00303D08D45F0B908000000E8????????8D53548D45F0B908000000E8????????464F75AF8B750881E60700008079054E83CEF84685F674268D4DF08D53548BC3E8????????568B4DF8034D082BCE8B55FC0355082BD68D45F0E8????????8D45F0B9FF000000BA08000000E8????????5F5E5B8BE55DC20400"
+],
+"strs": []
+},
+{
+"rule": "DCP_DES_Init",
+"desc": "Look for DCP Des Init",
+"hex": [
+"558BEC51535657894DFC8BFA8BD88B7508568BD78B4DFC8BC3E8FEF9FFFF8BD78B4DFC8BC38B38FF575C85F675258D433833C9BA08000000E8F3A9FAFF8D4B388D53388BC38B30FF566C8BC38B10FF5248EB168D53388BC6B908000000E86EA7FAFF8BC38B10FF52485F5E5B595DC20400",
+"558BEC51535657894DFC8BFA8BD88B7508568BD78B4DFC8BC3E8EED4FFFF8BD78B4DFC8BC38B38FF577485F6752B8D4340B9FF000000BA08000000E8????????8D4B408D53408BC38B30FF96840000008BC38B10FF5258EB168D53408BC6B908000000E8????????8BC38B10FF52585F5E5B595DC20400"
+],
+"strs": []
+},
+{
+"rule": "DCP_DES_EncryptECB",
+"desc": "Look for DCP Des EncryptECB",
+"hex": [
+"538078??007516B9??????00B201A1??????00E8??????FFE8??????FF8D58??53E8????FFFF5BC3"
+],
+"strs": []
+},
+{
+"rule": "Chacha_128_constant",
+"desc": "Look for 128-bit key Chacha stream cipher constant",
+"hex": [],
+"strs": [
+"expand 16-byte k"
+]
+},
+{
+"rule": "Chacha_256_constant",
+"desc": "Look for 256-bit key Chacha stream cipher constant",
+"hex": [],
+"strs": [
+"expand 32-byte k",
+"expand 3",
+"2-byte k"
+]
+},
+{
+"rule": "ecc_order",
+"desc": "Look for known Elliptic curve orders",
+"hex": [
+"FFFFFFFFFFFFFFFFFFFFFFFE26F2FC170F69466A74DEFD8D",
+"FFFFFFFFFFFFFFFFFFFFFFFF99DEF836146BC9B1B4D22831",
+"010000000000000000000000000001DCE8D2EC6184CAF0A971769FB1F7",
+"FFFFFFFFFFFFFFFFFFFFFFFFFFFF16A2E0B8F03E13DD29455C5C2A3D",
+"FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141",
+"FFFFFFFF00000000FFFFFFFFFFFFFFFFBCE6FAADA7179E84F3B9CAC2FC632551",
+"FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFC7634D81F4372DDF581A0DB248B0A77AECEC196ACCC52973",
+"01000000FFFFFFFFFE5BFEFF02A4BD5305D8A10908D83933487D9D2953A7ED73"
+],
+"strs": []
+},
+{
+"rule": "SHA3_constants",
+"desc": "SHA-3 (Keccak) round constants",
+"hex": [
+"0080008000000080",
+"0A00008000000080",
+"8080000000000080",
+"8B00000000000080",
+"8280000000000000",
+"8980000000000080",
+"0880008000000080",
+"0980008000000000",
+"0280000000000080",
+"0A00008000000000",
+"0380000000000080",
+"8B80000000000000",
+"0100008000000000",
+"0A80000000000000",
+"0980000000000080",
+"8000000000000080",
+"8800000000000000",
+"8B80008000000000",
+"8A00000000000000",
+"8180008000000080",
+"0100000000000000",
+"8A80000000000080"
+],
+"strs": []
+},
+{
+"rule": "SHA3_interleaved",
+"desc": "SHA-3 (Keccak) interleaved round constants",
+"hex": [
+"010000008B800000",
+"0000000081000080",
+"0000000088000080",
+"000000000B000000",
+"0100000000800000",
+"010000008B000000",
+"0100000082800000",
+"0000000003800000",
+"010000008A000080",
+"0000000082800080",
+"0000000003800080",
+"000000008B000080",
+"0000000083000000",
+"000000000A000000",
+"0000000080800080",
+"0100000082000080",
+"010000000B000080",
+"0100000088800080",
+"0000000008000080",
+"0100000000000000",
+"0000000089000000",
+"0100000081000080"
+],
+"strs": []
+},
+{
+"rule": "SipHash_big_endian_constants",
+"desc": "Look for SipHash constants in big endian",
+"hex": [],
+"strs": [
+"uespemos",
+"modnarod",
+"arenegyl",
+"setybdet"
+]
+}
+],
+"comp_rules": [
+{
+"rule": "HasTaggantSignature",
+"desc": "TaggantSignature Check",
+"hex": [
+"54414747????????????0000??003082????06092A864886F70D010702A082????3082????0201013109300706052B0E03021A3082????06092A864886F70D010701A082????0482??????000100????",
+"06092A86"
+],
+"strs": []
+},
+{
+"rule": "HasDigitalSignature",
+"desc": "DigitalSignature Check",
+"hex": [
+"????????000202003082????06092A864886F70D010702A082????3082????020101310B300906052B0E03021A05003068060A2B060104018237020104A05A30583033060A2B06010401823702010F3025030100A020A21E801C003C003C003C004F00620073006F006C006500740065003E003E003E3021300906052B0E03021A05000414",
+"????????000202003082????06092A864886F70D010702A082????3082????020101310B300906052B0E03021A050030??060A2B060104018237020104A0??30??30??060A2B06010401823702010F30??030100A0??A2??80003021300906052B0E03021A05000414",
+"????????000202003082????06092A864886F70D010702A082????3082????020101310E30??06????864886F70D020505003067060A2B060104018237020104A05930573033060A2B06010401823702010F3025030100A020A21E801C003C003C003C004F00620073006F006C006500740065003E003E003E3020300C06082A864886F70D0205050004",
+"????????000202003082????06092A864886F70D010702A082????3082????020101310F30??06????864801650304020105003078060A2B060104018237020104A06A30683033060A2B06010401823702010F3025030100A020A21E801C003C003C003C004F00620073006F006C006500740065003E003E003E3031300D0609608648016503040201050004"
+],
+"strs": []
+},
+{
+"rule": "HasModified_DOS_Message",
+"desc": "DOS Message Check",
+"hex": [],
+"strs": [
+"This program must be run under Win32",
+"This program cannot be run in DOS mode",
+"This program requires Win32",
+"This program must be run under Win64"
+]
+},
+{
+"rule": "HasRichSignature",
+"desc": "Rich Signature Check",
+"hex": [],
+"strs": [
+"Rich"
+]
+},
+{
+"rule": "IsGoLink",
+"desc": "www.GoDevTool.com",
+"hex": [
+"476F4C696E6B"
+],
+"strs": []
+},
+{
+"rule": "borland_cpp",
+"desc": "Borland C++",
+"hex": [
+"595F6A00E8????????5968????????6A00E8????????A3????????6A00E9????????E9????????33C0A0????????C3A1????????C3",
+"A1????????C1E002A3????????526A00E8????????8BD0E8????????5AE8????????E8????????6A00E8????????5968????????6A00E8????????A3????????6A00E9????????E9????????33C0A0????????C3A1????????C3",
+"6A00E8????????A3????????6A00E9????????E9????????33C0A0????????C3A1????????C3"
+],
+"strs": []
+},
+{
+"rule": "borland_delphi",
+"desc": "Borland Delphi 2.0 - 7.0 / 2005 - 2007",
+"hex": [
+"538BD833C0A3????????6A??E8??????FFA3????????A1????????A3????????33C0A3????????33C0A3",
+"538BD833C0A3????????6A??E8????????A3????????A1????????A3????????33C0A3????????33C0A3????????8D4308A3????????E8????????BA????????8BC3E8????????5BC3",
+"534883EC204889CBC705????????????????4833C9E8????????488905????????488B05????????488905????????48????????????????????48????????????????????488D4310488905????????488D05??FCFFFF488905????????E8????????4889D9488D15????????E8????????4883C4205BC3",
+"506A00E8????????BA????????528905????????894204C7420800000000C7420C00000000E8????????5A58E8????????C3",
+"E8????????6A??E8????????8905????????E8????????8905????????C705????????0A??????B8????????C3",
+"506A00E8????FFFFBA????????528905????????894204E8????????5A58E8????????C3558BEC33C0",
+"506A??E8????FFFFBA????????528905????????894204C74208????????C7420C????????E8????????5A58E8????????C3"
+],
+"strs": []
+},
+{
+"rule": "free_pascal",
+"desc": "Free Pascal",
+"hex": [
+"5589E583????895DFCB8????????50E8????????A0????????84C0750C6A00E8????????A3????????A1????????A3",
+"5589E553B8????????50E8????????803D????????00750C6A00E8????????A3????????A1????????A3????????B8",
+"5589E583EC04895DFCB8????????50E8????????E8????????A0????????84C07505E8????????C705"
+],
+"strs": []
+},
+{
+"rule": "borland_delphi_dll",
+"desc": "Borland Delphi DLL",
+"hex": [
+"BA????????837D0C0175??5052C605??????????8B4D08890D????????894A04",
+"558BEC83C4??B8????????E8????FFFFE8????FFFF8D4000"
+],
+"strs": []
+},
+{
+"rule": "borland_component",
+"desc": "Borland Component",
+"hex": [
+"E9??????FF8D4000"
+],
+"strs": []
+},
+{
+"rule": "PureBasic",
+"desc": "",
+"hex": [
+"558BEC6A0068001000006A??FF15????????A3????????C705????????00000000C705????????10000000A1????????506A??8B0D????????51FF15????????A3????????5DC3CCCCCCCCCCCCCCCCCC",
+"68????0000680000000068??????00E8??????0083C40C6800000000E8??????00A3??????00680000000068001000006800000000E8??????00A3"
+],
+"strs": [
+"\\x00MSVCRT.dll\\x00",
+"\\x00CRTDLL.dll\\x00"
+]
+},
+{
+"rule": "PureBasicDLL",
+"desc": "",
+"hex": [
+"837C24080175??8B442404A3??????10E8"
+],
+"strs": []
+},
+{
+"rule": "PureBasic4xDLL",
+"desc": "",
+"hex": [
+"837C240801750E8B442404A3??????10E822000000837C2408027500837C2408007505E8??000000837C2408037500B801000000C20C00680000000068001000006800000000E8??0F0000A3"
+],
+"strs": []
+},
+{
+"rule": "Cygwin",
+"desc": "",
+"hex": [],
+"strs": [
+"cygwin1.dll",
+"cygwin_internal",
+"cygwin_detach_dll"
+]
+},
+{
+"rule": "MinGW_1",
+"desc": "",
+"hex": [],
+"strs": [
+"msvcrt.dll",
+"Mingw-w64 runtime failure:",
+"-LIBGCCW32-EH-3-SJLJ-GTHR-MINGW32",
+"_mingw32_init_mainargs",
+"mingw32",
+"-LIBGCCW32-EH-2-SJLJ-GTHR-MINGW32",
+"-GCCLIBCYGMING-EH-TDM1-SJLJ-GTHR-MINGW32",
+"Mingw runtime failure:"
+]
+},
+{
+"rule": "FASM",
+"desc": "http://flatassembler.net",
+"hex": [
+"5589E583EC1C8D45E46A1C50FF7508FF15????????8B45E8C9C20400"
+],
+"strs": []
+},
+{
+"rule": "AutoIt",
+"desc": "www.autoitscript.com/site/autoit/",
+"hex": [],
+"strs": [
+"AutoIt Error",
+"Missing right bracket ')' in expression.",
+"Missing operator in expression.",
+"Unbalanced brackets in expression.",
+"Error parsing function call.",
+">>>AUTOIT NO CMDEXECUTE<<<",
+"#requireadmin",
+"#OnAutoItStartRegister",
+"#notrayicon",
+"Cannot parse #include"
+]
+},
+{
+"rule": "PellesC",
+"desc": "www.smorgasbordet.com/pellesc",
+"hex": [],
+"strs": [
+" -- terminating\\x0D\\x0A\\x00 -- terminating\\x0A\\x00CRT: \\x00unexpected error\\x00"
+]
+},
+{
+"rule": "QtFrameWork",
+"desc": "",
+"hex": [],
+"strs": [
+"\\x00Qt5Core.dll\\x00",
+"\\x00QtCore4.dll\\x00"
+]
+},
+{
+"rule": "masm32_tasm32",
+"desc": "MASM32 / TASM32",
+"hex": [
+"6A??E8????????A3"
+],
+"strs": []
+}
+],
+"antidebug_strs": [
+"sbiedll.dll",
+"dbghelp.dll",
+"api_log.dll",
+"dir_watch.dll",
+"pstorec.dll",
+"vmcheck.dll",
+"wpespy.dll",
+"HARDWARE\\\\Description\\\\System",
+"SystemBiosVersion",
+"QEMU",
+"Identifier",
+"VBOX",
+"SOFTWARE\\\\Oracle\\\\VirtualBox Guest Additions",
+"VideoBiosVersion",
+"VIRTUALBOX",
+"VMware",
+"VMXh",
+"Ven_VMware_",
+"Prod_VMware_Virtual_",
+"hgfs.sys",
+"mhgfs.sys",
+"prleth.sys",
+"prlfs.sys",
+"prlmouse.sys",
+"prlvideo.sys",
+"prl_pv32.sys",
+"vpc-s3.sys",
+"vmsrvc.sys",
+"vmx86.sys",
+"vmnet.sys",
+"vmicheartbeat",
+"vmicvss",
+"vmicshutdown",
+"vmicexchange",
+"vmdebug",
+"vmmouse",
+"vmtools",
+"VMMEMCTL",
+"vmx86",
+"vmware",
+"vpcbus",
+"vpc-s3",
+"vpcuhub",
+"msvmmouf",
+"xenevtchn",
+"xennet",
+"xennet6",
+"xensvc",
+"xenvdb",
+"XenVMM",
+"VBoxHook.dll",
+"VBoxService",
+"VBoxTray",
+"VBoxMouse",
+"VBoxGuest",
+"VBoxSF",
+"VBoxGuestAdditions",
+"VBOX HARDDISK",
+"00-05-69",
+"00:05:69",
+"000569",
+"00-50-56",
+"00:50:56",
+"005056",
+"00-0C-29",
+"00:0C:29",
+"000C29",
+"00-1C-14",
+"00:1C:14",
+"001C14",
+"08-00-27",
+"08:00:27",
+"080027",
+"\\\\\\\\.\\\\PhysicalDrive0",
+"SANDBOX",
+"\\\\SAMPLE",
+"\\\\VIRUS",
+"MALTEST",
+"TEQUILABOOMBOOM",
+"VIRUS",
+"MALWARE",
+"OLLYDBG",
+"WinDbgFrameClass",
+"SELECT Description FROM Win32_VideoController",
+"SELECT * FROM Win32_VideoController",
+"virtualbox graphics adapter",
+"vmware svga ii",
+"vm additions s3 trio32/64",
+"parallel",
+"remotefx",
+"cirrus logic",
+"matrox",
+"Kernel32.dll",
+"CheckRemoteDebuggerPresent",
+"IsDebuggerPresent",
+"OutputDebugString",
+"ContinueDebugEvent",
+"DebugActiveProcess",
+"procexp.exe",
+"procmon.exe",
+"processmonitor.exe",
+"wireshark.exe",
+"fiddler.exe",
+"windbg.exe",
+"ollydbg.exe",
+"winhex.exe",
+"processhacker.exe",
+"hiew32.exe",
+"\\\\\\\\.\\\\NTICE",
+"\\\\\\\\.\\\\SICE",
+"\\\\\\\\.\\\\Syser",
+"\\\\\\\\.\\\\SyserBoot",
+"\\\\\\\\.\\\\SyserDbgMsg",
+"Software\\\\Microsoft\\\\Windows\\\\CurrentVersion",
+"RegQueryValue",
+"55274-640-2673064-23950",
+"76487-337-8429955-22614",
+"76487-640-1457236-23837",
+"SbieDLL.dll",
+"76487-644-3177037-23510",
+"VBoxService.exe",
+"vmware.exe",
+"vmware-authd.exe",
+"vmware-hostd.exe",
+"vmware-tray.exe",
+"vmware-vmx.exe",
+"vmnetdhcp.exe",
+"vpxclient.exe",
+"HARDWARE\\\\DESCRIPTION\\\\System",
+"HARDWARE\\\\DESCRIPTION\\\\System\\\\BIOS",
+"SystemManufacturer",
+"Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Uninstall\\\\",
+"SOFTWARE\\\\Policies\\\\Microsoft\\\\Windows Defender",
+"RegSetValue",
+"AntiVirusDisableNotify",
+"DontReportInfectionInformation",
+"DisableAntiSpyware",
+"RunInvalidSignatures",
+"AntiVirusOverride",
+"CheckExeSignatures",
+"blackd.exe",
+"blackice.exe",
+"lockdown.exe",
+"lockdown2000.exe",
+"taskkill.exe",
+"tskill.exe",
+"smc.exe",
+"sniffem.exe",
+"zapro.exe",
+"zlclient.exe",
+"zonealarm.exe",
+"SOFTWARE\\\\Microsoft\\\\Security Center",
+"UACDisableNotify",
+"FirewallPolicy",
+"EnableFirewall",
+"FirewallDisableNotify",
+"netsh firewall add allowedprogram",
+"DisableRegistryTools",
+"DisableRegedit",
+"EnableExecuteProtectionSupport",
+"NtSetInformationProcess",
+"VirtualProctectEx",
+"SetProcessDEPPolicy",
+"ZwProtectVirtualMemory",
+"DisableTaskMgr",
+"OpenProcess",
+"VirtualAllocEx",
+"NtWriteVirtualMemory",
+"WriteProcessMemory",
+"CreateRemoteThread",
+"CreateThread",
+"Shell32.dll",
+"ShellExecute",
+"WinExec",
+"CreateProcess",
+"SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run",
+"SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\RunOnce",
+"SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\RunServices",
+"SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Winlogon",
+"SOFTWARE\\\\Microsoft\\\\Active Setup\\\\Installed Components\\\\",
+"SOFTWARE\\\\Microsoft\\\\WindowsNT\\\\CurrentVersion\\\\Windows",
+"comfile\\\\shell\\\\open\\\\command",
+"piffile\\\\shell\\\\open\\\\command",
+"exefile\\\\shell\\\\open\\\\command",
+"txtfile\\\\shell\\\\open\\\\command",
+"win.ini",
+"system.ini",
+"Start Menu\\\\Programs\\\\Startup",
+"SOFTWARE\\\\Classes\\\\PROTOCOLS\\\\Handler",
+"SOFTWARE\\\\Classes\\\\PROTOCOLS\\\\Filter",
+"drivers\\\\etc\\\\hosts",
+"Advapi32.dll",
+"CreateService",
+"ControlService",
+"StartService",
+"QueryServiceStatus",
+"DllCanUnloadNow",
+"DllGetClassObject",
+"DllInstall",
+"DllRegisterServer",
+"DllUnregisterServer",
+"Ws2_32.dll",
+"System.Net",
+"wsock32.dll",
+"WSAStartup",
+"sendto",
+"recvfrom",
+"WSASendTo",
+"WSARecvFrom",
+"UdpClient",
+"Mswsock.dll",
+"bind",
+"accept",
+"GetAcceptExSockaddrs",
+"AcceptEx",
+"WSAAccept",
+"WSASocket",
+"TcpListener",
+"AcceptTcpClient",
+"listen",
+".no-ip.org",
+".publicvm.com",
+".linkpc.net",
+".dynu.com",
+".dynu.net",
+".afraid.org",
+".chickenkiller.com",
+".crabdance.com",
+".ignorelist.com",
+".jumpingcrab.com",
+".moo.com",
+".strangled.com",
+".twillightparadox.com",
+".us.to",
+".strangled.net",
+".info.tm",
+".homenet.org",
+".biz.tm",
+".continent.kz",
+".ax.lt",
+".system-ns.com",
+".adultdns.com",
+".craftx.biz",
+".ddns01.com",
+".dns53.biz",
+".dnsapi.info",
+".dnsd.info",
+".dnsdynamic.com",
+".dnsdynamic.net",
+".dnsget.org",
+".fe100.net",
+".flashserv.net",
+".ftp21.net",
+"FirewallAPI.dll",
+"System.Net.Mail",
+"SmtpClient",
+"MAIL FROM:",
+"RCPT TO:",
+"CDO.Message",
+"cdoSMTPServer",
+"cdoSendUsingMethod",
+"cdoex.dll",
+"/cdo/configuration/smtpserver",
+"PeerCollabExportContact",
+"PeerCollabGetApplicationRegistrationInfo",
+"PeerCollabGetEndpointName",
+"PeerCollabGetEventData",
+"PeerCollabGetInvitationResponse",
+"PeerCollabGetPresenceInfo",
+"PeerCollabGetSigninOptions",
+"PeerCollabInviteContact",
+"PeerCollabInviteEndpoint",
+"PeerCollabParseContact",
+"PeerCollabQueryContactData",
+"PeerCollabRefreshEndpointData",
+"PeerCollabRegisterApplication",
+"PeerCollabRegisterEvent",
+"PeerCollabSetEndpointName",
+"PeerCollabSetObject",
+"PeerCollabSetPresenceInfo",
+"PeerCollabSignout",
+"PeerCollabUnregisterApplication",
+"PeerCollabUpdateContact",
+"tor\\\\hidden_service\\\\private_key",
+"tor\\\\hidden_service\\\\hostname",
+"tor\\\\lock",
+"tor\\\\state",
+"NICK",
+"PING",
+"JOIN",
+"USER",
+"PRIVMSG",
+"wininet.dll",
+"InternetConnect",
+"InternetOpen",
+"InternetOpenUrl",
+"InternetReadFile",
+"InternetWriteFile",
+"HttpOpenRequest",
+"HttpSendRequest",
+"IdHTTPHeaderInfo",
+"urlmon.dll",
+"URLDownloadToFile",
+"URLDownloadToCacheFile",
+"URLOpenStream",
+"URLOpenPullStream",
+"Wininet.dll",
+"FtpGetCurrentDirectory",
+"FtpGetFile",
+"FtpPutFile",
+"FtpSetCurrentDirectory",
+"FtpOpenFile",
+"FtpGetFileSize",
+"FtpDeleteFile",
+"FtpCreateDirectory",
+"FtpRemoveDirectory",
+"FtpRenameFile",
+"FtpDownload",
+"FtpUpload",
+"FtpGetDirectory",
+"socket",
+"send",
+"WSASend",
+"WSAConnect",
+"connect",
+"closesocket",
+"WSACleanup",
+"Dnsapi.dll",
+"GetHostEntry",
+"getaddrinfo",
+"gethostbyname",
+"WSAAsyncGetHostByName",
+"DnsQuery",
+"ssleay32.dll",
+"libeay32.dll",
+"libssl32.dll",
+"IdSSLOpenSSL",
+"Crypt32.dll",
+"SystemTimeToFileTime",
+"GetSystemTime",
+"GetSystemTimeAsFileTime",
+"CryptCreateHash",
+"CryptAcquireContext",
+"CryptHashData",
+"OpenCL.dll",
+"nvcuda.dll",
+"opengl32.dll",
+"cpuminer 2.2.2X-Mining-Extensions",
+"cpuminer 2.2.3X-Mining-Extensions",
+"Ufasoft bitcoin-miner/0.20",
+"bitcoin",
+"stratum",
+"software\\\\microsoft\\\\systemcertificates\\\\spc\\\\certificates",
+"CertOpenSystemStore",
+"SeDebugPrivilege",
+"AdjustTokenPrivileges",
+"Gdi32.dll",
+"User32.dll",
+"BitBlt",
+"GetDC",
+"checkip.dyndns.org",
+"whatismyip.org",
+"whatsmyipaddress.com",
+"getmyip.org",
+"getmyip.co.uk",
+"SOFTWARE\\\\Vitalwerks\\\\DUC",
+"j.maxmind.com",
+"GetAsyncKeyState",
+"GetKeyState",
+"MapVirtualKey",
+"GetKeyboardType",
+"LsaEnumerateLogonSessions",
+"SamIConnect",
+"SamIGetPrivateData",
+"SamQueryInformationUse",
+"CredEnumerateA",
+"CredEnumerateW",
+"software\\\\microsoft\\\\internet account manager",
+"software\\\\microsoft\\\\identitycrl\\\\creds",
+"Security\\\\Policy\\\\Secrets",
+"winmm.dll",
+"waveInStart",
+"waveInReset",
+"waveInAddBuffer",
+"waveInOpen",
+"waveInClose",
+"signons.sqlite",
+"signons3.txt",
+"secmod.db",
+"cert8.db",
+"key3.db",
+"VNCPassView",
+"CryptUnprotectData",
+"abe2869f-9b47-4cd9-a358-c22904dba7f7",
+"packet.dll",
+"npf.sys",
+"wpcap.dll",
+"winpcap.dll",
+"OpenThread",
+"QueueUserAPC",
+"autorun.inf",
+"desktop.ini",
+"desktop.lnk",
+"netapi32.dll",
+"NetShareGetInfo",
+"NetShareEnum",
+"ultravnc.ini",
+"StartVNC",
+"StopVNC",
+"SYSTEM\\\\CurrentControlSet\\\\Control\\\\Terminal Server",
+"EnableAdminTSRemote",
+"net start termservice",
+"sc config termservice start",
+"software\\\\microsoft\\\\telnetserver",
+"avicap32.dll",
+"capCreateCaptureWindow",
+"SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Hotfix",
+"CreateMutex",
+"advapi32.dll",
+"RegQueryValueExA",
+"RegOpenKeyExA",
+"RegCloseKey",
+"RegSetValueExA",
+"RegCreateKeyA",
+"DuplicateTokenEx",
+"OpenProcessToken",
+"LookupPrivilegeValueA",
+"kernel32.dll",
+"GetPrivateProfileIntA",
+"GetPrivateProfileStringA",
+"WritePrivateProfileStringA",
+"WriteFile",
+"SetFilePointer",
+"ReadFile",
+"DeleteFileA",
+"CreateFileA",
+"FindFirstFileA",
+"MoveFileExA",
+"FindClose",
+"SetFileAttributesA",
+"CopyFile",
+"user32.dll",
+"UnhookWindowsHookEx",
+"SetWindowsHookExA",
+"CallNextHookEx",
+"SOFTWARE\\\\\\\\Oracle\\\\\\\\VirtualBox Guest Additions",
+"wine_get_unix_file_name",
+"vmmouse.sys",
+"VMware Virtual IDE Hard Drive",
+"SYSTEM\\\\ControlSet001\\\\Services\\\\Disk\\\\Enum",
+"SYSTEM\\\\\\\\ControlSet001\\\\\\\\Services\\\\\\\\Disk\\\\\\\\Enum",
+"vmhgfs.sys",
+"vmci",
+"VMTools",
+"vmware2",
+"vmount2",
+"vmusrvc",
+"vmsrvc",
+"vboxservice",
+"vboxtray",
+"xenservice"
+],
+"all_cmp": [
+{
+"fmt": "elf",
+"sig": "6000000048????????????????????????????????????????????7C08????????9001????????9421????????BDC1????????3D????????????902B????????3D????????????39AD????????3960????????800B????????3D????????????90",
+"off": "ELF.getSectionFileOffset(1",
+"names": [
+"compiler_VBCC.4"
+]
+},
+{
+"fmt": "elf",
+"sig": "6000000048????????????????????????????????????????????7C08????????9001????????9421????????BDC1????????3D????????????902B????????3D????????????39AD????????3960????????800B????????3D????????????90",
+"off": "nOffset",
+"names": [
+"VBCC.4"
+]
+},
+{
+"fmt": "msdos",
+"sig": "00000000",
+"off": "nId + 40",
+"names": [
+"compiler_Free_Pascal_GO32.1"
+]
+},
+{
+"fmt": "msdos",
+"sig": "02000000FFFFF0FF000000000001F0FF1C00000000000000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "02000000FFFFF0FFFEFF00000001F0FF1C0000000000924B",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "02000000FFFFF0FFFEFF00000001F0FF1C00000020202020",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "02000000FFFFF0FFFEFF00000001F0FF1C0000004D455353",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "02000000FFFFF0FFFEFF????????0001F0FF1C00000000000000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "02000010FFFFF0FFFEFF00000001F0FF1C00000000000000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "02008F0DAAAAF0FFFEFF00000001F0FF1C0000000000524F",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "0200????????FFFFF0FF648400000001F0FF1C00000000000000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "0200????????FFFFF0FFFEFF00000001F0FF1C00000000000000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "0200AAAAFFFFF0FF000000000001F0FF1C00000050484158",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "0200AAAAFFFFF0FFFEFF00000001F0FF0000454C49544500",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "0200D70DFFFFF0FFFEFF00000001F0FF1C00005472696C6C",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "040000100010F0FFFEFF00000001F0FF????000000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "04000100FFFFF0FFFEFFAAAAAA0200001C000000AA020000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "0400AAAAFFFF0000FEFF00000001F0FF4000000053545542",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "0500AAAAFFFFF0FFFEFF00000001F0FF1C00000000000000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "071F81C5????????8ED5BC????????34ED33FF34F633D234DB33C0EA????????????????",
+"off": "end - 28",
+"names": [
+"packer_PACK_NoddegamrA.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "18000000FFFFF0FFFEFF00000001F0FF1C00000020202020",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "2000AA00FFFFAAAA00AA00000001F0FF0000000000000000",
+"off": "0x8",
+"names": [
+"converter_com2exe.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "33C08706????????CB833E????????007501CBA1????????E9B5FE",
+"off": "nTail",
+"names": [
+"compiler_Borland_Pascal.4"
+]
+},
+{
+"fmt": "msdos",
+"sig": "454C49544500",
+"off": "26",
+"names": [
+"packer_ExeLITE.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "59193164",
+"off": "0x1C",
+"names": [
+"sfx_C64S.1"
+]
+},
+{
+"fmt": "msdos",
+"sig": "6B00010000000300",
+"off": "2",
+"names": [
+"compiler_GFA-BASIC.4"
+]
+},
+{
+"fmt": "msdos",
+"sig": "8CD02EA3????????8ED88EC08CCB39D87518B44ABB0010CD21730FB440BB0200BA????????B91400CD21EB49BF????????B9????????29F930C0FCF3AA",
+"off": "nEntry",
+"names": [
+"compiler_Smaller_C.4"
+]
+},
+{
+"fmt": "msdos",
+"sig": "B9????????39FE2E31154747EB",
+"off": "nOffset",
+"names": [
+"UnPackStop.2",
+"protector_UnPackStop.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "BF????????E2????A541B9????????2E31154747E2",
+"off": "nOffset",
+"names": [
+"UnPackStop.2",
+"protector_UnPackStop.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "D1EDFECA7505AD8BE8B210C3",
+"off": "code",
+"names": [
+"packer_PACK_NoddegamrA.2"
+]
+},
+{
+"fmt": "msdos",
+"sig": "E834008CD02EA3????????8ED88EC08CCB39D87514B44ABB0010CD21730BB4090E1FBA????????CD21EB63BF????????B9????????29F930C0FCF3AA",
+"off": "nEntry",
+"names": [
+"compiler_Smaller_C.4"
+]
+},
+{
+"fmt": "msdos",
+"sig": "E8????????8E9E????????8B9E????????8B47048986????????9A????????????????90DBE332E488A6????????9A????????????????90D9BE",
+"off": "nInit",
+"names": [
+"compiler_RM_FORTRAN.4"
+]
+},
+{
+"fmt": "msdos",
+"sig": "E98500CD21B8004BBA2700BB1801CD21B44DCD21B44CCD21",
+"off": "0x30",
+"names": [
+"compiler_GFA-BASIC.4"
+]
+},
+{
+"fmt": "msdos",
+"sig": "E9????????A3????????FF36????????C706????????????????C38B36????????8B3E????????3BF77407FF1483C602EBF5",
+"off": "nInit",
+"names": [
+"compiler_Topspeed_C.4"
+]
+},
+{
+"fmt": "msdos",
+"sig": "FB83C4065881E71F0081C79600",
+"off": "nTail",
+"names": [
+"compiler_Borland_Pascal.4"
+]
+},
+{
+"fmt": "pe",
+"sig": "02010000",
+"off": "PE.resource[i].Offset",
+"names": [
+"Adobe Flash Player installer.1",
+"installer_Adobe_Flash_Player_installer.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "12345678",
+"off": "PE.resource[i].Offset",
+"names": [
+"packer_py2exe.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "135D658C",
+"off": "nOffset",
+"names": [
+"InstallShield.1",
+"installer_InstallShield.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "23785D23B6A5F31943F3400226D111C7",
+"off": "nOffset",
+"names": [
+"Borland C++.4",
+"Delphi.4",
+"compiler_Borland_C++.6",
+"compiler_Delphi.4"
+]
+},
+{
+"fmt": "pe",
+"sig": "263D4F38C28237B8F3244203179B3A83",
+"off": "nOffset",
+"names": [
+"Borland C++.4",
+"Delphi.4",
+"compiler_Borland_C++.6",
+"compiler_Delphi.4"
+]
+},
+{
+"fmt": "pe",
+"sig": "28000000????0000????00000100??0000000000",
+"off": "resourceOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "33F68975FC",
+"off": "nEP + 12",
+"names": [
+"_Microsoft.6"
+]
+},
+{
+"fmt": "pe",
+"sig": "33F68975FC",
+"off": "nEP+12",
+"names": [
+"Microsoft.6"
+]
+},
+{
+"fmt": "pe",
+"sig": "4883EC28E8",
+"off": "ep",
+"names": [
+"protector_Arxan.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "488D0D????????????????FF15????????????????488B0D????????????????BA030000004C8BC0FF15",
+"off": "cursor",
+"names": [
+"packer_Nuitka.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "4D4943524F534F465400",
+"off": "nSize - 10",
+"names": [
+"packer_NobPacker.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "4D5A50000200000004000F00FFFF0000B80000000000000040001A000000000000000000000000000000000000000000000000000000000000000000????????0000BA10000E1FB409CD21B8014CCD219090546869732070726F6772616D206D7573742062652072756E20756E6465722057696E????????0D0A24370000000000",
+"off": "0",
+"names": [
+"protector_NFD_parity_N-Z.8"
+]
+},
+{
+"fmt": "pe",
+"sig": "504B0304",
+"off": "PE.resource[i].Offset",
+"names": [
+"Alchemy Mindworks installer.1",
+"installer_Alchemy_Mindworks_installer.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "504B0304",
+"off": "nPayload",
+"names": [
+"sfx_StuffIt.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "5D00001000",
+"off": "PE.getResourceOffsetByNumber(i",
+"names": [
+"packer_Fatpack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "5D00008000????????????????000000000000",
+"off": "PE.resource[0].Offset",
+"names": [
+"custom_sfx_installers.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "5D0000????00",
+"off": "nOffset",
+"names": [
+"Nullsoft Scriptable Install System.1",
+"installer_Nullsoft_Scriptable_Install_System.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "5D0000????????00",
+"off": "nOffset + 4",
+"names": [
+"installer_Nullsoft_Scriptable_Install_System.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "5D0000????????00",
+"off": "nOffset+4",
+"names": [
+"Nullsoft Scriptable Install System.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E8000000005D81ED????????????????B8????????????????03C5",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E8000000005D81ED????????????????BB????????????????01EB",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E8000000005D????????????????????????BB????????????????03DD",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E802000000EB095D55",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E802000000EB095D5581ED39394400C3E93D040000",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E802000000EB095D5581ED39394400C3E959040000",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E803000000E9EB045D4555C3E801",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E841060000EB41",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E870050000EB4C",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E872050000EB3387DB9000",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E872050000EB4C",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E8????????????????????????????????????????????????????????????????8B2C2481ED????????????????C3",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60E93D040000",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60EB????5DEB????FF????????????????????E9",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "60EB????5DFFE5E8????????????????81ED????????????????BB????????????????03DD2B9D",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "6162636465666768696A6B6C6D6E6F707172737475767778797A534C41494450",
+"off": "dataSection.FileOffset",
+"names": [
+"protection_obfusheader_h.5"
+]
+},
+{
+"fmt": "pe",
+"sig": "68????????????????648B????00000000????64892500000000",
+"off": "sehEntryPointOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "68????????????????64A1000000005064892500000000",
+"off": "sehEntryPointOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "68????????????????64FF350000000064892500000000",
+"off": "sehEntryPointOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "6B65726E656C33322E646C6C000000005669727475616C416C6C6F6300000000",
+"off": "PE.section[1].FileOffset",
+"names": [
+"Zprotect.2",
+"protector_Zprotect.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "784B0304",
+"off": "PE.resource[i].Offset",
+"names": [
+"installer_CNetX.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "789C636018052319000002000001",
+"off": "PE.resource[i].Offset",
+"names": [
+"Bat to exe.1",
+"packer_BatToExe.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "89000100000004002100FFFF05000002618A00000000400000000000000000000000000000000000000000000000000000000000000000000000900000000E1FBA0E00B409CD21B8084CCD21",
+"off": "2",
+"names": [
+"compiler_EuroASM.4"
+]
+},
+{
+"fmt": "pe",
+"sig": "89000100000004002100FFFF05000002BFA200000000400000000000000000000000000000000000000000000000000000000000000000000000900000000E1FBA0E00B409CD21B8084CCD21",
+"off": "2",
+"names": [
+"compiler_EuroASM.4"
+]
+},
+{
+"fmt": "pe",
+"sig": "8B44240CC780B8000000????????????????31C0C21000",
+"off": "sehHandlerOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "8B44240CC780B8000000????????????????33C0C21000",
+"off": "sehHandlerOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "8B44240CC780B8000000????????????????B800000000C21000",
+"off": "sehHandlerOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "9060E8????????????????????????????????????????????????????????????????5D4555C3",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "9060E8????????????????????????????????????????????????????????????????8B2C2481ED????????????????C3",
+"off": "nOffset",
+"names": [
+"ASPack.2",
+"packer_ASPack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "A28CDF987B3C3A7926713F090F2A2517",
+"off": "nOffset",
+"names": [
+"Borland C++.4",
+"Delphi.4",
+"compiler_Borland_C++.6",
+"compiler_Delphi.4"
+]
+},
+{
+"fmt": "pe",
+"sig": "A28FF4C4",
+"off": "PE.resource[i].Offset",
+"names": [
+"Patch.1",
+"tool_Patch.6"
+]
+},
+{
+"fmt": "pe",
+"sig": "B0FAAB0FB0FAAB0FB0FAAB0FB0FAAB0F",
+"off": "nOverlay",
+"names": [
+"installer_MS-MPI_bootstrapper.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "B0FAAB0FB0FAAB0FB0FAAB0FB0FAAB0F",
+"off": "nOverlay + 0x1F0",
+"names": [
+"installer_MS-MPI_bootstrapper.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "BA10000E1FB409CD21B8014CCD219090546869732070726F6772616D206D7573742062652072756E20756E6465722057696E????????0D0A24370000000000",
+"off": "0x40",
+"names": [
+"protector_NFD_parity_N-Z.8"
+]
+},
+{
+"fmt": "pe",
+"sig": "BE????????????????AD50FF7634EB7C4801",
+"off": "0x18",
+"names": [
+"packer_WinUpack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "BE????????????????FF36E9C3000000",
+"off": "0x18",
+"names": [
+"packer_WinUpack.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "C17E20A2DAF956456139EBDB519DA74F",
+"off": "PE.resource[0].FileOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "D0CF11E0A1B11AE1",
+"off": "PE.resource[i].Offset",
+"names": [
+"Windows Installer.1",
+"installer_Windows_Installer.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "D97424F4",
+"off": "fpuOpcodeOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "D9B424F4FFFFFF",
+"off": "fpuOpcodeOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "E800000000",
+"off": "callNextOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "E800000000",
+"off": "currentOffset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "E800000000",
+"off": "offset",
+"names": [
+"__GenericHeuristicAnalysis_By_DosX.7"
+]
+},
+{
+"fmt": "pe",
+"sig": "E8????????????????488B0D????????????????4C8BC0",
+"off": "cursor",
+"names": [
+"packer_Nuitka.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "E9????????????????CC",
+"off": "nLastSectionOffset",
+"names": [
+"IntelliProtector.2",
+"protector_IntelliProtector.2"
+]
+},
+{
+"fmt": "pe",
+"sig": "EC7C7F7C",
+"off": "PE.getResourceOffsetByNumber(0",
+"names": [
+"installer_CSDD_installer.1"
+]
+},
+{
+"fmt": "pe",
+"sig": "EC7C7F7C",
+"off": "nOffset",
+"names": [
+"CSDD's installer.1"
+]
+}
+]
+}

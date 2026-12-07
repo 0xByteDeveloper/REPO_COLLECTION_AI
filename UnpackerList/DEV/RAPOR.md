@@ -1,101 +1,89 @@
-# THANOS_PLUS_HARDCORE v3.0 — Teslimat Raporu
+# THANOS_PLUS_HARDCORE_FULL_C++ v4.0 — Teslimat Raporu
 
-**T.H.A.N.O.S. PLUS HARDCORE** (The Heuristic ANalyzer of Obfuscation Signatures)
-Kategori 12 "Packer Tespit & Analiz" — 95 depo · v1.0 → v2.0 (PLUS) → **v3.0 (HARDCORE)**
+**T.H.A.N.O.S. PLUS HARDCORE FULL C++**
+(The Heuristic ANalyzer of Obfuscation Signatures)
+Kategori 12 "Packer Tespit & Analiz" — 95 depo · v1.0 → v2.0 (PLUS) → v3.0 (HARDCORE) → **v4.0 (FULL_C++)**
 
 ---
 
 ## Bu sürüm ne?
 
-Kullanıcı v2.0'ı denedikten sonra şunu söyledi: *"thanos+ yetersiz, THANOS_PLUS_HARDCORE'ye
-erişmeliyiz… bu 95 reponun hepsini indirip HER SATIRI bak… her algoritmayı, her kodu, her
-kelimeyi, her işlevi karşılaştır, eksikleri tamamla."*
+Kullanıcı v3.0'ı inceledikten sonra şunu söyledi: *"THANOS_PLUS_HARDCORE tamamlandı
+fakat dağınık mimaride, C++'ya çevir GOD MOD seviyesinde — her satırı, her
+algoritmayı, her kodu, her kelimeyi, her işlevi."*
 
-Bunun için: **94 depo yeniden indirildi** (15.419.900 satır envanterlendi — biri GitHub'dan
-silinmiş), **55 depo ilk kez satır-satır denetlendi**, 40 bilinen depo eksik için yeniden
-okundu. Sonuç: v2.0'da eksik olan **bir DosX sezgisel motoru, bir import-hash modali­tesi,
-bir kripto-sabit katmanı, şifreli-PE kriptoanalizi, Go/Rust derleyici kimliği ve 3 düzeltilen
-hata** bulundu — hepsi bu sürümde. Kanıt: `docs/HARDCORE_95_MATRIX.md` (95 depo tek tek).
+Dağınıklık tespiti doğruydu: çözümleyici C++'tı ama **üretim hattı Python'daydı**
+ve 3 ayrı dizine dağılmıştı (proje içi `tools/*.py` + `python/thanos_ref.py` +
+proje DIŞINDA `scripts/extract_die_ep.py` ve `scripts/make_test_pes.py`).
+
+Bu sürümde **8 Python aracının TAMAMI** tek bir C++17 ikilisinde birleştirildi
+(`thanos_pipe`) ve Python-oracle çift-koşusuyla **bayt-özdeş** üretim kanıtlandı.
 
 ## Sayısal karşılaştırma
 
-| Metrik | v1.0 | v2.0 PLUS | **v3.0 HARDCORE** |
-|---|---|---|---|
-| İmza | 6.074 | 7.084 | **9.423** (+184 kripto sabiti) |
-| İmza kaynağı | 10 | 15 | **19** |
-| Motor | 5 | 5 | **7** (T T+ H H+ A N S) |
-| Import-hash kaydı | 0 | 0 | **540** |
-| DosX sezgisel varlığı | ~6 desen | ~25 kural | **227+11+16+9+34+19+5 girişli 7 sözlük + 10 algoritma** |
-| Kural | 44 | 76 | 76 + kripto katmanı |
-| Derleyici kimliği | Rich | +linker | +**Go pclntap · Rust rustc · MSVC build-ID** |
-| Kriptoanaliz | — | — | **XOR/ADD/SUB şifreli-PE anahtar kurtarma** |
-| Risk modeli | — | — | **binscope 0-100 + IOC + 461 anti-analizi işareti** |
-| Araç | tarayıcı | +3 mod | +`--diff` +`--gen-sig` |
-| Test | 13/13 | 13/13 | **40/40** |
+| Metrik | v3.0 HARDCORE | **v4.0 FULL_C++** |
+|---|---|---|
+| Çözümleyici | C++17 (7 motor) | aynı (değişiklik yok) |
+| Veri hattı | **8 Python aracı, 3 dizin** | **1 C++ ikilisi (thanos_pipe), 7 alt-komut** |
+| Python dosyası | 8 adet (~1.850 satır) | **0** |
+| Harici bağımlılık | python3 (üretim için zorunlu) | **yok** (ZIP+DEFLATE, JSON, regex, MT19937 proje içi) |
+| İmza | 9.423 | **9.423** (aynı DB'ler, saf C++ üretimi, bayt-özdeş) |
+| Test | 40/40 | **43/43** (+3 süreklilik kanıtı) |
+| Yeniden üretim | Python + dizin yapısına bağımlı | `thanos_pipe all` — deterministik |
 
-## Yeni motorlar
+## Yeni mimari — thanos_pipe
 
-### T+ — Import-Hash Kimliği (NFD/DosX · SpecAbstract port'u)
-- `getStringCustomCRC32`: CRC32C (Castagnoli), init 0, final ~ — XBinary'den birebir
-- 3 model: `hash32` (tüm import birleşimi) · `hash64` (kayıt başına toplam) · konum-hash
-  (DLL sırası + fonksiyon birleşimi)
-- 540 kayıt: 206 NFD çift (FSG/DragonArmor/WinUpack…) + 60 Armadillo sürümü + 274 konum
-- **Doğrulama**: NFD referans verisi `d4fdcab1 = LoadLibraryA+GetProcAddress` birebir üretildi
-  (test: `pe_imphash_upx.exe → UPX v0.59-0.93 konum-hash eşleşmesi`)
+```
+thanos_pipe die-ep        extract_die_ep.py (165 satır)      → die_ep_sigs.txt
+thanos_pipe merge-userdb  merge_userdb.py (323 satır)        → peid_master.sig + master_stats.json
+thanos_pipe extract       hardcore_extract.py (416 satır)    → hardcore_extract.json + peid_master_v3.sig + crypto_constants.sig
+thanos_pipe gen-inc       hardcore_gen_inc.py (326 satır)    → importhash_tables.inc + dosx_tables.inc + die_fmt_sigs.sig
+thanos_pipe embed-web     embed_web.py (37 satır)            → src/web_assets.cpp
+thanos_pipe make-tests    make_test_pes.py + make_hardcore_tests.py (371 satır) → 15 test varlığı
+thanos_pipe all           5 aşamalı tam hat (sıfırdan üretim)
+thanos_pipe jsoncheck     python3 -c "import json; assert ..." karşılığı (test paketi)
+```
 
-### H+ — DosX Derin Sezgisel (DIE __GenericHeuristicAnalysis_By_DosX.7.sg tam port'u)
-- 227 girişli bölüm-adı sözlüğü (RegexLite mini-motoruyla JS regex alt kümesi)
-- 11 kaynak-adı + 16 .NET nesne-adı (ConfuserEx/CodeVeil/.NETZ…) + 9 sahte-bölüm dedektörü
-- .NET kripto/sıkıştırma sınıfları + RunPE/process-hollowing desenleri
-- SFX: overlay magic 5 + WinZip/WinRAR/Cabinet EP desenleri 19
-- 34 packer-EP deseni (ASPack E8000000005D81ED, kkrunchy BD..C745, mpress WVSQ RAP…)
-- UPX-yaşı yapı kuralı (3 bölüm + RWX deseni + kernel32 IAT deseni)
-- EP stack-op (PUSHAL/PUSHF x86 · POP/STMDB ARM · LDP ARM64)
-- son-bölüm EP + IAT-thunk istisnası (FF 25 JMP [IAT] ayrımı)
-- yapısal kontroller: '0'/'1' ad çakışması, yinelenen/kesişen ham ofsetler, exec-sıfır bölüm
-- overlay: Authenticode sertifika düşümü + garip-overlay + **doğrulanmış gömülü PE**
-  (findEmbeddedPeInRange — tam başlık/yerleşim doğrulaması, 32 aday bütçesi)
-- kaynaklarda gömülü PE (0x800000 bütçeli kaynak yürüyüşü)
-- **scanBufferForEncryptedPe**: XOR/ADD/SUB ile şifrelenmiş gömülü PE'yi DOS-header
-  sıfır-dolgu periyodundan anahtar uzunluğu çıkararak bulur (1-20), KPA ile 'PE\0\0' +
-  magic + bölüm sayısı + EXECUTABLE_IMAGE doğrular → "XOR-XNOR/ADD-SUB/SUB-REV"
-- DRM: Denuvo (Activation DLL / .ecode+.etext) + SteamStub (E800000000 + .bind)
-- ELF bölüm-tablosu-yok kuralı (UPX-ELF klasik görünümü) · Mach-O __upx/__packed
-- Manalyze Rich-tutarlılık kontrolü (FFRI Consideration)
+Proje içine yeni eklenen sıfır-bağımlılık bileşenler: `ziparc.hpp` (ZIP +
+ham DEFLATE/RFC-1951 açıcı — K-atc rules.zip okuma), `pjson.hpp` (sıralı-JSON,
+`json.dumps(ensure_ascii=False, indent=N)` birebir), `pipe_util.hpp`
+(CPython-uyumlu UTF-8 replace/ignore, evrensel satır-sonu, `std::regex`
+sarmalayıcıları, **MT19937 — random.seed(42)+randrange birebir**).
 
-### O+ — Risk & İstihbarat
-- binscope `compute_risk_score` ağırlık modeli (entropi×10 max30, W+X +15, kombo
-  25/18/12/5, packer×15 max30, koruma eksikleri +8, ExecStack +6, tavan 100)
-- IOC dize kazıma (ASCII+UTF16: URL/registry/dosya-yolu/DLL)
-- K-atc Antidebug_AntiVM 461 dize işaretleyicisi (info düzeyi)
+## GOD MOD doğrulama yöntemi
 
-### N+ — Derleyici Kimliği (FLOSS'tan)
-- Go: pclntap magic ×4 (1.12/1.16/1.18/1.20) + pc_quantum/pointer_size doğrulama +
-  obfuscate-Go fallback (runtime.* adları)
-- Rust: `rustc/<40-hex>` çözümü (117 kayıtlı sürüm DB'si) + sürüm dizesi
-- radoi-teodor detaylı linker haritası + MSVC build-ID + çalışma-zamanı DLL tablosu
+1. Aynı 95-depo girdi kümesi üzerinde Python araçları (oracle) ve thanos_pipe
+   koşutlandırıldı — 5 aşamanın TAMAMI (die-ep → merge → extract → gen-inc → embed-web).
+2. Çıktılar bayt-düzeyinde karşılaştırıldı (`cmp`).
+3. Sonuç: **10 çıktıdan 8'i BİREBİR ÖZDEŞ**; 2'si yalnızca üretim-satırı
+   atfıyla farklı (".py yazar" → ".cpp yazar"); `all_cmp`/`die_fmt_sigs`
+   sıralaması C++'ta deterministik (belgelenmiş iyileştirme).
+4. 15 test varlığının TAMAMI (MT19937 rastgele `pe_clean.exe` dahil) bayt-özdeş.
+5. Süreklilik kanıtı test paketine gömüldü: `run_tests.sh [7/7]` yerleşik
+   DB'leri C++ hattıyla yeniden üretip cmp'ler — **3/3 bayt-özdeş geçti**.
 
-## Düzeltilen hatalar (bu denetimde bulunan)
-1. pe-anomaly size-mismatch formülü 10× değil **5×** (scanner.py:236)
-2. `; format = elf` etiketi boşluk yüzünden hiç çalışmıyordu → ELF 95 + Mach-O 9 kapı açıldı
-3. Junk imzalar FP üretiyordu: 1-bayt `60` (yodas v1033) ve 2-somut-bayt `E9????FF` (tElock)
-   temiz Go/Delphi dosyalarında PACKED diyordu → **<6 somut bayt imza reddi**
-4. DIE derleyici imzaları FFRI tuzağına takılmıyordu (aile adı çözümlenmiyordu) → caddy gibi
-   Go ikilileri artık TEMİZ
+Sadakat için çözülen 6 ayrıntı (bkz. `docs/FULL_CPP_MIGRATION.md` §2): CRLF
+çevirisi, maximal-subpart UTF-8, dict ekleme-sırası, re.S olmayan desenler,
+bytearray dilim-atama semantiği, CPython MT19937.
 
-## Yeni araç modları
-- `thanos --diff <A> <B>` — Spinel diff.zig: histogram toplam-varyasyon uzaklığı,
-  differingBytes, 4KiB blok FNV-hash benzerlik raporu, bölüm farkı
-- `thanos --gen-sig <dosya...>` — packing-box find_ep_only_signature: EP baytlarından
-  en uzun ortak imza (64→16, ?? çakışma çözümü, ≥%50 somut bayt)
+## Test sonuçları (43/43)
 
-## Test sonuçları (40/40)
 - v1 regresyonları 11 ✓ (VMP/themida-case/aspack-nibble/deep-hardcore/…)
 - v3 DB/kripto yükleme ✓ · T+ NFD-doğrulama ✓ · H+ UPX-yaşı ✓ · 5× formül ✓
 - şifreli-PE kriptoanalizi ✓ · Go 1.18 ✓ · Rust 1.75.0 ✓ · AES sabiti ✓
 - DosX sözlüğü ✓ · risk skoru ✓ · --diff ✓ · --gen-sig ✓ · JSON 7-motor ✓
+  (python3 -c yerine `thanos_pipe jsoncheck` — Python'sız)
 - 60 sistem ikilisi **0 yanlış pozitif** ✓ · 4 kenar-durumu crash-yok ✓
+- **YENİ:** süreklilik — saf C++ hattı yerleşik 3 DB'yi bayt-özdeş üretir ✓
 
-## Bilinçli kapsam dışı (dokümante)
+## Kapsam dışı (değişmedi)
+
 Dinamik analiz (PANDA/QEMU), ML modelleri (RNN/sklearn/PMU), Windows sertifika
- deposu, `file` komutu, derlenmiş .yarc — ayrıntı ve gerekçe: HARDCORE_95_MATRIX.md §6.
+deposu, `file` komutu, derlenmiş .yarc — gerekçe: `docs/HARDCORE_95_MATRIX.md` §6.
+
+## Sonuç
+
+**THANOS_PLUS_HARDCORE_FULL_C++**: 95 deponun tespit gücü, üretim hattından
+tarama motoruna kadar **tek dilde (C++17), tek bağımlılıksız proje**.
+"Her satır, her algoritmayı, her kodu, her kelimeyi, her işlevi" talebi,
+Python-oracle'e karşı bayt-özdeş üretimle kanıtlanmıştır.

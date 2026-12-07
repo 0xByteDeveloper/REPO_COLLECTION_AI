@@ -1,15 +1,19 @@
-# THANOS — Makefile
-# Linux (g++) ve Windows çapraz derleme (llvm-mingw: x86_64-w64-mingw32-g++)
+# THANOS_PLUS_HARDCORE_FULL_C++ — Makefile (v4.0)
+# %100 C++: çözümleyici (thanos) + veri hattı (thanos_pipe) — HİÇ Python yok.
+# Linux (g++) ve Windows çapraz derleme (llvm-mingw: x86_64-w64-mingw32).
 CXX      ?= g++
 CXXWIN   ?= x86_64-w64-mingw32-g++
-CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -Wno-unused-parameter
+CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -Wno-unused-parameter -Wno-missing-field-initializers
 LDFLAGS  := -pthread
 SRC      := src/parsers.cpp src/entropy.cpp src/sigengine.cpp src/heuristics.cpp \
             src/analyzer.cpp src/pe_meta.cpp src/rules.cpp src/fusion.cpp \
             src/hardcore.cpp src/tools.cpp \
             src/httpserver.cpp src/web_assets.cpp src/main.cpp
+PIPE_SRC := tools/pipe/die_ep.cpp tools/pipe/merge_userdb.cpp tools/pipe/extract.cpp \
+            tools/pipe/gen_inc.cpp tools/pipe/embed_web.cpp tools/pipe/make_tests.cpp \
+            tools/pipe/pipe_main.cpp
 
-all: thanos thanos.exe
+all: thanos thanos_pipe thanos.exe thanos_pipe.exe
 
 thanos: $(SRC) src/*.hpp
 	$(CXX) $(CXXFLAGS) $(SRC) -o thanos $(LDFLAGS)
@@ -17,10 +21,23 @@ thanos: $(SRC) src/*.hpp
 thanos.exe: $(SRC) src/*.hpp
 	$(CXXWIN) $(CXXFLAGS) $(SRC) -o thanos.exe -lws2_32 -static
 
+# Veri hattı: 95 depo → imza DB'leri + .inc tabloları + test varlıkları (saf C++)
+thanos_pipe: $(PIPE_SRC) tools/pipe/*.hpp
+	$(CXX) $(CXXFLAGS) $(PIPE_SRC) -o thanos_pipe $(LDFLAGS)
+
+thanos_pipe.exe: $(PIPE_SRC) tools/pipe/*.hpp
+	$(CXXWIN) $(CXXFLAGS) $(PIPE_SRC) -o thanos_pipe.exe -static
+
+# WebGUI varlıklarını yeniden göm (web/ → src/web_assets.cpp) — thanos_pipe ile
 web:
-	python3 tools/embed_web.py
+	./thanos_pipe embed-web --root .
+
+# Tüm imza DB'lerini saf C++ hattıyla yeniden üret (95 depo erişimi gerekli)
+# THANOS_DEV=<depo kökü> THANOS_DIE=<taze DIE klonu> THANOS_SPEC=<SpecAbstract>
+pipeline:
+	./thanos_pipe all --root .
 
 clean:
-	rm -f thanos thanos.exe
+	rm -f thanos thanos.exe thanos_pipe thanos_pipe.exe
 
-.PHONY: all web clean
+.PHONY: all web pipeline clean

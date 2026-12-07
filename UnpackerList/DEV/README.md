@@ -1,9 +1,14 @@
-# THANOS_PLUS_HARDCORE v3.0
+# THANOS_PLUS_HARDCORE_FULL_C++ v4.0
 
 **T**he **H**euristic **AN**alyzer of **O**bfuscation **S**ignatures — Packer Tespit & Analiz Mega Motoru
 
 > "Thanos'un eldiveni gibi" — **95 GitHub packer-dedektör deposunun** tespit gücü,
 > tek bir eldivende birleşti. Biri kaçırdığını öbürü yakalar.
+>
+> **v4.0 (FULL_C++):** TÜM üretim hattı Python'sız — veri hattı da (95 depo →
+> imza DB'leri + .inc tabloları + test varlıkları) saf C++17'ye çevrildi ve
+> Python-oracle'e karşı **bayt-özdeş** doğrulandı (kanıt: `docs/FULL_CPP_MIGRATION.md`).
+> v3.0'daki 8 Python aracı tek bir C++ ikilisinde: `thanos_pipe`.
 >
 > **v3.0 (HARDCORE):** 94 deponun TAMAMI yeniden indirilip satır-satır denetlendi
 > (15.419.900 satır — biri GitHub'dan silinmiş). v2.0'dan sonra eksik bulunan
@@ -11,7 +16,7 @@
 > **kripto-sabit katmanı (184)**, **şifreli-PE kriptoanalizi (XOR/ADD/SUB anahtar kurtarma)**,
 > **Go/Rust derleyici kimliği (FLOSS)** ve **binscope 0-100 risk modeli** eklendi;
 > 3 v2 hatası düzeltildi. Dürüst kapsama matrisi: `docs/HARDCORE_95_MATRIX.md`
-> — 40/40 test · 0/60 yanlış pozitif.
+> — 43/43 test · 0/60 yanlış pozitif.
 
 ```
         T  ·  H  ·  A  ·  N  ·  O  ·  S
@@ -67,10 +72,11 @@ hello_upx.exe → PACKED: UPX (güven %99, skor 100, 3 motor hemfikir)  [1.4 ms]
 
 ### Derleme (Linux)
 ```bash
-make            # thanos (Linux) + thanos.exe (Windows çapraz, MinGW varsa)
-make thanos     # yalnız Linux
-python3 tools/embed_web.py   # web/ değiştiyse varlıkları yeniden göm
-bash tests/run_tests.sh      # 13 testlik doğrulama paketi
+make            # thanos + thanos_pipe (Linux) + .exe'ler (MinGW varsa)
+make thanos     # yalnız çözümleyici
+make thanos_pipe  # yalnız veri hattı (saf C++)
+./thanos_pipe embed-web --root .   # web/ değiştiyse varlıkları yeniden göm (Python yok!)
+bash tests/run_tests.sh      # 43 testlik doğrulama paketi (Python yok!)
 ```
 
 ### Kullanım
@@ -81,7 +87,8 @@ bash tests/run_tests.sh      # 13 testlik doğrulama paketi
 ./thanos klasor/                      # dizin taraması (özet satırlar)
 ./thanos --serve                      # WebGUI → http://127.0.0.1:8780/
 ./thanos --serve --port 9000          # port doluysa otomatik +1...+50 dener
-python3 python/thanos_ref.py ornek.exe   # derlemesiz Python referansı
+./thanos_pipe make-tests              # test varlıkları (MT19937 — Python random birebir)
+./thanos_pipe jsoncheck f.json --has risk_score --len votes 7   # JSON doğrulama
 ```
 
 ### Windows
@@ -129,28 +136,40 @@ dosya → parseBinary() ─┬─ PE (PE32/PE32+, import, Rich, TLS, debug, over
 
 ```
 DEV/
-├── README.md · docs/ANALYSIS_95_REPOS.md · docs/SOURCES.md
-├── Makefile
-├── src/                 # C++17 çekirdek (~4.000 satır, bağımlılıksız)
+├── README.md · RAPOR.md · docs/ (ANALYSIS_95 · HARDCORE_95_MATRIX · SOURCES · FULL_CPP_MIGRATION)
+├── Makefile                # thanos + thanos_pipe hedefleri (%100 C++)
+├── src/                 # C++17 çözümleyici çekirdeği (bağımlılıksız)
 │   ├── common.hpp       # ortak tipler
 │   ├── parsers.*        # PE/ELF/Mach-O ayrıştırıcılar
 │   ├── entropy.*        # Shannon + kayan pencere + bölgeler
 │   ├── sigengine.*      # [T] PEiD trie motoru
 │   ├── heuristics.*     # [H] yapısal sezgiseller
-│   ├── analyzer.*       # [A] entropi + [N] metadata motorları
+│   ├── hardcore.*       # [H+] DosX derin sezgisel + [T+] import-hash
+│   ├── analyzer.*       # [A] entropi + [N] metadata + Go/Rust kimliği
 │   ├── pe_meta.cpp + compid_table.inc   # Rich header tablosu (PE-Informer, MIT)
 │   ├── rules.*          # [S] ThanosRules motoru
-│   ├── fusion.*         # [O] füzyon + orkestrasyon + SHA-256
+│   ├── fusion.*         # [O] füzyon + orkestrasyon + binscope risk + SHA-256
 │   ├── httpserver.*     # çok kanallı HTTP + port otomatiği
 │   └── jsonw.hpp        # JSON yazıcı
-├── signatures/
-│   ├── peid_master.sig  # 6.074 imza (userdb formatı, kaynak etiketli)
-│   ├── thanos_rules.conf# 44 kural (REF satırlı)
-│   └── master_stats.json# birleştirme istatistikleri
+├── tools/pipe/          # VERİ HATTI (v4.0 — saf C++, 8 Python aracın yerine)
+│   ├── pipe_main.cpp    #   thanos_pipe: die-ep|merge-userdb|extract|gen-inc|
+│   │                    #              embed-web|make-tests|all|jsoncheck
+│   ├── die_ep.cpp · merge_userdb.cpp · extract.cpp · gen_inc.cpp
+│   ├── embed_web.cpp · make_tests.cpp   # MT19937 (CPython random birebir)
+│   ├── pjson.hpp        # sıralı-JSON (json.dumps/loads birebir)
+│   ├── ziparc.hpp       # ZIP okuyucu + ham DEFLATE (RFC 1951) açıcı
+│   └── pipe_util.hpp    # Python-uyumlu UTF-8/regex/dosya yardımcıları
+├── signatures/          # TÜMÜ saf C++ hattıyla üretilmiş (bayt-özdeş doğrulanmış)
+│   ├── peid_master.sig  # 7.084 imza (v2 master · 22 kaynak birleşimi)
+│   ├── peid_master_v3.sig # 8.685 PE imzası (v3 · 19 kaynak)
+│   ├── die_fmt_sigs.sig # 1.097 çok-biçimli (ELF 96 · Mach-O 9 · MSDOS 909 · LE 55)
+│   ├── crypto_constants.sig # 184 kripto sabiti (AES/SHA/MD5/RC4...)
+│   ├── importhash_tables.inc # 540 NFD/DosX import-hash kaydı
+│   ├── dosx_tables.inc  # 227+11+16+9+34+19+5+461 girişli 8 DosX sözlüğü
+│   ├── die_ep_sigs.txt · master_stats.json · hardcore_extract.json
+│   └── thanos_rules.conf · rust_versions.inc
 ├── web/                 # Gauntlet WebGUI (index.html/app.js/style.css)
-├── tools/               # merge_userdb.py (imza birleştirici) + embed_web.py
-├── python/thanos_ref.py # bağımlılıksız Python referans tarayıcı
-└── tests/run_tests.sh   # 13 test: üretim→paketleme→tespit→kenar durumlar
+└── tests/run_tests.sh   # 43 test: derleme→üretime→tespit→süreklilik kanıtı
 ```
 
 ## Sınırlar / Bilinen Durumlar

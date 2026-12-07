@@ -1,4 +1,4 @@
-// Otomatik üretildi: tools/embed_web.py — elle düzenlemeyin
+// Otomatik üretildi: tools/pipe/embed_web.cpp (thanos_pipe embed-web) — elle düzenlemeyin
 // THANOS WebGUI varlıkları (web/ klasöründen)
 #include <cstddef>
 

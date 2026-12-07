@@ -32,7 +32,7 @@ int runGenSig(const std::vector<std::string>& paths);
 using namespace thanos;
 
 static void printReport(const ScanResult& r) {
-    printf("\n\033[1mTHANOS_PLUS_HARDCORE v3.0\033[0m — %s\n", r.fileName.c_str());
+    printf("\n\033[1mTHANOS_PLUS_HARDCORE_FULL_C++ v4.0\033[0m — %s\n", r.fileName.c_str());
     printf("  Biçim  : %s (%s)%s%s\n", r.fmt.c_str(), r.bin.arch.c_str(),
            r.bin.isDotNet ? " [.NET]" : "", r.bin.isDLL ? " [DLL]" : "");
     printf("  Boyut  : %zu bayt   SHA256: %s\n", r.fileSize, r.sha256.c_str());
@@ -172,7 +172,7 @@ int main(int argc, char** argv) {
         return 2;
     }
     if (info) {
-        printf("THANOS_PLUS_HARDCORE v3.0 — The Heuristic ANalyzer of Obfuscation Signatures\n");
+        printf("THANOS_PLUS_HARDCORE_FULL_C++ v4.0 — The Heuristic ANalyzer of Obfuscation Signatures\n");
         printf("  İmza DB   : %s (%zu imza; ELF %zu, Mach-O %zu)\n", cfg.sigdb.c_str(),
                core.sigCount(), core.sigElfCount(), core.sigMachCount());
         printf("  Kripto DB : %s (%zu kripto sabit)\n", cfg.cryptoSigdb.c_str(), core.cryptoCount());
