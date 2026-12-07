@@ -107,3 +107,85 @@ def solve_click(image, prompt: str = "", order: Optional[List[str]] = None) -> L
         targets.sort(key=lambda t: t["box"][0])
         points = [_center(t["box"]) for t in targets[:len(want)]]
     return points
+
+
+# ===========================================================================
+# v1.1 — icon matching via color histograms (color_histogram: 18 repos)
+# ===========================================================================
+def match_icons_by_histogram(target_img, candidates, top_k: int = 3):
+    """Rank candidate crops against a reference icon by HSV histogram
+    correlation (color_histogram technique). Works for icon-click
+    captchas whose targets are distinct-colored emoji/shapes; cheaper and
+    often more robust than OCR for non-text targets.
+
+    target_img: PIL/numpy/bytes icon; candidates: list of (label, image)
+    Returns: [(label, score), ...] sorted best-first.
+    """
+    try:
+        import cv2
+        import numpy as np
+    except ImportError as exc:
+        raise CaptchaError("opencv+numpy required") from exc
+    from ..common.images import ensure_pil
+
+    def _hsv_hist(image):
+        arr = np.asarray(ensure_pil(image).convert("RGB"))
+        hsv = cv2.cvtColor(arr, cv2.COLOR_RGB2HSV)
+        # 3 separate 1-D histograms (H, S, V) summed — HISTCMP_CORREL is
+        # degenerate on single-bin 2-D histograms (flat icons), while the
+        # per-channel form still separates hues robustly
+        hist = cv2.calcHist([hsv], [0], None, [16], [0, 180])
+        for ch, bins, rng in ((1, 8, [0, 256]), (2, 8, [0, 256])):
+            h = cv2.calcHist([hsv], [ch], None, [bins], rng)
+            hist = np.vstack([hist, h])
+        cv2.normalize(hist, hist)
+        return hist
+
+    t_hist = _hsv_hist(target_img)
+    scored = []
+    for label, cand in candidates:
+        c_hist = _hsv_hist(cand)
+        # intersection is well-defined even for single-bin histograms
+        score = cv2.compareHist(t_hist, c_hist, cv2.HISTCMP_INTERSECT)
+        scored.append((label, float(score)))
+    scored.sort(key=lambda kv: -kv[1])
+    return scored[:top_k]
+
+
+def solve_icon_click(image, icons: dict, prompt_targets: list = None):
+    """Icon-click captcha: find targets and match them to reference icons.
+
+    `icons`: {name: reference_image} — e.g. the emoji sheet from the site.
+    `prompt_targets`: ordered names to click; default: all, left-to-right.
+    Returns click points in click order.
+    """
+    targets = find_targets(image)
+    # build (center, crop) candidates
+    cands = []
+    pil = ensure_pil(image)
+    for t in targets:
+        x1, y1, x2, y2 = t["box"]
+        crop = pil.crop((x1, y1, x2, y2))
+        cands.append((_center(t["box"]), crop))
+    # match each candidate to the closest reference icon
+    labeled = []
+    for name, ref in icons.items():
+        pool = [(None, crop) for _, crop in cands]
+        best = match_icons_by_histogram(ref, pool, top_k=1)
+        labeled.append((name, best[0][1] if best else -1.0))
+    labeled.sort(key=lambda kv: -kv[1])
+    order = prompt_targets or [n for n, _ in labeled]
+    points = []
+    used = set()
+    for want in order:
+        # find the best unused candidate for this icon
+        pool = [(i, crop) for i, (_, crop) in enumerate(cands) if i not in used]
+        if not pool:
+            break
+        best = match_icons_by_histogram(icons.get(want, cands[0][1]),
+                                        [(i, c) for i, (_, c) in pool], top_k=1)
+        if best:
+            idx = best[0][0] if isinstance(best[0][0], int) else pool[0][0]
+            used.add(idx)
+            points.append(cands[idx][0])
+    return points

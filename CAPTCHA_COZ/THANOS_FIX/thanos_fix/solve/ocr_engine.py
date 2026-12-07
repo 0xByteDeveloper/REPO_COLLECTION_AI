@@ -112,3 +112,64 @@ def detect_objects(image) -> List[List[int]]:
     data = _bytes(image)
     with _lock:
         return _DDDD_DET.detection(data) or []
+
+
+# ===========================================================================
+# v1.1 — custom model hooks (char_embedding: 355 repos, crnn_ctc: 17,
+# lstm_rnn: 19 — the captcha_trainer / cnocr lineage)
+# ===========================================================================
+class CustomOnnxOcr:
+    """Run a user-supplied ONNX OCR model (captcha_trainer export format).
+
+    captcha_trainer projects export with input [1,3,64,-1] (or fixed
+    width) and output [T, 1, C] logits over a charset stored in the
+    model metadata. This wrapper does CTC greedy decoding without torch.
+    """
+
+    def __init__(self, model_path: str, charset: str = None,
+                 img_h: int = 64, img_w: int = -1):
+        import onnxruntime as ort
+        self.sess = ort.InferenceSession(model_path,
+                                         providers=["CPUExecutionProvider"])
+        self.img_h = img_h
+        self.img_w = img_w
+        if charset is None:
+            meta = self.sess.get_modelmeta().custom_metadata_map
+            charset = meta.get("charset", "")
+        self.charset = charset
+
+    def _ctc_greedy(self, logits) -> str:
+        import numpy as np
+        # logits: [T, 1, C] or [T, C]
+        if logits.ndim == 3:
+            logits = logits[:, 0, :]
+        best = logits.argmax(axis=1)
+        # collapse repeats then drop blanks (blank == 0 in trainer exports)
+        out = []
+        prev = -1
+        for idx in best:
+            if idx != prev and idx != 0:
+                if idx < len(self.charset):
+                    out.append(self.charset[idx])
+            prev = idx
+        return "".join(out)
+
+    def read(self, image) -> str:
+        import numpy as np
+        from ..common.images import ensure_pil
+        pil = ensure_pil(image).convert("RGB")
+        w = self.img_w if self.img_w > 0 else max(64, pil.width * self.img_h // pil.height)
+        pil = pil.resize((w, self.img_h))
+        arr = np.asarray(pil).astype(np.float32) / 255.0
+        # captcha_trainer uses [0,1] range, RGB order
+        tensor = arr.transpose(2, 0, 1)[None]
+        out = self.sess.run(None, {self.sess.get_inputs()[0].name: tensor})[0]
+        return self._ctc_greedy(out)
+
+
+def read_text_with_charset(image, charset: str, model_path: str,
+                           img_h: int = 64) -> str:
+    """One-shot: OCR with a custom charset model (Chinese sites often ship
+    their own charset with 3-6k hanzi)."""
+    engine = CustomOnnxOcr(model_path, charset, img_h=img_h)
+    return engine.read(image)

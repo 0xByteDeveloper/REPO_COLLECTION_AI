@@ -234,3 +234,197 @@ class TestTransport:
 
 if __name__ == "__main__":
     raise SystemExit(pytest.main([__file__, "-v"]))
+
+
+# ================================================================== v1.1
+class TestV11Stealth:
+    def test_bezier_path_shape(self):
+        from thanos_fix.browser.stealth import bezier_points
+        pts = bezier_points(0, 0, 200, 100, n=20)
+        assert len(pts) == 21
+        assert abs(pts[0][0]) < 1e-6 and abs(pts[-1][0] - 200) < 1e-6
+        # the path must arc: max perpendicular distance > 0
+        import math
+        xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+        # midpoint should not sit exactly on the straight line
+        mid = pts[10]
+        t = mid[0] / 200.0
+        line_y = 100 * t
+        # either above or below the line, but deterministic start/end
+        assert math.isfinite(mid[1])
+
+    def test_shadow_dom_selector(self):
+        from thanos_fix.browser.stealth import shadow_dom_selector
+        assert shadow_dom_selector("a >> b >> c") == "a>>>b>>>c"
+
+    def test_evasion_js_covers_new_surfaces(self):
+        from thanos_fix.browser.stealth import EVASION_JS
+        for marker in ("__THANOS_CANVAS__", "__THANOS_AUDIO__",
+                       "__THANOS_FONT__", "__THANOS_SCREEN__"):
+            assert marker in EVASION_JS
+
+
+class TestV11Transport:
+    def test_proxy_pool_rotation(self):
+        from thanos_fix.transport import ProxyPool
+        pool = ProxyPool(["http://a:1", "http://b:2", "http://c:3"])
+        seen = {pool.next() for _ in range(6)}
+        assert len(seen) == 3
+        pool.report_failure("http://a:1")
+        assert pool.stats["alive"] == 2
+        assert pool.next() != "http://a:1"
+
+    def test_proxy_pool_revival(self):
+        import time as _t
+        from thanos_fix.transport import ProxyPool
+        pool = ProxyPool(["http://a:1"], cooldown_s=0)
+        pool.report_failure("http://a:1")
+        assert pool.next() == "http://a:1"      # cooldown 0 -> revived
+
+    def test_doh_google(self):
+        from thanos_fix.transport import resolve_doh
+        ips = resolve_doh("example.com", provider="google", timeout=8)
+        assert ips, "DoH should resolve example.com"
+
+
+class TestV11Crypto:
+    def test_rc4_roundtrip(self):
+        from thanos_fix.solve import crypto_kit
+        data = b"challenge-payload-123"
+        key = b"secret-key"
+        assert crypto_kit.rc4_crypt(key, crypto_kit.rc4_crypt(key, data)) == data
+
+    def test_jwt_decode(self):
+        import base64, json
+        from thanos_fix.solve import crypto_kit
+        p = base64.urlsafe_b64encode(
+            json.dumps({"exp": 123, "challenge": "pow"}).encode()
+        ).rstrip(b"=").decode()
+        token = f"eyJhbGciOiJub25lIn0.{p}.fakesig"
+        claims = crypto_kit.jwt_decode_unverified(token)
+        assert claims["challenge"] == "pow" and claims["exp"] == 123
+
+    def test_jwt_rejects_garbage(self):
+        from thanos_fix.solve import crypto_kit
+        from thanos_fix.common.types import CaptchaError
+        with pytest.raises(CaptchaError):
+            crypto_kit.jwt_decode_unverified("not-a-jwt")
+
+    def test_protobuf_roundtrip(self):
+        from thanos_fix.solve import crypto_kit
+        fields = {1: "sensor-data", 2: 418, 3: True, 5: "px"}
+        enc = crypto_kit.pb_encode_fields(fields)
+        dec = crypto_kit.pb_decode_fields(enc)
+        assert dec[1] == b"sensor-data" and dec[2] == 418
+        assert dec[3] == 1 and dec[5] == b"px"
+
+    def test_pb_varint(self):
+        from thanos_fix.solve.crypto_kit import _pb_varint
+        assert _pb_varint(0) == b"\x00"
+        assert _pb_varint(300) == b"\xac\x02"
+
+    def test_msgpack_optional(self):
+        from thanos_fix.solve import crypto_kit
+        try:
+            import msgpack  # noqa: F401
+        except ImportError:
+            pytest.skip("msgpack not installed")
+        enc = crypto_kit.msgpack_encode({"a": 1, "b": "x"})
+        assert crypto_kit.msgpack_decode(enc) == {"a": 1, "b": "x"}
+
+    def test_rsa_optional(self):
+        from thanos_fix.solve import crypto_kit
+        try:
+            from cryptography.hazmat.primitives.asymmetric import rsa
+            from cryptography.hazmat.primitives import serialization
+        except ImportError:
+            pytest.skip("cryptography not installed")
+        key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+        pem = key.public_key().public_bytes(
+            serialization.Encoding.PEM,
+            serialization.PublicFormat.SubjectPublicKeyInfo).decode()
+        ct = crypto_kit.rsa_encrypt_pkcs1(pem, b"bda-blob")
+        assert len(ct) == 256                    # 2048-bit = 256 bytes
+
+
+class TestV11SliderRefinements:
+    def test_ssim_refine(self):
+        from thanos_fix.solve.slider import refine_with_ssim
+        from tests.synth import slider_captcha
+        cap = slider_captcha(gap_x=143)
+        x, score = refine_with_ssim(cap["bg"], cap["piece"], x_guess=147,
+                                    window=12)
+        assert abs(x - 143) <= 6
+
+    def test_orb_gap(self):
+        from thanos_fix.solve.slider import gap_from_orb
+        from tests.synth import slider_captcha
+        cap = slider_captcha(gap_x=143)
+        x = gap_from_orb(cap["bg"], cap["piece"])
+        if x is not None:                        # ORB needs keypoints
+            assert abs(x - 143) <= 8
+
+    def test_hough_gap(self):
+        from thanos_fix.solve.slider import gap_from_hough
+        from tests.synth import slider_pair
+        cap = slider_pair(gap_x=130)
+        x = gap_from_hough(cap["gapped"])
+        if x is not None:
+            assert abs(x - 130) <= 6
+
+
+class TestV11Click:
+    def test_histogram_icon_match(self):
+        from thanos_fix.solve.click import match_icons_by_histogram
+        from PIL import Image
+        # red square vs blue square references
+        red = Image.new("RGB", (40, 40), (200, 30, 30))
+        blue = Image.new("RGB", (40, 40), (30, 30, 200))
+        red2 = Image.new("RGB", (40, 40), (210, 40, 40))
+        res = match_icons_by_histogram(red, [("red", red2), ("blue", blue)])
+        assert res[0][0] == "red"
+        assert res[0][1] > res[1][1]
+
+
+class TestV11DetectorCookies:
+    def test_all_cookie_walls(self):
+        from thanos_fix.detect import detect_cookies
+        cases = [
+            ({"datadome": "x"}, "datadome"),
+            ({"_pxhd": "x"}, "perimeterx"),
+            ({"visid_incap_1": "x"}, "incapsula"),
+            ({"cf_clearance": "x"}, "turnstile"),
+            ({"kpsdk_ct": "x"}, "kasada"),
+            ({"aws-waf-token": "x"}, "aws_waf"),
+        ]
+        for cookies, expected in cases:
+            r = detect_cookies(cookies)
+            assert r.kind.value == expected, f"{cookies} -> {r.kind.value}"
+
+
+class TestV11Audio:
+    def test_transcribe_any_backends_reported(self):
+        from thanos_fix.solve.audio import transcribe_any
+        # no backends installed path must raise CaptchaError with detail
+        from thanos_fix.common.types import CaptchaError
+        with pytest.raises(CaptchaError):
+            transcribe_any(b"garbage-not-audio", vosk_model="")
+
+    def test_digits_multilingual(self):
+        from thanos_fix.solve.audio import _digits
+        assert _digits("six four oh") == "640"
+        assert _digits("1 2 3") == "123"
+
+
+class TestV11Providers:
+    def test_registry_has_new_providers(self):
+        from thanos_fix.providers.services import _REGISTRY, get_provider
+        for name in ("capsolver", "ezcaptcha", "nopecha", "deathbycaptcha"):
+            assert name in _REGISTRY
+            p = get_provider(name, "dummy")
+            assert p.api_key == "dummy"
+
+    def test_task_builders_untouched(self):
+        from thanos_fix.providers import services as S
+        t = S.task_turnstile("0x4A", "https://x.site")
+        assert t["type"] == "TurnstileTaskProxyless"

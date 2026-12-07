@@ -230,3 +230,132 @@ def human_trajectory(distance: int, duration_ms: int = 900,
 
 
 from ..common.images import ensure_pil  # noqa: E402  (used by helpers above)
+
+
+# ===========================================================================
+# v1.1 — slider refinements from the gap analysis
+# (ssim_compare: 6 repos, orb_features: 1, hough_transform: 2)
+# ===========================================================================
+def refine_with_ssim(background, piece, x_guess: int, window: int = 24,
+                     step: int = 1, mode: str = "auto") -> Tuple[int, float]:
+    """Refine a slider answer with windowed SSIM scoring (ssim_compare
+    technique). Two regimes, auto-selected around the guess:
+
+    max-mode  — the piece is rendered semi-transparent INSIDE the gap:
+                the gap x maximizes structural similarity.
+    min-mode  — the hole is burned dark with the piece absent: the gap
+                x MINIMIZES SSIM (max structural mismatch), which is
+                exactly where the piece was torn out.
+
+    `auto` picks the mode whose extremum is farther from the median
+    score (i.e. the more decisive signal).
+    """
+    cv2, np = _cv()
+    bg = np.asarray(ensure_pil(background).convert("RGB"))
+    _, piece_cropped = _prep(piece)
+    piece = np.asarray(piece_cropped.convert("RGB"))
+    ph, pw = piece.shape[:2]
+    bg_gray = cv2.cvtColor(bg, cv2.COLOR_RGB2GRAY).astype(np.float32)
+    p_gray = cv2.cvtColor(piece, cv2.COLOR_RGB2GRAY).astype(np.float32)
+
+    def _ssim(a, b):
+        # lightweight SSIM (no skimage dependency): luminance+contrast+structure
+        mu_a, mu_b = a.mean(), b.mean()
+        va, vb = a.var(), b.var()
+        cov = ((a - mu_a) * (b - mu_b)).mean()
+        c1, c2 = 6.5025, 58.5225
+        return ((2 * mu_a * mu_b + c1) * (2 * cov + c2)) / \
+               ((mu_a ** 2 + mu_b ** 2 + c1) * (va + vb + c2))
+
+    # find the row band with the most texture (where the piece track runs)
+    band_scores = []
+    for y0 in range(0, bg_gray.shape[0] - ph + 1, max(1, ph // 2)):
+        band_scores.append((bg_gray[y0:y0 + ph].var(), y0))
+    band_scores.sort(reverse=True)
+    y_band = band_scores[0][1]
+
+    xs, ss = [], []
+    for x in range(max(0, x_guess - window),
+                   min(bg_gray.shape[1] - pw, x_guess + window) + 1, step):
+        region = bg_gray[y_band:y_band + ph, x:x + pw]
+        if region.shape != p_gray.shape:
+            continue
+        xs.append(x)
+        ss.append(_ssim(region, p_gray))
+    if not xs:
+        return x_guess, 0.0
+    if mode == "max":
+        i = int(max(range(len(ss)), key=lambda k: ss[k]))
+    elif mode == "min":
+        i = int(min(range(len(ss)), key=lambda k: ss[k]))
+    else:  # auto: choose the more decisive extremum
+        med = sorted(ss)[len(ss) // 2]
+        i_max = max(range(len(ss)), key=lambda k: ss[k])
+        i_min = min(range(len(ss)), key=lambda k: ss[k])
+        i = i_max if (ss[i_max] - med) >= (med - ss[i_min]) else i_min
+    return xs[i], float(ss[i])
+
+
+def gap_from_orb(background, piece) -> Optional[int]:
+    """Feature-based gap location (orb_features technique): match ORB
+    keypoints between piece and background, then take the median x-offset
+    of good matches. Robust when the piece is scaled or slightly warped."""
+    cv2, np = _cv()
+    bg = np.asarray(ensure_pil(background).convert("RGB"))
+    _, piece_cropped = _prep(piece)
+    piece = np.asarray(piece_cropped.convert("RGB"))
+    bg_gray = cv2.cvtColor(bg, cv2.COLOR_RGB2GRAY)
+    p_gray = cv2.cvtColor(piece, cv2.COLOR_RGB2GRAY)
+    orb = cv2.ORB_create(nfeatures=500)
+    kp1, des1 = orb.detectAndCompute(p_gray, None)
+    kp2, des2 = orb.detectAndCompute(bg_gray, None)
+    if des1 is None or des2 is None or len(kp1) < 4 or len(kp2) < 4:
+        return None
+    bf = cv2.BFMatcher(cv2.NORM_HAMMING)
+    matches = bf.knnMatch(des1, des2, k=2)
+    good = []
+    for m_n in matches:
+        if len(m_n) == 2:
+            m, n = m_n
+            if m.distance < 0.75 * n.distance:
+                good.append(m)
+    if len(good) < 4:
+        return None
+    # the piece was cut at source x=0 (rest position); the gap offset is
+    # the target x of each match minus its source x
+    offsets = []
+    for m in good:
+        src_x = int(kp1[m.queryIdx].pt[0])
+        dst_x = int(kp2[m.trainIdx].pt[0])
+        offsets.append(dst_x - src_x)
+    offsets.sort()
+    med = offsets[len(offsets) // 2]
+    # sanity: within image bounds and not the rest position itself
+    if 0 < med < bg_gray.shape[1] - 2:
+        return int(med)
+    return None
+
+
+def gap_from_hough(background) -> Optional[int]:
+    """Hough-line gap detection (hough_transform technique): the notch's
+    left edge is a long vertical line in the middle band. Works when the
+    notch outline is drawn but not filled dark."""
+    cv2, np = _cv()
+    bg = np.asarray(ensure_pil(background).convert("RGB"))
+    gray = cv2.cvtColor(bg, cv2.COLOR_RGB2GRAY)
+    h, w = gray.shape
+    edges = cv2.Canny(gray, 50, 150)
+    lines = cv2.HoughLinesP(edges, 1, np.pi / 180, threshold=40,
+                            minLineLength=h // 3, maxLineGap=4)
+    if lines is None:
+        return None
+    # vertical lines in the middle half, x > 15% of width
+    best_x, best_len = None, 0
+    for line in lines:
+        x1, y1, x2, y2 = line[0]
+        if abs(x1 - x2) <= 2:                     # vertical
+            length = abs(y2 - y1)
+            mid_band = h * 0.25 <= (y1 + y2) / 2 <= h * 0.75
+            if mid_band and x1 > w * 0.15 and length > best_len:
+                best_len, best_x = length, min(x1, x2)
+    return int(best_x) if best_x is not None else None

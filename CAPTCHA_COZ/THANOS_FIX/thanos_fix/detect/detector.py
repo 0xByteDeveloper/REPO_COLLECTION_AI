@@ -205,3 +205,35 @@ def detect(image=None, html: str = "", response=None) -> DetectResult:
     if image is not None:
         return detect_image(image)
     return DetectResult(kind=CaptchaKind.UNKNOWN)
+
+
+# ===========================================================================
+# v1.1 — cookie-marker wall detection (cookie_marker: 128 repos)
+# ===========================================================================
+COOKIE_RULES: List[tuple] = [
+    # (kind, cookie-name regex, confidence)
+    (CaptchaKind.DATADOME, re.compile(r"^(datadome|__ddg1|__ddg2|__ddg9)$", re.I), 0.95),
+    (CaptchaKind.PERIMETERX, re.compile(r"^_px(\d|hd|hs|vid|c|$)", re.I), 0.95),
+    (CaptchaKind.INCAPSULA, re.compile(r"^(visid_incap_|incap_ses_|nlbi_)", re.I), 0.95),
+    (CaptchaKind.TURNSTILE, re.compile(r"^cf_(clearance|chl_|bm|use_ob)", re.I), 0.90),
+    (CaptchaKind.KASADA, re.compile(r"^kpsdk_(ct|id|st)", re.I), 0.90),
+    (CaptchaKind.AWS_WAF, re.compile(r"^aws-waf-token$", re.I), 0.95),
+    (CaptchaKind.RECAPTCHA_V2, re.compile(r"^_GRECAPTCHA$"), 0.85),
+    (CaptchaKind.HCAPTCHA, re.compile(r"^hc_accessibility$", re.I), 0.85),
+]
+
+
+def detect_cookies(cookies: Dict[str, str]) -> DetectResult:
+    """Classify an anti-bot wall purely from the cookie jar (the browserless
+    flow: inspect set-cookies after a request to see who is gating you)."""
+    best: Optional[DetectResult] = None
+    for kind, rx, conf in COOKIE_RULES:
+        for name in (cookies or {}):
+            if rx.search(name.strip()):
+                cand = DetectResult(kind=kind, confidence=conf,
+                                    evidence={"cookie": name},
+                                    source="cookies")
+                if best is None or cand.confidence > best.confidence:
+                    best = cand
+                break
+    return best or DetectResult(kind=CaptchaKind.UNKNOWN, source="cookies")

@@ -2,6 +2,13 @@
 
 **Universal CAPTCHA Detector + Solver — the Gauntlet of the 1,008,272-repo universe.**
 
+> **v1.1.0** — expanded after a second analysis pass over **1,750 downloaded repos**
+> (1,650 tarballs + 100 clones, 8-category / 120-signature line-by-line scan).
+> 37 gap techniques integrated: fingerprint spoof suite, bezier human input,
+> proxy rotation, DoH, WS challenge channels, SSIM/ORB/Hough slider refinements,
+> icon histogram matching, custom CRNN/CTC models, vosk/whisper audio, RSA/RC4/
+> protobuf/JWT crypto kit, 4 new providers, cookie-marker wall detection.
+
 THANOS_FIX distills the algorithms, techniques and countermeasures found across
 **1,008,272 captcha-related GitHub repositories** (the CAPTCHA_COZ census) into
 one Python framework. It detects what a challenge is, then solves it — in the
@@ -137,16 +144,33 @@ Every module documents its lineage. Highlights:
   the 20k+-repo paid-API ecosystem (2captcha, anticaptcha, capmonster,
   yescaptcha).
 
+
+## v1.1 additions (from the 1,750-repo deep scan)
+
+| Area | New capability | Corpus evidence |
+|---|---|---|
+| `browser/stealth.py` | canvas-noise, AudioContext, font-measure, screen spoofs; bezier `human_move`/`human_drag`, WPM-typed `human_type`, shadow-DOM piercing (`find_in_shadow_roots`) | fingerprint_spoof 210 repos, mouse_bezier 77, iframe_shadow_dom 77 |
+| `transport/http_stealth.py` | `ProxyPool` (rotation+cooldown), Retry-After-aware ladder, `resolve_doh`, `ws_challenge_channel` | proxy_rotation 197, rate_limit_dodge 345, websocket 96 |
+| `solve/slider.py` | `refine_with_ssim` (dual-mode max/min), `gap_from_orb` (feature matching), `gap_from_hough` (line detection) | ssim 6, orb 1, hough 2 repos |
+| `solve/click.py` | `match_icons_by_histogram` + `solve_icon_click` (HSV histogram icon ranking) | color_histogram 18 repos |
+| `solve/ocr_engine.py` | `CustomOnnxOcr` — CRNN/CTC ONNX hook with charset metadata (captcha_trainer exports) | char_embedding 355, crnn_ctc 17 |
+| `solve/audio.py` | `transcribe_vosk`, `transcribe_whisper`, `transcribe_any`, ffmpeg `download_challenge_audio` | audio_download 152 repos |
+| `solve/crypto_kit.py` | RSA PKCS1 (arkose BDA), RC4, unverified JWT decode, msgpack, hand-rolled protobuf | rsa 37, rc4 30, jwt 19, msgpack 12, pb 21 |
+| `providers/services.py` | CapSolver, EzCaptcha, NopeCHA, DeathByCaptcha | 85/13/18/36 repos |
+| `detect/detector.py` | `detect_cookies` — cookie-marker wall detection (datadome/px/incapsula/cf/kasada/awswaf) | cookie_marker 128 repos |
+
 ## Testing
 
 ```bash
 python -m pytest tests/ -v
 ```
 
-31 synthetic challenges (generated with the same visual construction real
-sites use): OCR text, math expressions, 3 slider strategies × accuracies,
-5 rotation angles, AWS WAF PoW, ALTCHA hashcash, click-order parsing, audio
-digit mapping, 9 detector signatures, gauntlet end-to-end, CLI.
+53 synthetic challenges (generated with the same visual construction real
+sites use): OCR text, math expressions, 4 slider strategies + SSIM/ORB/Hough
+refinements, 5 rotation angles, AWS WAF PoW, ALTCHA hashcash, click-order +
+icon-histogram matching, audio digit mapping + backend ladder, 15 detector
+signatures (HTML/response/cookies), crypto roundtrips (RC4/JWT/protobuf/RSA),
+proxy rotation, bezier paths, gauntlet end-to-end, CLI.
 
 ## Legal & ethics
 
