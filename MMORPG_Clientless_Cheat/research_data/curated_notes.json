@@ -3598,5 +3598,133 @@
  "brodeadside/external-overlay-teach": [
   "OVERLAY ŞABLONU (ÖZGÜN)",
   "External overlay öğretici şablonu — hile UI eğitim zinciri (brodeadside = bilinmiş GH eğitmeni)."
+ ],
+ "khanghh/ddtank_client": [
+  "AIMBOT INJECTION (DDTank!, ÖZGÜN, CN)",
+  "DDTank aimbot enjeksiyonu (167 dosya) — CN'in Flash-tabanlı top oyununda client injection; DDTank PS sahnesinin en büyük hile kaynağı."
+ ],
+ "redsignalofficial/RedSignalAntiCheat": [
+  "ANTI-CHEAT (Minecraft, ÖZGÜN)",
+  "RSAC — özelleştirilebilir Minecraft AC (152 dosya); sunucu-tarafı hile tespiti."
+ ],
+ "arinkharkar/CsgoCheat": [
+  "PoC Hile (CS:GO, ÖZGÜN)",
+  "CS:GO için PoC hile (103 dosya) — eğitim amaçlı internal."
+ ],
+ "wexicek1/aimbot": [
+  "Aimbot (Roblox+universal, ÖZGÜN)",
+  "Roblox ve diğer oyunlar için aimbot (61 dosya)."
+ ],
+ "loading8425/Yolo-Aimbot": [
+  "AI Aimbot (YOLO, ÖZGÜN)",
+  "YOLO tabanlı aimbot (53 dosya) — AI-hile dalgasının bağımsız örneği."
+ ],
+ "Liu-Rain/Aimbot": [
+  "AI Aimbot (YOLOv8, ÖZGÜN, CN)",
+  "FPS oyunları için YOLOv8 aimbot — CN'den AI-hile örneği."
+ ],
+ "hanyuan97/AI-AimBot": [
+  "AI Aimbot (ÖZGÜN, CN)",
+  "AI-AimBot — görüntü tanıma nişan botu."
+ ],
+ "TaroYamada08/Hacker": [
+  "Hile Koleksiyonu (ÖZGÜN)",
+  "TaroYamada08 tarafından maintain edilen hile arşivi (36 dosya)."
+ ],
+ "LennyTheIntern/ML_Antihack": [
+  "ML ANTI-CHEAT (AI dedektör!, ÖZGÜN, NADİR)",
+  "AI aimbot'ları MAKİNE ÖĞRENMESİYLE TESPİ EDEN proje! Hile-AC yarışının iki tarafı da artık AI: sunone-aimbot (YOLO ile hile) vs ML_Antihack (ML ile av). Bu kataloğun en çarpıcı ikilisi."
+ ],
+ "retrooper/packetevents": [
+  "PROTOKOL KÜTÜPHANESİ (Minecraft, KANON, ARAÇ)",
+  "packetevents — Minecraft protokol kütüphanesi; paket-seviyesi plugin'lerin (bot + AC) ortak zemini."
+ ],
+ "JustDoom/FlappyAC": [
+  "Anti-Cheat (MC 1.8-1.18, ÖZGÜN)",
+  "FlappyAC — Minecraft AC (43 dosya)."
+ ],
+ "Barubear/FPS_for_test": [
+  "TEST OYUNU (Aimbot deneyi, ÖZGÜN)",
+  "Aimbot testi için YAPILMIŞ FPS oyunu (66 dosya) — hile geliştiricilerin kendi laboratuvarı!"
+ ],
+ "fhavemeyer/Halo-Aimbot": [
+  "AIMBOT (Halo!, ÖZGÜN)",
+  "Halo aimbot — 1.108 DOSYA! Halo'nun CE/Reach PC sahnelerinde en büyük hile deposu."
+ ],
+ "dani02021/dakata": [
+  "ANTI-CHEAT (Dakata, ÖZGÜN)",
+  "'Come here hackers!' — DakataAntiCheat (232 dosya); AC tarafının açık kaynak savaşçıları."
+ ],
+ "paupedra/Aimbot_Freezer": [
+  "EĞİTİM (Fizik aimbot!, ÖZGÜN, NADİR)",
+  "Fizik-2 dersi projesi olarak YAPILMIŞ aimbot (151 dosya)! Üniversite dersinde hile mühendisliği — eğitim sahnesinin en tuhaf örneği."
+ ],
+ "AaronGCProg/Euler.Integrator-Aimbot": [
+  "FİZİK ENTEGRÖRÜ + AIMBOT (ÖZGÜN, NADİR)",
+  "Euler fizik entegratörü + aimbot (139 dosya) — mermi yörüngesi hesabının matematiksel çekirdeği açıkta."
+ ],
+ "Maotalis/Educational-Game-Cheats": [
+  "EĞİTİM SETİ (ÖZGÜN)",
+  "Eğitsel oyun hileleri demo kodu (113 dosya) — 'öğrenmek için hile yaz' kültürü."
+ ],
+ "kiocode/IL2CPPBaseByKio": [
+  "BASE (IL2CPP Unity, KANON, ARAÇ)",
+  "Kio'nun IL2CPP Unity oyunları için hile base'i (105 dosya) — Unity mobil hile geliştirmenin standart şablonu."
+ ],
+ "usekarne/AimbotPro": [
+  "AI AIMBOT (YOLOv8 TFLite, ÖZGÜN)",
+  "AimbotPro v4 — YOLOv8n + TFLite canlı aim assist (86 dosya); mobil/hafif donanımda AI hile."
+ ],
+ "Qinqing1999/yolov5-tensorrt-aimbot": [
+  "AI AIMBOT (YOLOv5 TensorRT, CN, ÖZGÜN)",
+  "FPS AI aim-assist çerçevesi (84 dosya) — CN'den TensorRT-optimize AI hile; sunone ailesinin bağımsız akrabası."
+ ],
+ "fengjixuchui/Rust-Internal-Esp-Aimbot-Spoofer-": [
+  "INTERNAL+ESP+AIMBOT+SPOOFER (Rust oyunu, CN, ÖZGÜN)",
+  "Rust (oyun) için internal ESP+aimbot+spoofer PAKETİ (77 dosya) — CN çoklu-özellik hile fabrikası örneği."
+ ],
+ "fengjixuchui/Paladins-Internal-Esp-Aimbot-Hack": [
+  "INTERNAL (Paladins, CN, ÖZGÜN)",
+  "Paladins internal ESP+aimbot (70 dosya) — Hi-Rez'in hero shooter'ında CN hile mimarisi."
+ ],
+ "StormWorld0/storm-framework": [
+  "SALDIRI ÇERÇEVESİ (hile-adjacent, ÖZGÜN)",
+  "Storm — RE için saldırı güvenlik çerçevesi (73 dosya); hile geliştiricilerin toolset'i."
+ ],
+ "sanbir/evm-hack-registry": [
+  "EVM HACK REGISTRY (blokzincir, ÖZGÜN)",
+  "EVM hack-registry (1.450 dosya!) — blokzincir exploit'lerinin offline arşivi; P2E oyun güvenliğinin arka planı."
+ ],
+ "NullPtr-fix/AndUEChams": [
+  "CHAMS WALLHACK (Unreal Android!, ÖZGÜN)",
+  "AndUEChams düzeltilmiş kopyası — Android UE oyunlarında chams duvar-arkası görünümü (274 dosya); mobil UE hile mimarisi."
+ ],
+ "XiaoLozee/LozeeAim": [
+  "AI AIMBOT (C++20 YOLO overlay, ÖZGÜN, CN)",
+  "LozeeAim — evrensel Windows C++20 YOLO overlay (265 dosya); sunone ailesinin Çinli akrabası."
+ ],
+ "aidenybai/bippy": [
+  "REACT HACK (meşru, ARAÇ)",
+  "bippy — React internals'ı hackleme rehberi; oyun-dışı ama 'hack' teriminin meşru kullanım örneği (gürültü filtresi testi)."
+ ],
+ "un4ckn0wl3z/AC_AIMBOT": [
+  "External Aimbot (AssaultCube, ÖZGÜN)",
+  "AC external aimbot — eğitim sahnesinin external kolu (136 dosya)."
+ ],
+ "erfg12/CSharp-Game-Trainers": [
+  "Trainer Koleksiyonu (C#, ÖZGÜN)",
+  "C# PC oyun trainer'ları koleksiyonu (80 dosya) — çok oyunlu trainer şablonu."
+ ],
+ "Chichimokers/BF3Antihook": [
+  "ANTI-HOOK (BF3, ÖZGÜN)",
+  "BF3 AntiHook-AntiCheats — oyuncu tarafında hileyi ÖNLEYEN mod; topluluk AC kültürü (74 dosya)."
+ ],
+ "YashasSamaga/sampml": [
+  "ML HİLE TESPİTİ (SA:MP!, ÖZGÜN, NADİR)",
+  "sampml — SA:MP aimbot MAKİNE ÖĞRENMESİYLE TESPİT! ML_Antihack ile aynı hat: oyuncu davranışından aimbot yakalama (68 dosya). GTA SA multiplayer'da istatistiksel AC."
+ ],
+ "PadureanDaniel/C4US-Metin2": [
+  "Multihack (Metin2 C4US kaynak!, ÖZGÜN)",
+  "C4US.pl Metin2 multihack KAYNAK KODU (60 dosya) — TR/PL sahnesinin efsane multihack'inin orijinal kaynağı."
  ]
 }

@@ -4,8 +4,8 @@
  "session2_start_ts": 1796120983.859553,
  "session2_start_utc": "2026-12-01T10:29:43Z",
  "session2_budget_minutes": 470,
- "deadline_ts": 1796233277.1319165,
- "deadline_utc": "2026-12-02T17:41:17Z",
+ "deadline_ts": 1796716251.0692933,
+ "deadline_utc": "2026-12-08T07:50:51Z",
  "budget_minutes": 470,
  "iteration": 3,
  "last_update": "2026-12-01T10:29:43Z",
@@ -22,5 +22,7 @@
  "token_source": "user-provided-PAT (oturum 11)",
  "session12_start_utc": "2026-12-02T13:37:56Z",
  "session13_start_utc": "2026-12-02T14:29:51Z",
- "session14_start_utc": "2026-12-02T15:46:17Z"
+ "session14_start_utc": "2026-12-02T15:46:17Z",
+ "session16_start_utc": "2026-12-07T21:50:51Z",
+ "budget_hours": 10
 }

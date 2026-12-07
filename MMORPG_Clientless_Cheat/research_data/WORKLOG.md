@@ -297,12 +297,15 @@
 - KATALOG: 46.723 → 63.632 (+16.909, %36 artış!) | sahne 368 → 448 | notlar 900 | filelevel 1.346 depo
 - KOMBİ-4 KALAN: ~150 sorgu state'te (2+ oturumluk hazır iş) — kuyruk: game-hack/popular'dan devam
 
-## [STRINGOBF OTURUMU — v3 FİNAL] 2026-12-03T01:50Z — 1.029.240 REPO (~1M+ HEDEFİ AŞILDI)
-- KULLANICI TALİMATI: "dünyadaki tüm string obfuscatorlar değil ama bunlar tüm repoları istiyorum, yaklaşık 1 milyon repo hedefimiz, hatta 1 milyonun da yukarısı" → v3 derin tarama
-- MİMARİ: 3 paralel şerit — 12 iş parçacıklı GraphQL arama havuzu (maliyet 1 puan/istek, saatlik 5.000), REST arama (30/dk), /forks ağ hasadı (5.000/sa) — hepsi SQLite claim/tablo tabanlı, tamamen kesilip-devam-edilebilir (qdone 6.722 sorgu dilimi claim'i + pdone 7.0xx fork ağı checkpoint'i)
-- 1.000-LİMİT AŞIMI: created:tarih yarıya bölme özyinelemesi (yıl→ay→gün→saat→dil alt-dilimleri); claim dizgileri şeritler arası hizalı (çift iş engellendi)
-- KATMANLAR: Çekirdek 126.492 (18.669 ana repo + 107.823 fork; isim/açıklama/konu eşleşmeleri + aile sezgiseli + v2'nin 34.279 kaydı eksiksiz) | README katmanı 902.748 (yalnızca README'de obfuscation geçen geniş eşleşmeler — part2-4 dosyalarında ayrı ve etiketli)
-- ÖLÇÜLEN EVRENLER: obfuscator-readme 875.695 | 字符串加密 1.005.980 (tek başına 1M+!) | 混淆 464.797 | 代码混淆 378.820 | 字符串混淆 152.425 | crypter-Δ 22.107 | deobfuscator-Δ 30.907 | NDT çekirdek ~73K | çok-dilli (難読化/난독화/обфускация/ofuscador/obfuscateur/ofuscação/obfuskacja/文字列暗号化)
-- BÜYÜME: 34.279 (v2) → 1.029.240 kayıt (30x); v1+v2 kayıtları tamamen korundu; v2'deki bozuk satır formatı (eksik '[') yeniden üretimle düzeltildi
-- DOSYALAR: stringobfuscatorlist.md (çekirdek, 150.026 satır) + _part2/_part3/_part4 (README katmanı, 941K satır) + stringobfuscatorlist.docx (özet raporu, 7 sayfa, 9/9 postcheck) + research_data/stringobf_scan_state_v3.tar.gz (24MB: claim'ler + 1.03M repo kompakt TSV — sonraki oturum kaldığı yerden devam edebilir)
-- DEVAM NOKTALARI: obfuscator-readme omurgasının eski yılları (~%55 tamam), 代码混淆 uzun kuyruğu, 混淆 geniş dilimleri — state yedeğinden direkt devam edilir
+## [OTURUM 16 / ARA KAPANIŞ-1] 2026-12-07T22:20Z — 10 SAAT BÜTÇE BAŞLADI: KATALOG 67.814
+- KULLANICI YÖNLENDİRMESİ: çalışma REPO_COLLECTION_AI/MMORPG_Clientless_Cheat altına taşındı; yeni token; 1M repo hedefi; 10 saat bütçe
+- SORUŞTURMA SONUÇLARI (kanıtlı):
+  * 50.169→26.892 KAYIP DEĞİL: Oturum 4'te analyze.py normalize hatası düzeltildi (restore kayıtları yanlış skorlanıyordu) → 56k şişmiş → 26.638 dürüst yeniden skorlama (WORKLOG iter-9)
+  * chat.z.ai sohbeti (ae126e83): 33 mesajdan 13'ü kurtarıldı (orchestrator API: GET chats/{id} + POST messages/batch) — tüm talimatlar WORKLOG'da zaten mevcut; kaynak veri kaybı YOK
+  * REPO_COLLECTION_AI/MMORPG_Clientless_Cheat: research_data TAM (catalog 40MB + tüm state'ler); github_raw klasörü orada yok (parçalı yedek ReverseAll'da)
+- OTURUM 16 İLERLEME (bu oturum): Kombi-4 tur2 +13.357+ sürüyor (ghost-client geçildi; aimbot-indie 3432, game-hack 1110, skinchanger 939, anticheat-ac 182...)
+- FL10 (178 depo): Phantom_Strike 2.234 DOSYA (REKOR!), DDTank aimbot 167, ML_Antihack (AI-aimbot ML dedektör!)
+- FL11 (177 depo): Halo-Aimbot 1.108!, Aimbot_Freezer (FİZİK DERSİ aimbotu!), Euler integratör aimbot, IL2CPPBaseByKio, DakataAntiCheat
+- FL12 (177 depo): evm-hack-registry 1.450, AndUEChams 274 (mobil UE chams), LozeeAim (C++20 YOLO), sampml (SA:MP ML AC!), C4US Metin2 kaynak
+- KATALOG: 63.632 → 67.814 | 480 oyun | notlar 932 | filelevel 1.878 depo
+- Kombi-5 (yıldız bandı + yıl dilimi pencereleme, 610+ sorgu) yazıldı, sıraya alındı
