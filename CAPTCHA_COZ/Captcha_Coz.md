@@ -89,6 +89,47 @@
 | `altcha ... -captcha fork:true` | 5.736 |
 | `anticaptcha ... -captcha fork:true` | 5.457 |
 
+## Evren Ölçümü v2 — Doğrulanmış Aile Boyutları (fork:false, 2026-12-07)
+
+Bu bölüm, yıldız-odaklı taramaların kaçırabildiği **tam evren** ölçümü içindir. Tüm sayılar GitHub Search API `total_count` ile doğrudan ölçülmüştür (`in:name,description,topics,readme`, arşiv dahil).
+
+### Metodoloji bulguları (ölçüm güvenilirliği)
+
+- **AND-kesişim yöntemi güvenilirdir**: `T captcha in:...` sorgusu (her iki terim aynı repoda) tutarlı sonuç verir.
+- **`-captcha` negasyonu güvenilmezdir**: `captchas -captcha in:...` = 940.299 ≈ `captchas captcha` = 940.354 → API negasyonu yok sayıp terimi pozitif AND gibi işletmiş. Bu yüzden evren hesabında negasyon kullanılmamıştır.
+- **Tireli terimler tokenleşir**: `captcha-solver` sorgusu 48.692 ≈ `solver captcha` AND 48.799 → tire token ayracı gibi davranır. Gerçek bileşik eşleşme için tırnak gerekir: `"captcha-solver"` = 17.773.
+- **Substring eşleşmesi yoktur**: `recaptcha` repolarının yalnızca %33'ü çekirdek `captcha` sorgusunda görünür (76.431'in 25.168'i) → sağlayıcı aileleri ayrıca taranmalıdır.
+
+### Çekirdek ve sağlayıcı aileleri (fork:false = benzersiz repolar)
+
+| Aile (sorgu terimi) | fork:false repo | Çekirdek `captcha` ile örtüşen | Aileye özgü (net) |
+|---|---|---|---|
+| captcha (çekirdek) | 230.575 | 230.575 | 0 |
+| 验证码 (Çince "captcha") | 1.134.068 | — | — |
+| 验证码识别 (Çince "captcha tanıma") | 393.769 | 1.623 | 392.146 |
+| turnstile | 102.943 | 16.299 | 86.644 |
+| recaptcha | 76.431 | 25.168 | 51.263 |
+| captcha-solver | 48.692 | — | — |
+| 滑块验证码 (kaydırmalı captcha) | 86.794 | 517 | 86.277 |
+| 验证码破解 (Çince "captcha kırma") | 94.042 | — | — |
+| hcaptcha | 11.816 | 7.468 | 4.348 |
+| 2captcha | 9.406 | — | — |
+| datadome | 6.144 | — | — |
+| 网易易盾 (NetEase Yidun) | 11.961 | — | — |
+| 腾讯防水墙 (Tencent Captcha) | 7.923 | — | — |
+| geetest | 2.307 | — | — |
+| 超级鹰 (Chaojiying) | 2.957 | — | — |
+| vcode | 2.734 | — | — |
+| checkcode | 1.556 | — | — |
+| anticaptcha | 1.803 | — | — |
+| kasada | 1.341 | — | — |
+
+**Evren yorumu:** `captcha` (İngilizce çekirdek) fork:false = ~230,6K benzersiz repo; Çince `验证码` ailesi bunun ~5 katı (1,13M). Sağlayıcı aileleri çekirdekle düşük örtüşür (turnstile %16, hcaptcha %63) → tam birleşim, çekirdek + aile-netleri toplamıyla **tahmini ~700K–800K benzersiz fork-dışı repo** (fork kopyaları dahil edilirse ~1M+). Tam sayım (census) scripti `scripts/census.py` içinde kesintiye dayanıklı (state dosyalı) hazırdır; `gql` / `rest` / `cn` modlarıyla çalışır.
+
+### AND-yöntemi kesin birleşim (fork:true, alt sınır — aşırı-geniş Çince terimler dahil)
+
+Çekirdek `captcha` fork:true = 953.504 + Σ sağlayıcı-netleri = 15.869.041 − ölçülen çapraz örtüşmeler = **16.786.401**. Not: bu sayı `打码`/`极验` gibi aşırı-geniş Çince terimlerin (günlük-dil kirliliği) netlerini de içerir; captcha-odaklı filtrelenmiş evren için yukarıdaki fork:false tablosu esas alınmalıdır.
+
 ---
 
 ## reCAPTCHA Çözücüler & Bypass Araçları (428 repo)
