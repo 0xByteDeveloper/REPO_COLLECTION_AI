@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IWX simplewall kuralları — simplewall'da Rules > Import -->
+<rules version="1">
+  <rule name="IWX DiagTrack (svchost içi)" action="block" direction="out" protocol="any" enabled="true">
+    <item>%SystemRoot%\System32\svchost.exe</item>
+  </rule>
+  <rule name="IWX CompatTelRunner" action="block" direction="out" protocol="any" enabled="true">
+    <item>%SystemRoot%\System32\CompatTelRunner.exe</item>
+  </rule>
+  <rule name="IWX DeviceCensus" action="block" direction="out" protocol="any" enabled="true">
+    <item>%SystemRoot%\System32\DeviceCensus.exe</item>
+  </rule>
+  <rule name="IWX wsqmcons (CEIP)" action="block" direction="out" protocol="any" enabled="true">
+    <item>%SystemRoot%\System32\wsqmcons.exe</item>
+  </rule>
+  <rule name="IWX NVIDIA telemetri" action="block" direction="out" protocol="any" enabled="true">
+    <item>%ProgramFiles%\NVIDIA Corporation\NvTelemetry\NvTelemetryContainer.exe</item>
+  </rule>
+  <rule name="IWX VS istemci telemetri" action="allow" direction="out" protocol="any" enabled="true">
+    <item>%ProgramFiles%\Microsoft Visual Studio\*\Common7\IDE\vsregedit.exe</item>
+  </rule>
+</rules>

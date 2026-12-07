@@ -134,14 +134,13 @@ footer .in{max-width:1150px;margin:0 auto;padding:26px 20px;color:var(--dim);fon
   kapmadığı telemetriyi bulan ve <b>bir daha açılmayacak şekilde</b> kapatan araç.</p>
   <div class="stats">
     <div class="stat"><div class="n" data-c="3063">0</div><div class="l">TARANAN REPO</div></div>
-    <div class="stat"><div class="n b" data-c="1284">0</div><div class="l">WSB ENGEL ALAN ADI</div></div>
-    <div class="stat"><div class="n b" data-c="28">0</div><div class="l">3. PARTİ UCU (NVIDIA/VS/…)</div></div>
-    <div class="stat"><div class="n w" data-c="92">0</div><div class="l">KAYIT POLİTİKASI</div></div>
-    <div class="stat"><div class="n w" data-c="38">0</div><div class="l">SERVİS</div></div>
-    <div class="stat"><div class="n w" data-c="27">0</div><div class="l">ZAMANLANMIŞ GÖREV</div></div>
-    <div class="stat"><div class="n" data-c="41">0</div><div class="l">SÖKÜLEBİLİR APPX</div></div>
-    <div class="stat"><div class="n" data-c="9">0</div><div class="l">EDITLI ISO PARMAK İZİ</div></div>
-    <div class="stat"><div class="n" data-c="17">0</div><div class="l">TEST (17/17 YEŞİL)</div></div>
+    <div class="stat"><div class="n b" data-c="1312">0</div><div class="l">ENGEL ALAN ADI (WSB+3.PARTİ)</div></div>
+    <div class="stat"><div class="n w" data-c="102">0</div><div class="l">KAYIT POLİTİKASI</div></div>
+    <div class="stat"><div class="n w" data-c="48">0</div><div class="l">SERVİS</div></div>
+    <div class="stat"><div class="n w" data-c="45">0</div><div class="l">ZAMANLANMIŞ GÖREV</div></div>
+    <div class="stat"><div class="n w" data-c="21">0</div><div class="l">PERF/RAM TWEAK</div></div>
+    <div class="stat"><div class="n b" data-c="1585">0</div><div class="l">TOPLAM VERİ KAYDI</div></div>
+    <div class="stat"><div class="n" data-c="17">0</div><div class="l">TEST (17/17) + C++ MOTORU</div></div>
   </div>
 </header>
 
@@ -164,15 +163,30 @@ footer .in{max-width:1150px;margin:0 auto;padding:26px 20px;color:var(--dim);fon
     <div class="card"><h3>🧠 DEV_Arastirma.md</h3>
       <p>Tam telemetri kapanış listesi + offline ISO iş akışı + editli Windows analizi +
       <b>tek proje mimarisi</b> (orkestratör kararı bu dokümanda verildi).</p></div>
-    <div class="card"><h3>📦 Gerçek veriler indirildi</h3>
-      <p>WindowsSpyBlocker'ın resmî listeleri: <b>spy 347 + extra 400 + update 539</b>
-      alan adı (liste içi tekrarlar ayıklandı → 1.284 tekil). Tahmin değil, ham veri.</p></div>
-    <div class="card"><h3>💎 Gizli mücevherler</h3>
-      <p>EXLOUD araçları (VS/Office telemetrisi için), VanillaWindowsRegistryHives
-      (vanilla diff tabanı), Winhance (15.5k★), optimizerDuck (2026'nın sürprizi).</p></div>
-    <div class="card"><h3>🔍 Editli Windows'lar çözüldü</h3>
-      <p>Atlas (VBS kapalı, GPL-3.0 playbook), Revi (telemetriyi WinSxS'ten söker),
-      tiny11 (~8 GB), AME, Ghost Spectre (<span class="tag t-no">KAPALI KAYNAK — KULLANMA</span>).</p></div>
+    <div class="card"><h3>⚙️ v0.2: C++ MOTORU (x2)</h3>
+      <p>Tüm program C++17'ye taşındı: <b>tek ikili <code>iwx</code></b>, bağımlılıksız
+      (özgün JSON çözümleyici + mini HTTP sunucusu), veri tabanı ikiliye gömülü —
+      kurulum yok, dosya bağımlılığı yok.</p></div>
+    <div class="card"><h3>🌐 v0.2: WEB ARAYÜZÜ (x2)</h3>
+      <p><code>iwx gui</code> → <b>http://127.0.0.1:BOŞ-PORT/</b> — işletim sistemi boş
+      portu atar. Panel: Ne Yapacağız / Ne Oluyor / Ne Yaptık + canlı denetim +
+      API. Sadece 127.0.0.1 (dışarı kapalı).</p></div>
+    <div class="card"><h3>✅ v0.2: x1 EKSİK ANALİZİ</h3>
+      <p>Kullanıcı denetimi haklı çıktı: v0.1'de <b>14 algoritma eksikti</b> (perf,
+      DISM offline, verify, sysdelta, simplewall, AdGuard, unattend, playbook…).
+      Hepsı kapatıldı — tablo: docs/EKSIK_ANALIZ.md</p></div>
+    <div class="card"><h3>🕳️ v0.2: svchost hilesi çözüldü (x3.3)</h3>
+      <p>"Kaynak yöneticisinde svchost sürekli Microsoft'a veri gönderiyor" gözlemi
+      sistemleştirildi: netstat+tasklist birleştirme, 10 bilinen servis→uç eşlemesi
+      (DiagTrack, WerSvc/OCA, DoSvc, BITS…), otomatik atıf + kapatma.</p></div>
+    <div class="card"><h3>🐕 v0.2: Update geri açma bekçisi (x3.3)</h3>
+      <p>"Kapatsam bile zorla açıyor" = WaaSMedicSvc. 5 geri açma vektörü + karşı
+      önlem (iki konum Start=4, ACL DENY, görev kilidi, 538 uç) + IWX-Watchdog
+      her 5 dk denetler.</p></div>
+    <div class="card"><h3>💾 v0.2: RAM/perf katmanı (x3)</h3>
+      <p>Editlilerin RAM kıstığı yerler döküldü (21 tweak): VBS, mitigasyon,
+      MMAgent, Widgets/Copilot/Recall, SvcHost eşiği… FR33THY kuralı: ölçmeden
+      tweak yok. docs/PERF_VE_RAM.md</p></div>
   </div>
 
   <div class="grid2" style="margin-top:14px">
@@ -210,36 +224,36 @@ footer .in{max-width:1150px;margin:0 auto;padding:26px 20px;color:var(--dim);fon
   <div class="pipe">
     <div class="step"><div class="num">1</div><b>ISO / Canlı Sistem</b><span>7z + wimlib (Linux) · DISM (Windows) · IWX-LiveAudit.ps1</span></div>
     <div class="arrow">→</div>
-    <div class="step"><div class="num">2</div><b>Toplayıcılar</b><span>Mock · PowerShell JSON · Offline kovan (regipy)</span></div>
+    <div class="step"><div class="num">2</div><b>Toplayıcılar</b><span>Mock · PowerShell JSON · Offline kovan · Live (netstat/tasklist)</span></div>
     <div class="arrow">→</div>
-    <div class="step"><div class="num">3</div><b>Denetçiler ×7</b><span>servis · görev · politika · ağ · 3.parti · update · parmak izi</span></div>
+    <div class="step"><div class="num">3</div><b>Denetçiler ×11</b><span>servis · görev · politika · ağ · 3.parti · update · parmak izi · kernel-ETW · svchost atıf · vanilla · perf</span></div>
     <div class="arrow">→</div>
     <div class="step"><div class="num">4</div><b>Rapor</b><span>skor /100 + AÇIK listesi + satır satır çözüm komutu</span></div>
     <div class="arrow">→</div>
-    <div class="step"><div class="num">5</div><b>Uygulama</b><span>IWX-Apply.ps1: politika + kill switch + appx + hosts</span></div>
+    <div class="step"><div class="num">5</div><b>Uygulama</b><span>IWX-Apply.ps1: politika + kill switch + DISM + appx + perf + hosts</span></div>
     <div class="arrow">→</div>
-    <div class="step"><div class="num">6</div><b>Kanıt</b><span>tshark/Wireshark ile "gerçekten sustu mu?"</span></div>
+    <div class="step"><div class="num">6</div><b>Kanıt</b><span>tshark sınıflandırma + sysdelta + watchdog + web paneli</span></div>
   </div>
 
   <div class="grid3" style="margin-top:18px">
     <div class="layer"><div class="ico" style="background:#14243d;color:var(--acc)">DAT</div>
-      <div><h3>Veri Tabanı <span class="cnt">9 JSON</span></h3>
-      <p>1.284 WSB + 28 3.parti alan adı · 38 servis · 27 görev · 92 politika · 41+6 appx · 9 parmak izi. selfcheck ile doğrulanır.</p></div></div>
+      <div><h3>Veri Tabanı <span class="cnt">14 JSON</span></h3>
+      <p>1.312 alan adı · 48 servis · 45 görev · 102 politika · 47 appx · 21 perf · 10 svchost · 7 drivers · 10 vanilla · 9 parmak izi — TOP 1.585. selfcheck ile doğrulanır.</p></div></div>
     <div class="layer"><div class="ico" style="background:#0e332a;color:var(--good)">AUD</div>
-      <div><h3>Denetçiler <span class="cnt">tespit</span></h3>
-      <p>Aynı denetim mantığı 3 ortamda: ISO (offline), canlı Windows, mock test. Her bulgu PASS/FAIL + çözüm komutu.</p></div></div>
+      <div><h3>Denetçiler <span class="cnt">×11 tespit</span></h3>
+      <p>Aynı denetim mantığı ISO/canlı/mock ortamlarında + kernel-ETW + svchost ağ atfı (x3.3) + vanilla diff. Her bulgu PASS/FAIL + çözüm komutu.</p></div></div>
     <div class="layer"><div class="ico" style="background:#3a2c10;color:var(--warn)">APP</div>
       <div><h3>Uygulayıcılar <span class="cnt">yaz/sil/düzenle</span></h3>
-      <p>Politika matrisi, kalıcı servis kilidi (ACL DENY), görev temizliği, appx sökümü, update kilidi — hepsi gözden geçirilebilir betik üretir.</p></div></div>
+      <p>Politika matrisi, kalıcı servis kilidi (ACL DENY), görev temizliği, appx, DISM offline paket sökümü, update 3 kuşak kilidi, perf katmanı.</p></div></div>
     <div class="layer"><div class="ico" style="background:#231b3d;color:var(--acc2)">GEN</div>
-      <div><h3>Üreticiler <span class="cnt">4 çıktı</span></h3>
-      <p>IWX-Apply.ps1 · IWX-Harden.reg · hosts · firewall.ps1 — profil ve kapsam parametreli.</p></div></div>
+      <div><h3>Üreticiler <span class="cnt">9 çıktı</span></h3>
+      <p>Apply.ps1 · Harden.reg · hosts · firewall · simplewall.xml · adguard.txt · autounattend.xml · AME playbook · Watchdog.ps1</p></div></div>
     <div class="layer"><div class="ico" style="background:#0e332a;color:var(--good)">INT</div>
       <div><h3>Entegrasyon <span class="cnt">12 araç</span></h3>
       <p>NTLite, MSMG, WinReducer, Winhance, Dism++, Sophia, Win11Debloat, WSB, O&O, wimlib, 7-Zip, regipy — kuruluysa orkestrasyona girer.</p></div></div>
     <div class="layer"><div class="ico" style="background:#3d1620;color:var(--bad)">FP</div>
-      <div><h3>Editli ISO Dedektörü <span class="cnt">9 imza</span></h3>
-      <p>Atlas / Revi / tiny11 / AME / Ghost Spectre / WinLove / NTLite / MSMG / WinReducer izleri — ağırlıklı skor, yanlış pozitif testli.</p></div></div>
+      <div><h3>C++ Motoru + Web GUI <span class="cnt">v0.2</span></h3>
+      <p>Tek ikili <code>iwx</code> (C++17, bağımlılıksız) · gömülü veri + gömülü panel · <code>iwx gui</code> → 127.0.0.1:boş port · monitor/verify/watchdog dahil.</p></div></div>
   </div>
 </section>
 
@@ -261,19 +275,19 @@ footer .in{max-width:1150px;margin:0 auto;padding:26px 20px;color:var(--dim);fon
     <div class="layer"><div class="ico" style="background:#231b3d;color:var(--acc2)">7</div><div><h3>Doğrulama <span class="cnt">kanıt</span></h3><p>tshark kontrol listesi: DNS + TLS SNI dökümü → listede olmayan tek uç kalmadıysa görev tamam.</p></div></div>
   </div>
 
-  <h2 style="margin-top:34px;font-size:22px">Demo — Denetim Skorları (mock imajlar, gerçek denetçi)</h2>
+  <h2 style="margin-top:34px;font-size:22px">Demo — Denetim Skorları (mock imajlar, gerçek denetçi — v0.2 C++ motoru)</h2>
   <div class="bars">
     <div class="brow"><div class="lbl">Vanilla Windows 11</div>
-      <div class="bar"><i data-w="3" style="background:linear-gradient(90deg,#ff5d73,#ff8fa3)"></i></div>
-      <div class="val">3/100 · 146 açık bulgu</div></div>
+      <div class="bar"><i data-w="1" style="background:linear-gradient(90deg,#ff5d73,#ff8fa3)"></i></div>
+      <div class="val">1/100 · 182 açık bulgu</div></div>
     <div class="brow"><div class="lbl">Editli imaj (Atlas benzeri)</div>
-      <div class="bar"><i data-w="58" style="background:linear-gradient(90deg,#ffb84d,#ffd9a0)"></i></div>
-      <div class="val">58/100 · 60 açık bulgu</div></div>
+      <div class="bar"><i data-w="93" style="background:linear-gradient(90deg,#ffb84d,#ffd9a0)"></i></div>
+      <div class="val">93/100 · 11 açık bulgu</div></div>
     <div class="brow"><div class="lbl">IWX maximum + doğrulama</div>
       <div class="bar"><i data-w="100" style="background:linear-gradient(90deg,#2dd4a7,#9ff0d9)"></i></div>
       <div class="val">hedef: 100/100 · sessizlik</div></div>
   </div>
-  <p style="color:var(--dim);font-size:13px;margin-top:6px">Dikkat: editli Windows bile 42 puan kaybediyor —
+  <p style="color:var(--dim);font-size:13px;margin-top:6px">Dikkat: editli Windows bile 7 puan kaybediyor —
   kalan tam olarak <b>satıcı telemetrisi (NVIDIA/VS/Office/Edge/Chrome), hosts/güvenlik duvarı katmanı ve update
   kanalı</b>. Yani "editli ISO kurdum, güvendeyim" diyemezsin; IWX işte bu boşluğu kapatıyor.</p>
 
@@ -326,29 +340,32 @@ footer .in{max-width:1150px;margin:0 auto;padding:26px 20px;color:var(--dim);fon
   <div class="sec-tag">BÖLÜM 5 / PLAN</div>
   <h2>Yol Haritası</h2>
   <div class="tl">
-    <div class="ev done"><span class="when">BUGÜN — v0.1 TESLİM</span>
+    <div class="ev done"><span class="when">TESLİM — v0.1</span>
       <h3>MVP: denetle + tanı + üret</h3>
       <p>9 veri tabanı, 7 denetçi, 3 toplayıcı, 4 üretici, 12 entegrasyon, 9 parmak izi, 17 test,
       7 doküman + 3 araştırma, örnek raporlar, bu sayfa. GitHub'da: REPO_COLLECTION_AI/iso_windows_edit</p></div>
-    <div class="ev"><span class="when">v0.2</span>
-      <h3>Gerçek ISO ile uçtan uca</h3>
-      <p>GitHub Actions otomasyonu: resmî ISO indir → image-audit.sh → rapor artefaktı;
-      VanillaWindowsRegistryHives ile otomatik vanilla diff</p></div>
+    <div class="ev done"><span class="when">TESLİM — v0.2 (x1+x2+x3)</span>
+      <h3>C++ motoru + web GUI + eksik kapanışı + x3 bulguları</h3>
+      <p>Tek ikili iwx (C++17, bağımlılıksız, 1.585 kayıt gömülü) · 127.0.0.1:boş-port panel ·
+      14 eksik algoritma kapatıldı (perf/DISM/verify/sysdelta/simplewall/AdGuard/unattend/playbook) ·
+      svchost atıf + update watchdog + kernel/ETW denetimi (x3.3) · 21 RAM/perf tweak (x3) ·
+      PERF_VE_RAM.md + EKSIK_ANALIZ.md</p></div>
     <div class="ev"><span class="when">v0.3</span>
-      <h3>Uygulama pilotu + geri alma sihirbazı</h3>
-      <p>Temiz VM'de IWX-Apply.ps1 koşusu, önce/sonra tshark kanıtı; tek tıkla -Undo;
-      "telemetri geri geldi mi?" nöbetçi görevi (IWX-Watchdog)</p></div>
+      <h3>Gerçek ISO ile uçtan uca + Windows pilotu</h3>
+      <p>GitHub Actions otomasyonu: resmî ISO indir → iwx iso scan → rapor artefaktı;
+      temiz VM'de IWX-Apply.ps1 koşusu, önce/sonra tshark kanıtı; tek tıkla -Undo sihirbazı</p></div>
     <div class="ev"><span class="when">v0.4 → v1.0</span>
-      <h3>GUI + sürekli doğrulama</h3>
-      <p>Web arayüzü (ISO yükle → rapor → paket indir); aylık yeni uç noktası beslemesi;
-      editli ISO güven notu (A/B/C)</p></div>
+      <h3>Paketleme + sürekli doğrulama</h3>
+      <p>Windows tek-exe/MSI dağıtımı; iwx gui'ye ISO düzenleme akışı; aylık yeni uç noktası
+      beslemesi; editli ISO güven notu (A/B/C)</p></div>
   </div>
 </section>
 
 <footer><div class="in">
-  <div><b>iso_windows_edit (IWX) v0.1.0</b> — MIT · Veri: WindowsSpyBlocker (MIT), Sophia, O&O, Atlas, Win11Debloat, EXLOUD belgeleri</div>
+  <div><b>iso_windows_edit (IWX) v0.2.0</b> — MIT · C++ motoru (tek ikili) + Python referansı · Veri: WindowsSpyBlocker (MIT), Sophia, O&O, Atlas, Win11Debloat, EXLOUD, hagezi, FR33THY belgeleri</div>
   <div><a href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/tree/main/iso_windows_edit">GitHub: REPO_COLLECTION_AI/iso_windows_edit</a> ·
   <a href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/blob/main/iso_windows_edit/docs/BLOCKLIST.md">BLOCKLIST</a> ·
+  <a href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/blob/main/iso_windows_edit/docs/PERF_VE_RAM.md">PERF_VE_RAM</a> ·
   <a href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/blob/main/iso_windows_edit/docs/GUVENLIK_UYARILARI.md">Güvenlik uyarıları</a></div>
 </div></footer>
 

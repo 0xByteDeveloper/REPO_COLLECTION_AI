@@ -1,6 +1,6 @@
 {
  "id": "services",
- "count": 38,
+ "count": 48,
  "entries": [
   {
    "name": "DiagTrack",
@@ -493,6 +493,136 @@
    "kill": {
     "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NvTelemetry\\Start=4",
     "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NvTelemetry anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "BITS",
+   "display": "Background Intelligent Transfer Service",
+   "role": "Arka plan dosya aktarımı — update + telemetri upload kullanan ÇEKİRDEK aktarıcı; svchost (netsvcs) içinde çalışır, kaynak yöneticisinde 'svchost ağ kullanıyor' şeklinde görünür (kullanıcı gözlemi + tenforums vakası)",
+   "tier": "update",
+   "risk": "Windows Update/mağaza indirmeleri kesilir (zaten update kilidi hedefi)",
+   "source": "WSB/tenforums",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\BITS\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\BITS anahtarına Everyone-DENY",
+    "permanent": true
+   }
+  },
+  {
+   "name": "SSDPSRV",
+   "display": "SSDP Discovery",
+   "role": "UPnP cihaz keşfi — Wireshark'ta 239.255.255.250:1900 multicast gürültüsünün kaynağı",
+   "tier": "safe",
+   "risk": "Medya sunucusu/UPnP cihaz keşfi gider",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SSDPSRV\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SSDPSRV anahtarına Everyone-DENY",
+    "permanent": true
+   }
+  },
+  {
+   "name": "upnphost",
+   "display": "UPnP Device Host",
+   "role": "UPnP cihaz barındırma — ağ keşif gürültüsü + saldırı yüzeyi",
+   "tier": "safe",
+   "risk": "UPnP cihaz paylaşımı gider",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\upnphost\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\upnphost anahtarına Everyone-DENY",
+    "permanent": true
+   }
+  },
+  {
+   "name": "W32Time",
+   "display": "Windows Time",
+   "role": "Saat senkronu — time.windows.com'e NTP (UDP 123) yapar; Wireshark'ta 'kaynağı belirsiz' görünen periyodik trafiğin sebeplerinden biri",
+   "tier": "choice",
+   "risk": "Saat kayar (elle/başka NTP ile senkronla)",
+   "source": "kullanıcı gözlemi/MS",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\W32Time\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\W32Time anahtarına Everyone-DENY",
+    "permanent": false
+   }
+  },
+  {
+   "name": "diagnosticshub.standardcollector.service",
+   "display": "Microsoft (R) Diagnostics Hub Standard Collector",
+   "role": "VS Diagnostic Hub toplayıcı — geliştirici makinesinde gereksiz veri toplar",
+   "tier": "safe",
+   "risk": "VS profil oluşturma/diagnostic hub gider",
+   "source": "EXLOUD",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\diagnosticshub.standardcollector.service\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\diagnosticshub.standardcollector.service anahtarına Everyone-DENY",
+    "permanent": true
+   }
+  },
+  {
+   "name": "edgeupdate",
+   "display": "Microsoft Edge Update Service",
+   "role": "Edge arka plan güncelleyici (otomatik) — Edge'i kullanmasan bile arka planda çalışır",
+   "tier": "aggressive",
+   "risk": "Edge güncellenmez (elle indir)",
+   "source": "Sophia/Win11Debloat",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\edgeupdate\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\edgeupdate anahtarına Everyone-DENY",
+    "permanent": false
+   }
+  },
+  {
+   "name": "edgeupdatem",
+   "display": "Microsoft Edge Update Service (mirror)",
+   "role": "Edge güncelleyici ikinci servis",
+   "tier": "aggressive",
+   "risk": "Edge güncellenmez",
+   "source": "Sophia/Win11Debloat",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\edgeupdatem\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\edgeupdatem anahtarına Everyone-DENY",
+    "permanent": false
+   }
+  },
+  {
+   "name": "MicrosoftEdgeElevationService",
+   "display": "Microsoft Edge Elevation Service",
+   "role": "Edge ayrıcalık yükseltme servisi",
+   "tier": "aggressive",
+   "risk": "Edge etkilenmez, güvenlik servisi kapanır",
+   "source": "Win11Debloat",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\MicrosoftEdgeElevationService\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\MicrosoftEdgeElevationService anahtarına Everyone-DENY",
+    "permanent": false
+   }
+  },
+  {
+   "name": "NvContainerLocalSystem",
+   "display": "NVIDIA LocalSystem Container",
+   "role": "NVIDIA sürücü konteyneri — telemetri + GeForce Experience verisi taşır (NvTelemetry bunun içinde koşar)",
+   "tier": "choice",
+   "risk": "GFE özellikleri (optimus ayarları) gider; sürücü çalışır",
+   "source": "EXLOUD",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NvContainerLocalSystem\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NvContainerLocalSystem anahtarına Everyone-DENY",
+    "permanent": false
+   }
+  },
+  {
+   "name": "WpcMonSvc2",
+   "display": "Parental Controls (şablon)",
+   "role": "Aile güvenliği izleme — kullanıcı aktivite raporu",
+   "tier": "safe",
+   "risk": "Aile ayarları gider",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WpcMonSvc2\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WpcMonSvc2 anahtarına Everyone-DENY",
     "permanent": true
    }
   }

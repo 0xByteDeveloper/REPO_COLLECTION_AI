@@ -66,22 +66,53 @@ Sıralama (etki/güven): 1) arka plan uygulamaları + hizmet diyeti, 2) GameDVR 
 3) SysMain/WSearch kapalı, 4) güç planı + USB askı, 5) Edge boost/arka plan, 6) VBS/HVCI
 (güvenlik kaybıyla), 7) Spectre/Meltdown kapatma (önerilmez).
 
+### 3a. RAM'i tam olarak NEREDEN kesiyorlar? (x3 — v0.2 eki)
+
+Atlas işbirlikçisinin açıklaması: "bileşen + servis soyuyoruz, registry değiştiriyoruz —
+kullanımı ciddi miktarda düşürüyor." Dökümü (tam tablo `docs/PERF_VE_RAM.md` bölüm 1,
+uygulanabilir hali `data/perf.json` — 21 tweak):
+
+| RAM kalemi | Vanilla boşta | Editli | Nasıl kesiliyor |
+|---|---|---|---|
+| Telemetri servisleri (DiagTrack/WerSvc/CEIP taşıyıcıları) | 150-300 MB | ~0 | Start=4 + görev silme |
+| Widgets + Copilot + Recall | 300-700 MB | ~0 | policy kapatma |
+| SysMain ön-yükleme | 100-300 MB | ~0 | servis + EnableSuperfetch=0 |
+| WSearch indeksleyici | 100-500 MB | ~0 | servis |
+| appx bloatware arka planları | 300-1000 MB | ~0 | Remove-AppxPackage -AllUsers |
+| Edge arka plan (kullanılmasa bile) | 100-300 MB | ~0 | StartupBoost/BackgroundMode policy |
+| OneDrive eşitleyici | 100-400 MB | ~0 | kaldırma |
+| DWM animasyon/transparanlık | 50-150 MB | ~30 | VisualFX/Transparency |
+| VBS/HVCI sanallaştırma katmanı | 200-400 MB + CPU | 0 | extreme tier (güvenlik kaybı!) |
+| svchost süreç fazlası (≤4 GB RAM) | 100-300 MB | azaltılmış | SvcHostSplitThresholdInKB |
+
+Toplam fark: **~4-6 GB → ~1,4-2,5 GB** (Atlas boot ölçümüyle uyumlu).
+
+### 3b. Windows ThinPC — Microsoft'un kendisi yapmıştı (x3 eki)
+
+Windows 7'yi resmî olarak küçültmenin yolu: **Windows ThinPC** (Windows Embedded
+Standard 7 SP1 türevi, 2011) — yazım filtreleri (EWF/FBWF), iletişim kutusu bastırma,
+klavye filtresi içeren Microsoft'un kendi "budanmış W7"si. Ders: küçük Windows için
+"magic tool" değil, katmanlı budama + gömülü özellik seti gerekir — IWX'in perf.json +
+DISM offline hattı tam bu katmanları verir.
+
 ---
 
 ## 4. Editli ISO'yu nasıl DENETLERİZ (IWX akışı)
 
 ```
-ISO → 7z ayıkla → wimlib/DISM uygula → isowx audit
+ISO → iwx iso scan (7z/xorriso) → wimlib/DISM uygula → iwx audit
         │
         ├─ parmak izleri: Atlas/Revi/AME/Ghost/WinLove + araç izleri (NTLite/MSMG)
-        ├─ 92 politika karşılaştırma: ne kapatılmış, ne açıkmış
-        ├─ servis/görev/appx envanteri
+        ├─ 102 politika karşılaştırma: ne kapatılmış, ne açıkmış
+        ├─ servis/görev/appx envanteri (48 servis + 45 görev)
+        ├─ kernel/ETW: autologger + filtre sürücü durumu (x3.3)
+        ├─ svchost ağ atfı: hangi servis hangi uca bağlanıyor (x3.3)
         └─ çıktı: skor + AÇIK listesi + her satır için çözüm komutu
 ```
 
-Örnek çıktı (repo içinde `reports/sample-demo/`): vanilla Win11 **3/100**, Atlas-benzeri
-editli imaj **58/100** — kalan 42 puan tam olarak satıcı telemetrisi + ağ katmanı +
-aggressive tier + update kanalı.
+Örnek çıktı (v0.2 motoru, `iwx demo`): vanilla Win11 **1/100**, Atlas-benzeri
+editli imaj **93/100** — kalan açıklar tam olarak satıcı telemetrisi + ağ katmanı +
+choice tier + update kanalı. Web panelinde canlı izlenebilir: `iwx gui`.
 
 ---
 

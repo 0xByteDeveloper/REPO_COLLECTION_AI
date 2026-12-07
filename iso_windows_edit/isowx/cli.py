@@ -42,6 +42,33 @@ def _cmd_list(args) -> int:
     elif what == "appx":
         for e in data.appx():
             print(f"[{e['tier']:11}] {e['name']:42} {e['display']}")
+    elif what == "perf":
+        print(f"{'PERF TWEAK':42} {'TİER':12} {'RAM':16} ETKİ")
+        for e in data.perf():
+            print(f"{e['name'][:41]:42} {e['tier']:12} {e['ram']:16} {e['effect'][:60]}")
+    elif what == "svchost":
+        print("KULLANICI GÖZLEMİ ÇÖZÜMÜ (x3.3): svchost bir kılıftır, suçlu İÇİNDEKİ servistir\n")
+        for m in data.svchost_map():
+            print(f"▸ {m['service']}  ({m['svchost_group']})")
+            print(f"  ne: {m['what']}")
+            print(f"  uçlar: {', '.join(m['endpoints'])}")
+            print(f"  çözüm: {m['fix']}\n")
+    elif what == "drivers":
+        print("KERNEL/ETW TARAFI (x3.3) — 'kernel telemetri sürücüsü' yok, ETW oturumları var\n")
+        for e in data.drivers():
+            print(f"▸ {e['name']} [{e['kind']}]")
+            print(f"  ne: {e['what']}")
+            print(f"  denetle: {e['check']}")
+            print(f"  çözüm: {e['fix']} · risk: {e['risk']}\n")
+    elif what == "watchdog":
+        w = data.wu_watchdog()
+        print("UPDATE GERİ AÇMA VEKTÖRLERİ (x3.3)\n" + w["purpose"] + "\n")
+        for v in w["vectors"]:
+            print(f"▸ {v['vector']}\n  nasıl: {v['how']}\n  önlem: {v['counter']}\n")
+    elif what == "vanilla":
+        print("VANILLA DIFF — fabrika değerleri vs kilitli değerler")
+        for e in data.vanilla():
+            print(f"▸ {e['policy']}: vanilla={e['vanilla']} → kilitli={e['locked']}  ({e['meaning']})")
     elif what == "domains":
         scope = args.scope or "spy"
         doms = data.domains(scope) if scope != "thirdparty" else \
@@ -50,7 +77,8 @@ def _cmd_list(args) -> int:
             print(d)
         print(f"# toplam {len(doms)} ({scope})", file=sys.stderr)
     else:
-        print("liste türü: services | tasks | registry | appx | domains")
+        print("liste türü: services | tasks | registry | appx | perf | svchost | "
+              "drivers | watchdog | vanilla | domains")
     return 0
 
 
@@ -133,12 +161,103 @@ def _cmd_gen(args) -> int:
         text = gen_firewall.generate(update=args.update, include_edge=args.include_edge)
     elif args.what == "powershell":
         text = gen_powershell.generate(profile=args.profile, permanent=args.permanent)
+    elif args.what == "reg":
+        text = __import__("isowx.apply.harden", fromlist=["reg_file"]).reg_file(args.profile)
+    elif args.what == "simplewall":
+        text = _gen_simplewall()
+    elif args.what == "adguard":
+        text = _gen_adguard()
+    elif args.what == "unattend":
+        text = _gen_unattend()
+    elif args.what == "watchdog":
+        text = _gen_watchdog()
+    elif args.what == "playbook":
+        text = _gen_playbook(args.profile)
     else:
-        raise SystemExit("ne üretilecek: hosts | firewall | powershell")
+        raise SystemExit("ne üretilecek: hosts | firewall | powershell | reg | "
+                         "simplewall | adguard | unattend | watchdog | playbook")
     out.parent.mkdir(parents=True, exist_ok=True) if str(out.parent) else None
     out.write_text(text, encoding="utf-8")
     print(f"üretildi: {out} ({len(text.splitlines())} satır)")
     return 0
+
+
+def _gen_simplewall() -> str:
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<!-- IWX simplewall kuralları — Rules > Import -->', '<rules version="1">']
+    for name, path in (("IWX DiagTrack (svchost içi)", "%SystemRoot%\\\\System32\\\\svchost.exe"),
+                       ("IWX CompatTelRunner", "%SystemRoot%\\\\System32\\\\CompatTelRunner.exe"),
+                       ("IWX DeviceCensus", "%SystemRoot%\\\\System32\\\\DeviceCensus.exe"),
+                       ("IWX wsqmcons (CEIP)", "%SystemRoot%\\\\System32\\\\wsqmcons.exe")):
+        lines += [f'  <rule name="{name}" action="block" direction="out" '
+                  f'protocol="any" enabled="true">',
+                  f'    <item>{path}</item>', '  </rule>']
+    lines.append('</rules>')
+    return "\n".join(lines) + "\n"
+
+
+def _gen_adguard() -> str:
+    out = [f"! IWX telemetri filtresi v{__import__('isowx').__version__}"]
+    for tag, lst in (("Microsoft telemetri", data.domains("spy")),
+                     ("Microsoft ek", data.domains("extra")),
+                     ("3. parti", [d["domain"] for d in data.thirdparty_domains()])):
+        out.append(f"\n! --- {tag} ---")
+        out += [f"||{d}^" for d in lst]
+    return "\n".join(out) + "\n"
+
+
+def _gen_unattend() -> str:
+    return '''<?xml version="1.0" encoding="utf-8"?>
+<!-- IWX autounattend — ISO köküne koy -->
+<unattend xmlns="urn:schemas-microsoft-com:unattend">
+  <settings pass="specialize">
+    <component name="Microsoft-Windows-Deployment" processorArchitecture="amd64" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS">
+      <RunSynchronous>
+        <RunSynchronousCommand wcm:action="add">
+          <Order>1</Order>
+          <Path>reg add HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection /v AllowTelemetry /t REG_DWORD /d 0 /f</Path>
+        </RunSynchronousCommand>
+      </RunSynchronous>
+    </component>
+  </settings>
+</unattend>
+'''
+
+
+def _gen_watchdog() -> str:
+    out = ["# IWX-Watchdog — update geri açılma bekçisi (x3.3)",
+           "# Kayıt: schtasks /Create /TN IWX-Watchdog /SC MINUTE /MO 5 /TR "
+           "\"powershell -WindowStyle Hidden -ExecutionPolicy Bypass -File IWX-Watchdog.ps1\" /RU SYSTEM /RL HIGHEST /F",
+           "$log = \"$env:ProgramData\\\\IWX\\\\watchdog.log\"",
+           "New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null"]
+    for s in ("wuauserv", "UsoSvc", "WaaSMedicSvc", "DoSvc", "BITS"):
+        out += [f"$svc = Get-Service {s} -ErrorAction SilentlyContinue",
+                "if ($svc -and $svc.Status -eq 'Running') {",
+                "  Stop-Service $svc -Force -ErrorAction SilentlyContinue",
+                f"  Add-Content $log \"$(Get-Date -f s) GERİ AÇILDI+KAPATILDI: {s}\"",
+                "}"]
+    return "\n".join(out) + "\n"
+
+
+def _gen_playbook(profile: str) -> str:
+    import json as _json
+    tiers = data.PROFILES[profile]
+    actions = []
+    for p in data.registry():
+        if p["tier"] not in tiers:
+            continue
+        actions.append({"action": "registryWrite", "hive": p["hive"],
+                        "key": p["path"], "valueName": p["name"],
+                        "type": "regDword", "data": p["value"]})
+    for s in data.services():
+        if s["tier"] not in tiers:
+            continue
+        actions.append({"action": "serviceState", "service": s["name"],
+                        "state": "disabled"})
+    return _json.dumps({"name": "IWX telemetri kilidi (AME Wizard playbook)",
+                        "version": __import__("isowx").__version__,
+                        "description": "iso_windows_edit tarafından üretildi",
+                        "actions": actions}, indent=1, ensure_ascii=False)
 
 
 def _cmd_integrations(_args) -> int:
@@ -157,7 +276,9 @@ def build_parser() -> argparse.ArgumentParser:
         func=_cmd_selfcheck)
 
     p_list = sub.add_parser("list", help="listeleri göster")
-    p_list.add_argument("what", choices=["services", "tasks", "registry", "appx", "domains"])
+    p_list.add_argument("what", choices=["services", "tasks", "registry", "appx",
+                                          "perf", "svchost", "drivers", "watchdog",
+                                          "vanilla", "domains"])
     p_list.add_argument("--scope", help="domains için: spy|extra|update|thirdparty")
     p_list.set_defaults(func=_cmd_list)
 
@@ -177,7 +298,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_demo.set_defaults(func=_cmd_demo)
 
     p_gen = sub.add_parser("gen", help="betik/dosya üret")
-    p_gen.add_argument("what", choices=["hosts", "firewall", "powershell"])
+    p_gen.add_argument("what", choices=["hosts", "firewall", "powershell", "reg",
+                                        "simplewall", "adguard", "unattend",
+                                        "watchdog", "playbook"])
     p_gen.add_argument("-o", "--out", required=True)
     p_gen.add_argument("--scope", help="hosts: spy,extra,update,thirdparty")
     p_gen.add_argument("--include-caution", action="store_true",

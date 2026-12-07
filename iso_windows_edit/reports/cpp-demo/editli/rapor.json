@@ -1,0 +1,1137 @@
+{
+    "target": "editli imaj — Atlas benzeri (denetim)",
+    "profile": "aggressive",
+    "generated": "2026-12-07 18:57:46",
+    "score": 93,
+    "passed": 173,
+    "failed": 11,
+    "warned": 2,
+    "total": 186,
+    "checks": [
+      {
+        "module": "servisler",
+        "id": "DiagTrack",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "dmwappushservice",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "WerSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "MapsBroker",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "RemoteRegistry",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "RetailDemo",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "Fax",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "WMPNetworkSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "SEMgrSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "WalletService",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "WpcMonSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "SharedAccess",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "lfsvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "PhoneSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "CDPUserSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "OneSyncSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "UserDataSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "UnistoreSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "PimIndexMaintenanceSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "DPS",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "WdiServiceHost",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "WdiSystemHost",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "XblAuthManager",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "XboxGipSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "XboxNetApiSvc",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "XblGameSave",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "GamingServices",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "SysMain",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "WSearch",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "NvTelemetry",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "SSDPSRV",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "upnphost",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "diagnosticshub.standardcollector.service",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "edgeupdate",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "edgeupdatem",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "MicrosoftEdgeElevationService",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "servisler",
+        "id": "WpcMonSvc2",
+        "status": "pass",
+        "detail": "kilitli (Start=4)"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Autochk\\Proxy",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenario",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\NetTrace\\GatherNetworkInfo",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Device Information\\Device",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Device Information\\Device User",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\PushToInstall\\LoginCheck",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\PushToInstall\\Registration",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Maps\\MapsUpdateTask",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Maps\\MapsToastTask",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\WindowsUpdate\\Automatic App Update",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Maintenance\\WinSAT",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Office\\Office ClickToRun Service Monitor",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\MicrosoftEdgeUpdateTaskMachineCore",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\MicrosoftEdgeUpdateTaskMachineDefault",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\NvTmMon_{00000000-0000-0000-0000-000000000000}",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\NvTmRep_{00000000-0000-0000-0000-000000000000}",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\NvTmRepOnLogon_{00000000-0000-0000-0000-000000000000}",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\.NET Framework\\.NET Framework NGEN v4.0.30319 Critical",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\.NET Framework\\.NET Framework NGEN v4.0.30319",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Flighting\\FeatureUsage",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Shell\\FamilySafetyMonitor",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Shell\\FamilySafetyRefreshTask",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\CloudContent\\License Acquisition",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\ApplicationData\\DsSvcCleanup",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Wininet\\CacheTask",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\OneDrive\\Reporting Task",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "GoogleUpdateTaskMachineCore",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "GoogleUpdateTaskMachineUA",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\AllowTelemetry",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\AllowDeviceNameInTelemetry",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\DisableOneSettingsDownloads",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\DoNotShowFeedbackNotifications",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection\\AllowTelemetry",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy\\TailoredExperiencesWithDiagnosticDataEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent\\DisableTailoredExperiencesWithDiagnosticData",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo\\Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableWindowsConsumerFeatures",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableSoftLanding",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableCloudOptimizedContent",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableConsumerAccountStateContent",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent\\DisableThirdPartySuggestions",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SilentInstalledAppsEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\PreInstalledAppsEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\OemPreInstalledAppsEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SoftLandingEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SystemPaneSuggestionsEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-310093Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338387Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338388Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338389Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338393Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-353694Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-353696Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\\BingSearchEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\\CortanaConsent",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowCortana",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\DisableWebSearch",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowCloudSearch",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\ConnectedSearchUseWeb",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowSearchToUseLocation",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\EnableActivityFeed",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\PublishUserActivities",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\UploadUserActivities",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessLocation",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessMicrophone",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessCamera",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessAccountInfo",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessContacts",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessCalendar",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessTrustedDevices",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsRunInBackground",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors\\DisableLocation",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\InputPersonalization\\RestrictImplicitInkCollection",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\InputPersonalization\\RestrictImplicitTextCollection",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\InputPersonalization\\TrainedDataStore\\HarvestContacts",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\InputPersonalization\\AllowInputPersonalization",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy\\HasAccepted",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports\\PreventHandwritingErrorReports",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC\\PreventHandwritingDataSharing",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows\\CEIPEnable",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting\\Disabled",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization\\DODownloadMode",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Siuf\\Rules\\NumberOfSIUFInPeriod",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\DiagnosticData",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\PersonalizationReportingEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\SendSiteInfoToImproveServices",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\EdgeShoppingAssistantEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\ShowRecommendationsEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\BackgroundModeEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\StartupBoostEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\HubsSidebarEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\UrlKeyedAnonymizedDataCollectionEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\SafeBrowsingExtendedReportingEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\MetricsReportingEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\NetworkPredictionOptions",
+        "status": "pass",
+        "detail": "kilitli (=2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\VisualStudio\\SQM Client\\OptIn",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\VSCommon\\16.0\\SQM\\OptIn",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\VSCommon\\17.0\\SQM\\OptIn",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry\\DisableTelemetry",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry\\SendTelemetry",
+        "status": "pass",
+        "detail": "kilitli (=3)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Policies\\Microsoft\\office\\16.0\\osm\\EnableLogging",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI\\DisableAIDataAnalysis",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Policies\\Microsoft\\Windows\\WindowsCopilot\\TurnOffWindowsCopilot",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot\\TurnOffWindowsCopilot",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\ShowCopilotButton",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Dsh\\AllowNewsAndInterests",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR\\AllowGameDVR",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\System\\GameConfigStore\\GameDVR_Enabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR\\AppCaptureEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications\\GlobalUserDisabled",
+        "status": "pass",
+        "detail": "kilitli (=1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\ExperimentationAndConfigurationServiceControl",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NlaSvc\\Parameters\\Internet\\EnableActiveProbing",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient\\EnableMulticast",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\AutoLogger-Diagtrack-Listener\\Start",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SQMLogger\\Start",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\MemoryCompression",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PageCombining",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters\\EnableSuperfetch",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters\\EnablePrefetcher",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings\\IsDynamicSearchBoxEnabled",
+        "status": "pass",
+        "detail": "kilitli (=0)"
+      },
+      {
+        "module": "alan-adları",
+        "id": "spy-hosts",
+        "status": "pass",
+        "detail": "344/347 alan adı hosts'ta"
+      },
+      {
+        "module": "alan-adları",
+        "id": "extra-hosts",
+        "status": "fail",
+        "detail": "8/399 alan adı hosts'ta"
+      },
+      {
+        "module": "alan-adları",
+        "id": "thirdparty-hosts",
+        "status": "fail",
+        "detail": "3/28 alan adı hosts'ta"
+      },
+      {
+        "module": "appx",
+        "id": "bloatware",
+        "status": "pass",
+        "detail": "0/41 söküm listesi uygulaması hâlâ kurulu"
+      },
+      {
+        "module": "update-hattı",
+        "id": "wuauserv",
+        "status": "pass",
+        "detail": "Start=4"
+      },
+      {
+        "module": "update-hattı",
+        "id": "UsoSvc",
+        "status": "pass",
+        "detail": "Start=4"
+      },
+      {
+        "module": "update-hattı",
+        "id": "DoSvc",
+        "status": "pass",
+        "detail": "Start=4"
+      },
+      {
+        "module": "update-hattı",
+        "id": "BITS",
+        "status": "pass",
+        "detail": "Start=4"
+      },
+      {
+        "module": "update-hattı",
+        "id": "WaaSMedicSvc",
+        "status": "pass",
+        "detail": "Start=4"
+      },
+      {
+        "module": "update-hattı",
+        "id": "NoAutoUpdate",
+        "status": "pass",
+        "detail": "kilitli"
+      },
+      {
+        "module": "update-hattı",
+        "id": "DoNotConnectToWindowsUpdateInternetLocations",
+        "status": "pass",
+        "detail": "kilitli"
+      },
+      {
+        "module": "update-hattı",
+        "id": "görev: \\Microsoft\\Windows\\WindowsUpdate\\Scheduled Start",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "update-hattı",
+        "id": "görev: \\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Scan",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "update-hattı",
+        "id": "görev: \\Microsoft\\Windows\\WaaSMedic\\PerformRemediation",
+        "status": "pass",
+        "detail": "silinmiş"
+      },
+      {
+        "module": "kernel-etw",
+        "id": "AutoLogger-Diagtrack-Listener",
+        "status": "pass",
+        "detail": "Start=0 (kernel toplayıcı kapalı)"
+      },
+      {
+        "module": "kernel-etw",
+        "id": "SQMLogger",
+        "status": "pass",
+        "detail": "Start=0 (kernel toplayıcı kapalı)"
+      },
+      {
+        "module": "kernel-etw",
+        "id": "WdFilter (Defender filtresi)",
+        "status": "warn",
+        "detail": "yüksek (dosya erişimi taranıyor — perf etkisi; kapatmak extreme)"
+      },
+      {
+        "module": "svchost-ağ",
+        "id": "bağlantı",
+        "status": "pass",
+        "detail": "dışarı açık bağlantı yok"
+      },
+      {
+        "module": "vanilla-diff",
+        "id": "imaj özgünlüğü",
+        "status": "warn",
+        "detail": "102 politika değeri okundu, 102 tanesi kilitli değerde — bu imaj editli olabilir (parmak izlerine bak)"
+      },
+      {
+        "module": "performans",
+        "id": "perf-tier politikalar",
+        "status": "pass",
+        "detail": "12/12 uygulanmış (bkz. perf listesi — FR33THY: ölçmeden uygulama)"
+      }
+    ],
+    "fingerprints": [
+      {
+        "distro": "AtlasOS",
+        "confidence": "orta",
+        "score": 16,
+        "max": 34
+      }
+    ],
+    "connections": []
+  }

@@ -1,0 +1,72 @@
+{
+ "id": "vanilla",
+ "purpose": "VanillaWindowsRegistryHives yaklaşımının otomasyonu: bir imajın 'fabrika değerleriyle' farkını çıkar. Aşağıdaki vanilla değerleri resmî Microsoft varsayılanlarıdır (politika yoksa çoğu anahtar YOKTUR).",
+ "method": [
+  "1) Denetlenen imajdan politika değerlerini oku (audit/policies)",
+  "2) Aşağıdaki vanilla matrisiyle karşılaştır: fark = 'editli ISO buraya dokunmuş'",
+  "3) Farkı raporla: hangi distro parmak iziyle örtüşüyor (fingerprints)"
+ ],
+ "entries": [
+  {
+   "policy": "AllowTelemetry",
+   "vanilla": "3 (Home) / 1 (Pro) / yok",
+   "locked": "0",
+   "meaning": "Tanılama seviyesi"
+  },
+  {
+   "policy": "CortanaConsent",
+   "vanilla": "1",
+   "locked": "0",
+   "meaning": "Cortana onayı"
+  },
+  {
+   "policy": "AdvertisingInfo\\Enabled",
+   "vanilla": "1",
+   "locked": "0",
+   "meaning": "Reklam kimliği açık gelir"
+  },
+  {
+   "policy": "SilentInstalledAppsEnabled",
+   "vanilla": "1",
+   "locked": "0",
+   "meaning": "Sessiz kurulum açık gelir"
+  },
+  {
+   "policy": "TailoredExperiences...",
+   "vanilla": "1",
+   "locked": "0",
+   "meaning": "Kişiselleştirme açık gelir"
+  },
+  {
+   "policy": "EnableActivityFeed",
+   "vanilla": "1",
+   "locked": "0",
+   "meaning": "Etkinlik geçmişi açık gelir"
+  },
+  {
+   "policy": "DeliveryOptimization DODownloadMode",
+   "vanilla": "3 (LAN+internet)",
+   "locked": "0 veya 1",
+   "meaning": "P2P update dağıtımı"
+  },
+  {
+   "policy": "WindowsCopilot TurnOffWindowsCopilot",
+   "vanilla": "yok (açık)",
+   "locked": "1",
+   "meaning": "Copilot"
+  },
+  {
+   "policy": "WindowsAI DisableAIDataAnalysis",
+   "vanilla": "yok (Recall hazır)",
+   "locked": "1",
+   "meaning": "Recall"
+  },
+  {
+   "policy": "VBS EnableVirtualizationBasedSecurity",
+   "vanilla": "1 (Win11 22H2+)",
+   "locked": "0",
+   "meaning": "VBS açık gelir (Atlas kapatır — parmak izi!)"
+  }
+ ],
+ "distro_markers_note": "Parmak izi detayları data/fingerprints.json'da; bu dosya değer-düzeyi diff içindir."
+}

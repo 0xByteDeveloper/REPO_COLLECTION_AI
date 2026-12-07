@@ -1,6 +1,6 @@
 {
  "id": "tasks",
- "count": 27,
+ "count": 45,
  "entries": [
   {
    "path": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
@@ -163,6 +163,114 @@
    "purpose": "NVIDIA telemetri (oturum açılışı) — sürücü etkilenmez",
    "tier": "safe",
    "source": "EXLOUD"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\WindowsUpdate\\Scheduled Start",
+   "purpose": "Update otomatik tarama tetikleyici — wuauserv kapalıysa bile açmaya çalışır",
+   "tier": "update",
+   "source": "MS"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Scan",
+   "purpose": "Update orkestratör taraması — servisi geri açma vektörü",
+   "tier": "update",
+   "source": "MS/superuser"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Work",
+   "purpose": "Update orkestratör iş kuyruğu",
+   "tier": "update",
+   "source": "MS/superuser"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\UpdateOrchestrator\\USO_UxBrowser",
+   "purpose": "Update UI bildirimi",
+   "tier": "update",
+   "source": "MS"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\UpdateOrchestrator\\Start Oobe Expedite Work",
+   "purpose": "OOBE hızlandırma update işi",
+   "tier": "update",
+   "source": "MS"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\WaaSMedic\\PerformRemediation",
+   "purpose": "WaaSMedic 'onarım' — kilitlenen update servislerini GERİ AÇAN görev (kullanıcı gözlemi: 'kapatsan bile zorla açıyor' — bizzat bu)",
+   "tier": "update",
+   "source": "tenforums/MS Q&A"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\.NET Framework\\.NET Framework NGEN v4.0.30319 Critical",
+   "purpose": ".NET görüntü derleme — arka planda CPU tekeli",
+   "tier": "aggressive",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\.NET Framework\\.NET Framework NGEN v4.0.30319",
+   "purpose": ".NET görüntü derleme",
+   "tier": "aggressive",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Flighting\\FeatureUsage",
+   "purpose": "Özellik kullanım telemetrisi (insider uçuş verisi)",
+   "tier": "safe",
+   "source": "WSB"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Shell\\FamilySafetyMonitor",
+   "purpose": "Aile güvenliği izleme",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Shell\\FamilySafetyRefreshTask",
+   "purpose": "Aile güvenliği yenileme",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\CloudContent\\License Acquisition",
+   "purpose": "Bulut içerik lisans alma",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\ApplicationData\\DsSvcCleanup",
+   "purpose": "Uygulama verisi temizliği",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Wininet\\CacheTask",
+   "purpose": "Internet Explorer/WinINet önbellek bakımı",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\DiskCleanup\\SilentCleanup",
+   "purpose": "Otomatik disk temizliği",
+   "tier": "choice",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\OneDrive\\Reporting Task",
+   "purpose": "OneDrive kullanım raporu — bulut telemetrisi",
+   "tier": "aggressive",
+   "source": "Sophia"
+  },
+  {
+   "path": "GoogleUpdateTaskMachineCore",
+   "purpose": "Chrome arka plan güncelleyici — Chrome güncellenmez (elle gir)",
+   "tier": "aggressive",
+   "source": "Sophia"
+  },
+  {
+   "path": "GoogleUpdateTaskMachineUA",
+   "purpose": "Chrome güncelleyici (kullanıcı aracısı saatliği)",
+   "tier": "aggressive",
+   "source": "Sophia"
   }
  ]
 }

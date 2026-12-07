@@ -1,6 +1,6 @@
 {
  "id": "registry",
- "count": 92,
+ "count": 102,
  "entries": [
   {
    "hive": "HKLM",
@@ -1288,6 +1288,146 @@
    "offline": {
     "hive_file": "SYSTEM",
     "key": "SYSTEM\\CurrentControlSet\\Control\\DeviceGuard\\Scenarios\\HypervisorEnforcedCodeIntegrity"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "ExperimentationAndConfigurationServiceControl",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Edge ECS deneme servisi — A/B deneyi + ayar çekme telemetrisi",
+   "source": "MS Edge policy",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Services\\NlaSvc\\Parameters\\Internet",
+   "name": "EnableActiveProbing",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "aggressive",
+   "purpose": "NCSI aktif sonda: www.msftconnecttest.com HTTP GET + dns.msftncsi.com DNS — 30 sn'de bir tekrarlar; Wireshark'ta 'kim yapıyor bu?' trafiğinin 1 numaralı sebebi. Kapatınca bağlantı 'sınırlı' gösterebilir",
+   "source": "MS/kullanıcı gözlemi",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Services\\NlaSvc\\Parameters\\Internet"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient",
+   "name": "EnableMulticast",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "LLMNR çoklu yayın ad çözümü kapat — Wireshark 5355/137 gürültüsü + zehirleme (poisoning) saldırı yüzeyi",
+   "source": "MS",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\AutoLogger-Diagtrack-Listener",
+   "name": "Start",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "DiagTrack'in kernel ETW dinleyicisi — açılışta otomatik başlar; kapatınca telemetri olayı toplanamaz (kernel tarafı kapanır)",
+   "source": "MS Learn/ETW",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\AutoLogger-Diagtrack-Listener"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SQMLogger",
+   "name": "Start",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "SQM/CEIP kernel logger — yazılım kalımı ölçümü oturumu",
+   "source": "MS Learn/ETW",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SQMLogger"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+   "name": "MemoryCompression",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "Bellek sıkıştırma kapat (16GB+ RAM'de CPU kazancı; az RAM'de RAM baskısı artar)",
+   "source": "MS (Disable-MMAgent -mc eşdeğeri)",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+   "name": "PageCombining",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "Sayfa birleştirme kapat — arka plan CPU",
+   "source": "MS (Disable-MMAgent -mp eşdeğeri)",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters",
+   "name": "EnableSuperfetch",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "Superfetch önden yükleme kapat (SSD'de)",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters",
+   "name": "EnablePrefetcher",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "Prefetcher kapat (SSD'de)",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+   "name": "IsDynamicSearchBoxEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Arama kutusu vurgusu/bing önerisi",
+   "source": "Win11Debloat",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings"
    }
   }
  ]

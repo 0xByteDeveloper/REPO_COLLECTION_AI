@@ -1,0 +1,928 @@
+{
+    "name": "IWX telemetri kilidi (AME Wizard playbook)",
+    "version": "0.2.0",
+    "description": "iso_windows_edit tarafından üretilen playbook — AME Wizard ile uygulanabilir",
+    "actions": [
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+        "valueName": "AllowTelemetry",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+        "valueName": "AllowDeviceNameInTelemetry",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+        "valueName": "DisableOneSettingsDownloads",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+        "valueName": "DoNotShowFeedbackNotifications",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+        "valueName": "AllowTelemetry",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+        "valueName": "TailoredExperiencesWithDiagnosticDataEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Policies\\Microsoft\\Windows\\CloudContent",
+        "valueName": "DisableTailoredExperiencesWithDiagnosticData",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+        "valueName": "Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+        "valueName": "DisableWindowsConsumerFeatures",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+        "valueName": "DisableSoftLanding",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+        "valueName": "DisableCloudOptimizedContent",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+        "valueName": "DisableConsumerAccountStateContent",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Policies\\Microsoft\\Windows\\CloudContent",
+        "valueName": "DisableThirdPartySuggestions",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SilentInstalledAppsEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "PreInstalledAppsEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "OemPreInstalledAppsEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SoftLandingEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SystemPaneSuggestionsEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SubscribedContent-310093Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SubscribedContent-338387Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SubscribedContent-338388Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SubscribedContent-338389Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SubscribedContent-338393Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SubscribedContent-353694Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+        "valueName": "SubscribedContent-353696Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+        "valueName": "BingSearchEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+        "valueName": "CortanaConsent",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+        "valueName": "AllowCortana",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+        "valueName": "DisableWebSearch",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+        "valueName": "AllowCloudSearch",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+        "valueName": "ConnectedSearchUseWeb",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+        "valueName": "AllowSearchToUseLocation",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+        "valueName": "EnableActivityFeed",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+        "valueName": "PublishUserActivities",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+        "valueName": "UploadUserActivities",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+        "valueName": "LetAppsAccessLocation",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+        "valueName": "LetAppsAccessMicrophone",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+        "valueName": "LetAppsAccessCamera",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+        "valueName": "LetAppsAccessAccountInfo",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+        "valueName": "LetAppsAccessContacts",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+        "valueName": "LetAppsAccessCalendar",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+        "valueName": "LetAppsAccessTrustedDevices",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+        "valueName": "LetAppsRunInBackground",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+        "valueName": "DisableLocation",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\InputPersonalization",
+        "valueName": "RestrictImplicitInkCollection",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\InputPersonalization",
+        "valueName": "RestrictImplicitTextCollection",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\InputPersonalization\\TrainedDataStore",
+        "valueName": "HarvestContacts",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\InputPersonalization",
+        "valueName": "AllowInputPersonalization",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy",
+        "valueName": "HasAccepted",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports",
+        "valueName": "PreventHandwritingErrorReports",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC",
+        "valueName": "PreventHandwritingDataSharing",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows",
+        "valueName": "CEIPEnable",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting",
+        "valueName": "Disabled",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization",
+        "valueName": "DODownloadMode",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Siuf\\Rules",
+        "valueName": "NumberOfSIUFInPeriod",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "DiagnosticData",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "PersonalizationReportingEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "SendSiteInfoToImproveServices",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "EdgeShoppingAssistantEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "ShowRecommendationsEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "BackgroundModeEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "StartupBoostEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "HubsSidebarEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Google\\Chrome",
+        "valueName": "UrlKeyedAnonymizedDataCollectionEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Google\\Chrome",
+        "valueName": "SafeBrowsingExtendedReportingEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Google\\Chrome",
+        "valueName": "MetricsReportingEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Google\\Chrome",
+        "valueName": "NetworkPredictionOptions",
+        "type": "regDword",
+        "data": 2
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\VisualStudio\\SQM Client",
+        "valueName": "OptIn",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\VSCommon\\16.0\\SQM",
+        "valueName": "OptIn",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\VSCommon\\17.0\\SQM",
+        "valueName": "OptIn",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry",
+        "valueName": "DisableTelemetry",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry",
+        "valueName": "SendTelemetry",
+        "type": "regDword",
+        "data": 3
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Policies\\Microsoft\\office\\16.0\\osm",
+        "valueName": "EnableLogging",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+        "valueName": "DisableAIDataAnalysis",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+        "valueName": "TurnOffWindowsCopilot",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+        "valueName": "TurnOffWindowsCopilot",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+        "valueName": "ShowCopilotButton",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Dsh",
+        "valueName": "AllowNewsAndInterests",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR",
+        "valueName": "AllowGameDVR",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "System\\GameConfigStore",
+        "valueName": "GameDVR_Enabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+        "valueName": "AppCaptureEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+        "valueName": "GlobalUserDisabled",
+        "type": "regDword",
+        "data": 1
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Edge",
+        "valueName": "ExperimentationAndConfigurationServiceControl",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SYSTEM\\CurrentControlSet\\Services\\NlaSvc\\Parameters\\Internet",
+        "valueName": "EnableActiveProbing",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient",
+        "valueName": "EnableMulticast",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\AutoLogger-Diagtrack-Listener",
+        "valueName": "Start",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SQMLogger",
+        "valueName": "Start",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+        "valueName": "MemoryCompression",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+        "valueName": "PageCombining",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters",
+        "valueName": "EnableSuperfetch",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKLM",
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters",
+        "valueName": "EnablePrefetcher",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "registryWrite",
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+        "valueName": "IsDynamicSearchBoxEnabled",
+        "type": "regDword",
+        "data": 0
+      },
+      {
+        "action": "serviceState",
+        "service": "DiagTrack",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "dmwappushservice",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "WerSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "MapsBroker",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "RemoteRegistry",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "RetailDemo",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "Fax",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "WMPNetworkSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "SEMgrSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "WalletService",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "WpcMonSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "SharedAccess",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "lfsvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "PhoneSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "CDPUserSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "OneSyncSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "UserDataSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "UnistoreSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "PimIndexMaintenanceSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "DPS",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "WdiServiceHost",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "WdiSystemHost",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "XblAuthManager",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "XboxGipSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "XboxNetApiSvc",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "XblGameSave",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "GamingServices",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "SysMain",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "WSearch",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "NvTelemetry",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "SSDPSRV",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "upnphost",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "diagnosticshub.standardcollector.service",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "edgeupdate",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "edgeupdatem",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "MicrosoftEdgeElevationService",
+        "state": "disabled"
+      },
+      {
+        "action": "serviceState",
+        "service": "WpcMonSvc2",
+        "state": "disabled"
+      }
+    ]
+  }

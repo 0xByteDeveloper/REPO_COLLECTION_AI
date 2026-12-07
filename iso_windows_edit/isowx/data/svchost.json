@@ -1,0 +1,140 @@
+{
+ "id": "svchost",
+ "purpose": "svchost.exe bir kılıftır: İÇİNDEKİ SERVİS ağ yapar. Kullanıcı gözlemi (kaynak yöneticisi: svchost sürekli Microsoft'a veri gönderiyor) doğrudur — ama suçlu svchost değil, içindeki servistir. Bu tablo servisi bulmayı ve kapatmayı sistemleştirir.",
+ "algorithm": [
+  "1) netstat -ano → PID'si svchost olan ESTABLISHED bağlantıları listele",
+  "2) tasklist /svc /fi \"IMAGENAME eq svchost.exe\" → PID → servis adları eşlemesi",
+  "3) Uzak IP'yi ters DNS/hosts ile alan adına çevir",
+  "4) Alan adını domain listeleriyle (spy/extra/update/thirdparty) eşle",
+  "5) Eşleşen servis tier'ına göre kapat (kill switch) + hosts/firewall ile ucu kes",
+  "6) Doğrula: bağlantı tekrar kuruluyorsa watchdog'a ekle"
+ ],
+ "known_mappings": [
+  {
+   "service": "DiagTrack",
+   "svchost_group": "-k utcsvc",
+   "endpoints": [
+    "vortex.data.microsoft.com",
+    "watson.telemetry.microsoft.com",
+    "umwatson.events.data.microsoft.com",
+    "settings-win.data.microsoft.com"
+   ],
+   "what": "Tanılama verisinin ASIL yüklendiği servis — svchost ağ trafiğinin 1 numaralı kaynağı",
+   "fix": "safe tier: Start=4 + ACL",
+   "source": "WSB/Sophia"
+  },
+  {
+   "service": "WerSvc",
+   "svchost_group": "-k WerSvcGroup",
+   "endpoints": [
+    "oca.telemetry.microsoft.com",
+    "watson.telemetry.microsoft.com"
+   ],
+   "what": "WER/Watson çökme dökümü + hata analizi yükleme — MS Q&A 2577226'daki vaka: svchost(netsvcs) üzerinden oca.telemetry.microsoft.com'a sürekli upload",
+   "fix": "safe tier: Start=4 + WerSvc policy",
+   "source": "MS Q&A/tenforums"
+  },
+  {
+   "service": "DoSvc",
+   "svchost_group": "-k NetworkService",
+   "endpoints": [
+    "do.dsp.mp.microsoft.com",
+    "dl.delivery.mp.microsoft.com"
+   ],
+   "what": "Delivery Optimization — update P2P dağıtımı; BAŞKALARINA upload bile yapar (bant genişliği hırsızı)",
+   "fix": "update tier: Start=4 + DODownloadMode=0",
+   "source": "MS/reddit"
+  },
+  {
+   "service": "wuauserv",
+   "svchost_group": "-k netsvcs",
+   "endpoints": [
+    "update.microsoft.com",
+    "fe2.update.microsoft.com"
+   ],
+   "what": "Windows Update indirme motoru",
+   "fix": "update tier",
+   "source": "WSB"
+  },
+  {
+   "service": "BITS",
+   "svchost_group": "-k netsvcs",
+   "endpoints": [
+    "update/telemetry upload aktarıcısı"
+   ],
+   "what": "Arka plan aktarım — update VE telemetri upload'unun ortak altyapısı; tenforums vakası: 'svchost veri kullanıyor' → BITS kapatınca çözüldü",
+   "fix": "update tier (update kilitlenince beraber)",
+   "source": "tenforums"
+  },
+  {
+   "service": "CDPUserSvc",
+   "svchost_group": "-k LocalService",
+   "endpoints": [
+    "cdp.microsoft.com",
+    "settings-win.data.microsoft.com"
+   ],
+   "what": "Connected Devices Platform — Continue-on-PC/telefon eşleme telemetrisi",
+   "fix": "aggressive tier (şablonlu: CDPUserSvc_*)",
+   "source": "Sophia/Atlas"
+  },
+  {
+   "service": "NlaSvc",
+   "svchost_group": "-k NetworkService",
+   "endpoints": [
+    "www.msftconnecttest.com",
+    "dns.msftncsi.com"
+   ],
+   "what": "Ağ Konumu (NCSI) bağlantı sondası — Wireshark'ta 'kim bu?' HTTP+DNS trafiği; 30 saniyede bir tekrarlar (kullanıcının gördüğü 'belirsiz' trafik)",
+   "fix": "EnableActiveProbing=0 (servisi kapatma — ağ profili bozulur)",
+   "source": "MS/kullanıcı gözlemi"
+  },
+  {
+   "service": "W32Time",
+   "svchost_group": "-k LocalService",
+   "endpoints": [
+    "time.windows.com"
+   ],
+   "what": "Saat senkronu (NTP, UDP 123) — periyodik ama zararsız",
+   "fix": "choice tier",
+   "source": "MS"
+  },
+  {
+   "service": "LicenseManager",
+   "svchost_group": "-k LocalService",
+   "endpoints": [
+    "licensing.mp.microsoft.com"
+   ],
+   "what": "Mağaza lisans doğrulama (ClipSVC ile beraber)",
+   "fix": "DOKUNMA (mağaza bozulur)",
+   "source": "WSB caution listesi"
+  },
+  {
+   "service": "SSDPSRV/upnphost",
+   "svchost_group": "-k LocalServiceAndNoImpersonation",
+   "endpoints": [
+    "239.255.255.250 (multicast)"
+   ],
+   "what": "UPnP keşif yayınları — Wireshark SSDP/mDNS gürültüsü",
+   "fix": "safe tier",
+   "source": "Sophia"
+  }
+ ],
+ "traps": [
+  {
+   "trap": "svchost.exe (ünlem işaretsiz) ağ trafiği",
+   "explain": "tasklist /svc ile hangi servisler içindeyken bağlandığına bak — grup: netsvcs / LocalService / NetworkService"
+  },
+  {
+   "trap": "Kaynak yöneticisinde 'Sistem' veya 'Servis Ana Bilgisayarı' ağ kullanıyor",
+   "explain": "pktmon (Windows 10+ yerleşik) ile bileşen seviyesinde atfet: pktmon start --comp nics && pktmon stop → hangi kernel bileşeni"
+  },
+  {
+   "trap": "Wireshark'ta kaynağı belirsiz TLS (443) paketleri",
+   "explain": "TLS SNI alanına bak (Wireshark: tls.handshake.extensions_server_name) — SNI'sız paketler genelde Sistem/LSASS/SCV ana bileşenler; pktmon + tasklist birleşimi süreci bulur"
+  },
+  {
+   "trap": "Microsoft değil ama Google'a giden trafik",
+   "explain": "Chrome güncelleyici görevleri (GoogleUpdateTaskMachine*) + Chrome yerleşik telemetri — thirdparty domain listesinde"
+  }
+ ]
+}

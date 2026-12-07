@@ -1,0 +1,218 @@
+{
+ "id": "perf",
+ "count": 21,
+ "source": "IWX kürasyonu (Atlas/Revi/FR33THY/MS)",
+ "note": "FR33THY disiplini: her tweak ÖLÇÜLMEDEN uygulanmaz; before/after ölçümü verify modülünde (tshark + süre bazları) vardır.",
+ "entries": [
+  {
+   "name": "VBS (Sanallaştırma Tabanlı Güvenlik)",
+   "kind": "registry",
+   "action": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\DeviceGuard: EnableVirtualizationBasedSecurity=0;  HypervisorEnforcedCodeIntegrity=0",
+   "effect": "CPU %5-15 kazanç (oyunlarda belirgin); Hyper-V katmanı kalkar",
+   "ram": "~200-400MB",
+   "tier": "extreme",
+   "risk": "GÜVENLİK KAYBI: izolasyon/HVCI koruması gider — bilinçli seçim",
+   "source": "Atlas (varsayılan kapalı)"
+  },
+  {
+   "name": "CPU Mitigasyonları (Spectre/Meltdown)",
+   "kind": "registry",
+   "action": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management: FeatureSettingsOverride=3, FeatureSettingsOverrideMask=3",
+   "effect": "CPU %3-10 kazanç (eski CPU'larda daha çok)",
+   "ram": "yok (CPU)",
+   "tier": "extreme",
+   "risk": "GÜVENLİK KAYBI: Spectre/Meltdown spektral saldırı koruması gider",
+   "source": "Atlas"
+  },
+  {
+   "name": "FTH (Fault Tolerant Heap)",
+   "kind": "registry",
+   "action": "HKLM\\SOFTWARE\\Microsoft\\FTH: Enabled=0",
+   "effect": "Çöken uygulamalar için yedek yığın mantığını kapat; bellek israfı azalır",
+   "ram": "~10-50MB",
+   "tier": "safe",
+   "risk": "Uygulama çökme 'toleransı' gider",
+   "source": "Atlas"
+  },
+  {
+   "name": "Bellek sıkıştırma",
+   "kind": "registry",
+   "action": "HKLM\\SYSTEM\\...\\Memory Management: MemoryCompression=0 (Disable-MMAgent -mc)",
+   "effect": "Sıkıştırma CPU'su kalkar; takas artar (16GB+ RAM'de mantıklı)",
+   "ram": "CPU kazancı / RAM dengesi değişir",
+   "tier": "perf",
+   "risk": "8GB altı RAM'de ÖNERİLMEZ — sıkıştırma RAM kazandırıyordu",
+   "source": "MS/Atlas"
+  },
+  {
+   "name": "SysMain/Superfetch",
+   "kind": "service+registry",
+   "action": "Servis Start=4 + EnableSuperfetch=0 + EnablePrefetcher=0",
+   "effect": "Arka plan önden yükleme kalkar; SSD'de fark edilir azalma",
+   "ram": "~100-300MB",
+   "tier": "perf",
+   "risk": "HDD sistemlerde ilk açılış yavaşlar",
+   "source": "Atlas/Revi"
+  },
+  {
+   "name": "WSearch (arama indeksleme)",
+   "kind": "service",
+   "action": "Servis Start=4",
+   "effect": "SearchIndexer.exe'nin sürekli indeksleme RAM/CPU'su kalkar",
+   "ram": "~100-500MB",
+   "tier": "perf",
+   "risk": "Başlat menüsü dosya araması gider",
+   "source": "Atlas (seçmeli)"
+  },
+  {
+   "name": "Görsel efektler (DWM)",
+   "kind": "registry",
+   "action": "HKCU\\...\\Explorer\\VisualEffects: VisualFXSetting=2 (özelleştir) +  HKCU\\...\\Themes\\Personalize: EnableTransparency=0",
+   "effect": "Animasyon/transparanlık kalkar; DWM GPU/RAM yükü düşer",
+   "ram": "~50-150MB",
+   "tier": "safe",
+   "risk": "Görsel sadelik",
+   "source": "Revi/Sophia"
+  },
+  {
+   "name": "Widgets",
+   "kind": "registry",
+   "action": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Dsh: AllowNewsAndInterests=0",
+   "effect": "Widget süreci tamamen kalkar",
+   "ram": "~100-300MB",
+   "tier": "safe",
+   "risk": "Haber akışı gider (telemetri de kesilir)",
+   "source": "Win11Debloat"
+  },
+  {
+   "name": "Copilot",
+   "kind": "registry",
+   "action": "TurnOffWindowsCopilot=1 (HKLM+HKCU policy)",
+   "effect": "Kenar çubuğu AI'sı kalkar",
+   "ram": "~100-200MB",
+   "tier": "safe",
+   "risk": "Copilot kullanılamaz",
+   "source": "MS policy"
+  },
+  {
+   "name": "Recall (AI ekran kaydı)",
+   "kind": "registry",
+   "action": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI: DisableAIDataAnalysis=1",
+   "effect": "Ekran görüntüsü analizi + veritabanı kalkar",
+   "ram": "RAM+disk (GB'larca)",
+   "tier": "safe",
+   "risk": "Recall kullanılamaz (gizlilik KAZANCI)",
+   "source": "MS policy"
+  },
+  {
+   "name": "GameDVR / Game Bar",
+   "kind": "registry",
+   "action": "HKCU\\System\\GameConfigStore: GameDVR_Enabled=0; HKCU\\...\\GameDVR: AppCaptureEnabled=0; HKLM policy: AllowGameDVR=0",
+   "effect": "Arka plan kayıt zinciri kalkar; oyun FPS artar",
+   "ram": "~100-200MB",
+   "tier": "safe",
+   "risk": "Oyun kaydı alınamaz",
+   "source": "Sophia/Atlas"
+  },
+  {
+   "name": "Zamanlayıcı çözünürlüğü / dinamik tick",
+   "kind": "bcdedit",
+   "action": "bcdedit /deletevalue useplatformclock (HPET kapat); bcdedit /set disabledynamictick yes",
+   "effect": "Zamanlayıcı kesme yoğunluğu düşer; gecikme kararlılığı artar",
+   "ram": "yok (latency)",
+   "tier": "choice",
+   "risk": "Bazı donanımda saat kararsızlığı — test et",
+   "source": "Atlas"
+  },
+  {
+   "name": "Güç planı: Yüksek Performans",
+   "kind": "powercfg",
+   "action": "powercfg /setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+   "effect": "CPU frekansı düşmez; çekirdek parkı kalkar",
+   "ram": "yok (CPU)",
+   "tier": "choice",
+   "risk": "Güç tüketimi/artı ısınma",
+   "source": "Atlas/Revi"
+  },
+  {
+   "name": "Nagle algoritması",
+   "kind": "registry",
+   "action": "Her NIC: HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters\\Interfaces\\{GUID}: TcpAckFrequency=1, TCPNoDelay=1",
+   "effect": "Küçük paket gecikmesi kalkar (oyun/VOIP latency)",
+   "ram": "yok (latency)",
+   "tier": "perf",
+   "risk": "Bant genişliği verimsizliği artar",
+   "source": "FR33THY/topluluk"
+  },
+  {
+   "name": "Win32PrioritySeparation",
+   "kind": "registry",
+   "action": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\PriorityControl: Win32PrioritySeparation=26 (0x1A)",
+   "effect": "Ön plan uygulaması önceliklenir",
+   "ram": "yok (yanıt hızı)",
+   "tier": "choice",
+   "risk": "Arka plan (derleme/indirme) yavaşlar",
+   "source": "topluluk"
+  },
+  {
+   "name": "svchost servis ayrıştırma eşiği",
+   "kind": "registry",
+   "action": "HKLM\\SYSTEM\\CurrentControlSet\\Control: SvcHostSplitThresholdInKB=<RAM KB>",
+   "effect": "Düşük RAM'de svchost sayısını azaltır — her svchost ~10-20MB taşır; eski/eksik RAM makinelerde gerçek kazanç",
+   "ram": "~100-300MB (RAM<=4GB)",
+   "tier": "perf",
+   "risk": "Servis izolasyonu azalır (biri çökerse grubu götürür)",
+   "source": "MS/taslak"
+  },
+  {
+   "name": "HAGS (GPU zamanlaması)",
+   "kind": "registry",
+   "action": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers: HwSchMode=1 (kapalı)",
+   "effect": "Donanıma göre FPS artar/azalır — ÖLÇ (FR33THY kuralı)",
+   "ram": "GPU'ya göre",
+   "tier": "choice",
+   "risk": "Yeni GPU'larda HAGS açık daha iyi olabilir",
+   "source": "FR33THY"
+  },
+  {
+   "name": "Edge StartupBoost + arka plan",
+   "kind": "registry",
+   "action": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge: StartupBoostEnabled=0, BackgroundModeEnabled=0",
+   "effect": "Edge pencere kapalıyken süreç kalmaz",
+   "ram": "~100-300MB",
+   "tier": "safe",
+   "risk": "Edge açılışı yavaşlar",
+   "source": "MS Edge policy"
+  },
+  {
+   "name": "OneDrive kaldırma",
+   "kind": "uninstall",
+   "action": "winget uninstall Microsoft.OneDrive / setup.exe /uninstall (Win11Debloat akışı)",
+   "effect": "Bulut eşitleme süreci + filtre sürücüsü kalkar",
+   "ram": "~100-400MB",
+   "tier": "aggressive",
+   "risk": "OneDrive dosyaları yerelde kalmaz (önce senkron et)",
+   "source": "Win11Debloat"
+  },
+  {
+   "name": "Defender gerçek zamanlı tarama",
+   "kind": "service+registry",
+   "action": "WdFilter filtre sürücüsü + real-time policy (extreme tier)",
+   "effect": "Dosya erişiminde tarama kalkar — disk/CPU kazancı",
+   "ram": "~200-600MB",
+   "tier": "extreme",
+   "risk": "GÜVENLİK KAYBI: antivirüs gerçek zamanlı koruması gider — bağımsız AV kurmadan ÖNERİLMEZ",
+   "source": "Atlas (bilinçli tercih)"
+  },
+  {
+   "name": "Windows Update hattı",
+   "kind": "reference",
+   "action": "bkz. update_block (update tier) — DoSvc/TiWorker CPU patlamaları kalkar",
+   "effect": "Arka plan update CPU/disk/Ağ patlamaları kalkar",
+   "ram": "~100-300MB",
+   "tier": "update",
+   "risk": "Güvenlik güncellemesi alınmaz — GUVENLIK_UYARILARI.md",
+   "source": "WSB"
+  }
+ ]
+}

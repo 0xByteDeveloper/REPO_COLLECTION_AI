@@ -6,12 +6,40 @@
 > = bakılamaz frankenstein. Orkestratör = her projeden **algoritmayı + veriyi + kabiliyeti**
 > al, tek tutarlı araçta uygula.
 
+## v0.2: İKİ MOTOR, TEK VERİ TABANI
+
+```
+python -m isowx (referans)          cpp/iwx (ANA MOTOR — C++17, tek ikili)
+      │                                   │
+      └─────────────┬─────────────────────┘
+                    ▼
+          isowx/data/*.json  (tek kaynak)
+                    │
+          scripts/gen_cpp_data.py  →  data_gen.cpp + dashboard.h
+                    │                 (ikiliye gömülü — dosyasız da çalışır)
+                    ▼
+          cpp/iwx gui  →  127.0.0.1:BOŞ PORT  (işletim sistemi atar)
+```
+
+C++ motoru bileşenleri (`cpp/src/`):
+- `core.cpp` — özgün JSON çözümleyici + yardımcılar + profil sistemi
+- `views.cpp` — 3 sistem görünümü: Mock (demo) / JsonDump (PS dökümü) / Live (netstat-tasklist-reg canlı)
+- `audit.cpp` — 11 denetçi: servis/görev/politika/alan adı/appx/parmak izi/
+  update hattı/kernel-ETW/**svchost ağ atfı**/vanilla diff/perf
+- `apply_gen.cpp` — kill switch + görev + politika + appx + DISM offline + update
+  kilidi + watchdog + perf + 9 üretici (hosts/firewall/simplewall/AdGuard/
+  powershell/reg/unattend/playbook/watchdog)
+- `iso.cpp` — ayıkla/keşfet/uygula/ESD→WIM/capture/ISO üret
+- `monitor.cpp` — canlı ağ haritası + WU bekçisi + ETW denetimi
+- `verify.cpp` — tshark sınıflandırma + sysdelta regresyon
+- `http.cpp` + `gui.cpp` + `dashboard.h` — gömülü web arayüzü (bağımlılıksız soket)
+
 ## Katman diyagramı
 
 ```
                  ┌────────────────────────────────────────────────┐
                  │                KULLANICI ARAYÜZÜ                │
-                 │   python -m isowx (CLI) · raporlar (HTML/JSON)  │
+                 │  iwx (C++ CLI+GUI) · python -m isowx (ref)      │
                  └───────────────────────┬────────────────────────┘
                                          │
         ┌────────────────┬───────────────┼────────────────┬─────────────────┐
@@ -24,19 +52,25 @@
  │ PSJsonView  │  │ tasks       │  │ kill_sw   │  │ firewall    │  │ MSMG         │
  │ HiveView    │  │ policies    │  │ debloat   │  │ powershell  │  │ Winhance     │
  │ (regipy)    │  │ domains     │  │ update_blk│  │ (Apply.ps1) │  │ Sophia, WSB  │
- └─────────────┘  │ thirdparty  │  └───────────┘  └─────────────┘  │ wimlib, 7z   │
-                  │ updates     │                                   └──────────────┘
-                  │ fingerprints│
+ │ LiveView    │  │ thirdparty  │  │ perf      │  │ simplewall  │  │ wimlib, 7z   │
+ │ (netstat)   │  │ updates     │  │ (DISM)    │  │ adguard     │  │ xorriso      │
+ └─────────────┘  │ fingerprints│  │ watchdog  │  │ unattend    │  └──────────────┘
+                  │ drivers/ETW │  └───────────┘  │ playbook    │
+                  │ svchost-ağ │                  └─────────────┘
+                  │ vanilla    │
                   └─────────────┘
                           ▲                                    ▲
                           └──────────────┬─────────────────────┘
                                          │
                          ┌────────────────────────────┐
                          │    VERİ TABANI isowx/data  │
-                         │ 1.284 WSB + 28 3.parti AD  │
-                         │ 38 servis · 27 görev       │
-                         │ 92 politika · 41 appx      │
-                         │ 9 parmak izi               │
+                         │ 1.312 alan adı (WSB+3.pti) │
+                         │ 48 servis · 45 görev       │
+                         │ 102 politika · 47 appx     │
+                         │ 21 perf · 10 svchost       │
+                         │ 7 drivers · 10 vanilla     │
+                         │ 9 parmak izi · 5 vektör    │
+                         │ TOPLAM 1.585 kayıt         │
                          └────────────────────────────┘
 ```
 

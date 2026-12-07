@@ -1,0 +1,78 @@
+{
+ "id": "wu_watchdog",
+ "purpose": "Windows Update'i kapattıktan sonra Microsoft'un GERİ AÇMA vektörleri ve kalıcı kilit karşı önlemleri. Kullanıcı gözlemi doğru: wuauserv'i kapatan kullanıcı, WaaSMedicSvc tarafından her açılışta 'onarılır'.",
+ "vectors": [
+  {
+   "vector": "WaaSMedicSvc (Update Medic)",
+   "how": "wuauserv'i 'sağlık' durumundan çıkarınca servis anahtarını GERİ YAZAR ve servisi yeniden başlatır (her açılışta + günde birkaç kez)",
+   "counter": "1) Start=4 İKİ konumda: HKLM\\SYSTEM\\CurrentControlSet\\Services\\WaaSMedicSvc VE ControlSet001\\Services\\WaaSMedicSvc  2) Anahtar ACL'sine Everyone-DENY (reginiedden after)  3) \\Microsoft\\Windows\\WaaSMedic\\PerformRemediation görevini sil",
+   "source": "MS Q&A 3154697/4119490, tenforums 179827, tomshardware"
+  },
+  {
+   "vector": "Update Orchestrator (UsoSvc + görevleri)",
+   "how": "Schedule Scan/Schedule Work görevleri UsoSvc'yi çağırır; UsoSvc wuauserv'i isteyebilir; görevler silinse bile Windows yeniden kaydeder",
+   "counter": "1) UsoSvc Start=4 + ACL  2) Görev klasörü ACL'sine Everyone-DENY: HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\Microsoft\\Windows\\UpdateOrchestrator  3) Alternatif topluluk yöntemi: görevin Action'ını 'Custom Handler'dan zararsız bir cmd'ye çevir",
+   "source": "superuser 1705378, r/Windows10"
+  },
+  {
+   "vector": "wuauserv servis anahtarı geri yazımı",
+   "how": "SCM/servis kurtarma mekanizması Start değerini sıfırlayabilir",
+   "counter": "Servis anahtarına ACL DENY (kullanıcı isterse): HKLM\\SYSTEM\\CurrentControlSet\\Services\\wuauserv — Everyone-DENY SetConfig",
+   "source": "r/ShittySysadmin (izin yaklaşımı)"
+  },
+  {
+   "vector": "MoUsoCoreWorker / SedLauncher (SetupEngine)",
+   "how": "Özellik güncelleştirmesi motorları ayrı süreçler; sedlauncher görevi update'i yeniden tetikler",
+   "counter": "SedLauncher görev silme + RemedyInit görevlerini engelle + ağ seviyesinde kes (aşağıda)",
+   "source": "MS/forums"
+  },
+  {
+   "vector": "Yerleşik sürücü güncellemesi (WU üzerinden)",
+   "how": "ExcludeWUDriversInQualityUpdate kapalıysa sürücü arar",
+   "counter": "ExcludeWUDriversInQualityUpdate=1 + bilinmeyen kaynak sürücü taraması",
+   "source": "MS policy"
+  }
+ ],
+ "layers": [
+  {
+   "layer": "1. Servis",
+   "items": [
+    "wuauserv",
+    "UsoSvc",
+    "DoSvc",
+    "BITS",
+    "WaaSMedicSvc (ACL'li)"
+   ]
+  },
+  {
+   "layer": "2. Görev",
+   "items": [
+    "\\Microsoft\\Windows\\WindowsUpdate\\*",
+    "\\Microsoft\\Windows\\UpdateOrchestrator\\*",
+    "\\Microsoft\\Windows\\WaaSMedic\\*"
+   ]
+  },
+  {
+   "layer": "3. Politika",
+   "items": [
+    "NoAutoUpdate=1",
+    "DoNotConnectToWindowsUpdateInternetLocations=1",
+    "ExcludeWUDriversInQualityUpdate=1"
+   ]
+  },
+  {
+   "layer": "4. Ağ (EN GÜÇLÜ)",
+   "items": [
+    "hosts: 539 update alan adı → 0.0.0.0",
+    "Firewall: svchost.exe → update uçlarına giden DENY (New-NetFirewallRule)",
+    "Not: servis geri açılsa bile UCA BAĞLANAMAZ — watchdog'un sigortası budur"
+   ]
+  }
+ ],
+ "watchdog": {
+  "name": "IWX-Watchdog",
+  "what": "Her 5 dakika: servis durumunu oku → geri açılmışsa kapat + ACL'yi yeniden uygula + olayı logla; görev geri kaydolduysa sil",
+  "how": "Üretim: gen/watchdog → IWX-Watchdog.ps1 + kayıt komutu (Register-ScheduledTask -Trigger (New-TimeSpan -Minutes 5))",
+  "undo": "Unregister-ScheduledTask IWX-Watchdog + ACL'leri temizle (tools/IWX-KillSwitch.ps1 -Undo)"
+ }
+}

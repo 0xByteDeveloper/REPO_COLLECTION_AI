@@ -1,0 +1,1159 @@
+{
+    "target": "vanilla Windows 11 (denetim)",
+    "profile": "aggressive",
+    "generated": "2026-12-07 18:57:46",
+    "score": 1,
+    "passed": 1,
+    "failed": 182,
+    "warned": 3,
+    "total": 186,
+    "checks": [
+      {
+        "module": "servisler",
+        "id": "DiagTrack",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "dmwappushservice",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "WerSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "MapsBroker",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "RemoteRegistry",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "RetailDemo",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "Fax",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "WMPNetworkSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "SEMgrSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "WalletService",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "WpcMonSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "SharedAccess",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "lfsvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "PhoneSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "CDPUserSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "OneSyncSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "UserDataSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "UnistoreSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "PimIndexMaintenanceSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "DPS",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "WdiServiceHost",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "WdiSystemHost",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "XblAuthManager",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "XboxGipSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "XboxNetApiSvc",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "XblGameSave",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "GamingServices",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "SysMain",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "WSearch",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "NvTelemetry",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "SSDPSRV",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "upnphost",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "diagnosticshub.standardcollector.service",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "edgeupdate",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "edgeupdatem",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "MicrosoftEdgeElevationService",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "servisler",
+        "id": "WpcMonSvc2",
+        "status": "fail",
+        "detail": "AÇIK (Start=3)"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Autochk\\Proxy",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenario",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\NetTrace\\GatherNetworkInfo",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Device Information\\Device",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Device Information\\Device User",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\PushToInstall\\LoginCheck",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\PushToInstall\\Registration",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Maps\\MapsUpdateTask",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Maps\\MapsToastTask",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\WindowsUpdate\\Automatic App Update",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Maintenance\\WinSAT",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Office\\Office ClickToRun Service Monitor",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\MicrosoftEdgeUpdateTaskMachineCore",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\MicrosoftEdgeUpdateTaskMachineDefault",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\NvTmMon_{00000000-0000-0000-0000-000000000000}",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\NvTmRep_{00000000-0000-0000-0000-000000000000}",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\NvTmRepOnLogon_{00000000-0000-0000-0000-000000000000}",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\.NET Framework\\.NET Framework NGEN v4.0.30319 Critical",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\.NET Framework\\.NET Framework NGEN v4.0.30319",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Flighting\\FeatureUsage",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Shell\\FamilySafetyMonitor",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Shell\\FamilySafetyRefreshTask",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\CloudContent\\License Acquisition",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\ApplicationData\\DsSvcCleanup",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\Wininet\\CacheTask",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "\\Microsoft\\Windows\\OneDrive\\Reporting Task",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "GoogleUpdateTaskMachineCore",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "görevler",
+        "id": "GoogleUpdateTaskMachineUA",
+        "status": "fail",
+        "detail": "görev kayıtlı"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\AllowTelemetry",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\AllowDeviceNameInTelemetry",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\DisableOneSettingsDownloads",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\DoNotShowFeedbackNotifications",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection\\AllowTelemetry",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy\\TailoredExperiencesWithDiagnosticDataEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent\\DisableTailoredExperiencesWithDiagnosticData",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo\\Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableWindowsConsumerFeatures",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableSoftLanding",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableCloudOptimizedContent",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableConsumerAccountStateContent",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent\\DisableThirdPartySuggestions",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SilentInstalledAppsEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\PreInstalledAppsEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\OemPreInstalledAppsEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SoftLandingEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SystemPaneSuggestionsEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-310093Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338387Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338388Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338389Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338393Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-353694Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-353696Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\\BingSearchEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\\CortanaConsent",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowCortana",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\DisableWebSearch",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowCloudSearch",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\ConnectedSearchUseWeb",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowSearchToUseLocation",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\EnableActivityFeed",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\PublishUserActivities",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\UploadUserActivities",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessLocation",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessMicrophone",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessCamera",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessAccountInfo",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessContacts",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessCalendar",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessTrustedDevices",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsRunInBackground",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors\\DisableLocation",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\InputPersonalization\\RestrictImplicitInkCollection",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\InputPersonalization\\RestrictImplicitTextCollection",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\InputPersonalization\\TrainedDataStore\\HarvestContacts",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\InputPersonalization\\AllowInputPersonalization",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy\\HasAccepted",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports\\PreventHandwritingErrorReports",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC\\PreventHandwritingDataSharing",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows\\CEIPEnable",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting\\Disabled",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization\\DODownloadMode",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Siuf\\Rules\\NumberOfSIUFInPeriod",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\DiagnosticData",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\PersonalizationReportingEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\SendSiteInfoToImproveServices",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\EdgeShoppingAssistantEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\ShowRecommendationsEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\BackgroundModeEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\StartupBoostEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\HubsSidebarEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\UrlKeyedAnonymizedDataCollectionEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\SafeBrowsingExtendedReportingEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\MetricsReportingEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\NetworkPredictionOptions",
+        "status": "fail",
+        "detail": "değer 0 (hedef 2)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\VisualStudio\\SQM Client\\OptIn",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\VSCommon\\16.0\\SQM\\OptIn",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\VSCommon\\17.0\\SQM\\OptIn",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry\\DisableTelemetry",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry\\SendTelemetry",
+        "status": "fail",
+        "detail": "değer 0 (hedef 3)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Policies\\Microsoft\\office\\16.0\\osm\\EnableLogging",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI\\DisableAIDataAnalysis",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Policies\\Microsoft\\Windows\\WindowsCopilot\\TurnOffWindowsCopilot",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot\\TurnOffWindowsCopilot",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\ShowCopilotButton",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Dsh\\AllowNewsAndInterests",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR\\AllowGameDVR",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\System\\GameConfigStore\\GameDVR_Enabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR\\AppCaptureEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications\\GlobalUserDisabled",
+        "status": "fail",
+        "detail": "değer 0 (hedef 1)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\ExperimentationAndConfigurationServiceControl",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NlaSvc\\Parameters\\Internet\\EnableActiveProbing",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient\\EnableMulticast",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\AutoLogger-Diagtrack-Listener\\Start",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SQMLogger\\Start",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\MemoryCompression",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PageCombining",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters\\EnableSuperfetch",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters\\EnablePrefetcher",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "politikalar",
+        "id": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings\\IsDynamicSearchBoxEnabled",
+        "status": "fail",
+        "detail": "değer 1 (hedef 0)"
+      },
+      {
+        "module": "alan-adları",
+        "id": "spy-hosts",
+        "status": "fail",
+        "detail": "0/347 alan adı hosts'ta"
+      },
+      {
+        "module": "alan-adları",
+        "id": "extra-hosts",
+        "status": "fail",
+        "detail": "0/399 alan adı hosts'ta"
+      },
+      {
+        "module": "alan-adları",
+        "id": "thirdparty-hosts",
+        "status": "fail",
+        "detail": "0/28 alan adı hosts'ta"
+      },
+      {
+        "module": "appx",
+        "id": "bloatware",
+        "status": "fail",
+        "detail": "41/41 söküm listesi uygulaması hâlâ kurulu"
+      },
+      {
+        "module": "update-hattı",
+        "id": "wuauserv",
+        "status": "fail",
+        "detail": "Start=3 ÇALIŞIYOR"
+      },
+      {
+        "module": "update-hattı",
+        "id": "UsoSvc",
+        "status": "fail",
+        "detail": "Start=3 ÇALIŞIYOR"
+      },
+      {
+        "module": "update-hattı",
+        "id": "DoSvc",
+        "status": "fail",
+        "detail": "Start=3 ÇALIŞIYOR"
+      },
+      {
+        "module": "update-hattı",
+        "id": "BITS",
+        "status": "fail",
+        "detail": "Start=3 ÇALIŞIYOR"
+      },
+      {
+        "module": "update-hattı",
+        "id": "WaaSMedicSvc",
+        "status": "fail",
+        "detail": "Start=3 ÇALIŞIYOR"
+      },
+      {
+        "module": "update-hattı",
+        "id": "NoAutoUpdate",
+        "status": "fail",
+        "detail": "açık"
+      },
+      {
+        "module": "update-hattı",
+        "id": "DoNotConnectToWindowsUpdateInternetLocations",
+        "status": "fail",
+        "detail": "açık"
+      },
+      {
+        "module": "update-hattı",
+        "id": "görev: \\Microsoft\\Windows\\WindowsUpdate\\Scheduled Start",
+        "status": "fail",
+        "detail": "GERİ AÇMA vektörü duruyor"
+      },
+      {
+        "module": "update-hattı",
+        "id": "görev: \\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Scan",
+        "status": "fail",
+        "detail": "GERİ AÇMA vektörü duruyor"
+      },
+      {
+        "module": "update-hattı",
+        "id": "görev: \\Microsoft\\Windows\\WaaSMedic\\PerformRemediation",
+        "status": "fail",
+        "detail": "GERİ AÇMA vektörü duruyor"
+      },
+      {
+        "module": "kernel-etw",
+        "id": "AutoLogger-Diagtrack-Listener",
+        "status": "fail",
+        "detail": "Start=1 AÇIK"
+      },
+      {
+        "module": "kernel-etw",
+        "id": "SQMLogger",
+        "status": "fail",
+        "detail": "Start=1 AÇIK"
+      },
+      {
+        "module": "kernel-etw",
+        "id": "WdFilter (Defender filtresi)",
+        "status": "warn",
+        "detail": "yüksek (dosya erişimi taranıyor — perf etkisi; kapatmak extreme)"
+      },
+      {
+        "module": "svchost-ağ",
+        "id": "atıf",
+        "status": "warn",
+        "detail": "4 dış bağlantı, 3 tanesi servis'e atfedildi"
+      },
+      {
+        "module": "vanilla-diff",
+        "id": "imaj özgünlüğü",
+        "status": "pass",
+        "detail": "102 politika değeri okundu, 0 tanesi kilitli değerde — vanilla'ya yakın"
+      },
+      {
+        "module": "performans",
+        "id": "perf-tier politikalar",
+        "status": "warn",
+        "detail": "0/12 uygulanmış (bkz. perf listesi — FR33THY: ölçmeden uygulama)"
+      }
+    ],
+    "fingerprints": [],
+    "connections": [
+      {
+        "process": "svchost.exe",
+        "remote": "51.103.128.54:443",
+        "services": "DiagTrack,BITS,DoSvc",
+        "attribution": "DiagTrack — Tanılama verisinin ASIL yüklendiği servis — svchost ağ trafiğinin 1 numaralı kaynağı",
+        "verdict": "safe tier: Start=4 + ACL"
+      },
+      {
+        "process": "svchost.exe",
+        "remote": "20.42.65.92:443",
+        "services": "DiagTrack,BITS,DoSvc",
+        "attribution": "DiagTrack — Tanılama verisinin ASIL yüklendiği servis — svchost ağ trafiğinin 1 numaralı kaynağı",
+        "verdict": "safe tier: Start=4 + ACL"
+      },
+      {
+        "process": "svchost.exe",
+        "remote": "13.107.4.50:443",
+        "services": "WerSvc",
+        "attribution": "WerSvc — WER/Watson çökme dökümü + hata analizi yükleme — MS Q&A 2577226'daki vaka: svchost(netsvcs) üzerinden oca.telemetry.microsoft.com'a sürekli upload",
+        "verdict": "safe tier: Start=4 + WerSvc policy"
+      },
+      {
+        "process": "MsMpEng.exe",
+        "remote": "20.50.1.1:443",
+        "services": "",
+        "attribution": "",
+        "verdict": "izle"
+      }
+    ]
+  }

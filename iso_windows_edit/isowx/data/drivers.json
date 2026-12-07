@@ -1,0 +1,71 @@
+{
+ "id": "drivers",
+ "purpose": "x3.3: 'kernel taraftaki driverlerin verilerimizi çalma çağrıları'. Dürüst teknik gerçek: Windows'ta kernel modda koşan ayrı bir 'telemetri sürücüsü' YOKTUR; veri TOPLANMASI kernel ETW (Event Tracing for Windows) ile yapılır, YÜKLENMESİ kullanıcı modu servisleriyle (DiagTrack/BITS). Bu tablo denetlenecek kernel yüzeylerini listeler.",
+ "entries": [
+  {
+   "name": "ETW Autologger oturumları",
+   "kind": "etw",
+   "what": "Açılışta otomatik başlayan kernel olay toplayıcıları: AutoLogger-Diagtrack-Listener (telemetri), SQMLogger (CEIP), Circular Kernel Context Logger (bağlam kaydı)",
+   "check": "reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\" /s | findstr Start",
+   "logman_cmd": "logman query sessions",
+   "fix": "Her oturum anahtarında Start=0 (registry.json'da safe tier)",
+   "risk": "Diagtrack/SQM logger kapatmak güvenli; diğer autologger'lar (EventLog, NtfsLog) SİLİNMEZ — sistem bozulur",
+   "source": "MS Learn ETW"
+  },
+  {
+   "name": "NT Kernel Logger / CKCL",
+   "kind": "etw",
+   "what": "WPR/xperf başlattığında sürekli kernel izi; 'Circular Kernel Context Logger' hatası sürekli logluyorsa bir tanılama oturumu açık kalmıştır",
+   "check": "logman query \"Circular Kernel Context Logger\"",
+   "fix": "logman stop \"Circular Kernel Context Logger\" -ets; kalıcı değilse dokunma",
+   "risk": "Düşük — sistem kendi ihtiyacı için başlatırsa geri döner",
+   "source": "MS Q&A 2819938"
+  },
+  {
+   "name": "WdFilter.sys",
+   "kind": "filter_driver",
+   "what": "Defender dosya sistemi filtre sürücüsü — her dosya erişimini tarar; disk/CPU performansının en büyük tekil etkisi",
+   "check": "fltmc filters (yük tüm filtre sürücüleri)",
+   "fix": "Defender real-time kapama (extreme tier — güvenlik kaybı)",
+   "risk": "GÜVENLİK: gerçek zamanlı koruma gider",
+   "source": "MS/Atlas"
+  },
+  {
+   "name": "WdNisDrv.sys",
+   "kind": "filter_driver",
+   "what": "Defender ağ denetleme sürücüsü",
+   "check": "driverquery /v | findstr WdNis",
+   "fix": "Defender network inspection kapama (extreme)",
+   "risk": "GÜVENLİK",
+   "source": "MS"
+  },
+  {
+   "name": "Şüpheli/3. parti filtre sürücüleri",
+   "kind": "audit",
+   "what": "Antivirüs klavye filtreleri (kbfiltr), Sysmon64 (kurumsal izleme!), PROCMEM (Sysinternals), imzasız sürücüler — keylogger/izleme göstergeleri",
+   "check": "driverquery /v /fo csv + imza doğrulama: sigverif / pnputil /enum-drivers",
+   "fix": "Tanımadığın sürücüyü ARAŞTIR, doğrudan silme; 3. parti AV'yi kaldır",
+   "risk": "Yanlış silme = BSOD (önyükleme riski)",
+   "source": "Sysinternals pratiği"
+  },
+  {
+   "name": "Kernel kaynaklı 'belirsiz' ağ trafiği",
+   "kind": "network",
+   "what": "TCP/IP yığını kernel'dedir; bazı trafik (LSASS Kerberos, NETBIOS, sertifika denetimi crypt32) süreç yerine 'Sistem' görünür",
+   "check": "pktmon start --comp nics --pkt-size 128 -f %TEMP%\\iwx.etl && pktmon stop && pktmon etl2pcap iwx.etl (Wireshark'ta aç!)",
+   "fix": "Bileşeni pktmon çıktısından bul → o bileşenin servisi/politikası kapatılır",
+   "risk": "pktmon izleme aracıdır, değişiklik yapmaz",
+   "source": "MS pktmon docs"
+  },
+  {
+   "name": "GPU/çipset sürücü telemetrisi",
+   "kind": "thirdparty",
+   "what": "nvlddmkm (NVIDIA kernel sürücüsü) veri GÖNDERMEZ; gönderen kullanıcı modu NvTelemetry/NvContainer servisleridir — kernel değil kullanıcı tarafında kapatılır (services.json)",
+   "check": "tasklist | findstr Nv + hizmetler: NvTelemetry, NvContainerLocalSystem",
+   "fix": "servis listesinde var (safe/choice tier)",
+   "risk": "Sürücü çalışmaya devam eder",
+   "source": "EXLOUD"
+  }
+ ],
+ "honest_note": "İnternette 'kernel telemetri sürücüsünü silin' diye bir iddia görürsen: yanlıştır veya kötücül yazılımdır. Kernel tarafında yapılacaklar: (1) autologger'ları kapat, (2) filtre sürücülerini DENETLE, (3) pktmon ile atıf yap. Silme işlemi sadece 3. parti şüpheli sürücü için."
+}
