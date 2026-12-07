@@ -1,0 +1,500 @@
+{
+ "id": "services",
+ "count": 38,
+ "entries": [
+  {
+   "name": "DiagTrack",
+   "display": "Connected User Experiences and Telemetry",
+   "role": "Telemetrinin kalbi: tüm tanılama olaylarını Microsoft'a yollar",
+   "tier": "safe",
+   "risk": "Yok",
+   "source": "Sophia/Atlas/WSB",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\DiagTrack\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\DiagTrack anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "dmwappushservice",
+   "display": "Device Management WAP Push",
+   "role": "Cihaz yönetimi (MDM) WAP push kanalı",
+   "tier": "safe",
+   "risk": "MDM/kurumsal posta kullanmıyorsan yok",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\dmwappushservice\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\dmwappushservice anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "WerSvc",
+   "display": "Windows Error Reporting",
+   "role": "Kilitlenme/döküm raporlarını Microsoft'a gönderir",
+   "tier": "safe",
+   "risk": "'Sorun bildir' gider",
+   "source": "Sophia/Atlas",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WerSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WerSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "MapsBroker",
+   "display": "Downloaded Maps Manager",
+   "role": "Çevrimdışı haritaların güncelleme servisi",
+   "tier": "safe",
+   "risk": "Haritalar uygulaması güncellenmez",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\MapsBroker\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\MapsBroker anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "RemoteRegistry",
+   "display": "Remote Registry",
+   "role": "Ağ üzerinden uzaktan kayıt defteri erişimi",
+   "tier": "safe",
+   "risk": "Yok (güvenlik kazancı)",
+   "source": "Atlas",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\RemoteRegistry\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\RemoteRegistry anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "RetailDemo",
+   "display": "Retail Demo Service",
+   "role": "Mağaza demo modu",
+   "tier": "safe",
+   "risk": "Yok",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\RetailDemo\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\RetailDemo anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "Fax",
+   "display": "Fax",
+   "role": "Faks gönderme/alma",
+   "tier": "safe",
+   "risk": "Faks kullanılmaz",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Fax\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Fax anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "WMPNetworkSvc",
+   "display": "WMP Network Sharing",
+   "role": "Medya oynatıcı ağ paylaşımı (eski)",
+   "tier": "safe",
+   "risk": "Ev grubu medya paylaşımı gider",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WMPNetworkSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WMPNetworkSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "SEMgrSvc",
+   "display": "Payments and NFC/SE Manager",
+   "role": "NFC/öğe bazlı ödeme cüzdanı",
+   "tier": "safe",
+   "risk": "NFC ödeme kullanılmaz",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SEMgrSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SEMgrSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "WalletService",
+   "display": "WalletService",
+   "role": "Cüzdan servisi",
+   "tier": "safe",
+   "risk": "Yok",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WalletService\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WalletService anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "WpcMonSvc",
+   "display": "Parental Controls",
+   "role": "Aile güvenliği izleme",
+   "tier": "safe",
+   "risk": "Aile ayarları gider",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WpcMonSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WpcMonSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "SharedAccess",
+   "display": "Internet Connection Sharing (ICS)",
+   "role": "Bağlantı paylaşımı",
+   "tier": "safe",
+   "risk": "ICS tethering gider",
+   "source": "Atlas",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SharedAccess\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SharedAccess anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "lfsvc",
+   "display": "Geolocation Service",
+   "role": "Sistem konum servisi",
+   "tier": "aggressive",
+   "risk": "Konum kullanan uygulamalar çalışmaz",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\lfsvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\lfsvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "PhoneSvc",
+   "display": "Phone Service",
+   "role": "Telefon durumu/telefonlama altyapısı",
+   "tier": "aggressive",
+   "risk": "Phone Link kapanır",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\PhoneSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\PhoneSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "CDPUserSvc",
+   "display": "Connected Devices Platform (şablon: CDPUserSvc_*)",
+   "role": "Cihazlar arası telemetri + Continue on PC",
+   "tier": "aggressive",
+   "risk": "Phone Link/Nearby Share kapanır",
+   "source": "Sophia/Atlas",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\CDPUserSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\CDPUserSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "OneSyncSvc",
+   "display": "Sync Host (şablon: OneSyncSvc_*)",
+   "role": "Posta/kişi/takvim eşitleme aracısı",
+   "tier": "aggressive",
+   "risk": "UWP posta uygulaması eşitlemez",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\OneSyncSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\OneSyncSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "UserDataSvc",
+   "display": "User Data Access (şablon)",
+   "role": "Uygulamalara kişi/takvim erişimi sağlar",
+   "tier": "aggressive",
+   "risk": "Bazı UWP uygulamaları etkilenir",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\UserDataSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\UserDataSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "UnistoreSvc",
+   "display": "User Data Storage (şablon)",
+   "role": "Veri deposu aracısı",
+   "tier": "aggressive",
+   "risk": "Bazı UWP uygulamaları etkilenir",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\UnistoreSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\UnistoreSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "PimIndexMaintenanceSvc",
+   "display": "Contact Data (şablon)",
+   "role": "Kişi verisi indeksleme",
+   "tier": "aggressive",
+   "risk": "Kişi arama yavaşlar",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\PimIndexMaintenanceSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\PimIndexMaintenanceSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "DPS",
+   "display": "Diagnostic Policy Service",
+   "role": "Sorun giderme/diagnostic kütüğü üretir",
+   "tier": "aggressive",
+   "risk": "Sorun gidericiler çalışmaz",
+   "source": "Atlas",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\DPS\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\DPS anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "WdiServiceHost",
+   "display": "Diagnostic Service Host",
+   "role": "Diagnostic yürütücü",
+   "tier": "aggressive",
+   "risk": "Sorun gidericiler çalışmaz",
+   "source": "Atlas",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WdiServiceHost\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WdiServiceHost anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "WdiSystemHost",
+   "display": "Diagnostic System Host",
+   "role": "Diagnostic sistem yürütücü",
+   "tier": "aggressive",
+   "risk": "Sorun gidericiler çalışmaz",
+   "source": "Atlas",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WdiSystemHost\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WdiSystemHost anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "XblAuthManager",
+   "display": "Xbox Live Auth Manager",
+   "role": "Xbox Live kimlik doğrulama",
+   "tier": "aggressive",
+   "risk": "Xbox/Game Pass oturumu bozulur",
+   "source": "Sophia (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\XblAuthManager\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\XblAuthManager anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "XboxGipSvc",
+   "display": "Xbox Accessory Management",
+   "role": "Xbox aksesuar yönetimi",
+   "tier": "aggressive",
+   "risk": "Xbox el kontrolcüsü özellikleri",
+   "source": "Sophia (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\XboxGipSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\XboxGipSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "XboxNetApiSvc",
+   "display": "Xbox Live Networking",
+   "role": "Xbox ağ API'si",
+   "tier": "aggressive",
+   "risk": "Xbox çok oyunculu bağlantı",
+   "source": "Sophia (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\XboxNetApiSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\XboxNetApiSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "XblGameSave",
+   "display": "Xbox Live Game Save",
+   "role": "Bulut oyun kaydı",
+   "tier": "aggressive",
+   "risk": "Game Pass bulut kaydı gider",
+   "source": "Sophia (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\XblGameSave\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\XblGameSave anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "GamingServices",
+   "display": "Gaming Services",
+   "role": "Mağaza oyunları altyapısı",
+   "tier": "aggressive",
+   "risk": "Mağazadan kurulan oyunlar bozulur",
+   "source": "Sophia (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\GamingServices\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\GamingServices anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "SysMain",
+   "display": "SysMain (Superfetch)",
+   "role": "Önden yükleme/ön bellek — performans katili (SSD'de)",
+   "tier": "aggressive",
+   "risk": "Uygulama ilk açılışı yavaşlar (HDD'de fark edilir)",
+   "source": "Atlas/Revi",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SysMain\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SysMain anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "WSearch",
+   "display": "Windows Search",
+   "role": "Arama indeksleme — sabit disk/CPU tüketimi",
+   "tier": "aggressive",
+   "risk": "Başlat menüsü dosya araması gider (ad araması kalır)",
+   "source": "Atlas (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WSearch\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WSearch anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "WbioSrvc",
+   "display": "Windows Biometric Service",
+   "role": "Parmak izi/yüz tanıma",
+   "tier": "choice",
+   "risk": "Windows Hello biyometri gider",
+   "source": "Sophia (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WbioSrvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WbioSrvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "Spooler",
+   "display": "Print Spooler",
+   "role": "Yazdırma kuyruğu (güvenlik açısı riskli + ihtiyaç yoksa)",
+   "tier": "choice",
+   "risk": "YAZDIRMA GİDER",
+   "source": "Atlas (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Spooler\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Spooler anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "SCardSvr",
+   "display": "Smart Card",
+   "role": "Akıllı kart okuyucu",
+   "tier": "choice",
+   "risk": "Akıllı kart/e-imza kullanılmaz",
+   "source": "Sophia (seçmeli)",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SCardSvr\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SCardSvr anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "TrkWks",
+   "display": "Distributed Link Tracking Client",
+   "role": "Kısayol bağlantı takibi",
+   "tier": "choice",
+   "risk": "Pratik etki yok",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\TrkWks\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\TrkWks anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": false
+   }
+  },
+  {
+   "name": "WaaSMedicSvc",
+   "display": "Windows Update Medic Service",
+   "role": "Update servisini 'iyileştirmek' için wuauserv'i GERİ AÇAR — update kilidinin bekçisi",
+   "tier": "update",
+   "risk": "Update tamamen kilitlenir",
+   "source": "WSB/Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WaaSMedicSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\WaaSMedicSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "wuauserv",
+   "display": "Windows Update",
+   "role": "Windows Update ana servisi",
+   "tier": "update",
+   "risk": "Güvenlik güncellemesi ALINMAZ — GUVENLIK_UYARILARI.md'yi oku",
+   "source": "WSB",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\wuauserv\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\wuauserv anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "UsoSvc",
+   "display": "Update Session Orchestrator",
+   "role": "Update oturum yöneticisi",
+   "tier": "update",
+   "risk": "Güvenlik güncellemesi alınmaz",
+   "source": "WSB",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\UsoSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\UsoSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "DoSvc",
+   "display": "Delivery Optimization",
+   "role": "Update P2P dağıtımı (upload bile yapar)",
+   "tier": "update",
+   "risk": "Update P2P'si kapanır",
+   "source": "Sophia",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\DoSvc\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\DoSvc anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  },
+  {
+   "name": "NvTelemetry",
+   "display": "NVIDIA Telemetry Container",
+   "role": "NVIDIA sürücü telemetrisi",
+   "tier": "safe",
+   "risk": "Sürücü çalışır, sadece telemetri gider",
+   "source": "EXLOUD/WSB",
+   "kill": {
+    "registry_start4": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NvTelemetry\\Start=4",
+    "acl_deny": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NvTelemetry anahtarına Everyone-DENY (tekrar açılamaz)",
+    "permanent": true
+   }
+  }
+ ]
+}

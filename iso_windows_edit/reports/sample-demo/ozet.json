@@ -1,0 +1,45 @@
+{
+ "vanilla": {
+  "score": 3,
+  "failed": 146,
+  "passed": 4,
+  "total": 154,
+  "report": "reports/sample-demo/vanilla/index.html",
+  "fingerprints": []
+ },
+ "editli": {
+  "score": 58,
+  "failed": 60,
+  "passed": 90,
+  "total": 154,
+  "report": "reports/sample-demo/editli/index.html",
+  "fingerprints": [
+   {
+    "distro": "AtlasOS",
+    "score": 16,
+    "matched": [
+     "file",
+     "product_string"
+    ],
+    "confidence": "yüksek",
+    "open_source": true,
+    "repo": "https://github.com/Atlas-OS/Atlas",
+    "note": "GPL-3.0 playbook'lar herkese açık; NTLite ile uygulanır"
+   },
+   {
+    "distro": "tiny11 (NTDEV)",
+    "score": 6,
+    "matched": [
+     "appx_absent",
+     "appx_absent",
+     "appx_absent"
+    ],
+    "confidence": "olası",
+    "open_source": true,
+    "repo": "https://github.com/ntdevlabs/tiny11builder",
+    "note": "Zayıf sinyaller: Edge/OneDrive/Cortana paketlerinin yokluğu (tek başına kanıt değil)"
+   }
+  ]
+ },
+ "apply_paketi": "reports/sample-demo/apply"
+}

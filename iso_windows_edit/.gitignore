@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+# çalışma çıktıları (reports/sample-demo hariç tutulur)
+iwx-rapor/
+iwx-live.json
+hosts.iwx-backup

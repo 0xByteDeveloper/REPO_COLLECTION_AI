@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iso_windows_edit (IWX) — Ne Yaptık, Ne Yapacağız, Ne Olacak</title>
+<style>
+:root{
+  --bg:#0b0f1a;--bg2:#0e1524;--card:#131a2b;--card2:#182238;--line:#223047;
+  --tx:#dbe4f3;--dim:#8296b5;--good:#2dd4a7;--bad:#ff5d73;--warn:#ffb84d;
+  --acc:#4da3ff;--acc2:#9d7bff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:15px/1.6 'Segoe UI',system-ui,-apple-system,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+code{background:#0a0e17;border:1px solid var(--line);padding:1px 7px;border-radius:6px;font-size:12.5px;color:#9fd0ff;word-break:break-all}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,15,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1150px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:10px 20px;flex-wrap:wrap}
+nav .logo{font-weight:800;letter-spacing:.5px;margin-right:12px}
+nav .logo span{color:var(--acc)}
+nav a.nl{color:var(--dim);font-size:13.5px;padding:6px 10px;border-radius:8px}
+nav a.nl:hover{color:var(--tx);background:var(--card);text-decoration:none}
+nav a.nl.hot{color:#0b0f1a;background:var(--good);font-weight:700}
+
+/* hero */
+header{max-width:1150px;margin:0 auto;padding:64px 20px 40px}
+.kicker{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:20px;font-size:12px;padding:3px 12px;margin-bottom:14px;letter-spacing:1.5px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15;font-weight:800}
+h1 .gr{background:linear-gradient(90deg,var(--acc),var(--good));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--dim);font-size:17px;max-width:840px;margin:16px 0 26px}
+.stats{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 14px;transition:transform .15s}
+.stat:hover{transform:translateY(-2px)}
+.stat .n{font-size:26px;font-weight:800;color:var(--good)}
+.stat .n.b{color:var(--acc)}.stat .n.w{color:var(--warn)}
+.stat .l{color:var(--dim);font-size:12px;margin-top:2px}
+
+/* sections */
+section{max-width:1150px;margin:0 auto;padding:46px 20px}
+.sec-tag{font-size:12px;letter-spacing:2.5px;color:var(--acc);font-weight:700;margin-bottom:6px}
+h2{font-size:clamp(22px,3.4vw,32px);font-weight:800;margin-bottom:8px}
+.sub{color:var(--dim);max-width:900px;margin-bottom:22px}
+
+.grid2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.grid3{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{font-size:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.card p{color:var(--dim);font-size:13.5px}
+.card .big{color:var(--tx);font-size:14px}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;border-radius:5px;padding:1px 7px;vertical-align:middle}
+.t-ok{background:#0e332a;color:var(--good)}.t-no{background:#3d1620;color:var(--bad)}
+.t-w{background:#3a2c10;color:var(--warn)}.t-i{background:#14243d;color:var(--acc)}
+ul.clean{list-style:none}
+ul.clean li{padding:7px 0 7px 24px;position:relative;color:var(--dim);font-size:13.5px;border-bottom:1px dashed var(--line)}
+ul.clean li:last-child{border-bottom:none}
+ul.clean li b{color:var(--tx)}
+ul.clean li::before{content:"▸";position:absolute;left:4px;color:var(--acc)}
+
+/* pipeline */
+.pipe{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:10px 0 6px}
+.step{flex:1 1 130px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:relative;min-width:130px}
+.step .num{position:absolute;top:-9px;left:12px;background:var(--acc);color:#0b0f1a;font-size:11px;font-weight:800;border-radius:10px;padding:1px 9px}
+.step b{display:block;font-size:13.5px;margin:4px 0 3px}
+.step span{font-size:11.5px;color:var(--dim);line-height:1.4;display:block}
+.arrow{align-self:center;color:var(--acc);font-size:18px;flex:0 0 auto}
+
+/* layers */
+.layer{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.layer .ico{flex:0 0 42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800}
+.layer h3{font-size:14.5px}
+.layer p{font-size:12.5px;color:var(--dim)}
+.layer .cnt{float:right;font-size:11px;color:var(--good);border:1px solid var(--good);border-radius:12px;padding:0 8px;margin-left:8px}
+
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:13px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:1px;background:var(--bg2)}
+tr:last-child td{border-bottom:none}
+td b{color:#fff}
+.pill{display:inline-block;border-radius:12px;font-size:11px;font-weight:700;padding:1px 10px}
+.p-ok{background:#0e332a;color:var(--good)}.p-no{background:#3d1620;color:var(--bad)}
+.p-w{background:#3a2c10;color:var(--warn)}.p-i{background:#14243d;color:var(--acc)}
+
+/* verdict */
+.verdict{background:linear-gradient(135deg,var(--card) 0%,#1a1030 100%);border:1px solid var(--acc2);border-radius:16px;padding:22px}
+.verdict h3{font-size:19px;margin-bottom:10px;color:#fff}
+.verdict .ans{font-size:15px;color:var(--tx)}
+.verdict .ans b{color:var(--good)}
+
+/* score bars */
+.bars{margin-top:8px}
+.brow{display:flex;align-items:center;gap:10px;margin:10px 0}
+.brow .lbl{flex:0 0 210px;font-size:13px}
+.bar{flex:1;height:18px;background:#0a0e17;border:1px solid var(--line);border-radius:9px;overflow:hidden;position:relative}
+.bar>i{position:absolute;inset:0;width:0;transition:width 1.2s ease;border-radius:9px}
+.brow .val{flex:0 0 110px;font-size:12px;color:var(--dim);text-align:right}
+
+/* timeline */
+.tl{position:relative;margin:10px 0 0 8px;padding-left:26px;border-left:2px solid var(--line)}
+.tl .ev{position:relative;margin-bottom:18px}
+.tl .ev::before{content:"";position:absolute;left:-33px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px rgba(77,163,255,.2)}
+.tl .ev.done::before{background:var(--good);box-shadow:0 0 0 4px rgba(45,212,167,.2)}
+.tl .ev h3{font-size:14.5px}
+.tl .ev p{font-size:12.5px;color:var(--dim)}
+.tl .when{font-size:11px;color:var(--good);font-weight:700}
+
+footer{border-top:1px solid var(--line);margin-top:30px}
+footer .in{max-width:1150px;margin:0 auto;padding:26px 20px;color:var(--dim);font-size:12.5px;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+
+@media(max-width:720px){.brow .lbl{flex-basis:130px;font-size:11.5px}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <div class="logo">ISO<span>_</span>WINDOWS<span>_</span>EDIT</div>
+  <a class="nl" href="#yaptik">Ne Yaptık</a>
+  <a class="nl" href="#mimari">Tek Proje</a>
+  <a class="nl" href="#olacak">Ne Olacak</a>
+  <a class="nl" href="#editli">Editli Windows</a>
+  <a class="nl" href="#yol">Yol Haritası</a>
+  <a class="nl hot" href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/tree/main/iso_windows_edit">GitHub →</a>
+</div></nav>
+
+<header>
+  <div class="kicker">WINDOWS ISO DENETLEYİCİ + TELEMETRİ KAPATMA ORKESTRATÖRÜ</div>
+  <h1>Bizi izleyen her şeyi <span class="gr">kapat</span>,<br>kalanını <span class="gr">ölç</span> ve <span class="gr">kanıtla</span>.</h1>
+  <p class="lead">3.063 GitHub deposu tarandı, 90+ araç kataloglandı, WindowsSpyBlocker'ın gerçek
+  engel listeleri indirildi ve hepsi <b>tek bir projede</b> birleştirildi:
+  herhangi bir Windows ISO'sunu denetleyen, editli Windows'un kimliğini çözen,
+  kapmadığı telemetriyi bulan ve <b>bir daha açılmayacak şekilde</b> kapatan araç.</p>
+  <div class="stats">
+    <div class="stat"><div class="n" data-c="3063">0</div><div class="l">TARANAN REPO</div></div>
+    <div class="stat"><div class="n b" data-c="1284">0</div><div class="l">WSB ENGEL ALAN ADI</div></div>
+    <div class="stat"><div class="n b" data-c="28">0</div><div class="l">3. PARTİ UCU (NVIDIA/VS/…)</div></div>
+    <div class="stat"><div class="n w" data-c="92">0</div><div class="l">KAYIT POLİTİKASI</div></div>
+    <div class="stat"><div class="n w" data-c="38">0</div><div class="l">SERVİS</div></div>
+    <div class="stat"><div class="n w" data-c="27">0</div><div class="l">ZAMANLANMIŞ GÖREV</div></div>
+    <div class="stat"><div class="n" data-c="41">0</div><div class="l">SÖKÜLEBİLİR APPX</div></div>
+    <div class="stat"><div class="n" data-c="9">0</div><div class="l">EDITLI ISO PARMAK İZİ</div></div>
+    <div class="stat"><div class="n" data-c="17">0</div><div class="l">TEST (17/17 YEŞİL)</div></div>
+  </div>
+</header>
+
+<!-- ======================= NE YAPTIK ======================= -->
+<section id="yaptik">
+  <div class="sec-tag">BÖLÜM 1 / ARAŞTIRMA</div>
+  <h2>Ne Yaptık?</h2>
+  <p class="sub">GitHub API ile 59 sorgu, 3.063 benzersiz repo, 5 kuruluşun tüm depoları;
+  resmî Atlas/Revi dokümanları; WindowsSpyBlocker ham listeleri; editli Windows
+  dağıtımlarının kaynak playbook'ları. Çıktı: üç araştırma dokümanı + bu proje.</p>
+
+  <div class="grid3">
+    <div class="card"><h3>📊 Arastirma.md</h3>
+      <p>90+ Windows ISO editörü/özelletiricisi: NTLite, MSMG, WinReducer, Dism++,
+      Winhance, Tiny11, UUP dump… Her biri yıldız/lisans/durum tablosuyla kataloglandı.
+      <b>Podyum: Winhance → NTLite → Sophia Script.</b></p></div>
+    <div class="card"><h3>🛡️ Cantsee.md</h3>
+      <p>Anti-takip yığını: 6 katman modeli (sistem, uygulama, tarayıcı, DNS, ağ,
+      doğrulama) + tarayıcı parmak izi + LG TV gibi evin diğer casusları.</p></div>
+    <div class="card"><h3>🧠 DEV_Arastirma.md</h3>
+      <p>Tam telemetri kapanış listesi + offline ISO iş akışı + editli Windows analizi +
+      <b>tek proje mimarisi</b> (orkestratör kararı bu dokümanda verildi).</p></div>
+    <div class="card"><h3>📦 Gerçek veriler indirildi</h3>
+      <p>WindowsSpyBlocker'ın resmî listeleri: <b>spy 347 + extra 400 + update 539</b>
+      alan adı (liste içi tekrarlar ayıklandı → 1.284 tekil). Tahmin değil, ham veri.</p></div>
+    <div class="card"><h3>💎 Gizli mücevherler</h3>
+      <p>EXLOUD araçları (VS/Office telemetrisi için), VanillaWindowsRegistryHives
+      (vanilla diff tabanı), Winhance (15.5k★), optimizerDuck (2026'nın sürprizi).</p></div>
+    <div class="card"><h3>🔍 Editli Windows'lar çözüldü</h3>
+      <p>Atlas (VBS kapalı, GPL-3.0 playbook), Revi (telemetriyi WinSxS'ten söker),
+      tiny11 (~8 GB), AME, Ghost Spectre (<span class="tag t-no">KAPALI KAYNAK — KULLANMA</span>).</p></div>
+  </div>
+
+  <div class="grid2" style="margin-top:14px">
+    <div class="card">
+      <h3>🧪 "Windows 7'yi 100 MB'a indirmişler" — doğru mu?</h3>
+      <p class="big">İddia <b>üç</b> farklı gerçekten oluşuyor ve net cevabı docs/EDITLI_WINDOWS_ANALIZ.md'de:</p>
+      <ul class="clean" style="margin-top:8px">
+        <li><b>Tiny7 (eXPerience):</b> ISO <b>699 MB</b>, kurulu <b>2,46 GB</b> — "100 MB" değil</li>
+        <li><b>69 MB'lık W7 PoC (XenoPanther):</b> kernel+minimal kabuk; comdlg32/shell32/MSVCRT sökülmüş → <b>hiçbir uygulama çalışmaz</b> (VMware imajı)</li>
+        <li><b>88,4 MB RAM:</b> Tiny7'nin boş masaüstü RAM ölçümü — bu gerçek</li>
+        <li><b>Hüküm:</b> kullanılabilir taban ~700 MB ISO; "100 MB desktop Windows" = şehir efsanesi + PoC karışımı</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🏆 Podyum — hedefin için en iyi araçlar</h3>
+      <ul class="clean">
+        <li><b>1. Winhance</b> (15.5k★) — açık kaynak NTLite karşılığı: debloat + gizlilik + ISO üretimi</li>
+        <li><b>2. NTLite</b> (€40+) — en derin offline bileşen silme</li>
+        <li><b>3. Sophia Script</b> (10k★) — canlı sistem ince ayar motoru</li>
+        <li>Destek: <b>WindowsSpyBlocker</b> (ağ) + <b>Win11Debloat</b> (64.8k★ hızlı temizlik) + <b>O&O ShutUp10++</b></li>
+        <li><b>Hepsi tek çatıda:</b> IWX bunları entegrasyon katmanında orkestre eder</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TEK PROJE ======================= -->
+<section id="mimari" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="sec-tag">BÖLÜM 2 / MİMARİ</div>
+  <h2>Nasıl Birleştirdik? — Orkestratör</h2>
+  <p class="sub">90 repo'yu satır satır yapıştırmak frankenstein olurdu (dil karmaşası Go/C#/PS/Python,
+  lisans çakışması MIT/GPL/PolyForm, bakılamaz kod). Doğru cevap: <b>her projeden algoritmayı +
+  veriyi + kabiliyeti al, tek tutarlı araçta uygula.</b> Haritası: docs/KAYNAK_ESLEME.md</p>
+
+  <div class="pipe">
+    <div class="step"><div class="num">1</div><b>ISO / Canlı Sistem</b><span>7z + wimlib (Linux) · DISM (Windows) · IWX-LiveAudit.ps1</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">2</div><b>Toplayıcılar</b><span>Mock · PowerShell JSON · Offline kovan (regipy)</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">3</div><b>Denetçiler ×7</b><span>servis · görev · politika · ağ · 3.parti · update · parmak izi</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">4</div><b>Rapor</b><span>skor /100 + AÇIK listesi + satır satır çözüm komutu</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">5</div><b>Uygulama</b><span>IWX-Apply.ps1: politika + kill switch + appx + hosts</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">6</div><b>Kanıt</b><span>tshark/Wireshark ile "gerçekten sustu mu?"</span></div>
+  </div>
+
+  <div class="grid3" style="margin-top:18px">
+    <div class="layer"><div class="ico" style="background:#14243d;color:var(--acc)">DAT</div>
+      <div><h3>Veri Tabanı <span class="cnt">9 JSON</span></h3>
+      <p>1.284 WSB + 28 3.parti alan adı · 38 servis · 27 görev · 92 politika · 41+6 appx · 9 parmak izi. selfcheck ile doğrulanır.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#0e332a;color:var(--good)">AUD</div>
+      <div><h3>Denetçiler <span class="cnt">tespit</span></h3>
+      <p>Aynı denetim mantığı 3 ortamda: ISO (offline), canlı Windows, mock test. Her bulgu PASS/FAIL + çözüm komutu.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#3a2c10;color:var(--warn)">APP</div>
+      <div><h3>Uygulayıcılar <span class="cnt">yaz/sil/düzenle</span></h3>
+      <p>Politika matrisi, kalıcı servis kilidi (ACL DENY), görev temizliği, appx sökümü, update kilidi — hepsi gözden geçirilebilir betik üretir.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#231b3d;color:var(--acc2)">GEN</div>
+      <div><h3>Üreticiler <span class="cnt">4 çıktı</span></h3>
+      <p>IWX-Apply.ps1 · IWX-Harden.reg · hosts · firewall.ps1 — profil ve kapsam parametreli.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#0e332a;color:var(--good)">INT</div>
+      <div><h3>Entegrasyon <span class="cnt">12 araç</span></h3>
+      <p>NTLite, MSMG, WinReducer, Winhance, Dism++, Sophia, Win11Debloat, WSB, O&O, wimlib, 7-Zip, regipy — kuruluysa orkestrasyona girer.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#3d1620;color:var(--bad)">FP</div>
+      <div><h3>Editli ISO Dedektörü <span class="cnt">9 imza</span></h3>
+      <p>Atlas / Revi / tiny11 / AME / Ghost Spectre / WinLove / NTLite / MSMG / WinReducer izleri — ağırlıklı skor, yanlış pozitif testli.</p></div></div>
+  </div>
+</section>
+
+<!-- ======================= NE OLACAK ======================= -->
+<section id="olacak">
+  <div class="sec-tag">BÖLÜM 3 / SONUÇ</div>
+  <h2>Ne Olacak? — 7 Kalkan, 3 Profil, Kanıt</h2>
+  <p class="sub">Uygulama sonrası Wireshark'ta beklenen manzara: tanılama, reklam, arama önerisi,
+  Cortana, Recall, NVIDIA, VS, Office trafiği = sessizlik. Kalan: DHCP/ARP (yerel ağ),
+  zaman sunucusu (isteyen onu da kapatır) ve senin açtığın siteler.</p>
+
+  <div class="grid3">
+    <div class="layer"><div class="ico" style="background:#14243d;color:var(--acc)">1</div><div><h3>Servisler <span class="cnt">38</span></h3><p>DiagTrack başta olmak üzere telemetri/arka plan servisleri; kalıcı kilit = ACL DENY ile Windows bile geri açamaz.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#14243d;color:var(--acc)">2</div><div><h3>Görevler <span class="cnt">27</span></h3><p>CEIP, Uyumluluk Değerlendirici, geri bildirim, NVIDIA telemetri görevleri…</p></div></div>
+    <div class="layer"><div class="ico" style="background:#14243d;color:var(--acc)">3</div><div><h3>Politikalar <span class="cnt">92</span></h3><p>AllowTelemetry, reklam kimliği, Cortana/Bing, mikrofon-kamera-konum RED, Recall/Copilot/Widget, Edge/Chrome/VS/Office.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#0e332a;color:var(--good)">4</div><div><h3>hosts + DNS <span class="cnt">1.312</span></h3><p>WSB gerçek listeleri + 3. parti uçları → 0.0.0.0. Yönlendirici katmanı için Pi-hole/AdGuard Home önerisi.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#0e332a;color:var(--good)">5</div><div><h3>Güvenlik Duvarı <span class="cnt">giden</span></h3><p>Telemetri ikililerine (CompatTelRunner, DeviceCensus, NvTelemetry) giden YASAK + çözümlenmiş IP kuralları.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#3a2c10;color:var(--warn)">6</div><div><h3>Update Kilidi <span class="cnt">538 uç</span></h3><p>3 kuşak: servisler (WaaSMedic ACL dahil) + politikalar + ağ. maximum profili; güvenlik dengesi GUVENLIK_UYARILARI.md'de.</p></div></div>
+    <div class="layer"><div class="ico" style="background:#231b3d;color:var(--acc2)">7</div><div><h3>Doğrulama <span class="cnt">kanıt</span></h3><p>tshark kontrol listesi: DNS + TLS SNI dökümü → listede olmayan tek uç kalmadıysa görev tamam.</p></div></div>
+  </div>
+
+  <h2 style="margin-top:34px;font-size:22px">Demo — Denetim Skorları (mock imajlar, gerçek denetçi)</h2>
+  <div class="bars">
+    <div class="brow"><div class="lbl">Vanilla Windows 11</div>
+      <div class="bar"><i data-w="3" style="background:linear-gradient(90deg,#ff5d73,#ff8fa3)"></i></div>
+      <div class="val">3/100 · 146 açık bulgu</div></div>
+    <div class="brow"><div class="lbl">Editli imaj (Atlas benzeri)</div>
+      <div class="bar"><i data-w="58" style="background:linear-gradient(90deg,#ffb84d,#ffd9a0)"></i></div>
+      <div class="val">58/100 · 60 açık bulgu</div></div>
+    <div class="brow"><div class="lbl">IWX maximum + doğrulama</div>
+      <div class="bar"><i data-w="100" style="background:linear-gradient(90deg,#2dd4a7,#9ff0d9)"></i></div>
+      <div class="val">hedef: 100/100 · sessizlik</div></div>
+  </div>
+  <p style="color:var(--dim);font-size:13px;margin-top:6px">Dikkat: editli Windows bile 42 puan kaybediyor —
+  kalan tam olarak <b>satıcı telemetrisi (NVIDIA/VS/Office/Edge/Chrome), hosts/güvenlik duvarı katmanı ve update
+  kanalı</b>. Yani "editli ISO kurdum, güvendeyim" diyemezsin; IWX işte bu boşluğu kapatıyor.</p>
+
+  <h2 style="margin-top:30px;font-size:22px">Profil Tablosu</h2>
+  <table style="margin-top:8px">
+    <tr><th>Profil</th><th>Ne kapanır</th><th>Ne bozulabilir</th><th>Komut</th></tr>
+    <tr><td><b>safe</b> <span class="pill p-ok">önerilen</span></td>
+        <td>Telemetri çekirdeği, reklam kimliği, öneriler, Cortana/Bing, Recall/Copilot/Widget, VS/Office/Edge/Chrome politikaları</td>
+        <td>Pratikte hiçbir şey</td>
+        <td><code>isowx gen powershell --profile safe</code></td></tr>
+    <tr><td><b>aggressive</b></td>
+        <td>+ mikrofon/kamera/konum RED, arka plan, Xbox, SysMain/WSearch, GameDVR</td>
+        <td>Phone Link, Xbox, arama indeksi, konum</td>
+        <td><code>--profile aggressive</code></td></tr>
+    <tr><td><b>maximum</b> <span class="pill p-w">riskli</span></td>
+        <td>+ yazdırma tercihe bağlı, <b>VBS/HVCI</b>, <b>Windows Update tam kilidi</b>, kalıcı ACL</td>
+        <td>Güvenlik yamaları, Windows Hello, yazdırma — <a href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/blob/main/iso_windows_edit/docs/GUVENLIK_UYARILARI.md">uyarı dokümanı</a></td>
+        <td><code>--profile maximum --permanent</code></td></tr>
+  </table>
+</section>
+
+<!-- ======================= EDITLI ======================= -->
+<section id="editli" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="sec-tag">BÖLÜM 4 / ANALİZ</div>
+  <h2>Editli Windows'lar — Karşılaştırma</h2>
+  <div class="verdict">
+    <h3>"Windows 7 → 100 MB" hükmü</h3>
+    <p class="ans"><b>MÜMKÜN DEĞİL (kullanılabilir olarak).</b> Kanıtlanmış taban: Tiny7 = 699 MB ISO / 2,46 GB kurulu.
+    69 MB'lık W7 sadece kernel PoC'si — hiçbir uygulama çalışmaz. 2026'da küçük değil
+    <b>sessiz + hızlı</b> hedefi: tiny11 (~8 GB), Atlas (performans). Tüm detay: docs/EDITLI_WINDOWS_ANALIZ.md</p>
+  </div>
+  <table style="margin-top:14px">
+    <tr><th>Dağıtım</th><th>Kaynak</th><th>Performans tekniği</th><th>KAPATMADIĞI (IWX kapatıyor)</th></tr>
+    <tr><td><b>AtlasOS</b></td><td><span class="pill p-ok">açık (GPL)</span></td>
+        <td>Arka plan CPU %2-10→%0 · RAM 2,9→1,4 GB · FPS 217→366 · VBS kapalı · 0.5ms zamanlayıcı</td>
+        <td>hosts/DNS, tarayıcı izi, VS/Office/NVIDIA telemetrisi, update geri-getirmeleri</td></tr>
+    <tr><td><b>ReviOS</b></td><td><span class="pill p-ok">açık playbook</span></td>
+        <td>Telemetriyi WinSxS'ten fiziksel söker, servis diyeti</td><td>Aynı liste + kapalı NTLite boru hattına güven</td></tr>
+    <tr><td><b>tiny11</b></td><td><span class="pill p-ok">açık builder</span></td>
+        <td>Appx sökümü, ~8 GB disk, 128 MB RAM demosu</td><td>Ağ katmanı yok, telemetri servisleri kısmen duruyor</td></tr>
+    <tr><td><b>AME</b></td><td><span class="pill p-ok">açık</span></td>
+        <td>Ağ telemetrisi kesilir, kabuk sadeleştirilir</td><td>Kullanılabilirlik fedakârlığı ağır</td></tr>
+    <tr><td><b>Ghost Spectre</b></td><td><span class="pill p-no">KAPALI</span></td>
+        <td>Extreme kırpma (iddia)</td><td><b>DOĞRULANAMAZ — kullanma;</b> parmak izimiz onu da tanır ve uyarır</td></tr>
+  </table>
+</section>
+
+<!-- ======================= YOL ======================= -->
+<section id="yol">
+  <div class="sec-tag">BÖLÜM 5 / PLAN</div>
+  <h2>Yol Haritası</h2>
+  <div class="tl">
+    <div class="ev done"><span class="when">BUGÜN — v0.1 TESLİM</span>
+      <h3>MVP: denetle + tanı + üret</h3>
+      <p>9 veri tabanı, 7 denetçi, 3 toplayıcı, 4 üretici, 12 entegrasyon, 9 parmak izi, 17 test,
+      7 doküman + 3 araştırma, örnek raporlar, bu sayfa. GitHub'da: REPO_COLLECTION_AI/iso_windows_edit</p></div>
+    <div class="ev"><span class="when">v0.2</span>
+      <h3>Gerçek ISO ile uçtan uca</h3>
+      <p>GitHub Actions otomasyonu: resmî ISO indir → image-audit.sh → rapor artefaktı;
+      VanillaWindowsRegistryHives ile otomatik vanilla diff</p></div>
+    <div class="ev"><span class="when">v0.3</span>
+      <h3>Uygulama pilotu + geri alma sihirbazı</h3>
+      <p>Temiz VM'de IWX-Apply.ps1 koşusu, önce/sonra tshark kanıtı; tek tıkla -Undo;
+      "telemetri geri geldi mi?" nöbetçi görevi (IWX-Watchdog)</p></div>
+    <div class="ev"><span class="when">v0.4 → v1.0</span>
+      <h3>GUI + sürekli doğrulama</h3>
+      <p>Web arayüzü (ISO yükle → rapor → paket indir); aylık yeni uç noktası beslemesi;
+      editli ISO güven notu (A/B/C)</p></div>
+  </div>
+</section>
+
+<footer><div class="in">
+  <div><b>iso_windows_edit (IWX) v0.1.0</b> — MIT · Veri: WindowsSpyBlocker (MIT), Sophia, O&O, Atlas, Win11Debloat, EXLOUD belgeleri</div>
+  <div><a href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/tree/main/iso_windows_edit">GitHub: REPO_COLLECTION_AI/iso_windows_edit</a> ·
+  <a href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/blob/main/iso_windows_edit/docs/BLOCKLIST.md">BLOCKLIST</a> ·
+  <a href="https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/blob/main/iso_windows_edit/docs/GUVENLIK_UYARILARI.md">Güvenlik uyarıları</a></div>
+</div></footer>
+
+<script>
+// sayaç animasyonu
+document.querySelectorAll('.stat .n').forEach(function(el){
+  var target = parseInt(el.dataset.c,10), cur=0, steps=40, inc=target/steps;
+  var t = setInterval(function(){ cur+=inc; if(cur>=target){cur=target;clearInterval(t);}
+    el.textContent = Math.round(cur).toLocaleString('tr-TR'); }, 24);
+});
+// bar animasyonu (görününce)
+var bars = document.querySelectorAll('.bar>i');
+var io = new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){ e.target.style.width = e.target.dataset.w + '%'; io.unobserve(e.target);}
+});},{threshold:.4});
+bars.forEach(function(b){io.observe(b);});
+</script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+{
+ "id": "appx",
+ "count": 41,
+ "entries": [
+  {
+   "name": "Microsoft.549981C3F5F10",
+   "display": "Cortana",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.Copilot",
+   "display": "Copilot",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.BingWeather",
+   "display": "Hava Durumu",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.BingNews",
+   "display": "Haberler",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.BingSearch",
+   "display": "Bing Arama (görev çubuğu)",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.GetHelp",
+   "display": "Yardım Al",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.Getstarted",
+   "display": "Başlarken/İpuçları",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.Microsoft3DViewer",
+   "display": "3B Görüntüleyici",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.MicrosoftOfficeHub",
+   "display": "Office Hub (reklam)",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.MicrosoftSolitaireCollection",
+   "display": "Solitaire",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.MixedReality.Portal",
+   "display": "Karma Gerçeklik",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.OneConnect",
+   "display": "Ücretli Wi-Fi",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.People",
+   "display": "Kişiler",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.Print3D",
+   "display": "3B Yazdır",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.SkypeApp",
+   "display": "Skype",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.Todos",
+   "display": "To Do",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.Wallet",
+   "display": "Cüzdan",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.Whiteboard",
+   "display": "Whiteboard",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.WindowsAlarms",
+   "display": "Alarmlar",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.WindowsFeedbackHub",
+   "display": "Geri Bildirim Merkezi",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.WindowsMaps",
+   "display": "Haritalar",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.WindowsCommunicationsApps",
+   "display": "Posta+Takvim (eski)",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.WindowsSoundRecorder",
+   "display": "Ses Kaydedici",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.MicrosoftStickyNotes",
+   "display": "Yapışkan Notlar",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.OutlookForWindows",
+   "display": "Yeni Outlook (reklamlı)",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.MicrosoftTeams",
+   "display": "Teams (tüketici)",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.PowerAutomateDesktop",
+   "display": "Power Automate",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.TailoredExperiencesForEnterprise?",
+   "display": "Hedefli deneyim",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.YourPhone",
+   "display": "Phone Link (telefon bağlantısı)",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.ZuneMusic",
+   "display": "Groove Müzik",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.ZuneVideo",
+   "display": "Filmler & TV",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.XboxGameOverlay",
+   "display": "Xbox Oyun Katmanı",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.XboxGamingOverlay",
+   "display": "Xbox Game Bar",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.XboxIdentityProvider",
+   "display": "Xbox Kimlik (silmek Xbox oturumunu bozar)",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.XboxSpeechToTextOverlay",
+   "display": "Xbox konuşma-metin",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.GamingApp",
+   "display": "Xbox uygulaması",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "MicrosoftWindows.Client.WebExperience",
+   "display": "Widget'lar (Win11)",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Clipchamp.Clipchamp",
+   "display": "Clipchamp video",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "MicrosoftCorporationII.QuickAssist",
+   "display": "Uzaktan Yardım (yabancılara açılır!)",
+   "tier": "choice",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "MicrosoftCorporationII.MicrosoftFamily",
+   "display": "Aile güvenliği",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  },
+  {
+   "name": "Microsoft.Advertising.Xaml",
+   "display": "Reklam çerçevesi (bağımlılık)",
+   "tier": "safe",
+   "note": "Korunan: Store, Terminal, Notepad, Paint, Hesap Makinesi, Snipping Tool ASLA silinmez"
+  }
+ ],
+ "protected": [
+  "Microsoft.WindowsStore",
+  "Microsoft.WindowsTerminal",
+  "Microsoft.WindowsNotepad",
+  "Microsoft.Paint",
+  "Microsoft.WindowsCalculator",
+  "Microsoft.ScreenSketch"
+ ]
+}

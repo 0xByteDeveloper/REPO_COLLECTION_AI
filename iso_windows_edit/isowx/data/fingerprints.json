@@ -1,0 +1,195 @@
+{
+ "id": "fingerprints",
+ "entries": [
+  {
+   "distro": "AtlasOS",
+   "open_source": true,
+   "repo": "https://github.com/Atlas-OS/Atlas",
+   "markers": [
+    {
+     "kind": "registry",
+     "hive": "HKLM",
+     "path": "SOFTWARE\\AtlasOS",
+     "weight": 10
+    },
+    {
+     "kind": "file",
+     "path": "Windows\\AtlasModules",
+     "weight": 10
+    },
+    {
+     "kind": "product_string",
+     "value": "Atlas",
+     "weight": 6
+    },
+    {
+     "kind": "registry",
+     "hive": "HKLM",
+     "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion",
+     "name": "EditionID",
+     "contains": "Atlas",
+     "weight": 8
+    }
+   ],
+   "note": "GPL-3.0 playbook'lar herkese açık; NTLite ile uygulanır"
+  },
+  {
+   "distro": "ReviOS",
+   "open_source": true,
+   "repo": "https://github.com/meetrevision/playbooks",
+   "markers": [
+    {
+     "kind": "product_string",
+     "value": "Revi",
+     "weight": 8
+    },
+    {
+     "kind": "registry",
+     "hive": "HKLM",
+     "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion",
+     "name": "EditionID",
+     "contains": "Revi",
+     "weight": 8
+    },
+    {
+     "kind": "file",
+     "path": "Program Files\\Revision",
+     "weight": 6
+    }
+   ],
+   "note": "Playbook'lar açık; telemetri bileşenlerini WinSxS'ten söker"
+  },
+  {
+   "distro": "tiny11 (NTDEV)",
+   "open_source": true,
+   "repo": "https://github.com/ntdevlabs/tiny11builder",
+   "markers": [
+    {
+     "kind": "appx_absent",
+     "value": "Microsoft.549981C3F5F10",
+     "weight": 2
+    },
+    {
+     "kind": "appx_absent",
+     "value": "Microsoft.MicrosoftEdge",
+     "weight": 2
+    },
+    {
+     "kind": "appx_absent",
+     "value": "Microsoft.OneDriveSync",
+     "weight": 2
+    }
+   ],
+   "note": "Zayıf sinyaller: Edge/OneDrive/Cortana paketlerinin yokluğu (tek başına kanıt değil)"
+  },
+  {
+   "distro": "AME (Ameliorated)",
+   "open_source": true,
+   "repo": "https://github.com/Ameliorated-LLC/tranquility-bedrock",
+   "markers": [
+    {
+     "kind": "product_string",
+     "value": "Ameliorated",
+     "weight": 10
+    },
+    {
+     "kind": "file",
+     "path": "Windows\\ame",
+     "weight": 6
+    }
+   ],
+   "note": "AME Wizard + tranquility playbook"
+  },
+  {
+   "distro": "Ghost Spectre",
+   "open_source": false,
+   "repo": null,
+   "markers": [
+    {
+     "kind": "product_string",
+     "value": "Ghost Spectre",
+     "weight": 10
+    },
+    {
+     "kind": "file",
+     "path": "Windows\\Setup\\Scripts\\Ghost",
+     "weight": 6
+    }
+   ],
+   "note": "KAPALI KAYNAK — ne yaptığını DOĞRULAYAMAZSIN, önerilmez"
+  },
+  {
+   "distro": "WinLove",
+   "open_source": true,
+   "repo": "https://github.com/nik73667/winlove",
+   "markers": [
+    {
+     "kind": "product_string",
+     "value": "WinLove",
+     "weight": 8
+    },
+    {
+     "kind": "file",
+     "path": "Program Files\\WinLove",
+     "weight": 6
+    }
+   ],
+   "note": "Türkiye yapımı ISO özelleştirici"
+  },
+  {
+   "distro": "NTLite izi (araç kullanan herhangi bir ISO)",
+   "open_source": false,
+   "repo": "https://ntlite.com",
+   "markers": [
+    {
+     "kind": "registry",
+     "hive": "HKLM",
+     "path": "SOFTWARE\\NTLite",
+     "weight": 6
+    },
+    {
+     "kind": "product_string",
+     "value": "NTLite",
+     "weight": 4
+    }
+   ],
+   "note": "Araç kalıntısı — ISO'nun elle düzenlendiğini gösterir"
+  },
+  {
+   "distro": "MSMG Toolkit izi",
+   "open_source": false,
+   "repo": "https://msmgtoolkit.in",
+   "markers": [
+    {
+     "kind": "file",
+     "path": "Windows\\MSMG",
+     "weight": 6
+    },
+    {
+     "kind": "product_string",
+     "value": "MSMG",
+     "weight": 4
+    }
+   ],
+   "note": "Resmî dağıtım kayboldu (Arastirma.md'ye bak)"
+  },
+  {
+   "distro": "WinReducer izi",
+   "open_source": false,
+   "repo": "https://www.winreducer.net",
+   "markers": [
+    {
+     "kind": "product_string",
+     "value": "WinReducer",
+     "weight": 6
+    },
+    {
+     "kind": "file",
+     "path": "Windows\\WinReducer",
+     "weight": 4
+    }
+   ],
+   "note": "Fransız klasik editör"
+  }
+ ]
+}

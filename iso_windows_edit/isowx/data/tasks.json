@@ -1,0 +1,168 @@
+{
+ "id": "tasks",
+ "count": 27,
+ "entries": [
+  {
+   "path": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+   "purpose": "Uyumluluk değerlendirici — program kullanım telemetrisi",
+   "tier": "safe",
+   "source": "WSB/Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+   "purpose": "Uyumluluk verisi yükleyici",
+   "tier": "safe",
+   "source": "WSB/Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+   "purpose": "Başlangıç telemetrisi",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask",
+   "purpose": "Uyumluluk veritabanı güncelleme",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Autochk\\Proxy",
+   "purpose": "CEIP proxy yükleme",
+   "tier": "safe",
+   "source": "WSB/Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+   "purpose": "CEIP veri yükleme",
+   "tier": "safe",
+   "source": "WSB/Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+   "purpose": "USB kullanım telemetrisi",
+   "tier": "safe",
+   "source": "WSB/Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+   "purpose": "Disk tanılama telemetrisi",
+   "tier": "safe",
+   "source": "WSB/Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+   "purpose": "Geri bildirim istemcisi",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenario",
+   "purpose": "Geri bildirim (senaryo bazlı)",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+   "purpose": "Hata raporu kuyruğu",
+   "tier": "safe",
+   "source": "WSB"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\NetTrace\\GatherNetworkInfo",
+   "purpose": "Ağ bilgi toplama",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Device Information\\Device",
+   "purpose": "Cihaz bilgi telemetrisi",
+   "tier": "safe",
+   "source": "WSB"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Device Information\\Device User",
+   "purpose": "Cihaz kullanıcı telemetrisi",
+   "tier": "safe",
+   "source": "WSB"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\PushToInstall\\LoginCheck",
+   "purpose": "Uzaktan uygulama kurulumu (telefondan kur) denetimi",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\PushToInstall\\Registration",
+   "purpose": "Uzaktan kurulum kaydı",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Maps\\MapsUpdateTask",
+   "purpose": "Harita güncelleme",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Maps\\MapsToastTask",
+   "purpose": "Harita bildirimi",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\WindowsUpdate\\Automatic App Update",
+   "purpose": "Mağaza uygulamalarını otomatik güncelle",
+   "tier": "safe",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\Maintenance\\WinSAT",
+   "purpose": "Sistem değerlendirme — Windows Deneyim Dizini puanı gider",
+   "tier": "aggressive",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Windows\\FileHistory\\File History (maintenance mode)",
+   "purpose": "Dosya geçmişi bakımı (Dosya Geçmişi çalışmaz)",
+   "tier": "choice",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\Microsoft\\Office\\Office ClickToRun Service Monitor",
+   "purpose": "Office güncelleme izleyici — Office güncellenmez",
+   "tier": "aggressive",
+   "source": "EXLOUD"
+  },
+  {
+   "path": "\\MicrosoftEdgeUpdateTaskMachineCore",
+   "purpose": "Edge arka plan güncelleyici — Edge güncellenmez (elle indir)",
+   "tier": "aggressive",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\MicrosoftEdgeUpdateTaskMachineDefault",
+   "purpose": "Edge güncelleyici (varsayılan) — Edge güncellenmez",
+   "tier": "aggressive",
+   "source": "Sophia"
+  },
+  {
+   "path": "\\NvTmMon_{00000000-0000-0000-0000-000000000000}",
+   "purpose": "NVIDIA telemetri izleyici — sürücü etkilenmez",
+   "tier": "safe",
+   "source": "EXLOUD"
+  },
+  {
+   "path": "\\NvTmRep_{00000000-0000-0000-0000-000000000000}",
+   "purpose": "NVIDIA telemetri raporlayıcı — sürücü etkilenmez",
+   "tier": "safe",
+   "source": "EXLOUD"
+  },
+  {
+   "path": "\\NvTmRepOnLogon_{00000000-0000-0000-0000-000000000000}",
+   "purpose": "NVIDIA telemetri (oturum açılışı) — sürücü etkilenmez",
+   "tier": "safe",
+   "source": "EXLOUD"
+  }
+ ]
+}

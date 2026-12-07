@@ -1,0 +1,1645 @@
+{
+ "target": "editli imaj - Atlas benzeri (denetim)",
+ "profile": "aggressive",
+ "score": 58,
+ "os_info": {
+  "product": "Windows 11 Pro (AtlasOS)",
+  "version": "23H2",
+  "build": "22631",
+  "edition": "Pro",
+  "label": "editli imaj - Atlas benzeri (denetim)"
+ },
+ "passed": 90,
+ "failed": 60,
+ "total": 154,
+ "fingerprints": [
+  {
+   "distro": "AtlasOS",
+   "score": 16,
+   "matched": [
+    "file",
+    "product_string"
+   ],
+   "confidence": "yüksek",
+   "open_source": true,
+   "repo": "https://github.com/Atlas-OS/Atlas",
+   "note": "GPL-3.0 playbook'lar herkese açık; NTLite ile uygulanır"
+  },
+  {
+   "distro": "tiny11 (NTDEV)",
+   "score": 6,
+   "matched": [
+    "appx_absent",
+    "appx_absent",
+    "appx_absent"
+   ],
+   "confidence": "olası",
+   "open_source": true,
+   "repo": "https://github.com/ntdevlabs/tiny11builder",
+   "note": "Zayıf sinyaller: Edge/OneDrive/Cortana paketlerinin yokluğu (tek başına kanıt değil)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Servisler",
+   "pass": 13,
+   "fail": 17,
+   "findings": [
+    {
+     "check_id": "svc:DiagTrack",
+     "category": "servisler",
+     "title": "DiagTrack",
+     "status": "PASS",
+     "detail": "Connected User Experiences and Telemetry — devre dışı. Telemetrinin kalbi: tüm tanılama olaylarını Microsoft'a yollar",
+     "fix": "sc config \"DiagTrack\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:dmwappushservice",
+     "category": "servisler",
+     "title": "dmwappushservice",
+     "status": "PASS",
+     "detail": "Device Management WAP Push — devre dışı. Cihaz yönetimi (MDM) WAP push kanalı",
+     "fix": "sc config \"dmwappushservice\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:WerSvc",
+     "category": "servisler",
+     "title": "WerSvc",
+     "status": "PASS",
+     "detail": "Windows Error Reporting — devre dışı. Kilitlenme/döküm raporlarını Microsoft'a gönderir",
+     "fix": "sc config \"WerSvc\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:MapsBroker",
+     "category": "servisler",
+     "title": "MapsBroker",
+     "status": "PASS",
+     "detail": "Downloaded Maps Manager — devre dışı. Çevrimdışı haritaların güncelleme servisi",
+     "fix": "sc config \"MapsBroker\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:RemoteRegistry",
+     "category": "servisler",
+     "title": "RemoteRegistry",
+     "status": "PASS",
+     "detail": "Remote Registry — devre dışı. Ağ üzerinden uzaktan kayıt defteri erişimi",
+     "fix": "sc config \"RemoteRegistry\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:RetailDemo",
+     "category": "servisler",
+     "title": "RetailDemo",
+     "status": "PASS",
+     "detail": "Retail Demo Service — devre dışı. Mağaza demo modu",
+     "fix": "sc config \"RetailDemo\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:Fax",
+     "category": "servisler",
+     "title": "Fax",
+     "status": "PASS",
+     "detail": "Fax — devre dışı. Faks gönderme/alma",
+     "fix": "sc config \"Fax\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:WMPNetworkSvc",
+     "category": "servisler",
+     "title": "WMPNetworkSvc",
+     "status": "PASS",
+     "detail": "WMP Network Sharing — devre dışı. Medya oynatıcı ağ paylaşımı (eski)",
+     "fix": "sc config \"WMPNetworkSvc\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:SEMgrSvc",
+     "category": "servisler",
+     "title": "SEMgrSvc",
+     "status": "PASS",
+     "detail": "Payments and NFC/SE Manager — devre dışı. NFC/öğe bazlı ödeme cüzdanı",
+     "fix": "sc config \"SEMgrSvc\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:WalletService",
+     "category": "servisler",
+     "title": "WalletService",
+     "status": "PASS",
+     "detail": "WalletService — devre dışı. Cüzdan servisi",
+     "fix": "sc config \"WalletService\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:WpcMonSvc",
+     "category": "servisler",
+     "title": "WpcMonSvc",
+     "status": "PASS",
+     "detail": "Parental Controls — devre dışı. Aile güvenliği izleme",
+     "fix": "sc config \"WpcMonSvc\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:SharedAccess",
+     "category": "servisler",
+     "title": "SharedAccess",
+     "status": "PASS",
+     "detail": "Internet Connection Sharing (ICS) — devre dışı. Bağlantı paylaşımı",
+     "fix": "sc config \"SharedAccess\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "svc:lfsvc",
+     "category": "servisler",
+     "title": "lfsvc",
+     "status": "FAIL",
+     "detail": "Geolocation Service — ÇALIŞIYOR/AYAKTA (elle). Görevi: Sistem konum servisi. Risk notu: Konum kullanan uygulamalar çalışmaz",
+     "fix": "sc stop \"lfsvc\" & sc config \"lfsvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:PhoneSvc",
+     "category": "servisler",
+     "title": "PhoneSvc",
+     "status": "FAIL",
+     "detail": "Phone Service — ÇALIŞIYOR/AYAKTA (elle). Görevi: Telefon durumu/telefonlama altyapısı. Risk notu: Phone Link kapanır",
+     "fix": "sc stop \"PhoneSvc\" & sc config \"PhoneSvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:CDPUserSvc",
+     "category": "servisler",
+     "title": "CDPUserSvc",
+     "status": "FAIL",
+     "detail": "Connected Devices Platform (şablon: CDPUserSvc_*) — ÇALIŞIYOR/AYAKTA (elle). Görevi: Cihazlar arası telemetri + Continue on PC. Risk notu: Phone Link/Nearby Share kapanır",
+     "fix": "sc stop \"CDPUserSvc\" & sc config \"CDPUserSvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:OneSyncSvc",
+     "category": "servisler",
+     "title": "OneSyncSvc",
+     "status": "FAIL",
+     "detail": "Sync Host (şablon: OneSyncSvc_*) — ÇALIŞIYOR/AYAKTA (elle). Görevi: Posta/kişi/takvim eşitleme aracısı. Risk notu: UWP posta uygulaması eşitlemez",
+     "fix": "sc stop \"OneSyncSvc\" & sc config \"OneSyncSvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:UserDataSvc",
+     "category": "servisler",
+     "title": "UserDataSvc",
+     "status": "FAIL",
+     "detail": "User Data Access (şablon) — ÇALIŞIYOR/AYAKTA (elle). Görevi: Uygulamalara kişi/takvim erişimi sağlar. Risk notu: Bazı UWP uygulamaları etkilenir",
+     "fix": "sc stop \"UserDataSvc\" & sc config \"UserDataSvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:UnistoreSvc",
+     "category": "servisler",
+     "title": "UnistoreSvc",
+     "status": "FAIL",
+     "detail": "User Data Storage (şablon) — ÇALIŞIYOR/AYAKTA (elle). Görevi: Veri deposu aracısı. Risk notu: Bazı UWP uygulamaları etkilenir",
+     "fix": "sc stop \"UnistoreSvc\" & sc config \"UnistoreSvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:PimIndexMaintenanceSvc",
+     "category": "servisler",
+     "title": "PimIndexMaintenanceSvc",
+     "status": "FAIL",
+     "detail": "Contact Data (şablon) — ÇALIŞIYOR/AYAKTA (elle). Görevi: Kişi verisi indeksleme. Risk notu: Kişi arama yavaşlar",
+     "fix": "sc stop \"PimIndexMaintenanceSvc\" & sc config \"PimIndexMaintenanceSvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:DPS",
+     "category": "servisler",
+     "title": "DPS",
+     "status": "FAIL",
+     "detail": "Diagnostic Policy Service — ÇALIŞIYOR/AYAKTA (OTOMATİK). Görevi: Sorun giderme/diagnostic kütüğü üretir. Risk notu: Sorun gidericiler çalışmaz",
+     "fix": "sc stop \"DPS\" & sc config \"DPS\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:WdiServiceHost",
+     "category": "servisler",
+     "title": "WdiServiceHost",
+     "status": "FAIL",
+     "detail": "Diagnostic Service Host — ÇALIŞIYOR/AYAKTA (elle). Görevi: Diagnostic yürütücü. Risk notu: Sorun gidericiler çalışmaz",
+     "fix": "sc stop \"WdiServiceHost\" & sc config \"WdiServiceHost\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:WdiSystemHost",
+     "category": "servisler",
+     "title": "WdiSystemHost",
+     "status": "FAIL",
+     "detail": "Diagnostic System Host — ÇALIŞIYOR/AYAKTA (elle). Görevi: Diagnostic sistem yürütücü. Risk notu: Sorun gidericiler çalışmaz",
+     "fix": "sc stop \"WdiSystemHost\" & sc config \"WdiSystemHost\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:XblAuthManager",
+     "category": "servisler",
+     "title": "XblAuthManager",
+     "status": "FAIL",
+     "detail": "Xbox Live Auth Manager — ÇALIŞIYOR/AYAKTA (elle). Görevi: Xbox Live kimlik doğrulama. Risk notu: Xbox/Game Pass oturumu bozulur",
+     "fix": "sc stop \"XblAuthManager\" & sc config \"XblAuthManager\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:XboxGipSvc",
+     "category": "servisler",
+     "title": "XboxGipSvc",
+     "status": "FAIL",
+     "detail": "Xbox Accessory Management — ÇALIŞIYOR/AYAKTA (elle). Görevi: Xbox aksesuar yönetimi. Risk notu: Xbox el kontrolcüsü özellikleri",
+     "fix": "sc stop \"XboxGipSvc\" & sc config \"XboxGipSvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:XboxNetApiSvc",
+     "category": "servisler",
+     "title": "XboxNetApiSvc",
+     "status": "FAIL",
+     "detail": "Xbox Live Networking — ÇALIŞIYOR/AYAKTA (elle). Görevi: Xbox ağ API'si. Risk notu: Xbox çok oyunculu bağlantı",
+     "fix": "sc stop \"XboxNetApiSvc\" & sc config \"XboxNetApiSvc\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:XblGameSave",
+     "category": "servisler",
+     "title": "XblGameSave",
+     "status": "FAIL",
+     "detail": "Xbox Live Game Save — ÇALIŞIYOR/AYAKTA (elle). Görevi: Bulut oyun kaydı. Risk notu: Game Pass bulut kaydı gider",
+     "fix": "sc stop \"XblGameSave\" & sc config \"XblGameSave\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:GamingServices",
+     "category": "servisler",
+     "title": "GamingServices",
+     "status": "FAIL",
+     "detail": "Gaming Services — ÇALIŞIYOR/AYAKTA (elle). Görevi: Mağaza oyunları altyapısı. Risk notu: Mağazadan kurulan oyunlar bozulur",
+     "fix": "sc stop \"GamingServices\" & sc config \"GamingServices\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:SysMain",
+     "category": "servisler",
+     "title": "SysMain",
+     "status": "FAIL",
+     "detail": "SysMain (Superfetch) — ÇALIŞIYOR/AYAKTA (OTOMATİK). Görevi: Önden yükleme/ön bellek — performans katili (SSD'de). Risk notu: Uygulama ilk açılışı yavaşlar (HDD'de fark edilir)",
+     "fix": "sc stop \"SysMain\" & sc config \"SysMain\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:WSearch",
+     "category": "servisler",
+     "title": "WSearch",
+     "status": "FAIL",
+     "detail": "Windows Search — ÇALIŞIYOR/AYAKTA (OTOMATİK). Görevi: Arama indeksleme — sabit disk/CPU tüketimi. Risk notu: Başlat menüsü dosya araması gider (ad araması kalır)",
+     "fix": "sc stop \"WSearch\" & sc config \"WSearch\" start= disabled",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "svc:NvTelemetry",
+     "category": "servisler",
+     "title": "NvTelemetry",
+     "status": "PASS",
+     "detail": "NVIDIA Telemetry Container — devre dışı. NVIDIA sürücü telemetrisi",
+     "fix": "sc config \"NvTelemetry\" start= disabled",
+     "tier": "safe",
+     "severity": "low"
+    }
+   ]
+  },
+  {
+   "title": "Zamanlanmış Görevler",
+   "pass": 22,
+   "fail": 4,
+   "findings": [
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Uyumluluk değerlendirici — program kullanım telemetrisi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Uyumluluk verisi yükleyici",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Başlangıç telemetrisi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Uyumluluk veritabanı güncelleme",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Autochk\\Proxy",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Autochk\\Proxy",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — CEIP proxy yükleme",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — CEIP veri yükleme",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — USB kullanım telemetrisi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Disk tanılama telemetrisi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Geri bildirim istemcisi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenario",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenario",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Geri bildirim (senaryo bazlı)",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Hata raporu kuyruğu",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\NetTrace\\GatherNetworkInfo",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\NetTrace\\GatherNetworkInfo",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Ağ bilgi toplama",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Device Information\\Device",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Device Information\\Device",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Cihaz bilgi telemetrisi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Device Information\\Device User",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Device Information\\Device User",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Cihaz kullanıcı telemetrisi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\PushToInstall\\LoginCheck",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\PushToInstall\\LoginCheck",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Uzaktan uygulama kurulumu (telefondan kur) denetimi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\PushToInstall\\Registration",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\PushToInstall\\Registration",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Uzaktan kurulum kaydı",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Maps\\MapsUpdateTask",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Maps\\MapsUpdateTask",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Harita güncelleme",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Maps\\MapsToastTask",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Maps\\MapsToastTask",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Harita bildirimi",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\WindowsUpdate\\Automatic App Update",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\WindowsUpdate\\Automatic App Update",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — Mağaza uygulamalarını otomatik güncelle",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Windows\\Maintenance\\WinSAT",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Windows\\Maintenance\\WinSAT",
+     "status": "FAIL",
+     "detail": "GÖREV AKTİF — Sistem değerlendirme — Windows Deneyim Dizini puanı gider",
+     "fix": "Unregister-ScheduledTask -TaskName \"WinSAT\" -TaskPath \"\\Microsoft\\Windows\\Maintenance\\\" -Confirm:$false",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "task:\\Microsoft\\Office\\Office ClickToRun Service Monitor",
+     "category": "gorevler",
+     "title": "\\Microsoft\\Office\\Office ClickToRun Service Monitor",
+     "status": "FAIL",
+     "detail": "GÖREV AKTİF — Office güncelleme izleyici — Office güncellenmez",
+     "fix": "Unregister-ScheduledTask -TaskName \"Office ClickToRun Service Monitor\" -TaskPath \"\\Microsoft\\Office\\\" -Confirm:$false",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "task:\\MicrosoftEdgeUpdateTaskMachineCore",
+     "category": "gorevler",
+     "title": "\\MicrosoftEdgeUpdateTaskMachineCore",
+     "status": "FAIL",
+     "detail": "GÖREV AKTİF — Edge arka plan güncelleyici — Edge güncellenmez (elle indir)",
+     "fix": "Unregister-ScheduledTask -TaskName \"MicrosoftEdgeUpdateTaskMachineCore\" -TaskPath \"\\\" -Confirm:$false",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "task:\\MicrosoftEdgeUpdateTaskMachineDefault",
+     "category": "gorevler",
+     "title": "\\MicrosoftEdgeUpdateTaskMachineDefault",
+     "status": "FAIL",
+     "detail": "GÖREV AKTİF — Edge güncelleyici (varsayılan) — Edge güncellenmez",
+     "fix": "Unregister-ScheduledTask -TaskName \"MicrosoftEdgeUpdateTaskMachineDefault\" -TaskPath \"\\\" -Confirm:$false",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "task:\\NvTmMon_{00000000-0000-0000-0000-000000000000}",
+     "category": "gorevler",
+     "title": "\\NvTmMon_{00000000-0000-0000-0000-000000000000}",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — NVIDIA telemetri izleyici — sürücü etkilenmez",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\NvTmRep_{00000000-0000-0000-0000-000000000000}",
+     "category": "gorevler",
+     "title": "\\NvTmRep_{00000000-0000-0000-0000-000000000000}",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — NVIDIA telemetri raporlayıcı — sürücü etkilenmez",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "task:\\NvTmRepOnLogon_{00000000-0000-0000-0000-000000000000}",
+     "category": "gorevler",
+     "title": "\\NvTmRepOnLogon_{00000000-0000-0000-0000-000000000000}",
+     "status": "PASS",
+     "detail": "Kayıtlı değil — NVIDIA telemetri (oturum açılışı) — sürücü etkilenmez",
+     "fix": "",
+     "tier": "safe",
+     "severity": "low"
+    }
+   ]
+  },
+  {
+   "title": "Kayıt Defteri Politika Matrisi",
+   "pass": 51,
+   "fail": 31,
+   "findings": [
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\AllowTelemetry",
+     "category": "politika",
+     "title": "AllowTelemetry = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Tanılama seviyesi 0=Security. Not: Pro/Home'da fiilen Basic'e düşer; kalanı servis+hosts keser",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\" /v AllowTelemetry /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\AllowDeviceNameInTelemetry",
+     "category": "politika",
+     "title": "AllowDeviceNameInTelemetry = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Cihaz adının telemetriye eklenmesin",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\" /v AllowDeviceNameInTelemetry /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\DisableOneSettingsDownloads",
+     "category": "politika",
+     "title": "DisableOneSettingsDownloads = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — OneSettings ayar çekmeyi durdur",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\" /v DisableOneSettingsDownloads /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\\DoNotShowFeedbackNotifications",
+     "category": "politika",
+     "title": "DoNotShowFeedbackNotifications = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — 'Geribildirim gönder' balonları",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection\" /v DoNotShowFeedbackNotifications /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection\\AllowTelemetry",
+     "category": "politika",
+     "title": "AllowTelemetry = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — AllowTelemetry'in aynalanmış yolu (bazı bileşenler buradan okur)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection\" /v AllowTelemetry /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy\\TailoredExperiencesWithDiagnosticDataEnabled",
+     "category": "politika",
+     "title": "TailoredExperiencesWithDiagnosticDataEnabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Tanılama verisiyle kişiselleştirme",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy\" /v TailoredExperiencesWithDiagnosticDataEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent\\DisableTailoredExperiencesWithDiagnosticData",
+     "category": "politika",
+     "title": "DisableTailoredExperiencesWithDiagnosticData = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Üsttekinin politika dayatmalı hali",
+     "fix": "reg add \"HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent\" /v DisableTailoredExperiencesWithDiagnosticData /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo\\Enabled",
+     "category": "politika",
+     "title": "Enabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Reklam Kimliği (uygulamalar seni izler)",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo\" /v Enabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableWindowsConsumerFeatures",
+     "category": "politika",
+     "title": "DisableWindowsConsumerFeatures = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Mağaza önerileri/otomatik uygulama kurulumu",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\" /v DisableWindowsConsumerFeatures /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableSoftLanding",
+     "category": "politika",
+     "title": "DisableSoftLanding = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — 'Deneyin' balonları",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\" /v DisableSoftLanding /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableCloudOptimizedContent",
+     "category": "politika",
+     "title": "DisableCloudOptimizedContent = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Bulut içerik önerileri",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\" /v DisableCloudOptimizedContent /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\\DisableConsumerAccountStateContent",
+     "category": "politika",
+     "title": "DisableConsumerAccountStateContent = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Hesap durumu önerileri",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent\" /v DisableConsumerAccountStateContent /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent\\DisableThirdPartySuggestions",
+     "category": "politika",
+     "title": "DisableThirdPartySuggestions = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Başlat'ta 3. parti önerileri",
+     "fix": "reg add \"HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent\" /v DisableThirdPartySuggestions /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SilentInstalledAppsEnabled",
+     "category": "politika",
+     "title": "SilentInstalledAppsEnabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Sessiz uygulama kurulumu",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SilentInstalledAppsEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\PreInstalledAppsEnabled",
+     "category": "politika",
+     "title": "PreInstalledAppsEnabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Önceden kurulu uygulamalar",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v PreInstalledAppsEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\OemPreInstalledAppsEnabled",
+     "category": "politika",
+     "title": "OemPreInstalledAppsEnabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — OEM önceden kurulu uygulamalar",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v OemPreInstalledAppsEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SoftLandingEnabled",
+     "category": "politika",
+     "title": "SoftLandingEnabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — 'Deneyin' tam ekran önerileri",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SoftLandingEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SystemPaneSuggestionsEnabled",
+     "category": "politika",
+     "title": "SystemPaneSuggestionsEnabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Bildirim/öneri bölmesi",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SystemPaneSuggestionsEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-310093Enabled",
+     "category": "politika",
+     "title": "SubscribedContent-310093Enabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Welcome deneyimi",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SubscribedContent-310093Enabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338387Enabled",
+     "category": "politika",
+     "title": "SubscribedContent-338387Enabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Kilit ekranı 'eğlenceli gerçekler'",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SubscribedContent-338387Enabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338388Enabled",
+     "category": "politika",
+     "title": "SubscribedContent-338388Enabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Başlat önerileri",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SubscribedContent-338388Enabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338389Enabled",
+     "category": "politika",
+     "title": "SubscribedContent-338389Enabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Ayarlar önerileri",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SubscribedContent-338389Enabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-338393Enabled",
+     "category": "politika",
+     "title": "SubscribedContent-338393Enabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Zaman çizelgesi önerileri",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SubscribedContent-338393Enabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-353694Enabled",
+     "category": "politika",
+     "title": "SubscribedContent-353694Enabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Bildirim önerileri",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SubscribedContent-353694Enabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\\SubscribedContent-353696Enabled",
+     "category": "politika",
+     "title": "SubscribedContent-353696Enabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Lock ekranı Spotlight",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager\" /v SubscribedContent-353696Enabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\\BingSearchEnabled",
+     "category": "politika",
+     "title": "BingSearchEnabled = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Başlat menüsü Bing web araması",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\" /v BingSearchEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\\CortanaConsent",
+     "category": "politika",
+     "title": "CortanaConsent = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Cortana veri onayı",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\" /v CortanaConsent /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowCortana",
+     "category": "politika",
+     "title": "AllowCortana = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Cortana",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\" /v AllowCortana /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\DisableWebSearch",
+     "category": "politika",
+     "title": "DisableWebSearch = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Aramada web sonuçları",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\" /v DisableWebSearch /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowCloudSearch",
+     "category": "politika",
+     "title": "AllowCloudSearch = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Bulut arama",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\" /v AllowCloudSearch /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\ConnectedSearchUseWeb",
+     "category": "politika",
+     "title": "ConnectedSearchUseWeb = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Aramada Bing kullanımı",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\" /v ConnectedSearchUseWeb /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\\AllowSearchToUseLocation",
+     "category": "politika",
+     "title": "AllowSearchToUseLocation = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Arama konum kullanımı",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search\" /v AllowSearchToUseLocation /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\EnableActivityFeed",
+     "category": "politika",
+     "title": "EnableActivityFeed = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Etkinlik geçmişi",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\" /v EnableActivityFeed /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\PublishUserActivities",
+     "category": "politika",
+     "title": "PublishUserActivities = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Etkinlik yayınlama",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\" /v PublishUserActivities /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\\UploadUserActivities",
+     "category": "politika",
+     "title": "UploadUserActivities = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Etkinlik buluta yükleme",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\" /v UploadUserActivities /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessLocation",
+     "category": "politika",
+     "title": "LetAppsAccessLocation (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — TÜM uygulamalara konum RED (2=force deny)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\" /v LetAppsAccessLocation /t REG_DWORD /d 2 /f",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessMicrophone",
+     "category": "politika",
+     "title": "LetAppsAccessMicrophone (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — TÜM uygulamalara MİKROFON RED — arkadaki dinleme kapanır",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\" /v LetAppsAccessMicrophone /t REG_DWORD /d 2 /f",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessCamera",
+     "category": "politika",
+     "title": "LetAppsAccessCamera (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — TÜM uygulamalara kamera RED",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\" /v LetAppsAccessCamera /t REG_DWORD /d 2 /f",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessAccountInfo",
+     "category": "politika",
+     "title": "LetAppsAccessAccountInfo (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Hesap bilgisi erişimi RED",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\" /v LetAppsAccessAccountInfo /t REG_DWORD /d 2 /f",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessContacts",
+     "category": "politika",
+     "title": "LetAppsAccessContacts (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Kişiler erişimi RED",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\" /v LetAppsAccessContacts /t REG_DWORD /d 2 /f",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessCalendar",
+     "category": "politika",
+     "title": "LetAppsAccessCalendar (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Takvim erişimi RED",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\" /v LetAppsAccessCalendar /t REG_DWORD /d 2 /f",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsAccessTrustedDevices",
+     "category": "politika",
+     "title": "LetAppsAccessTrustedDevices (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Güvenilir cihaz RED",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\" /v LetAppsAccessTrustedDevices /t REG_DWORD /d 2 /f",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\\LetAppsRunInBackground",
+     "category": "politika",
+     "title": "LetAppsRunInBackground (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Arka plan uygulamaları RED — gizlilik + performans",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy\" /v LetAppsRunInBackground /t REG_DWORD /d 2 /f",
+     "tier": "perf",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors\\DisableLocation",
+     "category": "politika",
+     "title": "DisableLocation (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Sistem konumu tamamen kapalı",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors\" /v DisableLocation /t REG_DWORD /d 1 /f",
+     "tier": "aggressive",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\InputPersonalization\\RestrictImplicitInkCollection",
+     "category": "politika",
+     "title": "RestrictImplicitInkCollection = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Mürekkep (el yazısı) toplama",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\InputPersonalization\" /v RestrictImplicitInkCollection /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\InputPersonalization\\RestrictImplicitTextCollection",
+     "category": "politika",
+     "title": "RestrictImplicitTextCollection = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Yazı toplama (IME telemetrisi)",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\InputPersonalization\" /v RestrictImplicitTextCollection /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\InputPersonalization\\TrainedDataStore\\HarvestContacts",
+     "category": "politika",
+     "title": "HarvestContacts = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Kişilerden öğrenme",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\InputPersonalization\\TrainedDataStore\" /v HarvestContacts /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\InputPersonalization\\AllowInputPersonalization",
+     "category": "politika",
+     "title": "AllowInputPersonalization = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Girdi kişiselleştirme",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\InputPersonalization\" /v AllowInputPersonalization /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy\\HasAccepted",
+     "category": "politika",
+     "title": "HasAccepted = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Bulut konuşma tanıma",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy\" /v HasAccepted /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports\\PreventHandwritingErrorReports",
+     "category": "politika",
+     "title": "PreventHandwritingErrorReports = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — El yazısı hata raporu",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports\" /v PreventHandwritingErrorReports /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC\\PreventHandwritingDataSharing",
+     "category": "politika",
+     "title": "PreventHandwritingDataSharing = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — El yazısı veri paylaşımı",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC\" /v PreventHandwritingDataSharing /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows\\CEIPEnable",
+     "category": "politika",
+     "title": "CEIPEnable = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Müşteri Deneyimi Programı",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows\" /v CEIPEnable /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting\\Disabled",
+     "category": "politika",
+     "title": "Disabled = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Hata bildirimi",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting\" /v Disabled /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization\\DODownloadMode",
+     "category": "politika",
+     "title": "DODownloadMode = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — P2P dağıtım kapalı (0=sadece HTTP, upload yok)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization\" /v DODownloadMode /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Siuf\\Rules\\NumberOfSIUFInPeriod",
+     "category": "politika",
+     "title": "NumberOfSIUFInPeriod = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Geri bildirim istemleri",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Siuf\\Rules\" /v NumberOfSIUFInPeriod /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\DiagnosticData",
+     "category": "politika",
+     "title": "DiagnosticData (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Edge tanılama verisi",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\" /v DiagnosticData /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\PersonalizationReportingEnabled",
+     "category": "politika",
+     "title": "PersonalizationReportingEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Edge kişiselleştirme raporu",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\" /v PersonalizationReportingEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\SendSiteInfoToImproveServices",
+     "category": "politika",
+     "title": "SendSiteInfoToImproveServices (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Edge site bilgisi gönderimi",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\" /v SendSiteInfoToImproveServices /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\EdgeShoppingAssistantEnabled",
+     "category": "politika",
+     "title": "EdgeShoppingAssistantEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Alışveriş asistanı",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\" /v EdgeShoppingAssistantEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\ShowRecommendationsEnabled",
+     "category": "politika",
+     "title": "ShowRecommendationsEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Edge önerileri",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\" /v ShowRecommendationsEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\BackgroundModeEnabled",
+     "category": "politika",
+     "title": "BackgroundModeEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Edge arka planda çalışma (kapatınca RAM/CPU kazanır)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\" /v BackgroundModeEnabled /t REG_DWORD /d 0 /f",
+     "tier": "perf",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\StartupBoostEnabled",
+     "category": "politika",
+     "title": "StartupBoostEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Startup boost (her açılışta ön yükleme)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\" /v StartupBoostEnabled /t REG_DWORD /d 0 /f",
+     "tier": "perf",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\HubsSidebarEnabled",
+     "category": "politika",
+     "title": "HubsSidebarEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Kenar çubuğu (sidebar)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\" /v HubsSidebarEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\UrlKeyedAnonymizedDataCollectionEnabled",
+     "category": "politika",
+     "title": "UrlKeyedAnonymizedDataCollectionEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Chrome anonimleştirilmiş sayfa verisi",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Google\\Chrome\" /v UrlKeyedAnonymizedDataCollectionEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\SafeBrowsingExtendedReportingEnabled",
+     "category": "politika",
+     "title": "SafeBrowsingExtendedReportingEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Safe Browsing genişletilmiş rapor",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Google\\Chrome\" /v SafeBrowsingExtendedReportingEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\MetricsReportingEnabled",
+     "category": "politika",
+     "title": "MetricsReportingEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Chrome metrikleri",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Google\\Chrome\" /v MetricsReportingEnabled /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\NetworkPredictionOptions",
+     "category": "politika",
+     "title": "NetworkPredictionOptions (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Ağ ön yükleme (prefetch)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Google\\Chrome\" /v NetworkPredictionOptions /t REG_DWORD /d 2 /f",
+     "tier": "perf",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\VisualStudio\\SQM Client\\OptIn",
+     "category": "politika",
+     "title": "OptIn (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — VS SQM telemetri (tüm sürümler)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\VisualStudio\\SQM Client\" /v OptIn /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\VSCommon\\16.0\\SQM\\OptIn",
+     "category": "politika",
+     "title": "OptIn (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — VS2019 kullanıcı SQM",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\VSCommon\\16.0\\SQM\" /v OptIn /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\VSCommon\\17.0\\SQM\\OptIn",
+     "category": "politika",
+     "title": "OptIn (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — VS2022 kullanıcı SQM",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\VSCommon\\17.0\\SQM\" /v OptIn /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry\\DisableTelemetry",
+     "category": "politika",
+     "title": "DisableTelemetry (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Office telemetri",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry\" /v DisableTelemetry /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry\\SendTelemetry",
+     "category": "politika",
+     "title": "SendTelemetry (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Office telemetri (3=kapalı)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry\" /v SendTelemetry /t REG_DWORD /d 3 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Policies\\Microsoft\\office\\16.0\\osm\\EnableLogging",
+     "category": "politika",
+     "title": "EnableLogging (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Office telemetri ajanı",
+     "fix": "reg add \"HKCU\\Software\\Policies\\Microsoft\\office\\16.0\\osm\" /v EnableLogging /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI\\DisableAIDataAnalysis",
+     "category": "politika",
+     "title": "DisableAIDataAnalysis = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Recall/yapay zekâ veri analizi (ekran kaydı telemetrisi)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI\" /v DisableAIDataAnalysis /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Policies\\Microsoft\\Windows\\WindowsCopilot\\TurnOffWindowsCopilot",
+     "category": "politika",
+     "title": "TurnOffWindowsCopilot = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Copilot",
+     "fix": "reg add \"HKCU\\Software\\Policies\\Microsoft\\Windows\\WindowsCopilot\" /v TurnOffWindowsCopilot /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot\\TurnOffWindowsCopilot",
+     "category": "politika",
+     "title": "TurnOffWindowsCopilot = 1",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Copilot (makine genelinde)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot\" /v TurnOffWindowsCopilot /t REG_DWORD /d 1 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\ShowCopilotButton",
+     "category": "politika",
+     "title": "ShowCopilotButton = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Copilot görev çubuğu düğmesi",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\" /v ShowCopilotButton /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Dsh\\AllowNewsAndInterests",
+     "category": "politika",
+     "title": "AllowNewsAndInterests = 0",
+     "status": "PASS",
+     "detail": "KAPALI/uygulanmış — Widget'lar (haber/hava)",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Dsh\" /v AllowNewsAndInterests /t REG_DWORD /d 0 /f",
+     "tier": "safe",
+     "severity": "low"
+    },
+    {
+     "check_id": "reg:HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR\\AllowGameDVR",
+     "category": "politika",
+     "title": "AllowGameDVR (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Oyun kaydı (GameDVR) — FPS kaybı",
+     "fix": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR\" /v AllowGameDVR /t REG_DWORD /d 0 /f",
+     "tier": "perf",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKCU\\System\\GameConfigStore\\GameDVR_Enabled",
+     "category": "politika",
+     "title": "GameDVR_Enabled = 1 (hedef: 0)",
+     "status": "FAIL",
+     "detail": "Değer yanlış — GameDVR anahtar",
+     "fix": "reg add \"HKCU\\System\\GameConfigStore\" /v GameDVR_Enabled /t REG_DWORD /d 0 /f",
+     "tier": "perf",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR\\AppCaptureEnabled",
+     "category": "politika",
+     "title": "AppCaptureEnabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Uygulama yakalama",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR\" /v AppCaptureEnabled /t REG_DWORD /d 0 /f",
+     "tier": "perf",
+     "severity": "medium"
+    },
+    {
+     "check_id": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications\\GlobalUserDisabled",
+     "category": "politika",
+     "title": "GlobalUserDisabled (yok → varsayılan: AÇIK)",
+     "status": "FAIL",
+     "detail": "Politika yok — Arka plan uygulamaları",
+     "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications\" /v GlobalUserDisabled /t REG_DWORD /d 1 /f",
+     "tier": "perf",
+     "severity": "medium"
+    }
+   ]
+  },
+  {
+   "title": "Ağ Katmanı (hosts + güvenlik duvarı)",
+   "pass": 0,
+   "fail": 3,
+   "findings": [
+    {
+     "check_id": "net:hosts_spy",
+     "category": "ag",
+     "title": "hosts: Microsoft telemetri (spy) — 0/347",
+     "status": "FAIL",
+     "detail": "0/347 alan adı hosts ile yönlendirildi (0.0.0.0). Kalan 347 uç nokta açık.",
+     "fix": "python -m isowx gen hosts --scope spy,extra -o hosts",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "net:hosts_extra",
+     "category": "ag",
+     "title": "hosts: Ek Microsoft uçları (extra) — 0/399",
+     "status": "FAIL",
+     "detail": "0/399 alan adı hosts ile yönlendirildi (0.0.0.0). Kalan 399 uç nokta açık.",
+     "fix": "python -m isowx gen hosts --scope spy,extra -o hosts",
+     "tier": "safe",
+     "severity": "medium"
+    },
+    {
+     "check_id": "net:hosts_thirdparty",
+     "category": "ag",
+     "title": "hosts: 3. parti telemetri — 0/13",
+     "status": "FAIL",
+     "detail": "NVIDIA/VS/Office/Edge/Chrome telemetri uçlarının 0/13 kadarı kapalı.",
+     "fix": "python -m isowx gen hosts --scope thirdparty -o hosts",
+     "tier": "safe",
+     "severity": "medium"
+    },
+    {
+     "check_id": "net:firewall",
+     "category": "ag",
+     "title": "Güvenlik duvarı giden-kuralları",
+     "status": "WARN",
+     "detail": "Giden kuralları YOK — hosts tek başına yeterli değildir (sabit IP'ye giden trafik hosts'u atlayabilir).",
+     "fix": "python -m isowx gen firewall -o firewall.ps1",
+     "tier": "safe",
+     "severity": "medium"
+    }
+   ]
+  },
+  {
+   "title": "3. Parti (NVIDIA / VS / Office / Edge / Chrome)",
+   "pass": 0,
+   "fail": 5,
+   "findings": [
+    {
+     "check_id": "tp:policy:visualstudio",
+     "category": "ucuncu_parti",
+     "title": "Visual Studio / .NET telemetrisi — 0/3 politika",
+     "status": "FAIL",
+     "detail": "Visual Studio / .NET telemetrisi — AÇIK (editli ISO'lar bunu kapatmaz!)",
+     "fix": "python -m isowx gen powershell --profile aggressive -o IWX-Apply.ps1",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "tp:policy:office",
+     "category": "ucuncu_parti",
+     "title": "Office telemetrisi — 0/3 politika",
+     "status": "FAIL",
+     "detail": "Office telemetrisi — AÇIK (editli ISO'lar bunu kapatmaz!)",
+     "fix": "python -m isowx gen powershell --profile aggressive -o IWX-Apply.ps1",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "tp:policy:edge",
+     "category": "ucuncu_parti",
+     "title": "Microsoft Edge telemetrisi — 0/4 politika",
+     "status": "FAIL",
+     "detail": "Microsoft Edge telemetrisi — AÇIK (editli ISO'lar bunu kapatmaz!)",
+     "fix": "python -m isowx gen powershell --profile aggressive -o IWX-Apply.ps1",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "tp:policy:chrome",
+     "category": "ucuncu_parti",
+     "title": "Google Chrome telemetrisi — 0/2 politika",
+     "status": "FAIL",
+     "detail": "Google Chrome telemetrisi — AÇIK (editli ISO'lar bunu kapatmaz!)",
+     "fix": "python -m isowx gen powershell --profile aggressive -o IWX-Apply.ps1",
+     "tier": "safe",
+     "severity": "high"
+    },
+    {
+     "check_id": "tp:nvidia",
+     "category": "ucuncu_parti",
+     "title": "NVIDIA telemetri üçlüsü",
+     "status": "FAIL",
+     "detail": "servis: kapalı | görev: 0 aktif | hosts: 0/3 uç kapalı",
+     "fix": "python -m isowx gen powershell --profile aggressive -o IWX-Apply.ps1",
+     "tier": "safe",
+     "severity": "medium"
+    },
+    {
+     "check_id": "tp:caution",
+     "category": "ucuncu_parti",
+     "title": "Dikkat gerektiren 13 uç nokta",
+     "status": "WARN",
+     "detail": "Bunları bloklamak işlev bozar (Chrome/VS Code güncellemesi, App Insights...). Karar senin: docs/BLOCKLIST.md > 3. parti tablosu.",
+     "fix": "python -m isowx gen hosts --scope thirdparty --include-caution -o hosts",
+     "tier": "choice",
+     "severity": "low"
+    }
+   ]
+  },
+  {
+   "title": "Windows Update Kilidi",
+   "pass": 4,
+   "fail": 0,
+   "findings": [
+    {
+     "check_id": "upd:svc:wuauserv",
+     "category": "update",
+     "title": "Update servisi: wuauserv",
+     "status": "PASS",
+     "detail": "AÇIK — update kanalı faal",
+     "fix": "sc config \"wuauserv\" start= disabled",
+     "tier": "update",
+     "severity": "low"
+    },
+    {
+     "check_id": "upd:svc:UsoSvc",
+     "category": "update",
+     "title": "Update servisi: UsoSvc",
+     "status": "PASS",
+     "detail": "AÇIK — update kanalı faal",
+     "fix": "sc config \"UsoSvc\" start= disabled",
+     "tier": "update",
+     "severity": "low"
+    },
+    {
+     "check_id": "upd:svc:WaaSMedicSvc",
+     "category": "update",
+     "title": "Update servisi: WaaSMedicSvc",
+     "status": "PASS",
+     "detail": "AÇIK — update kanalı faal",
+     "fix": "sc config \"WaaSMedicSvc\" start= disabled",
+     "tier": "update",
+     "severity": "low"
+    },
+    {
+     "check_id": "upd:svc:DoSvc",
+     "category": "update",
+     "title": "Update servisi: DoSvc",
+     "status": "PASS",
+     "detail": "AÇIK — update kanalı faal",
+     "fix": "sc config \"DoSvc\" start= disabled",
+     "tier": "update",
+     "severity": "low"
+    },
+    {
+     "check_id": "upd:policies",
+     "category": "update",
+     "title": "Update politikaları — 0/3",
+     "status": "WARN",
+     "detail": "NoAutoUpdate + internet konum yasağı + sürücü dışlama",
+     "fix": "python -m isowx apply-update-lock -o UpdateLock.ps1",
+     "tier": "update",
+     "severity": "medium"
+    },
+    {
+     "check_id": "upd:hosts",
+     "category": "update",
+     "title": "Update uçları hosts'ta — 0/538",
+     "status": "WARN",
+     "detail": "Ağ seviyesinde AÇIK — hosts engeli yok",
+     "fix": "python -m isowx gen hosts --scope update -o hosts",
+     "tier": "update",
+     "severity": "low"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "profil": "aggressive",
+  "tierler": [
+   "aggressive",
+   "perf",
+   "safe"
+  ],
+  "istatistik": {
+   "domains_spy": 347,
+   "domains_extra": 399,
+   "domains_update": 538,
+   "domains_thirdparty": 28,
+   "services": 38,
+   "tasks": 27,
+   "registry": 92,
+   "appx": 41,
+   "fingerprints": 9
+  }
+ }
+}

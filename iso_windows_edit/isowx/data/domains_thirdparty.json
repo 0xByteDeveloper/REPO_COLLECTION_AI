@@ -1,0 +1,202 @@
+{
+ "id": "thirdparty",
+ "count": 28,
+ "entries": [
+  {
+   "domain": "telemetry.gfe.nvidia.com",
+   "vendor": "nvidia",
+   "purpose": "GeForce Experience telemetrisi",
+   "risk": "safe",
+   "breaks": "Hiçbir şey"
+  },
+  {
+   "domain": "gfwsl.geforce.com",
+   "vendor": "nvidia",
+   "purpose": "ShadowPlayHighlights yükleri",
+   "risk": "safe",
+   "breaks": "Anı kaydı özelliği"
+  },
+  {
+   "domain": "assets.nvidiagrid.net",
+   "vendor": "nvidia",
+   "purpose": "GRID varlıkları",
+   "risk": "safe",
+   "breaks": "Hiçbir şey"
+  },
+  {
+   "domain": "services.nvidia.com",
+   "vendor": "nvidia",
+   "purpose": "GFE öneri/güncelleme araması",
+   "risk": "caution",
+   "breaks": "Sürücü arama önerileri (sürücü indirme DEĞİL, o www.nvidia.com'dan)"
+  },
+  {
+   "domain": "dc.services.visualstudio.com",
+   "vendor": "visualstudio",
+   "purpose": "VS App Insights telemetri kanalı",
+   "risk": "caution",
+   "breaks": "Kendi projende App Insights debug edemezsin (nadir ihtiyaç)"
+  },
+  {
+   "domain": "vortex.data.microsoft.com",
+   "vendor": "visualstudio",
+   "purpose": "VS SQM verisi",
+   "risk": "safe",
+   "breaks": "Hiçbir şey"
+  },
+  {
+   "domain": "watson.telemetry.microsoft.com",
+   "vendor": "visualstudio",
+   "purpose": "VS kilitlenme telemetrisi",
+   "risk": "safe",
+   "breaks": "Hiçbir şey"
+  },
+  {
+   "domain": "mobile.events.data.microsoft.com",
+   "vendor": "visualstudio",
+   "purpose": "App Center analitiği",
+   "risk": "caution",
+   "breaks": "VS içinde App Center özellikleri"
+  },
+  {
+   "domain": "in.appcenter.ms",
+   "vendor": "visualstudio",
+   "purpose": "App Center ingest",
+   "risk": "caution",
+   "breaks": "App Center yayını"
+  },
+  {
+   "domain": "dc.applicationinsights.azure.com",
+   "vendor": "visualstudio",
+   "purpose": "App Insights (Azure)",
+   "risk": "caution",
+   "breaks": "Kendi Azure telemetrini görüntüleyemezsin"
+  },
+  {
+   "domain": "az764295.vo.msecnd.net",
+   "vendor": "visualstudio",
+   "purpose": "VS Code güncelleme CDN",
+   "risk": "caution",
+   "breaks": "VS Code güncellemeleri (elle indirebilirsin)"
+  },
+  {
+   "domain": "update.code.visualstudio.com",
+   "vendor": "visualstudio",
+   "purpose": "VS Code güncelleme sunucusu",
+   "risk": "caution",
+   "breaks": "VS Code güncellemeleri"
+  },
+  {
+   "domain": "marketplace.visualstudio.com",
+   "vendor": "visualstudio",
+   "purpose": "VS eklenti mağazası",
+   "risk": "caution",
+   "breaks": "Eklenti kurulumu/güncellemesi — sadece güvenilirken aç"
+  },
+  {
+   "domain": "self-events.data.microsoft.com",
+   "vendor": "office",
+   "purpose": "Office kendi olay telemetrisi",
+   "risk": "safe",
+   "breaks": "Hiçbir şey"
+  },
+  {
+   "domain": "browser.pipe.aria.microsoft.com",
+   "vendor": "office",
+   "purpose": "Office+Edge Aria telemetri",
+   "risk": "safe",
+   "breaks": "Hiçbir şey"
+  },
+  {
+   "domain": "officeclient.microsoft.com",
+   "vendor": "office",
+   "purpose": "Office yapılandırma çekme",
+   "risk": "caution",
+   "breaks": "Office ilk açılışı yavaşlayabilir (zaman aşımı bekler)"
+  },
+  {
+   "domain": "browser.events.data.msn.com",
+   "vendor": "edge",
+   "purpose": "Edge haber/widget olayları",
+   "risk": "safe",
+   "breaks": "Haber akışı"
+  },
+  {
+   "domain": "edge.microsoft.com",
+   "vendor": "edge",
+   "purpose": "Edge özellik arka ucu",
+   "risk": "caution",
+   "breaks": "Bazı Edge özellikleri (koleksiyonlar) — ASLA login/live sunucularını engelleme"
+  },
+  {
+   "domain": "www.google-analytics.com",
+   "vendor": "google",
+   "purpose": "Google Analytics",
+   "risk": "safe",
+   "breaks": "Site istatistiği (senin için kayıp yok)"
+  },
+  {
+   "domain": "ssl.google-analytics.com",
+   "vendor": "google",
+   "purpose": "GA (SSL)",
+   "risk": "safe",
+   "breaks": "Yok"
+  },
+  {
+   "domain": "clients4.google.com",
+   "vendor": "google",
+   "purpose": "Chrome/Google güncelleme",
+   "risk": "caution",
+   "breaks": "Chrome güvenlik güncellemeleri — aylık bir kez elle güncelle"
+  },
+  {
+   "domain": "update.googleapis.com",
+   "vendor": "google",
+   "purpose": "Chrome güncelleme API",
+   "risk": "caution",
+   "breaks": "Chrome güvenlik güncellemeleri"
+  },
+  {
+   "domain": "safebrowsing.googleapis.com",
+   "vendor": "google",
+   "purpose": "Safe Browsing",
+   "risk": "caution",
+   "breaks": "GÜVENLİK: phishing koruması zayıflar — tercihen açık bırak"
+  },
+  {
+   "domain": "metrics.g.doubleclick.net",
+   "vendor": "google",
+   "purpose": "Reklam ölçümü",
+   "risk": "safe",
+   "breaks": "Yok"
+  },
+  {
+   "domain": "www.googletagmanager.com",
+   "vendor": "google",
+   "purpose": "Etiket yöneticisi",
+   "risk": "safe",
+   "breaks": "Bazı sitelerde bozuk izleme (istenen etki)"
+  },
+  {
+   "domain": "incoming.telemetry.mozilla.org",
+   "vendor": "telemetry-general",
+   "purpose": "Firefox telemetri",
+   "risk": "safe",
+   "breaks": "Firefox içinde zaten kapatılabilir (about:telemetry)"
+  },
+  {
+   "domain": "tlu.dl.delivery.mp.microsoft.com",
+   "vendor": "windows-update-extra",
+   "purpose": "Update içerik CDN (WSB update dışı)",
+   "risk": "update",
+   "breaks": "Update tam kilidi profili"
+  },
+  {
+   "domain": "dl.delivery.mp.microsoft.com",
+   "vendor": "windows-update-extra",
+   "purpose": "Update içerik CDN",
+   "risk": "update",
+   "breaks": "Update tam kilidi profili"
+  }
+ ]
+}

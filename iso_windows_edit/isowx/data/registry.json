@@ -1,0 +1,1294 @@
+{
+ "id": "registry",
+ "count": 92,
+ "entries": [
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+   "name": "AllowTelemetry",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Tanılama seviyesi 0=Security. Not: Pro/Home'da fiilen Basic'e düşer; kalanı servis+hosts keser",
+   "source": "Sophia/WSB",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+   "name": "AllowDeviceNameInTelemetry",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Cihaz adının telemetriye eklenmesin",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+   "name": "DisableOneSettingsDownloads",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "OneSettings ayar çekmeyi durdur",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+   "name": "DoNotShowFeedbackNotifications",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "'Geribildirim gönder' balonları",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+   "name": "AllowTelemetry",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "AllowTelemetry'in aynalanmış yolu (bazı bileşenler buradan okur)",
+   "source": "WSB",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+   "name": "TailoredExperiencesWithDiagnosticDataEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Tanılama verisiyle kişiselleştirme",
+   "source": "O&O/Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Policies\\Microsoft\\Windows\\CloudContent",
+   "name": "DisableTailoredExperiencesWithDiagnosticData",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Üsttekinin politika dayatmalı hali",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Policies\\Microsoft\\Windows\\CloudContent"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+   "name": "Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Reklam Kimliği (uygulamalar seni izler)",
+   "source": "O&O/Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+   "name": "DisableWindowsConsumerFeatures",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Mağaza önerileri/otomatik uygulama kurulumu",
+   "source": "Sophia/Atlas",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+   "name": "DisableSoftLanding",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "'Deneyin' balonları",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+   "name": "DisableCloudOptimizedContent",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Bulut içerik önerileri",
+   "source": "O&O/Win11Debloat",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+   "name": "DisableConsumerAccountStateContent",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Hesap durumu önerileri",
+   "source": "Win11Debloat",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Policies\\Microsoft\\Windows\\CloudContent",
+   "name": "DisableThirdPartySuggestions",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Başlat'ta 3. parti önerileri",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Policies\\Microsoft\\Windows\\CloudContent"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SilentInstalledAppsEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Sessiz uygulama kurulumu",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "PreInstalledAppsEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Önceden kurulu uygulamalar",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "OemPreInstalledAppsEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "OEM önceden kurulu uygulamalar",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SoftLandingEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "'Deneyin' tam ekran önerileri",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SystemPaneSuggestionsEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Bildirim/öneri bölmesi",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SubscribedContent-310093Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Welcome deneyimi",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SubscribedContent-338387Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Kilit ekranı 'eğlenceli gerçekler'",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SubscribedContent-338388Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Başlat önerileri",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SubscribedContent-338389Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Ayarlar önerileri",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SubscribedContent-338393Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Zaman çizelgesi önerileri",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SubscribedContent-353694Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Bildirim önerileri",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "name": "SubscribedContent-353696Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Lock ekranı Spotlight",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+   "name": "BingSearchEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Başlat menüsü Bing web araması",
+   "source": "Win11Debloat",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Search"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+   "name": "CortanaConsent",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Cortana veri onayı",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Search"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+   "name": "AllowCortana",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Cortana",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+   "name": "DisableWebSearch",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Aramada web sonuçları",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+   "name": "AllowCloudSearch",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Bulut arama",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+   "name": "ConnectedSearchUseWeb",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Aramada Bing kullanımı",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+   "name": "AllowSearchToUseLocation",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Arama konum kullanımı",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+   "name": "EnableActivityFeed",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Etkinlik geçmişi",
+   "source": "O&O/Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\System"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+   "name": "PublishUserActivities",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Etkinlik yayınlama",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\System"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+   "name": "UploadUserActivities",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Etkinlik buluta yükleme",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\System"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+   "name": "LetAppsAccessLocation",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "aggressive",
+   "purpose": "TÜM uygulamalara konum RED (2=force deny)",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+   "name": "LetAppsAccessMicrophone",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "aggressive",
+   "purpose": "TÜM uygulamalara MİKROFON RED — arkadaki dinleme kapanır",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+   "name": "LetAppsAccessCamera",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "aggressive",
+   "purpose": "TÜM uygulamalara kamera RED",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+   "name": "LetAppsAccessAccountInfo",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "aggressive",
+   "purpose": "Hesap bilgisi erişimi RED",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+   "name": "LetAppsAccessContacts",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "aggressive",
+   "purpose": "Kişiler erişimi RED",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+   "name": "LetAppsAccessCalendar",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "aggressive",
+   "purpose": "Takvim erişimi RED",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+   "name": "LetAppsAccessTrustedDevices",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "aggressive",
+   "purpose": "Güvenilir cihaz RED",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+   "name": "LetAppsRunInBackground",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "perf",
+   "purpose": "Arka plan uygulamaları RED — gizlilik + performans",
+   "source": "Atlas",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+   "name": "DisableLocation",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "aggressive",
+   "purpose": "Sistem konumu tamamen kapalı",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\InputPersonalization",
+   "name": "RestrictImplicitInkCollection",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Mürekkep (el yazısı) toplama",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\InputPersonalization"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\InputPersonalization",
+   "name": "RestrictImplicitTextCollection",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Yazı toplama (IME telemetrisi)",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\InputPersonalization"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\InputPersonalization\\TrainedDataStore",
+   "name": "HarvestContacts",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Kişilerden öğrenme",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\InputPersonalization\\TrainedDataStore"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\InputPersonalization",
+   "name": "AllowInputPersonalization",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Girdi kişiselleştirme",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\InputPersonalization"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy",
+   "name": "HasAccepted",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Bulut konuşma tanıma",
+   "source": "O&O/Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports",
+   "name": "PreventHandwritingErrorReports",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "El yazısı hata raporu",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC",
+   "name": "PreventHandwritingDataSharing",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "El yazısı veri paylaşımı",
+   "source": "O&O",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows",
+   "name": "CEIPEnable",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Müşteri Deneyimi Programı",
+   "source": "WSB/Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting",
+   "name": "Disabled",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Hata bildirimi",
+   "source": "WSB/Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization",
+   "name": "DODownloadMode",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "P2P dağıtım kapalı (0=sadece HTTP, upload yok)",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Siuf\\Rules",
+   "name": "NumberOfSIUFInPeriod",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Geri bildirim istemleri",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Siuf\\Rules"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet",
+   "name": "SpynetReporting",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "choice",
+   "purpose": "Defender MAPS bulut raporlama — güvenlik kaybı olabilir",
+   "source": "Sophia (seçmeli)",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet",
+   "name": "SubmitSamplesConsent",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "choice",
+   "purpose": "Örnek dosya gönderimi",
+   "source": "Sophia (seçmeli)",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "DiagnosticData",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Edge tanılama verisi",
+   "source": "O&O/Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "PersonalizationReportingEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Edge kişiselleştirme raporu",
+   "source": "Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "SendSiteInfoToImproveServices",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Edge site bilgisi gönderimi",
+   "source": "Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "EdgeShoppingAssistantEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Alışveriş asistanı",
+   "source": "Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "ShowRecommendationsEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Edge önerileri",
+   "source": "Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "BackgroundModeEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "Edge arka planda çalışma (kapatınca RAM/CPU kazanır)",
+   "source": "Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "StartupBoostEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "Startup boost (her açılışta ön yükleme)",
+   "source": "Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "HubsSidebarEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Kenar çubuğu (sidebar)",
+   "source": "Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+   "name": "SearchSuggestEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "choice",
+   "purpose": "Adres çubuğu önerileri (kapalı = yazarken dışarı veri gitmez)",
+   "source": "Edge docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Edge"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Google\\Chrome",
+   "name": "UrlKeyedAnonymizedDataCollectionEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Chrome anonimleştirilmiş sayfa verisi",
+   "source": "Chrome docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Google\\Chrome"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Google\\Chrome",
+   "name": "SafeBrowsingExtendedReportingEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Safe Browsing genişletilmiş rapor",
+   "source": "Chrome docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Google\\Chrome"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Google\\Chrome",
+   "name": "MetricsReportingEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Chrome metrikleri",
+   "source": "Chrome docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Google\\Chrome"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Google\\Chrome",
+   "name": "NetworkPredictionOptions",
+   "type": "DWORD",
+   "value": 2,
+   "tier": "perf",
+   "purpose": "Ağ ön yükleme (prefetch)",
+   "source": "Chrome docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Google\\Chrome"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Google\\Chrome",
+   "name": "BrowserSignin",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "choice",
+   "purpose": "Chrome hesap oturumu",
+   "source": "Chrome docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Google\\Chrome"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\VisualStudio\\SQM Client",
+   "name": "OptIn",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "VS SQM telemetri (tüm sürümler)",
+   "source": "EXLOUD/VS docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\VisualStudio\\SQM Client"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\VSCommon\\16.0\\SQM",
+   "name": "OptIn",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "VS2019 kullanıcı SQM",
+   "source": "EXLOUD",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\VSCommon\\16.0\\SQM"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\VSCommon\\17.0\\SQM",
+   "name": "OptIn",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "VS2022 kullanıcı SQM",
+   "source": "EXLOUD",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\VSCommon\\17.0\\SQM"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry",
+   "name": "DisableTelemetry",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Office telemetri",
+   "source": "EXLOUD",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry",
+   "name": "SendTelemetry",
+   "type": "DWORD",
+   "value": 3,
+   "tier": "safe",
+   "purpose": "Office telemetri (3=kapalı)",
+   "source": "EXLOUD",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\office\\common\\clienttelemetry"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Policies\\Microsoft\\office\\16.0\\osm",
+   "name": "EnableLogging",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Office telemetri ajanı",
+   "source": "EXLOUD",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Policies\\Microsoft\\office\\16.0\\osm"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+   "name": "NoAutoUpdate",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "update",
+   "purpose": "Otomatik güncelleme kapalı",
+   "source": "WSB",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+   "name": "DoNotConnectToWindowsUpdateInternetLocations",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "update",
+   "purpose": "Update sunucularına bağlanma (WSUS yoksa = tam kilit)",
+   "source": "WSB",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+   "name": "ExcludeWUDriversInQualityUpdate",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "update",
+   "purpose": "Sürücüleri update ile getirme",
+   "source": "Sophia",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+   "name": "DisableAIDataAnalysis",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Recall/yapay zekâ veri analizi (ekran kaydı telemetrisi)",
+   "source": "Atlas/MS docs",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+   "name": "TurnOffWindowsCopilot",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Copilot",
+   "source": "Win11Debloat",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Policies\\Microsoft\\Windows\\WindowsCopilot"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+   "name": "TurnOffWindowsCopilot",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "safe",
+   "purpose": "Copilot (makine genelinde)",
+   "source": "Win11Debloat",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "name": "ShowCopilotButton",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Copilot görev çubuğu düğmesi",
+   "source": "Win11Debloat",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Dsh",
+   "name": "AllowNewsAndInterests",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "safe",
+   "purpose": "Widget'lar (haber/hava)",
+   "source": "Win11Debloat",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Dsh"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR",
+   "name": "AllowGameDVR",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "Oyun kaydı (GameDVR) — FPS kaybı",
+   "source": "Atlas",
+   "offline": {
+    "hive_file": "SOFTWARE",
+    "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "System\\GameConfigStore",
+   "name": "GameDVR_Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "GameDVR anahtar",
+   "source": "Atlas",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "System\\GameConfigStore"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+   "name": "AppCaptureEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "perf",
+   "purpose": "Uygulama yakalama",
+   "source": "Atlas",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR"
+   }
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+   "name": "GlobalUserDisabled",
+   "type": "DWORD",
+   "value": 1,
+   "tier": "perf",
+   "purpose": "Arka plan uygulamaları",
+   "source": "Atlas",
+   "offline": {
+    "hive_file": "NTUSER.DAT",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power",
+   "name": "HiberbootEnabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "choice",
+   "purpose": "Hızlı Başlatma (hibernasyon kalıntısı + boot bütünlüğü sorunları)",
+   "source": "Sophia (seçmeli)",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\DeviceGuard",
+   "name": "EnableVirtualizationBasedSecurity",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "extreme",
+   "purpose": "VBS kapat — oyunlarda %5-15 FPS kazancı, RİSK: sanallaştırma tabanlı güvenlik gider",
+   "source": "Atlas (bilinçli tercih)",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\DeviceGuard"
+   }
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\DeviceGuard\\Scenarios\\HypervisorEnforcedCodeIntegrity",
+   "name": "Enabled",
+   "type": "DWORD",
+   "value": 0,
+   "tier": "extreme",
+   "purpose": "HVCI (Çekirdek İzolasyonu) kapat — aynı risk",
+   "source": "Atlas (bilinçli tercih)",
+   "offline": {
+    "hive_file": "SYSTEM",
+    "key": "SYSTEM\\CurrentControlSet\\Control\\DeviceGuard\\Scenarios\\HypervisorEnforcedCodeIntegrity"
+   }
+  }
+ ]
+}

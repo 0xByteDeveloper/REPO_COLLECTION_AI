@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isowx"
+version = "0.1.0"
+description = "iso_windows_edit (IWX) — Windows ISO denetleyici + telemetri kapatma orkestratörü"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "0xByteDeveloper" }]
+keywords = ["windows", "iso", "telemetry", "privacy", "audit", "debloat"]
+
+[project.optional-dependencies]
+windows = ["regipy>=0.9"]   # offline kovan (hive) okuma
+dev = ["pytest>=7"]
+
+[project.scripts]
+isowx = "isowx.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["isowx*"]
+
+[tool.setuptools.package-data]
+isowx = ["data/*.json"]

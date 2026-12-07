@@ -1,0 +1,5 @@
+# Çekirdek: hiçbir zorunlu bağımlılık yok (yalnız stdlib).
+# Opsiyonel:
+#   regipy      -> offline imaj kovanlarını okumak için (HiveView)
+#   pytest      -> testler
+# Kurulum: pip install -e .[windows,dev]
