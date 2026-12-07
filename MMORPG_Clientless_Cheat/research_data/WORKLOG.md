@@ -309,3 +309,9 @@
 - FL12 (177 depo): evm-hack-registry 1.450, AndUEChams 274 (mobil UE chams), LozeeAim (C++20 YOLO), sampml (SA:MP ML AC!), C4US Metin2 kaynak
 - KATALOG: 63.632 → 67.814 | 480 oyun | notlar 932 | filelevel 1.878 depo
 - Kombi-5 (yıldız bandı + yıl dilimi pencereleme, 610+ sorgu) yazıldı, sıraya alındı
+
+## [OTURUM 16 / ARA KAPANIŞ-2] 2026-12-07T22:30Z — kapanış: KATALOG 67.814, kombi-4/5 arka planda sürüyor
+- KOMBI-4 tur2 son: +16.483 (injector +399, dllinject, anticheat-ac +182, ghost-client...) — süreç devam ediyor (bütçe ~23:05)
+- KOMBI-5 (yıldız-bant pencereleme) BAŞLADI: +1.377 (gamecheat/gamehack bantları taranıyor; kuyruk 610+ sorgu — sonraki oturumlara hazır)
+- REPO_COLLECTION_AI senkron-1 yapıldı (6dc37e6); ReverseALL deposu SİLİNMİŞ (404) — tüm push artık REPO_COLLECTION_AI'ya
+- 10 saatlik bütçenin kalanında: kombi-4 bitince kombi-5 tek başına; FL13+ filelevel; periyodik senkron
