@@ -35,7 +35,8 @@ public:
                   const EngineResult& rEnt, const EngineResult& rMeta,
                   const EngineResult& rRules,
                   const EngineResult& rImpHash = EngineResult{},
-                  const EngineResult& rDosX = EngineResult{});
+                  const EngineResult& rDosX = EngineResult{},
+                  const EngineResult& rSss = EngineResult{});   // GOD MOD SSS TIER (Ω)
 };
 
 // tam tarama orkestrasyonu (main/http tarafından çağrılır)

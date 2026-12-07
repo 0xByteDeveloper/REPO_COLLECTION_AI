@@ -1,4 +1,4 @@
-# THANOS_PLUS_HARDCORE_FULL_C++ — Makefile (v4.0)
+# THANOS_PLUS_HARDCORE_FULL_C++ — Makefile (v5.0 GOD MOD SSS TIER)
 # %100 C++: çözümleyici (thanos) + veri hattı (thanos_pipe) — HİÇ Python yok.
 # Linux (g++) ve Windows çapraz derleme (llvm-mingw: x86_64-w64-mingw32).
 CXX      ?= g++
@@ -7,7 +7,7 @@ CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -Wno-unused-parameter -Wno-missing-fiel
 LDFLAGS  := -pthread
 SRC      := src/parsers.cpp src/entropy.cpp src/sigengine.cpp src/heuristics.cpp \
             src/analyzer.cpp src/pe_meta.cpp src/rules.cpp src/fusion.cpp \
-            src/hardcore.cpp src/tools.cpp \
+            src/hardcore.cpp src/tools.cpp src/sss_engine.cpp src/sss_selftest.cpp \
             src/httpserver.cpp src/web_assets.cpp src/main.cpp
 PIPE_SRC := tools/pipe/die_ep.cpp tools/pipe/merge_userdb.cpp tools/pipe/extract.cpp \
             tools/pipe/gen_inc.cpp tools/pipe/embed_web.cpp tools/pipe/make_tests.cpp \

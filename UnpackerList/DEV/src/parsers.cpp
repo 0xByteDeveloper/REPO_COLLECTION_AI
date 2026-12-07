@@ -347,6 +347,7 @@ static bool parsePE(const Bytes& d, BinaryInfo& b) {
 // ============================================================================
 static void parseELF(const Bytes& d, BinaryInfo& b) {
     b.isELF = true;
+        b.elfSectionInfoValid = true;
     bool is64 = d[4] == 2;
     bool isLE = d[5] != 2;
     b.is64 = is64;

@@ -76,7 +76,7 @@ std::string HttpServer::route(const std::string& method, const std::string& path
         char buf[640];
         snprintf(buf, sizeof buf,
             "{\"name\":\"THANOS_PLUS_HARDCORE\",\"full\":\"The Heuristic ANalyzer of Obfuscation Signatures\","
-            "\"version\":\"3.0\",\"signatures\":%zu,\"rules\":%zu,\"crypto\":%zu,"
+            "\"version\":\"5.0\",\"signatures\":%zu,\"rules\":%zu,\"crypto\":%zu,"
             "\"engines\":[\"T: Tespit İmzaları\",\"T+: Import-Hash (NFD/DosX)\",\"H: Heuristik\","
             "\"H+: DosX Derin Sezgisel\",\"A: Entropi Analizi\","
             "\"N: Nitelik/Metadata (Go/Rust)\",\"S: Sorgu Kuralları\",\"O: Ortak Akıl + Risk\"]}",

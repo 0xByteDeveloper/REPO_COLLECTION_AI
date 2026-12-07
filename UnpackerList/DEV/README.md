@@ -1,9 +1,21 @@
-# THANOS_PLUS_HARDCORE_FULL_C++ v4.0
+# THANOS_PLUS_HARDCORE_FULL_C++ v5.0 — GOD MOD SSS TIER
 
 **T**he **H**euristic **AN**alyzer of **O**bfuscation **S**ignatures — Packer Tespit & Analiz Mega Motoru
 
 > "Thanos'un eldiveni gibi" — **95 GitHub packer-dedektör deposunun** tespit gücü,
 > tek bir eldivende birleşti. Biri kaçırdığını öbürü yakalar.
+>
+> **v5.0 (GOD MOD SSS TIER):** DEEP listesi — **24 kategori / 62 amiral gemisi
+> deposu** (NoVmp, unlicense, evbunpack, ConfuserEx, de4dot, upx, SafeDiscShim,
+> Molebox, SecuROMLoader, jadx, Apktool, dex2jar, BlackDex, frida-dexdump,
+> pyinstxtractor, pycdc, bytenode, electron/asar, hermes-dec, synchrony, webcrack,
+> Krakatau, myAut2Exe, innoextract, innounp, unshield, lessmsi, KillWxapkg, binwalk,
+> Il2CppDumper, UtinyRipper, unrpyc, VTIL-Core…) — satır-satır madencilikle
+> tespit algoritmaları çıkarıldı ve **tek bir Ω motorunda** (SssEngine) birleştirildi:
+> .NET koruyucular, native packer'lar, Android paketleyicileri, kurulum paketleri,
+> Python/AutoIt/Hermes/asar biçimleri, firmware magiс'leri, oyun motorları, JS
+> obfuscator'ları. **219 bilgi noktası + yapısal doğrulayıcılar** — kanıt:
+> `docs/GOD_MOD_SSS_TIER.md`. `thanos sss <dosya>` · `thanos sss --selftest` (56/56).
 >
 > **v4.0 (FULL_C++):** TÜM üretim hattı Python'sız — veri hattı da (95 depo →
 > imza DB'leri + .inc tabloları + test varlıkları) saf C++17'ye çevrildi ve

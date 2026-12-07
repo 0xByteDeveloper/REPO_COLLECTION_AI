@@ -2,6 +2,7 @@
 // THANOS — jsonw.hpp — bağımlılıksız JSON yazıcı + ScanResult serileştirme
 // ============================================================================
 #pragma once
+#include "sss_engine.hpp"
 #include "common.hpp"
 #include "entropy.hpp"
 #include "fusion.hpp"
@@ -91,18 +92,22 @@ inline std::string scanResultJson(const ScanResult& r, const EntropyDetail* ent 
     o << ",\"S\":"; serializeEngine(o, r.eRules);
     o << ",\"T+\":"; serializeEngine(o, r.eImpHash);   // HARDCORE: import-hash
     o << ",\"H+\":"; serializeEngine(o, r.eDosX);      // HARDCORE: DosX derin sezgisel
+    o << ",\"Ω\":"; serializeEngine(o, r.eSssView);    // v5.0: GOD MOD SSS TIER
     o << "}";
     // oylar
     o << ",\"votes\":[";
     {
-        const EngineResult* engs[7] = {&r.eSig, &r.eHeur, &r.eEnt, &r.eMeta, &r.eRules, &r.eImpHash, &r.eDosX};
-        for (int i = 0; i < 7; ++i) {
+        const EngineResult* engs[8] = {&r.eSig, &r.eHeur, &r.eEnt, &r.eMeta, &r.eRules, &r.eImpHash, &r.eDosX, &r.eSssView};
+        for (int i = 0; i < 8; ++i) {
             const EngineResult* e = engs[i];
-            std::string lbl = e->key == "importhash" ? "T+" : e->key == "dosx" ? "H+" : std::string(1, e->stone);
+            std::string lbl = e->key == "importhash" ? "T+" : e->key == "dosx" ? "H+"
+                            : e->key == "sss" ? "\xCE\xA9" : std::string(1, e->stone);
             o << (i ? "," : "") << "[\"" << lbl << "\"," << jstr(verdictStr(e->verdict)) << "]";
         }
     }
     o << "]";
+    // GOD MOD SSS TIER (Ω) — DEEP 24 kategori
+    o << ",\"sss\":" << sssReportJson(r.sss);
     // HARDCORE: IOC + anti-analizi
     o << ",\"ioc\":[";
     for (size_t i = 0; i < r.iocFindings.size(); ++i) {

@@ -1,5 +1,6 @@
 #include "fusion.hpp"
 #include "hardcore.hpp"
+#include "sss_engine.hpp"
 #include "heuristics.hpp"
 #include "analyzer.hpp"
 #include "parsers.hpp"
@@ -171,7 +172,8 @@ FusionOut FusionEngine::run(const BinaryInfo& bin, const EntropyDetail& detail,
                             const EngineResult& rEnt, const EngineResult& rMeta,
                             const EngineResult& rRules,
                             const EngineResult& rImpHash,
-                            const EngineResult& rDosX) {
+                            const EngineResult& rDosX,
+                            const EngineResult& rSss) {
     FusionOut out;
     int score = 0;
     std::map<std::string, double> famVotes;
@@ -227,6 +229,20 @@ FusionOut FusionEngine::run(const BinaryInfo& bin, const EntropyDetail& detail,
     // H.ENCRYPTED_PE — kriptoanaliz kanıtı: güçlü yer-zemini
     for (const auto& f : rDosX.findings)
         if (f.id == "H.ENCRYPTED_PE") score += 18;
+
+    // ---- THANOS v5.0 GOD MOD SSS TIER: Ω oyları ----
+    // SSS motoru yapısal-doğrulamalı kesin tespitler üretir: kesin aile oyu + skor
+    score += int(rSss.score * 0.70);
+    for (const auto& m : rSss.matches) {
+        if (m.confidence >= 85) {
+            famVotes[m.family.empty() ? m.name : m.family] += 3.5;   // imza-gücü aile oyu
+            if (m.confidence >= 95) famVotes[m.family.empty() ? m.name : m.family] += 1.0;
+        } else if (m.confidence >= 70) {
+            famVotes[m.family.empty() ? m.name : m.family] += 1.5;
+        }
+    }
+    // SSS packedScore doğrudan yer-zemini sağlar (0.35 katsayı — yapbozun son parçası)
+    if (rSss.score >= 85) { score += int(rSss.score * 0.35); if (detectedType.empty()) detectedType = "packer"; }
 
     // ---- A: entropi ----
     score += int(rEnt.score * 0.5);
@@ -472,11 +488,46 @@ ScanResult Thanos::scanInternal(const std::string& path, const Bytes& data, Entr
         res.eSig.ms += nowMs() - t1c;
     }
 
+    // ---- THANOS v5.0 GOD MOD SSS TIER: Ω motoru (DEEP 24 kategori) ----
+    EngineResult eSss;
+    {
+        auto t1s = nowMs();
+        SssEngine sssEng;
+        res.sss = sssEng.run(res.bin);
+        eSss.stone = 'G';   // GOD MOD (JSON etiketi: Ω)
+        eSss.key = "sss";
+        eSss.name = "Ω — GOD MOD SSS TIER (DEEP 24 kategori)";
+        eSss.score = res.sss.packedScore;
+        eSss.verdict = res.sss.packedScore >= 85 ? Verdict::PACKED
+                     : res.sss.packedScore >= 60 ? Verdict::SUSPICIOUS : Verdict::UNKNOWN;
+        if (!res.sss.matches.empty()) {
+            for (const auto& m : res.sss.matches) {
+                if (m.confidence < 70) continue;
+                Match mm;
+                mm.name = "[" + m.category + "] " + m.name + (m.version.empty() ? "" : " (" + m.version + ")");
+                mm.family = m.name;
+                mm.confidence = m.confidence;
+                mm.detail = m.evidence + " — " + m.source;
+                eSss.matches.push_back(std::move(mm));
+            }
+            Finding f{"Ω.SSS", "GOD MOD SSS TIER tespitleri",
+                      std::to_string(res.sss.matches.size()) + " tespit, zincir: " + res.sss.chain,
+                      res.sss.packedScore >= 85 ? Sev::HIGH : Sev::INFO, res.sss.primary,
+                      "DEEP 24 kategori madenciliği (62 depo)"};
+            eSss.findings.push_back(std::move(f));
+        }
+        eSss.ms = nowMs() - t1s;
+        res.eSssView = eSss;   // rapor görünümü (printReport 8. motor)
+    }
+
     FusionEngine fusion;
     FusionOut fo = fusion.run(res.bin, detail, res.eSig, res.eHeur, res.eEnt, res.eMeta, res.eRules,
-                              res.eImpHash, res.eDosX);
+                              res.eImpHash, res.eDosX, eSss);
     res.verdict = fo.verdict;
     res.family = fo.family;
+    // SSS kesin kimliği (yapısal doğrulama) boş aileye yazar — Ω son söz
+    if (res.family.empty() && !res.sss.primary.empty() && res.sss.packedScore >= 85)
+        res.family = res.sss.primary;
     res.familyCandidates = fo.familyCandidates;
     res.confidence = fo.confidence;
     res.packedScore = fo.packedScore;

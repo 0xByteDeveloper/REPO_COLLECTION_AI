@@ -1,8 +1,15 @@
-# THANOS_PLUS_HARDCORE_FULL_C++ v4.0 — Teslimat Raporu
+# THANOS_PLUS_HARDCORE_FULL_C++ v5.0 — Teslimat Raporu (GOD MOD SSS TIER)
+
+> **v5.0 eklenti özeti:** DEEP 24 kategorisi / 62 amiral gemisi deposundan satır-satır
+> madencilikle çıkarılan TÜM tespit algoritmaları tek Ω motorunda (SssEngine) birleşti.
+> 219 bilgi noktası + yapısal doğrulayıcılar (UPX %251 sağlaması, DEX map_list
+> doğrulaması, Inno ofset-çift sağlaması, PyInstaller TOC yürüyüşü, MoleBox XOR-değişmezleri,
+> MSI akış-adı şifre çözümü…). Öz-denetim: **56/56 PASS** — `thanos sss --selftest`.
+> Kanıt belgesi: `docs/GOD_MOD_SSS_TIER.md`. 
 
 **T.H.A.N.O.S. PLUS HARDCORE FULL C++**
 (The Heuristic ANalyzer of Obfuscation Signatures)
-Kategori 12 "Packer Tespit & Analiz" — 95 depo · v1.0 → v2.0 (PLUS) → v3.0 (HARDCORE) → **v4.0 (FULL_C++)**
+Kategori 12 "Packer Tespit & Analiz" — 95 depo · v1.0 → v2.0 (PLUS) → v3.0 (HARDCORE) → v4.0 (FULL_C++) → **v5.0 (GOD MOD SSS TIER — DEEP 24 kategori/62 depo)**
 
 ---
 

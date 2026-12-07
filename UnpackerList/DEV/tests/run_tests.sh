@@ -128,9 +128,19 @@ $THANOS --gen-sig /tmp/thanos_plus_tests/pe_imphash_upx.exe /tmp/thanos_plus_tes
 check "ÖNERİLEN İMZA" "HARDCORE: --gen-sig packing-box imza üretimi" /tmp/t_out.txt
 # JSON'da HARDCORE alanları — thanos_pipe jsoncheck (python3 -c karşılığı)
 $THANOS --json /tmp/thanos_plus_tests/pe_imphash_upx.exe > /tmp/t_out.txt 2>&1
-$PIPE jsoncheck /tmp/t_out.txt --has risk_score --ge risk_score 0 --in-array engines key T+ --in-array engines key H+ --len votes 7 2>/dev/null \
-    && { PASS=$((PASS+1)); say "  ✓ JSON HARDCORE alanları (risk/T+/H+/7 oy)"; } \
-    || { FAIL=$((FAIL+1)); say "  ✗ JSON HARDCORE alanları eksik"; }
+$PIPE jsoncheck /tmp/t_out.txt --has risk_score --ge risk_score 0 --in-array engines key T+ --in-array engines key H+ --len votes 8 --has sss 2>/dev/null \
+    && { PASS=$((PASS+1)); say "  ✓ JSON v5 alanları (risk/T+/H+/8 oy/sss)"; } \
+    || { FAIL=$((FAIL+1)); say "  ✗ JSON v5 alanları eksik"; }
+
+# 4b) GOD MOD SSS TIER öz-denetimi (56 vaka / 24 DEEP kategorisi)
+say "[4b] GOD MOD SSS TIER öz-denetimi"
+sss_out=$($THANOS sss --selftest 2>&1)
+if echo "$sss_out" | grep -q "0 FAIL"; then
+    sss_cnt=$(echo "$sss_out" | grep -oE "[0-9]+/56 PASS" | head -1)
+    PASS=$((PASS+1)); say "  ✓ GOD MOD SSS TIER: $sss_cnt (DEEP 24 kategori)"
+else
+    FAIL=$((FAIL+1)); say "  ✗ SSS öz-denetiminde başarısız vaka var:"; echo "$sss_out" | grep FAIL | head -5
+fi
 
 # 5) yanlış pozitif kontrolü (sistem binary'leri)
 say "[5/7] Yanlış pozitif kontrolü"

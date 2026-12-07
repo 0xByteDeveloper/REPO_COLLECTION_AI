@@ -148,6 +148,7 @@ struct BinaryInfo {
     // ELF dinamik
     bool elfExecStack = false;            // PT_GNU_STACK X bayrağı (binscope ExecStack)
     bool elfPIE = false, elfRelro = false, elfStripped = false;
+    bool elfSectionInfoValid = false;    // e_shoff/e_shnum okundu (SSS güvenlik kilidi)
     std::string imphash;                  // Mandiant imphash (neoz rs referansı — fusion.cpp)
 };
 
@@ -195,12 +196,37 @@ struct EngineResult {
     double ms = 0.0;
 };
 
+// ----------------------------------------------------------------------------
+// GOD MOD SSS TIER — DEEP list (24 kategori / 62 amiral gemisi depo) madenciliğinden
+// türetilmiş en-üst-düzey packer tespit sonucu (sss_engine.cpp)
+// ----------------------------------------------------------------------------
+struct SssMatch {
+    std::string category;   // DEEP kodu: VMP THM ENG CFX EAZ NTR SMA D4 UPX KPE EMU DRX PYC ASR JS JVM A3X KUR WXA IOT DEV OYN SRB
+    std::string name;       // "VMProtect 3.x", "ConfuserEx 1.0.0", ...
+    std::string version;    // sürüm ayırt etme (mümkünse)
+    int confidence = 0;     // 0-100
+    std::string evidence;   // eşleşme kanıtı
+    std::string source;     // madencilik kaynağı ("NoVmp", "de4dot", "innoextract", ...)
+    uint64_t offset = 0;
+};
+
+struct SssResult {
+    bool ran = false;
+    std::vector<SssMatch> matches;
+    std::string chain;      // katman zinciri: "PE > .NET > ConfuserEx"
+    std::string primary;    // en güçlü tespit adı
+    int packedScore = 0;    // 0-100 füzyon katkısı
+    size_t categories = 0;  // kapsanan DEEP kategorisi sayısı
+};
+
 struct ScanResult {
     std::string path, fileName;
     size_t fileSize = 0;
     std::string sha256;                  // hızlı SHA-256 (fusion.cpp)
     std::string fmt;
     BinaryInfo bin;
+    SssResult sss;                       // GOD MOD SSS TIER (Ω motoru)
+    EngineResult eSssView;               // Ω motorunun rapor görünümü (fusion doldurur)
     EngineResult eSig, eHeur, eEnt, eMeta, eRules;   // T H A N S
     // THANOS_PLUS_HARDCORE ek motorları
     EngineResult eImpHash;               // T+ — import-hash kimliği (NFD/DosX)

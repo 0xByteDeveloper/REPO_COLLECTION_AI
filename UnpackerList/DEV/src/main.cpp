@@ -18,6 +18,9 @@
 #include "analyzer.hpp"
 #include "jsonw.hpp"
 #include "httpserver.hpp"
+#include "sss_engine.hpp"
+
+namespace thanos { namespace sssselftest { int run(); } }
 
 namespace thanos {
 int runDiff(const std::string& a, const std::string& b);
@@ -32,7 +35,7 @@ int runGenSig(const std::vector<std::string>& paths);
 using namespace thanos;
 
 static void printReport(const ScanResult& r) {
-    printf("\n\033[1mTHANOS_PLUS_HARDCORE_FULL_C++ v4.0\033[0m — %s\n", r.fileName.c_str());
+    printf("\n\033[1mTHANOS_PLUS_HARDCORE_FULL_C++ v5.0\033[0m — %s\n", r.fileName.c_str());
     printf("  Biçim  : %s (%s)%s%s\n", r.fmt.c_str(), r.bin.arch.c_str(),
            r.bin.isDotNet ? " [.NET]" : "", r.bin.isDLL ? " [DLL]" : "");
     printf("  Boyut  : %zu bayt   SHA256: %s\n", r.fileSize, r.sha256.c_str());
@@ -50,10 +53,11 @@ static void printReport(const ScanResult& r) {
     static const char* STONEN[] = {"T — Tespit İmzaları (PEiD Master v3)", "H — Heuristik Yapı Analizi",
                                    "A — Entropi & İstatistik", "N — Nitelik & Metadata",
                                    "S — Sorgu Kuralları (ThanosRules)",
-                                   "T+ — Import-Hash Kimliği (NFD/DosX)", "H+ — DosX Derin Sezgisel (DIE .sg)"};
-    const EngineResult* engs[7] = {&r.eSig, &r.eHeur, &r.eEnt, &r.eMeta, &r.eRules,
-                                   &r.eImpHash, &r.eDosX};
-    for (int i = 0; i < 7; ++i) {
+                                   "T+ — Import-Hash Kimliği (NFD/DosX)", "H+ — DosX Derin Sezgisel (DIE .sg)",
+                                   "Ω — GOD MOD SSS TIER (DEEP 24 kategori)"};
+    const EngineResult* engs[8] = {&r.eSig, &r.eHeur, &r.eEnt, &r.eMeta, &r.eRules,
+                                   &r.eImpHash, &r.eDosX, &r.eSssView};
+    for (int i = 0; i < 8; ++i) {
         const auto& e = *engs[i];
         const char* ec = e.verdict == Verdict::PACKED ? "\033[31m" : e.verdict == Verdict::SUSPICIOUS ? "\033[33m"
                         : e.verdict == Verdict::CLEAN ? "\033[32m" : "\033[90m";
@@ -149,10 +153,11 @@ int main(int argc, char** argv) {
         else if (a == "--diff" && i + 1 < argc) { diffMode = true; diffOther = argv[++i]; }
         else if (a == "--gen-sig") genSig = true;
         else if (a == "-h" || a == "--help") {
-            printf("THANOS_PLUS_HARDCORE — Kullanım:\n");
+            printf("THANOS_PLUS_HARDCORE_FULL_C++ v5.0 — Kullanım:\n");
             printf("  thanos [seçenekler] <dosya|dizin>...           tarama\n");
             printf("  thanos --diff <A> <B>                           Spinel yapısal-diff (histogram/blok/bölüm)\n");
             printf("  thanos --gen-sig <dosya1> <dosya2> [...]        packing-box imza üretimi (EP LCP)\n");
+            printf("  thanos sss <dosya>...                           GOD MOD SSS TIER raporu (DEEP 24 kategori)\n");
             printf("Seçenekler:\n");
             printf("  --json | --deep | --mode normal|deep|hardcore | --sigdb YOL | --rules YOL\n");
             printf("  --port N | --serve | --info\n");
@@ -172,7 +177,7 @@ int main(int argc, char** argv) {
         return 2;
     }
     if (info) {
-        printf("THANOS_PLUS_HARDCORE_FULL_C++ v4.0 — The Heuristic ANalyzer of Obfuscation Signatures\n");
+        printf("THANOS_PLUS_HARDCORE_FULL_C++ v5.0 — The Heuristic ANalyzer of Obfuscation Signatures\n");
         printf("  İmza DB   : %s (%zu imza; ELF %zu, Mach-O %zu)\n", cfg.sigdb.c_str(),
                core.sigCount(), core.sigElfCount(), core.sigMachCount());
         printf("  Kripto DB : %s (%zu kripto sabit)\n", cfg.cryptoSigdb.c_str(), core.cryptoCount());
@@ -180,7 +185,9 @@ int main(int argc, char** argv) {
         printf("  Motorlar  : T(İmza) T+(ImportHash) H(Heuristik) H+(DosX) A(Entropi)\n"
                "              N(Metadata+Go/Rust) S(Kurallar) + O(Füzyon+Risk)\n");
         printf("  Modlar    : normal (EP) | deep (EP+bölüm) | hardcore (EP+bölüm+tüm dosya)\n");
-        printf("  Ek araçlar: --diff (Spinel yapısal-diff), --gen-sig (packing-box imza üretimi)\n");
+        printf("  GOD MOD SSS TIER: %zu bilgi noktası (DEEP 24 kategori / 62 depo madenciliği)\n",
+               SssEngine::knowledgePointCount());
+        printf("  Ek araçlar: --diff (Spinel yapısal-diff), --gen-sig (packing-box imza üretimi), sss (GOD MOD)\n");
         return 0;
     }
     if (serve) {
@@ -201,8 +208,22 @@ int main(int argc, char** argv) {
         if (targets.size() < 2) { fprintf(stderr, "--gen-sig <dosya1> <dosya2> [...] — en az 2 dosya\n"); return 1; }
         return runGenSig(targets);
     }
+    // ---- THANOS v5.0 GOD MOD SSS TIER: bağımsız sss raporu ----
+    if (!targets.empty() && targets[0] == "sss") {
+        if (targets.size() >= 2 && targets[1] == "--selftest") return sssselftest::run();
+        if (targets.size() < 2) { fprintf(stderr, "Kullanım: thanos sss <dosya>... | thanos sss --selftest\n"); return 1; }
+        for (size_t i = 1; i < targets.size(); ++i) {
+            Bytes data;
+            if (!loadFile(targets[i], data)) { fprintf(stderr, "HATA: okunamadı: %s\n", targets[i].c_str()); return 2; }
+            SssEngine eng;
+            SssResult r = eng.run(data, targets[i]);
+            printf("%s", sssReportText(r, targets[i]).c_str());
+            fflush(stdout);
+        }
+        return 0;
+    }
     if (targets.empty()) {
-        fprintf(stderr, "Kullanım: thanos [--json] [--deep] [--serve] <dosya|dizin>...\n");
+        fprintf(stderr, "Kullanım: thanos [--json] [--deep] [--serve] <dosya|dizin>... | thanos sss <dosya>\n");
         return 1;
     }
     int exitCode = 0;
