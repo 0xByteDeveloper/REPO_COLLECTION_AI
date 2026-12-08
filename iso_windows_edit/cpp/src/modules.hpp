@@ -59,6 +59,7 @@ fs::path apply_wim(const fs::path& wim, const fs::path& dest, int index = 1);
 fs::path esd_to_wim(const fs::path& esd, const fs::path& wim_out);
 fs::path capture_wim(const fs::path& src_dir, const fs::path& wim_out,
                      const std::string& name);
+fs::path capture_live(const fs::path& wim_out, const std::string& name);
 fs::path rebuild_iso(const fs::path& src_dir, const fs::path& iso_out);
 JsonPtr quick_scan(const fs::path& iso, const fs::path& workdir);
 

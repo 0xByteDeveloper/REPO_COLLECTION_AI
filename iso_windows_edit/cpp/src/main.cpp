@@ -28,6 +28,8 @@ static void print_help() {
         "  iso apply <wim> <dizin> [index]   WIM'i dizine uygula\n"
         "  iso esd2wim <esd> <wim>           ESD → WIM (LZX) dönüşümü\n"
         "  iso capture <dizin> <wim>         dizinden WIM üret\n"
+        "  iso capture-live <wim> [ad]        MEVCUT YÜKLÜ Windows'u (C:\) yakala —\n"
+        "                                     dism /Capture-Image (yöntemler §13.2)\n"
         "  iso rebuild <dizin> <iso>         ISO'yu yeniden üret (oscdmg/xorriso)\n"
         "  monitor net        canlı ağ süreç haritası (svchost atfıyla)\n"
         "  monitor wuwatch    update geri açılma bekçisi (x3.3, Windows)\n"
@@ -273,6 +275,10 @@ static int cmd_iso(const std::vector<std::string>& args) {
         } else if (what == "capture" && args.size() >= 4) {
             iso::capture_wim(args[1], args[2], args[3]);
             std::cout << "WIM yakalandı: " << args[2] << "\n";
+        } else if (what == "capture-live" && args.size() >= 3) {
+            iso::capture_live(args[1], args.size() >= 4 ? args[2] : "CanliWindows");
+            std::cout << "CANLI Windows WIM'e yakalandı: " << args[1]
+                      << "\nSonraki: iwx iso rebuild <dizin> <iso> (boot.wim ekle!)\n";
         } else if (what == "rebuild" && args.size() >= 3) {
             iso::rebuild_iso(args[1], args[2]);
             std::cout << "ISO üretildi: " << args[2] << "\n";

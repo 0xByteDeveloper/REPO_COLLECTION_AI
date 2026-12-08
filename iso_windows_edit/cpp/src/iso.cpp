@@ -108,6 +108,36 @@ fs::path capture_wim(const fs::path& src_dir, const fs::path& wim_out,
     return wim_out;
 }
 
+fs::path capture_live(const fs::path& wim_out, const std::string& name) {
+    // MEVCUT YÜKLÜ WINDOWS'U ISO için yakala (yöntemler.md §13.2)
+    // Windows: dism /Capture-Image (online capture — açık dosyalar "kirli" olur;
+    //          mükemmel kopya için WinPE'den boot edip aynı komut).
+    // wimlib de olur (Linux'tan NTFS bağlanınca).
+#ifdef _WIN32
+    if (!run("dism /Capture-Image /ImageFile:\"" + wim_out.string() +
+             "\" /CaptureDir:C:\\ /Name:\"" + name + "\" /Compress:recovery"
+             " /ExcludeDirectory:C:\\Windows\\Temp"
+             " /ExcludeDirectory:C:\\$Recycle.Bin"
+             " /ExcludeDirectory:C:\\pagefile.sys"
+             " /ExcludeDirectory:C:\\hiberfil.sys"
+             " /ExcludeDirectory:C:\\swapfile.sys"))
+        throw std::runtime_error(
+            "dism online capture başarısız — WinPE'den boot edip "
+            "dism /Capture-Image /CaptureDir:C: dene (yöntemler.md §13.2)");
+    return wim_out;
+#else
+    (void)name;
+    if (util::have_tool("wimlib-imagex")) {
+        std::cerr << "NOT: Linux'tan CANLI C:\\ yakalanamaz (NTFS bağla: "
+                     "ntfs-3g /dev/sdXN /mnt/win) sonra:\n"
+                     "  iwx iso capture /mnt/win \"" + wim_out.string() +
+                     "\" — Windows'ta ise dism /Capture-Image kullanılır\n";
+    }
+    throw std::runtime_error(
+        "capture-live yalnızca Windows'ta (dism) — Linux'ta önce imajı bağla");
+#endif
+}
+
 fs::path rebuild_iso(const fs::path& src_dir, const fs::path& iso_out) {
     // Windows: oscdimg (AIK/ADK) · Linux: xorriso (Winhance WIMUtil eşdeğeri)
 #ifdef _WIN32
