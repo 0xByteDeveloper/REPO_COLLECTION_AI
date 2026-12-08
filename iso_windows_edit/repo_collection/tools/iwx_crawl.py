@@ -83,17 +83,21 @@ def gh_search(q, page=1, sort=None):
                     stats["rl_limit"] = int(lim)
                 if rem is not None:
                     stats["rl_remaining"] = int(rem)
-                    if int(rem) <= 1 and rst:
-                        w = max(int(rst) - time.time() + 2, 2)
-                        log("arama limiti bitti, %.0fs bekle" % w)
-                        time.sleep(w)
                 stats["requests"] += 1
                 stats["ok"] += 1
-                # hizlandirma: ~29 istek/dk
-                target = 60.0 / 29.0
+                # adaptif hizlandirma: pencere paylasimli oldugu icin remaining'e gore hiz
+                rem_i = stats.get("rl_remaining")
+                if rem_i is not None and rem_i <= 3 and rst:
+                    w = max(int(rst) - time.time() + 1.5, 2)
+                    log("pencere doluyor (rem=%d), %.0fs bekle" % (rem_i, w))
+                    time.sleep(w)
+                    target = 0.0
+                else:
+                    target = 2.3 if (rem_i is None or rem_i >= 12) else 3.8
                 el = time.time() - t0
                 if el < target:
-                    time.sleep(target - el + random.random() * 0.12)
+                    time.sleep(target - el + random.random() * 0.15)
+                write_stats()
                 return body
         except urllib.error.HTTPError as e:
             stats["requests"] += 1
@@ -108,7 +112,8 @@ def gh_search(q, page=1, sort=None):
             if rem is not None:
                 stats["rl_remaining"] = int(rem)
             if e.code in (403, 429):
-                if rem is not None and int(rem) <= 0:
+                is_rl = (rem is not None and int(rem) <= 0) or ("rate limit" in eb.lower())
+                if is_rl:
                     w = max((int(rst) if rst else time.time() + 60) - time.time() + 2, 5)
                     log("403 limit, %.0fs bekle" % w)
                     time.sleep(w)
@@ -177,7 +182,7 @@ class Store:
             "a": bool(it.get("archived", False)),
         }
         self.buf.append((rid, json.dumps(rec, ensure_ascii=False, separators=(",", ":"))))
-        if len(self.buf) >= 2000:
+        if len(self.buf) >= 1000:
             self.flush()
         return True
 
