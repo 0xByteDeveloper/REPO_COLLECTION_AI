@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 127,
+  "evidence_repos": 188,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -18,7 +18,7 @@
    "https://api.anti-captcha.com/createTask",
    "https://api.anti-captcha.com/getTaskResult"
   ],
-  "evidence_repos": 40,
+  "evidence_repos": 59,
   "example_repos": [
    "Fosowl/agenticSeek",
    "VeNoMouS/cloudscraper",
@@ -32,7 +32,7 @@
    "https://api.capmonster.cloud/createTask",
    "https://api.capmonster.cloud/getTaskResult"
   ],
-  "evidence_repos": 15,
+  "evidence_repos": 31,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "TheSmallHanCat/flow2api",
@@ -46,7 +46,7 @@
    "https://api.capsolver.com/createTask",
    "https://api.capsolver.com/getTaskResult"
   ],
-  "evidence_repos": 69,
+  "evidence_repos": 94,
   "example_repos": [
    "projectdiscovery/katana",
    "VeNoMouS/cloudscraper",
@@ -60,7 +60,7 @@
    "https://api.yescaptcha.com/createTask",
    "https://api.yescaptcha.com/getTaskResult"
   ],
-  "evidence_repos": 36,
+  "evidence_repos": 48,
   "example_repos": [
    "sml2h3/ddddocr",
    "lexiforest/curl_cffi",
@@ -74,7 +74,7 @@
    "https://api.nopecha.com/token/",
    "https://api.nopecha.com/ocr/"
   ],
-  "evidence_repos": 33,
+  "evidence_repos": 40,
   "example_repos": [
    "Fosowl/agenticSeek",
    "omkarcloud/botasaurus",
@@ -88,7 +88,7 @@
    "https://api.ez-captcha.com/createTask",
    "https://api.ez-captcha.com/getTaskResult"
   ],
-  "evidence_repos": 8,
+  "evidence_repos": 11,
   "example_repos": [
    "TheSmallHanCat/flow2api",
    "tiantianGPU/reg-factory",
@@ -101,7 +101,7 @@
   "urls": [
    "http://api.dbcapi.me/api/captcha"
   ],
-  "evidence_repos": 17,
+  "evidence_repos": 19,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "pyload/pyload",
@@ -112,7 +112,7 @@
  },
  "endpoints": {
   "urls": [],
-  "evidence_repos": 368,
+  "evidence_repos": 460,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
