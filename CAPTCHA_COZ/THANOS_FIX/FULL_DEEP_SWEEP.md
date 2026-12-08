@@ -11,81 +11,81 @@
 | metric | value |
 |---|---|
 | universe | **1,008,272 repos** |
-| repos streamed so far | **8,906** (0.9%) |
-| — scanned fully (unique content) | 8,280 |
-| — collapsed as identical forks (dedup) | 626 |
-| evidence rows collected | 101,194 |
-| repos carrying ≥1 signal | 5,480 |
-| distinct signals observed | 31254 |
-| elapsed | 17.3 h |
-| current rate | 516 repos/hour |
-| projected completion | ~1937 h at current rate |
+| repos streamed so far | **11,348** (1.1%) |
+| — scanned fully (unique content) | 10,710 |
+| — collapsed as identical forks (dedup) | 638 |
+| evidence rows collected | 145,808 |
+| repos carrying ≥1 signal | 7,636 |
+| distinct signals observed | 51041 |
+| elapsed | 20.6 h |
+| current rate | 550 repos/hour |
+| projected completion | ~1813 h at current rate |
 
 ## Top algorithm signals (by distinct repo count)
 
 | signal | repos |
 |---|---|
-| rsa_blob | 3604 |
-| trajectory | 1882 |
-| redis_cache | 1405 |
-| har_replay | 1338 |
-| char_rnn | 1061 |
-| bezier | 920 |
-| headless_detect | 836 |
-| ws_transport | 814 |
-| freq_domain | 806 |
-| slider_captcha | 777 |
-| attention | 752 |
-| bpe_tokenize | 731 |
-| mouse_biometrics | 726 |
-| pow_sha256 | 723 |
-| lsb_extract | 681 |
+| rsa_blob | 4832 |
+| trajectory | 2501 |
+| redis_cache | 2254 |
+| har_replay | 2133 |
+| char_rnn | 1733 |
+| headless_detect | 1348 |
+| freq_domain | 1330 |
+| ws_transport | 1313 |
+| bezier | 1196 |
+| bpe_tokenize | 1194 |
+| attention | 1178 |
+| mouse_biometrics | 1172 |
+| lsb_extract | 1152 |
+| slider_captcha | 1088 |
+| cdp_protocol | 997 |
 
 ## Family evidence table (feeds `detect_html_kb`)
 
 | family | evidence repos | top markers |
 |---|---|---|
-| slider_captcha | 777 | slider, jigsaw, 滑块 |
-| click_captcha | 519 | 点选, 文字点选, click-captcha |
-| recaptcha | 431 | google.com/recaptcha, g-recaptcha, grecaptcha |
-| cloudflare_turnstile | 267 | challenges.cloudflare.com/turnstile, cf-turnstile, turnstile.js |
-| hcaptcha | 266 | hcaptcha.com, h-captcha, hcaptcha |
-| geetest_v4 | 203 | geetest-v4, gt4 |
-| imperva | 202 | imperva, dxsecurity, r3f |
-| geetest | 138 | geetest, gee-test, gt.js |
-| akamai_bmp | 138 | _abck, bmak, akamai |
-| datadome | 82 | datadome, __ddg, ddg9 |
-| incapsula | 72 | incapsula, visid_incap, incap_ses |
-| arkose | 70 | arkose, funcaptcha, arkoselabs |
-| perimeterx | 52 | perimeterx, _pxhd, human-security |
-| cloudflare_challenge | 51 | cf-challenge, __cf_chl, challenge-platform |
-| altcha | 48 | altcha |
-| recaptcha_v3 | 45 | grecaptcha.execute, recaptcha/enterprise |
-| audio_captcha | 43 | audio-captcha, 语音验证码 |
-| ddddocr | 33 | ddddocr, DdddOcr |
-| awswaf | 32 | awswaf, aws-waf, challenge.js |
-| kasada | 25 | kasada, kpsdk, x-kpsdk-ct |
-| captcha_generator | 25 | captcha-generator, captcha/gen |
-| yidun | 23 | yidun, 易盾 |
-| rapidocr | 23 | rapidocr |
-| yundun | 22 | yundun, 云盾 |
-| math_captcha | 21 | math-captcha, 计算验证码 |
-| friendly_captcha | 20 | friendlycaptcha, friendly-challenge, frc-captcha |
-| rotate_captcha | 20 | rotate-captcha, 旋转验证码, rotcaptcha |
-| chinese_ocr | 19 | 中文验证码, 汉字验证码 |
-| svg_captcha | 13 | svg-captcha, svgCaptcha |
-| dingxiang | 11 | dingxiang, 顶象 |
-| tongdun | 9 | tongdun, 同盾 |
-| mtcaptcha | 8 | mtcaptcha, mtcv1 |
-| gif_captcha | 8 | gif-captcha, gifCaptcha |
-| captcha_trainer | 8 | captcha-trainer |
-| keycaptcha | 7 | keycaptcha |
-| vaptcha | 7 | vaptcha |
-| tr_ocr | 7 | trocr, TrOCR |
-| shape_security | 3 | shapesecurity, shape-security |
-| cnocr | 3 | cnocr |
-| muggle_ocr | 2 | muggle-ocr |
-| canvas_captcha | 1 | canvas-captcha |
+| slider_captcha | 1088 | slider, jigsaw, 滑块 |
+| click_captcha | 715 | 点选, 文字点选, click-captcha |
+| recaptcha | 624 | google.com/recaptcha, g-recaptcha, grecaptcha |
+| cloudflare_turnstile | 376 | challenges.cloudflare.com/turnstile, cf-turnstile, turnstile.js |
+| hcaptcha | 372 | hcaptcha.com, h-captcha, hcaptcha |
+| imperva | 329 | imperva, dxsecurity, r3f |
+| geetest_v4 | 317 | geetest-v4, gt4 |
+| akamai_bmp | 221 | _abck, bmak, akamai |
+| geetest | 195 | geetest, gee-test, gt.js |
+| datadome | 131 | datadome, __ddg, ddg9 |
+| arkose | 112 | arkose, funcaptcha, arkoselabs |
+| incapsula | 104 | incapsula, visid_incap, incap_ses |
+| cloudflare_challenge | 85 | cf-challenge, __cf_chl, challenge-platform |
+| perimeterx | 76 | perimeterx, _pxhd, human-security |
+| altcha | 70 | altcha |
+| audio_captcha | 68 | audio-captcha, 语音验证码 |
+| recaptcha_v3 | 66 | grecaptcha.execute, recaptcha/enterprise |
+| awswaf | 51 | awswaf, aws-waf, challenge.js |
+| ddddocr | 48 | ddddocr, DdddOcr |
+| kasada | 38 | kasada, kpsdk, x-kpsdk-ct |
+| yundun | 37 | yundun, 云盾 |
+| captcha_generator | 37 | captcha-generator, captcha/gen |
+| rapidocr | 35 | rapidocr |
+| friendly_captcha | 33 | friendlycaptcha, friendly-challenge, frc-captcha |
+| yidun | 32 | yidun, 易盾 |
+| math_captcha | 32 | math-captcha, 计算验证码 |
+| chinese_ocr | 31 | 中文验证码, 汉字验证码 |
+| rotate_captcha | 30 | rotate-captcha, 旋转验证码, rotcaptcha |
+| dingxiang | 21 | dingxiang, 顶象 |
+| svg_captcha | 18 | svg-captcha, svgCaptcha |
+| mtcaptcha | 16 | mtcaptcha, mtcv1 |
+| keycaptcha | 13 | keycaptcha |
+| tongdun | 12 | tongdun, 同盾 |
+| vaptcha | 11 | vaptcha |
+| tr_ocr | 10 | trocr, TrOCR |
+| captcha_trainer | 10 | captcha-trainer |
+| gif_captcha | 9 | gif-captcha, gifCaptcha |
+| shape_security | 4 | shapesecurity, shape-security |
+| canvas_captcha | 4 | canvas-captcha |
+| cnocr | 4 | cnocr |
+| muggle_ocr | 3 | muggle-ocr |
 
 ## Most signal-dense repos scanned so far
 
@@ -113,4 +113,4 @@ where the signal was actually observed — and `example_repos`, the live
 witnesses. The detector prefers high-evidence markers; zero-evidence
 entries are held back until the sweep proves them.
 
-_regenerated: 2026-12-08 16:05:23 (UTC)_
+_regenerated: 2026-12-08 19:27:51 (UTC)_
