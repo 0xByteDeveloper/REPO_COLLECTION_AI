@@ -199,42 +199,39 @@ public:
 
     std::vector<ServiceSnapshot> services() const override {
         std::vector<ServiceSnapshot> out;
-        // sc queryex tüm servisler; sc qc ile start type; svchost -k için tasklist
+        // sc queryex tüm servisler; STATE satırından çalışma durumu
         std::string q = run_capture("sc queryex type= service state= all");
         std::string name, display;
+        bool running = false;
         std::istringstream iss(q);
         std::string line;
+        auto push = [&](const std::string& n, const std::string& d, bool run_) {
+            if (n.empty()) return;
+            ServiceSnapshot s;
+            s.name = n; s.display = d; s.start = -1; s.running = run_;
+            out.push_back(s);
+        };
         while (std::getline(iss, line)) {
             if (util::contains(line, "SERVICE_NAME:")) {
-                if (!name.empty()) push(out, name, display);
+                push(name, display, running);
                 name = util::trim(line.substr(line.find(':') + 1));
-                display.clear();
+                display.clear(); running = false;
             } else if (util::contains(line, "DISPLAY_NAME:")) {
                 display = util::trim(line.substr(line.find(':') + 1));
             } else if (util::contains(line, "STATE")) {
-                // RUNNING / STOPPED
+                running = util::contains(line, "RUNNING");
             }
         }
-        if (!name.empty()) push(out, name, display);
-        // start type + çalışma durumu: sc qc (yavaş ama kesin) — kritik DB servislerine uygula
-        auto& db = data::db();
+        push(name, display, running);
+        // start type: DB'deki kritik servislere sc qc; kalanlara registry'den Start
         for (auto& s : out) {
-            for (auto& j : db.services)
-                if (util::iequals(j->get_str("name"), s.name)) {
-                    std::string qc = run_capture("sc qc \"" + s.name + "\"");
-                    for (auto& l : util::split(qc, '\n')) {
-                        if (util::contains(l, "START_TYPE")) {
-                            if (util::contains(l, "DISABLED")) s.start = 4;
-                            else if (util::contains(l, "DEMAND")) s.start = 3;
-                            else if (util::contains(l, "AUTO")) s.start = 2;
-                        }
-                    }
-                    std::string st = run_capture("sc query \"" + s.name + "\"");
-                    s.running = util::contains(st, "RUNNING");
-                }
+            std::string reg = run_capture("reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\" +
+                                          s.name + "\" /v Start");
+            size_t pos = reg.find("0x");
+            if (pos != std::string::npos)
+                s.start = strtol(reg.c_str() + pos, nullptr, 16);
         }
         // svchost -k grubu: tasklist /svc
-        std::map<long, std::string> pid_group;  // şimdi: süreç->servisler
         std::string tl = run_capture("tasklist /svc /fo list");
         parse_tasklist(tl);
         for (auto& s : out) {
@@ -325,28 +322,40 @@ public:
 
     std::vector<EtwSnapshot> etw_sessions() const override {
         std::vector<EtwSnapshot> out;
+        // logman query: "Adı: <oturum>" satırları (TR/EN)
         std::string q = run_capture("logman query");
         std::istringstream iss(q);
         std::string line;
         while (std::getline(iss, line)) {
-            // "Ad: ..." satırları — oturum adları
             line = util::trim(line);
-            if (line.empty() || util::contains(line, "Adı:") || util::contains(line, "Name:")) {
+            if ((util::contains(line, "Adı:") || util::contains(line, "Name:")) &&
+                !util::contains(line, "Veri Adı") && !util::contains(line, "Data Name")) {
                 std::string nm = trim_after_colon(line);
-                if (!nm.empty()) out.push_back(etw(nm, util::contains(line, "Çalış") || util::contains(line, "Running")));
-            } else {
-                // boş değil: tablo formatı olabilir — ilk sütun oturum adı
-                size_t sp = line.find(' ');
-                if (sp != std::string::npos && !util::contains(line, "=")) {
-                    std::string nm = line.substr(0, sp);
-                    if (!nm.empty() && !util::contains(nm, "-")) { }
-                }
+                if (!nm.empty() && nm != "Adı" && nm != "Name")
+                    out.push_back(etw(nm, true));  // logman listesindeyse çalışıyor kabul
             }
         }
-        // Autologger registry Start değerleri
+        // Autologger registry Start değerleri (0x1 = boot'ta otomatik)
         for (auto& e : out) {
             std::string reg = run_capture("reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\" + e.name + "\" /v Start");
-            e.autolog_start = util::contains(reg, "0x1");
+            size_t p = reg.find("0x");
+            if (p != std::string::npos)
+                e.autolog_start = strtol(reg.c_str() + p, nullptr, 16) == 1;
+        }
+        // Autologger kayıtlı ama çalışmayan oturumlar da raporlansın
+        std::string all = run_capture("reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\"");
+        for (auto& l : util::split(all, '\n')) {
+            l = util::trim(l);
+            if (l.empty() || util::contains(l, "Autologger\\")) continue;
+            std::string nm = l;  // HKEY_...\Autologger\<ad>
+            size_t b = nm.rfind('\\');
+            if (b == std::string::npos) continue;
+            nm = nm.substr(b + 1);
+            if (nm.empty()) continue;
+            bool found = false;
+            for (auto& e : out)
+                if (util::iequals(e.name, nm)) { found = true; break; }
+            if (!found) out.push_back(etw(nm, false));
         }
         return out;
     }
@@ -423,12 +432,6 @@ private:
     }
     static EtwSnapshot etw(const std::string& nm, bool act) {
         EtwSnapshot e; e.name = nm; e.active = act; return e;
-    }
-
-    void push(std::vector<ServiceSnapshot>& out, const std::string& name, const std::string& display) {
-        ServiceSnapshot s;
-        s.name = name; s.display = display; s.start = -1; s.running = false;
-        out.push_back(s);
     }
 
     void parse_tasklist(const std::string& tl) {
