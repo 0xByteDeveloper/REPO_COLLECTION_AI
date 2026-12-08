@@ -7,7 +7,7 @@ using namespace iz;
 
 static void print_version() {
     std::cout << "izleyiciFinder — CANLI Windows kan emici tarayıcısı v" << VERSION
-              << "\nGOD SSS TIER MVP · tek ikili · gömülü bilgi bankası (306.872 repo)\n";
+              << "\nGOD SSS TIER x5 · tek ikili · gömülü bilgi bankası (306.872+ repo)\n";
 }
 
 static void print_help() {
@@ -17,6 +17,9 @@ static void print_help() {
         "  ISO'ya ihtiyaç YOKTUR: çalışan Windows'un üzerindeki TÜM telemetri/kan emicileri\n"
         "  bulur (svchost, servisler, zamanlayıcı, regedit, kernel/ETW, sürücüler,\n"
         "  ağ [Wireshark gözlemi], NVIDIA/VS/Edge/Google/Office) ve kapatır.\n"
+        "  x5 katmanlar: başlangıç (Run/klasör/Winlogon hijack), WMI gizli abonelikleri,\n"
+        "  GDID/reklam kimliği + adli depolar (Amcache/ShimCache/Prefetch/Activities),\n"
+        "  MS/Google port bankası ve IP aileleri.\n"
         "\nKOMUTLAR\n"
         "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
         "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
@@ -34,7 +37,7 @@ static void print_help() {
         "  gui [--port N]         web paneli — 127.0.0.1:BOŞ PORT (port verilmezse\n"
         "                         işletim sistemi boş port atar)\n"
         "  db <liste>             bilgi bankası: services|tasks|registry|etw|drivers|\n"
-        "                         domains|thirdparty|svchost|net\n"
+        "                         domains|thirdparty|svchost|net|kimlik|port|baslangic|wmi\n"
         "  selfcheck              gömülü DB doğrula\n";
 }
 
@@ -117,6 +120,28 @@ static int cmd_db(const std::string& what) {
             std::cout << "  " << j->get_str("pattern") << " → " << j->get_str("class")
                       << " [" << j->get_str("verdict") << "]\n      " << j->get_str("why") << "\n";
         }
+    } else if (what == "kimlik") {
+        for (auto& j : db.identifiers)
+            std::cout << "  [" << j->get_str("kind") << "] " << j->get_str("name")
+                      << (j->get_str("where") == "file" ? " (dosya)" : "") << "\n      "
+                      << j->get_str("key") << "\n      " << j->get_str("why") << "\n";
+    } else if (what == "port") {
+        for (auto& j : db.ports)
+            std::cout << "  :" << j->get_str("port") << " [" << j->get_str("cls") << "] "
+                      << j->get_str("service") << " → " << j->get_str("verdict")
+                      << (j->get_bool("deep", false) ? " (derin)" : "") << "\n      "
+                      << j->get_str("why") << "\n";
+    } else if (what == "baslangic") {
+        for (auto& j : db.startup)
+            std::cout << "  " << j->get_str("hive") << "\\" << j->get_str("path")
+                      << " :: " << j->get_str("value") << " → " << j->get_str("verdict")
+                      << (j->get_bool("deep", false) ? " (derin)" : "") << "\n      "
+                      << j->get_str("why") << "\n";
+    } else if (what == "wmi") {
+        for (auto& j : db.wmi)
+            std::cout << "  " << j->get_str("name") << " [" << j->get_str("kind")
+                      << (j->get_bool("deep", false) ? ", derin" : "") << "]\n      "
+                      << j->get_str("why") << "\n";
     } else {
         std::cout << "bilinmeyen liste: " << what << "\n";
         return 1;

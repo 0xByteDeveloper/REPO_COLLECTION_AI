@@ -291,6 +291,34 @@ IDENTIFIERS_KNOWLEDGE = [
      "kind": "rapor",
      "why": "Lisans tanımlayıcısı — telemetri paketlerinde cihaz eşlemesi için kullanılır; değiştirilemez.",
      "reset": "(silme — aktivasyon bozulur)"},
+    # --- x5: ADLİ DEPOLAR — 'kapat' düğmesi olmayan telemetri birikim depoları ---
+    {"id": "amcache", "name": "Amcache.hve — program çalıştırma envanteri",
+     "key": r"C:\Windows\appcompat\Programs\Amcache.hve", "where": "file", "kind": "clear",
+     "why": "Çalıştırılan HER programın ilk çalıştırma zamanını SHA1 hash'iyle kaydeder — adli telemetri deposu; "
+            "kapatma düğmesi yok, ancak silinebilir (kovan bir sonraki yazımda yeniden doğar).",
+     "reset": r'takeown /f "C:\Windows\appcompat\Programs\Amcache.hve" & icacls ... /grant Administrators:F & del /f (yeniden dolar — periyodik temizlik)'},
+    {"id": "shimcache", "name": "ShimCache (AppCompatCache) — dosya yürütme izi",
+     "key": r"HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\AppCompatCache\AppCompatCache",
+     "kind": "clear",
+     "why": "Çalıştırılabilir dosya yollarını+kayıt zamanlarını ikili blobta saklar — adli analiz ikinci durağı; "
+            "Windows'un kendisi için de çalıştığından yalnızca içerik silinir.",
+     "reset": "powershell -c \"Remove-ItemProperty -Path 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\"
+              "Session Manager\\AppCompatCache' -Name AppCompatCache -ErrorAction SilentlyContinue\"  (yeniden dolar)"},
+    {"id": "activitiescache", "name": "ActivitiesCache.db — Zaman Çizelgesi deposu",
+     "key": r"%LOCALAPPDATA%\ConnectedDevicesPlatform\L_*\ActivitiesCache.db", "where": "file", "kind": "clear",
+     "why": "Hangi dosyayı/uygulamayı ne zaman kullandığını buluta bağlı cihazlar platformuna yazan SQLite deposu "
+            "(Etkinlik Geçmişi/Timeline). EnableActivityFeed=0 kapatır; birikmiş dosya silinir.",
+     "reset": r'powershell -c "Get-ChildItem $env:LOCALAPPDATA\ConnectedDevicesPlatform -Recurse -Filter ActivitiesCache.db | Remove-Item -Force"'},
+    {"id": "srum", "name": "SRUM (SRUDB.dat) — kaynak kullanım kayıtçısı",
+     "key": r"C:\Windows\System32\sru\SRUDB.dat", "where": "file", "kind": "rapor",
+     "why": "Her uygulamanın ağ/shell/batarya kullanımını 30 gün saklar — süreç-düzeyi davranış telemetrisi; "
+            "çalışan sistemde silinemez (kilitli), yalnızca rapor.",
+     "reset": "(rapor — silme: dosya kilitli; ancak ESRV günlükleri sınırlı tutulur)"},
+    {"id": "prefetch", "name": "Prefetch — program çalışma profili",
+     "key": r"C:\Windows\Prefetch", "where": "file", "kind": "clear",
+     "why": "Çalışan programların yükme desenlerini .pf dosyalarında tutar — hangi programın ne sıklıkla "
+            "çalıştığının kanıtı; EnablePrefetcher=0 ile devre dışı kalır (önyükleme biraz yavaşlar).",
+     "reset": r'reg add "HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters" /v EnablePrefetcher /t REG_DWORD /d 0 /f & del /f /q C:\Windows\Prefetch\*.pf'},
 ]
 
 # ---- PORT BİLGİ BANKASI (db["ports"]) — kan emici izleyici portları ----
@@ -334,6 +362,89 @@ PORTS_KNOWLEDGE = [
     {"port": "49152-65535", "proto": "TCP", "service": "svchost dinamik dinleme",
      "cls": "DİNAMİK", "verdict": "izle", "close": "",
      "why": "RPC/dinamik aralık — svchost atfıyla süreci çöz (izle modülü)"},
+]
+
+# ---- WMI BİLGİ BANKASI (db["wmi"]) — GİZLİ ABONELİK KANALI (x5) ----
+# Kalıcı WMI olay abonelikleri (root\subscription): telemetri toplama ve gizli
+# kalıcılık için kötüye kullanılabilen, Görev Yöneticisi'nde görünmeyen kanal.
+# Sysinternals Autoruns'un da denetlediği katman; demo vanilla'da yalnız
+# sistem aboneliği (SCM Event Log Filter) bulunur — dürüst model.
+WMI_KNOWLEDGE = [
+    {"id": "wmi_filter", "cls": "__EventFilter", "kind": "filter",
+     "name": "__EventFilter (root\\subscription)",
+     "why": "Kalıcı WMI olay FİLTRESİ — 'şu olay olursa' tetikleyicisi; gizli aboneliğin 1. halkası "
+            "(normal kullanıcı oturumunda hiç beklenmez)",
+     "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName __EventFilter | "
+              "Where-Object Name -ne 'SCM Event Log Filter' | Remove-CimInstance\""},
+    {"id": "wmi_binding", "cls": "__FilterToConsumerBinding", "kind": "binding",
+     "name": "__FilterToConsumerBinding (root\\subscription)",
+     "why": "Filtreyi tüketiciye bağlayan kayıt — aboneliğin KURULMUŞ olduğunun kanıtı "
+            "(tek başına zararsız, ikilisiyle anlamlı)",
+     "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName "
+              "__FilterToConsumerBinding | Remove-CimInstance\""},
+    {"id": "wmi_cmdconsumer", "cls": "CommandLineEventConsumer", "kind": "consumer",
+     "name": "CommandLineEventConsumer (root\\subscription)",
+     "why": "WMI olayı KOMUT ÇALIŞTIRIR — APT kitlerinin en sevdiği gizli kalıcılık/telemetri mekanizması; "
+            "temiz Windows'ta nadiren bulunur, görürsen incele",
+     "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName CommandLineEventConsumer | "
+              "Remove-CimInstance\""},
+    {"id": "wmi_scriptconsumer", "cls": "ActiveScriptEventConsumer", "kind": "consumer",
+     "name": "ActiveScriptEventConsumer (root\\subscription)",
+     "why": "WMI olayı JScript/VBScript çalıştırır — görünmez betik yürütme kanalı (reklam yazılımlarının da favorisi)",
+     "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName ActiveScriptEventConsumer | "
+              "Remove-CimInstance\""},
+    {"id": "wmi_scm", "cls": "SCM Event Log Filter", "kind": "legit",
+     "name": "SCM Event Log Filter (sistem)",
+     "why": "Windows'un kendi servis denetim aboneliği — SİLME (referans: hangi filtreler sistem, "
+            "hangisi gizli, ayırt etmek için listede tutulur)",
+     "close": "(silme — sistem bileşeni)"},
+]
+
+# ---- BAŞLANGIÇ BİLGİ BANKASI (db["startup"]) — Run anahtarları + Winlogon (x5) ----
+# loc: run (Run/RunOnce anahtar değeri) | winlogon (oturum açma kancası — hijack denetimi)
+# verdict: kapat (giriş varsa kan emici) | dokunma (meşru sistem girişi — silinmez)
+# Canlı modda DB-DIŞI girişler ayrıca ŞÜPHELİ olarak işaretlenir (autoruns etkisi).
+STARTUP_KNOWLEDGE = [
+    {"id": "st_onedrive", "loc": "run",
+     "hive": "HKCU", "path": r"Software\Microsoft\Windows\CurrentVersion\Run",
+     "value": "OneDrive", "verdict": "kapat",
+     "why": "OneDrive otomatik başlangıç — bulut senkron istemcisi ayakta kalkar; telemetri ailesiyle sürekli bağlantıda",
+     "close": r'reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v OneDrive /f'},
+    {"id": "st_edge_autolaunch", "loc": "run", "prefix": True,
+     "hive": "HKCU", "path": r"Software\Microsoft\Windows\CurrentVersion\Run",
+     "value": "MicrosoftEdgeAutoLaunch_*", "verdict": "kapat",
+     "why": "Edge'in arka planda ÖNCEDEN AÇILMASI (prelaunch) — oturum açar açmaz reklam/metrics kanalı ayakta olur",
+     "close": r'reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v MicrosoftEdgeAutoLaunch_... /f'},
+    {"id": "st_edge_update", "loc": "run", "prefix": True,
+     "hive": "HKCU", "path": r"Software\Microsoft\Windows\CurrentVersion\Run",
+     "value": "MicrosoftEdgeUpdateCore_*", "verdict": "kapat",
+     "why": "Edge güncelleyici çekirdeği başlangıçta uyanır — güncelleme görevleri zaten var, Run girişi gereksiz",
+     "close": r'reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v MicrosoftEdgeUpdateCore_... /f'},
+    {"id": "st_teams_squirrel", "loc": "run",
+     "hive": "HKCU", "path": r"Software\Microsoft\Windows\CurrentVersion\Run",
+     "value": "com.squirrel.Teams.Teams", "verdict": "kapat",
+     "why": "Teams (eski) otomatik başlangıç — kurulum çatısının (Squirrel) bıraktığı kalıcı giriş",
+     "close": r'reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v com.squirrel.Teams.Teams /f'},
+    {"id": "st_teams_msi", "loc": "run",
+     "hive": "HKLM", "path": r"SOFTWARE\Microsoft\Windows\CurrentVersion\Run",
+     "value": "TeamsMachineInstaller", "verdict": "kapat",
+     "why": "Teams makine-geneli kurulum kancası — işi bitmiş olsa da her önyüklemede ayakta olur",
+     "close": r'reg delete "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run" /v TeamsMachineInstaller /f'},
+    {"id": "st_securityhealth", "loc": "run",
+     "hive": "HKLM", "path": r"SOFTWARE\Microsoft\Windows\CurrentVersion\Run",
+     "value": "SecurityHealth", "verdict": "dokunma",
+     "why": "Windows Güvenliği tepsisi — SİLME (güvenlik bileşeni)",
+     "close": "(dokunma — güvenlik aracı)"},
+    {"id": "st_wl_shell", "loc": "winlogon", "good": "explorer.exe",
+     "hive": "HKLM", "path": r"SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon",
+     "value": "Shell", "verdict": "denetle",
+     "why": "Kabuk tanımı — 'explorer.exe' dışında/sonrasında bir şey varsa OTURUM AÇMA HIJACK'idir",
+     "close": "reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\" /v Shell /t REG_SZ /d explorer.exe /f"},
+    {"id": "st_wl_userinit", "loc": "winlogon", "good": "userinit.exe",
+     "hive": "HKLM", "path": r"SOFTWARE\Microsoft\\Windows NT\CurrentVersion\Winlogon",
+     "value": "Userinit", "verdict": "denetle",
+     "why": "Kullanıcı başlatıcısı — userinit.exe'den sonra virgülle eklenen HER yol gizli başlangıç enjeksiyonudur",
+     "close": "reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\" /v Userinit /t REG_SZ /d \"C:\\Windows\\system32\\userinit.exe,\" /f"},
 ]
 
 # needle -> (hive, path, value) eşlemesi (tarama için hızlı indeks)
@@ -468,6 +579,14 @@ R = {
     # süreç
     "taskkill": re.compile(r'taskkill\s+[^/\n]*/(?:im|IM)\s+([\w.-]+)', re.I),
     "ps_kill": re.compile(r'(?:Stop|Kill)-Process\s+(?:[^\n-]*?-Name\s+)["\']?([\w.-]+\.(?:exe|dll))["\']?', re.I),
+    # x5 katman: WMI abonelik + başlangıç girişi hasadı
+    "wmi_cls": re.compile(r'(__EventFilter|__FilterToConsumerBinding|__EventConsumer|CommandLineEventConsumer'
+                          r'|ActiveScriptEventConsumer|NTEventLogEventConsumer|LogFileEventConsumer'
+                          r'|SMTPEventConsumer|RegistryEventConsumer)'),
+    "reg_del_val": re.compile(r'reg\s+delete\s+"?((?:HKLM|HKCU|HKCR|HKEY_\w+)[\\/][^"\s|]{3,200})"?'
+                              r'[^/&|>\r\n]{0,60}?/v\s+"?([\w .\-#]{2,60})"?', re.I),
+    "ps_rmprop": re.compile(r'Remove-ItemProperty\s+(?:[^;\n]*?-Path\s+)["\']?((?:HKLM|HKCU|HKCR|HKEY_\w+)'
+                             r'[:\\/][^"\';\n]{3,200}?)["\']?\s+(?:[^;\n]*?-Name\s+)["\']?([\w .\-#]{2,60})["\']?', re.I),
     # appx
     "appx_rm": re.compile(r'(?:Remove|Disable)-Appx(?:Provisioned)?Package', re.I),
     "appx_name": re.compile(r'\b((?:Microsoft|Windows|OneNote|LinkedIn|Bing|Skype|Spotify|Disney|Facebook|Instagram|Twitter|TikTok|Netflix|Amazon|Adobe|CyberLink|McAfee|Dolby)\.[A-Za-z][\w]*(?:\.[A-Za-z][\w]*){0,5})\b'),
@@ -693,6 +812,31 @@ def scan_text(text, rel, repo):
     # 19) registry'den görev devre dışı bırakma (TaskCache) — literal görev yolundan
     # (yukarıda task_lit kapsıyor)
 
+    # 18e) x5 KATMAN: WMI ABONELİK hasadı — gizli kalıcılık/telemetri kanalı sınıfları.
+    #      Repos that audit/remove permanent WMI event subscriptions (root\subscription).
+    for m in R["wmi_cls"].finditer(text):
+        v = m.group(1)
+        # yalnız denetim/kaldırma bağlamı: yalnızca sınıfın geçmesi yetmez
+        seg = text[max(0, m.start() - 80):m.end() + 120].lower()
+        if re.search(r"remove|delete|unregister|audit|denetle|enum|get-|find|gizli|persist|kalıcıl|consumer", seg):
+            add("wmi", v, "wmi-audit")
+
+    # 18f) x5 KATMAN: BAŞLANGIÇ hasadı — Run/RunOnce anahtarından SİLİNEN değerler
+    #      (reg delete /v X · Remove-ItemProperty -Name X — yalnız CurrentVersion\Run yolu)
+    for m in R["reg_del_val"].finditer(text):
+        p = norm_reg_path(m.group(1))
+        v = m.group(2).strip()
+        if "currentversion\\run" in p.lower() and hive_of(p) and v:
+            # joker/şablon kalıntısı süz
+            if not re.search(r"[$%{}<>]", v) and 2 <= len(v) <= 60:
+                add("startup", p + "|" + v, "reg-del")
+    for m in R["ps_rmprop"].finditer(text):
+        p = norm_reg_path(m.group(1))
+        v = (m.group(2) or "").strip()
+        if "currentversion\\run" in p.lower() and hive_of(p) and v:
+            if not re.search(r"[$%{}<>]", v) and 2 <= len(v) <= 60:
+                add("startup", p + "|" + v, "ps-rm")
+
     # 20) yöntem etiketleri (repo-düzeyi algoritma imzaları)
     methods = []
     if R["m_wu_kill"].search(text): methods.append("wu_kill")
@@ -703,6 +847,9 @@ def scan_text(text, rel, repo):
     if R["m_smartrm"].search(text): methods.append("smartscreen_kapat")
     if R["m_defender"].search(text): methods.append("defender_kapat")
     if R["m_telemetry"].search(text): methods.append("telemetry_kapat")
+    if R["wmi_cls"].search(text): methods.append("wmi_abonelik_denetle")
+    if re.search(r"(?:reg\s+delete|Remove-ItemProperty)[^\r\n]{0,160}CurrentVersion\\Run", text, re.I):
+        methods.append("baslangic_temizle")
     for mm in methods:
         add("method", mm, rel)
     return out
@@ -1280,6 +1427,58 @@ def merge(min_n=None, dry=False):
     db["ports"] = ports_out
     stats["ports"] = len(ports_out)
 
+    # --- x5: WMI BİLGİ BANKASI + derin hasat (gizli abonelik kanalı) ---
+    db["wmi"] = list(WMI_KNOWLEDGE)
+    wmi_known = {w["cls"].lower() for w in db["wmi"]}
+    for v, info in items_sorted("wmi"):
+        if v.lower() in wmi_known or info["n"] < 3:
+            continue
+        # sınıf adı hijyeni: __Önekli veya *EventConsumer deseni
+        if not re.match(r"^__?[A-Za-z]\w{3,48}$|^[A-Za-z]\w{2,40}EventConsumer$", v):
+            continue
+        db["wmi"].append({"id": "wmi_" + re.sub(r"\W+", "_", v.lower())[:24], "cls": v,
+                          "kind": "consumer", "name": v + " (root\\subscription)",
+                          "why": f"derin analiz: {info['n']} repo bu WMI abonelik sınıfını denetliyor/kaldırıyor",
+                          "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName "
+                                   + v + " | Remove-CimInstance\"",
+                          "deep": True, "repos": info["n"]})
+        wmi_known.add(v.lower())
+        stats["wmi+"] += 1
+
+    # --- x5: BAŞLANGIÇ BİLGİ BANKASI (Run/RunOnce + Winlogon) + derin hasat ---
+    db["startup"] = list(STARTUP_KNOWLEDGE)
+    st_known = set()
+    for s in db["startup"]:
+        stem = s["value"].split("*")[0].lower() if s.get("prefix") else s["value"].lower()
+        st_known.add((s["hive"] + "\\" + s["path"] + "|" + stem))
+    for v, info in items_sorted("startup"):
+        if info["n"] < 2:
+            continue
+        # v = "HKCU\...\CurrentVersion\Run|OneDrive" — repolarda SİLİNEN başlangıç değeri
+        if "|" not in v or "\\" not in v:
+            continue
+        path_, val_ = v.rsplit("|", 1)
+        if "currentversion\\run" not in path_.lower():
+            continue
+        hive_ = hive_of(path_)
+        if not hive_ or not val_ or len(val_) > 60 or re.search(r"[$%{}<>]", val_):
+            continue
+        pth_ = path_.split("\\", 1)[1] if "\\" in path_ else ""
+        stem = val_.split("*")[0].lower()
+        if (hive_ + "\\" + pth_ + "|" + stem) in st_known:
+            continue
+        # değer adı hijyeni: tek kelime/benzeri (komut satırı sızıntısı değil)
+        if not re.match(r"^[A-Za-z0-9][\w .\-#()]{1,58}$", val_):
+            continue
+        db["startup"].append({"id": "st_" + re.sub(r"\W+", "_", (hive_ + "_" + val_).lower())[:28],
+                              "loc": "run", "hive": hive_, "path": pth_, "value": val_,
+                              "verdict": "kapat",
+                              "why": f"derin analiz: {info['n']} repo bu başlangıç girişini söküyor",
+                              "close": f'reg delete "{hive_}\\{pth_}" /v "{val_}" /f',
+                              "deep": True, "repos": info["n"]})
+        st_known.add((hive_ + "\\" + pth_ + "|" + stem))
+        stats["startup+"] += 1
+
     # --- ETW ---
     for v, info in items_sorted("etw"):
         if len(db["etw_autologgers"]) >= 7 + KEEP_TOP["etw"]:
@@ -1381,7 +1580,7 @@ def merge(min_n=None, dry=False):
         stats["m+"] += 1
 
     # _meta güncelle
-    db["_meta"]["version"] = "2.0.0"
+    db["_meta"]["version"] = "2.1.0"
     db["_meta"]["deep_analysis"] = {
         "repos_scanned": load_state().get("done", 0),
         "lines_scanned": load_state().get("lines", 0),
@@ -1394,7 +1593,9 @@ def merge(min_n=None, dry=False):
     print(f"  services={len(db['services'])} tasks={len(db['tasks'])} registry={len(db['registry'])} "
           f"etw={len(db['etw_autologgers'])} drivers={len(db['drivers'])} "
           f"domains={sum(len(v) for v in db['domains'].values() if isinstance(v,list))} "
-          f"appx={len(db.get('appx',[]))} processes={len(db.get('processes',[]))}")
+          f"appx={len(db.get('appx',[]))} processes={len(db.get('processes',[]))} "
+          f"identifiers={len(db.get('identifiers',[]))} ports={len(db.get('ports',[]))} "
+          f"wmi={len(db.get('wmi',[]))} startup={len(db.get('startup',[]))}")
     return stats
 
 # ============================================================================

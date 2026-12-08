@@ -72,7 +72,12 @@ struct Json {
         return def;
     }
     bool get_bool(const std::string& key, bool def = false) const {
-        const Json* j = get(key); return (j && j->is_num()) ? (j->num != 0) : def;
+        const Json* j = get(key);
+        if (!j) return def;
+        if (j->type == Type::Bool) return j->b;        // JSON true/false
+        if (j->is_num()) return j->num != 0;           // 1/0
+        if (j->is_str()) return j->str == "true" || j->str == "1";
+        return def;
     }
     std::vector<std::string> get_str_list(const std::string& key) const {
         std::vector<std::string> out;
@@ -262,6 +267,16 @@ struct AppxSnapshot {
     bool provisioned = false; // kurulum görüntüsünde önceden sağlanmış
 };
 
+// x5: başlangıç girişi — Run/RunOnce anahtarı değeri veya başlangıç klasörü dosyası
+struct StartupSnapshot {
+    std::string hive, path, value, data;   // data = komut satırı / hedef (klasörde: dosya adı)
+};
+
+// x5: WMI kalıcı olay aboneliği (root\subscription)
+struct WmiSnapshot {
+    std::string cls, name;   // cls = sınıf adı, name = abonelik adı
+};
+
 struct WuState {
     bool wuauserv_disabled = false, wuauserv_running = false;
     bool waasmedic_disabled = false, waasmedic_running = false;
@@ -285,6 +300,8 @@ public:
     virtual std::vector<ConnSnapshot> connections() const = 0;
     virtual std::vector<AppxSnapshot> appx() const = 0;
     virtual WuState wu_state() const = 0;
+    virtual std::vector<StartupSnapshot> startup_entries() const = 0;   // x5: başlangıç katmanı
+    virtual std::vector<WmiSnapshot> wmi_subscriptions() const = 0;     // x5: gizli abonelik kanalı
     virtual bool is_admin() const = 0;
 };
 
@@ -297,6 +314,7 @@ struct Db {
     std::vector<JsonPtr> services, tasks, registry, autologgers, drivers, net_class;
     std::vector<JsonPtr> appx_pkgs, processes;   // derin analiz girişleri
     std::vector<JsonPtr> identifiers, ports;     // x4: GDID/kimlik bankası + port bankası
+    std::vector<JsonPtr> startup, wmi;           // x5: başlangıç + WMI abonelik katmanı
     JsonPtr domains, wu_res, thirdparty, svchost_groups;
     std::string error;
     bool load(const fs::path& json_path);   // gömülü dizge veya dosya

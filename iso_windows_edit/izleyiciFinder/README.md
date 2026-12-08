@@ -1,9 +1,12 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER MVP)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER x5)
 
 > **ISO'suz. Çalışan Windows'un üzerinde.** Tüm telemetri/kan emicileri BULUR ve KAPATIR:
 > svchost atfı, servisler, zamanlayıcı, regedit, kernel/ETW, sürücüler, ağ (Wireshark
 > gözlemi), NVIDIA / Visual Studio / Edge / Google / Office telemetrisi, WU geri açma
 > vektörleri.
+> **x5 katmanlar**: başlangıç girişleri (Run/RunOnce + klasörler + Winlogon hijack),
+> WMI kalıcı olay abonelikleri (gizli kanal), GDID/reklam kimliği + adli depolar
+> (Amcache/ShimCache/Prefetch/ActivitiesCache/SRUM), MS/Google port bankası + IP aileleri.
 
 Aynı projenin **ISO hattı** için: üst dizin `isowx/` + `cpp/` (IWX).
 **Tüm yöntemlerin bilgi bankası**: `../yöntemler.md`.
@@ -43,11 +46,15 @@ src/iz.hpp        ortak tipler: JSON, Finding, SystemSnapshot soyutlaması
 src/iz.cpp        JSON parser + gömülü DB yükleyici
 src/collect.cpp   kolektörler: canlı Windows (sc/schtasks/reg/driverquery/logman/
                   netstat/tasklist) + demo mock (Linux test)
-src/find.cpp      bulucular: 9 aile × DB × anlık görüntü → Finding + GOD skoru
-                  (x4: kimlik-avı ailesi — GDID/ADID/SQM/UserAssist bankası)
+                  (x5: Run/RunOnce/Winlogon/Startup-klasör numaralandırma +
+                   WMI root\subscription abonelik denetimi)
+src/find.cpp      bulucular: 11 aile × DB × anlık görüntü → Finding + GOD skoru
+                  (x4: kimlik-avı ailesi — GDID/ADID/SQM/UserAssist bankası;
+                   x5: başlangıç katmanı + WMI gizli abonelik kanalı)
 src/netmon.cpp    ağ sınıflandırıcı (TELEMETRI/NCSI/LLMNR/CRL/BILINMEYEN +
-                  x4 port bankası: 7680 DoSvc P2P · 3544 Teredo · 5355 LLMNR ...)
-                  + canlı döngü
+                  x4 port bankası: 7680 DoSvc P2P · 3544 Teredo · 5355 LLMNR ...;
+                  x5 MS/Google IP aileleri: 13.107.* vortex · 52.114.* Teams ·
+                  142.250.*/172.217.* Google) + canlı döngü
 src/closer.cpp    GOD SSS TIER kapatma motoru: plan üret + uygula + ACL kilidi + bekçi
 src/report.cpp    konsol (renkli) + rapor.json + rapor.html + plan.cmd
 src/web.cpp       mini HTTP sunucu (127.0.0.1, boş port) + /api JSON
@@ -55,12 +62,13 @@ web/panel.html    canlı panel (5 sn'de bir yenilenir)
 tools/embed_db.py DB'yi ikiliye gömer
 tools/iz_deep.py FAZ-5 derin analiz motoru (306k koleksiyon → konsensüs DB)
 tools/maraton.sh  10 saatlik part-part maraton sürücüsü (5000 repo/part)
-data/izleyici_db.json  bilgi bankası v2.0.0 (928 servis · 1.540 görev ·
+data/izleyici_db.json  bilgi bankası v2.1.0 (928 servis · 1.540 görev ·
                         1.885 registry · 63 ETW · 255 sürücü · 12.049 alan adı ·
-                        900 appx · 44 süreç · 6 kimlik (GDID bankası) · 38 port (27 topluluk);
+                        900 appx · 44 süreç · 11 kimlik (GDID + adli depolar) ·
+                        38 port (27 topluluk) · 5 WMI sınıfı · 8 başlangıç girişi;
                         registry cat etiketli: kimlik/reklam/gizlilik —
                         64.465 S-tier repo · 345M satır · 2.05M tespit konsensüsü —
-                        faz-2 maraton (153k repo) sürüyor)
+                        faz-2 x5 maratonu (153k repo · 103k kalan) sürüyor)
 ```
 
 ## Bulguların hükümleri

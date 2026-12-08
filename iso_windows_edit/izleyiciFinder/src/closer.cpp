@@ -114,12 +114,20 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
             add_item(p, "reg",
                      "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient\" /v EnableMulticast /t REG_DWORD /d 0 /f",
                      "LLMNR çok noktaya yayın ad çözümlemesini kapat");
-    // 5b) KİMLİK DÖNDÜRME (x4: GDID/ADID/SQM/UserAssist — bulgu tabanlı)
+    // 5b) KİMLİK DÖNDÜRME (x4: GDID/ADID/SQM/UserAssist + x5: adli depolar — bulgu tabanlı)
     //     (ident: önekli = bilgi bankası bulgusu; reg kaynağı kimlik anahtarları 3. adımda)
     for (auto& f : result.findings)
         if (f.module == "kimlik" && util::starts_with(f.id, "ident:") &&
             f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
             add_item(p, "reg", f.fix, f.title + " — gizli takip kimliğini öldür");
+    // 5d) BAŞLANGIÇ girişleri (x5: Run anahtarları + klasörler + Winlogon hijack)
+    for (auto& f : result.findings)
+        if (f.module == "başlangıç" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
+            add_item(p, "startup", f.fix, f.title + " — başlangıç girişini sök");
+    // 5e) WMI abonelikleri (x5: gizli kanal — komut/betik tüketicileri)
+    for (auto& f : result.findings)
+        if (f.module == "wmi" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
+            add_item(p, "wmi", f.fix, f.title + " — gizli WMI aboneliğini kaldır");
     // 5c) PORT kapatma (x4: kan emici izleyici portları — db.ports kanonu)
     {
         auto& dbp = db.ports;

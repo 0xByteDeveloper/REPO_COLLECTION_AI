@@ -371,7 +371,41 @@ void find_identities(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
         // varlık tespiti: canlı modda reg query (probe); demo'da vanilla=var
         bool present = false;
         bool live = util::contains(snap->label(), "canlı");
-        if (live) {
+        std::string where = j->get_str("where");   // "" (registry) | "file" (x5: adli depo)
+        if (live && where == "file") {
+            // x5: dosya-düzeyi kimlik (Amcache/Prefetch/ActivitiesCache...) — %VAR% genişlet
+            std::string p = key;
+            size_t pa;
+            bool ok_env = true;
+            while ((pa = p.find('%')) != std::string::npos) {
+                size_t pb = p.find('%', pa + 1);
+                if (pb == std::string::npos) break;
+                std::string var = p.substr(pa + 1, pb - pa - 1);
+                const char* v = std::getenv(var.c_str());
+                if (!v) { ok_env = false; break; }
+                p.replace(pa, pb - pa + 1, v);
+            }
+            if (!ok_env) {
+                present = false;
+            } else if (util::contains(p, "*")) {
+                // joker yol (ActivitiesCache L_*\...): üst dizini tara
+                fs::path base = fs::path(p.substr(0, p.find('*'))).parent_path();
+                std::error_code ec;
+                present = fs::exists(base, ec);
+                if (present) {
+                    std::string tail = p.substr(p.find('*') + 1);
+                    while (!tail.empty() && (tail.front() == '\\' || tail.front() == '/'))
+                        tail.erase(0, 1);
+                    present = false;
+                    if (!tail.empty())
+                        for (fs::recursive_directory_iterator it(base, ec), end; it != end && !ec; it.increment(ec))
+                            if (util::contains(it->path().string(), tail)) { present = true; break; }
+                }
+            } else {
+                std::error_code ec;
+                present = fs::exists(p, ec);
+            }
+        } else if (live) {
             // "HKCU\Software\...\Id" -> hive / path / value üçlüsü
             size_t bs1 = key.find('\\');
             size_t bsl = key.rfind('\\');
@@ -401,6 +435,139 @@ void find_identities(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
             f.severity = kind == "rotate" ? 7 : 5;
             f.detail = kind == "rotate" ? "KİMLİK DURUYOR — döndür/sil" : "birikmiş kullanım günlüğü";
             f.fix = reset;
+        }
+        tally(r, f);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 5g) BAŞLANGIÇ KATMANI — Run/RunOnce + klasörler + Winlogon (x5)
+//      Vanilla'da OneDrive/Edge-prelaunch/Teams girişleri; Winlogon hijack denetimi;
+//      canlı modda DB-DIŞI girişler ayrıca ŞÜPHELİ işaretlenir (autoruns etkisi).
+// ---------------------------------------------------------------------------
+void find_startups(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    const auto entries = snap->startup_entries();
+    for (auto& j : db.startup) {
+        std::string loc = j->get_str("loc");
+        std::string value = j->get_str("value");
+        std::string verdict = j->get_str("verdict");
+        bool prefix = j->get_bool("prefix", false);
+        std::string stem = util::contains(value, "*") ? value.substr(0, value.find('*')) : value;
+
+        // (a) winlogon kancaları — değerin KENDİSİ denetlenir (hijack tespiti)
+        if (loc == "winlogon") {
+            RegSnapshot p;
+            p.hive = j->get_str("hive"); p.path = j->get_str("path"); p.value = value;
+            auto res = snap->registry_scan({p});
+            std::string good = j->get_str("good");
+            Finding f;
+            f.module = "başlangıç"; f.id = "st:" + j->get_str("id");
+            f.title = value + " @ " + j->get_str("hive") + "\\" + j->get_str("path");
+            f.source = "winlogon oturum kancası";
+            f.why = j->get_str("why");
+            if (res.empty() || !res[0].exists) {
+                f.verdict = Verdict::BILGI;
+                f.detail = "değer yok — varsayılan bozulmamış";
+            } else if (util::contains(util::lower(res[0].sdata), util::lower(good))) {
+                f.verdict = Verdict::TEMIZ;
+                f.detail = "doğru değerde: " + res[0].sdata;
+            } else {
+                f.verdict = Verdict::KAN_EMICI;
+                f.severity = 9;
+                f.detail = "HIJACK! " + res[0].sdata + " (beklenen: " + good + ")";
+                f.fix = j->get_str("close");
+            }
+            tally(r, f);
+            continue;
+        }
+
+        // (b) run/klasör girişleri — varlık tespiti
+        const StartupSnapshot* hit = nullptr;
+        for (auto& s : entries) {
+            bool m = prefix ? util::starts_with(util::lower(s.value), util::lower(stem))
+                            : util::iequals(s.value, value);
+            if (m && util::iequals(s.hive, j->get_str("hive"))) { hit = &s; break; }
+        }
+        Finding f;
+        f.module = "başlangıç"; f.id = "st:" + j->get_str("id");
+        f.title = value + " @ " + j->get_str("hive") + "\\" + j->get_str("path");
+        f.source = "Run anahtarı";
+        f.why = j->get_str("why");
+        if (!hit) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "giriş yok";
+        } else if (verdict == "kapat") {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = 6;
+            f.detail = "GİRİŞ KURULU — " + hit->data;
+            f.fix = j->get_str("close");
+        } else {  // dokunma
+            f.verdict = Verdict::BILGI;
+            f.detail = "meşru sistem girişi kurulu — DOKUNMA";
+        }
+        tally(r, f);
+    }
+    // (c) DB-DIŞI girişler — canlı sistemde her bilinmeyen başlangıç girişi rapora girer
+    for (auto& s : entries) {
+        bool matched = false;
+        for (auto& j : db.startup) {
+            if (!util::iequals(s.hive, j->get_str("hive"))) continue;
+            std::string value = j->get_str("value");
+            std::string stem = util::contains(value, "*") ? value.substr(0, value.find('*')) : value;
+            bool m = j->get_bool("prefix", false)
+                     ? util::starts_with(util::lower(s.value), util::lower(stem))
+                     : util::iequals(s.value, value);
+            if (m) { matched = true; break; }
+        }
+        if (matched) continue;
+        Finding f;
+        f.module = "başlangıç"; f.id = "st?:" + s.hive + "|" + s.value;
+        f.title = s.value + " @ " + (s.hive == "FOLDER" ? s.path : s.hive + "\\" + s.path);
+        f.source = s.hive == "FOLDER" ? "başlangıç klasörü" : "Run anahtarı";
+        f.verdict = Verdict::SUPHELI;
+        f.severity = 5;
+        f.detail = "DB dışı başlangıç girişi: " + s.data;
+        f.why = "bilgi bankamda yok — bu programın otomatik başlamasına gerçekten ihtiyacın var mı?";
+        f.fix = s.hive == "FOLDER"
+                ? "denetle: explorer \"" + s.path + "\" · kaldır: del \"" + s.data + "\""
+                : "denetle: reg query \"" + s.hive + "\\" + s.path + "\" /v \"" + s.value +
+                  "\" · kaldır: reg delete \"" + s.hive + "\\" + s.path + "\" /v \"" + s.value + "\" /f";
+        tally(r, f);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 5h) WMI KATMANI — kalıcı olay abonelikleri: GİZLİ kan emici kanalı (x5)
+//      Görev Yöneticisi'nde görünmeyen, kurcalanmamış Windows'ta yaln sistem
+//      aboneliği bulunan katman — canlı sistemde fazlası YAKALANIR.
+// ---------------------------------------------------------------------------
+void find_wmi(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    const auto subs = snap->wmi_subscriptions();
+    for (auto& j : db.wmi) {
+        std::string cls = j->get_str("cls");
+        std::string kind = j->get_str("kind");
+        std::vector<const WmiSnapshot*> hits;
+        for (auto& w : subs)
+            if (util::iequals(w.cls, cls) || util::contains(util::lower(w.cls), util::lower(cls)))
+                hits.push_back(&w);
+        Finding f;
+        f.module = "wmi"; f.id = "wmi:" + j->get_str("id");
+        f.title = j->get_str("name");
+        f.source = "gizli abonelik kanalı";
+        f.why = j->get_str("why");
+        if (hits.empty()) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "abonelik yok";
+        } else if (kind == "legit") {
+            f.verdict = Verdict::BILGI;
+            f.detail = "sistem aboneliği kurulu: " + hits[0]->name + " — DOKUNMA";
+        } else {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = kind == "consumer" ? 9 : 7;
+            f.detail = "ABONELİK KURULU (" + std::to_string(hits.size()) + "): " + hits[0]->name;
+            f.fix = j->get_str("close");
         }
         tally(r, f);
     }
@@ -542,10 +709,12 @@ Result run(const std::shared_ptr<SystemSnapshot>& snap) {
     find_services(snap, r);
     find_tasks(snap, r);
     find_registry(snap, r);
-    find_identities(snap, r);   // x4: GDID/kimlik avı katmanı
+    find_identities(snap, r);   // x4: GDID/kimlik avı + x5: adli depolar
     find_etw(snap, r);
     find_drivers(snap, r);
     find_appx(snap, r);
+    find_startups(snap, r);     // x5: başlangıç katmanı (Run/klasör/Winlogon)
+    find_wmi(snap, r);          // x5: gizli WMI abonelik kanalı
     find_net(snap, r);
     find_wu(snap, r);
     find_thirdparty(snap, r);

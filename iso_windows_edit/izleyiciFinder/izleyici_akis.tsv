@@ -1,0 +1,22 @@
+time	process	services	remote	class
+23:47:49	svchost.exe	DiagTrack	settings-win.data.microsoft.com:443	TELEMETRİ
+23:47:49	svchost.exe	DiagTrack	vortex.data.microsoft.com:443	TELEMETRİ
+23:47:49	svchost.exe	UsoSvc,wuauserv	fe3.delivery.mp.microsoft.com:443	TELEMETRİ
+23:47:49	svchost.exe	DoSvc	do.dsp.mp.microsoft.com:443	WU/DO
+23:47:49	svchost.exe	NvTelemetryContainer	telemetry.nvidia.com:443	ÜÇÜNCÜ PARTİ (nvidia)
+23:47:49	msedge.exe		edge.microsoft.com:443	ÜÇÜNCÜ PARTİ (edge)
+23:47:49	svchost.exe	NlaSvc	www.msftconnecttest.com:80	NCSI
+23:47:49	svchost.exe	NlaSvc	224.0.0.252:5355	LLMNR
+23:47:49	svchost.exe		ctldl.windowsupdate.com:80	CRL/OCSP
+23:47:49	svchost.exe	DPS,DiagTrack	13.107.4.50:443	MS — telemetri/uç nokta (vortex ailesi) · kesin atıf: izleyici izle --atama
+time	process	services	remote	class
+23:47:58	svchost.exe	DiagTrack	settings-win.data.microsoft.com:443	TELEMETRİ
+23:47:58	svchost.exe	DiagTrack	vortex.data.microsoft.com:443	TELEMETRİ
+23:47:58	svchost.exe	UsoSvc,wuauserv	fe3.delivery.mp.microsoft.com:443	TELEMETRİ
+23:47:58	svchost.exe	DoSvc	do.dsp.mp.microsoft.com:443	WU/DO
+23:47:58	svchost.exe	NvTelemetryContainer	telemetry.nvidia.com:443	ÜÇÜNCÜ PARTİ (nvidia)
+23:47:58	msedge.exe		edge.microsoft.com:443	ÜÇÜNCÜ PARTİ (edge)
+23:47:58	svchost.exe	NlaSvc	www.msftconnecttest.com:80	NCSI
+23:47:58	svchost.exe	NlaSvc	224.0.0.252:5355	LLMNR
+23:47:58	svchost.exe		ctldl.windowsupdate.com:80	CRL/OCSP
+23:47:58	svchost.exe	DPS,DiagTrack	13.107.4.50:443	MS — telemetri/uç nokta (vortex ailesi) · kesin atıf: izleyici izle --atama

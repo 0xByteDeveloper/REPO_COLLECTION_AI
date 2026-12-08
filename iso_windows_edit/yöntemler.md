@@ -506,6 +506,79 @@ konsensüsü de bankaya işlenir (DERİN-BLOK satırları).
 
 ---
 
+## 12D. x5 KATMAN — BAŞLANGIÇ + WMI GİZLİ ABONELİKLER + ADLİ DEPOLAR
+
+**Soru (kullanıcı):** "görev zamanlayıcı **başlatıcı** services svchost taki
+ve microsoftun kan emici izleyici portları (google ve windowsunda) ve diğer
+tüm herşey dahil bu kan emicileri tespit edecek yöntemleri bulup ekliyosun
+demi? ... GDID ve benzeri takip mekanizmalarını falan hepsini bul."
+
+**Cevap: x5 katmanı.** x4 kimliği ve portu yakalıyordu; x5 kalan ÜÇ gizli
+yüzeyi kapatır: oturum açılışında ayağa kalkanlar (başlangıç), Görev
+Yöneticisi'nde görünmeyen olay abonelikleri (WMI) ve "kapat" düğmesi olmayan
+birikim depoları (adli depolar).
+
+### 12D.1 Başlangıç katmanı (`db.startup` + find_startups + collect)
+
+- **Konumlar** (canlı numaralandırma): `HKCU\...\CurrentVersion\Run`,
+  `RunOnce`, `HKLM` (64+Wow6432Node) karşılıkları, kullanıcı + ortak
+  **başlangıç klasörleri** (APPDATA/ProgramData), `Winlogon` kancaları.
+- **Curated kanon (8 giriş)**: OneDrive, MicrosoftEdgeAutoLaunch_* (Edge
+  prelaunch — joker-hash son ekli), MicrosoftEdgeUpdateCore_*,
+  com.squirrel.Teams.Teams, TeamsMachineInstaller → **kapat**;
+  SecurityHealth → **dokunma** (güvenlik); Winlogon\Shell + \Userinit →
+  **hijack denetimi** (beklenen: `explorer.exe` / `userinit.exe` — sonrasına
+  eklenen HER şey oturum açma enjeksiyonudur, severity 9).
+- **DB dışı girişler**: canlı sistemde bilgi bankasında olmayan her başlangıç
+  girişi ŞÜPHELİ raporlanır (Sysinternals Autoruns etkisi) — "bu programın
+  otomatik başlamasına gerçekten ihtiyacın var mı?"
+- **Derin hasat** (iz_deep.py 18f): `reg delete "...CurrentVersion\Run" /v X`
+  ve `Remove-ItemProperty -Path ...Run -Name X` desenleri → repolarda
+  SİLİNEN başlangıç değerleri; konsensüs n≥2 ile DB'ye `kapat` girdisi olur.
+
+### 12D.2 WMI kalıcı olay abonelikleri (`db.wmi` + find_wmi)
+
+Gizli kanal: `root\subscription` ad uzayında FİLTRE → BAĞ → TÜKETİCİ
+zinciri. Kurcalanmamış Windows'ta yaln `SCM Event Log Filter` (sistem)
+bulunur — bu dürüst model demo'ya da aynen yansır (vanilla ≠ hijack'li).
+
+- `__EventFilter` (tetikleyici) · `__FilterToConsumerBinding` (kurulum kanıtı)
+- `CommandLineEventConsumer` (WMI olayı **komut çalıştırır** — APT favorisi,
+  severity 9) · `ActiveScriptEventConsumer` (JScript/VBScript çalıştırır)
+- Canlı toplama: `Get-CimInstance -Namespace root/subscription` sınıf sınıf;
+  kapatma: `Remove-CimInstance` (SCM hariç korunur).
+
+### 12D.3 Adli depolar — "kapat" düğmesi olmayanlar (`db.identifiers` + where:file)
+
+| Depo | Neyi saklar | Hüküm |
+|---|---|---|
+| Amcache.hve | Çalıştırılan her programın SHA1 + ilk çalıştırma zamanı | clear (sil — yeniden doğar) |
+| ShimCache (AppCompatCache) | Çalıştırılabilir dosya yolları + kayıt zamanı | clear (değer silinir) |
+| ActivitiesCache.db | Zaman Çizelgesi: hangi dosya/uygulama ne zaman | clear (+EnableActivityFeed=0) |
+| SRUM (SRUDB.dat) | Uygulama başına ağ/batarya kullanımı 30 gün | rapor (çalışırken silinemez) |
+| Prefetch | Program yükleme desenleri | clear (+EnablePrefetcher=0) |
+
+Dosya-düzeyi kimlikler için `where:file` bayrağı: canlı modda `%VAR%`
+genişletmesi + `fs::exists` (joker yollar üst dizin taramasıyla çözülür).
+
+### 12D.4 Ağ: MS/Google IP aileleri (netmon x5)
+
+Wireshark'ta "kaynağı belirsiz" görünen ham IP'lere sahiplik ataması:
+`13.107.*` (vortex ailesi uçları) · `52.113/114.*` (Teams/Skype medya) ·
+`157.55/56.*` (MSOCDN) · `20.190/191.*` (WNS) · Google: `142.250.*`,
+`172.217.*`, `216.58.*`, `74.125.*` (FCM) ... Etiket "muhtemel" taşır;
+kesin atıf süreçten gelir (`izleyici izle --atama`).
+
+### 12D.5 x5'te yakalanan motor hataları
+
+- `Json::get_bool` JSON `true` tipini okumuyordu (yalnız sayı) →
+  `MicrosoftEdgeAutoLaunch_*` prefix eşleşmesi sessizce başarısız, giriş
+  "DB dışı" sanılıyordu → get_bool tipi-polimorf düzeltildi (Bool/Num/Str).
+- ShimCache kimlik anahtarı değer-adı ayrıştırması için tam yol+değer
+  biçimine taşındı (`...\AppCompatCache\AppCompatCache`).
+
+---
+
 ## 13. ISO HATTI (IWX) — iso editleme + canlı Windows'u ISO'ya paketleme
 
 ### 13.1 Var olan ISO'yu editleme

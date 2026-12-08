@@ -1,7 +1,7 @@
 {
  "_meta": {
   "name": "IZLEYICI DB — kan emici bilgi bankası",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "izleyiciFinder: Windows'taki (ISO'suz, CANLI sistem) tum telemetri/kan emici ailelerinin tespit+kapatma bilgisi. Kaynak: 306.872 repo koleksiyonu (REPO_COLLECTION_AI/iso_windows_edit/repo_collection) + elle kureleme.",
   "categories": [
    "services",
@@ -58915,6 +58915,50 @@
    "kind": "rapor",
    "why": "Lisans tanımlayıcısı — telemetri paketlerinde cihaz eşlemesi için kullanılır; değiştirilemez.",
    "reset": "(silme — aktivasyon bozulur)"
+  },
+  {
+   "id": "amcache",
+   "name": "Amcache.hve — program çalıştırma envanteri",
+   "key": "C:\\Windows\\appcompat\\Programs\\Amcache.hve",
+   "where": "file",
+   "kind": "clear",
+   "why": "Çalıştırılan HER programın ilk çalıştırma zamanını SHA1 hash'iyle kaydeder — adli telemetri deposu; kapatma düğmesi yok, ancak silinebilir (kovan bir sonraki yazımda yeniden doğar).",
+   "reset": "takeown /f \"C:\\Windows\\appcompat\\Programs\\Amcache.hve\" & icacls ... /grant Administrators:F & del /f (yeniden dolar — periyodik temizlik)"
+  },
+  {
+   "id": "shimcache",
+   "name": "ShimCache (AppCompatCache) — dosya yürütme izi",
+   "key": "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\AppCompatCache\\AppCompatCache",
+   "kind": "clear",
+   "why": "Çalıştırılabilir dosya yollarını+kayıt zamanlarını ikili blobta saklar — adli analiz ikinci durağı; Windows'un kendisi için de çalıştığından yalnızca içerik silinir.",
+   "reset": "powershell -c \"Remove-ItemProperty -Path 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\AppCompatCache' -Name AppCompatCache -ErrorAction SilentlyContinue\"  (yeniden dolar)"
+  },
+  {
+   "id": "activitiescache",
+   "name": "ActivitiesCache.db — Zaman Çizelgesi deposu",
+   "key": "%LOCALAPPDATA%\\ConnectedDevicesPlatform\\L_*\\ActivitiesCache.db",
+   "where": "file",
+   "kind": "clear",
+   "why": "Hangi dosyayı/uygulamayı ne zaman kullandığını buluta bağlı cihazlar platformuna yazan SQLite deposu (Etkinlik Geçmişi/Timeline). EnableActivityFeed=0 kapatır; birikmiş dosya silinir.",
+   "reset": "powershell -c \"Get-ChildItem $env:LOCALAPPDATA\\ConnectedDevicesPlatform -Recurse -Filter ActivitiesCache.db | Remove-Item -Force\""
+  },
+  {
+   "id": "srum",
+   "name": "SRUM (SRUDB.dat) — kaynak kullanım kayıtçısı",
+   "key": "C:\\Windows\\System32\\sru\\SRUDB.dat",
+   "where": "file",
+   "kind": "rapor",
+   "why": "Her uygulamanın ağ/shell/batarya kullanımını 30 gün saklar — süreç-düzeyi davranış telemetrisi; çalışan sistemde silinemez (kilitli), yalnızca rapor.",
+   "reset": "(rapor — silme: dosya kilitli; ancak ESRV günlükleri sınırlı tutulur)"
+  },
+  {
+   "id": "prefetch",
+   "name": "Prefetch — program çalışma profili",
+   "key": "C:\\Windows\\Prefetch",
+   "where": "file",
+   "kind": "clear",
+   "why": "Çalışan programların yükme desenlerini .pf dosyalarında tutar — hangi programın ne sıklıkla çalıştığının kanıtı; EnablePrefetcher=0 ile devre dışı kalır (önyükleme biraz yavaşlar).",
+   "reset": "reg add \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters\" /v EnablePrefetcher /t REG_DWORD /d 0 /f & del /f /q C:\\Windows\\Prefetch\\*.pf"
   }
  ],
  "ports": [
@@ -59321,6 +59365,134 @@
    "why": "3 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
    "deep": true,
    "repos": 3
+  }
+ ],
+ "wmi": [
+  {
+   "id": "wmi_filter",
+   "cls": "__EventFilter",
+   "kind": "filter",
+   "name": "__EventFilter (root\\subscription)",
+   "why": "Kalıcı WMI olay FİLTRESİ — 'şu olay olursa' tetikleyicisi; gizli aboneliğin 1. halkası (normal kullanıcı oturumunda hiç beklenmez)",
+   "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName __EventFilter | Where-Object Name -ne 'SCM Event Log Filter' | Remove-CimInstance\""
+  },
+  {
+   "id": "wmi_binding",
+   "cls": "__FilterToConsumerBinding",
+   "kind": "binding",
+   "name": "__FilterToConsumerBinding (root\\subscription)",
+   "why": "Filtreyi tüketiciye bağlayan kayıt — aboneliğin KURULMUŞ olduğunun kanıtı (tek başına zararsız, ikilisiyle anlamlı)",
+   "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName __FilterToConsumerBinding | Remove-CimInstance\""
+  },
+  {
+   "id": "wmi_cmdconsumer",
+   "cls": "CommandLineEventConsumer",
+   "kind": "consumer",
+   "name": "CommandLineEventConsumer (root\\subscription)",
+   "why": "WMI olayı KOMUT ÇALIŞTIRIR — APT kitlerinin en sevdiği gizli kalıcılık/telemetri mekanizması; temiz Windows'ta nadiren bulunur, görürsen incele",
+   "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName CommandLineEventConsumer | Remove-CimInstance\""
+  },
+  {
+   "id": "wmi_scriptconsumer",
+   "cls": "ActiveScriptEventConsumer",
+   "kind": "consumer",
+   "name": "ActiveScriptEventConsumer (root\\subscription)",
+   "why": "WMI olayı JScript/VBScript çalıştırır — görünmez betik yürütme kanalı (reklam yazılımlarının da favorisi)",
+   "close": "powershell -c \"Get-CimInstance -Namespace root/subscription -ClassName ActiveScriptEventConsumer | Remove-CimInstance\""
+  },
+  {
+   "id": "wmi_scm",
+   "cls": "SCM Event Log Filter",
+   "kind": "legit",
+   "name": "SCM Event Log Filter (sistem)",
+   "why": "Windows'un kendi servis denetim aboneliği — SİLME (referans: hangi filtreler sistem, hangisi gizli, ayırt etmek için listede tutulur)",
+   "close": "(silme — sistem bileşeni)"
+  }
+ ],
+ "startup": [
+  {
+   "id": "st_onedrive",
+   "loc": "run",
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "value": "OneDrive",
+   "verdict": "kapat",
+   "why": "OneDrive otomatik başlangıç — bulut senkron istemcisi ayakta kalkar; telemetri ailesiyle sürekli bağlantıda",
+   "close": "reg delete \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\" /v OneDrive /f"
+  },
+  {
+   "id": "st_edge_autolaunch",
+   "loc": "run",
+   "prefix": true,
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "value": "MicrosoftEdgeAutoLaunch_*",
+   "verdict": "kapat",
+   "why": "Edge'in arka planda ÖNCEDEN AÇILMASI (prelaunch) — oturum açar açmaz reklam/metrics kanalı ayakta olur",
+   "close": "reg delete \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\" /v MicrosoftEdgeAutoLaunch_... /f"
+  },
+  {
+   "id": "st_edge_update",
+   "loc": "run",
+   "prefix": true,
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "value": "MicrosoftEdgeUpdateCore_*",
+   "verdict": "kapat",
+   "why": "Edge güncelleyici çekirdeği başlangıçta uyanır — güncelleme görevleri zaten var, Run girişi gereksiz",
+   "close": "reg delete \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\" /v MicrosoftEdgeUpdateCore_... /f"
+  },
+  {
+   "id": "st_teams_squirrel",
+   "loc": "run",
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "value": "com.squirrel.Teams.Teams",
+   "verdict": "kapat",
+   "why": "Teams (eski) otomatik başlangıç — kurulum çatısının (Squirrel) bıraktığı kalıcı giriş",
+   "close": "reg delete \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\" /v com.squirrel.Teams.Teams /f"
+  },
+  {
+   "id": "st_teams_msi",
+   "loc": "run",
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "value": "TeamsMachineInstaller",
+   "verdict": "kapat",
+   "why": "Teams makine-geneli kurulum kancası — işi bitmiş olsa da her önyüklemede ayakta olur",
+   "close": "reg delete \"HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\" /v TeamsMachineInstaller /f"
+  },
+  {
+   "id": "st_securityhealth",
+   "loc": "run",
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "value": "SecurityHealth",
+   "verdict": "dokunma",
+   "why": "Windows Güvenliği tepsisi — SİLME (güvenlik bileşeni)",
+   "close": "(dokunma — güvenlik aracı)"
+  },
+  {
+   "id": "st_wl_shell",
+   "loc": "winlogon",
+   "good": "explorer.exe",
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+   "value": "Shell",
+   "verdict": "denetle",
+   "why": "Kabuk tanımı — 'explorer.exe' dışında/sonrasında bir şey varsa OTURUM AÇMA HIJACK'idir",
+   "close": "reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\" /v Shell /t REG_SZ /d explorer.exe /f"
+  },
+  {
+   "id": "st_wl_userinit",
+   "loc": "winlogon",
+   "good": "userinit.exe",
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\\\Windows NT\\CurrentVersion\\Winlogon",
+   "value": "Userinit",
+   "verdict": "denetle",
+   "why": "Kullanıcı başlatıcısı — userinit.exe'den sonra virgülle eklenen HER yol gizli başlangıç enjeksiyonudur",
+   "close": "reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\" /v Userinit /t REG_SZ /d \"C:\\Windows\\system32\\userinit.exe,\" /f"
   }
  ]
 }

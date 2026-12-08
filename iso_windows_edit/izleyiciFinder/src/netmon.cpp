@@ -66,6 +66,39 @@ std::string classify_remote(const std::string& host_or_ip) {
     if (util::starts_with(h, "10.") || util::starts_with(h, "192.168.") ||
         util::contains(h, "127.0.0.1") || util::starts_with(h, "169.254."))
         return "temiz";   // yerel ağ — raporlama dışı
+    // 2b) x5: MS/Google IP blokları — Wireshark'ta "kaynağı belirsiz" görünen
+    //     ham IP'lere sahiplik ata (yayımlanmış servis aralıkları; kesin değil:
+    //     etiket 'muhtemel' taşır, kesin atıf süreçten gelir)
+    static const struct { const char* pfx; const char* label; } IP_FAM[] = {
+        {"13.107.", "MS — telemetri/uç nokta (vortex ailesi)"},
+        {"13.104.", "MS — Office 365"},
+        {"52.114.", "MS — Skype/Teams medya"},
+        {"52.113.", "MS — Skype/Teams medya"},
+        {"157.55.", "MS — MSOCDN/telemetri"},
+        {"157.56.", "MS — MSOCDN"},
+        {"65.55.", "MS — MSN/eski telemetri"},
+        {"64.4.", "MS — MSN"},
+        {"40.90.", "MS — Exchange/O365"},
+        {"23.103.", "MS — Exchange/O365"},
+        {"20.190.", "MS — WNS anlık bildirim"},
+        {"20.191.", "MS — WNS anlık bildirim"},
+        {"142.250.", "Google — arama/reklam"},
+        {"172.217.", "Google — arama/reklam"},
+        {"216.58.", "Google — arama/reklam"},
+        {"74.125.", "Google — FCM/anlık"},
+        {"173.194.", "Google — FCM/anlık"},
+        {"108.177.", "Google — FCM/anlık"},
+    };
+    if (util::starts_with(host, "13.") || util::starts_with(host, "20.") ||
+        util::starts_with(host, "52.") || util::starts_with(host, "157.") ||
+        util::starts_with(host, "65.") || util::starts_with(host, "64.") ||
+        util::starts_with(host, "40.") || util::starts_with(host, "23.") ||
+        util::starts_with(host, "142.") || util::starts_with(host, "172.") ||
+        util::starts_with(host, "216.") || util::starts_with(host, "74.") ||
+        util::starts_with(host, "173.") || util::starts_with(host, "108."))
+        for (auto& ifam : IP_FAM)
+            if (util::starts_with(host, ifam.pfx))
+                return std::string(ifam.label) + " · kesin atıf: izleyici izle --atama";
     // 3b) PORT sınıflandırması (x4: kan emici izleyici portları — db.ports)
     //     "13.107.4.50:443" biçiminde IP:port'ta port, sınıfı belirler
     //     (host'tan port daha önce koparıldı — ham h'den oku)

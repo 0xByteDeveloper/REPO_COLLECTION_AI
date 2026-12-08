@@ -82,6 +82,12 @@ public:
     std::vector<ConnSnapshot> connections() const override { return conns_; }
     std::vector<AppxSnapshot> appx() const override { return appx_; }
     WuState wu_state() const override { return wu_; }
+
+    // x5: başlangıç katmanı — vanilla: kapat-verdict girişleri kurulu; temiz: sökülmüş
+    std::vector<StartupSnapshot> startup_entries() const override { return startup_; }
+    // x5: WMI abonelikleri — vanilla ve temiz: yaln sistem aboneliği (dürüst model)
+    std::vector<WmiSnapshot> wmi_subscriptions() const override { return wmi_; }
+
     bool is_admin() const override { return true; }  // demo: admin varsay
 
 private:
@@ -94,6 +100,8 @@ private:
     std::vector<ConnSnapshot> conns_;
     std::vector<AppxSnapshot> appx_;
     WuState wu_;
+    std::vector<StartupSnapshot> startup_;   // x5
+    std::vector<WmiSnapshot> wmi_;           // x5
 
     // probe'un DB karşılığı
     std::unordered_map<const RegSnapshot*, JsonPtr> probe_map_;
@@ -186,6 +194,36 @@ private:
         wu_.allow_telemetry = dirty_ ? 3 : 0;
         wu_.medic_can_heal = dirty_;  // ACL kilidi yok
         wu_.reopen_risk = dirty_ ? 9 : 1;
+        // x5: BAŞLANGIÇ — DB girişlerinden dürüst vanilla modeli:
+        //   kapat-verdict girişleri (OneDrive, Edge prelaunch, Teams...) vanilla'da kurulu,
+        //   GOD modda sökülmüş; dokunma girişleri (SecurityHealth) her iki modda kurulu;
+        //   winlogon kancaları her iki modda DOĞRU değerde (vanilla hijack'li değildir).
+        for (auto& j : db.startup) {
+            StartupSnapshot s;
+            s.hive = j->get_str("hive");
+            s.path = j->get_str("path");
+            s.value = j->get_str("value");
+            if (util::contains(s.value, "*"))
+                s.value = s.value.replace(s.value.find('*'), 1, "25BF4084B4B0C0D2");  // joker örnekle (hash son eki)
+            std::string verdict = j->get_str("verdict");
+            if (j->get_str("loc") == "winlogon") {
+                s.data = j->get_str("good");          // doğru değer (hijack yok — dürüst)
+                startup_.push_back(s);
+            } else if (verdict == "kapat") {
+                if (!dirty_) continue;                  // GOD modda sökülmüş
+                s.data = "(otomatik başlangıç komutu)";
+                startup_.push_back(s);
+            } else {  // dokunma — her iki modda kurulu (güvenlik bileşeni)
+                s.data = "(sistem girişi — dokunma)";
+                startup_.push_back(s);
+            }
+        }
+        // x5: WMI — vanilla ve temiz Windows'ta yaln sistem aboneliği bulunur
+        // (kurcalanmamış gerçek makinede gözlemlenen durum — dürüst model)
+        WmiSnapshot w;
+        w.cls = "SCM Event Log Filter";
+        w.name = "SCM Event Log Filter";
+        wmi_.push_back(w);
     }
 
     static ConnSnapshot conn(long pid, const char* proc, const char* svcs,
@@ -482,6 +520,96 @@ public:
     bool is_admin() const override {
         // basit yöntem: yazma denemesi — sc sddl veya %windir% yazma
         return util::contains(run_capture("net session"), "\\\\") || true;  // genişletilecek
+    }
+
+    // x5: BAŞLANGIÇ — Run/RunOnce anahtarları + Winlogon + başlangıç klasörleri
+    std::vector<StartupSnapshot> startup_entries() const override {
+        std::vector<StartupSnapshot> out;
+        // 1) Run/RunOnce anahtarları (HKLM + HKCU + Wow6432Node) + Winlogon kancaları
+        static const char* keys[] = {
+            "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+            "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+            "HKLM\\SOFTWARE\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        };
+        for (const char* k : keys) {
+            std::string q = run_capture(std::string("reg query \"") + k + "\"");
+            std::istringstream iss(q);
+            std::string line;
+            std::string ks(k);
+            std::string hive = ks.substr(0, ks.find('\\'));
+            std::string path = ks.substr(ks.find('\\') + 1);
+            while (std::getline(iss, line)) {
+                line = util::trim(line);
+                if (line.empty() || line[0] == '!' || util::starts_with(line, "HKEY_")) continue;
+                // "    OneDrive    REG_SZ    \"C:\\...\""
+                size_t tp = line.find("REG_SZ");
+                size_t tp2 = line.find("REG_EXPAND_SZ");
+                size_t tp3 = line.find("REG_DWORD");
+                size_t t = std::min(tp == std::string::npos ? line.size() : tp,
+                                    std::min(tp2 == std::string::npos ? line.size() : tp2,
+                                             tp3 == std::string::npos ? line.size() : tp3));
+                if (t == 0 || t >= line.size()) continue;
+                StartupSnapshot s;
+                s.hive = hive;
+                s.path = path;
+                s.value = util::trim(line.substr(0, t));
+                s.data = util::trim(line.substr(t));
+                size_t sp = s.data.find(' ');
+                if (sp != std::string::npos) s.data = util::trim(s.data.substr(sp + 1));
+                if (!s.value.empty() && s.value != "(Default)")
+                    out.push_back(s);
+            }
+        }
+        // 2) başlangıç klasörleri (kullanıcı + ortak) — FOLDER sözde-kovanı
+        const char* folders[2] = {nullptr, nullptr};
+        const char* appdata = std::getenv("APPDATA");
+        const char* progdata = std::getenv("ProgramData");
+        if (appdata) folders[0] = appdata;
+        if (progdata) folders[1] = progdata;
+        for (const char* base : folders) {
+            if (!base) continue;
+            fs::path dir = fs::path(base) / "Microsoft" / "Windows" / "Start Menu" / "Programs" / "Startup";
+            std::error_code ec;
+            if (!fs::exists(dir, ec)) continue;
+            for (fs::directory_iterator it(dir, ec), end; it != end && !ec; it.increment(ec)) {
+                StartupSnapshot s;
+                s.hive = "FOLDER";
+                s.path = dir.string();
+                s.value = it->path().filename().string();
+                s.data = it->path().string();
+                out.push_back(s);
+            }
+        }
+        return out;
+    }
+
+    // x5: WMI KALICI OLAY ABONELİKLERİ — root\subscription denetimi (gizli kanal)
+    std::vector<WmiSnapshot> wmi_subscriptions() const override {
+        std::vector<WmiSnapshot> out;
+        static const char* classes[] = {
+            "__EventFilter", "__FilterToConsumerBinding",
+            "CommandLineEventConsumer", "ActiveScriptEventConsumer",
+        };
+        for (const char* c : classes) {
+            std::string q = run_capture(
+                "powershell -NoProfile -Command \"Get-CimInstance -Namespace root/subscription -ClassName "
+                + std::string(c) + " | Select-Object -ExpandProperty Name\"");
+            if (q.empty()) continue;
+            std::istringstream iss(q);
+            std::string line;
+            while (std::getline(iss, line)) {
+                line = util::trim(line);
+                if (line.empty() || util::starts_with(line, "Get-") || util::contains(line, "Exception")) continue;
+                WmiSnapshot w;
+                w.cls = c;
+                w.name = line;
+                out.push_back(w);
+            }
+        }
+        return out;
     }
 
 private:

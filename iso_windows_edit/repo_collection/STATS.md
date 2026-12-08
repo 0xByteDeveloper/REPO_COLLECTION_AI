@@ -114,3 +114,39 @@ DisableWindowsConsumerFeatures 1,041 · SilentInstalledApps 1,020 ·
 TailoredExperiences 971 · BingSearch 881 · AllowCortana 867 · ActivityFeed 839.
 DB final: **1,885 registry (40 kimlik/reklam/gizlilik etiketli) · 38 port (27 topluluk konsensusu)**.
 `bul --demo` **5,320 kan emici** · `bul --temiz` **0 kan emici · 100/100**.
+
+## x5 KATMAN — baslangic + WMI gizli abonelikler + adli depolar (2026-12-09)
+
+Kullanici kapsam denetimi ("baslatıcı, svchost, portlar, GDID ve benzerleri
+hepsi dahil mi?") uzerine uc gizli yuzey daha kapandi:
+
+- **Baslangic katmani (db.startup, 8 curated + derin hasat)**: Run/RunOnce
+  anahtarlari (HKLM+HKCU+Wow6432Node), baslangic klasorleri, Winlogon
+  hijack denetimi (Shell/Userinit). Vanilla'da OneDrive + Edge prelaunch +
+  Edge updater + Teams x2 girisleri YAKALANDI (onceki motor hicbirini
+  gormuyordu). DB disi girisler canli sistemde SUHELI raporlanir
+  (Autoruns etkisi).
+- **WMI kalici olay abonelikleri (db.wmi, 5 sinif)**: __EventFilter,
+  __FilterToConsumerBinding, CommandLineEventConsumer (komut calistirir —
+  APT favorisi, severity 9), ActiveScriptEventConsumer + SCM referansi.
+  Gorev Yoneticisi'nde gorunmeyen gizli kanal.
+- **Adli depolar (identifiers 6 -> 11)**: Amcache.hve, ShimCache,
+  ActivitiesCache.db, SRUM, Prefetch — "kapat" dugmesi olmayan telemetri
+  birikim depolari (where:file ile dosya-duzeyi varlik kontrolu).
+- **Ag (netmon x5)**: MS/Google IP aileleri (13.107.* vortex, 52.113/114.*
+  Teams, 157.55/56.*, 20.190/191.* WNS, 142.250.*/172.217.*/216.58.*/74.125.*
+  Google) — ham IP'ler artik "BILINMEYEN" degil sahiplik etiketli.
+
+**x5'te yakalanan motor hatasi**: `Json::get_bool` JSON `true` tipini
+okumuyordu — prefix eslesmesi (MicrosoftEdgeAutoLaunch_*) sessizce basarisiz
+olup giris "DB disi" saniliyordu. Tip-polimorf duzeltme yapildi.
+
+DB v2.1.0 uretimi: **928 servis · 1,540 gorev · 1,885 registry · 63 ETW ·
+255 surucu · 12,049 alan adi · 900 appx · 44 surec · 11 kimlik · 38 port ·
+5 WMI sinifi · 8 baslangic girisi**
+
+`bul --demo` (vanilla): **5,329 kan emici / 0-100** ·
+`bul --temiz`: **0 kan emici / 100-100 (TUM KAN EMICILER KAPALI)**
+
+Tier-2 maratonu (score>=10, 153,255 repo) x5 motoruyla yeniden basladi:
+103,331 repo kaldi, 10 saatlik budget, her part 5,000 repo (her satir).
