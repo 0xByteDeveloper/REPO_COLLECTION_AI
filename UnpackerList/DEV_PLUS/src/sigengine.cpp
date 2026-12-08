@@ -99,6 +99,11 @@ std::string normalizeFamily(const std::string& sigName) {
         return up;
     }
     if (low.rfind("die ", 0) == 0) low = low.substr(4);
+    // AVENGERS (95-depo denetimi): FFRI rce_label_convert.json artık eş adları
+    if (low.find("vfp&exenc") != std::string::npos || low.find("vfpexenc") != std::string::npos) return "vfpexeNc";
+    if (low.find("1337 exe crypter") != std::string::npos || low.find("exe cryptor") != std::string::npos) return "EXE Cryptor";
+    if (low.find("stelth pe") != std::string::npos) return "Stealth PE";
+    if (low.find("berio") != std::string::npos) return "BeRo";
     for (const auto& e : FAMILY_DICT)
         if (low.find(e.needle) != std::string::npos) return e.family;
     std::string cut = sigName;
@@ -171,6 +176,11 @@ int SigEngine::load(const std::string& path) {
     while (fgets(line, sizeof line, f)) {
         std::string s(line);
         while (!s.empty() && (s.back() == '\n' || s.back() == '\r' || s.back() == ' ')) s.pop_back();
+        // AVENGERS (neoz db/parser.rs:48): UTF-8 BOM'u soy — BOM'lu userdb
+        // kayıtların ilk satırı sessizce düşürülüyordu
+        if (s.size() >= 3 && (unsigned char)s[0] == 0xEF && (unsigned char)s[1] == 0xBB &&
+            (unsigned char)s[2] == 0xBF)
+            s.erase(0, 3);
         if (s.empty() || s[0] == ';') {
             if (s.rfind("; src=", 0) == 0) src = s.substr(6);
             else if (s.rfind("; format", 0) == 0) {
@@ -205,7 +215,10 @@ int SigEngine::load(const std::string& path) {
                 size_t j = i;
                 while (j < hexpart.size() && hexpart[j] != ' ') ++j;
                 if (j > i) {
-                    if (!hexToken(hexpart.substr(i, j - i), t)) badTok = true;  // v2: bozuk token → imza reddi
+                    std::string tok = hexpart.substr(i, j - i);
+                    // AVENGERS (neoz db/parser.rs:173-174): tek '?' tam joker sayılır
+                    if (tok == "?") newToks.push_back(tokEncode(0x00, 0xFF));
+                    else if (!hexToken(tok, t)) badTok = true;  // v2: bozuk token → imza reddi
                     else newToks.push_back(t);
                 }
                 i = j;
@@ -301,8 +314,17 @@ void SigEngine::walk(const Node* root, const uint8_t* d, size_t n, size_t startO
 std::vector<Match> SigEngine::matchEP(const BinaryInfo& bin) const {
     std::vector<Match> out;
     const auto& d = bin.data;
-    if (bin.entryFileOff == (uint64_t)-1 || bin.entryFileOff >= d.size()) return out;
-    walk(epRoot_.get(), d.data(), d.size(), (size_t)bin.entryFileOff,
+    // AVENGERS (packing-box exe/msdos.py:24-43): MS-DOS EP hesabı —
+    // header_size*16 + (CS << 4) + IP; MSDOS/LE kapılı imzalar artık ateşlenebilir
+    size_t epOff = (size_t)-1;
+    if (bin.fmt == FileFormat::MSDOS || bin.fmt == FileFormat::COM) {
+        if (bin.msdosEntryOff != (uint64_t)-1 && bin.msdosEntryOff < d.size())
+            epOff = (size_t)bin.msdosEntryOff;
+    } else if (bin.entryFileOff != (uint64_t)-1 && bin.entryFileOff < d.size()) {
+        epOff = (size_t)bin.entryFileOff;
+    }
+    if (epOff == (size_t)-1) return out;
+    walk(epRoot_.get(), d.data(), d.size(), epOff,
          "EP imzası (peid_master v3)", &bin, out);
     return out;
 }

@@ -48,6 +48,9 @@ struct Rule {
     std::string sectionsContain;
     double entropyGe = -1.0;
     bool overlayPresent = false, overlaySet = false;
+    // AVENGERS (packgenome RuleAnalysis.py:53-84): dizgiler overlay ÖNCESİ ile
+    // sınırlanır — "pe.overlay.offset==0 or for N of ($*): (@ < pe.overlay.offset)"
+    bool overlayAvoid = false;
 };
 
 class RuleEngine {

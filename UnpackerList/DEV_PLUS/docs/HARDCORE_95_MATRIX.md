@@ -1,5 +1,17 @@
 # THANOS_PLUS_HARDCORE — 95 Depo Kapsama Matrisi (Dürüst Denetim)
 
+> **AVENGERS_PLUS_HARDCORE GÜNCELLEMESİ (DEV_PLUS v2.0)**: 95 depo YENİDEN
+> indirildi (92 içerikli + 1 boş + 2 silinmiş) ve UNPACK motoru dahil
+> satır-satır yeniden denetlendi. v3.0 denetimi bulucu tarafını kapsıyordu;
+> v2.0 denetimi unpack+forensik tarafındaki eksikleri tamamladı:
+> şifreli-PE DEŞİFRESİ, gömülü-nesne ÇIKARIMI (boyut çözücülü), 19 koruyucu-
+> forensik algoritması, Authenticode DER imzalayan çözümleme, FLOSS statik
+> kod çözücü puanlaması, Mach-O/BE-ELF/uzun-numara ayrıştırıcıları, 16 hata
+> düzeltmesi (fat-Mach-O tanınmıyor, elfRelro asla atanmıyor, Rich denetimi
+> eksik, UTF-16 tek-hiza, MSDOS EP ölü, ...). Tam liste:
+> docs/AVENGERS_PLUS_HARDCORE.md · Test: tests/aph_tests.sh 34/34.
+
+
 > **Kullanıcı talebi**: *"bu 95 reponun hepsini indirip her satırı bak parantez içinde tırnak
 > işaretiyle diyorum 'her satırı', 'her algoritmayı', 'her kodu', 'her kelimeyi', 'her işlevi'
 > karşılaştır, eksikleri tamamla."*

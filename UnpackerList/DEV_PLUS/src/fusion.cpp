@@ -333,6 +333,49 @@ FusionOut FusionEngine::run(const BinaryInfo& bin, const EntropyDetail& detail,
         }
     }
 
+    // ---- AVENGERS: DIE _FixDetects.9.sg çakışma-çözümü (DosX) ----
+    // removeFalsePositive kuralları — aday listesinde yanlış-eşleşme bastırma
+    {
+        auto hasFam = [&](const char* k) {
+            return out.family.find(k) != std::string::npos ||
+                   out.familyCandidates.find(k) != std::string::npos;
+        };
+        // 1) AHpacker FP — ExE Pack varken (FixDetects:9-14)
+        if (hasFam("AHpacker") && hasFam("ExE Pack")) {
+            size_t p = out.familyCandidates.find("AHpacker");
+            if (p != std::string::npos) out.familyCandidates.erase(p, 7);
+            if (out.family.find("AHpacker") != std::string::npos) out.family = "ExE Pack";
+        }
+        // 2) Turbo Linker FP — Microsoft Linker varken (FixDetects:15-19)
+        if (hasFam("Turbo Linker") && hasFam("Microsoft Linker")) {
+            if (out.family.find("Turbo Linker") != std::string::npos) out.family = "Microsoft Linker";
+            size_t p = out.familyCandidates.find("Turbo Linker");
+            if (p != std::string::npos) out.familyCandidates.erase(p, 12);
+        }
+        // 3) Borland Delphi aracı FP — Microsoft Linker varken (FixDetects:20-24)
+        if (hasFam("Delphi") && hasFam("Microsoft Linker") && famVotes.count("Delphi") &&
+            famVotes.count("Microsoft Linker")) {
+            if (out.family == "Delphi") out.family = "Microsoft Linker";
+        }
+        // 5) >1 derleyici → Visual C++ düşür (FixDetects:38-43)
+        {
+            static const char* COMPS[] = {"Go", "Rust", "GCC", "Delphi", "Borland", "FASM", "MASM"};
+            int compCnt = 0;
+            for (const char* c : COMPS)
+                if (hasFam(c)) ++compCnt;
+            if (compCnt > 1 && hasFam("Visual C")) {
+                size_t p = out.familyCandidates.find("Visual C");
+                if (p != std::string::npos)
+                    out.familyCandidates.erase(p, 8);
+            }
+        }
+        // 6) MSIL/C# → C# (Visual Studio aracı varken — FixDetects:46-50)
+        if (out.family.find("MSIL") != std::string::npos && hasFam("Visual Studio")) {
+            size_t p = out.family.find("MSIL/C#");
+            if (p != std::string::npos) out.family.replace(p, 6, "C#");
+        }
+    }
+
     // ---- karar ----
     score = std::max(0, std::min(100, score));
     out.packedScore = score;

@@ -68,9 +68,12 @@ inline FileFormat detectFormat(const Bytes& d) {
     uint32_t m; memcpy(&m, d.data(), 4);
     if (m == 0xFEEDFACEu || m == 0xCEFAEDFEu) return FileFormat::MACHO32;
     if (m == 0xFEEDFACFu || m == 0xCFFAEDFEu) return FileFormat::MACHO64;
-    if (m == 0xCAFEBABEu || m == 0xBFBAFECAu) {
-        uint32_t nfat = (m == 0xCAFEBABEu) ? ((uint32_t(d[4]) << 24) | (uint32_t(d[5]) << 16) | (uint32_t(d[6]) << 8) | d[7]) : 0;
-        if (m != 0xCAFEBABEu || (nfat > 0 && nfat < 45)) return FileFormat::MACHO_FAT; // Java class ayrımı (Spinel)
+    // AVENGERS_PLUS_HARDCORE düzeltmesi (Spinel sections.zig:406-460): LE-okunan
+    // u32, fat32 magic baytları (CA FE BA BE) için 0xBEBAFECA'dır — önceki
+    // 0xCAFEBABE karşılaştırması hiçbir zaman eşleşmezdi. fat64: 0xBFBAFECA.
+    if (m == 0xBEBAFECAu || m == 0xBFBAFECAu) {
+        uint32_t nfat = ((uint32_t(d[4]) << 24) | (uint32_t(d[5]) << 16) | (uint32_t(d[6]) << 8) | d[7]);
+        if (nfat > 0 && nfat < 45) return FileFormat::MACHO_FAT; // Java class ayrımı (Spinel)
     }
     if (m == 0xD0CF11E0u) return FileFormat::OLE;       // MSI / OLE (kurulum paketleri)
     if (d[0] == 'P' && d[1] == 'K') return FileFormat::ZIP;
@@ -148,8 +151,23 @@ struct BinaryInfo {
     // ELF dinamik
     bool elfExecStack = false;            // PT_GNU_STACK X bayrağı (binscope ExecStack)
     bool elfPIE = false, elfRelro = false, elfStripped = false;
+    bool elfHasInterp = false;            // PT_INTERP mevcut (binscope PIE=ET_DYN∧interp)
+    std::string elfInterpreter;           // PT_INTERP dizgisi (binscope analyzer.rs:1305)
     bool elfSectionInfoValid = false;    // e_shoff/e_shnum okundu (SSS güvenlik kilidi)
     std::string imphash;                  // Mandiant imphash (neoz rs referansı — fusion.cpp)
+    // ---- AVENGERS_PLUS_HARDCORE (95-depo denetimi) yeni alanlar ----
+    // neoz/peid-rs binary.rs:170-227 — .NET COR20/CLI başlık detayı
+    bool netCor20Present = false;
+    std::string netRuntimeVersion;        // "v4.0.30319" (BSJB meta verisinden)
+    bool netILOnly = false, net32Bit = false, netStrongName = false, netNativeEP = false;
+    // neoz authenticode.rs — b.securityDir* zaten var; Mach-O koruma bayrakları
+    bool machoPIE = false, machoNoHeapExec = false, machoAllowStackExec = false;
+    std::string machoUuid;                // LC_UUID
+    // binscope analyzer.rs:1063 — import parmak izi ("lib!sym" birleşimi SHA-256)
+    std::string importFingerprint;
+    // MS-DOS EP (packing-box exe/msdos.py:24-43)
+    uint64_t msdosEntryOff = (uint64_t)-1;
+    bool highEntropyVA = false;           // PE DllCharacteristics 0x0020 (binscope)
 };
 
 // ----------------------------------------------------------------------------

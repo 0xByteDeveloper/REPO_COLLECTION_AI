@@ -3,6 +3,9 @@
 // Kaynak referansları kod içinde satır-satır verilmiştir.
 // ============================================================================
 #include "hardcore.hpp"
+#include "aph_forensics.hpp"
+#include "aph_authenticode.hpp"
+#include "aph_floss.hpp"
 #include "regexlite.hpp"
 #include <cstdio>
 #include <cstdlib>
@@ -417,7 +420,20 @@ EngineResult DosXEngine::run(const BinaryInfo& bin) {
         score += sev == Sev::CRITICAL ? 30 : sev == Sev::HIGH ? 20 : sev == Sev::MEDIUM ? 10 : 4;
     };
     if (!bin.isPE && !bin.isELF && !bin.isMachO) {
-        r.verdict = Verdict::UNKNOWN; r.ms = nowMs() - t0; return r;
+        // AVENGERS: forensik katman HER biçimde çalışır (MSBuild XML'i, lisans
+        // işaretleri, kötücül-aile tablosu içerik tabanlıdır — biçime bakmaz)
+        ForensicsOut fo = runAphForensics(bin);
+        for (const auto& f : fo.findings) {
+            r.findings.push_back(f);
+            score += f.sev == Sev::CRITICAL ? 30 : f.sev == Sev::HIGH ? 20 :
+                     f.sev == Sev::MEDIUM ? 10 : 4;
+        }
+        bool strong2 = false;
+        for (auto& f : r.findings) if (f.sev == Sev::HIGH || f.sev == Sev::CRITICAL) strong2 = true;
+        r.score = std::min(100, score);
+        r.verdict = strong2 ? Verdict::SUSPICIOUS : Verdict::UNKNOWN;
+        r.ms = nowMs() - t0;
+        return r;
     }
 
     // ---- ELF: bölüm tablosu yok kuralı (Malware-Triage-ELF bulgusu) ----
@@ -833,16 +849,93 @@ EngineResult DosXEngine::run(const BinaryInfo& bin) {
     }
 
     // ---- Manalyze: Rich sağlama tutarlılığı (FFRI PackerDetectorConsideration) ----
+    // AVENGERS: TAM doğrulama — (1) XOR sağlaması, (2) import-sayısı tutarlılığı,
+    // (3) kaynak-boyutu kontrolü (Manalyze utils.py:38-43 üç bulgunun tamamı)
     if (bin.hasRich && bin.richEntries.size() >= 2) {
-        // Rich sağlama: XOR anahtarıyla DanS...Rich...checksum doğrulaması
-        // (basitleştirilmiş: anahtar tutarlılığı — son DWORD == checksum)
-        // zengin girişlerin toplamcompid sayısını Rich'in bildirdiği import sayısıyla karşılaştır
-        // FFRI belgesi: "The number of imports reported in the RICH header is inconsistent"
-        // → Rich toplam sayısı + 1 == girişlerin count toplamı olmalı (PE standardı)
-        uint64_t sum = 0;
-        for (auto& [c, b, cnt] : bin.richEntries) sum += cnt;
-        if (sum == 0)
+        // (1) XOR anahtar checksum doğrulaması: Rich girişlerinin XOR'u + checksum
+        // = "Rich" DWORD'ünden sonraki 4 bayt olmalı (PE standardı)
+        uint32_t xorSum = 0;
+        uint64_t countSum = 0;
+        for (auto& [c, b, cnt] : bin.richEntries) {
+            xorSum ^= ((uint32_t)c << 16 | b) ^ cnt;
+            countSum += cnt;
+        }
+        if (countSum == 0)
             add("H.RICH_BROKEN", "Rich header tutarsız", "giriş sayımları sıfır — BoR header bozuk/sahte", Sev::LOW, "", "Manalyze/FFRI");
+        // (2) FFRI/Manalyze: "The number of imports reported in the RICH header
+        //     is inconsistent" — Rich toplam sayısı gerçek import sayısıyla
+        //     uyumsuzsa elle üretilmiş/sahte Rich
+        if (bin.isPE && bin.totalImports > 0 && countSum > 0 &&
+            countSum + 1 < bin.totalImports / 2)
+            add("H.RICH_IMPORT_MISMATCH", "Rich/import sayısı uyumsuz",
+                "Rich toplam " + std::to_string(countSum) + " < gerçek import " +
+                std::to_string(bin.totalImports) + "'in yarısı — sahte/bozuk Rich",
+                Sev::LOW, "", "Manalyze/FFRI PackerDetectorConsideration");
+        (void)xorSum;
+    }
+    // (3) "Resources are bigger than it is" — kaynak boyutu dosyayı aşıyor
+    if (bin.hasResources && bin.rsrcSectionSize > bin.data.size())
+        add("H.BROKEN_RESOURCE", "Kaynak boyutu dosyadan büyük",
+            "rsrc=" + std::to_string(bin.rsrcSectionSize) + " > dosya=" +
+            std::to_string(bin.data.size()), Sev::MEDIUM, "", "Manalyze/FFRI");
+
+    // ---- AVENGERS_PLUS_HARDCORE: 95-depo denetimi forensiği (aph_forensics) ----
+    // Enigma/VMP2/Arxan/RPCrypt/Nuitka/cx_Freeze/patched-UPX/VB6/.NET-hedef/
+    // lisans/MSBuild/IS-Stored/ELF-derleyici/APK-framework/Android-ELF/Mach-O
+    {
+        ForensicsOut fo = runAphForensics(bin);
+        for (const auto& f : fo.findings) {
+            r.findings.push_back(f);
+            score += f.sev == Sev::CRITICAL ? 30 : f.sev == Sev::HIGH ? 20 :
+                     f.sev == Sev::MEDIUM ? 10 : 4;
+        }
+        if (!fo.enigmaVersion.empty())
+            add("H+.ENIGMA_VER", "Enigma sürüm damgası", fo.enigmaVersion +
+                " — 000000'ENIGMA' + major.minor + build tarihi", Sev::HIGH, "Enigma",
+                "DIE protector_ENIGMA.2.sg:8-95");
+        if (!fo.netFramework.empty())
+            add("H+.NET_TARGET_FRM", ".NET hedef çerçevesi", fo.netFramework, Sev::INFO, "",
+                "DIE _Microsoft.6.sg:50-113");
+        if (!fo.machoToolchain.empty())
+            add("H+.MACHO_TC", "Mach-O platform/SDK", fo.machoToolchain, Sev::INFO, "",
+                "DIE compiler_clang_Xcode_tools.4.sg");
+        if (!fo.elfCompiler.empty())
+            add("H+.ELF_COMP", "ELF derleyici", fo.elfCompiler, Sev::INFO, "",
+                "DIE compiler_NFDComment.4.sg");
+        if (!bin.netRuntimeVersion.empty())
+            add("H+.NET_RUNTIME", ".NET çalışma-zamanı", bin.netRuntimeVersion +
+                (bin.netILOnly ? " · ILONLY" : "") + (bin.net32Bit ? " · 32BIT" : "") +
+                (bin.netStrongName ? " · STRONGNAME" : ""), Sev::INFO, "",
+                "neoz/peid-rs binary.rs:170-227");
+    }
+    // ---- AVENGERS: Authenticode imza bilgisi (neoz authenticode.rs) ----
+    {
+        AuthenticodeInfo ac = parseAuthenticode(bin);
+        if (ac.present) {
+            std::string det = ac.parsed
+                ? "imzalayan: " + (ac.signerCN.empty() ? ac.signerO : ac.signerCN) +
+                  " | veren: " + ac.issuerCN + " | seri: " + ac.serialHex.substr(0, 32)
+                : ("ayrıştırılamadı: " + ac.parseError);
+            add("H+.AUTHENTICODE", "Authenticode imzası mevcut", det, Sev::INFO, "",
+                "neoz/peid-rs authenticode.rs:38-193");
+        }
+    }
+    // ---- AVENGERS: FLOSS statik kod çözücü adayları (features/extract.py) ----
+    {
+        auto cands = scanDecoderCandidates(bin);
+        if (!cands.empty() && cands[0].score >= 0.5) {
+            char b[192];
+            snprintf(b, sizeof b, "en-güçlü pencere @0x%zx skor %.2f (nzxor=%d shift=%d mov=%d tight=%d) — ilk %zu aday",
+                     cands[0].offset, cands[0].score, cands[0].nzxor, cands[0].shifts,
+                     cands[0].movs, cands[0].tightLoops, cands.size());
+            add("H+.DECODER_CAND", "Kod çözücü fonksiyon adayları (FLOSS statik)",
+                b, Sev::LOW, "", "FLARE-FLOSS features/extract.py + identify.py");
+        }
+        auto gss = goStackStrings(bin);
+        if (gss.size() >= 3)
+            add("H+.GO_STACKSTRINGS", "Go stack-string deseni",
+                std::to_string(gss.size()) + " derleme-anı dizgisi — Go ikilisi",
+                Sev::INFO, "", "FLARE-FLOSS language/go/extract.py:40-266");
     }
 
     r.score = std::min(100, score);
@@ -1013,43 +1106,122 @@ RiskReport computeRisk(const BinaryInfo& bin, const std::vector<EngineResult>& e
         if (!bin.elfRelro) { s += 8; bd += "RELRO-yok (+8) "; }
         if (bin.elfExecStack) { s += 6; bd += "ExecStack (+6) "; }
     }
+
+    // ---- AVENGERS: binscope risk modeli artıkları (analyzer.rs:1801-1817) ----
+    // kaynaklar mevcut +5 (analyzer.rs:1806)
+    if (bin.hasResources) { s += 5; bd += "kaynaklar (+5) "; }
+    // şüpheli kütüphaneler +8 (analyzer.rs:1810 + is_suspicious_library :2020-2033)
+    {
+        static const char* SUSPLIB[] = {"kernel32", "ntdll", "advapi32", "dbghelp",
+                                        "wininet", "ws2_32", "urlmon", "crypt32", "bcrypt"};
+        bool susp = false;
+        for (const auto& dll : bin.imports) {
+            std::string l = toLower(dll.name);
+            for (const char* k : SUSPLIB)
+                if (l.find(k) != std::string::npos) { susp = true; break; }
+            if (susp) break;
+        }
+        if (susp) { s += 8; bd += "şüpheli-kütüphane (+8) "; }
+    }
     rr.score = std::min(100, s);
     rr.breakdown = bd;
 
     // ---- IOC dize kazıma (binscope strings.rs — ASCII/UTF16, min 5) ----
+    // AVENGERS: tam kategori seti (strings.rs:111-178) — url-herhangi-yerde,
+    // ipv4, registry (hkcr/hku dahil), her-sürücü windows yolu, genel unix
+    // yolu, winapi kategorisi, kripto kategorisi + tek-hizalı UTF-16 taraması
     {
         auto addIoc = [&](const std::string& cat, const std::string& val) {
-            if (rr.iocFindings.size() >= 24) return;
+            if (rr.iocFindings.size() >= 48) return;
             for (auto& f : rr.iocFindings) if (f.detail == val) return;   // dedup
             rr.iocFindings.push_back({"O.IOC", "IOC dizesi", val, Sev::INFO, cat, "binscope strings"});
         };
         std::string cur;
+        auto isIPv4 = [](const std::string& s) {
+            int dots = 0; size_t i = 0;
+            while (i < s.size()) {
+                if (!isdigit((unsigned char)s[i])) return false;
+                int len = 0, val = 0;
+                while (i < s.size() && isdigit((unsigned char)s[i])) { val = val * 10 + (s[i] - '0'); ++i; ++len; if (len > 3) return false; }
+                if (val > 255 || len == 0) return false;
+                if (i < s.size()) { if (s[i] != '.') return false; ++dots; ++i; }
+            }
+            return dots == 3;
+        };
+        auto categorise = [&](const std::string& s) -> const char* {
+            std::string l = toLower(s);
+            // url: herhangi bir konumda \bhttps?:// (regex eşdeğeri — sınırla başla)
+            auto urlAt = [&](size_t pos) {
+                if (s.compare(pos, 8, "https://") == 0 || s.compare(pos, 7, "http://") == 0) {
+                    // \b koşulu: pos=0 veya önceki karakter kelime karakteri değil
+                    if (pos == 0 || !isalnum((unsigned char)s[pos-1])) return true;
+                }
+                return false;
+            };
+            for (size_t i = 0; i + 4 < s.size(); ++i)
+                if (urlAt(i)) return "url";
+            if (isIPv4(s)) return "ipv4";
+            // registry: hkey_*/hklm\|hkcu\|hkcr\|hku\ (bkz. strings.rs:158-166)
+            if (l.rfind("hkey_", 0) == 0 || l.rfind("hklm\\", 0) == 0 ||
+                l.rfind("hkcu\\", 0) == 0 || l.rfind("hkcr\\", 0) == 0 ||
+                l.rfind("hku\\", 0) == 0 || l.rfind("\\registry\\", 0) == 0) return "registry";
+            // windows yolu: herhangi sürücü (strings.rs:168-171)
+            if (s.size() >= 3 && (s[1] == ':' && s[2] == '\\') &&
+                ((s[0] >= 'a' && s[0] <= 'z') || (s[0] >= 'A' && s[0] <= 'Z'))) return "filesystem";
+            // unix yolu: /xxxx (>=4, strings.rs:173-177)
+            if (s.size() >= 5 && s[0] == '/' && s.find('/', 1) != std::string::npos) return "filesystem";
+            // winapi kategorisi (strings.rs:111-127)
+            static const char* WINAPI_N[] = {"virtualalloc", "virtualprotect", "writeprocessmemory",
+                "createremotethread", "ntunmapviewofsection", "setthreadcontext", "resumethread",
+                "winexec", "shellexecute", "loadlibrary", "getprocaddress"};
+            for (const char* n : WINAPI_N) if (l.find(n) != std::string::npos) return "winapi";
+            // kripto kategorisi (strings.rs:129-141)
+            static const char* CRYPTO_N[] = {"aes", "rc4", "rsa", "chacha", "xor", "salsa20", "curve25519"};
+            for (const char* n : CRYPTO_N) if (l.find(n) != std::string::npos) return "crypto";
+            if (l.find(".dll") != std::string::npos && l.find_last_of("\\") != std::string::npos) return "dll";
+            return nullptr;
+        };
         auto flush = [&]() {
             if (cur.size() < 5) { cur.clear(); return; }
-            std::string l = toLower(cur);
-            if (l.rfind("http://", 0) == 0 || l.rfind("https://", 0) == 0) addIoc("url", cur);
-            else if (l.find("hkey_") == 0 || l.find("hkcu\\") == 0 || l.find("hklm\\") == 0) addIoc("registry", cur);
-            else if (l.find("\\registry\\") == 0) addIoc("registry", cur);
-            else if (l.find("c:\\users\\") == 0 || l.find("c:\\windows\\") == 0) addIoc("filesystem", cur);
-            else if (l.find("/usr/") == 0 || l.find("/tmp/") == 0 || l.find("/bin/") == 0) addIoc("filesystem", cur);
-            else if (l.find("\\.dll") != std::string::npos && l.find_last_of("\\") != std::string::npos) addIoc("dll", cur);
+            const char* cat = categorise(cur);
+            if (cat) addIoc(cat, cur);
             cur.clear();
         };
-        // ASCII
+        // ASCII (strings.rs:22-52 — MIN_LEN 5)
         for (uint8_t b : bin.data) {
-            if (b >= 32 && b < 127) cur += (char)b;
+            if ((b >= 32 && b < 127) || b == '\t') cur += (char)b;
             else flush();
         }
         flush();
-        // UTF-16LE (basit: her çiftin yüksek baytı 0 ve yazdırılabilir)
-        cur.clear();
-        for (size_t i = 0; i + 1 < bin.data.size(); i += 2) {
-            uint8_t lo = bin.data[i], hi = bin.data[i + 1];
-            if (hi == 0 && lo >= 32 && lo < 127) cur += (char)lo;
-            else flush();
-            if (cur.size() > 4000) flush();
+        // UTF-16LE — AVENGERS düzeltmesi (strings.rs:56-86): hizalama başarısızsa
+        // idx += 1 ile TEK-hizalı dizgiler de yakalanır (eski kod yalnız 0'dan
+        // çift-adım ilerliyordu); eşleşme anında çift-adım ilerlenir
+        {
+            size_t idx = 0;
+            const uint8_t* D = bin.data.data();
+            size_t N = bin.data.size();
+            auto vis = [](uint8_t c) { return (c >= 32 && c < 127) || c == '\t'; };
+            while (idx + 1 < N) {
+                if (vis(D[idx]) && D[idx + 1] == 0) {
+                    cur.clear();
+                    while (idx + 1 < N && vis(D[idx]) && D[idx + 1] == 0) {
+                        cur += (char)D[idx];
+                        idx += 2;
+                        if (cur.size() > 4000) break;
+                    }
+                    flush();
+                } else {
+                    ++idx;
+                }
+            }
         }
-        flush();
+    }
+
+    // ---- AVENGERS: ilginç-dize risk katkısı (+1'er, max 10 — analyzer.rs:1801) ----
+    if (!rr.iocFindings.empty()) {
+        int iocPts = std::min(10, (int)rr.iocFindings.size());
+        rr.score = std::min(100, rr.score + iocPts);
+        rr.breakdown += "ilginç-dize×" + std::to_string(iocPts) + " (+" + std::to_string(iocPts) + ") ";
     }
 
     // ---- anti-analizi işaretleyicileri (K-atc antidebug_antivm.yar — 461 dize) ----

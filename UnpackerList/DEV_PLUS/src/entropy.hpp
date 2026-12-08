@@ -59,6 +59,6 @@ std::vector<EntropyRegion> findLowEntropyGaps(const std::vector<double>& win,
                                               size_t window, size_t step, double threshold, size_t minSpan);
 
 // Sınıflama bantları (Spinel + entropy-map birleşimi)
-const char* entropyClass(double e);   // "sparse" <1.0, "text", "structured" <5.5, "code" <7.2, "packed_or_encrypted" >=7.2
+const char* entropyClass(double e);   // entropy-map scan.py:162-175: "sparse" <1.0, "text/structured" <4.0, "code/structured" <6.5, "mixed" <7.2, "packed_or_encrypted" >=7.2
 
 } // namespace thanos

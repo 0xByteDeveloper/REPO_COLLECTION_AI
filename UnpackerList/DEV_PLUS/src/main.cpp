@@ -25,6 +25,8 @@ namespace thanos { namespace sssselftest { int run(); } }
 namespace thanos {
 int runDiff(const std::string& a, const std::string& b);
 int runGenSig(const std::vector<std::string>& paths);
+// AVENGERS: binscope YARA kural sentezi (analyzer.rs:1836-1952)
+int runGenYara(const std::string& path);
 }
 #include <cstdio>
 #include <thread>
@@ -128,7 +130,7 @@ static void resolveAssetPaths(std::string& sigdb, std::string& rules, const char
 int main(int argc, char** argv) {
     Thanos::Config cfg;
     bool json = false, serve = false, info = false;
-    bool diffMode = false, genSig = false;
+    bool diffMode = false, genSig = false, genYara = false;
     std::string diffOther;
     int basePort = 8780;
     std::vector<std::string> targets;
@@ -152,11 +154,13 @@ int main(int argc, char** argv) {
         else if (a == "--port" && i + 1 < argc) basePort = atoi(argv[++i]);
         else if (a == "--diff" && i + 1 < argc) { diffMode = true; diffOther = argv[++i]; }
         else if (a == "--gen-sig") genSig = true;
+        else if (a == "--gen-yara") genYara = true;
         else if (a == "-h" || a == "--help") {
-            printf("THANOS_PLUS_HARDCORE_FULL_C++ v5.0 — Kullanım:\n");
+            printf("THANOS_PLUS_HARDCORE_FULL_C++ (AVENGERS_PLUS_HARDCORE) — Kullanım:\n");
             printf("  thanos [seçenekler] <dosya|dizin>...           tarama\n");
             printf("  thanos --diff <A> <B>                           Spinel yapısal-diff (histogram/blok/bölüm)\n");
             printf("  thanos --gen-sig <dosya1> <dosya2> [...]        packing-box imza üretimi (EP LCP)\n");
+            printf("  thanos --gen-yara <dosya>                       binscope YARA kural sentezi (IOC skorlu)\n");
             printf("  thanos sss <dosya>...                           GOD MOD SSS TIER raporu (DEEP 24 kategori)\n");
             printf("Seçenekler:\n");
             printf("  --json | --deep | --mode normal|deep|hardcore | --sigdb YOL | --rules YOL\n");
@@ -178,7 +182,7 @@ int main(int argc, char** argv) {
         return 2;
     }
     if (info) {
-        printf("THANOS_PLUS_HARDCORE_FULL_C++ v5.0 — The Heuristic ANalyzer of Obfuscation Signatures\n");
+        printf("THANOS_PLUS_HARDCORE_FULL_C++ — AVENGERS_PLUS_HARDCORE (v5.0 bulucu + DEV_PLUS v2.0)\n");
         printf("  İmza DB   : %s (%zu imza; ELF %zu, Mach-O %zu)\n", cfg.sigdb.c_str(),
                core.sigCount(), core.sigElfCount(), core.sigMachCount());
         printf("  Kripto DB : %s (%zu kripto sabit)\n", cfg.cryptoSigdb.c_str(), core.cryptoCount());
@@ -190,7 +194,7 @@ int main(int argc, char** argv) {
                SssEngine::knowledgePointCount());
         printf("    └ hasat katmanı: %zu imza + %zu belirteç (her satır ≥2 depo teyitli)\n",
                SssEngine::harvestSigCount(), SssEngine::harvestNameCount());
-        printf("  Ek araçlar: --diff (Spinel yapısal-diff), --gen-sig (packing-box imza üretimi), sss (GOD MOD)\n");
+        printf("  Ek araçlar: --diff (Spinel TAM port), --gen-sig (packing-box EP LCP), --gen-yara (binscope sentez), sss (GOD MOD)\n");
         return 0;
     }
     if (serve) {
@@ -210,6 +214,11 @@ int main(int argc, char** argv) {
     if (genSig) {
         if (targets.size() < 2) { fprintf(stderr, "--gen-sig <dosya1> <dosya2> [...] — en az 2 dosya\n"); return 1; }
         return runGenSig(targets);
+    }
+    // ---- AVENGERS: binscope YARA sentez modu ----
+    if (genYara) {
+        if (targets.empty()) { fprintf(stderr, "--gen-yara <dosya>\n"); return 1; }
+        return runGenYara(targets[0]);
     }
     // ---- THANOS v5.0 GOD MOD SSS TIER: bağımsız sss raporu ----
     if (!targets.empty() && targets[0] == "sss") {

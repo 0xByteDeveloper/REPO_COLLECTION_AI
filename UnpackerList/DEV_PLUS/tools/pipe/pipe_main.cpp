@@ -21,6 +21,7 @@
 using namespace pu;
 
 int dieEpMain(int argc, char** argv);
+int malwareYaraMain(int argc, char** argv);   // AVENGERS: malware_analisys.yar → .inc
 // ^ die_ep.cpp içinde 'namespace die_ep { int run(...) }' — buraya sarmalayıcı
 
 namespace die_ep       { int run(const std::string& dev, const std::string& master, const std::string& out); }
@@ -108,6 +109,8 @@ int main(int argc, char** argv) {
 
     // jsoncheck kendi bayraklarını ayrıştırır — genel döngüden ÖNCE ele al
     if (cmd == "jsoncheck") return jsonCheck(argc - 2, argv + 2);
+    // AVENGERS: kötücül-aile tablosu üretimi (malware_analisys.yar → .inc)
+    if (cmd == "malware-yara") return malwareYaraMain(argc - 1, argv + 1);
 
     // ortam / bayrak çözümleme
     auto env = [](const char* k, const std::string& def) {

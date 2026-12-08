@@ -45,7 +45,10 @@ std::vector<double> slidingWindowEntropy(const uint8_t* d, size_t n, size_t wind
     size_t off = 0;
     bool loaded = false;
     for (size_t w = 0; w < count; ++w) {
-        if (!loaded) {
+        if (!loaded || step > window) {
+            // AVENGERS düzeltmesi (Spinel entropy.zig:141-151 — reload yolu):
+            // step > window iken artımlı güncelleme iki pencerenin de dışındaki
+            // baytları okurdu → taze yükleme yap (delta < w değilse reload)
             memset(hist, 0, sizeof(hist));
             for (size_t i = 0; i < window; ++i) hist[d[off + i]]++;
             loaded = true;
@@ -79,8 +82,16 @@ std::vector<EntropyRegion> findHighEntropyRegions(const std::vector<double>& win
             in = true; sum = win[i]; cnt = 1; startIdx = i; peak = win[i];
             curEnd = start + window;
         } else if (hot) {
-            sum += win[i]; cnt++; if (win[i] > peak) peak = win[i];
-            curEnd = start + window;                    // Spinel cur_end güncellemesi
+            // AVENGERS (Spinel entropy.zig:232): yalnız DEĞME/çakışma durumunda
+            // birleştir — boşluklu ardışık pencereler ayrı bölgelerdir
+            if (start > curEnd) {
+                regs.push_back({ startIdx * step, curEnd, sum / double(cnt), peak });
+                in = true; sum = win[i]; cnt = 1; startIdx = i; peak = win[i];
+                curEnd = start + window;
+            } else {
+                sum += win[i]; cnt++; if (win[i] > peak) peak = win[i];
+                curEnd = start + window;                    // Spinel cur_end güncellemesi
+            }
         } else if (in) {
             regs.push_back({ startIdx * step, curEnd, sum / double(cnt), peak });
             in = false;
@@ -118,10 +129,11 @@ std::vector<EntropyRegion> findLowEntropyGaps(const std::vector<double>& win,
 }
 
 const char* entropyClass(double e) {
+    // AVENGERS (entropy-map scan.py:162-175): 6.5 bandı + "mixed" sınıfı
     if (e < 1.0) return "sparse";
     if (e < 4.0) return "text/structured";
-    if (e < 5.5) return "structured";
-    if (e < 7.2) return "code";
+    if (e < 6.5) return "code/structured";
+    if (e < 7.2) return "mixed";
     return "packed_or_encrypted";
 }
 

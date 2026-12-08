@@ -5,6 +5,7 @@
 // getRawSectionOrder), src/packhead.cpp — birebir port + oracle doğrulamalı.
 // ============================================================================
 #include "up_upx.hpp"
+#include <cstdlib>
 #include <cstring>
 #include <algorithm>
 

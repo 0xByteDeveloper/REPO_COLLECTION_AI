@@ -5,6 +5,8 @@
 #include "up_engine.hpp"
 #include "knowledge/unpack_graphs.inc"
 #include "knowledge/tool_inventory.inc"
+#include "up_crypt.hpp"
+#include "up_carve.hpp"
 #include <cstdio>
 #include <cstring>
 #include <algorithm>
@@ -307,6 +309,43 @@ StaticResult tryStaticUnpack(const Bytes& data, const std::string& fileName,
             r.ok = true; r.engine = "asar"; r.detail = ar.detail;
             r.files = ar.entries.size();
             return r;
+        }
+    }
+    // 5) AVENGERS: şifreli-PE deşifre (DIE/DosX KPA → up_crypt)
+    {
+        CryptResult cr;
+        if (cryptpe_decrypt(data.data(), data.size(), &cr)) {
+            r.ok = true; r.engine = "crypt-pe"; r.detail = cr.detail;
+            r.out = std::move(cr.out);
+            if (!outDir.empty()) {
+                std::string path = outDir + (outDir.back() == '/' ? "" : "/") + fileName + ".dec";
+                FILE* f = fopen(path.c_str(), "wb");
+                if (f) { fwrite(r.out.data(), 1, r.out.size(), f); fclose(f); r.files = 1; }
+            }
+            return r;
+        }
+    }
+    // 6) AVENGERS: gömülü-nesne çıkarma (entropy-map carve + neoz magic)
+    //    yalnız EYLEM ALINABİLİR yükler (PE/ELF/ZIP/7z/RAR/dex/OLE) başarılı sayılır —
+    //    simge/font gibi gömülü varlıklar raporlanır ama 'unpack başarılı' yapmaz
+    {
+        up::CarveReport rep = up::carve_objects(data.data(), data.size());
+        if (!rep.objects.empty()) {
+            size_t resolved = 0, actionable = 0;
+            for (const auto& o : rep.objects) {
+                if (o.sizeResolved) ++resolved;
+                if (o.ext == "exe" || o.ext == "elf" || o.ext == "zip" || o.ext == "7z" ||
+                    o.ext == "rar" || o.ext == "dex" || o.ext == "ole") ++actionable;
+            }
+            size_t written = 0;
+            if (!outDir.empty()) written = up::carve_extract(rep, data.data(), data.size(), outDir);
+            r.engine = "carve";
+            char b[160];
+            snprintf(b, sizeof b, "%zu gömülü nesne (%zu eylem-alınabilir: PE/ELF/arşiv, %zu boyut-çözümlü)%s",
+                     rep.objects.size(), actionable, resolved, written ? " — diske yazıldı" : "");
+            r.detail = b;
+            r.files = written ? written : rep.objects.size();
+            if (actionable > 0) { r.ok = true; return r; }
         }
     }
     (void)yontem;

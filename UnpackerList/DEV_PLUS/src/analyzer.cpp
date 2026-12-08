@@ -1,93 +1,12 @@
 #include "analyzer.hpp"
 #include "hardcore.hpp"
 #include "sigengine.hpp"
+#include "up_carve.hpp"
 #include <cstdio>
 #include <cmath>
 #include <cstring>
 
 namespace thanos {
-
-// ============================================================================
-// THANOS+ v2: Gömülü nesne bulma — carve motoru (entropy-map carve.py)
-// 18 magic + doğrulayıcılar (FP bastırma). Gömülü PE/ELF/ZIP tespiti
-// packer'ların içine gömdüğü yükleri ortaya çıkarır.
-// ============================================================================
-struct CarveSig { const char* magic; size_t len; const char* name; };
-static const CarveSig CARVE_SIGS[] = {
-    {"\x89PNG\r\n\x1a\n", 8, "PNG"},
-    {"\xff\xd8\xff", 3, "JPEG"},
-    {"GIF87a", 6, "GIF"}, {"GIF89a", 6, "GIF"},
-    {"PK\x03\x04", 4, "ZIP"},
-    {"7z\xbc\xaf\x27\x1c", 6, "7z"},
-    {"Rar!\x1a\x07\x00", 7, "RAR4"}, {"Rar!\x1a\x07\x01\x00", 8, "RAR5"},
-    {"\x1f\x8b\x08", 3, "gzip"},
-    {"BZh9", 4, "bzip2"},
-    {"\xfd" "7zXZ\x00", 6, "xz"},
-    {"%PDF-", 5, "PDF"},
-    {"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1", 8, "OLE"},
-    {"SQLite format 3\x00", 16, "SQLite"},
-    {"MZ", 2, "PE"},           // doğrulama: PE\0\0 @ e_lfanew
-    {"\x7f" "ELF", 4, "ELF"},     // doğrulama: class/data 1-2
-    {"dex\n", 4, "dex"},
-    {"ustar", 5, "tar"},
-};
-
-static bool carveValidate(const uint8_t* d, size_t n, size_t off, const char* name) {
-    // entropy-map doğrulayıcıları — yanlış pozitif bastırma
-    if (!strcmp(name, "PE")) {
-        if (off + 0x40 > n) return false;
-        uint32_t lfanew; memcpy(&lfanew, d + off + 0x3C, 4);
-        return lfanew + 4 <= n - off && memcmp(d + off + lfanew, "PE\0\0", 4) == 0;
-    }
-    if (!strcmp(name, "ELF")) {
-        if (off + 6 > n) return false;
-        uint8_t cls = d[off + 4], dat = d[off + 5];
-        return (cls == 1 || cls == 2) && (dat == 1 || dat == 2);
-    }
-    if (!strcmp(name, "gzip")) {
-        return off + 4 <= n && (d[off + 3] & 0xE0) == 0;
-    }
-    if (!strcmp(name, "tar")) {
-        return off + 262 <= n && memcmp(d + off + 257, "ustar", 5) == 0;
-    }
-    if (!strcmp(name, "7z")) return off + 32 <= n;
-    if (!strcmp(name, "dex")) {
-        return off + 8 <= n && d[off+4] >= '0' && d[off+4] <= '9' &&
-               d[off+5] >= '0' && d[off+5] <= '9' && d[off+6] >= '0' && d[off+6] <= '9';
-    }
-    if (!strcmp(name, "SQLite")) return off + 18 <= n && d[off+16] == 1 && d[off+17] == 0;
-    return true;
-}
-
-// v2 performans: ilk-bayt sehpası — her adımda yalnız aday imzalar denenir (18× hız)
-static std::vector<std::pair<size_t, const CarveSig*>> carveFirstTable() {
-    static std::vector<std::pair<size_t, const CarveSig*>> tbl;
-    static bool built = false;
-    if (!built) {
-        for (size_t i = 0; i < sizeof(CARVE_SIGS) / sizeof(CarveSig); ++i)
-            tbl.emplace_back((uint8_t)CARVE_SIGS[i].magic[0], &CARVE_SIGS[i]);
-        built = true;
-    }
-    return tbl;
-}
-
-static std::vector<std::pair<size_t, std::string>> carveScan(const uint8_t* d, size_t n) {
-    std::vector<std::pair<size_t, std::string>> hits;
-    auto firstTbl = carveFirstTable();
-    for (size_t off = 1; off + 8 < n; ++off) {          // 0 atlanır (kapsayıcı)
-        uint8_t b = d[off];
-        for (const auto& [fb, cs] : firstTbl) {
-            if (fb != b) continue;
-            if (off + cs->len > n) continue;
-            if (memcmp(d + off, cs->magic, cs->len) != 0) continue;
-            if (carveValidate(d, n, off, cs->name))
-                hits.emplace_back(off, cs->name);
-            break;
-        }
-        if (hits.size() >= 64) break;
-    }
-    return hits;
-}
 
 // ============================================================================
 // [A] Entropi motoru — THANOS+ v2
@@ -230,19 +149,30 @@ EngineResult EntropyEngine::run(BinaryInfo& bin, EntropyDetail& detail) {
             "tekdüze sıkıştırma/şifreleme deseni", Sev::MEDIUM, "", "entropy-map regions");
 
     // ---- THANOS+ v2: carve — gömülü nesneler (entropy-map carve.py) ----
+    // AVENGERS: up_carve ile BİRLEŞTİRİLDİ — boyut çözücüler (PNG IEND yürüyüşü,
+    // ZIP EOCD+yorum, JPEG EOI), kabul-reddi, miras-boyut, neoz genişletilmiş
+    // magic kümesi ve 64MiB tarama sınırı (carve.py:8/124-175)
     if (bin.isPE || bin.isELF || bin.isMachO) {
-        size_t carveN = std::min(n, (size_t)16 * 1024 * 1024);
-        auto embedded = carveScan(bin.data.data(), carveN);
+        up::CarveReport rep = up::carve_objects(bin.data.data(), bin.data.size());
         int peCnt = 0, zipCnt = 0, other = 0;
-        for (auto& [off, name] : embedded) {
-            if (name == "PE") ++peCnt;
-            else if (name == "ZIP" || name == "7z" || name == "RAR4" || name == "RAR5") ++zipCnt;
+        size_t resolved = 0;
+        for (const auto& o : rep.objects) {
+            if (o.kind.find("PE") != std::string::npos) ++peCnt;
+            else if (o.kind.find("ZIP") != std::string::npos || o.kind.find("7-Zip") != std::string::npos ||
+                     o.kind.find("RAR") != std::string::npos) ++zipCnt;
             else ++other;
+            if (o.sizeResolved) ++resolved;
         }
         if (peCnt > 0)
-            add("A.EMBEDDED_PE", "Gömülü PE bulundu", std::to_string(peCnt) + " adet — dropper/paketçi yükü", Sev::HIGH, "", "entropy-map carve");
+            add("A.EMBEDDED_PE", "Gömülü PE bulundu",
+                std::to_string(peCnt) + " adet — dropper/paketçi yükü"
+                + (resolved ? (" (" + std::to_string(resolved) + " boyutu çözülmüş)") : ""),
+                Sev::HIGH, "", "entropy-map carve");
         if (zipCnt > 0)
             add("A.EMBEDDED_ARCHIVE", "Gömülü arşiv", std::to_string(zipCnt) + " adet ZIP/7z/RAR", Sev::LOW, "", "entropy-map carve");
+        if (other > 0 && other + peCnt + zipCnt >= 3)
+            add("A.EMBEDDED_MISC", "Gömülü nesneler (çeşitli)",
+                std::to_string(other) + " ek nesne (PNG/JPEG/PDF/OLE/dex/MP4...)", Sev::LOW, "", "entropy-map carve + neoz fileinfo");
     }
 
     // ---- entropy-map sinyalleri ----

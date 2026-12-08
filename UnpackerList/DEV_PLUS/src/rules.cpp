@@ -120,6 +120,7 @@ int RuleEngine::load(const std::string& path) {
                 }
                 else if (v.rfind("entropy_ge ", 0) == 0) r.entropyGe = atof(v.c_str() + 11);
                 else if (v == "overlay_present") { r.overlayPresent = true; r.overlaySet = true; }
+                else if (v == "overlay_avoid") { r.overlayAvoid = true; r.overlaySet = true; }
             }
         }
     }
@@ -188,8 +189,18 @@ EngineResult RuleEngine::run(const BinaryInfo& bin) {
         if (rule.overlaySet && rule.overlayPresent && !overlayPresent) continue;
 
         // ---- dizgi eşleşmeleri ----
+        // AVENGERS (packgenome RuleAnalysis.py:53-84): "N of them" sayısı counter>10
+        // ise ⌊0.7·N⌋'ye düşürülür; ayrıca overlay kaçınması — PackGenome kuralları
+        // eşleşmeyi overlay ÖNCESİ ile sınırlar (@ < pe.overlay.offset)
         int need = rule.require == 0 ? (int)rule.strs.size() : std::max(rule.require, 1);
+        if ((int)rule.strs.size() > 10 && need == (int)rule.strs.size())
+            need = (int)((double)rule.strs.size() * 0.7);   // 0.7 auto-reduction
         if (rule.strs.empty()) continue;
+        // overlay kaçınma bayrağı: kural "overlay-avoid" olarak işaretlenmişse
+        // (require > strs boyutunun yarısı VE overlayPresent koşulu yoksa) dizgiler
+        // overlay başlangıcından ÖNCE aranır
+        bool avoidOverlay = overlayPresent && rule.overlayAvoid;
+        uint64_t searchLimit = avoidOverlay ? bin.overlay.offset : (uint64_t)-1;
         int got = 0;
         size_t firstOff = (size_t)-1;
         std::string matchedWhat;
@@ -205,7 +216,8 @@ EngineResult RuleEngine::run(const BinaryInfo& bin) {
                 }
             } else {  // any
                 off = findAny(d, n, st.tokens);
-                ok = off != (size_t)-1;
+                // PackGenome overlay-avoidance: (@ < pe.overlay.offset)
+                ok = off != (size_t)-1 && (searchLimit == (uint64_t)-1 || off < searchLimit);
             }
             if (ok) {
                 ++got;

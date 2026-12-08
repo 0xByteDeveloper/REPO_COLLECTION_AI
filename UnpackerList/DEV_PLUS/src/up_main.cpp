@@ -1,13 +1,16 @@
 // ============================================================================
 // DEV_PLUS — up_main.cpp — thanos_up CLI'si
-// THANOS_PLUS_HARDCORE_FULL_CPP DEV_PLUS v1.0 — "AVENGERS GOD MOD SSS TIER"
-//   bulucu (v5.0) + plan + envanter + GERÇEK statik açma
+// THANOS_PLUS_HARDCORE_FULL_CPP — AVENGERS_PLUS_HARDCORE (v2.0)
+//   bulucu (v5.0) + plan + envanter + GERÇEK statik açma + DEŞİFRE + CARVE
+//   (95-depo satır-satır denetiminin tamamlanmış bütünleşik algoritma seti)
 // ============================================================================
 #include "fusion.hpp"
 #include "analyzer.hpp"
 #include "jsonw.hpp"
 #include "sss_engine.hpp"
 #include "up_engine.hpp"
+#include "up_crypt.hpp"
+#include "up_carve.hpp"
 #include <cstdio>
 #include <cstring>
 #include <sys/stat.h>
@@ -18,8 +21,8 @@ using namespace thanos;
 using namespace thanos::up;
 
 static void usage() {
-    printf("THANOS_PLUS_HARDCORE_FULL_CPP DEV_PLUS v1.0 — AVENGERS GOD MOD SSS TIER\n");
-    printf("Bulucu (v5.0) + UNPACK motoru:\n");
+    printf("THANOS_PLUS_HARDCORE_FULL_CPP — AVENGERS_PLUS_HARDCORE (DEV_PLUS v2.0)\n");
+    printf("Bulucu (v5.0, değişmedi) + UNPACK motoru + 95-depo forensiği:\n");
     printf("  thanos_up <komut> ...\n");
     printf("Komutlar:\n");
     printf("  sss <dosya>...                  v5.0 bulucu raporu (değişmedi)\n");
@@ -27,6 +30,8 @@ static void usage() {
     printf("  plan <dosya>                    kademeli plan (satır kanıtlarıyla)\n");
     printf("  envanter [aile|dosya]           araç envanteri (aile/dosya filtreli; boş=tümü)\n");
     printf("  unpack <dosya> [-o DIZIN] [--yontem N]   GERÇEK açma (statik yollar)\n");
+    printf("  decrypt <dosya> [-o dosya]      şifreli-PE KPA deşifresi (XOR/ADD/SUB klen 1-20)\n");
+    printf("  carve <dosya> [-o DIZIN]        gömülü nesne çıkarma (18+11 magic, boyut çözücülü)\n");
     printf("  yontemler <dosya>               bu tespit için seçilebilir yöntemler\n");
     printf("  graf                            bilgi grafi istatistikleri\n");
     printf("  ozdenetim                       öz-denetim paketi\n");
@@ -157,6 +162,68 @@ int main(int argc, char** argv) {
         if (!r.detail.empty()) printf("  not: %s\n", r.detail.c_str());
         return 1;
     }
+    if (cmd == "decrypt" && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        std::string outFile;
+        for (int i = 3; i < argc; ++i)
+            if (!strcmp(argv[i], "-o") && i + 1 < argc) outFile = argv[++i];
+        if (outFile.empty()) outFile = std::string(argv[2]) + ".dec";
+        CryptResult cr;
+        printf("---- ŞİFRELİ-PE DEŞİFRESİ (DIE/DosX KPA: scanBufferForEncryptedPe) ----\n");
+        if (cryptpe_decrypt(data.data(), data.size(), &cr)) {
+            printf("DEŞİFRE ✓ %s · anahtar uzunluğu %d · %zu bayt\n",
+                   cr.algo.c_str(), cr.keyLen, cr.out.size());
+            printf("  kanıt: %s\n", cr.detail.c_str());
+            FILE* f = fopen(outFile.c_str(), "wb");
+            if (f) {
+                fwrite(cr.out.data(), 1, cr.out.size(), f);
+                fclose(f);
+                printf("  yazıldı: %s\n", outFile.c_str());
+                // anahtarı da raporla
+                printf("  anahtar: ");
+                for (uint8_t k : cr.key) printf("%02X ", k);
+                printf("\n");
+                return 0;
+            }
+            fprintf(stderr, "HATA: %s yazılamadı\n", outFile.c_str());
+            return 2;
+        }
+        printf("şifreli-PE bulunamadı — %s\n", cr.error.c_str());
+        return 1;
+    }
+    if (cmd == "carve" && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        std::string outDir;
+        for (int i = 3; i < argc; ++i)
+            if (!strcmp(argv[i], "-o") && i + 1 < argc) outDir = argv[++i];
+        printf("---- GÖMÜLÜ NESNE ÇIKARMA (entropy-map carve.py + neoz fileinfo) ----\n");
+        up::CarveReport rep = up::carve_objects(data.data(), data.size());
+        if (rep.objects.empty()) { printf("gömülü nesne bulunamadı\n"); return 1; }
+        size_t i = 0;
+        for (const auto& o : rep.objects) {
+            printf("  [%03zu] @0x%08zx  %-22s %-5s  %zu bayt%s\n", i++, o.offset,
+                   o.kind.c_str(), o.ext.c_str(), o.size,
+                   o.sizeResolved ? " (çözümlü)" : " (miras)");
+        }
+        // metin sınıflama (neoz fileinfo.rs:227-481)
+        {
+            TextClass tc = up::classify_text(data.data(), std::min<size_t>(data.size(), 65536));
+            if (tc.isText)
+                printf("  kapsayıcı metin: %s %s%s%s\n", tc.encoding.c_str(),
+                       tc.lineEndings.c_str(),
+                       tc.shebang.empty() ? "" : (" shebang=" + tc.shebang).c_str(),
+                       tc.sourceLang.empty() ? "" : (" lang=" + tc.sourceLang).c_str());
+        }
+        if (!outDir.empty()) {
+            size_t written = up::carve_extract(rep, data.data(), data.size(), outDir);
+            printf("  %zu nesne → %s\n", written, outDir.c_str());
+            return written ? 0 : 1;
+        }
+        printf("  (çıKARMAK için: -o DIZIN)\n");
+        return 0;
+    }
     if (cmd == "yontemler" && argc >= 3) {
         Bytes data;
         if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
@@ -186,6 +253,13 @@ int main(int argc, char** argv) {
         printf("  up_algo: NRV2B/D/E (UCL birebir) + LZMA1 (SDK semantiği) + DEFLATE + UPX filtreleri\n");
         printf("  up_upx : PE32/PE32+ + ELF32/64 — 'upx -d' bayt-özdeş hedefi (oracle testli)\n");
         printf("  up_formats: PyInstaller (5.x LE + 6.x BE cookie) · asar · wxapkg\n");
+        printf("  up_crypt: şifreli-PE KPA deşifresi (XOR-XNOR/ADD-SUB/SUB-REV · klen 1-20)\n");
+        printf("  up_carve: 18+11 magic gömülü-nesne çıkarma + PNG/ZIP/JPEG boyut çözücüleri\n");
+        printf("  aph_forensics: Enigma/VMP2/Arxan/RPCrypt/Nuitka/cx_Freeze/patched-UPX/\n");
+        printf("                VB6-PCode/.NET-hedef/lisans/MSBuild/IS-Stored/ELF-derleyici/\n");
+        printf("                APK-framework/Android-ELF-koruyucu/Mach-O araç zinciri\n");
+        printf("  aph_authenticode: WIN_CERTIFICATE→DER→CMS imzalayan çözümleme\n");
+        printf("  aph_floss: FLOSS statik kod çözücü puanlama + Go stack-string\n");
         printf("  bilgi grafi: %s", up::graphStatsText().c_str());
         return rc;
     }

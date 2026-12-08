@@ -233,11 +233,76 @@ EngineResult HeuristicsEngine::run(const BinaryInfo& bin) {
         if (bin.emptySectionNames > 0)
             add("H.EMPTY_SECTION_NAME", "Adsız bölüm", "packer'lar adları siler", Sev::MEDIUM, "", "DIE-DosX");
 
+        // ---- AVENGERS: DosX EnhancedHeuristics eksik anomalileri (yara :43-533) ----
+        // Anomaly__SuspiciousImageBase — standart tabanlar dışında VE 64K hizalı değil
+        if (bin.imageBase != 0x00400000 && bin.imageBase != 0x10000000 &&
+            bin.imageBase != 0x00010000 && bin.imageBase != 0x01000000 &&
+            bin.imageBase != 0x0000000140000000ull && (bin.imageBase % 0x10000) != 0)
+            add("H.SUSPICIOUS_IMAGEBASE", "Şüpheli ImageBase", "standart taban değil ve 64K hizalı değil — elle üretilmiş", Sev::MEDIUM, "", "DIE-DosX yara :43");
+        // Anomaly__ZeroSizedOptionalHeader
+        if (bin.sizeOfOptHeader == 0)
+            add("H.ZERO_OPTHEADER", "SizeOfOptionalHeader = 0", "gerçek PE'de imkânsız", Sev::HIGH, "", "DIE-DosX yara :37");
+        // Anomaly__EntryPointBeyondImage
+        if (bin.sizeOfImage && bin.entryRva >= bin.sizeOfImage)
+            add("H.EP_BEYOND_IMAGE", "EP SizeOfImage dışında", "bozuk/elle düzenlenmiş başlık", Sev::HIGH, "", "DIE-DosX yara :57");
+        // Anomaly__SectionNameNonPrintable
+        for (const auto& s : bin.sections) {
+            bool nonPrint = false;
+            for (unsigned char c : s.name)
+                if (c && (c < 0x20 || c > 0x7E)) { nonPrint = true; break; }
+            if (nonPrint) {
+                add("H.SECNAME_NONPRINTABLE", "Bölüm adı yazdırılamaz bayt içeriyor", s.name.size() ? "elle üretim işareti" : "", Sev::LOW, "", "DIE-DosX yara :173");
+                break;
+            }
+        }
+        // Anomaly__ResourceHighEntropy (>7.4 ∧ >4096 — PNG'i bile aşar)
+        for (const auto& s : bin.sections)
+            if (s.name == ".rsrc" && s.rawsize > 4096 && s.entropy > 7.4) {
+                add("H.RSRC_HIGH_ENTROPY", "Kaynak bölümü aşırı entropili", "H=" + std::to_string(s.entropy).substr(0, 5) + " — şifreli yük olabilir", Sev::HIGH, "", "DIE-DosX yara :442");
+                break;
+            }
+        // Anomaly__ResourceDominatedBinary (.rsrc > dosyanın %90'ı, DLL değil)
+        if (!bin.isDLL)
+            for (const auto& s : bin.sections)
+                if (s.name == ".rsrc" && s.rawsize * 10 > bin.data.size() * 9) {
+                    add("H.RSRC_DOMINATED", "Kaynaklar dosyaya hâkim", "rsrc > %90 — gömülü yük ikilisi", Sev::MEDIUM, "", "DIE-DosX yara :455");
+                    break;
+                }
+        // Anomaly__DOSStubMissing (e_lfanew < 0x50 → stub'a yer yok)
+        if (bin.data.size() >= 0x40) {
+            uint32_t lfanew; memcpy(&lfanew, &bin.data[0x3C], 4);
+            if (lfanew > 0 && lfanew < 0x50)
+                add("H.DOS_STUB_MISSING", "DOS stub yok", "e_lfanew=" + std::to_string(lfanew) + " — elle üretilmiş/boyut-optimize PE", Sev::LOW, "", "DIE-DosX yara :478");
+        }
+        // Anomaly__SelfModifyingHeaders (bölüm[0] @0x1000 yazılabilir ∧ EP kapsıyor)
+        if (!bin.sections.empty() && bin.sections[0].vaddr == 0x1000 &&
+            (bin.sections[0].flags & 0x80000000u) != 0 &&
+            bin.entryRva >= bin.sections[0].vaddr)
+            add("H.SELF_MODIFYING_HEADERS", "Başlıklar yazılabilir bölümde", "çalışma anında başlık değiştirme mümkün", Sev::HIGH, "", "DIE-DosX yara :500");
+        // Anomaly__CLRHeaderInNativePE (.NET dizini + >5 import — karışık araç)
+        if (bin.isDotNet && bin.totalImports > 5)
+            add("H.CLR_IN_NATIVE", ".NET dizini + ağır yerel import", ".NET yükleyici + yerel stub karışımı", Sev::LOW, "", "DIE-DosX yara :429");
+        // ---- AVENGERS: RDTSC anti-VM göstergesi (elManto exec_mem_track.cpp:200-208) ----
+        // statik vekil: EP bölümünde 0F 31 (RDTSC) opcode çifti
+        if (bin.entrySection >= 0 && bin.entrySection < (int)bin.sections.size()) {
+            const auto& es0 = bin.sections[(size_t)bin.entrySection];
+            if (es0.rawoff + es0.rawsize <= bin.data.size() && es0.rawsize > 8) {
+                int rdtsc = 0;
+                size_t lim = std::min<uint64_t>(es0.rawsize, 8192);
+                for (size_t i = 0; i + 1 < lim; ++i)
+                    if (bin.data[es0.rawoff + i] == 0x0F && bin.data[es0.rawoff + i + 1] == 0x31) ++rdtsc;
+                if (rdtsc >= 1)
+                    add("H.RDTSC_PRESENT", "RDTSC zaman damgası okuma", std::to_string(rdtsc) + " kez EP bölümünde — anti-VM/anti-debug göstergesi", Sev::LOW, "", "elManto/PackerDetector");
+            }
+        }
+
         // ---- PyPackerDetect: EP bölüm analizi ----
         static const char* acceptable[] = {".text"};
         static const char* alternative[] = {".code", "text", ".text0", ".text1", ".text2", ".text3"};
         static const char* driverEntry[] = {"INIT"};
-        static const char* delphiBss[] = {".bss"};
+        // AVENGERS düzeltmesi: kaynak liste BÜYÜK-küçük HARF duyarlı ".BSS","BSS",".bss"
+        // (BadEntryPointSectionDetector.py:10) — toLower sonrası "BSS" kayboluyordu
+        static const char* delphiBssRaw[] = {".BSS", "BSS", ".bss"};
         static const char* delphiEntry[] = {".itext", "code"};
         auto inList = [](const std::string& n, const char** lst, int cnt) {
             std::string ln = toLower(n);
@@ -247,7 +312,7 @@ EngineResult HeuristicsEngine::run(const BinaryInfo& bin) {
         bool hasText = false, hasDelphiBss = false;
         for (const auto& s : bin.sections) {
             if (toLower(s.name) == ".text") hasText = true;
-            if (inList(s.name, delphiBss, 1)) hasDelphiBss = true;
+            for (int k = 0; k < 3; ++k) if (s.name == delphiBssRaw[k]) hasDelphiBss = true;
         }
         if (bin.entryRva == 0) {
             if (!bin.isDLL)  // DosX: DLL'de EP=0 meşru
@@ -255,9 +320,11 @@ EngineResult HeuristicsEngine::run(const BinaryInfo& bin) {
         } else if (bin.entrySection == -1) {
             add("H.ORPHAN_ENTRY", "EP hiçbir bölüm içinde değil", "orphan entry point", Sev::CRITICAL, "", "pe-anomaly");
         } else {
+            // AVENGERS düzeltmesi (BadEntryPointSectionDetector.py:28): overlap sayımı
+            // kaynakla aynı — UÇLAR DAHİL ve yalnız VirtualSize (rawsize fallback yok)
             int overlap = 0;
             for (const auto& s : bin.sections)
-                if (bin.entryRva >= s.vaddr && bin.entryRva < s.vaddr + std::max<uint64_t>(s.vsize, s.rawsize ? s.rawsize : s.vsize))
+                if (s.vsize && bin.entryRva >= s.vaddr && bin.entryRva <= s.vaddr + s.vsize)
                     ++overlap;
             const std::string& en = bin.sections[(size_t)bin.entrySection].name;
             std::string fam = findFamilyBySection(en);
@@ -266,8 +333,12 @@ EngineResult HeuristicsEngine::run(const BinaryInfo& bin) {
             if (!fam.empty()) {
                 add("H.PACKER_ENTRY_SECTION", "EP packer bölümünde", "bölüm: " + en, Sev::HIGH, fam, "pe-anomaly");
             } else if (!inList(en, acceptable, 1)) {
-                if (hasDelphiBss && inList(en, delphiEntry, 2)) { /* Delphi normal */ }
-                else if (!hasText && inList(en, alternative, 6)) { /* alternatif normal */ }
+                // AVENGERS düzeltmesi (:42-44): Delphi-BSS varken YALNIZ delphiEntry
+                // kabul edilir — kaynakta alternatif/sürücü dallarına düşülmez
+                if (hasDelphiBss) {
+                    if (!inList(en, delphiEntry, 2))
+                        add("H.EP_IRREGULAR", "EP olağan dışı bölümde (Delphi-BSS kuralı)", "bölüm: " + en, Sev::HIGH, "", "PyPackerDetect");
+                } else if (!hasText && inList(en, alternative, 6)) { /* alternatif normal */ }
                 else if (hasText && inList(en, driverEntry, 1)) { /* sürücü normal */ }
                 else
                     add("H.EP_IRREGULAR", "EP olağan dışı bölümde", "bölüm: " + en, Sev::HIGH, "", "PyPackerDetect");
@@ -310,7 +381,7 @@ EngineResult HeuristicsEngine::run(const BinaryInfo& bin) {
                 add("H.SINGLE_DLL", "Tek import DLL'i", bin.imports[0].name + " — geri kalanı elle çözülüyor", Sev::MEDIUM, "", "DIE-DosX");
         }
         if (bin.totalImports > 0 && bin.totalImports <= 6) {
-            static const char* CORE[] = {"LoadLibraryA", "LoadLibraryW", "GetProcAddress", "VirtualAlloc", "VirtualProtect", "VirtualFree"};
+            static const char* CORE[] = {"LoadLibraryA", "LoadLibraryW", "GetProcAddress", "VirtualAlloc", "VirtualProtect", "VirtualFree", "CreateProcessA"};
             int coreCnt = 0;
             for (const auto& d : bin.imports) for (const auto& f : d.funcs)
                 for (const char* c : CORE) if (f == c) ++coreCnt;
@@ -352,8 +423,14 @@ EngineResult HeuristicsEngine::run(const BinaryInfo& bin) {
                 ++nonStd;
             if (s.rawsize == 0 && s.vsize > 0 && !s.peUninit)
                 add("H.VIRTUAL_SECTION", "Yalnızca bellekte genişleyen bölüm", s.name + " (raw=0, vsize=" + std::to_string(s.vsize) + ")", Sev::HIGH, "", "pe-anomaly");
-            if (s.peWrite && s.peExec && s.rawsize > 0)
-                add("H.RWX_SECTION", "Yazılabilir + Çalıştırılabilir (RWX) bölüm", s.name, s.peCode ? Sev::MEDIUM : Sev::HIGH, "", "pe-anomaly");
+            if (s.peWrite && s.peExec && s.rawsize > 0) {
+                // AVENGERS düzeltmesi (pe-anomaly scanner.py:109-115): kod-adlı bölümde
+                // (.text/.code/CODE) MEDIUM, diğer adlarda CRITICAL
+                std::string sl = s.name;
+                bool codeNamed = sl == ".text" || sl == ".code" || sl == "CODE";
+                add("H.RWX_SECTION", "Yazılabilir + Çalıştırılabilir (RWX) bölüm", s.name,
+                    codeNamed ? Sev::MEDIUM : Sev::CRITICAL, "", "pe-anomaly");
+            }
             // THANOS_PLUS_HARDCORE DÜZELTMESİ: pe-anomaly gerçek formülü 5×'tir
             // (v1/v2'de 10× ana eşik konmuştu — kaynak scanner.py:236: vsize > raw*5 AND vsize > 1MB)
             if (s.rawsize > 0 && s.vsize > s.rawsize * 5 && s.vsize > 0x100000)

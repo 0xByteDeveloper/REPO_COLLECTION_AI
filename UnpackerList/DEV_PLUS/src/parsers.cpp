@@ -105,6 +105,9 @@ static bool parsePE(const Bytes& d, BinaryInfo& b) {
     b.securityDirOff = dd[4].rva;
     b.securityDirSize = dd[4].size;
     b.hasDebugDir = dd[6].rva != 0;
+    // AVENGERS: HIGH_ENTROPY_VA (binscope PE korumaları — 0x0020)
+    b.highEntropyVA = (b.dllChars & 0x0020) != 0;
+    b.netCor20Present = b.isDotNet && dd[14].rva != 0;
 
     // bölüm tablosu
     const uint8_t* secTab = opt + optSize;
@@ -191,6 +194,44 @@ static bool parsePE(const Bytes& d, BinaryInfo& b) {
                 return s.rawoff + (rva - s.vaddr);
         return (uint64_t)-1;
     };
+
+    // AVENGERS: reloc SAYISI (Minhduc0204 "Relocations" özelliği) — .reloc
+    // bloklarını RVA→ofset çevirimiyle say (relocCount daha önce asla dolmuyordu)
+    if (b.relocsPresent && dd[5].rva) {
+        uint64_t rOff = rvaToOff(dd[5].rva);
+        if (rOff != (uint64_t)-1) {
+            uint64_t end = rOff + (uint64_t)dd[5].size;
+            if (end > d.size()) end = d.size();
+            uint64_t p = rOff;
+            while (p + 8 <= end) {
+                uint32_t blockSize = rd32(&d[(size_t)p + 4]);
+                if (!blockSize || blockSize < 8 || p + blockSize > end) break;
+                b.relocCount += (blockSize - 8) / 2;
+                p += blockSize;
+            }
+        }
+    }
+    // AVENGERS: .NET COR20/CLI başlık detayı (neoz binary.rs:170-227)
+    if (b.netCor20Present && dd[14].rva) {
+        uint64_t c20 = rvaToOff(dd[14].rva);
+        if (c20 != (uint64_t)-1 && c20 + 72 <= d.size()) {
+            uint32_t flags = rd32(&d[(size_t)c20 + 16]);
+            b.netILOnly = (flags & 0x00000001) != 0;         // COMIMAGE_FLAGS_ILONLY
+            b.net32Bit = (flags & 0x00000002) != 0 ||        // 32BITREQUIRED
+                         (flags & 0x00020000) != 0;          // 32BITPREFERRED
+            b.netStrongName = (flags & 0x00000008) != 0;     // STRONGNAMESIGNED
+            b.netNativeEP = (flags & 0x00000010) != 0;       // NATIVE_ENTRYPOINT
+            // meta veri kökü: MD root RVA (cb=4, ver-string at +8)
+            uint32_t mdRva = rd32(&d[(size_t)c20 + 8]);
+            uint64_t mdOff = rvaToOff(mdRva);
+            if (mdOff != (uint64_t)-1 && mdOff + 24 <= d.size() &&
+                !memcmp(&d[(size_t)mdOff], "BSJB", 4)) {
+                uint32_t verLen = rd32(&d[(size_t)mdOff + 12]);
+                if (verLen && verLen <= 256 && mdOff + 16 + verLen <= d.size())
+                    b.netRuntimeVersion = readAsciiZ(&d[(size_t)mdOff + 16], (size_t)verLen);
+            }
+        }
+    }
     if (dd[1].rva) {
         uint64_t impOff = rvaToOff(dd[1].rva);
         if (impOff != (uint64_t)-1) {
@@ -351,45 +392,73 @@ static void parseELF(const Bytes& d, BinaryInfo& b) {
     bool is64 = d[4] == 2;
     bool isLE = d[5] != 2;
     b.is64 = is64;
+    // AVENGERS: uçbirim-duyarlı okuyucular (Spinel sections.zig — BE ELF desteği)
+    auto erd16 = [&](const uint8_t* p) -> uint16_t {
+        uint16_t v; memcpy(&v, p, 2); return isLE ? v : (uint16_t)((v >> 8) | (v << 8)); };
+    auto erd32 = [&](const uint8_t* p) -> uint32_t {
+        uint32_t v; memcpy(&v, p, 4); return isLE ? v : __builtin_bswap32(v); };
+    auto erd64 = [&](const uint8_t* p) -> uint64_t {
+        uint64_t v; memcpy(&v, p, 8); return isLE ? v : __builtin_bswap64(v); };
     b.arch = d[18] == 0x3E ? "x64" : d[18] == 0x03 ? "x86" : d[18] == 0xB7 ? "aarch64"
            : d[18] == 0x28 ? "arm" : d[18] == 0xF3 ? "riscv64" : "bilinmeyen";
     size_t ehsize = is64 ? 64 : 52;
     if (d.size() < ehsize) { b.error = "ELF: başlık kesik"; return; }
-    b.entryRva = is64 ? rd64(&d[24]) : rd32(&d[24]);
-    uint16_t etype = rd16(&d[16]);
-    b.elfPIE = (etype == 3);                                   // ET_DYN (binscope)
-    uint64_t phoff = is64 ? rd64(&d[32]) : rd32(&d[28]);
-    uint64_t shoff = is64 ? rd64(&d[40]) : rd32(&d[32]);
-    uint16_t phentsize = rd16(&d[is64 ? 54 : 42]), phnum = rd16(&d[is64 ? 56 : 44]);
-    uint16_t shentsize = rd16(&d[is64 ? 58 : 46]), shnum = rd16(&d[is64 ? 60 : 48]);
-    uint16_t shstrndx = rd16(&d[is64 ? 62 : 50]);
+    b.entryRva = is64 ? erd64(&d[24]) : erd32(&d[24]);
+    uint16_t etype = erd16(&d[16]);
+    uint64_t phoff = is64 ? erd64(&d[32]) : erd32(&d[28]);
+    uint64_t shoff = is64 ? erd64(&d[40]) : erd32(&d[32]);
+    uint16_t phentsize = erd16(&d[is64 ? 54 : 42]), phnum = erd16(&d[is64 ? 56 : 44]);
+    uint16_t shentsize = erd16(&d[is64 ? 58 : 46]), shnum = erd16(&d[is64 ? 60 : 48]);
+    uint16_t shstrndx = erd16(&d[is64 ? 62 : 50]);
+
+    // AVENGERS: genişletilmiş numaralandırma (Spinel sections.zig:198-207)
+    //   shnum==0 → gerçek sayı shdr[0].sh_size'ta; shstrndx==0xFFFF → shdr[0].sh_link
+    if (shoff && shentsize) {
+        if (shnum == 0 && shoff + shentsize <= d.size()) {
+            uint64_t real = is64 ? erd64(&d[(size_t)shoff + 32]) : erd32(&d[(size_t)shoff + 20]);
+            if (real && real < 0xFFF0) shnum = (uint16_t)real;
+        }
+        if (shstrndx == 0xFFFF && shoff + shentsize <= d.size()) {
+            uint32_t realIdx = erd32(&d[(size_t)shoff + (is64 ? 40 : 24)]);
+            if (realIdx && realIdx < 0xFFF0) shstrndx = (uint16_t)realIdx;
+        }
+    }
 
     b.entryInSectionTable = (shoff != 0 && shnum != 0);
 
-    // ---- program başlıkları: PT_GNU_STACK (ExecStack) + PT_LOAD EP fallback ----
+    // ---- program başlıkları: PT_GNU_STACK + PT_GNU_RELRO + PT_INTERP + PT_LOAD ----
     std::vector<std::tuple<uint64_t, uint64_t, uint64_t, uint32_t>> loads;
     if (phoff && phnum) {
         for (uint16_t i = 0; i < phnum; ++i) {
             size_t po = (size_t)phoff + (size_t)i * phentsize;
             if (po + phentsize > d.size()) break;
-            uint32_t pType = rd32(&d[po]);
-            uint32_t pFlags = rd32(&d[po + 4]);
-            uint64_t pOff = is64 ? rd64(&d[po + 8]) : rd32(&d[po + 4]);
-            uint64_t pVaddr = is64 ? rd64(&d[po + 16]) : rd32(&d[po + 8]);
-            uint64_t pFilesz = is64 ? rd64(&d[po + 32]) : rd32(&d[po + 16]);
+            uint32_t pType = erd32(&d[po]);
+            uint32_t pFlags = erd32(&d[po + 4]);
+            uint64_t pOff = is64 ? erd64(&d[po + 8]) : erd32(&d[po + 4]);
+            uint64_t pVaddr = is64 ? erd64(&d[po + 16]) : erd32(&d[po + 8]);
+            uint64_t pFilesz = is64 ? erd64(&d[po + 32]) : erd32(&d[po + 16]);
             if (pType == 0x6474E551)                            // PT_GNU_STACK
                 b.elfExecStack = (pFlags & 0x1) != 0;
+            if (pType == 0x6474E552)                            // PT_GNU_RELRO (AVENGERS)
+                b.elfRelro = true;
+            if (pType == 3) {                                   // PT_INTERP (binscope)
+                b.elfHasInterp = true;
+                if (pOff < d.size())
+                    b.elfInterpreter = readAsciiZ(&d[(size_t)pOff], 64);
+            }
             if (pType == 1) loads.emplace_back(pOff, pVaddr, pFilesz, pFlags);
         }
     }
+    // AVENGERS: PIE = ET_DYN ∧ PT_INTERP (binscope analyzer.rs:1305 — .so değildir)
+    b.elfPIE = (etype == 3) && b.elfHasInterp;
 
     // bölüm adları
     std::string shstr;
     if (shoff && shnum && shstrndx < shnum &&
         shoff + (size_t)shstrndx * shentsize + shentsize <= d.size()) {
         const uint8_t* sh = &d[shoff + (size_t)shstrndx * shentsize];
-        uint64_t off = is64 ? rd64(sh + 24) : rd32(sh + 16);
-        uint64_t sz = is64 ? rd64(sh + 32) : rd32(sh + 20);
+        uint64_t off = is64 ? erd64(sh + 24) : erd32(sh + 16);
+        uint64_t sz = is64 ? erd64(sh + 32) : erd32(sh + 20);
         if (off + sz <= d.size()) shstr.assign((const char*)&d[off], (size_t)sz);
     }
     bool hasSymtab = false;
@@ -398,13 +467,13 @@ static void parseELF(const Bytes& d, BinaryInfo& b) {
             size_t so = (size_t)shoff + (size_t)i * shentsize;
             if (so + shentsize > d.size()) break;
             const uint8_t* sh = &d[so];
-            uint32_t nmOff = rd32(sh);
-            uint32_t shType = rd32(sh + 4);
-            uint64_t shAddr = is64 ? rd64(sh + 16) : rd32(sh + 12);
-            uint64_t shOff = is64 ? rd64(sh + 24) : rd32(sh + 16);
-            uint64_t shSize = is64 ? rd64(sh + 32) : rd32(sh + 20);
-            uint64_t shFlags = is64 ? rd64(sh + 8) : rd32(sh + 4);
-            uint32_t shLink = rd32(sh + (is64 ? 40 : 24));
+            uint32_t nmOff = erd32(sh);
+            uint32_t shType = erd32(sh + 4);
+            uint64_t shAddr = is64 ? erd64(sh + 16) : erd32(sh + 12);
+            uint64_t shOff = is64 ? erd64(sh + 24) : erd32(sh + 16);
+            uint64_t shSize = is64 ? erd64(sh + 32) : erd32(sh + 20);
+            uint64_t shFlags = is64 ? erd64(sh + 8) : erd32(sh + 4);
+            uint32_t shLink = erd32(sh + (is64 ? 40 : 24));
             SectionInfo si;
             si.name = (nmOff < shstr.size()) ? std::string(shstr.c_str() + nmOff) : "";
             si.vaddr = shAddr; si.vsize = shSize; si.rawoff = shOff;
@@ -426,11 +495,11 @@ static void parseELF(const Bytes& d, BinaryInfo& b) {
                 for (uint16_t j = 0; j < shnum; ++j) {
                     size_t so2 = (size_t)shoff + (size_t)j * shentsize;
                     if (so2 + shentsize > d.size()) break;
-                    uint32_t nm2 = rd32(&d[so2]);
+                    uint32_t nm2 = erd32(&d[so2]);
                     std::string nm = (nm2 < shstr.size()) ? std::string(shstr.c_str() + nm2) : "";
                     if (nm == ".dynstr") {
-                        uint64_t o2 = is64 ? rd64(&d[so2 + 24]) : rd32(&d[so2 + 16]);
-                        uint64_t s2 = is64 ? rd64(&d[so2 + 32]) : rd32(&d[so2 + 20]);
+                        uint64_t o2 = is64 ? erd64(&d[so2 + 24]) : erd32(&d[so2 + 16]);
+                        uint64_t s2 = is64 ? erd64(&d[so2 + 32]) : erd32(&d[so2 + 20]);
                         if (o2 + s2 <= d.size()) dynstr.assign((const char*)&d[o2], (size_t)s2);
                         break;
                     }
@@ -438,8 +507,8 @@ static void parseELF(const Bytes& d, BinaryInfo& b) {
                 for (size_t k = 0; k < cnt; ++k) {
                     size_t eo = (size_t)shOff + k * ent;
                     if (eo + ent > d.size()) break;
-                    uint64_t tag = is64 ? rd64(&d[eo]) : rd32(&d[eo]);
-                    uint64_t val = is64 ? rd64(&d[eo + 8]) : rd32(&d[eo + 4]);
+                    uint64_t tag = is64 ? erd64(&d[eo]) : erd32(&d[eo]);
+                    uint64_t val = is64 ? erd64(&d[eo + 8]) : erd32(&d[eo + 4]);
                     if (!tag) break;
                     if (tag == 1 && val < dynstr.size())       // DT_NEEDED
                         b.neededLibs.push_back(std::string(dynstr.c_str() + val));
@@ -471,21 +540,45 @@ static void parseELF(const Bytes& d, BinaryInfo& b) {
 
 // ============================================================================
 // Mach-O — THANOS+ v2: bölüm dosya-ofsetleri düzeltildi (v1 hep 0'dan okuyordu)
+// AVENGERS: BE bayt-dizilimi + LC_MAIN EP + koruma bayrakları + LC_UUID
+// (neoz binary.rs:293-316, toolchain.rs:270-356; Spinel sections.zig:524)
 // ============================================================================
 static void parseMachO(const Bytes& d, BinaryInfo& b, size_t base) {
     b.isMachO = true;
     uint32_t magic = rd32(&d[base]);
     bool is64 = (magic == 0xFEEDFACFu || magic == 0xCFFAEDFEu);
+    bool isBe = (magic == 0xFEEDFACEu || magic == 0xFEEDFACFu);
     b.is64 = is64;
     b.arch = "mach-o";
+    auto mrd32 = [&](const uint8_t* p) -> uint32_t {
+        uint32_t v; memcpy(&v, p, 4); return isBe ? __builtin_bswap32(v) : v; };
+    auto mrd64 = [&](const uint8_t* p) -> uint64_t {
+        uint64_t v; memcpy(&v, p, 8); return isBe ? __builtin_bswap64(v) : v; };
+    // başlık bayrakları (binscope analyzer.rs:1353-1390)
+    uint32_t mhFlags = mrd32(&d[base + 24]);
+    b.machoPIE = (mhFlags & 0x00200000u) != 0;            // MH_PIE
+    b.machoNoHeapExec = (mhFlags & 0x01000000u) != 0;     // MH_NO_HEAP_EXECUTION
+    b.machoAllowStackExec = (mhFlags & 0x00020000u) != 0; // MH_ALLOW_STACK_EXECUTION
     size_t off = base + (is64 ? 32 : 28);
-    uint32_t ncmds = rd32(&d[base + 16]);
+    uint32_t ncmds = mrd32(&d[base + 16]);
     for (uint32_t c = 0; c < ncmds && off + 8 <= d.size(); ++c) {
-        uint32_t cmd = rd32(&d[off]), sz = rd32(&d[off + 4]);
+        uint32_t cmd = mrd32(&d[off]), sz = mrd32(&d[off + 4]);
         if (!sz || off + sz > d.size()) break;
+        if (cmd == 0x80000028u && off + 24 <= d.size()) {         // LC_MAIN (neoz)
+            uint64_t entryOff = mrd64(&d[off + 8]);
+            if (entryOff < d.size()) b.entryFileOff = entryOff;
+        }
+        if (cmd == 0x1B && off + 24 <= d.size()) {                 // LC_UUID
+            char ub[40];
+            snprintf(ub, sizeof ub,
+                     "%02X%02X%02X%02X-%02X%02X-%02X%02X-%02X%02X-%02X%02X%02X%02X%02X%02X",
+                     d[off+8],d[off+9],d[off+10],d[off+11],d[off+12],d[off+13],d[off+14],d[off+15],
+                     d[off+16],d[off+17],d[off+18],d[off+19],d[off+20],d[off+21],d[off+22],d[off+23]);
+            b.machoUuid = ub;
+        }
         if (cmd == (is64 ? 0x19 : 0x1)) {                          // LC_SEGMENT(_64)
             char seg[17]; memcpy(seg, &d[off + 8], 16); seg[16] = 0;
-            uint32_t nsects = rd32(&d[off + (is64 ? 64 : 48)]);
+            uint32_t nsects = mrd32(&d[off + (is64 ? 64 : 48)]);
             size_t sectBase = off + (is64 ? 72 : 56);
             for (uint32_t s = 0; s < nsects; ++s) {
                 size_t so = sectBase + (size_t)s * (is64 ? 80 : 68);
@@ -493,14 +586,17 @@ static void parseMachO(const Bytes& d, BinaryInfo& b, size_t base) {
                 char sn[17]; memcpy(sn, &d[so], 16); sn[16] = 0;
                 SectionInfo si;
                 si.name = std::string(seg) + "," + sn;
-                si.vaddr = is64 ? rd64(&d[so + 32]) : rd32(&d[so + 32]);
-                si.vsize = is64 ? rd64(&d[so + 40]) : rd32(&d[so + 36]);
+                si.vaddr = is64 ? mrd64(&d[so + 32]) : mrd32(&d[so + 32]);
+                si.vsize = is64 ? mrd64(&d[so + 40]) : mrd32(&d[so + 36]);
                 // v2 DÜZELTME: rawoff bölüm başlığındaki offset alanından
-                si.rawoff = is64 ? rd32(&d[so + 48]) : rd32(&d[so + 40]);
+                si.rawoff = mrd32(&d[so + (is64 ? 48 : 40)]);
                 si.rawsize = std::min<uint64_t>(si.vsize, d.size() > si.rawoff ? d.size() - si.rawoff : 0);
-                uint32_t fl = rd32(&d[so + (is64 ? 64 : 56)]);
-                si.peExec = (fl & 0x80000000u) != 0;
-                si.peWrite = (fl & 0x80000000u) && (fl & 0x1);
+                uint32_t fl = mrd32(&d[so + (is64 ? 64 : 56)]);
+                // AVENGERS (Spinel sections.zig:524): exec = S_ATTR_SOME_INSTRUCTIONS(0x400)
+                //   ∨ S_ATTR_PURE_INSTRUCTIONS(0x80000000); yazma initprot'tan değil
+                //   flags'ten (0x1) okunur — önceki kod 0x80000000∧0x1 yanlış semantikti
+                si.peExec = (fl & 0x80000000u) != 0 || (fl & 0x400u) != 0;
+                si.peWrite = (fl & 0x1) != 0;
                 b.sections.push_back(si);
             }
         }
@@ -529,15 +625,43 @@ void parseBinary(const std::string& path, const Bytes& data, BinaryInfo& bin) {
             parseMachO(data, bin, 0);
             break;
         case FileFormat::MACHO_FAT: {
+            // AVENGERS düzeltmesi (Spinel sections.zig:406-460): fat girdileri
+            // BE okunur; fat32 = 20 bayt (ofset @+8 u32 BE), fat64 = 32 bayt
+            // (ofset @+8 u64 BE). Önceki kod LE rd32 ile okuyordu → yanlış dilim.
             uint32_t m; memcpy(&m, data.data(), 4);
-            uint32_t n = (m == 0xCAFEBABEu) ? ((uint32_t)data[4] << 24 | data[5] << 16 | data[6] << 8 | data[7]) : rd32(&data[4]);
-            if ((m == 0xBFBAFECAu) && n < 64) {
-                for (uint32_t i = 0; i < n && 8 + i * 20 + 8 <= data.size(); ++i) {
-                    uint32_t sub = rd32(&data[8 + i * 20 + 8]);
-                    uint32_t sm; memcpy(&sm, &data[sub], 4);
+            bool fat64 = (m == 0xBFBAFECAu);
+            uint32_t n = ((uint32_t)data[4] << 24) | ((uint32_t)data[5] << 16)
+                       | ((uint32_t)data[6] << 8) | data[7];
+            if (n < 64) {
+                size_t ent = fat64 ? 32 : 20;
+                for (uint32_t i = 0; i < n && 8 + (size_t)(i + 1) * ent <= data.size(); ++i) {
+                    const uint8_t* e = &data[8 + (size_t)i * ent];
+                    uint64_t sub = fat64
+                        ? (((uint64_t)e[8] << 56) | ((uint64_t)e[9] << 48) | ((uint64_t)e[10] << 40) | ((uint64_t)e[11] << 32)
+                         | ((uint64_t)e[12] << 24) | ((uint64_t)e[13] << 16) | ((uint64_t)e[14] << 8) | e[15])
+                        : (((uint32_t)e[8] << 24) | ((uint32_t)e[9] << 16) | ((uint32_t)e[10] << 8) | e[11]);
+                    if (sub + 4 > data.size()) continue;
+                    uint32_t sm; memcpy(&sm, &data[(size_t)sub], 4);
                     if (sm == 0xFEEDFACFu || sm == 0xCFFAEDFEu || sm == 0xCEFAEDFEu || sm == 0xFEEDFACEu)
-                        { parseMachO(data, bin, sub); break; }
+                        { parseMachO(data, bin, (size_t)sub); break; }
                 }
+            }
+            break;
+        }
+        case FileFormat::MSDOS:
+        case FileFormat::COM: {
+            // AVENGERS: MS-DOS EP (packing-box exe/msdos.py:24-43)
+            //   entrypoint_offset = header_paragraphs*16 + (CS << 4) + IP
+            //   bölüm başlangıçları = yerleşim-tablosu ofsetleri
+            if (data.size() >= 0x40 && bin.fmt == FileFormat::MSDOS) {
+                uint16_t csum; memcpy(&csum, &data[0x12], 2);
+                uint16_t ip; memcpy(&ip, &data[0x14], 2);
+                uint16_t cs; memcpy(&cs, &data[0x16], 2);
+                uint16_t relocOff; memcpy(&relocOff, &data[0x18], 2);
+                uint16_t hdrPara; memcpy(&hdrPara, &data[0x08], 2);
+                uint64_t ep = (uint64_t)hdrPara * 16 + ((uint64_t)cs << 4) + ip;
+                if (ep < data.size()) bin.msdosEntryOff = ep;
+                (void)relocOff; (void)csum;
             }
             break;
         }
