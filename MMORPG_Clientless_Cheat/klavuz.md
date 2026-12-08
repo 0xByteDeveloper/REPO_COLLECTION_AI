@@ -286,6 +286,21 @@ lua hack game                   vhost game       vhost mmo
 
 ---
 
+
+## 2D. Oturum-23 Blokları (Vn+Vn+1 çift-yoğunluk)
+
+Kullanıcı talimatı: "bu turda Vn ve Vn+1'in işini yap — dolu dolu 2 job yükü". Bu oturumda 3 paralel crawler çalıştı:
+
+| Blok | İçerik | Sonuç |
+|------|--------|-------|
+| **K9-G (CN-derin)** | CN oyun×hile ikilileri (梦幻西游 修改器, 天龙八部 封包, 传奇 透视...), CN cheat-engine jargonu (游戏修改器, 游戏透视, 封包拦截, 封包解密), CN SF terimleri (服务端 源码, 传奇服务端...) | +594 G bloğu içinde |
+| **K9-R (retro/packet derin)** | habbo retro (arcturus, nitro, plus emulator...), club penguin (cpps, legacy...), packet editor (wpe pro, packet inject, opcode sniffer...), websocket/AS3 (amf3, swf decompile...), dofus/transformice derin | +2.817 toplam (122 sorgu) |
+| **K9a (CN genişletme)** | 36 yeni CN oyunu (天涯明月刀, 逆水寒, 古剑奇谭ol, 石器时代, 千年, 红月...), pinyin transliterasyonları (waigua, guaji, tuoji...), packet/MITM (sendpacket, packet forge, raw socket bot, ssl strip...), browser tool'ları (tampermonkey, userscript, greasyfork, phaser, pixi, cocos...) | +1.840 depo |
+| **K6b** | Faz D CODE imzaları (aimbot yolo +160, dupe exploit +180, packet editor cpp +180, injector dll +60) + Faz A band (game hack/cheat s0..1, s2..9 → 1000'er) | devam ediyor |
+
+### Gitee (CN mirror) notu
+Gitee API anonim çağrılarda BOŞ dönüyor (python/lua gibi genel sorgular bile 0) — `access_token` parametresi `kombi9_cn_retro_deep.py` içinde `GITEE_TOKEN` ortam değişkeni ile hazır; token bulununca CN ekosistemi oradan da taranacak. Şimdilik CN taraması GitHub `repo search` üzerinden yapılıyor.
+
 ## 3. CODE AND/OR Kombinasyon Stratejisi
 
 GitHub Search API'de `search/code` endpoint'i AND'i boşlukla destekler; OR için `OR` operatörü kullanılabilir: `"clientless" OR "packet bot"` gibi. Dil filtresi `language:cpp` ile verilir.
