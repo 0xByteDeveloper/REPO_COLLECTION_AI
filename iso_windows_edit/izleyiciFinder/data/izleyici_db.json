@@ -3,273 +3,1475 @@
     "name": "IZLEYICI DB — kan emici bilgi bankası",
     "version": "1.0.0",
     "description": "izleyiciFinder: Windows'taki (ISO'suz, CANLI sistem) tum telemetri/kan emici ailelerinin tespit+kapatma bilgisi. Kaynak: 306.872 repo koleksiyonu (REPO_COLLECTION_AI/iso_windows_edit/repo_collection) + elle kureleme.",
-    "categories": ["services", "svchost_groups", "tasks", "registry", "etw_autologgers", "drivers", "domains", "thirdparty", "wu_resilience", "net_classification"]
+    "categories": [
+      "services",
+      "svchost_groups",
+      "tasks",
+      "registry",
+      "etw_autologgers",
+      "drivers",
+      "domains",
+      "thirdparty",
+      "wu_resilience",
+      "net_classification"
+    ]
   },
-
   "services": [
-    {"name": "DiagTrack", "display": "Connected User Experiences and Telemetry", "family": "telemetri", "risk": "Ana telemetri toplayıcısı — uygulamalar/donanım kullanım verilerini MS'ye gönderir", "close": "sc stop DiagTrack & sc config DiagTrack start= disabled", "perm": true},
-    {"name": "dmwappushservice", "display": "Device Management WAP Push Service", "family": "telemetri", "risk": "Cihaz yönetimi kanalı — Wi-Fi profil/telemetri taşıyabilir", "close": "sc config dmwappushservice start= disabled", "perm": true},
-    {"name": "WerSvc", "display": "Windows Error Reporting", "family": "telemetri", "risk": "Hata raporlarını (uygulama crash dökümleri) MS'ye gönderir", "close": "sc config WerSvc start= disabled", "perm": true},
-    {"name": "Wecsvc", "display": "Windows Event Collector", "family": "telemetri", "risk": "Uzak olay toplama; yerelde gereksiz", "close": "sc config Wecsvc start= disabled"},
-    {"name": "diagsvc", "display": "Diagnostic Execution Service", "family": "telemetri", "risk": "Win10 1809+ tanılama yürütme servisi", "close": "sc config diagsvc start= disabled"},
-    {"name": "DPS", "display": "Diagnostic Policy Service", "family": "telemetri", "risk": "Tanılama politikası — sorun çözücü verisi toplar; kapatınca ağ tanılaması bozulur", "close": "sc config DPS start= disabled", "note": "ag tanilamasi bozulabilir"},
-    {"name": "diagnosticshub.standardcollector.service", "display": "Microsoft (R) Diagnostics Hub Standard Collector", "family": "telemetri", "risk": "VS/hub tanılama toplayıcı", "close": "sc config diagnosticshub.standardcollector.service start= disabled"},
-    {"name": "SSDPSRV", "display": "SSDP Discovery", "family": "ag", "risk": "Ağ keşif yayını yapar (gizlilik + saldırı yüzeyi)", "close": "sc config SSDPSRV start= disabled"},
-    {"name": "upnphost", "display": "UPnP Device Host", "family": "ag", "risk": "UPnP cihaz barındırma — dış keşif yüzeyi", "close": "sc config upnphost start= disabled"},
-    {"name": "WPCSvc", "display": "Parental Controls", "family": "telemetri", "risk": "Aile denetimi verisi (kullanım raporları)", "close": "sc config WPCSvc start= disabled"},
-    {"name": "lfsvc", "display": "Geolocation Service", "family": "konum", "risk": "Konum servisleri — Wi-Fi konum taraması MS'ye gider", "close": "sc config lfsvc start= disabled"},
-    {"name": "MapsBroker", "display": "Downloaded Maps Manager", "family": "konum", "risk": "Çevrimdışı haritalar/güncelleme", "close": "sc config MapsBroker start= disabled"},
-    {"name": "RetailDemo", "display": "Retail Demo Service", "family": "telemetri", "risk": "Mağaza demo modu — perakende telemetrisi", "close": "sc config RetailDemo start= disabled"},
-    {"name": "RemoteRegistry", "display": "Remote Registry", "family": "guvenlik", "risk": "Uzaktan registry erişimi — saldırı yüzeyi", "close": "sc config RemoteRegistry start= disabled"},
-    {"name": "TrkWks", "display": "Distributed Link Tracking Client", "family": "telemetri", "risk": "NTFS link takibi; görevlerle veri toplar", "close": "sc config TrkWks start= disabled"},
-    {"name": "PcaSvc", "display": "Program Compatibility Assistant", "family": "telemetri", "risk": "Program uyumluluk verisi toplar (AppCompat)", "close": "sc config PcaSvc start= disabled"},
-    {"name": "XblAuthManager", "display": "Xbox Live Auth", "family": "xbox", "risk": "Xbox kimlik/telemetri", "close": "sc config XblAuthManager start= disabled"},
-    {"name": "XblGameSave", "display": "Xbox Live Game Save", "family": "xbox", "risk": "Oyun kayıt senkron (buluta veri)", "close": "sc config XblGameSave start= disabled"},
-    {"name": "XboxNetApiSvc", "display": "Xbox Live Networking", "family": "xbox", "risk": "Xbox ağ servisi", "close": "sc config XboxNetApiSvc start= disabled"},
-    {"name": "XboxGipSvc", "display": "Xbox Accessory Management", "family": "xbox", "risk": "Xbox aksesuar yönetimi", "close": "sc config XboxGipSvc start= disabled"},
-    {"name": "PhoneSvc", "display": "Phone Service", "family": "telemetri", "risk": "Telefon/cihaz eşleme verisi", "close": "sc config PhoneSvc start= disabled"},
-    {"name": "TapiSrv", "display": "Telephony", "family": "telemetri", "risk": "TAPI — gerek yoksa kapat", "close": "sc config TapiSrv start= disabled"},
-    {"name": "SENS", "display": "System Event Notification", "family": "telemetri", "risk": "Olay bildirimi; kapatınca bazı uygulamalar bozulur — DİKKAT", "close": "sc config SENS start= disabled", "note": "riskli — sistem olay bildirimi bozulabilir"},
-    {"name": "WSearch", "display": "Windows Search", "family": "performans", "risk": "Endeksleme: disk/RAM yer, Cortana/Bing entegrasyonu", "close": "sc config WSearch start= delayed-auto", "note": "arama bozulur; deneyim tercihi"},
-    {"name": "SysMain", "display": "SysMain (Superfetch)", "family": "performans", "risk": "Önbellek ön-yükleme — SSD'de gereksiz; telemetri değil performans", "close": "sc config SysMain start= disabled", "note": "HDD sistemlerde performans düşebilir"},
-    {"name": "Fax", "display": "Fax", "family": "gereksiz", "risk": "Faks — 2026'da", "close": "sc config Fax start= disabled"},
-    {"name": "Spooler", "display": "Print Spooler", "family": "guvenlik", "risk": "Yazıcı yoksa: saldırı yüzeyi (PrintNightmare)", "close": "sc config Spooler start= disabled", "note": "yazici kullananlar KAPATMASIN"},
-    {"name": "WaaSMedicSvc", "display": "Windows Update Medic Service", "family": "wu_dayaniklilik", "risk": "WU'yu kapatsan da kendini onarıp geri AÇAR — ana günah keçisi (x3.3)", "close": "sc config WaaSMedicSvc start= disabled (ACL kilidi şart)", "perm": true, "note": "ACL kilidi olmadan geri açılır"},
-    {"name": "UsoSvc", "display": "Update Session Orchestrator", "family": "wu_dayaniklilik", "risk": "Güncelleme orkestratörü — WU'yı yeniden başlatır", "close": "sc config UsoSvc start= disabled", "perm": true},
-    {"name": "BITS", "display": "Background Intelligent Transfer", "family": "wu_dayaniklilik", "risk": "Arka plan veri aktarımı (WU + DiagTrack kullanır)", "close": "sc config BITS start= demand", "note": "WU tamamen kapalıysa demand yeterli"},
-    {"name": "DoSvc", "display": "Delivery Optimization", "family": "wu_dayaniklilik", "risk": "P2P güncelleme dağıtımı — hem indirir hem DİĞER PC'LERE GÖNDERİR (upload!)", "close": "sc config DoSvc start= disabled", "note": "DODownloadMode=100 de şart"},
-    {"name": "wuauserv", "display": "Windows Update", "family": "wu_dayaniklilik", "risk": "Ana güncelleme servisi — bilinçli seçim: kapalı = güvenlik açığı riski", "close": "sc config wuauserv start= disabled", "note": "guvenlik guncellemelerinden mahrum kalirsin"},
-    {"name": "NvTelemetryContainer", "display": "NVIDIA Telemetry Container", "family": "nvidia", "risk": "NVIDIA telemetri konteyneri — kullanım verisi MS/NVIDIA'ya", "close": "sc config NvTelemetryContainer start= disabled", "perm": true},
-    {"name": "VSCEIP", "display": "Visual Studio Customer Experience Improvement Program", "family": "visualstudio", "risk": "VS kullanım telemetrisi", "close": "sc config VSCEIP start= disabled", "perm": true},
-    {"name": "gupdate", "display": "Google Update Service", "family": "google", "risk": "Chrome güncelleme + metrics", "close": "sc config gupdate start= disabled"},
-    {"name": "gupdatem", "display": "Google Update Machine Service", "family": "google", "risk": "Google güncelleme (makine)", "close": "sc config gupdatem start= disabled"},
-    {"name": "edgeupdate", "display": "Microsoft Edge Update", "family": "edge", "risk": "Edge güncelleme servisi", "close": "sc config edgeupdate start= disabled"},
-    {"name": "edgeupdatem", "display": "Microsoft Edge Update Machine", "family": "edge", "risk": "Edge güncelleme (makine)", "close": "sc config edgeupdatem start= disabled"},
-    {"name": "CDPUserSvc", "display": "Connected Devices Platform (user)", "family": "telemetri", "risk": "Cihazlar arası senkron/telemetri ( telefon-PC eşleme)", "close": "kullanıcı servisi — registry üzerinden kapatılır", "note": "template: CDPUserSvc_XXXXX"},
-    {"name": "OneSyncSvc", "display": "Sync Host", "family": "telemetri", "risk": "Posta/kişi/takvim senkron buluta", "close": "kullanıcı servisi — registry", "note": "template: OneSyncSvc_XXXXX"},
-    {"name": "WpnService", "display": "Windows Push Notification", "family": "telemetri", "risk": "Anlık bildirim kanalı (MS'ye açık hat)", "close": "sc config WpnService start= disabled", "note": "bildirimler bozulur"}
+    {
+      "name": "DiagTrack",
+      "display": "Connected User Experiences and Telemetry",
+      "family": "telemetri",
+      "risk": "Ana telemetri toplayıcısı — uygulamalar/donanım kullanım verilerini MS'ye gönderir",
+      "close": "sc stop DiagTrack & sc config DiagTrack start= disabled",
+      "perm": true
+    },
+    {
+      "name": "dmwappushservice",
+      "display": "Device Management WAP Push Service",
+      "family": "telemetri",
+      "risk": "Cihaz yönetimi kanalı — Wi-Fi profil/telemetri taşıyabilir",
+      "close": "sc config dmwappushservice start= disabled",
+      "perm": true
+    },
+    {
+      "name": "WerSvc",
+      "display": "Windows Error Reporting",
+      "family": "telemetri",
+      "risk": "Hata raporlarını (uygulama crash dökümleri) MS'ye gönderir",
+      "close": "sc config WerSvc start= disabled",
+      "perm": true
+    },
+    {
+      "name": "Wecsvc",
+      "display": "Windows Event Collector",
+      "family": "telemetri",
+      "risk": "Uzak olay toplama; yerelde gereksiz",
+      "close": "sc config Wecsvc start= disabled"
+    },
+    {
+      "name": "diagsvc",
+      "display": "Diagnostic Execution Service",
+      "family": "telemetri",
+      "risk": "Win10 1809+ tanılama yürütme servisi",
+      "close": "sc config diagsvc start= disabled"
+    },
+    {
+      "name": "DPS",
+      "display": "Diagnostic Policy Service",
+      "family": "telemetri",
+      "risk": "Tanılama politikası — sorun çözücü verisi toplar; kapatınca ağ tanılaması bozulur",
+      "close": "sc config DPS start= disabled",
+      "note": "ag tanilamasi bozulabilir"
+    },
+    {
+      "name": "diagnosticshub.standardcollector.service",
+      "display": "Microsoft (R) Diagnostics Hub Standard Collector",
+      "family": "telemetri",
+      "risk": "VS/hub tanılama toplayıcı",
+      "close": "sc config diagnosticshub.standardcollector.service start= disabled"
+    },
+    {
+      "name": "SSDPSRV",
+      "display": "SSDP Discovery",
+      "family": "ag",
+      "risk": "Ağ keşif yayını yapar (gizlilik + saldırı yüzeyi)",
+      "close": "sc config SSDPSRV start= disabled"
+    },
+    {
+      "name": "upnphost",
+      "display": "UPnP Device Host",
+      "family": "ag",
+      "risk": "UPnP cihaz barındırma — dış keşif yüzeyi",
+      "close": "sc config upnphost start= disabled"
+    },
+    {
+      "name": "WPCSvc",
+      "display": "Parental Controls",
+      "family": "telemetri",
+      "risk": "Aile denetimi verisi (kullanım raporları)",
+      "close": "sc config WPCSvc start= disabled"
+    },
+    {
+      "name": "lfsvc",
+      "display": "Geolocation Service",
+      "family": "konum",
+      "risk": "Konum servisleri — Wi-Fi konum taraması MS'ye gider",
+      "close": "sc config lfsvc start= disabled"
+    },
+    {
+      "name": "MapsBroker",
+      "display": "Downloaded Maps Manager",
+      "family": "konum",
+      "risk": "Çevrimdışı haritalar/güncelleme",
+      "close": "sc config MapsBroker start= disabled"
+    },
+    {
+      "name": "RetailDemo",
+      "display": "Retail Demo Service",
+      "family": "telemetri",
+      "risk": "Mağaza demo modu — perakende telemetrisi",
+      "close": "sc config RetailDemo start= disabled"
+    },
+    {
+      "name": "RemoteRegistry",
+      "display": "Remote Registry",
+      "family": "guvenlik",
+      "risk": "Uzaktan registry erişimi — saldırı yüzeyi",
+      "close": "sc config RemoteRegistry start= disabled"
+    },
+    {
+      "name": "TrkWks",
+      "display": "Distributed Link Tracking Client",
+      "family": "telemetri",
+      "risk": "NTFS link takibi; görevlerle veri toplar",
+      "close": "sc config TrkWks start= disabled"
+    },
+    {
+      "name": "PcaSvc",
+      "display": "Program Compatibility Assistant",
+      "family": "telemetri",
+      "risk": "Program uyumluluk verisi toplar (AppCompat)",
+      "close": "sc config PcaSvc start= disabled"
+    },
+    {
+      "name": "XblAuthManager",
+      "display": "Xbox Live Auth",
+      "family": "xbox",
+      "risk": "Xbox kimlik/telemetri",
+      "close": "sc config XblAuthManager start= disabled"
+    },
+    {
+      "name": "XblGameSave",
+      "display": "Xbox Live Game Save",
+      "family": "xbox",
+      "risk": "Oyun kayıt senkron (buluta veri)",
+      "close": "sc config XblGameSave start= disabled"
+    },
+    {
+      "name": "XboxNetApiSvc",
+      "display": "Xbox Live Networking",
+      "family": "xbox",
+      "risk": "Xbox ağ servisi",
+      "close": "sc config XboxNetApiSvc start= disabled"
+    },
+    {
+      "name": "XboxGipSvc",
+      "display": "Xbox Accessory Management",
+      "family": "xbox",
+      "risk": "Xbox aksesuar yönetimi",
+      "close": "sc config XboxGipSvc start= disabled"
+    },
+    {
+      "name": "PhoneSvc",
+      "display": "Phone Service",
+      "family": "telemetri",
+      "risk": "Telefon/cihaz eşleme verisi",
+      "close": "sc config PhoneSvc start= disabled"
+    },
+    {
+      "name": "TapiSrv",
+      "display": "Telephony",
+      "family": "telemetri",
+      "risk": "TAPI — gerek yoksa kapat",
+      "close": "sc config TapiSrv start= disabled"
+    },
+    {
+      "name": "SENS",
+      "display": "System Event Notification",
+      "family": "telemetri",
+      "risk": "Olay bildirimi; kapatınca bazı uygulamalar bozulur — DİKKAT",
+      "close": "sc config SENS start= disabled",
+      "note": "riskli — sistem olay bildirimi bozulabilir"
+    },
+    {
+      "name": "WSearch",
+      "display": "Windows Search",
+      "family": "performans",
+      "risk": "Endeksleme: disk/RAM yer, Cortana/Bing entegrasyonu",
+      "close": "sc config WSearch start= delayed-auto",
+      "note": "arama bozulur; deneyim tercihi"
+    },
+    {
+      "name": "SysMain",
+      "display": "SysMain (Superfetch)",
+      "family": "performans",
+      "risk": "Önbellek ön-yükleme — SSD'de gereksiz; telemetri değil performans",
+      "close": "sc config SysMain start= disabled",
+      "note": "HDD sistemlerde performans düşebilir"
+    },
+    {
+      "name": "Fax",
+      "display": "Fax",
+      "family": "gereksiz",
+      "risk": "Faks — 2026'da",
+      "close": "sc config Fax start= disabled"
+    },
+    {
+      "name": "Spooler",
+      "display": "Print Spooler",
+      "family": "guvenlik",
+      "risk": "Yazıcı yoksa: saldırı yüzeyi (PrintNightmare)",
+      "close": "sc config Spooler start= disabled",
+      "note": "yazici kullananlar KAPATMASIN"
+    },
+    {
+      "name": "WaaSMedicSvc",
+      "display": "Windows Update Medic Service",
+      "family": "wu_dayaniklilik",
+      "risk": "WU'yu kapatsan da kendini onarıp geri AÇAR — ana günah keçisi (x3.3)",
+      "close": "sc config WaaSMedicSvc start= disabled (ACL kilidi şart)",
+      "perm": true,
+      "note": "ACL kilidi olmadan geri açılır"
+    },
+    {
+      "name": "UsoSvc",
+      "display": "Update Session Orchestrator",
+      "family": "wu_dayaniklilik",
+      "risk": "Güncelleme orkestratörü — WU'yı yeniden başlatır",
+      "close": "sc config UsoSvc start= disabled",
+      "perm": true
+    },
+    {
+      "name": "BITS",
+      "display": "Background Intelligent Transfer",
+      "family": "wu_dayaniklilik",
+      "risk": "Arka plan veri aktarımı (WU + DiagTrack kullanır)",
+      "close": "sc config BITS start= demand",
+      "note": "WU tamamen kapalıysa demand yeterli"
+    },
+    {
+      "name": "DoSvc",
+      "display": "Delivery Optimization",
+      "family": "wu_dayaniklilik",
+      "risk": "P2P güncelleme dağıtımı — hem indirir hem DİĞER PC'LERE GÖNDERİR (upload!)",
+      "close": "sc config DoSvc start= disabled",
+      "note": "DODownloadMode=100 de şart"
+    },
+    {
+      "name": "wuauserv",
+      "display": "Windows Update",
+      "family": "wu_dayaniklilik",
+      "risk": "Ana güncelleme servisi — bilinçli seçim: kapalı = güvenlik açığı riski",
+      "close": "sc config wuauserv start= disabled",
+      "note": "guvenlik guncellemelerinden mahrum kalirsin"
+    },
+    {
+      "name": "NvTelemetryContainer",
+      "display": "NVIDIA Telemetry Container",
+      "family": "nvidia",
+      "risk": "NVIDIA telemetri konteyneri — kullanım verisi MS/NVIDIA'ya",
+      "close": "sc config NvTelemetryContainer start= disabled",
+      "perm": true
+    },
+    {
+      "name": "VSCEIP",
+      "display": "Visual Studio Customer Experience Improvement Program",
+      "family": "visualstudio",
+      "risk": "VS kullanım telemetrisi",
+      "close": "sc config VSCEIP start= disabled",
+      "perm": true
+    },
+    {
+      "name": "gupdate",
+      "display": "Google Update Service",
+      "family": "google",
+      "risk": "Chrome güncelleme + metrics",
+      "close": "sc config gupdate start= disabled"
+    },
+    {
+      "name": "gupdatem",
+      "display": "Google Update Machine Service",
+      "family": "google",
+      "risk": "Google güncelleme (makine)",
+      "close": "sc config gupdatem start= disabled"
+    },
+    {
+      "name": "edgeupdate",
+      "display": "Microsoft Edge Update",
+      "family": "edge",
+      "risk": "Edge güncelleme servisi",
+      "close": "sc config edgeupdate start= disabled"
+    },
+    {
+      "name": "edgeupdatem",
+      "display": "Microsoft Edge Update Machine",
+      "family": "edge",
+      "risk": "Edge güncelleme (makine)",
+      "close": "sc config edgeupdatem start= disabled"
+    },
+    {
+      "name": "CDPUserSvc",
+      "display": "Connected Devices Platform (user)",
+      "family": "telemetri",
+      "risk": "Cihazlar arası senkron/telemetri ( telefon-PC eşleme)",
+      "close": "kullanıcı servisi — registry üzerinden kapatılır",
+      "note": "template: CDPUserSvc_XXXXX"
+    },
+    {
+      "name": "OneSyncSvc",
+      "display": "Sync Host",
+      "family": "telemetri",
+      "risk": "Posta/kişi/takvim senkron buluta",
+      "close": "kullanıcı servisi — registry",
+      "note": "template: OneSyncSvc_XXXXX"
+    },
+    {
+      "name": "WpnService",
+      "display": "Windows Push Notification",
+      "family": "telemetri",
+      "risk": "Anlık bildirim kanalı (MS'ye açık hat)",
+      "close": "sc config WpnService start= disabled",
+      "note": "bildirimler bozulur"
+    }
   ],
-
   "svchost_groups": [
-    {"group": "-k netsvcs", "members": ["DiagTrack", "BITS", "WerSvc (bazı)", "UsoSvc", "DoSvc", "WaaSMedicSvc", "TrkWks", "PcaSvc", "WSearch", "SysMain"], "note": "En kalabalık grup — suçluların çoğu burada"},
-    {"group": "-k LocalService", "members": ["lfsvc", "WPCSvc", "SSDPSRV (bazı)", "upnphost", "PhoneSvc"], "note": "Konum/aile/keşif servisleri"},
-    {"group": "-k LocalServiceNetworkRestricted", "members": ["MapsBroker", "SSDPSRV", "WpcMonSvc"], "note": "Ağ kısıtlı yerel servisler"},
-    {"group": "-k LocalSystemNetworkRestricted", "members": ["DoSvc", "NvTelemetryContainer (bazı)", "diagnosticshub.standardcollector.service"], "note": "Sistem seviyesi ağ kısıtlı"},
-    {"group": "-k NetworkService", "members": ["DoSvc (bazı)", "gupdate (Google)"], "note": "Ağ hesabı ile çalışanlar"},
-    {"group": "-k DcomLaunch", "members": [], "note": "DCOM — dokunma"},
-    {"group": "-k regsvc", "members": ["RemoteRegistry"], "note": "Uzaktan registry"}
+    {
+      "group": "-k netsvcs",
+      "members": [
+        "DiagTrack",
+        "BITS",
+        "WerSvc (bazı)",
+        "UsoSvc",
+        "DoSvc",
+        "WaaSMedicSvc",
+        "TrkWks",
+        "PcaSvc",
+        "WSearch",
+        "SysMain"
+      ],
+      "note": "En kalabalık grup — suçluların çoğu burada"
+    },
+    {
+      "group": "-k LocalService",
+      "members": [
+        "lfsvc",
+        "WPCSvc",
+        "SSDPSRV (bazı)",
+        "upnphost",
+        "PhoneSvc"
+      ],
+      "note": "Konum/aile/keşif servisleri"
+    },
+    {
+      "group": "-k LocalServiceNetworkRestricted",
+      "members": [
+        "MapsBroker",
+        "SSDPSRV",
+        "WpcMonSvc"
+      ],
+      "note": "Ağ kısıtlı yerel servisler"
+    },
+    {
+      "group": "-k LocalSystemNetworkRestricted",
+      "members": [
+        "DoSvc",
+        "NvTelemetryContainer (bazı)",
+        "diagnosticshub.standardcollector.service"
+      ],
+      "note": "Sistem seviyesi ağ kısıtlı"
+    },
+    {
+      "group": "-k NetworkService",
+      "members": [
+        "DoSvc (bazı)",
+        "gupdate (Google)"
+      ],
+      "note": "Ağ hesabı ile çalışanlar"
+    },
+    {
+      "group": "-k DcomLaunch",
+      "members": [],
+      "note": "DCOM — dokunma"
+    },
+    {
+      "group": "-k regsvc",
+      "members": [
+        "RemoteRegistry"
+      ],
+      "note": "Uzaktan registry"
+    }
   ],
-
   "tasks": [
-    {"path": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser", "risk": "Donanım/program envanteri çıkarıp MS'ye raporlar — x3.3 gözlemdeki ana suçlu", "close": "schtasks /change /tn \"\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser\" /disable"},
-    {"path": "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater", "risk": "Program kullanım verisi", "close": "schtasks /change /tn \"...\\ProgramDataUpdater\" /disable"},
-    {"path": "\\Microsoft\\Windows\\Application Experience\\StartupAppTask", "risk": "Başlangıç uygulama envanteri", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask", "risk": "Uyumluluk yaması DB", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator", "risk": "CEIP veri birleştirici — MS'ye günlük rapor", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip", "risk": "USB kullanım telemetrisi", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\KernelCeipTask", "risk": "ÇEKİRDEK telemetrisi — kernel olaylarını toplar (x3.3: kerneldeki kan emiciler)", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Autochk\\Proxy", "risk": "Otomatik bakım proxy'si — bakım penceresinde veri yükleme", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector", "risk": "Disk tanılama verisi toplar", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Maintenance\\WinSAT", "risk": "Sistem değerlendirme (WEI) verisi", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\AnalyzeSystem", "risk": "Güç verimliliği analizi — donanım kullanım raporu", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting", "risk": "Hata raporu kuyruğu — MS'ye crash verisi", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Feedback\\Siuf\\Rules", "risk": "MS geri bildirim istekleri", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Device Information\\Device", "risk": "Cihaz bilgisi toplama", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Device Information\\DeviceAccess", "risk": "Cihaz erişim raporu", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\PushToInstall\\LoginCheck", "risk": "Store uzaktan kurulum kontrolü", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\PushToInstall\\Registration", "risk": "Store kurulum kaydı", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\WindowsUpdate\\Scheduled Start", "risk": "WU zamanlanmış başlangıç — kapalı WU'yu sessizce açabilir", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\InstallService\\*", "risk": "Store uygulama güncellemeleri + telemetri", "close": "disable (hepsi)"},
-    {"path": "\\Microsoft\\Windows\\NetTrace\\GatherNetworkInfo", "risk": "Ağ bilgi toplayıcı — ağ yapılandırmanı raporlar", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\SkyDrive\\IdleDetection", "risk": "OneDrive boşta algılama", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Wininet\\CacheTask", "risk": "IE/Edge önbellek bakımı — ama tetikleyici olarak kullanılır", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Bluetooth\\UninstallDeviceTask", "risk": "Bluetooth cihaz takibi", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\FileHistory\\Config task", "risk": "Dosya geçmişi raporu", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Location\\Notifications", "risk": "Konum bildirimleri", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Maps\\MapsToastTask", "risk": "Harita bildirimi", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\Shell\\IndexerDailyCleanup", "risk": "Endeks temizlik", "close": "disable"},
-    {"path": "\\Microsoft\\Windows\\ApplicationData\\DsCleanup", "risk": "Uygulama veri temizliği", "close": "disable"},
-    {"path": "\\Microsoft\\Office\\OfficeTelemetryAgentFallBackTask", "risk": "OFFICE telemetri ajanı — kullanım verisi MS'ye", "close": "disable"},
-    {"path": "\\Microsoft\\Office\\Office 15 Subscription Heartbeat", "risk": "Office abonelik kalbi", "close": "disable"},
-    {"path": "\\Microsoft\\Office\\Office ClickToRun Service Monitor", "risk": "Office C2R izleme", "close": "disable"},
-    {"path": "NvTmMon_1", "family": "nvidia", "risk": "NVIDIA telemetri izleyici görevi", "close": "disable"},
-    {"path": "NvTmRep_1", "family": "nvidia", "risk": "NVIDIA telemetri raporlayıcı", "close": "disable"},
-    {"path": "NvTmRepOnLogon_1", "family": "nvidia", "risk": "NVIDIA oturum telemetri raporu", "close": "disable"},
-    {"path": "\\GoogleUpdateTaskMachineCore", "family": "google", "risk": "Google güncelleme çekirdeği", "close": "disable"},
-    {"path": "\\GoogleUpdateTaskMachineUA", "family": "google", "risk": "Google güncelleme UA", "close": "disable"},
-    {"path": "\\MicrosoftEdgeUpdateTaskMachineCore", "family": "edge", "risk": "Edge güncelleme çekirdeği", "close": "disable"},
-    {"path": "\\MicrosoftEdgeUpdateTaskMachineUA", "family": "edge", "risk": "Edge güncelleme UA", "close": "disable"},
-    {"path": "\\VisualStudio\\BackgroundDownloadTask", "family": "visualstudio", "risk": "VS arka plan indirme", "close": "disable"},
-    {"path": "\\Microsoft\\VisualStudio\\Updates\\BackgroundDownloadTask", "family": "visualstudio", "risk": "VS güncelleme indirme", "close": "disable"}
+    {
+      "path": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+      "risk": "Donanım/program envanteri çıkarıp MS'ye raporlar — x3.3 gözlemdeki ana suçlu",
+      "close": "schtasks /change /tn \"\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser\" /disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+      "risk": "Program kullanım verisi",
+      "close": "schtasks /change /tn \"...\\ProgramDataUpdater\" /disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+      "risk": "Başlangıç uygulama envanteri",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask",
+      "risk": "Uyumluluk yaması DB",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+      "risk": "CEIP veri birleştirici — MS'ye günlük rapor",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+      "risk": "USB kullanım telemetrisi",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\KernelCeipTask",
+      "risk": "ÇEKİRDEK telemetrisi — kernel olaylarını toplar (x3.3: kerneldeki kan emiciler)",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Autochk\\Proxy",
+      "risk": "Otomatik bakım proxy'si — bakım penceresinde veri yükleme",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+      "risk": "Disk tanılama verisi toplar",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Maintenance\\WinSAT",
+      "risk": "Sistem değerlendirme (WEI) verisi",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\AnalyzeSystem",
+      "risk": "Güç verimliliği analizi — donanım kullanım raporu",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+      "risk": "Hata raporu kuyruğu — MS'ye crash verisi",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Feedback\\Siuf\\Rules",
+      "risk": "MS geri bildirim istekleri",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Device Information\\Device",
+      "risk": "Cihaz bilgisi toplama",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Device Information\\DeviceAccess",
+      "risk": "Cihaz erişim raporu",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\PushToInstall\\LoginCheck",
+      "risk": "Store uzaktan kurulum kontrolü",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\PushToInstall\\Registration",
+      "risk": "Store kurulum kaydı",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\WindowsUpdate\\Scheduled Start",
+      "risk": "WU zamanlanmış başlangıç — kapalı WU'yu sessizce açabilir",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\InstallService\\*",
+      "risk": "Store uygulama güncellemeleri + telemetri",
+      "close": "disable (hepsi)"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\NetTrace\\GatherNetworkInfo",
+      "risk": "Ağ bilgi toplayıcı — ağ yapılandırmanı raporlar",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\SkyDrive\\IdleDetection",
+      "risk": "OneDrive boşta algılama",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Wininet\\CacheTask",
+      "risk": "IE/Edge önbellek bakımı — ama tetikleyici olarak kullanılır",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Bluetooth\\UninstallDeviceTask",
+      "risk": "Bluetooth cihaz takibi",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\FileHistory\\Config task",
+      "risk": "Dosya geçmişi raporu",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Location\\Notifications",
+      "risk": "Konum bildirimleri",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Maps\\MapsToastTask",
+      "risk": "Harita bildirimi",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Shell\\IndexerDailyCleanup",
+      "risk": "Endeks temizlik",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\ApplicationData\\DsCleanup",
+      "risk": "Uygulama veri temizliği",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Office\\OfficeTelemetryAgentFallBackTask",
+      "risk": "OFFICE telemetri ajanı — kullanım verisi MS'ye",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Office\\Office 15 Subscription Heartbeat",
+      "risk": "Office abonelik kalbi",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\Office\\Office ClickToRun Service Monitor",
+      "risk": "Office C2R izleme",
+      "close": "disable"
+    },
+    {
+      "path": "NvTmMon_1",
+      "family": "nvidia",
+      "risk": "NVIDIA telemetri izleyici görevi",
+      "close": "disable"
+    },
+    {
+      "path": "NvTmRep_1",
+      "family": "nvidia",
+      "risk": "NVIDIA telemetri raporlayıcı",
+      "close": "disable"
+    },
+    {
+      "path": "NvTmRepOnLogon_1",
+      "family": "nvidia",
+      "risk": "NVIDIA oturum telemetri raporu",
+      "close": "disable"
+    },
+    {
+      "path": "\\GoogleUpdateTaskMachineCore",
+      "family": "google",
+      "risk": "Google güncelleme çekirdeği",
+      "close": "disable"
+    },
+    {
+      "path": "\\GoogleUpdateTaskMachineUA",
+      "family": "google",
+      "risk": "Google güncelleme UA",
+      "close": "disable"
+    },
+    {
+      "path": "\\MicrosoftEdgeUpdateTaskMachineCore",
+      "family": "edge",
+      "risk": "Edge güncelleme çekirdeği",
+      "close": "disable"
+    },
+    {
+      "path": "\\MicrosoftEdgeUpdateTaskMachineUA",
+      "family": "edge",
+      "risk": "Edge güncelleme UA",
+      "close": "disable"
+    },
+    {
+      "path": "\\VisualStudio\\BackgroundDownloadTask",
+      "family": "visualstudio",
+      "risk": "VS arka plan indirme",
+      "close": "disable"
+    },
+    {
+      "path": "\\Microsoft\\VisualStudio\\Updates\\BackgroundDownloadTask",
+      "family": "visualstudio",
+      "risk": "VS güncelleme indirme",
+      "close": "disable"
+    }
   ],
-
   "registry": [
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection", "value": "AllowTelemetry", "type": "dword", "good": "0", "risk": "0=Bilgisayar Başına Temel(W10 Pro), 1=gerekli(W10 Home), 3=tam — 0 YAZ", "why": "Telemetri seviyesi — 0 ile bile Home'da 'gerekli' seviye kalır; ek reg şart"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection", "value": "AllowTelemetry", "type": "dword", "good": "0", "risk": "Politika olmayan yoldan telemetri seviyesi"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection", "value": "MaxTelemetryAllowed", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy", "value": "LetAppsRunInBackground", "type": "dword", "good": "2", "why": "2=zorla engelle — arka plan veri toplama kesilir"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy", "value": "LetAppsAccessLocation", "type": "dword", "good": "2"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy", "value": "LetAppsAccessCamera", "type": "dword", "good": "2"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy", "value": "LetAppsAccessMicrophone", "type": "dword", "good": "2"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy", "value": "LetAppsAccessContacts", "type": "dword", "good": "2"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy", "value": "LetAppsGetDiagnosticInfo", "type": "dword", "good": "2"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent", "value": "DisableWindowsConsumerFeatures", "type": "dword", "good": "1", "why": "Mağaza öneri/kutlu (candy crush) kurulumlarını keser"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent", "value": "DisableSoftLandingFeatures", "type": "dword", "good": "1"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent", "value": "DisableCloudOptimizedContent", "type": "dword", "good": "1"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "value": "SubscribedContent-310093Enabled", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "value": "SubscribedContent-338388Enabled", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "value": "SystemPaneSuggestionsEnabled", "type": "dword", "good": "0"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager", "value": "SilentInstalledAppsEnabled", "type": "dword", "good": "0"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo", "value": "Enabled", "type": "dword", "good": "0", "why": "Reklam kimliği (ADHL) — uygulamalara reklam takibi"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo", "value": "CanSyncUserlessAdvertisingId", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo", "value": "DisabledByGroupPolicy", "type": "dword", "good": "1"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy", "value": "TailoredExperiencesWithDiagnosticDataEnabled", "type": "dword", "good": "0"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy", "value": "PrivacyExperienceEnabled", "type": "dword", "good": "0"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\InputPersonalization", "value": "RestrictImplicitInkCollection", "type": "dword", "good": "1", "why": "El yazısı/ink örnekleri MS'ye gitmesin"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\InputPersonalization\\TrainedDataStore", "value": "HarvestContacts", "type": "dword", "good": "0"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Personalization\\Settings", "value": "AcceptedPrivacyPolicy", "type": "dword", "good": "0"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search", "value": "BingSearchEnabled", "type": "dword", "good": "0", "why": "Start menü aramaları BING'e gider"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search", "value": "CortanaConsent", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search", "value": "AllowCortana", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search", "value": "ConnectedSearchUseWeb", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer", "value": "NoUseStoreOpenWith", "type": "dword", "good": "1"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU", "value": "NoAutoUpdate", "type": "dword", "good": "1", "why": "WU otomatik indirmeyi keser (güvenlik tercihi sana kalmış)"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU", "value": "AUOptions", "type": "dword", "good": "1"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization", "value": "DODownloadMode", "type": "dword", "good": "100", "why": "100=bypass (P2P upload/down tamamen kapalı — 0'da LAN'a bile yükler)"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\DeliveryOptimization\\Config", "value": "DODownloadMode", "type": "dword", "good": "1"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting", "value": "Disabled", "type": "dword", "good": "1"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting", "value": "Disabled", "type": "dword", "good": "1"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\Windows Error Reporting", "value": "Disabled", "type": "dword", "good": "1"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WINEVT\\Channels\\Microsoft-Windows-Application-Experience/Program-Telemetry/Analytic", "value": "Enabled", "type": "dword", "good": "0", "why": "ETW kanalı: program telemetri olay kaydı"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\SQMClient\\Windows", "value": "CEIPEnable", "type": "dword", "good": "0", "why": "CEIP ana anahtarı"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows", "value": "CEIPEnable", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SmartScreenEnabled", "value": "", "type": "string", "good": "Off", "why": "SmartScreen URL'leri MS'ye gönderir — kapatabilirsin (uyarı: koruma azalır)"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System", "value": "EnableActivityFeed", "type": "dword", "good": "0", "why": "Zaman çizelgesi/aktivite akışı — MS hesabına senkron"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System", "value": "PublishActivities", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System", "value": "UploadUserActivities", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat", "value": "AITEnable", "type": "dword", "good": "0", "why": "Uygulama uyumluluk telemetrisi (AIT)"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat", "value": "DisableUAR", "type": "dword", "good": "1"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications", "value": "GlobalUserDisabled", "type": "dword", "good": "1"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection", "value": "DoNotShowFeedbackNotifications", "type": "dword", "good": "1"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Siuf\\Rules", "value": "NumberOfSIUFInPeriod", "type": "dword", "good": "0"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\Siuf\\Rules", "value": "PeriodInNanoSeconds", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Device Metadata", "value": "DeviceMetadataServiceURL", "type": "string", "good": "devmgmt://", "why": "Cihaz meta veri servisi URL'sini devre dışı bırak"},
-    {"hive": "HKLM", "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\DiagLog", "value": "Start", "type": "dword", "good": "0", "why": "ETW autologger oturumu — kernel telemetri oturumu kapatma (x3.3)"},
-    {"hive": "HKLM", "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SQMLogger", "value": "Start", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WBPOtherSession", "value": "Start", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WdiSessionHub", "value": "Start", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\AutoLogger\\Session", "value": "Start", "type": "dword", "good": "0"},
-    {"hive": "HKLM", "path": "SOFTWARE\\NVIDIA Corporation\\Global\\FTS", "value": "EnableRID44231", "type": "dword", "good": "0", "family": "nvidia", "why": "NVIDIA telemetri RID anahtarları"},
-    {"hive": "HKLM", "path": "SOFTWARE\\NVIDIA Corporation\\Global\\FTS", "value": "EnableRID64640", "type": "dword", "good": "0", "family": "nvidia"},
-    {"hive": "HKLM", "path": "SOFTWARE\\NVIDIA Corporation\\Global\\FTS", "value": "EnableRID66610", "type": "dword", "good": "0", "family": "nvidia"},
-    {"hive": "HKCU", "path": "Software\\NVIDIA Corporation\\NVSMI", "value": "TelemetrySupported", "type": "dword", "good": "0", "family": "nvidia"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\VisualStudio\\Feedback", "value": "DisableFeedbackDialog", "type": "dword", "good": "1", "family": "visualstudio"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\VisualStudio\\Feedback", "value": "ScheduledToast", "type": "dword", "good": "0", "family": "visualstudio"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Google\\Chrome", "value": "MetricsEnabled", "type": "dword", "good": "0", "family": "google", "why": "Chrome metrics politikası"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Google\\Chrome", "value": "SafeBrowsingEnabled", "type": "dword", "good": "0", "family": "google", "note": "guvenlik dusunci — tercihe bagli"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Edge", "value": "MetricsReportingEnabled", "type": "dword", "good": "0", "family": "edge"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Edge", "value": "PersonalizationReportingEnabled", "type": "dword", "good": "0", "family": "edge"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Edge", "value": "SearchSuggestEnabled", "type": "dword", "good": "0", "family": "edge"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Edge", "value": "EdgeShoppingAssistantEnabled", "type": "dword", "good": "0", "family": "edge"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\Edge\\Update", "value": "AutoUpdateCheckPeriodMinutes", "type": "dword", "good": "0", "family": "edge"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\office\\16.0\\common\\clienttelemetry", "value": "SendTelemetry", "type": "dword", "good": "0", "family": "office", "why": "Office istemci telemetrisi"},
-    {"hive": "HKLM", "path": "SOFTWARE\\Policies\\Microsoft\\office\\16.0\\osm", "value": "EnableFileAccessLogging", "type": "dword", "good": "0", "family": "office"},
-    {"hive": "HKCU", "path": "Software\\Microsoft\\office\\16.0\\common\\council", "value": "Touchnetteddata", "type": "dword", "good": "0", "family": "office"}
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+      "value": "AllowTelemetry",
+      "type": "dword",
+      "good": "0",
+      "risk": "0=Bilgisayar Başına Temel(W10 Pro), 1=gerekli(W10 Home), 3=tam — 0 YAZ",
+      "why": "Telemetri seviyesi — 0 ile bile Home'da 'gerekli' seviye kalır; ek reg şart"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+      "value": "AllowTelemetry",
+      "type": "dword",
+      "good": "0",
+      "risk": "Politika olmayan yoldan telemetri seviyesi"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+      "value": "MaxTelemetryAllowed",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "value": "LetAppsRunInBackground",
+      "type": "dword",
+      "good": "2",
+      "why": "2=zorla engelle — arka plan veri toplama kesilir"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "value": "LetAppsAccessLocation",
+      "type": "dword",
+      "good": "2"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "value": "LetAppsAccessCamera",
+      "type": "dword",
+      "good": "2"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "value": "LetAppsAccessMicrophone",
+      "type": "dword",
+      "good": "2"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "value": "LetAppsAccessContacts",
+      "type": "dword",
+      "good": "2"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "value": "LetAppsGetDiagnosticInfo",
+      "type": "dword",
+      "good": "2"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+      "value": "DisableWindowsConsumerFeatures",
+      "type": "dword",
+      "good": "1",
+      "why": "Mağaza öneri/kutlu (candy crush) kurulumlarını keser"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+      "value": "DisableSoftLandingFeatures",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+      "value": "DisableCloudOptimizedContent",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "value": "SubscribedContent-310093Enabled",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "value": "SubscribedContent-338388Enabled",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "value": "SystemPaneSuggestionsEnabled",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "value": "SilentInstalledAppsEnabled",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+      "value": "Enabled",
+      "type": "dword",
+      "good": "0",
+      "why": "Reklam kimliği (ADHL) — uygulamalara reklam takibi"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+      "value": "CanSyncUserlessAdvertisingId",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo",
+      "value": "DisabledByGroupPolicy",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+      "value": "TailoredExperiencesWithDiagnosticDataEnabled",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+      "value": "PrivacyExperienceEnabled",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\InputPersonalization",
+      "value": "RestrictImplicitInkCollection",
+      "type": "dword",
+      "good": "1",
+      "why": "El yazısı/ink örnekleri MS'ye gitmesin"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\InputPersonalization\\TrainedDataStore",
+      "value": "HarvestContacts",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Personalization\\Settings",
+      "value": "AcceptedPrivacyPolicy",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+      "value": "BingSearchEnabled",
+      "type": "dword",
+      "good": "0",
+      "why": "Start menü aramaları BING'e gider"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+      "value": "CortanaConsent",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+      "value": "AllowCortana",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+      "value": "ConnectedSearchUseWeb",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+      "value": "NoUseStoreOpenWith",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+      "value": "NoAutoUpdate",
+      "type": "dword",
+      "good": "1",
+      "why": "WU otomatik indirmeyi keser (güvenlik tercihi sana kalmış)"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+      "value": "AUOptions",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization",
+      "value": "DODownloadMode",
+      "type": "dword",
+      "good": "100",
+      "why": "100=bypass (P2P upload/down tamamen kapalı — 0'da LAN'a bile yükler)"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\DeliveryOptimization\\Config",
+      "value": "DODownloadMode",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting",
+      "value": "Disabled",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting",
+      "value": "Disabled",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\Windows Error Reporting",
+      "value": "Disabled",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WINEVT\\Channels\\Microsoft-Windows-Application-Experience/Program-Telemetry/Analytic",
+      "value": "Enabled",
+      "type": "dword",
+      "good": "0",
+      "why": "ETW kanalı: program telemetri olay kaydı"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\SQMClient\\Windows",
+      "value": "CEIPEnable",
+      "type": "dword",
+      "good": "0",
+      "why": "CEIP ana anahtarı"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows",
+      "value": "CEIPEnable",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SmartScreenEnabled",
+      "value": "",
+      "type": "string",
+      "good": "Off",
+      "why": "SmartScreen URL'leri MS'ye gönderir — kapatabilirsin (uyarı: koruma azalır)"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "value": "EnableActivityFeed",
+      "type": "dword",
+      "good": "0",
+      "why": "Zaman çizelgesi/aktivite akışı — MS hesabına senkron"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "value": "PublishActivities",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "value": "UploadUserActivities",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+      "value": "AITEnable",
+      "type": "dword",
+      "good": "0",
+      "why": "Uygulama uyumluluk telemetrisi (AIT)"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+      "value": "DisableUAR",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+      "value": "GlobalUserDisabled",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+      "value": "DoNotShowFeedbackNotifications",
+      "type": "dword",
+      "good": "1"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Siuf\\Rules",
+      "value": "NumberOfSIUFInPeriod",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\Siuf\\Rules",
+      "value": "PeriodInNanoSeconds",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Device Metadata",
+      "value": "DeviceMetadataServiceURL",
+      "type": "string",
+      "good": "devmgmt://",
+      "why": "Cihaz meta veri servisi URL'sini devre dışı bırak"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\DiagLog",
+      "value": "Start",
+      "type": "dword",
+      "good": "0",
+      "why": "ETW autologger oturumu — kernel telemetri oturumu kapatma (x3.3)"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SQMLogger",
+      "value": "Start",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WBPOtherSession",
+      "value": "Start",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WdiSessionHub",
+      "value": "Start",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\AutoLogger\\Session",
+      "value": "Start",
+      "type": "dword",
+      "good": "0"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\NVIDIA Corporation\\Global\\FTS",
+      "value": "EnableRID44231",
+      "type": "dword",
+      "good": "0",
+      "family": "nvidia",
+      "why": "NVIDIA telemetri RID anahtarları"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\NVIDIA Corporation\\Global\\FTS",
+      "value": "EnableRID64640",
+      "type": "dword",
+      "good": "0",
+      "family": "nvidia"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\NVIDIA Corporation\\Global\\FTS",
+      "value": "EnableRID66610",
+      "type": "dword",
+      "good": "0",
+      "family": "nvidia"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\NVIDIA Corporation\\NVSMI",
+      "value": "TelemetrySupported",
+      "type": "dword",
+      "good": "0",
+      "family": "nvidia"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\VisualStudio\\Feedback",
+      "value": "DisableFeedbackDialog",
+      "type": "dword",
+      "good": "1",
+      "family": "visualstudio"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\VisualStudio\\Feedback",
+      "value": "ScheduledToast",
+      "type": "dword",
+      "good": "0",
+      "family": "visualstudio"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Google\\Chrome",
+      "value": "MetricsEnabled",
+      "type": "dword",
+      "good": "0",
+      "family": "google",
+      "why": "Chrome metrics politikası"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Google\\Chrome",
+      "value": "SafeBrowsingEnabled",
+      "type": "dword",
+      "good": "0",
+      "family": "google",
+      "note": "guvenlik dusunci — tercihe bagli"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+      "value": "MetricsReportingEnabled",
+      "type": "dword",
+      "good": "0",
+      "family": "edge"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+      "value": "PersonalizationReportingEnabled",
+      "type": "dword",
+      "good": "0",
+      "family": "edge"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+      "value": "SearchSuggestEnabled",
+      "type": "dword",
+      "good": "0",
+      "family": "edge"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+      "value": "EdgeShoppingAssistantEnabled",
+      "type": "dword",
+      "good": "0",
+      "family": "edge"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\Edge\\Update",
+      "value": "AutoUpdateCheckPeriodMinutes",
+      "type": "dword",
+      "good": "0",
+      "family": "edge"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\office\\16.0\\common\\clienttelemetry",
+      "value": "SendTelemetry",
+      "type": "dword",
+      "good": "0",
+      "family": "office",
+      "why": "Office istemci telemetrisi"
+    },
+    {
+      "hive": "HKLM",
+      "path": "SOFTWARE\\Policies\\Microsoft\\office\\16.0\\osm",
+      "value": "EnableFileAccessLogging",
+      "type": "dword",
+      "good": "0",
+      "family": "office"
+    },
+    {
+      "hive": "HKCU",
+      "path": "Software\\Microsoft\\office\\16.0\\common\\council",
+      "value": "Touchnetteddata",
+      "type": "dword",
+      "good": "0",
+      "family": "office"
+    }
   ],
-
   "etw_autologgers": [
-    {"name": "DiagLog", "guid": "FIXME-DEFAULT", "risk": "Telemetri tanılama oturumu — boot'ta otomatik başlar", "close": "reg: Autologger\\DiagLog Start=0 + logman stop"},
-    {"name": "SQMLogger", "risk": "SQM/CEIP ölçüm oturumu", "close": "Start=0"},
-    {"name": "WdiSessionHub", "risk": "WDI tanılama oturumları (hub)", "close": "Start=0"},
-    {"name": "WBPOtherSession", "risk": "Performans sayaç oturumu", "close": "Start=0"},
-    {"name": "Circular Kernel Context Logger", "risk": "Boot bağlam kaydı — MS analizi için kullanılabilir; sistem gerekli olabilir", "close": "Start=0 (dikkat)", "note": "bozuk boot analizi zayiflar"},
-    {"name": "NT Kernel Logger", "risk": "ÇEKİRDEK izleme — x3.3: kerneldeki kan emiciler buradan geçer", "close": "gerektiğinde logman ile durdur"},
-    {"name": "EventLog-*", "risk": "Olay günlüğü oturumları — bunlar SİSTEM için (dokunma)", "close": "KAPATMA"}
+    {
+      "name": "DiagLog",
+      "guid": "FIXME-DEFAULT",
+      "risk": "Telemetri tanılama oturumu — boot'ta otomatik başlar",
+      "close": "reg: Autologger\\DiagLog Start=0 + logman stop"
+    },
+    {
+      "name": "SQMLogger",
+      "risk": "SQM/CEIP ölçüm oturumu",
+      "close": "Start=0"
+    },
+    {
+      "name": "WdiSessionHub",
+      "risk": "WDI tanılama oturumları (hub)",
+      "close": "Start=0"
+    },
+    {
+      "name": "WBPOtherSession",
+      "risk": "Performans sayaç oturumu",
+      "close": "Start=0"
+    },
+    {
+      "name": "Circular Kernel Context Logger",
+      "risk": "Boot bağlam kaydı — MS analizi için kullanılabilir; sistem gerekli olabilir",
+      "close": "Start=0 (dikkat)",
+      "note": "bozuk boot analizi zayiflar"
+    },
+    {
+      "name": "NT Kernel Logger",
+      "risk": "ÇEKİRDEK izleme — x3.3: kerneldeki kan emiciler buradan geçer",
+      "close": "gerektiğinde logman ile durdur"
+    },
+    {
+      "name": "EventLog-*",
+      "risk": "Olay günlüğü oturumları — bunlar SİSTEM için (dokunma)",
+      "close": "KAPATMA"
+    }
   ],
-
   "drivers": [
-    {"name": "nvlddmkm.sys", "family": "nvidia", "risk": "NVIDIA ekran sürücüsü — telemetiği servis/görev üzerinden; sürücü zararsız ama NvTelemetryContainer'ı besler", "verdict": "izle"},
-    {"name": "NvTelemetry", "family": "nvidia", "risk": "NvTelemetryContainer HİZMETİ sürücü paketiyle kurulur; sürücü katmanında telemetri YOKTUR (dürüst denetim) — kapatma serviste", "verdict": "izle"},
-    {"name": "gdrv.sys", "family": "ucuncuparti", "risk": "Gigabyte ayrıcalık sürücüsü (v2: CVE-2018-19316 tarzı) — değil telemetri ama güvenlik", "verdict": "kaldir"},
-    {"name": "IntelME", "family": "amd-intel", "risk": "Intel Management Engine: -MEBx'ten devre dışı bırakılabilir (bazı anakartlarda); ring -1 erişimi — telemetri değil ama en derin katman", "verdict": "bilgi"},
-    {"name": "WdFilter.sys", "family": "guvenlik", "risk": "Defender filtresi — dosya erişimlerini izler (CLOUD'a örnek gönderimi Spynet ayarıyla kısılanabilir)", "verdict": "ayar"}
+    {
+      "name": "nvlddmkm.sys",
+      "family": "nvidia",
+      "risk": "NVIDIA ekran sürücüsü — telemetiği servis/görev üzerinden; sürücü zararsız ama NvTelemetryContainer'ı besler",
+      "verdict": "izle"
+    },
+    {
+      "name": "NvTelemetry",
+      "family": "nvidia",
+      "risk": "NvTelemetryContainer HİZMETİ sürücü paketiyle kurulur; sürücü katmanında telemetri YOKTUR (dürüst denetim) — kapatma serviste",
+      "verdict": "izle"
+    },
+    {
+      "name": "gdrv.sys",
+      "family": "ucuncuparti",
+      "risk": "Gigabyte ayrıcalık sürücüsü (v2: CVE-2018-19316 tarzı) — değil telemetri ama güvenlik",
+      "verdict": "kaldir"
+    },
+    {
+      "name": "IntelME",
+      "family": "amd-intel",
+      "risk": "Intel Management Engine: -MEBx'ten devre dışı bırakılabilir (bazı anakartlarda); ring -1 erişimi — telemetri değil ama en derin katman",
+      "verdict": "bilgi"
+    },
+    {
+      "name": "WdFilter.sys",
+      "family": "guvenlik",
+      "risk": "Defender filtresi — dosya erişimlerini izler (CLOUD'a örnek gönderimi Spynet ayarıyla kısılanabilir)",
+      "verdict": "ayar"
+    }
   ],
-
   "domains": {
     "ms_telemetry": [
-      "settings-win.data.microsoft.com", "vortex.data.microsoft.com", "telecommand.telemetry.microsoft.com",
-      "oca.telemetry.microsoft.com", "sqm.telemetry.microsoft.com", "watson.telemetry.microsoft.com",
-      "redir.metaservices.microsoft.com", "diagnostics.support.microsoft.com", "corpext.mobileconfig.trafficmanager.net",
-      "umwatson.events.data.microsoft.com", "ca.watson.events.data.microsoft.com",
-      "v10.events.data.microsoft.com", "v20.events.data.microsoft.com", "self.events.data.microsoft.com",
-      "browser.pipe.aria.microsoft.com", "activity.windows.com", "activity.microsoft.com",
-      "telemetry.appex.bing.net", "telemetry.aria.microsoft.com", "metrics.aue.microsoft.com",
-      "nam.telemetry.microsoft.com", "settings.data.microsoft.com", "watson.events.data.microsoft.com",
-      "telemetryservice.trycatch.com", "cs11.wpc.v0cdn.net", "cdn.atlassbx.com",
-      "reportviewer.mapswithme.com", "preview.msn.com", "msedge.net", "g.msn.com",
-      "apps.skype.com", "s2s.msedge.net", "fe3.delivery.mp.microsoft.com"
+      "settings-win.data.microsoft.com",
+      "vortex.data.microsoft.com",
+      "telecommand.telemetry.microsoft.com",
+      "oca.telemetry.microsoft.com",
+      "sqm.telemetry.microsoft.com",
+      "watson.telemetry.microsoft.com",
+      "redir.metaservices.microsoft.com",
+      "diagnostics.support.microsoft.com",
+      "corpext.mobileconfig.trafficmanager.net",
+      "umwatson.events.data.microsoft.com",
+      "ca.watson.events.data.microsoft.com",
+      "v10.events.data.microsoft.com",
+      "v20.events.data.microsoft.com",
+      "self.events.data.microsoft.com",
+      "browser.pipe.aria.microsoft.com",
+      "activity.windows.com",
+      "activity.microsoft.com",
+      "telemetry.appex.bing.net",
+      "telemetry.aria.microsoft.com",
+      "metrics.aue.microsoft.com",
+      "nam.telemetry.microsoft.com",
+      "settings.data.microsoft.com",
+      "watson.events.data.microsoft.com",
+      "telemetryservice.trycatch.com",
+      "cs11.wpc.v0cdn.net",
+      "cdn.atlassbx.com",
+      "reportviewer.mapswithme.com",
+      "preview.msn.com",
+      "msedge.net",
+      "g.msn.com",
+      "apps.skype.com",
+      "s2s.msedge.net",
+      "fe3.delivery.mp.microsoft.com"
     ],
-    "ncsi": ["msftconnecttest.com", "www.msftconnecttest.com", "dns.msftncsi.com", "www.msftncsi.com"],
-    "crl_ocsp": ["ctldl.windowsupdate.com", "crl.microsoft.com", "ocsp.msocsp.com", "www.download.windowsupdate.com"],
-    "update": ["windowsupdate.com", "windowsupdate.microsoft.com", "update.microsoft.com", "delivery.mp.microsoft.com", "do.dsp.mp.microsoft.com", "sls.update.microsoft.com", "fe2.update.microsoft.com", "fe3.delivery.mp.microsoft.com"],
+    "ncsi": [
+      "msftconnecttest.com",
+      "www.msftconnecttest.com",
+      "dns.msftncsi.com",
+      "www.msftncsi.com"
+    ],
+    "crl_ocsp": [
+      "ctldl.windowsupdate.com",
+      "crl.microsoft.com",
+      "ocsp.msocsp.com",
+      "www.download.windowsupdate.com"
+    ],
+    "update": [
+      "windowsupdate.com",
+      "windowsupdate.microsoft.com",
+      "update.microsoft.com",
+      "delivery.mp.microsoft.com",
+      "do.dsp.mp.microsoft.com",
+      "sls.update.microsoft.com",
+      "fe2.update.microsoft.com",
+      "fe3.delivery.mp.microsoft.com"
+    ],
     "thirdparty": {
-      "nvidia": ["telemetry.nvidia.com", "nvidia-telemetry.com", "gfwsl.geforce.com"],
-      "google": ["clients2.google.com", "clients4.google.com", "update.googleapis.com", "tools.google.com", "metrics.google.com", "beacons.gvt2.com"],
-      "edge": ["edge.microsoft.com", "assets.msn.com", "g.msn.com", "g.bing.com", "g.bing.net", "eu-browse.events.data.microsoft.com", "us-browse.events.data.microsoft.com"],
-      "visualstudio": ["az700632.vo.msecnd.net", "app.vssps.visualstudio.com"],
-      "office": ["officeclient.microsoft.com", "self.events.data.microsoft.com.officeclient.microsoft.com", "browser.pipe.aria.microsoft.com"]
+      "nvidia": [
+        "telemetry.nvidia.com",
+        "nvidia-telemetry.com",
+        "gfwsl.geforce.com"
+      ],
+      "google": [
+        "clients2.google.com",
+        "clients4.google.com",
+        "update.googleapis.com",
+        "tools.google.com",
+        "metrics.google.com",
+        "beacons.gvt2.com"
+      ],
+      "edge": [
+        "edge.microsoft.com",
+        "assets.msn.com",
+        "g.msn.com",
+        "g.bing.com",
+        "g.bing.net",
+        "eu-browse.events.data.microsoft.com",
+        "us-browse.events.data.microsoft.com"
+      ],
+      "visualstudio": [
+        "az700632.vo.msecnd.net",
+        "app.vssps.visualstudio.com"
+      ],
+      "office": [
+        "officeclient.microsoft.com",
+        "self.events.data.microsoft.com.officeclient.microsoft.com",
+        "browser.pipe.aria.microsoft.com"
+      ]
     },
     "hosts_rules": {
       "0.0.0.0": "tüm trafiği sessizce keser (TIME_WAIT yok; en temiz yöntem)",
       "127.0.0.1": "yerel döngü — bazı uygulamalar bekleyebilir; 0.0.0.0 tercih edilir"
-    }
+    },
+    "hosts_derived": [
+      "mobile.pipe.aria.microsoft.com",
+      "v10c.events.data.microsoft.com",
+      "4448269.fls.doubleclick.net",
+      "ads.msn.com",
+      "analytics.google.com",
+      "beacons2.gvt2.com",
+      "beacons3.gvt2.com",
+      "beacons4.gvt2.com",
+      "beacons5.gvt2.com",
+      "bingads.microsoft.com",
+      "c.bing.com",
+      "d2uap9jskdzp2.cloudfront.net",
+      "d3lvir7538n0oi.cloudfront.net",
+      "d9esmwyn3ffr1.cloudfront.net",
+      "dqif5bl25s0bf.cloudfront.net",
+      "firebaselogging-pa.googleapis.com",
+      "flex.msn.com",
+      "fundingchoicesmessages.google.com",
+      "live.rads.msn.com",
+      "rad.live.com",
+      "reports.wes.df.telemetry.microsoft.com",
+      "wes.df.telemetry.microsoft.com",
+      "westus-0.in.applicationinsights.azure.com",
+      "nexus.officeapps.live.com",
+      "web.vortex.data.microsoft.com",
+      "a-ring.msedge.net",
+      "k-ring.msedge.net",
+      "8210643.fls.doubleclick.net",
+      "8563004.fls.doubleclick.net",
+      "a1843.g.akamai.net",
+      "a50.g2.akamai.net",
+      "ad-apac.doubleclick.net",
+      "ad-emea.doubleclick.net",
+      "ad.au.doubleclick.net",
+      "ad.cn.doubleclick.net",
+      "ad.doubleclick.net",
+      "ad.uk.doubleclick.net",
+      "adclick.g.doubleclick.net",
+      "adservice.google.com",
+      "advertise.bingads.microsoft.com",
+      "bat.bing.com",
+      "beacons.gcp.gvt2.com",
+      "bid.g.doubleclick.net"
+    ]
   },
-
   "net_classification": [
-    {"pattern": "msftconnecttest.com/connecttest.txt + dns.msftncsi.com", "class": "NCSI", "verdict": "bilgilendir", "why": "Ağ bağlantısı durumu bildirimi (Wi-Fi ikonundaki ünlem) — telemetri DEĞİL; kapatmak istersen gpedit: 'NCSI' kapatabilirsin ama bağlantı durumu yanlış görünebilir"},
-    {"pattern": "UDP 5355 → 224.0.0.252 / [ff02::fb] (multicast, LLMNR)", "class": "LLMNR", "verdict": "kapat", "why": "Yerel ad çözümleme protokolü — hem gizlilik sızıntısı HEM güvenlik açığı (spoofing). Kapat: gpolicy → DNS → 'Turn off multicast name resolution'"},
-    {"pattern": "UDP 5353 → 224.0.0.251 (mDNS)", "class": "mDNS", "verdict": "izle", "why": "Bonjour tarzı cihaz keşfi — gerek yoksa kapat"},
-    {"pattern": "ctldl.windowsupdate.com + ocsp.*", "class": "CRL/OCSP", "verdict": "bilgilendir", "why": "Sertifika iptal listesi — telemetri DEĞİL; normal güvenlik trafiği"},
-    {"pattern": "*.events.data.microsoft.com + settings-win.data.microsoft.com", "class": "TELEMETRİ", "verdict": "ENGELLE", "why": "KAN EMİCİ — DiagTrack göndereceği burası (x3.3 gözlemi)"},
-    {"pattern": "vortex.data.microsoft.com", "class": "TELEMETRİ", "verdict": "ENGELLE", "why": "KAN EMİCİ — veri girdabı"},
-    {"pattern": "ARP/DHCP/SSDP 239.255.255.250", "class": "yerel ağ", "verdict": "izle", "why": "SSDP keşfi — servisi (SSDPSRV) kapatınca susar"},
-    {"pattern": "kalan: Microsoft/Google IP aralığına giden, süreci belli olmayan", "class": "BİLİNMİYEN", "verdict": "atıf yap", "why": "pktmon + netstat -ano ile sürece bağla; svchost ise hangi servis? (tasklist /svc) — izleyiciFinder 'atama' komutuyla gösterir"}
+    {
+      "pattern": "msftconnecttest.com/connecttest.txt + dns.msftncsi.com",
+      "class": "NCSI",
+      "verdict": "bilgilendir",
+      "why": "Ağ bağlantısı durumu bildirimi (Wi-Fi ikonundaki ünlem) — telemetri DEĞİL; kapatmak istersen gpedit: 'NCSI' kapatabilirsin ama bağlantı durumu yanlış görünebilir"
+    },
+    {
+      "pattern": "UDP 5355 → 224.0.0.252 / [ff02::fb] (multicast, LLMNR)",
+      "class": "LLMNR",
+      "verdict": "kapat",
+      "why": "Yerel ad çözümleme protokolü — hem gizlilik sızıntısı HEM güvenlik açığı (spoofing). Kapat: gpolicy → DNS → 'Turn off multicast name resolution'"
+    },
+    {
+      "pattern": "UDP 5353 → 224.0.0.251 (mDNS)",
+      "class": "mDNS",
+      "verdict": "izle",
+      "why": "Bonjour tarzı cihaz keşfi — gerek yoksa kapat"
+    },
+    {
+      "pattern": "ctldl.windowsupdate.com + ocsp.*",
+      "class": "CRL/OCSP",
+      "verdict": "bilgilendir",
+      "why": "Sertifika iptal listesi — telemetri DEĞİL; normal güvenlik trafiği"
+    },
+    {
+      "pattern": "*.events.data.microsoft.com + settings-win.data.microsoft.com",
+      "class": "TELEMETRİ",
+      "verdict": "ENGELLE",
+      "why": "KAN EMİCİ — DiagTrack göndereceği burası (x3.3 gözlemi)"
+    },
+    {
+      "pattern": "vortex.data.microsoft.com",
+      "class": "TELEMETRİ",
+      "verdict": "ENGELLE",
+      "why": "KAN EMİCİ — veri girdabı"
+    },
+    {
+      "pattern": "ARP/DHCP/SSDP 239.255.255.250",
+      "class": "yerel ağ",
+      "verdict": "izle",
+      "why": "SSDP keşfi — servisi (SSDPSRV) kapatınca susar"
+    },
+    {
+      "pattern": "kalan: Microsoft/Google IP aralığına giden, süreci belli olmayan",
+      "class": "BİLİNMİYEN",
+      "verdict": "atıf yap",
+      "why": "pktmon + netstat -ano ile sürece bağla; svchost ise hangi servis? (tasklist /svc) — izleyiciFinder 'atama' komutuyla gösterir"
+    }
   ],
-
   "wu_resilience": {
     "problem": "Windows Update'i kapatırsan WaaSMedicSvc kendini 'onarıp' wuauserv/UsoSvc'yi GERİ AÇAR (x3.3: 'windows updateyi kapatsan bile zorla açması ile veri alabilmek').",
     "vectors": [
-      {"name": "WaaSMedicSvc self-heal", "mitigation": "sc config WaaSMedicSvc start= disabled + ACL kilidi (PowerShell SetServiceObjectSecurity veya ntrights) — 'perm' işaretli servislere uygula"},
-      {"name": "UsoSvc orkestrasyon", "mitigation": "UsoSvc'yi disabled + ACL; InstallService görevlerini disable"},
-      {"name": "Scheduled task re-enable", "mitigation": "WindowsUpdate\\Scheduled Start + InstallService\\* görevlerini disable; schtasks /change /disable kalıcı değil — watchdog şart"},
-      {"name": "kayıt defteri geri yazımı", "mitigation": "HKLM ...\\WindowsUpdate\\AU anahtarlarına ACL (SACL denetim) + IWX-Watchdog düzenli kontrol"}
+      {
+        "name": "WaaSMedicSvc self-heal",
+        "mitigation": "sc config WaaSMedicSvc start= disabled + ACL kilidi (PowerShell SetServiceObjectSecurity veya ntrights) — 'perm' işaretli servislere uygula"
+      },
+      {
+        "name": "UsoSvc orkestrasyon",
+        "mitigation": "UsoSvc'yi disabled + ACL; InstallService görevlerini disable"
+      },
+      {
+        "name": "Scheduled task re-enable",
+        "mitigation": "WindowsUpdate\\Scheduled Start + InstallService\\* görevlerini disable; schtasks /change /disable kalıcı değil — watchdog şart"
+      },
+      {
+        "name": "kayıt defteri geri yazımı",
+        "mitigation": "HKLM ...\\WindowsUpdate\\AU anahtarlarına ACL (SACL denetim) + IWX-Watchdog düzenli kontrol"
+      }
     ],
     "watchdog": "IWX-Watchdog: IWX'ten gelen hazır PS1 (gen watchdog) — izleyiciFinder 'bekci kur' komutu bunu kurar; 60 sn'de bir kontrol eder, geri açılan servisi kapatır ve olayı raporlar."
   },
-
   "thirdparty_deep": {
     "nvidia": {
-      "sources": ["NvTelemetryContainer servisi", "NvTmMon_*/NvTmRep_* görevleri", "HKLM\\SOFTWARE\\NVIDIA Corporation\\Global\\FTS (RID anahtarları)", "deneyim raporları: %ProgramData%\\NVIDIA Corporation\\NvTelemetry"],
+      "sources": [
+        "NvTelemetryContainer servisi",
+        "NvTmMon_*/NvTmRep_* görevleri",
+        "HKLM\\SOFTWARE\\NVIDIA Corporation\\Global\\FTS (RID anahtarları)",
+        "deneyim raporları: %ProgramData%\\NVIDIA Corporation\\NvTelemetry"
+      ],
       "close": "servis + görevler + reg + NvTelemetry dizinlerini temizle; GeForce Experience kuruluysa: ayarlardan 'Usage & Experience' kapat"
     },
     "visualstudio": {
-      "sources": ["VSCEIP servisi", "NVIDIA değil: Visual Studio CEIP görevleri", "%ProgramData%\\Microsoft\\VisualStudio\\ServicesStandby", "telemetri seviyesi: VS Installer'dan 'no telemetry'"],
+      "sources": [
+        "VSCEIP servisi",
+        "NVIDIA değil: Visual Studio CEIP görevleri",
+        "%ProgramData%\\Microsoft\\VisualStudio\\ServicesStandby",
+        "telemetri seviyesi: VS Installer'dan 'no telemetry'"
+      ],
       "close": "VSCEIP disabled + görevler disabled + VS 2019+: 'Help→Send Feedback→Settings' kapat"
     },
     "edge": {
-      "sources": ["MicrosoftEdgeUpdate görevleri (Core/UA)", "edgeupdate servisleri", "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge", "arka plan modu: msedge.exe --no-startup"],
+      "sources": [
+        "MicrosoftEdgeUpdate görevleri (Core/UA)",
+        "edgeupdate servisleri",
+        "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge",
+        "arka plan modu: msedge.exe --no-startup"
+      ],
       "close": "görevler+servisler disabled; Edge'i kaldırmıyorsan policy reg'leri uygula; arka plan uygulamaları: Edge→Ayarlar→Sistem→'Microsoft Edge kapatıldığında arka plan uygulamalarını çalıştırmaya devam etmesin'"
     },
     "google": {
-      "sources": ["gupdate/gupdatem servisleri", "GoogleUpdateTaskMachine* görevleri", "HKLM\\SOFTWARE\\Policies\\Google\\Chrome", "Chrome://settings telemetri onayları"],
+      "sources": [
+        "gupdate/gupdatem servisleri",
+        "GoogleUpdateTaskMachine* görevleri",
+        "HKLM\\SOFTWARE\\Policies\\Google\\Chrome",
+        "Chrome://settings telemetri onayları"
+      ],
       "close": "servis+görevler disabled; Chrome politikaları: MetricsEnabled=0; OMJ: chrome://flags deneysel kapat"
     },
     "office": {
-      "sources": ["OfficeTelemetryAgent görevleri", "HKLM ...\\office\\16.0\\common\\clienttelemetry", "SharedComputer: HKCU Software\\Microsoft\\office\\16.0"],
+      "sources": [
+        "OfficeTelemetryAgent görevleri",
+        "HKLM ...\\office\\16.0\\common\\clienttelemetry",
+        "SharedComputer: HKCU Software\\Microsoft\\office\\16.0"
+      ],
       "close": "görevler disabled + SendTelemetry=0 + Trust Center→Privacy Options kapat"
     },
     "amd_intel": {
-      "sources": ["Intel ME (MEBx'ten kapatabilirsin; masaüstü anakartlarda genelde desteklenmez)", "AMD: telemetri sürücüsü yok — AMD User Experience Program kuruluysa kaldır"],
+      "sources": [
+        "Intel ME (MEBx'ten kapatabilirsin; masaüstü anakartlarda genelde desteklenmez)",
+        "AMD: telemetri sürücüsü yok — AMD User Experience Program kuruluysa kaldır"
+      ],
       "close": "Intel: BIOS/MEBx 'AMT/ME' kapalı; MEBx şifresi değiştirilmiş olmalı"
     }
   }

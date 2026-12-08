@@ -87,6 +87,11 @@ static int cmd_db(const std::string& what) {
                 }
             };
             dump("ms_telemetry"); dump("ncsi"); dump("crl_ocsp"); dump("update");
+            if (const Json* hd = db.domains->get("hosts_derived")) {
+                std::cout << "  [hosts_derived — Faz-4 analizinden (marka-filtreli)]\n";
+                for (auto& e : hd->arr) if (e->is_str())
+                    std::cout << "    " << e->str << "\n";
+            }
             if (const Json* tp = db.domains->get("thirdparty"))
                 for (auto& fam : tp->obj) {
                     std::cout << "  [üçüncü parti/" << fam.first << "]\n";

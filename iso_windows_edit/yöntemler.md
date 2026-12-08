@@ -356,12 +356,25 @@ Bekçi logu: `%ProgramData%\izleyiciFinder\watchdog.log`
   nvidia 1.311, edge 59, vs 459 ...). `README.md` metodoloji + `STATS.md` canlı sayılar.
 - **Faz-1**: kategori adayları (`data/izleyici/top_candidates.json`).
 - **Faz-2/3**: aday repolardan README + gerçek hosts/domain dosyaları çekimi
-  (`data/izleyici/readme/`, `data/izleyici/hosts/`).
+  (`data/izleyici/readme/` — **1.570 README**, `data/izleyici/hosts/` — **14 gerçek
+  blocklist dosyası**: StevenBlack hosts, badmojr 1Hosts Lite, hagezi,
+  WindowsSpyBlocker spy/extra/update, Mozilla-Blocker, uBlock-combo, LG-TV blocklist,
+  privacyfilters...).
 - **Faz-4**: IOC çıkarımı — servis/görev/reg/driver/etw/domain imzaları
-  (`data/izleyici/ioc.json`) → izleyici DB'sine işlenir.
-- Temel kürelenmiş depolar (referans): WindowsSpyBlocker (domain listeleri),
-  Destroy-Windows-10-Spying, ShutUp10, WPD, O&O ShutUp10++, ABL (Atlas playbook),
-  Tiny11 builder, NVCleanstall (NVIDIA telemetri çıkarımı), debloat_SCRIPTS ailesi.
+  (`data/izleyici/ioc.json`).
+- **db_enrich v2 (gürültüsüz birleştirme)**: drivers ve registry IOC'leri
+  ALINMAZ (iyi-değer IOC'den çıkarsanamaz; dokümantasyon .sys gürültüsü).
+  Girenler: **+43 hosts-türetilmiş telemetri ucu** (marka-filtreli: yalnızca
+  microsoft/msn/windows/msedge/bing/live/xbox/office/visualstudio/nvidia/google
+  ikinci-seviye alanlarının alt alan adları, ≥3 blocklist'te geçenler) — örnek:
+  `mobile.pipe.aria.microsoft.com`, `v10c.events.data.microsoft.com`,
+  `beacons2-5.gvt2.com`, `bingads.microsoft.com`, `analytics.google.com`,
+  `c.bing.com` → `domains.hosts_derived` setine; `izleyici bul` bunları da
+  TELEMETRİ sınıfına atar.
+- Temel kürelenmiş depolar (referans): WindowsSpyBlocker (domain listeleri —
+  spy 347 / extra 400 / update 539), Destroy-Windows-10-Spying, ShutUp10, WPD,
+  O&O ShutUp10++, ABL (Atlas playbook), Tiny11 builder, NVCleanstall
+  (NVIDIA telemetri çıkarımı), debloat_SCRIPTS ailesi.
 
 ---
 
