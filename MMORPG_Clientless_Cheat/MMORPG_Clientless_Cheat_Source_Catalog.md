@@ -1,6 +1,6 @@
 # MMORPG Clientless & Cheat Source Kataloğu
 
-> Derin araştırma raporu — üretilme: 2026-12-08T16:11:34Z | GitHub benzersiz repo: 150593 | değerlendirilen: 157602 | gürültü filtrelenen: 0 | web/harici aday: 3381
+> Derin araştırma raporu — üretilme: 2026-12-08T19:27:25Z | GitHub benzersiz repo: 156746 | değerlendirilen: 157609 | gürültü filtrelenen: 0 | web/harici aday: 3381
 
 **Güç Puanı (0–100):** yıldız (max 25) + fork (max 15) + tazelik (max 15) + kod hacmi (max 15) + anahtar kelime ilgililiği (max 30) + kod-araması kanıtı bonusu (+4). Sınıflar: **EFSANE** ≥80, **GÜÇLÜ** 60–79, **ORTA** 40–59, **ZAYIF** 20–39, altı gürültü/ilgisiz.
 
@@ -19,7 +19,7 @@
 - [TERİM:topic:roblox|indie](#teri̇mtopicroblox|indie) — 2787 repo
 - [TERİM:topic:exploit|indie](#teri̇mtopicexploit|indie) — 2785 repo
 - [RuneScape / OSRS](#runescape--osrs) — 2578 repo
-- [Minecraft](#minecraft) — 2282 repo
+- [Minecraft](#minecraft) — 2283 repo
 - [Final Fantasy XIV](#final-fantasy-xiv) — 2164 repo
 - [Elder Scrolls Online](#elder-scrolls-online) — 2138 repo
 - [RuneScape](#runescape) — 2107 repo
@@ -31,7 +31,7 @@
 - [Ragnarok Online](#ragnarok-online) — 1647 repo
 - [Tibia](#tibia) — 1636 repo
 - [Final Fantasy XI](#final-fantasy-xi) — 1615 repo
-- [Tera](#tera) — 1599 repo
+- [Tera](#tera) — 1603 repo
 - [Albion Online](#albion-online) — 1435 repo
 - [TERİM:macro|indie](#teri̇mmacro|indie) — 1387 repo
 - [TERİM:topic:bypass|indie](#teri̇mtopicbypass|indie) — 1383 repo
@@ -86,12 +86,12 @@
 - [TERİM:external|indie](#teri̇mexternal|indie) — 985 repo
 - [ML:G:silkroad](#mlgsilkroad) — 983 repo
 - [Valorant](#valorant) — 983 repo
-- [CrossFire](#crossfire) — 980 repo
+- [CrossFire](#crossfire) — 981 repo
 - [TERİM:spoofer|s2..9](#teri̇mspoofer|s2..9) — 975 repo
 - [TERİM:wallhack|s0..1](#teri̇mwallhack|s0..1) — 973 repo
 - [TERİM:triggerbot|s0..1](#teri̇mtriggerbot|s0..1) — 961 repo
 - [Ultima Online](#ultima-online) — 960 repo
-- [CrossFire (MMOFPS)](#crossfire-(mmofps)) — 942 repo
+- [CrossFire (MMOFPS)](#crossfire-(mmofps)) — 943 repo
 - [Growtopia](#growtopia) — 934 repo
 - [Guild Wars 2](#guild-wars-2) — 915 repo
 - [TERİM:"game hacking"|s0..1](#teri̇m"game-hacking"|s0..1) — 901 repo
@@ -494,11 +494,11 @@
 - [PSO2 NGS](#pso2-ngs) — 44 repo
 - [ML:私服|s50..199](#ml私服|s50..199) — 43 repo
 - [RaiderZ](#raiderz) — 43 repo
+- [Special Force](#special-force) — 43 repo
 - [TERİM:ghost client|s10..49](#teri̇mghost-client|s10..49) — 43 repo
 - [Westward Journey Online 2](#westward-journey-online-2) — 43 repo
 - [Lost Saga](#lost-saga) — 42 repo
 - [ML:打金|s10..49](#ml打金|s10..49) — 42 repo
-- [Special Force](#special-force) — 42 repo
 - [TERİM:topic:](#teri̇mtopic) — 42 repo
 - [TERİM:trainer2|indie](#teri̇mtrainer2|indie) — 42 repo
 - [Valoran](#valoran) — 42 repo
@@ -885,6 +885,7 @@
 - [PSO2](#pso2) — 5 repo
 - [Quizizz](#quizizz) — 5 repo
 - [Seven Knights](#seven-knights) — 5 repo
+- [Special Force 2](#special-force-2) — 5 repo
 - [TERİM:"game hacking"|s200..](#teri̇m"game-hacking"|s200..) — 5 repo
 - [TERİM:ac-oss|popular](#teri̇mac-oss|popular) — 5 repo
 - [TERİM:cheat engine|s800..100000](#teri̇mcheat-engine|s800..100000) — 5 repo
@@ -940,7 +941,6 @@
 - [Onigiri](#onigiri) — 4 repo
 - [Ragnarok Origin](#ragnarok-origin) — 4 repo
 - [Snowbreak](#snowbreak) — 4 repo
-- [Special Force 2](#special-force-2) — 4 repo
 - [TERİM:"anticheat bypass"|s10..49](#teri̇m"anticheat-bypass"|s10..49) — 4 repo
 - [TERİM:"game h](#teri̇m"game-h) — 4 repo
 - [TERİM:"game ha](#teri̇m"game-ha) — 4 repo
@@ -46295,7 +46295,7 @@
 
 ## Minecraft
 
-**Bulunan repo sayısı: 2282** | En yüksek güç puanı: **68** | EFSANE: 0 | GÜÇLÜ: 10
+**Bulunan repo sayısı: 2283** | En yüksek güç puanı: **68** | EFSANE: 0 | GÜÇLÜ: 10
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -47646,6 +47646,7 @@
 | [IStealOxygenTanks/Macros](https://github.com/IStealOxygenTanks/Macros) | A minecraft mod that adds configurable in-game macros with a GUI | 2025-06-16 | **13** | ZAYIF | 0 | | — |
 | [Izuulo/string-timing-restore](https://github.com/Izuulo/string-timing-restore) | Fabric mod for Minecraft 26.3: restores 1.21.11 tripwire (string) timing so string-based farms and dupers work again | 2026-11-05 | **13** | ZAYIF | 0 | | — |
 | [KRYMZ0N/StackedTotemLimiter](https://github.com/KRYMZ0N/StackedTotemLimiter) | A plugin that prevents stacked totems. Useful if you own a server that facilitates the crafting dupe, but don't want to deal with stacked totems. | 2021-07-02 | **13** | GÜRÜLTÜ/İLGİSİZ | 4 | | — |
+| [KazenDev/JDevTools](https://api.github.com/repos/KazenDev/JDevTools) | In-game plugin development for Minecraft servers. Create, compile, and test Java plugins without IDE or Maven setup. | 2025-12-14 | **13** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [KisaragiEffective/minecraft-packet-definitions](https://github.com/KisaragiEffective/minecraft-packet-definitions) |  | 2026-03-20 | **13** | ZAYIF | 0 | | — |
 | [Loser-EXE/MinecraftPacketAnalizer](https://github.com/Loser-EXE/MinecraftPacketAnalizer) | Analize incoming Minecraft packets from a server. | 2023-11-21 | **13** | ZAYIF | 0 | | — |
 | [LukeEff/Minecraft17](https://github.com/LukeEff/Minecraft17) | Tutorial I wrote for reading, writing, and intercepting entity metadata packets. | 2021-11-18 | **13** | ZAYIF | 0 | | — |
@@ -69446,7 +69447,7 @@
 
 ## Tera
 
-**Bulunan repo sayısı: 1599** | En yüksek güç puanı: **61** | EFSANE: 0 | GÜÇLÜ: 4
+**Bulunan repo sayısı: 1603** | En yüksek güç puanı: **61** | EFSANE: 0 | GÜÇLÜ: 4
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -69638,6 +69639,7 @@
 | [keeptalking70-bot/tera-proxy-old](https://api.github.com/repos/keeptalking70-bot/tera-proxy-old) |  | 2026-05-29 | **25** | ZAYIF | 0 | | — |
 | [louke6572/dsh-Dfy](https://github.com/louke6572/dsh-Dfy) | DeepSeek Harness (DSH) all-in-one plugin: balance whale widget, 106-clip transparent desktop pet, QQ message card via SnowLuma, Bilibili interaction,  | 2026-12-04 | **25** | ZAYIF | 106 | | — |
 | [skriken/bloxy](https://github.com/skriken/bloxy) | Interact with the Roblox website and API | 2024-06-16 | **25** | ZAYIF | 57 | | — |
+| [theforeman/foreman_remote_execution](https://api.github.com/repos/theforeman/foreman_remote_execution) | A plugin bringing remote execution to the Foreman, completing the config management functionality with remote management functionality | 2026-12-07 | **25** | ZAYIF | 30 | | — |
 | [tombohar/RynthRemote](https://github.com/tombohar/RynthRemote) | Monitor + remote-control your Asheron's Call multi-boxes from your phone, via the RynthCore StatusAgent. iOS (MAUI Blazor). | 2026-06-26 | **25** | ZAYIF | 2 | | — |
 | [AdriRRP/blind_injector](https://github.com/AdriRRP/blind_injector) | Terminal-based educational tool to detect and exploit Blind SQL Injection (Boolean and Time based), featuring auto-detection, schema extraction, and a | 2025-03-31 | **24** | ZAYIF | 6 | | — |
 | [AxelSkrauba/Monitoreo-Selva-Atlantica-Misionera](https://api.github.com/repos/AxelSkrauba/Monitoreo-Selva-Atlantica-Misionera) | Repositorio destinado a documentar la viabilidad respecto a la aplicación de técnicas comprendidas dentro de la Inteligencia Computacional, para el Mo | 2022-10-14 | **24** | ZAYIF | 0 | | — |
@@ -69698,6 +69700,7 @@
 | [AndreiPashkin/compose-idents](https://github.com/AndreiPashkin/compose-idents) | A macro for generating new identifiers (names of variables, functions, traits, etc.) by concatenating one or more arbitrary parts, applying other mani | 2025-11-09 | **22** | ZAYIF | 12 | | — |
 | [Azurezren/Monad-BOT-NEONAD-AUTOMATION](https://github.com/Azurezren/Monad-BOT-NEONAD-AUTOMATION) | Monad-BOT is a blockchain automation tool designed to interact with various cryptocurrency services on the Monad network for swapping and staking toke | 2025-03-05 | **22** | ZAYIF | 5 | | — |
 | [CodeAndCake/HG2TWL](https://github.com/CodeAndCake/HG2TWL) | Hacking games to teach Web Literacy | 2018-11-15 | **22** | ZAYIF | 2 | | — |
+| [ConservationInternational/trends.earth](https://api.github.com/repos/ConservationInternational/trends.earth) | trends.earth - measure land change | 2026-12-08 | **22** | ZAYIF | 126 | | — |
 | [EricBanker12/no-more-noctenium-lag](https://github.com/EricBanker12/no-more-noctenium-lag) | Tera-Proxy module for Tera Online. Blocks packets which caused client lag when using consumable Noctenium. | 2019-10-14 | **22** | ZAYIF | 12 | | — |
 | [FlowGrosbeak/stake-mines-bot](https://github.com/FlowGrosbeak/stake-mines-bot) | Stake Mines Bot is an automated scripting tool designed to interact with and simulate gameplay strategies on online casino grid games. Users deploy th | 2026-11-30 | **22** | ZAYIF | 2 | | — |
 | [Ibrahim9876Q/roblox-exploit-auditor](https://api.github.com/repos/Ibrahim9876Q/roblox-exploit-auditor) | Roblox Studio plugin that audits your own game for anti-cheat gaps, insecure remotes and backdoors | 2026-11-11 | **22** | ZAYIF | 1 | | — |
@@ -70085,6 +70088,7 @@
 | [garryaklia31/terabox-bot](https://github.com/garryaklia31/terabox-bot) | Terabox Downloader Telegram Bot😮‍💨 | 2024-02-26 | **17** | ZAYIF | 0 | | — |
 | [garrysidhu572/Terabox-Downloader-Telegram-Bot](https://github.com/garrysidhu572/Terabox-Downloader-Telegram-Bot) |  | 2023-12-07 | **17** | ZAYIF | 0 | | — |
 | [gdhruba30-blip/terabox-bot](https://github.com/gdhruba30-blip/terabox-bot) |  | 2026-09-11 | **17** | ZAYIF | 0 | | — |
+| [geniuszly/CVE-2024-7029](https://api.github.com/repos/geniuszly/CVE-2024-7029) | A PoC exploit for the CVE-2024-7029 vulnerability found in AvTech devices, allowing Remote Code Execution (RCE) | 2024-10-08 | **17** | GÜRÜLTÜ/İLGİSİZ | 9 | | — |
 | [gvardhan-cmrit/teraBot](https://github.com/gvardhan-cmrit/teraBot) |  | 2024-05-07 | **17** | ZAYIF | 0 | | — |
 | [hacysac/TerasicBot](https://github.com/hacysac/TerasicBot) |  | 2026-12-01 | **17** | ZAYIF | 0 | | — |
 | [helinmelike/TerapiSoruBotu](https://github.com/helinmelike/TerapiSoruBotu) |  | 2025-05-28 | **17** | ZAYIF | 0 | | — |
@@ -70354,6 +70358,7 @@
 | [x0reaxeax/KillHandles](https://api.github.com/repos/x0reaxeax/KillHandles) | Closes handles of a remote process in attempt to crash it | 2023-04-26 | **12** | GÜRÜLTÜ/İLGİSİZ | 12 | | — |
 | [1haeto/backstab-helper](https://api.github.com/repos/1haeto/backstab-helper) | Blocks targeted teleport skills without a target. | 2020-12-17 | **11** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
 | [AlteriaX/skill-resets](https://api.github.com/repos/AlteriaX/skill-resets) | Shows pop up message whenever a skill resets. | 2023-10-08 | **11** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [Anhelm01/Bridge_Local](https://api.github.com/repos/Anhelm01/Bridge_Local) | Extensible cross-platform inter-node orchestration & communication platform (Linux <-> Windows LAN backbone) | 2026-11-30 | **11** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [Ariorh1337/blink](https://api.github.com/repos/Ariorh1337/blink) | blink module for tera-proxy | 2018-01-24 | **11** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [AxDSan/teleport](https://api.github.com/repos/AxDSan/teleport) | A tera-proxy module that lets you save a location and teleport back to it afterwards. | 2020-04-26 | **11** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [ByteRax/HarmonyUtilCode](https://github.com/ByteRax/HarmonyUtilCode) | 一款高效的OpenHarmony/HarmonyOS工具包从Blankj/AndroidUtilCode 移植而来.封装了常用工具类,提供一系列快捷操作方法。 | 2024-12-10 | **11** | ZAYIF | 31 | | — |
@@ -130004,7 +130009,7 @@
 
 ## CrossFire
 
-**Bulunan repo sayısı: 980** | En yüksek güç puanı: **57** | EFSANE: 0 | GÜÇLÜ: 1
+**Bulunan repo sayısı: 981** | En yüksek güç puanı: **57** | EFSANE: 0 | GÜÇLÜ: 1
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -130405,6 +130410,7 @@
 | [sofijb/WebCrossfire](https://api.github.com/repos/sofijb/WebCrossfire) | Web dev crossfire | 2012-09-29 | **5** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [tannerrj/crossfire-travel-map](https://api.github.com/repos/tannerrj/crossfire-travel-map) | A schematic map of the Crossfire world: city locations, the outer coastline of the continent, and the roads, paths, and sea lanes that connect the des | 2026-07-20 | **5** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [AlessioMorale/crsf_parser](https://api.github.com/repos/AlessioMorale/crsf_parser) | A package to parse and create CRSF (Crossfire) frames, developed primarily to interoperate with ExpressLRS | 2025-03-12 | **4** | GÜRÜLTÜ/İLGİSİZ | 72 | | — |
+| [CybexPGW/crossfire-mortgage](https://api.github.com/repos/CybexPGW/crossfire-mortgage) | Crossfire Mortgage Group LLC website built with Astro and deployed on Cloudflare Workers | 2026-12-08 | **4** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [JackDTaylor/LD56-Crossfire](https://api.github.com/repos/JackDTaylor/LD56-Crossfire) | My LD56 COMPO entry | 2024-10-13 | **4** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [Natanzin/gunscript](https://api.github.com/repos/Natanzin/gunscript) | [ESTUDO] - projeto desenvolvido na matéria de desenvolvimento web - loja de venda de armas em jogo online | 2019-06-05 | **4** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [PlutoLei/crossfire](https://api.github.com/repos/PlutoLei/crossfire) | Claude + Codex Actor-Critic Pipeline — heterogeneous AI cross-review for end-to-end code implementation | 2026-03-19 | **4** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
@@ -134928,7 +134934,7 @@
 
 ## CrossFire (MMOFPS)
 
-**Bulunan repo sayısı: 942** | En yüksek güç puanı: **42** | EFSANE: 0 | GÜÇLÜ: 0
+**Bulunan repo sayısı: 943** | En yüksek güç puanı: **42** | EFSANE: 0 | GÜÇLÜ: 0
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -135295,6 +135301,7 @@
 | [sofijb/WebCrossfire](https://api.github.com/repos/sofijb/WebCrossfire) | Web dev crossfire | 2012-09-29 | **5** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [tannerrj/crossfire-travel-map](https://api.github.com/repos/tannerrj/crossfire-travel-map) | A schematic map of the Crossfire world: city locations, the outer coastline of the continent, and the roads, paths, and sea lanes that connect the des | 2026-07-20 | **5** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [AlessioMorale/crsf_parser](https://api.github.com/repos/AlessioMorale/crsf_parser) | A package to parse and create CRSF (Crossfire) frames, developed primarily to interoperate with ExpressLRS | 2025-03-12 | **4** | GÜRÜLTÜ/İLGİSİZ | 72 | | — |
+| [CybexPGW/crossfire-mortgage](https://api.github.com/repos/CybexPGW/crossfire-mortgage) | Crossfire Mortgage Group LLC website built with Astro and deployed on Cloudflare Workers | 2026-12-08 | **4** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [JackDTaylor/LD56-Crossfire](https://api.github.com/repos/JackDTaylor/LD56-Crossfire) | My LD56 COMPO entry | 2024-10-13 | **4** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [Natanzin/gunscript](https://api.github.com/repos/Natanzin/gunscript) | [ESTUDO] - projeto desenvolvido na matéria de desenvolvimento web - loja de venda de armas em jogo online | 2019-06-05 | **4** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [PlutoLei/crossfire](https://api.github.com/repos/PlutoLei/crossfire) | Claude + Codex Actor-Critic Pipeline — heterogeneous AI cross-review for end-to-end code implementation | 2026-03-19 | **4** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
@@ -233579,6 +233586,56 @@
 | [datajewel/99raiderz](https://github.com/datajewel/99raiderz) |  | ? | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [sepee/IO_Raiderz](https://github.com/sepee/IO_Raiderz) |  | ? | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
+## Special Force
+
+**Bulunan repo sayısı: 43** | En yüksek güç puanı: **31** | EFSANE: 0 | GÜÇLÜ: 0
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [esooLsIeicuJehT/sf_legends_hack](https://api.github.com/repos/esooLsIeicuJehT/sf_legends_hack) | A feature-rich cheat for Soldier Front (2005)  / Special Force (SF Legends) designed on Linux. | 2026-04-18 | **31** | ZAYIF | 0 | | — |
+| [Sam-C-137/ISB-Special-Forces](https://api.github.com/repos/Sam-C-137/ISB-Special-Forces) | SPTarkov custom Bots introducing a dangerous special forces unit from a coalition formerly loyal to the USEC | 2026-11-08 | **29** | ZAYIF | 0 | | — |
+| [weiweiweiweiweiweiweiwei/sf2-tactical-prototype](https://api.github.com/repos/weiweiweiweiweiweiweiwei/sf2-tactical-prototype) | Browser tactical FPS inspired by Special Force 2 — play vs AI bots, 7 maps, 31 guns (three.js) | 2026-12-06 | **26** | ZAYIF | 0 | | — |
+| [Tksty/SFRebornServer](https://api.github.com/repos/Tksty/SFRebornServer) | Special Force Korea Server Emulator base on SFReborn client | 2026-04-18 | **25** | ZAYIF | 2 | | — |
+| [fahmyxfiles/xfiles-hack-special-force-2](https://github.com/fahmyxfiles/xfiles-hack-special-force-2) | XFilesHack Special Force 2 GameHack Core Code written in C++ | 2022-05-18 | **22** | ZAYIF | 1 | | — |
+| [pongsirixd/espsf](https://api.github.com/repos/pongsirixd/espsf) | ESP - SPECIAL FORCE TH | 2019-07-14 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [ValoLoco/task-force-null](https://api.github.com/repos/ValoLoco/task-force-null) | Buenatura Task Force Null: redeployable Special Forces AI agent team template. MIT licensed. | 2026-12-04 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [dano20zombie/S.K.I.L.L.-Special-Force-2](https://api.github.com/repos/dano20zombie/S.K.I.L.L.-Special-Force-2) | Hack for S.K.I.L.L. - Special Force 2 with ALL normal features! | 2018-10-21 | **18** | GÜRÜLTÜ/İLGİSİZ | 24 | | — |
+| [guardsman111/Special-Space-Force](https://api.github.com/repos/guardsman111/Special-Space-Force) | Special forces in space | 2021-05-10 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [HPMI5/Special-Forces-Bot.2](https://api.github.com/repos/HPMI5/Special-Forces-Bot.2) | Special Forces bot | 2023-07-23 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [wtfakio/Special-Forces-Pack](https://api.github.com/repos/wtfakio/Special-Forces-Pack) | This is a pack for special forces FiveM | 2023-05-18 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [iamBort/Bnnuy](https://api.github.com/repos/iamBort/Bnnuy) | A 2D platformer shooter where you play as a Special force called Bnnuy fighting against invading choco bunnies from outer space. Play solo or in coop  | 2026-07-02 | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [zrmdsxa/Lite-Special-Forces](https://api.github.com/repos/zrmdsxa/Lite-Special-Forces) | Lite Special Forces | 2017-06-02 | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [NestieGuilas/Marketing-Platform-](https://github.com/NestieGuilas/Marketing-Platform-) | Marketing Platform Google Analytics Terms of Service These Google Analytics Terms of Service (this "Agreement") are entered into by Google LLC ("Googl | 2021-07-14 | **13** | ZAYIF | 26 | | — |
+| [martinjhall79/special-forces](https://api.github.com/repos/martinjhall79/special-forces) | Special Forces is a turn based tactical role playing game inspired by strategy games like Wasteland and Fallout Tactics. Your role is to command and c | 2017-12-10 | **13** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [C3n7ral051nt4g3ncy/Facial_Recognition_Special_Forces](https://api.github.com/repos/C3n7ral051nt4g3ncy/Facial_Recognition_Special_Forces) | Facial Recognition and its dangers for Special Forces Operatives | 2023-10-06 | **11** | GÜRÜLTÜ/İLGİSİZ | 21 | | — |
+| [BSFForever/BSFForever.github.io](https://api.github.com/repos/BSFForever/BSFForever.github.io) | Memorial page for the Blacktown Special Force memories, Year 43 (2026). | 2026-12-03 | **10** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [netan-maker/sff-unpacker](https://api.github.com/repos/netan-maker/sff-unpacker) | .sff unpacker for Special Force | 2026-02-17 | **9** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [TTK404YT/special-forces-explorer-extension](https://api.github.com/repos/TTK404YT/special-forces-explorer-extension) | Special Forces Explorer lets you search and browse military special forces worldwide by country. Pick a unit from the dropdown or type into the search | 2025-09-07 | **8** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [specialforcespara06-cell/Special-forces-Mindset](https://api.github.com/repos/specialforcespara06-cell/Special-forces-Mindset) | Special Forces India 🇮🇳 \| Elite Mindset & Discipline SF-inspired motivation, high-quality photos & lifestyle content for those who refuse to be ordin | 2026-05-30 | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [vbergaaa/Annihilation-Special-Forces-Helper](https://api.github.com/repos/vbergaaa/Annihilation-Special-Forces-Helper) | A program used to assist players who play the SC2 Custom Arcade Game, "Annihilation Special Forces" | 2022-12-12 | **7** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
+| [XorLaz/MessageToUI_Attack](https://api.github.com/repos/XorLaz/MessageToUI_Attack) | Used in the Chinese Flash game Special Force Hero (7K7K) to prevent message-based UI spam attacks. | 2026-07-10 | **6** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [MikhailoSalko/JSSF-JavaScript-Special-Forces](https://github.com/MikhailoSalko/JSSF-JavaScript-Special-Forces) | Team project: Book | 2023-04-29 | **5** | ZAYIF | 6 | | — |
+| [StLeo33/Widescreenfix-CT-Special-Forces.](https://api.github.com/repos/StLeo33/Widescreenfix-CT-Special-Forces.) | Widescreenfix CT: Special Forces. :) | 2020-09-26 | **5** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Jamester-Cloud/specialForces](https://api.github.com/repos/Jamester-Cloud/specialForces) | Just a static site for information of the most lethal special forces in the world | 2020-06-30 | **4** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [CTUNISIA/-Read-nl-ne-The-Fort-Bragg-Cartel-Drug-Trafficking-and-Murder-in-the-Special-Forces-BY-Seth-Harp](https://api.github.com/repos/CTUNISIA/-Read-nl-ne-The-Fort-Bragg-Cartel-Drug-Trafficking-and-Murder-in-the-Special-Forces-BY-Seth-Harp) | [Read 𝙾nl𝚒ne] **The Fort Bragg Cartel: Drug Trafficking and Murder in the Special Forces BY : Seth Harp | 2025-12-20 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [LEDeveloper-web/pulse-force](https://api.github.com/repos/LEDeveloper-web/pulse-force) | Pulse Force — special forces pulse-tag arena with modes, maps, and weapons | 2026-09-27 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Ryan0818/sf2-reborn](https://api.github.com/repos/Ryan0818/sf2-reborn) | SF2 Reborn — Special Force 2 Tribute 3D Browser Multiplayer FPS (Glass World, TDM, Sniper, Blast, Free Armory & Gacha, WebRTC P2P) | 2026-12-08 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [ThinBuffalo/TACZSF_Unidict](https://api.github.com/repos/ThinBuffalo/TACZSF_Unidict) | [TaCZ] Special Force 适配 TACZ：铳械协议 的修补。将NPC背包（战利品表）中所有的子弹更换为铳械协议中的通用子弹。 | 2025-12-20 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [VALLEYGMT/-PDF-The-Fort-Bragg-Cartel-Drug-Trafficking-and-Murder-in-the-Special-Forces---Seth-Harp](https://api.github.com/repos/VALLEYGMT/-PDF-The-Fort-Bragg-Cartel-Drug-Trafficking-and-Murder-in-the-Special-Forces---Seth-Harp) | [PDF] **The Fort Bragg Cartel: Drug Trafficking and Murder in the Special Forces - Seth Harp | 2025-12-20 | **3** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [Van-Hoang-Kha/FCJ-Special-Force](https://api.github.com/repos/Van-Hoang-Kha/FCJ-Special-Force) | FCJ Special Force | 2022-05-10 | **3** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
+| [ahollenbach/force-push](https://api.github.com/repos/ahollenbach/force-push) | A Chrome extension to celebrate that special force push in your Github PRs | 2021-06-30 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [amila1621/delta-force-claude-code](https://api.github.com/repos/amila1621/delta-force-claude-code) | Special Force agents for cloud code project | 2026-04-14 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [bryndzxc/sf-shuffler](https://api.github.com/repos/bryndzxc/sf-shuffler) | Special Force Online Shuffler | 2026-06-20 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [emighty001/emighty001.github.io](https://api.github.com/repos/emighty001/emighty001.github.io) | Official gaming and roleplay profile of EMIGHTY001 - Special Force Commander, SWAT Officer and retired Army Lieutenant on OneLion RP Global Prime Serv | 2026-11-01 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [gabr13l195/Web-Special-Forces](https://api.github.com/repos/gabr13l195/Web-Special-Forces) | Trabajo de pagina web para la empresa Special Forces | 2024-07-27 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [longtruong/bietdongsaigon-boardgame](https://api.github.com/repos/longtruong/bietdongsaigon-boardgame) | Thư mục này lưu trữ tất cả thông tin về trò chơi trên bàn cờ (board game) Biệt Động Sài Gòn. Tên tiếng Anh của trò chơi này là Saigon Special Force. | 2019-06-17 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [seherova/Yapay-Zeka-Special-Force](https://api.github.com/repos/seherova/Yapay-Zeka-Special-Force) | Bu repo Yapay Zeka Special Force Eğitimi seçme soruları cevaplarını içerir. | 2025-03-16 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [vikassinghjava/specialforce](https://api.github.com/repos/vikassinghjava/specialforce) | special force for restricted users | 2025-03-10 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [astron51/SF2_SEAC_20200329](https://api.github.com/repos/astron51/SF2_SEAC_20200329) | Special Force 2 SDK 1.0.199003.0 | 2020-04-05 | **2** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
+| [NovaPatch/Special-Forces-Simulator-Script](https://github.com/NovaPatch/Special-Forces-Simulator-Script) |  | 2025-03-09 | **1** | ZAYIF | 0 | | — |
+| [kaveai/specialforce-sinav-sorulari](https://api.github.com/repos/kaveai/specialforce-sinav-sorulari) | Special Force Yapay Zeka Eğitimi Sınav Soruları | 2025-02-22 | **1** | GÜRÜLTÜ/İLGİSİZ | 10 | | — |
+| [bhuritpanther/special-forces-black-ops](https://api.github.com/repos/bhuritpanther/special-forces-black-ops) | Browser-based tactical FPS demo inspired by Special Forces Black Ops | 2026-10-24 | **0** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+
 ## TERİM:ghost client|s10..49
 
 **Bulunan repo sayısı: 43** | En yüksek güç puanı: **38** | EFSANE: 0 | GÜÇLÜ: 0
@@ -233776,55 +233833,6 @@
 | [wangbingbing2022/SmartRent](https://github.com/wangbingbing2022/SmartRent) | 租房小程序方便运营者打造自己的小程序优势，及时更新核实租赁信息，保障信息的准确性，例如：大概的地址、租金具体多少、条件、优点和缺点; 有拍摄的照片，减少用户实地看房时间，又能降低人力成本，一举双得。同时通过小程序实地推广，让周边顾客了解你，形成互动，不用每天主动找寻信息，转化潜在用户，免费提高自我展 | 2024-07-08 | **7** | ZAYIF | 13 | | — |
 | [wangxb91/waimaimini-coupons](https://github.com/wangxb91/waimaimini-coupons) | 别人领外卖打车券拼多多购物，你拿佣金，轻松赚个零花钱原生小程序云开发 | 2021-02-07 | **7** | ZAYIF | 13 | | — |
 | [wuyong66/3DPMax_v1](https://github.com/wuyong66/3DPMax_v1) | 该项目是用于特定大型多打印头3D金属打印机（只支持回转体单层壁厚）的切片软件，使用Inventor建立三维模型导出STL文件格式，再载入到该软件中选择打印机头数，生成打印数据，下载至打印机便可执行打印功能。涉及到的技术有OpenGL技术、计算机图形学、数据库技术以及Modbus以太网传输技术等。 | 2018-06-02 | **7** | ZAYIF | 15 | | — |
-
-## Special Force
-
-**Bulunan repo sayısı: 42** | En yüksek güç puanı: **31** | EFSANE: 0 | GÜÇLÜ: 0
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [esooLsIeicuJehT/sf_legends_hack](https://api.github.com/repos/esooLsIeicuJehT/sf_legends_hack) | A feature-rich cheat for Soldier Front (2005)  / Special Force (SF Legends) designed on Linux. | 2026-04-18 | **31** | ZAYIF | 0 | | — |
-| [Sam-C-137/ISB-Special-Forces](https://api.github.com/repos/Sam-C-137/ISB-Special-Forces) | SPTarkov custom Bots introducing a dangerous special forces unit from a coalition formerly loyal to the USEC | 2026-11-08 | **29** | ZAYIF | 0 | | — |
-| [weiweiweiweiweiweiweiwei/sf2-tactical-prototype](https://api.github.com/repos/weiweiweiweiweiweiweiwei/sf2-tactical-prototype) | Browser tactical FPS inspired by Special Force 2 — play vs AI bots, 7 maps, 31 guns (three.js) | 2026-12-06 | **26** | ZAYIF | 0 | | — |
-| [Tksty/SFRebornServer](https://api.github.com/repos/Tksty/SFRebornServer) | Special Force Korea Server Emulator base on SFReborn client | 2026-04-18 | **25** | ZAYIF | 2 | | — |
-| [fahmyxfiles/xfiles-hack-special-force-2](https://github.com/fahmyxfiles/xfiles-hack-special-force-2) | XFilesHack Special Force 2 GameHack Core Code written in C++ | 2022-05-18 | **22** | ZAYIF | 1 | | — |
-| [pongsirixd/espsf](https://api.github.com/repos/pongsirixd/espsf) | ESP - SPECIAL FORCE TH | 2019-07-14 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [ValoLoco/task-force-null](https://api.github.com/repos/ValoLoco/task-force-null) | Buenatura Task Force Null: redeployable Special Forces AI agent team template. MIT licensed. | 2026-12-04 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [dano20zombie/S.K.I.L.L.-Special-Force-2](https://api.github.com/repos/dano20zombie/S.K.I.L.L.-Special-Force-2) | Hack for S.K.I.L.L. - Special Force 2 with ALL normal features! | 2018-10-21 | **18** | GÜRÜLTÜ/İLGİSİZ | 24 | | — |
-| [guardsman111/Special-Space-Force](https://api.github.com/repos/guardsman111/Special-Space-Force) | Special forces in space | 2021-05-10 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [HPMI5/Special-Forces-Bot.2](https://api.github.com/repos/HPMI5/Special-Forces-Bot.2) | Special Forces bot | 2023-07-23 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [wtfakio/Special-Forces-Pack](https://api.github.com/repos/wtfakio/Special-Forces-Pack) | This is a pack for special forces FiveM | 2023-05-18 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [iamBort/Bnnuy](https://api.github.com/repos/iamBort/Bnnuy) | A 2D platformer shooter where you play as a Special force called Bnnuy fighting against invading choco bunnies from outer space. Play solo or in coop  | 2026-07-02 | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [zrmdsxa/Lite-Special-Forces](https://api.github.com/repos/zrmdsxa/Lite-Special-Forces) | Lite Special Forces | 2017-06-02 | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [NestieGuilas/Marketing-Platform-](https://github.com/NestieGuilas/Marketing-Platform-) | Marketing Platform Google Analytics Terms of Service These Google Analytics Terms of Service (this "Agreement") are entered into by Google LLC ("Googl | 2021-07-14 | **13** | ZAYIF | 26 | | — |
-| [martinjhall79/special-forces](https://api.github.com/repos/martinjhall79/special-forces) | Special Forces is a turn based tactical role playing game inspired by strategy games like Wasteland and Fallout Tactics. Your role is to command and c | 2017-12-10 | **13** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [C3n7ral051nt4g3ncy/Facial_Recognition_Special_Forces](https://api.github.com/repos/C3n7ral051nt4g3ncy/Facial_Recognition_Special_Forces) | Facial Recognition and its dangers for Special Forces Operatives | 2023-10-06 | **11** | GÜRÜLTÜ/İLGİSİZ | 21 | | — |
-| [BSFForever/BSFForever.github.io](https://api.github.com/repos/BSFForever/BSFForever.github.io) | Memorial page for the Blacktown Special Force memories, Year 43 (2026). | 2026-12-03 | **10** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [netan-maker/sff-unpacker](https://api.github.com/repos/netan-maker/sff-unpacker) | .sff unpacker for Special Force | 2026-02-17 | **9** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [TTK404YT/special-forces-explorer-extension](https://api.github.com/repos/TTK404YT/special-forces-explorer-extension) | Special Forces Explorer lets you search and browse military special forces worldwide by country. Pick a unit from the dropdown or type into the search | 2025-09-07 | **8** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [specialforcespara06-cell/Special-forces-Mindset](https://api.github.com/repos/specialforcespara06-cell/Special-forces-Mindset) | Special Forces India 🇮🇳 \| Elite Mindset & Discipline SF-inspired motivation, high-quality photos & lifestyle content for those who refuse to be ordin | 2026-05-30 | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [vbergaaa/Annihilation-Special-Forces-Helper](https://api.github.com/repos/vbergaaa/Annihilation-Special-Forces-Helper) | A program used to assist players who play the SC2 Custom Arcade Game, "Annihilation Special Forces" | 2022-12-12 | **7** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
-| [XorLaz/MessageToUI_Attack](https://api.github.com/repos/XorLaz/MessageToUI_Attack) | Used in the Chinese Flash game Special Force Hero (7K7K) to prevent message-based UI spam attacks. | 2026-07-10 | **6** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [MikhailoSalko/JSSF-JavaScript-Special-Forces](https://github.com/MikhailoSalko/JSSF-JavaScript-Special-Forces) | Team project: Book | 2023-04-29 | **5** | ZAYIF | 6 | | — |
-| [StLeo33/Widescreenfix-CT-Special-Forces.](https://api.github.com/repos/StLeo33/Widescreenfix-CT-Special-Forces.) | Widescreenfix CT: Special Forces. :) | 2020-09-26 | **5** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Jamester-Cloud/specialForces](https://api.github.com/repos/Jamester-Cloud/specialForces) | Just a static site for information of the most lethal special forces in the world | 2020-06-30 | **4** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [CTUNISIA/-Read-nl-ne-The-Fort-Bragg-Cartel-Drug-Trafficking-and-Murder-in-the-Special-Forces-BY-Seth-Harp](https://api.github.com/repos/CTUNISIA/-Read-nl-ne-The-Fort-Bragg-Cartel-Drug-Trafficking-and-Murder-in-the-Special-Forces-BY-Seth-Harp) | [Read 𝙾nl𝚒ne] **The Fort Bragg Cartel: Drug Trafficking and Murder in the Special Forces BY : Seth Harp | 2025-12-20 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [LEDeveloper-web/pulse-force](https://api.github.com/repos/LEDeveloper-web/pulse-force) | Pulse Force — special forces pulse-tag arena with modes, maps, and weapons | 2026-09-27 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [ThinBuffalo/TACZSF_Unidict](https://api.github.com/repos/ThinBuffalo/TACZSF_Unidict) | [TaCZ] Special Force 适配 TACZ：铳械协议 的修补。将NPC背包（战利品表）中所有的子弹更换为铳械协议中的通用子弹。 | 2025-12-20 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [VALLEYGMT/-PDF-The-Fort-Bragg-Cartel-Drug-Trafficking-and-Murder-in-the-Special-Forces---Seth-Harp](https://api.github.com/repos/VALLEYGMT/-PDF-The-Fort-Bragg-Cartel-Drug-Trafficking-and-Murder-in-the-Special-Forces---Seth-Harp) | [PDF] **The Fort Bragg Cartel: Drug Trafficking and Murder in the Special Forces - Seth Harp | 2025-12-20 | **3** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [Van-Hoang-Kha/FCJ-Special-Force](https://api.github.com/repos/Van-Hoang-Kha/FCJ-Special-Force) | FCJ Special Force | 2022-05-10 | **3** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
-| [ahollenbach/force-push](https://api.github.com/repos/ahollenbach/force-push) | A Chrome extension to celebrate that special force push in your Github PRs | 2021-06-30 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [amila1621/delta-force-claude-code](https://api.github.com/repos/amila1621/delta-force-claude-code) | Special Force agents for cloud code project | 2026-04-14 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [bryndzxc/sf-shuffler](https://api.github.com/repos/bryndzxc/sf-shuffler) | Special Force Online Shuffler | 2026-06-20 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [emighty001/emighty001.github.io](https://api.github.com/repos/emighty001/emighty001.github.io) | Official gaming and roleplay profile of EMIGHTY001 - Special Force Commander, SWAT Officer and retired Army Lieutenant on OneLion RP Global Prime Serv | 2026-11-01 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [gabr13l195/Web-Special-Forces](https://api.github.com/repos/gabr13l195/Web-Special-Forces) | Trabajo de pagina web para la empresa Special Forces | 2024-07-27 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [longtruong/bietdongsaigon-boardgame](https://api.github.com/repos/longtruong/bietdongsaigon-boardgame) | Thư mục này lưu trữ tất cả thông tin về trò chơi trên bàn cờ (board game) Biệt Động Sài Gòn. Tên tiếng Anh của trò chơi này là Saigon Special Force. | 2019-06-17 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [seherova/Yapay-Zeka-Special-Force](https://api.github.com/repos/seherova/Yapay-Zeka-Special-Force) | Bu repo Yapay Zeka Special Force Eğitimi seçme soruları cevaplarını içerir. | 2025-03-16 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [vikassinghjava/specialforce](https://api.github.com/repos/vikassinghjava/specialforce) | special force for restricted users | 2025-03-10 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [astron51/SF2_SEAC_20200329](https://api.github.com/repos/astron51/SF2_SEAC_20200329) | Special Force 2 SDK 1.0.199003.0 | 2020-04-05 | **2** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
-| [NovaPatch/Special-Forces-Simulator-Script](https://github.com/NovaPatch/Special-Forces-Simulator-Script) |  | 2025-03-09 | **1** | ZAYIF | 0 | | — |
-| [kaveai/specialforce-sinav-sorulari](https://api.github.com/repos/kaveai/specialforce-sinav-sorulari) | Special Force Yapay Zeka Eğitimi Sınav Soruları | 2025-02-22 | **1** | GÜRÜLTÜ/İLGİSİZ | 10 | | — |
-| [bhuritpanther/special-forces-black-ops](https://api.github.com/repos/bhuritpanther/special-forces-black-ops) | Browser-based tactical FPS demo inspired by Special Forces Black Ops | 2026-10-24 | **0** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
 ## TERİM:topic:
 
@@ -243700,6 +243708,18 @@
 | [02angeJuice/raid-script](https://github.com/02angeJuice/raid-script) | Seven Knights 2 | 2023-07-25 | **7** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [ChindanaiNaKub/autocoupon](https://github.com/ChindanaiNaKub/autocoupon) | ⚡ Seven Knights Rebirth auto coupon redemption tool - 30 active codes, Node.js script & bookmarklet that actually work | 2026-01-22 | **4** | ZAYIF | 0 | | — |
 
+## Special Force 2
+
+**Bulunan repo sayısı: 5** | En yüksek güç puanı: **26** | EFSANE: 0 | GÜÇLÜ: 0
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [weiweiweiweiweiweiweiwei/sf2-tactical-prototype](https://api.github.com/repos/weiweiweiweiweiweiweiwei/sf2-tactical-prototype) | Browser tactical FPS inspired by Special Force 2 — play vs AI bots, 7 maps, 31 guns (three.js) | 2026-12-06 | **26** | ZAYIF | 0 | | — |
+| [fahmyxfiles/xfiles-hack-special-force-2](https://github.com/fahmyxfiles/xfiles-hack-special-force-2) | XFilesHack Special Force 2 GameHack Core Code written in C++ | 2022-05-18 | **22** | ZAYIF | 1 | | — |
+| [dano20zombie/S.K.I.L.L.-Special-Force-2](https://api.github.com/repos/dano20zombie/S.K.I.L.L.-Special-Force-2) | Hack for S.K.I.L.L. - Special Force 2 with ALL normal features! | 2018-10-21 | **18** | GÜRÜLTÜ/İLGİSİZ | 24 | | — |
+| [Ryan0818/sf2-reborn](https://api.github.com/repos/Ryan0818/sf2-reborn) | SF2 Reborn — Special Force 2 Tribute 3D Browser Multiplayer FPS (Glass World, TDM, Sniper, Blast, Free Armory & Gacha, WebRTC P2P) | 2026-12-08 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [astron51/SF2_SEAC_20200329](https://api.github.com/repos/astron51/SF2_SEAC_20200329) | Special Force 2 SDK 1.0.199003.0 | 2020-04-05 | **2** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
+
 ## TERİM:"game hacking"|s200..
 
 **Bulunan repo sayısı: 5** | En yüksek güç puanı: **56** | EFSANE: 0 | GÜÇLÜ: 5
@@ -244368,17 +244388,6 @@
 | [andywang425/snowbreak-logitech-macro](https://github.com/andywang425/snowbreak-logitech-macro) | 尘白禁区 - 罗技鼠标宏 | 2024-07-28 | **18** | ZAYIF | 1 | | — |
 | [MeGumisn/snowbreak_auto_trail](https://github.com/MeGumisn/snowbreak_auto_trail) | python尘白禁区限时战场试炼挂机 | 2025-05-06 | **17** | ZAYIF | 0 | | — |
 | [Kin-L/SucroseGameAssistant](https://github.com/Kin-L/SucroseGameAssistant) |  | ? | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-
-## Special Force 2
-
-**Bulunan repo sayısı: 4** | En yüksek güç puanı: **26** | EFSANE: 0 | GÜÇLÜ: 0
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [weiweiweiweiweiweiweiwei/sf2-tactical-prototype](https://api.github.com/repos/weiweiweiweiweiweiweiwei/sf2-tactical-prototype) | Browser tactical FPS inspired by Special Force 2 — play vs AI bots, 7 maps, 31 guns (three.js) | 2026-12-06 | **26** | ZAYIF | 0 | | — |
-| [fahmyxfiles/xfiles-hack-special-force-2](https://github.com/fahmyxfiles/xfiles-hack-special-force-2) | XFilesHack Special Force 2 GameHack Core Code written in C++ | 2022-05-18 | **22** | ZAYIF | 1 | | — |
-| [dano20zombie/S.K.I.L.L.-Special-Force-2](https://api.github.com/repos/dano20zombie/S.K.I.L.L.-Special-Force-2) | Hack for S.K.I.L.L. - Special Force 2 with ALL normal features! | 2018-10-21 | **18** | GÜRÜLTÜ/İLGİSİZ | 24 | | — |
-| [astron51/SF2_SEAC_20200329](https://api.github.com/repos/astron51/SF2_SEAC_20200329) | Special Force 2 SDK 1.0.199003.0 | 2020-04-05 | **2** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
 
 ## TERİM:"anticheat bypass"|s10..49
 
