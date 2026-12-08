@@ -2,7 +2,7 @@
 
 > **Amaç:** GitHub'da MMORPG hile/bot/istismar ekosistemini tüm dillerde ve tüm kategorilerde sistematik olarak taramak; `CODE AND/OR` kombinasyonlarıyla 1.000.000 repo hedefine ulaşmak.
 > **Kapsam:** "Fulle evrende daha çok oyun var, ve clientless + cheat + farmbot + hack var" — tüm MMORPG'ler, tüm diller, tüm istismar aileleri.
-> **Durum (oturum-21):** katalog 157.602 repo — hedefin %15.8'i.
+> **Durum (oturum-22):** katalog 157.609+ repo — 15 dil, 16 kategori, hedefin %15.8'i.
 
 ---
 
