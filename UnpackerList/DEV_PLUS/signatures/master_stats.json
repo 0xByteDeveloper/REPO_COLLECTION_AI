@@ -1,0 +1,265 @@
+{
+ "version": 2,
+ "total_unique": 7084,
+ "ep_only": 7052,
+ "section_start": 0,
+ "full_file": 32,
+ "elf_sigs": 95,
+ "max_sig_len": 1017,
+ "dup_merged": 52572,
+ "total_parsed": 59656,
+ "fp_blacklisted": 0,
+ "nibble_wildcard_sigs": 120,
+ "families": {
+  "(diğer)": 4243,
+  "vmprotect": 844,
+  "crypto": 199,
+  "upx": 168,
+  "obsidium": 161,
+  "fsg": 151,
+  "aspack": 119,
+  "armadillo": 115,
+  "upack": 100,
+  "pecompact": 97,
+  "rlpack": 79,
+  "expressor": 71,
+  "asprotect": 61,
+  "yoda": 58,
+  "nspack": 56,
+  "telock": 53,
+  "mpress": 53,
+  "petite": 50,
+  "themida": 45,
+  "pespin": 44,
+  "enigma": 42,
+  "acprotect": 41,
+  "mew": 31,
+  "bero": 26,
+  "neolite": 26,
+  "molebox": 22,
+  "wwpack": 18,
+  "zprotect": 16,
+  "exe32pack": 16,
+  "packman": 14,
+  "installshield": 13,
+  "pelock": 9,
+  "starforce": 9,
+  "jdpack": 8,
+  "svkp": 7,
+  "safedisc": 6,
+  "reactor": 4,
+  "nsis": 3,
+  "securom": 3,
+  "smartassembly": 2,
+  "autoit": 1
+ },
+ "sources": [
+  {
+   "label": "packing-box/peid",
+   "file": "userdb.txt",
+   "parsed": 5556,
+   "bad_blocks": 35,
+   "new_unique": 5556,
+   "priority": 10,
+   "license": "GPL-3.0 (BobSoft/PEiDTab/ExeinfoPe/PEV)"
+  },
+  {
+   "label": "neoz/peid-rs",
+   "file": "userdb.txt",
+   "parsed": 4412,
+   "bad_blocks": 45,
+   "new_unique": 23,
+   "priority": 9,
+   "license": "userdb, BobSoft 2023 rev"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "packer.userdb.txt",
+   "parsed": 955,
+   "bad_blocks": 37,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "protector.userdb.txt",
+   "parsed": 1763,
+   "bad_blocks": 21,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "protection.userdb.txt",
+   "parsed": 841,
+   "bad_blocks": 102,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "installer.userdb.txt",
+   "parsed": 90,
+   "bad_blocks": 0,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "compiler.userdb.txt",
+   "parsed": 417,
+   "bad_blocks": 12,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "file_format.userdb.txt",
+   "parsed": 96,
+   "bad_blocks": 1,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "joiner.userdb.txt",
+   "parsed": 56,
+   "bad_blocks": 1,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "overlay.userdb.txt",
+   "parsed": 12,
+   "bad_blocks": 3,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "horsicq/DIE peid_rules",
+   "file": "sfx_archive.userdb.txt",
+   "parsed": 38,
+   "bad_blocks": 0,
+   "new_unique": 0,
+   "priority": 8,
+   "license": "MIT"
+  },
+  {
+   "label": "wesinator/PEiD-signature-improved",
+   "file": "userdb.ini",
+   "parsed": 4259,
+   "bad_blocks": 17,
+   "new_unique": 0,
+   "priority": 7,
+   "license": "cleaned userdb"
+  },
+  {
+   "label": "AidoWedo/PEid-Updated-Userdb",
+   "file": "userdb.txt",
+   "parsed": 3565,
+   "bad_blocks": 148,
+   "new_unique": 0,
+   "priority": 6,
+   "license": "SANS update"
+  },
+  {
+   "label": "wolfram77web/app-peid",
+   "file": "userdb.txt",
+   "parsed": 4268,
+   "bad_blocks": 177,
+   "new_unique": 0,
+   "priority": 5,
+   "license": "PEiD v0.95 original"
+  },
+  {
+   "label": "ynadji/peid",
+   "file": "userdb.txt",
+   "parsed": 4268,
+   "bad_blocks": 177,
+   "new_unique": 0,
+   "priority": 5,
+   "license": "BobSoft lineage"
+  },
+  {
+   "label": "libcrack/python-peid",
+   "file": "userdb.txt",
+   "parsed": 3565,
+   "bad_blocks": 26,
+   "new_unique": 0,
+   "priority": 4,
+   "license": "SANS jclausing"
+  },
+  {
+   "label": "cylance/PyPackerDetect short",
+   "file": "signatures_short.txt",
+   "parsed": 1831,
+   "bad_blocks": 0,
+   "new_unique": 1,
+   "priority": 3,
+   "license": "AGPL-3.0"
+  },
+  {
+   "label": "cylance/PyPackerDetect long",
+   "file": "signatures_long.txt",
+   "parsed": 4269,
+   "bad_blocks": 18,
+   "new_unique": 0,
+   "priority": 2,
+   "license": "AGPL-3.0"
+  },
+  {
+   "label": "mesaleh/PackiD",
+   "file": "userdb.txt",
+   "parsed": 4282,
+   "bad_blocks": 36,
+   "new_unique": 1,
+   "priority": 4,
+   "license": "özgün PackiD DB (4.319)"
+  },
+  {
+   "label": "tavris/Python-PEiD UserDB",
+   "file": "UserDB.TXT",
+   "parsed": 1832,
+   "bad_blocks": 0,
+   "new_unique": 0,
+   "priority": 5,
+   "license": "Neil HippieKiller/BobSoft"
+  },
+  {
+   "label": "tavris/Python-PEiD userdb",
+   "file": "userdb.txt",
+   "parsed": 3565,
+   "bad_blocks": 26,
+   "new_unique": 0,
+   "priority": 4,
+   "license": "SANS hattı"
+  },
+  {
+   "label": "fatrolls/UpxPackerDetector",
+   "parsed": 35,
+   "new_unique": 0
+  },
+  {
+   "label": "DIE .sg compareEP çıkarımı",
+   "parsed": 1190,
+   "new_unique": 1190
+  },
+  {
+   "label": "K-atc/PEiD peid.yar",
+   "parsed": 8491,
+   "rules_total": 7616,
+   "rules_converted": 7616,
+   "rules_skipped": 0,
+   "new_unique": 313
+  }
+ ]
+}

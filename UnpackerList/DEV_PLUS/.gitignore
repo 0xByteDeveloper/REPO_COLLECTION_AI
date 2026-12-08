@@ -1,0 +1,7 @@
+thanos
+thanos.exe
+thanos_pipe
+thanos_pipe.exe
+*.o
+__pycache__/
+tests/samples/hello_*
