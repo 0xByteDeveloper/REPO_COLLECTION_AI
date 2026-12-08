@@ -78,3 +78,19 @@ Token repoda DEGILDIR; kendi tokeninizi verin. Durdurmak icin
 ---
 
 *0xByteDeveloper / REPO_COLLECTION_AI / iso_windows_edit — otomatik uretim:* 2026-12-08 03:28
+## IWX izleyiciFinder Analiz Hatti (Faz 1-4)
+
+Koleksiyon, izleyiciFinder bilgi bankasini besler (`../izleyiciFinder/data/izleyici_db.json`):
+
+```
+tools/iz_pipeline.py phase1   # chunk'lar -> 25 kategori adaylari (top_candidates.json)
+tools/iz_pipeline.py phase2   # aday repolarin README'leri (API, resume'li) -> data/izleyici/readme/
+tools/iz_hosts.py             # gercek hosts/blocklist dosyalari (raw, API'siz, 16 is parcacigi) -> data/izleyici/hosts/
+tools/iz_pipeline.py phase4   # IOC cikarimi (servis/gorev/reg/driver/domain) -> data/izleyici/ioc.json
+tools/db_enrich.py            # (izleyiciFinder/tools/) IOC'leri DB'ye gurultusuz birlestirir
+```
+
+Yapilan analiz: 1.570 README + 14 gercek blocklist (StevenBlack, badmojr 1Hosts,
+hagezi, WindowsSpyBlocker spy/extra/update, Mozilla-Blockler, uBlock-combo,
+LG-TV blocklist) -> +43 marka-filtreli telemetri ucu (`domains.hosts_derived`).
+Ayrinti: `../yontemler.md` bolum 12.
