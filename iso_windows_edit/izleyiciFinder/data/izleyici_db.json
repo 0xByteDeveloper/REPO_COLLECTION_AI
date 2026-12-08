@@ -16,9 +16,9 @@
    "net_classification"
   ],
   "deep_analysis": {
-   "repos_scanned": 300,
-   "lines_scanned": 526038947,
-   "findings": 2632350
+   "repos_scanned": 10720,
+   "lines_scanned": 691825182,
+   "findings": 4004090
   }
  },
  "services": [
@@ -18244,7 +18244,7 @@
    "good": "2",
    "cat": "gizlilik",
    "why": "Uygulamalara konum erişimi: 2=tamamen reddet (0=kullanıcı seçer)",
-   "repos": 0
+   "repos": 115
   },
   {
    "hive": "HKLM",
@@ -18282,7 +18282,7 @@
    "good": "1",
    "why": "Tüketici özellikleri (mağaza önerileri/bildirim reklamları) — grup ilkesi ana şalteri",
    "cat": "reklam",
-   "repos": 0
+   "repos": 1041
   },
   {
    "hive": "HKLM",
@@ -18299,7 +18299,7 @@
    "good": "1",
    "cat": "reklam",
    "why": "Bulut kaynaklı 'içerik' enjeksiyonu (reklam)",
-   "repos": 0
+   "repos": 289
   },
   {
    "hive": "HKLM",
@@ -18330,7 +18330,7 @@
    "good": "0",
    "cat": "reklam",
    "why": "İzinsiz kurulan 'önerilen' uygulamalar (Candy Crush sınıfı) — sessiz kurulum reklamı",
-   "repos": 0
+   "repos": 1020
   },
   {
    "hive": "HKCU",
@@ -18340,7 +18340,7 @@
    "good": "0",
    "why": "Reklam Kimliği (ADID/GDID kaynağı): uygulamalar bu kimlikle seni izler — Microsoft'un gizli takip mekanizması",
    "cat": "kimlik",
-   "repos": 0
+   "repos": 1425
   },
   {
    "hive": "HKCU",
@@ -18357,7 +18357,7 @@
    "good": "1",
    "cat": "kimlik",
    "why": "Reklam Kimliği'ni politika düzeyinde öldürür (HKCU'yu ezer, geri dönmez)",
-   "repos": 0
+   "repos": 1425
   },
   {
    "hive": "HKCU",
@@ -18367,7 +18367,7 @@
    "good": "0",
    "cat": "kimlik",
    "why": "Tanılama verisiyle 'kişiselleştirilmiş deneyim' = reklam hedefleme — kimliğe bağlanır",
-   "repos": 0
+   "repos": 971
   },
   {
    "hive": "HKCU",
@@ -18384,7 +18384,7 @@
    "good": "1",
    "why": "Mürekkep (el yazısı) örtük toplama — 1=kısıtla (dikkat: iyi değer 1)",
    "cat": "gizlilik",
-   "repos": 0
+   "repos": 768
   },
   {
    "hive": "HKCU",
@@ -18401,7 +18401,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Kişiselleştirme gizlilik ilkesi kabulü — geri çevir",
-   "repos": 0
+   "repos": 582
   },
   {
    "hive": "HKCU",
@@ -18411,7 +18411,7 @@
    "good": "0",
    "why": "Başlat menüsü araması Bing'e gider — her arama 'izleme' sinyali",
    "cat": "gizlilik",
-   "repos": 0
+   "repos": 881
   },
   {
    "hive": "HKCU",
@@ -18421,7 +18421,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Cortana veri onayı",
-   "repos": 0
+   "repos": 439
   },
   {
    "hive": "HKLM",
@@ -18431,7 +18431,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Cortana ana şalteri — politika düzeyi",
-   "repos": 1
+   "repos": 867
   },
   {
    "hive": "HKLM",
@@ -18537,7 +18537,7 @@
    "good": "0",
    "why": "Zaman Çizelgesi/Etkinlik akışı — hangi dosyayı ne zaman açtığın Microsoft hesabına",
    "cat": "gizlilik",
-   "repos": 3
+   "repos": 839
   },
   {
    "hive": "HKLM",
@@ -18547,7 +18547,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Etkinlik geçmişinin buluta yayınlanması",
-   "repos": 0
+   "repos": 5
   },
   {
    "hive": "HKLM",
@@ -18586,7 +18586,7 @@
    "good": "1",
    "cat": "gizlilik",
    "why": "Geri bildirim bildirimleri kapat",
-   "repos": 0
+   "repos": 656
   },
   {
    "hive": "HKCU",
@@ -18596,7 +18596,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Geri bildirim ('Bunu beğendin mi?') sıklığı — pop-up tacizi",
-   "repos": 0
+   "repos": 746
   },
   {
    "hive": "HKCU",
@@ -18606,7 +18606,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Geri bildirim pencere süresi",
-   "repos": 0
+   "repos": 392
   },
   {
    "hive": "HKLM",
@@ -18859,7 +18859,7 @@
    "family": "copilot",
    "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 5,
+   "repos": 805,
    "cat": "gizlilik",
    "why": "Copilot şalteri — Bing'e bağlam gönderir"
   },
@@ -18883,7 +18883,7 @@
    "family": "cbm",
    "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 4,
+   "repos": 892,
    "cat": "reklam",
    "why": "'İpucu' ve Windows deneyim önerileri — beyaz alan reklamı"
   },
@@ -18995,7 +18995,7 @@
    "family": "cbm",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 3,
+   "repos": 746,
    "cat": "reklam",
    "why": "Önceden kurulmuş mağaza önerileri (reklam anlaşmaları)"
   },
@@ -19162,7 +19162,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 3,
+   "repos": 462,
    "cat": "gizlilik",
    "why": "Konum sensörü — politika ana şalteri"
   },
@@ -19208,7 +19208,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 3,
+   "repos": 547,
    "cat": "gizlilik",
    "why": "Uygulama başlatma takibi — 'en çok kullanılanlar' öneri motorunun verisi"
   },
@@ -19353,7 +19353,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 720,
    "cat": "reklam",
    "why": "OEM anlaşmalı çöp uygulamaları"
   },
@@ -19388,7 +19388,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 759,
    "cat": "gizlilik",
    "why": "Yazma örtük toplama — 1=kısıtla (dikkat: iyi değer 1)"
   },
@@ -19401,7 +19401,7 @@
    "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 324,
    "cat": "gizlilik",
    "why": "WiFi Sense — bilinen ağları kontaklarına/paylaşır (isim+sızıntı)"
   },
@@ -19722,7 +19722,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 1086,
    "cat": "reklam",
    "why": "Bildirim/ sistem bölmesi 'önerileri' — Microsoft'un reklam alanı"
   },
@@ -19889,7 +19889,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 586,
    "cat": "gizlilik",
    "why": "Başlat menüsünde web aramasını öldürür — Bing'e giden sorgu kalmaz"
   },
@@ -20056,7 +20056,7 @@
    "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 307,
    "cat": "gizlilik",
    "why": "Hotspot raporlama — çevredeki ağları Microsoft'a bildirir"
   },
@@ -20311,7 +20311,7 @@
    "family": "copilot",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 669,
    "cat": "gizlilik",
    "why": "Copilot+ Recall: ekran görüntüsü + OCR analizini kapatır (yeni nesil kan emici)"
   },
@@ -21215,7 +21215,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 620,
    "cat": "reklam",
    "why": "Kilit ekranı reklam katmanı ('Windows'u deneyin' sınıfı)"
   },
@@ -22790,7 +22790,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 667,
    "cat": "reklam",
    "why": "Spotlight kilit ekranı — Microsoft'un günlük reklam panosu"
   },
@@ -24409,7 +24409,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 307,
    "cat": "gizlilik",
    "why": "Dinamik arama kutusu (web önerileri — Bing sızıntısı)"
   },
@@ -34124,7 +34124,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2,
+   "repos": 241,
    "cat": "reklam",
    "why": "Hesap durumuna göre hedeflenen içerik/reklam"
   },
@@ -35932,7 +35932,7 @@
    "risk": "Bulut konuşma tanıma — mikrofon kaydı Microsoft'a gider",
    "why": "Bulut konuşma tanıma — mikrofon kaydı Microsoft'a gider",
    "deep": false,
-   "repos": 0
+   "repos": 414
   },
   {
    "hive": "HKCU",
@@ -35971,7 +35971,7 @@
    "risk": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
    "why": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
    "deep": false,
-   "repos": 0
+   "repos": 265
   },
   {
    "hive": "HKLM",
@@ -36266,6 +36266,2517 @@
    "type": "dword",
    "good": "0",
    "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "HttpAcceptLanguageOptOut",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 10 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 10
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Flags",
+   "type": "dword",
+   "good": "506",
+   "family": "topluluk",
+   "risk": "derin analiz: 7 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 7
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "AllowCortana",
+   "type": "dword",
+   "good": "0",
+   "family": "copilot",
+   "risk": "derin analiz: 7 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 7
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "MenuShowDelay",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 6 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 6
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "DisableWebSearch",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 6 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 6
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "SystemRestorePointCreationFrequency",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "JPEGImportQuality",
+   "type": "dword",
+   "good": "100",
+   "family": "topluluk",
+   "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "MouseSpeed",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "MouseThreshold2",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "NetworkThrottlingIndex",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "MinAnimate",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "ConnectedSearchUseWeb",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "EnableMulticast",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "OptOut",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "PrintScreenKeyForSnippingEnabled",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "MaintenanceDisabled",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "AllowSearchToUseLocation",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "DisableAntiSpyware",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "MouseThreshold1",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\Windows",
+   "value": "Disabled",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Remote",
+   "value": "fAllowToGetHelp",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows",
+   "value": "LegacyDefaultPrinterMode",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Keyboard",
+   "value": "Scancode Map",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "LargeSystemCache",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\NVIDIA",
+   "value": "OptInOrOutPreference",
+   "type": "dword",
+   "good": "0",
+   "family": "ucuncuparti",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "EnableFeeds",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "SystemResponsiveness",
+   "type": "dword",
+   "good": "100",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "AllowCortanaAboveLock",
+   "type": "dword",
+   "good": "0",
+   "family": "copilot",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "TMP",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "TEMP",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "KeyboardDelay",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "KeyboardSpeed",
+   "type": "dword",
+   "good": "31",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "UserPreferencesMask",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Device",
+   "value": "PreventDeviceMetadataFromNetwork",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Remote",
+   "value": "fAllowFullControl",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "FeatureSettingsOverride",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Services\\storahci\\Parameters\\Device",
+   "value": "TreatAsInternalPort",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Office\\Common\\ClientTelemetry",
+   "value": "SendTelemetry",
+   "type": "dword",
+   "good": "3",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "Start_RecoPersonalizedSites",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\501a4d13-42af-4429-9fd1-a8218c268e20\\ee12f906-d277-404b-b6da-e5fa1a576df5",
+   "value": "Attributes",
+   "type": "dword",
+   "good": "0",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\bc5038f7-23e0-4960-96da-33abaf5935ec",
+   "value": "Attributes",
+   "type": "dword",
+   "good": "2",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\FeatureManagement\\Overrides\\0\\2093230218",
+   "value": "EnabledState",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "EnableFirstLogonAnimation",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "AppStarting",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Arrow",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Hand",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Help",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "IBeam",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "No",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "NWPen",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Person",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Pin",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Scheme Source",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "SizeAll",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "SizeNESW",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "SizeNS",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "SizeNWSE",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "SizeWE",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "UpArrow",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Wait",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "AutoRestartShell",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VolumeCaches\\Thumbnail",
+   "value": "Autorun",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows",
+   "value": "RestartApps",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Device",
+   "value": "PreventDeviceMetadataFromNetwork",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "sShortDate",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "SerializeTimerExpiration",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "NoLazyMode",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "AutoEndTasks",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "HungAppTimeout",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "WaitToKillAppTimeout",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "LowLevelHooksTimeout",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "DisablePagingExecutive",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "AllowCloudSearch",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "Software\\Policies\\Microsoft\\Windows",
+   "value": "SubmitSamplesConsent",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "Disabled",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\NVIDIA",
+   "value": "EnableRID44231",
+   "type": "dword",
+   "good": "0",
+   "family": "ucuncuparti",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\NVIDIA",
+   "value": "EnableRID64640",
+   "type": "dword",
+   "good": "0",
+   "family": "ucuncuparti",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\NVIDIA",
+   "value": "EnableRID66610",
+   "type": "dword",
+   "good": "0",
+   "family": "ucuncuparti",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\Windows",
+   "value": "Disabled",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "SyncForegroundPolicy",
+   "type": "dword",
+   "good": "1",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VolumeCaches\\Thumbnail",
+   "value": "Autorun",
+   "type": "dword",
+   "good": "3",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "AccountProtection_MicrosoftAccount_Disconnected",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "AppAndBrowser_EdgeSmartScreenOff",
+   "type": "dword",
+   "good": "0",
+   "family": "ucuncuparti",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Enabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "DpiScalingVer",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Win8DpiScaling",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "LogPixels",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "HiberbootEnabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "GPU Priority",
+   "type": "dword",
+   "good": "8",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Priority",
+   "type": "dword",
+   "good": "6",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Scheduling Category",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "SFIO Priority",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Debugger",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "WallpaperStyle",
+   "type": "dword",
+   "good": "10",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "TileWallpaper",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Terminal",
+   "value": "fDenyTSConnections",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "EnablePrefetcher",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "EnableSuperfetch",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "FeatureSettingsOverrideMask",
+   "type": "dword",
+   "good": "3",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+   "value": "Id",
+   "type": "dword",
+   "good": "0",
+   "cat": "kimlik",
+   "family": "microsoft",
+   "risk": "derin analiz: 692 repo bu reklam/kişiselleştirme anahtarını kapatıyor",
+   "deep": true,
+   "repos": 692
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+   "value": "AllowAutoWindowsUpdateDownloadOverMeteredNetwork",
+   "type": "dword",
+   "good": "1",
+   "family": "wu",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+   "value": "DpiMapIommuContiguous",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "NoNetCrawling",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "WindowArrangementActive",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Crosshair",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location\\NonPackaged",
+   "value": "Value",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "EnablePeriodicBackup",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\be337238-0d82-4146-a960-4f3749d470c7",
+   "value": "Attributes",
+   "type": "dword",
+   "good": "2",
+   "family": "telemetri",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows",
+   "value": "EnableFeeds",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "ContactVisualization",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "EnableMtcUvc",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "FontSmoothing",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "CpuPriorityClass",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "IoPriority",
+   "type": "dword",
+   "good": "3",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "AlwaysOn",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Latency Sensitive",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "DisableExceptionChainValidation",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "RestrictAnonymousSAM",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "ForegroundLockTimeout",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Affinity",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Clock Rate",
+   "type": "dword",
+   "good": "10000",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "IoPageLockLimit",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "EnableBoottrace",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "SystemPages",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "DisableRealtimeMonitoring",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "ServiceKeepAlive",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Power\\EnergyEstimation\\TaggedEnergy",
+   "value": "TelemetryMaxTagPerApplication",
+   "type": "dword",
+   "good": "0",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\activity",
+   "value": "Value",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "Software\\Piriform\\CCleaner",
+   "value": "(Cfg)GetIpmForTrial",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "Software\\Piriform\\CCleaner",
+   "value": "(Cfg)SoftwareUpdaterIpm",
+   "type": "dword",
+   "good": "0",
+   "family": "wu",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Office\\15.0\\osm",
+   "value": "Enablelogging",
+   "type": "dword",
+   "good": "0",
+   "family": "ucuncuparti",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Office\\16.0\\osm",
+   "value": "Enablelogging",
+   "type": "dword",
+   "good": "0",
+   "family": "ucuncuparti",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "LazyModeTimeout",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "DisableTsx",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Wallpaper",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "GlobalTimerResolutionRequests",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "W11 Cursor Dark Free by Jepri Creations",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "W11 Cursor Light Free by Jepri Creations",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "CaptionHeight",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "ConfigureAppInstallControlEnabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Activation Boundary",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "HideSystray",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "SpynetReporting",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "DisableBlockAtFirstSeen",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "System\\CurrentControlSet\\Control\\Session",
+   "value": "ProtectionMode",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS",
+   "value": "Enabled",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS",
+   "value": "DisabledByDefault",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL",
+   "value": "Enabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL",
+   "value": "DisabledByDefault",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Background Only",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "CountOperations",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "FeatureSettings",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "EnableCfg",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "SystemCacheDirtyPageThreshold",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "PoolUsageMaximum",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "PagedPoolQuota",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "NonPagedPoolQuota",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "CacheAwareScheduling",
+   "type": "dword",
+   "good": "7",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "CoalescingTimerInterval",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "System\\CurrentControlSet\\Control\\Session",
+   "value": "KernelSEHOPEnabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "TtmEnabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "FlushPolicy",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "System\\CurrentControlSet\\Control\\Session",
+   "value": "AlpcWakePolicy",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "System\\CurrentControlSet\\Control\\Session",
+   "value": "ImageExecutionOptions",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "EnableCooling",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "EnablePerVolumeLazyWriter",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "MoveImages",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "UseLargePages",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "DontVerifyRandomDrivers",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet",
+   "value": "DnsCacheEnabled",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet",
+   "value": "SyncMode5",
+   "type": "dword",
+   "good": "3",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "Disable Performance Counters",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "SEE_MASK_NOZONECHECKS",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "DesktopHeapLogging",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "DwmInputUsesIoCompletionPort",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "EnableDwmInputProcessing",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "TracingFlags",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "UserPresencePredictionEnabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "BackgroundPriority",
+   "type": "dword",
+   "good": "24",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\DirectX\\GraphicsSettings",
+   "value": "SwapEffectUpgradeCache",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "ForceUpdateFromMU",
+   "type": "dword",
+   "good": "0",
+   "family": "wu",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows",
+   "value": "RealtimeSignatureDelivery",
+   "type": "dword",
+   "good": "0",
+   "family": "guvenlik",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Keyboard",
+   "value": "Show",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+   "value": "BackgroundAppGlobalToggle",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+   "value": "SmartActiveHoursTimestamp",
+   "type": "dword",
+   "good": "0",
+   "family": "wu",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+   "value": "FlightCommitted",
+   "type": "dword",
+   "good": "0",
+   "family": "wu",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\ControlSet002\\Control",
+   "value": "SvcHostSplitThresholdInKB",
+   "type": "dword",
+   "good": "8388608",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Authentication\\LogonUI\\SessionData",
+   "value": "AllowLockScreen",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\VideoSettings",
+   "value": "EnableAutoEnhanceDuringPlayback",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\VideoSettings",
+   "value": "AllowLowResolution",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Gwx",
+   "value": "DisableGwx",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WindowsUpdate\\OSUpgrade",
+   "value": "ReservationsAllowed",
+   "type": "dword",
+   "good": "0",
+   "family": "wu",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "WakeUp",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "System\\CurrentControlSet\\Control\\Session",
+   "value": "SleepStudyDisabled",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Sound on Activation",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "Warning Sounds",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "ActiveWndTrackTimeout",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "AutoColorization",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "DesktopLivePreviewHoverTime",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "StartButtonBalloonTip",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "ReindexedProfile",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "AnimationAttributionEnabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "DisallowColorizationColorChanges",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "ClearPageFileAtShutdown",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "SystemCacheLimit",
+   "type": "dword",
+   "good": "512",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "PagingFiles",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "DisablePagingCombining",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "SecondLevelDataCache",
+   "type": "dword",
+   "good": "1024",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "ThirdLevelDataCache",
+   "type": "dword",
+   "good": "3072",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "ExistingPageFiles",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "NonPagedPoolSize",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "SfTracingState",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Control\\Session",
+   "value": "DisablePagingExecutive",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Control\\Session",
+   "value": "ClearPageFileAtShutdown",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet",
+   "value": "MaxConnectionsPer_0Server",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet",
+   "value": "MaxConnectionsPer1_0Server",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet",
+   "value": "MaxConnectionsPerServer",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "DoubleClickHeight",
+   "type": "dword",
+   "good": "6",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "DoubleClickWidth",
+   "type": "dword",
+   "good": "6",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "Software\\Microsoft\\Windows",
+   "value": "Auto",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "RespectPowerModes",
+   "type": "dword",
+   "good": "1",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows",
+   "value": "LogLevel",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "CpuRateLimit",
+   "type": "dword",
+   "good": "100",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "value": "SubscribedContent-353695Enabled",
+   "type": "dword",
+   "good": "0",
+   "cat": "reklam",
+   "family": "microsoft",
+   "risk": "derin analiz: 5 repo bu reklam/kişiselleştirme anahtarını kapatıyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "value": "SubscribedContent-353697Enabled",
+   "type": "dword",
+   "good": "0",
+   "cat": "reklam",
+   "family": "microsoft",
+   "risk": "derin analiz: 2 repo bu reklam/kişiselleştirme anahtarını kapatıyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Control",
+   "value": "DragFullWindows",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Terminal",
+   "value": "UserAuthentication",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session",
+   "value": "DistributeTimers",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -56414,7 +58925,8 @@
    "cls": "P2P-İNDİRME",
    "verdict": "kapat",
    "close": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization\" /v DODownloadMode /t REG_DWORD /d 1 /f  (1=sadece LAN, 0=tamamen — bazı güncellemeler gecikir)",
-   "why": "Güncelleme parçalarını yabancı PC'lere ve İnternet'e upload eder — bant + IP sızıntısı"
+   "why": "Güncelleme parçalarını yabancı PC'lere ve İnternet'e upload eder — bant + IP sızıntısı",
+   "repos": 1
   },
   {
    "port": "3544",
@@ -56423,7 +58935,8 @@
    "cls": "TÜNEL",
    "verdict": "kapat",
    "close": "netsh interface teredo set state disabled",
-   "why": "IPv6 over IPv4 tüneli — NAT'ı delip Microsoft'a gizli kanal açar"
+   "why": "IPv6 over IPv4 tüneli — NAT'ı delip Microsoft'a gizli kanal açar",
+   "repos": 2
   },
   {
    "port": "5355",
@@ -56432,7 +58945,8 @@
    "cls": "AD-ÇÖZÜMLEME",
    "verdict": "kapat",
    "close": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient\" /v EnableMulticast /t REG_DWORD /d 0 /f",
-   "why": "Yerel ad çok noktaya yayını — ağdaki saldırgan isim çalar (poison)"
+   "why": "Yerel ad çok noktaya yayını — ağdaki saldırgan isim çalar (poison)",
+   "repos": 3
   },
   {
    "port": "5353",
@@ -56441,7 +58955,8 @@
    "cls": "AD-ÇÖZÜMLEME",
    "verdict": "bilgi",
    "close": "",
-   "why": "Bonjour tarzı yerel keşif — IoT cihazlarınla konuşuyorsan gerekli"
+   "why": "Bonjour tarzı yerel keşif — IoT cihazlarınla konuşuyorsan gerekli",
+   "repos": 5
   },
   {
    "port": "1900",
@@ -56450,7 +58965,8 @@
    "cls": "KEŞİF",
    "verdict": "kapatılabilir",
    "close": "sc config SSDPSRV start= disabled & sc config upnphost start= disabled",
-   "why": "Ağ keşfi çok noktaya yayını — DLNA/medya akışı kullanmıyorsa kapat"
+   "why": "Ağ keşfi çok noktaya yayını — DLNA/medya akışı kullanmıyorsa kapat",
+   "repos": 3
   },
   {
    "port": "5357",
@@ -56468,7 +58984,8 @@
    "cls": "ESKİ-PROTOKOL",
    "verdict": "kapat (bağdaştırıcıdan)",
    "close": "PowerShell: Get-NetAdapterBinding -ComponentID ms_netbt | Disable-NetAdapterBinding",
-   "why": "SMB1 çağı kalıntısı — ağda ad/adres sızıntısı"
+   "why": "SMB1 çağı kalıntısı — ağda ad/adres sızıntısı",
+   "repos": 12
   },
   {
    "port": "5228",
@@ -56486,7 +59003,8 @@
    "cls": "TELEMETRİ",
    "verdict": "hosts ile engelle",
    "close": "izleyici kapat planındaki hosts bloğu (0.0.0.0 vortex.data.microsoft.com ...)",
-   "why": "TLS içinde tanılama verisi gider — süreç bazlı atıf: DiagTrack/svchost (izle modülü)"
+   "why": "TLS içinde tanılama verisi gider — süreç bazlı atıf: DiagTrack/svchost (izle modülü)",
+   "repos": 17
   },
   {
    "port": "123",
@@ -56495,7 +59013,8 @@
    "cls": "DURUM",
    "verdict": "temiz",
    "close": "",
-   "why": "Saat senkronu — telemetri değil (kapatma: Kerberos bozulur)"
+   "why": "Saat senkronu — telemetri değil (kapatma: Kerberos bozulur)",
+   "repos": 5
   },
   {
    "port": "49152-65535",
@@ -56505,6 +59024,303 @@
    "verdict": "izle",
    "close": "",
    "why": "RPC/dinamik aralık — svchost atfıyla süreci çöz (izle modülü)"
+  },
+  {
+   "port": "22",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "26 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 26
+  },
+  {
+   "port": "53",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "18 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 18
+  },
+  {
+   "port": "3389",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "16 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 16
+  },
+  {
+   "port": "445",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "16 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 16
+  },
+  {
+   "port": "139",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "12 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 12
+  },
+  {
+   "port": "135",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "11 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 11
+  },
+  {
+   "port": "5985",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "8 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 8
+  },
+  {
+   "port": "80",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "8 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 8
+  },
+  {
+   "port": "4444",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "7 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 7
+  },
+  {
+   "port": "69",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "5 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "port": "138",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "5 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "port": "5000",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "5 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "port": "67",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "5 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "port": "5900",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "5 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 5
+  },
+  {
+   "port": "853",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "4 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "port": "21",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "4 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "port": "23",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "4 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "port": "389",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "4 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "port": "1433",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "4 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "port": "8080",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "4 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "port": "27000",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "4 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "port": "1025",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "3 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "port": "20",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "3 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "port": "636",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "3 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "port": "3031",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "3 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "port": "68",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "3 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "port": "5986",
+   "proto": "TCP/UDP",
+   "service": "derin analiz",
+   "cls": "DERİN-BLOK",
+   "verdict": "izle",
+   "close": "",
+   "why": "3 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "deep": true,
+   "repos": 3
   }
  ]
 }

@@ -56,8 +56,8 @@ tools/embed_db.py DB'yi ikiliye gömer
 tools/iz_deep.py FAZ-5 derin analiz motoru (306k koleksiyon → konsensüs DB)
 tools/maraton.sh  10 saatlik part-part maraton sürücüsü (5000 repo/part)
 data/izleyici_db.json  bilgi bankası v2.0.0 (928 servis · 1.540 görev ·
-                        1.662+ registry · 63 ETW · 255 sürücü · 12.049 alan adı ·
-                        900 appx · 44 süreç · 6 kimlik (GDID bankası) · 11 port;
+                        1.885 registry · 63 ETW · 255 sürücü · 12.049 alan adı ·
+                        900 appx · 44 süreç · 6 kimlik (GDID bankası) · 38 port (27 topluluk);
                         registry cat etiketli: kimlik/reklam/gizlilik —
                         64.465 S-tier repo · 345M satır · 2.05M tespit konsensüsü —
                         faz-2 maraton (153k repo) sürüyor)

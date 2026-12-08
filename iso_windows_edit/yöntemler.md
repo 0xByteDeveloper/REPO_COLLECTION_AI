@@ -462,6 +462,13 @@ repo'nun da aynı anahtarı kapattığını sayar (konsensüs kanıtı — `repo
 alanı). SubscribedContent-NNNNN gibi numaralı reklam slotları serbest hasatla
 toplanır (338387/338388/338393/353694-98/359633... her numara ayrı slot).
 
+**Re-scan maratonu sonrası konsensüs (10.745 bulgu-üretmiş repo, x4 motoruyla
+yeniden tarandı — 578M satır)**: AdvertisingInfo 1.425 repo ·
+SystemPaneSuggestions 1.086 · DisableWindowsConsumerFeatures 1.041 ·
+SilentInstalledApps 1.020 · TailoredExperiences 971 · BingSearch 881 ·
+AllowCortana 867 · EnableActivityFeed 839 · port bankası 38 satır (27'si
+topluluk: SMB/RDP/NetBIOT ailesi saldırı yüzü olarak duvarla kapatılıyor).
+
 ### 12C.2 GDID sınıfı gizli kimlikler (`db.identifiers`)
 
 | Kimlik | Anahtar | Eylem |

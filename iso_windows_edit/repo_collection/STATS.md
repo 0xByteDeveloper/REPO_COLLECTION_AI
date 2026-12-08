@@ -107,6 +107,10 @@ CloudContent 4'lusu, SubscribedContent slotlari, Spotlight, BingSearch, Cortana,
 ActivityFeed, Recall/WindowsAI, Copilot, OnlineSpeech, ink/text toplama,
 Start_TrackProgs, WiFi Sense, konum).
 
-Re-scan maratoni: bulgu uretmis **10,745 repo** yeni motorla (x4 + lazy parser
-+ onarim) yeniden taraniyor — konsensus sayaclari gercek degerlerine oturur.
-Tier-2 (skor >=10) kuyrugu sonrasi devam eder.
+Re-scan maratoni TAMAMLANDI: bulgu uretmis **10,745 repo** yeni motorla (x4 +
+lazy parser + onarim) yeniden tarandi — 578M satir, 3.5M tespit.
+x4 konsensus zirveleri: AdvertisingInfo 1,425 repo · SystemPaneSuggestions 1,086 ·
+DisableWindowsConsumerFeatures 1,041 · SilentInstalledApps 1,020 ·
+TailoredExperiences 971 · BingSearch 881 · AllowCortana 867 · ActivityFeed 839.
+DB final: **1,885 registry (40 kimlik/reklam/gizlilik etiketli) · 38 port (27 topluluk konsensusu)**.
+`bul --demo` **5,320 kan emici** · `bul --temiz` **0 kan emici · 100/100**.
