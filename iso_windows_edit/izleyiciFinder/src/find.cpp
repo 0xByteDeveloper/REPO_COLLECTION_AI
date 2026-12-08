@@ -587,7 +587,7 @@ void find_net(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
         if (!c.svchost_services.empty()) who += " (" + c.svchost_services + ")";
         f.title = who + " → " + c.remote + " [" + c.state + "]";
         f.detail = "sınıf: " + cls;
-        if (cls == "TELEMETRİ") {
+        if (cls == "TELEMETRİ" || util::starts_with(cls, "MS — telemetri")) {
             f.verdict = Verdict::KAN_EMICI;
             f.severity = 10;   // x3.3: svchost sürekli MS'ye veri gönderiyor
             f.why = "KAN EMİCİ ucu — DiagTrack/telemetri ailesi buraya GÖNDERİYOR (Wireshark gözlemi)";

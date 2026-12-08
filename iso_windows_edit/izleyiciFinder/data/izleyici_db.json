@@ -16,9 +16,9 @@
    "net_classification"
   ],
   "deep_analysis": {
-   "repos_scanned": 10720,
-   "lines_scanned": 691825182,
-   "findings": 4004090
+   "repos_scanned": 15719,
+   "lines_scanned": 704943771,
+   "findings": 4004115
   }
  },
  "services": [
@@ -18330,7 +18330,7 @@
    "good": "0",
    "cat": "reklam",
    "why": "İzinsiz kurulan 'önerilen' uygulamalar (Candy Crush sınıfı) — sessiz kurulum reklamı",
-   "repos": 1020
+   "repos": 1021
   },
   {
    "hive": "HKCU",
@@ -18411,7 +18411,7 @@
    "good": "0",
    "why": "Başlat menüsü araması Bing'e gider — her arama 'izleme' sinyali",
    "cat": "gizlilik",
-   "repos": 881
+   "repos": 882
   },
   {
    "hive": "HKCU",
@@ -18537,7 +18537,7 @@
    "good": "0",
    "why": "Zaman Çizelgesi/Etkinlik akışı — hangi dosyayı ne zaman açtığın Microsoft hesabına",
    "cat": "gizlilik",
-   "repos": 839
+   "repos": 841
   },
   {
    "hive": "HKLM",
@@ -18883,7 +18883,7 @@
    "family": "cbm",
    "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 892,
+   "repos": 893,
    "cat": "reklam",
    "why": "'İpucu' ve Windows deneyim önerileri — beyaz alan reklamı"
   },
@@ -18995,7 +18995,7 @@
    "family": "cbm",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 746,
+   "repos": 747,
    "cat": "reklam",
    "why": "Önceden kurulmuş mağaza önerileri (reklam anlaşmaları)"
   },
@@ -19353,7 +19353,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 720,
+   "repos": 721,
    "cat": "reklam",
    "why": "OEM anlaşmalı çöp uygulamaları"
   },
@@ -19722,7 +19722,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 1086,
+   "repos": 1087,
    "cat": "reklam",
    "why": "Bildirim/ sistem bölmesi 'önerileri' — Microsoft'un reklam alanı"
   },
@@ -24409,7 +24409,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 307,
+   "repos": 308,
    "cat": "gizlilik",
    "why": "Dinamik arama kutusu (web önerileri — Bing sızıntısı)"
   },
@@ -35971,7 +35971,7 @@
    "risk": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
    "why": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
    "deep": false,
-   "repos": 265
+   "repos": 269
   },
   {
    "hive": "HKLM",
@@ -58865,6 +58865,11 @@
    "name": "wu_reg_persist",
    "repos": 5,
    "hits": 6
+  },
+  {
+   "name": "baslangic_temizle",
+   "repos": 1,
+   "hits": 1
   }
  ],
  "identifiers": [
