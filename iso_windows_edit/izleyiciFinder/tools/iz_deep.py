@@ -33,6 +33,7 @@ DEEP = os.path.join(BASE, "deep")
 FIND_DIR = os.path.join(DEEP, "findings")
 ST = os.path.join(DEEP, "state.json")
 QUEUE = os.path.join(DEEP, "queue.jsonl")
+DONE_TXT = os.path.join(DEEP, "done.txt")   # kalıcı taranmış-repo kaydı (append-only)
 AGG = os.path.join(DEEP, "aggregate.json")
 IZ = os.path.join(BASE, "..", "repo", "iso_windows_edit", "izleyiciFinder")
 
@@ -57,7 +58,7 @@ KW = [
 ]
 LANG_BONUS = {".ps1": 20, ".bat": 15, ".cmd": 15, ".reg": 18, ".psm1": 15}
 
-def build_queue():
+def build_queue(thr=30):
     seen, rows = set(), []
     for i in range(4):
         p = os.path.join(RC_DATA, f"chunk_{i:04d}.jsonl.gz")
@@ -87,7 +88,7 @@ def build_queue():
                     for kw, pts in KW:
                         if kw in text:
                             score += pts
-                    if score >= 30:
+                    if score >= thr:
                         rows.append({"repo": fn, "score": round(score, 1), "stars": stars})
             except (EOFError, OSError):
                 pass  # kesik chunk — kurtarılan kısmı kullan
@@ -96,7 +97,7 @@ def build_queue():
     with open(QUEUE, "w", encoding="utf-8") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
-    print(f"kuyruk: {len(rows)} S-tier repo -> {QUEUE}")
+    print(f"kuyruk: {len(rows)} repo (skor ≥{thr}) -> {QUEUE}")
     return rows
 
 # ============================================================================
@@ -586,11 +587,25 @@ def load_queue():
                 rows.append(json.loads(line))
     return rows
 
+def load_done_set():
+    """Taranmış repo kümesi — state silinse/budansa bile kalıcı (done.txt)."""
+    names = set()
+    if os.path.exists(DONE_TXT):
+        with open(DONE_TXT, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    names.add(line)
+    st = load_state() if os.path.exists(ST) else {}
+    names |= set(st.get("repos_done", []))
+    names |= set(st.get("repos_failed", []))
+    return names
+
 def run(n_repos, workers=8):
     q = load_queue()
     st = load_state()
     done_idx = set(st.get("done_idx", []))   # tamamlanan kuyruk indeksleri (resume güvenliği)
-    done_set = set(st.get("repos_done", [])) | set(st.get("repos_failed", []))
+    done_set = load_done_set()
     # kuyruktan işlenecekler — (indeks, repo) çiftleriyle; qpos ASLA önceden atlamaz!
     todo = []
     qi = st["qpos"]
@@ -607,7 +622,7 @@ def run(n_repos, workers=8):
     print(f"kuyruk {len(q)} | qpos {st['qpos']} | bu tur: {len(todo)} repo | workers {workers}", flush=True)
     t0 = time.time()
     fcount = st["last_f"]
-    buf, bufn = [], 0
+    buf, names_buf = [], []
     completed = 0
 
     def advance_qpos():
@@ -618,13 +633,17 @@ def run(n_repos, workers=8):
         st["qpos"] = p
 
     def flush_and_save():
-        """Buf'u findings'e yaz + durumu kaydet (havuz koptuğunda çağrılır)."""
-        nonlocal fcount, buf
+        """Buf'u findings'e + isimleri done.txt'e yaz, durumu kaydet."""
+        nonlocal fcount, buf, names_buf
         if buf:
             fcount += 1
             with open(os.path.join(FIND_DIR, f"f_{fcount:04d}.jsonl"), "a", encoding="utf-8") as f:
                 f.write("\n".join(buf) + "\n")
             buf, st["last_f"] = [], fcount
+        if names_buf:
+            with open(DONE_TXT, "a", encoding="utf-8") as f:
+                f.write("\n".join(names_buf) + "\n")
+            names_buf = []
         advance_qpos()
         st["done_idx"] = sorted(done_idx)[-8000:]
         save_state(st)
@@ -644,6 +663,7 @@ def run(n_repos, workers=8):
                     st["repos_done"].append(r["repo"])
                     st["lines"] += r["lines"]
                     st["finds"] += len(r["finds"])
+                    names_buf.append(r["repo"])
                     if r["finds"]:
                         buf.append(json.dumps({"repo": r["repo"], "files": r["files"],
                                                "lines": r["lines"], "f": r["finds"]},
@@ -655,6 +675,7 @@ def run(n_repos, workers=8):
                 else:
                     st["failed"] += 1
                     st.setdefault("repos_failed", []).append(r["repo"])
+                    names_buf.append(r["repo"])
                     print(f"    [hata] {r['repo']}: {r.get('err','?')}", flush=True)
                 # flush her 100 repo (büyük blocklist repo'larında RAM spike'ı düşürür)
                 if len(buf) >= 100:
@@ -843,8 +864,10 @@ def merge(min_n=None, dry=False):
         hive = hive_of(path)
         if not hive:
             continue
-        # HKLM\HKLM\... düzeltmesi: hive önekini yoldan kopar
-        path = re.sub(r"^(?:HKLM|HKCU|HKCR|HKU|HKCC)\\", "", path, flags=re.I).rstrip("\\")
+        # HKLM\HKLM\... düzeltmesi: hive önekini yoldan kopar (kısa + UZUN form)
+        path = re.sub(r"^(?:HKLM|HKCU|HKCR|HKU|HKCC|"
+                      r"HKEY_LOCAL_MACHINE|HKEY_CURRENT_USER|HKEY_CLASSES_ROOT|"
+                      r"HKEY_USERS|HKEY_CURRENT_CONFIG)\\", "", path, flags=re.I).rstrip("\\")
         if not path or len(path) > 200:
             continue
         # Services\X doğrudan anahtar = servis kapatma işlemi (reg değil; servis tespiti zaten var)
@@ -869,6 +892,13 @@ def merge(min_n=None, dry=False):
             goodv = dat if dat.isdigit() else ""
         if rtype == "dword" and goodv == "":
             goodv = "0"   # debloat anahtarlarında iyi değer %99 '0' (kapalı)
+        # güvenlik anahtarlarında iyi değer 1'dir (0 yanlış yön = zayıflatma)
+        GOOD_OVERRIDE = {"vulnerabledriverblocklistenabled": "1",
+                         "rpcauthnlevelprivacyenabled": "1",
+                         "enablelua": "1", "noautoupdate": "1",
+                         "enablesmartscreen": "1", "disablebadwin10search": "0"}
+        if val.lower().replace(" ", "") in GOOD_OVERRIDE:
+            goodv = GOOD_OVERRIDE[val.lower().replace(" ", "")]
         fam = guess_family(path + " " + val)
         db["registry"].append({
             "hive": hive, "path": path, "value": val,
@@ -1029,9 +1059,10 @@ if __name__ == "__main__":
     ap.add_argument("-w", "--workers", type=int, default=8)
     ap.add_argument("--min", type=int, default=None)
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--thr", type=int, default=30, help="kuyruk skor eşiği (30=S-tier, 10=tier-2)")
     a = ap.parse_args()
     if a.cmd == "queue":
-        build_queue()
+        build_queue(a.thr)
     elif a.cmd == "run":
         run(a.n, a.workers)
     elif a.cmd == "part":

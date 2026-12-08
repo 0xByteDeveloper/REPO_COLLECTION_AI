@@ -429,10 +429,15 @@ tarar**. `scripts/iz_deep.py` (repo içi kopya: `izleyiciFinder/tools/iz_deep.py
   `find.cpp` + `netmon.cpp:137`; (2) demo anlık görüntüsünde `enabled=!dirty`
   yüzünden vanilla Windows'ta görevler "devre dışı" sanılıyordu —
   `collect.cpp` (artık vanilla = görevler ETKİN).
-- **Sonuç (714 repo taranmışken)**: DB 326 servis · 627 görev (jokerli) ·
-  215 değer-adlı registry · 14 ETW · 543 appx · 3.049 alan adı;
-  `bul --demo` **1.523 kan emici** (Faz-4 sonrası 143 idi). Maraton
-  (64.465 repo) tamamlanıkça sayılar `STATS.md`/`README.md`'ye işlenir.
+- **Sonuç (S-tier 64.465 repo TAMAM)**: 60.284 repo tarandı (+4.323 ölü/aşırı büyük:
+  404/git-silinmiş/21MB tarball), **345 milyon satır**, 2.05 milyon tespit →
+  DB **928 servis · 1.540 görev · 1.758 değer-adlı registry · 63 ETW oturumu ·
+  255 sürücü · 12.049 alan adı · 900 appx · 44 süreç**; `bul --demo`
+  **3.493 kan emici** (Faz-4 sonrası 143 idi — 24 kat), `bul --temiz`
+  **100/100 — TÜM KAN EMİCİLER KAPALI**. Konsensüs zirvesi: DiagTrack 677 repo ·
+  dmwappushservice 503 · wuauserv 498 · DataCollection politikası 792.
+  **Maraton faz-2** (skor ≥10 kuyruğu, 153.255 repo) aynı 10 saatlik bütçeyle
+  sürüyor; bulgular her part sonunda otomatik birleşir.
 
 
 

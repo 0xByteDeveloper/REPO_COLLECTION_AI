@@ -17,14 +17,16 @@ P=$( ls $LOGD 2>/dev/null | grep -c '^maraton_part' ); P=$((P+1))
 kalan() {
 python3 - <<'EOF'
 import json, os
+if not os.path.exists('deep/queue.jsonl'):
+    print(0); raise SystemExit
 q=[json.loads(l) for l in open('deep/queue.jsonl', encoding='utf-8') if l.strip()]
-st=json.load(open('deep/state.json', encoding='utf-8'))
-di=set(st.get('done_idx',[]))
-dn=set(st.get('repos_done',[]))|set(st.get('repos_failed',[]))
-qpos=st['qpos']; left=0
-for i in range(qpos,len(q)):
-    if i in di or q[i]['repo'] in dn: continue
-    left+=1
+done=set()
+if os.path.exists('deep/done.txt'):
+    done={l.strip() for l in open('deep/done.txt', encoding='utf-8') if l.strip()}
+if os.path.exists('deep/state.json'):
+    st=json.load(open('deep/state.json', encoding='utf-8'))
+    done|=set(st.get('repos_done',[]))|set(st.get('repos_failed',[]))
+left=sum(1 for r in q if r['repo'] not in done)
 print(left)
 EOF
 }

@@ -50,8 +50,12 @@ src/report.cpp    konsol (renkli) + rapor.json + rapor.html + plan.cmd
 src/web.cpp       mini HTTP sunucu (127.0.0.1, boş port) + /api JSON
 web/panel.html    canlı panel (5 sn'de bir yenilenir)
 tools/embed_db.py DB'yi ikiliye gömer
-data/izleyici_db.json  bilgi bankası (41 servis, 40 görev, 71 reg, 7 ETW, 5 sürücü,
-                        domain setleri, WU vektörleri, üçüncü parti aileleri)
+tools/iz_deep.py FAZ-5 derin analiz motoru (306k koleksiyon → konsensüs DB)
+tools/maraton.sh  10 saatlik part-part maraton sürücüsü (5000 repo/part)
+data/izleyici_db.json  bilgi bankası v2.0.0 (928 servis · 1.540 görev ·
+                        1.758 registry · 63 ETW · 255 sürücü · 12.049 alan adı ·
+                        900 appx · 44 süreç; 64.465 S-tier repo · 345M satır ·
+                        2.05M tespit konsensüsü — faz-2 maraton sürüyor)
 ```
 
 ## Bulguların hükümleri
@@ -67,6 +71,10 @@ data/izleyici_db.json  bilgi bankası (41 servis, 40 görev, 71 reg, 7 ETW, 5 s�
 
 - Bilgi bankası: `../repo_collection/` — **306.872 repo** koleksiyonu
   (GitHub Search API, 24 içerik kategorisi) + elle kürelenmiş çekirdek.
+- Derin analiz: `tools/iz_deep.py` (FAZ-5) — her repo tek tek indirilir
+  (codeload tarball), her dosya her satır satır satır taranır; tespitler
+  provenance'lı yazılır, **konsensüs (≥2 bağımsız repo)** ile DB'ye birleşir.
 - Analiz hattı: `iz_pipeline.py` (fazlar: sınıflandırma → README çekimi →
-  hosts/domain çekimi → IOC çıkarımı).
-- Domain listeleri: WindowsSpyBlocker tabanlı (spy/extra/update setleri).
+  hosts/domain çekimi → IOC çıkarımı) + FAZ-5 derin kod analizi.
+- Domain listeleri: WindowsSpyBlocker tabanlı (spy/extra/update setleri) +
+  derin analiz hosts-türetilmiş set.

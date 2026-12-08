@@ -76,4 +76,19 @@ Uretim: 2026-12-08 03:28:25 | Kaynak: GitHub Search API | Depo: REPO_COLLECTION_
 | CSS | 2,754 |
 | Kotlin | 1,970 |
 | Swift | 1,645 |
-| Lua | 1,579 |
+| Lua | 1,579 |## FAZ-5 derin kod analizi (iz_deep.py) — 2026-12-08
+
+| Metrik | Deger |
+|---|---|
+| S-tier kuyruk (skor >=30) | **64,465** |
+| Taranan repo (OK) | **60,284** |
+| Olu/aşiri buyuk (404, >21MB tarball) | 4,323 |
+| Taranan satir | **345,343,735** |
+| Tespit (provenance'li) | **2,054,877** |
+| Konsensus tavanlari | DiagTrack 677 repo · dmwappushservice 503 · wuauserv 498 |
+
+izleyiciFinder DB v2.0.0 uretimi: **928 servis · 1,540 gorev · 1,758 registry ·
+63 ETW · 255 surucu · 12,049 alan adi · 900 appx · 44 surec**
+-> `bul --demo` **3,493 kan emici** · `bul --temiz` **100/100 (TUM KAN EMICILER KAPALI)**
+
+Maraton faz-2 (skor >=10, 153,255 repo) ayni oturumda suruyor.
