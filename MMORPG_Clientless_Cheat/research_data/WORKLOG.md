@@ -326,3 +326,19 @@
 - K7 RCE paketi (13 sorgu: rce, rce exploit, game rce, rce cve, 0day poc, cve poc...) HENÜZ TARANMADI — 아이템 복사'da kaldı, ilk iş olsun
 - K6'da game hack language:cpp imzası 403'te takıldı; Faz A 120 band + Faz D kalan 5 imza bekliyor
 - Kombinler listesi (kombi7_state.json) JP/RU/VI sonrası EN teknik bloka geçecek
+
+## Oturum 21 (2026-12-08) — klavuz.md + RCE PAKETİ (X1 CEVABI) TARANDI
+
+**Katalog: 157.602 → 157.609 (+7 net)** — düşük net kazanç: oturum-20 kapanışında ham veri rev20 parçalanıp push EDİLMEMİŞTİ; reset sonrası crawler'lar aynı sorguları yeniden yazdı, katalog-dedup bunları atladı. Gerçek yeni: TR paketi (dupe hilesi, item kopyalama, sonsuz para) + RCE ailesinin katalogda olmayan uzantıları.
+
+### Bu oturumda olanlar
+1. Sandbox reset (3. kez): token + re-clone; ham veri rev19'dan geri (10.872 blok), offset 59047 korundu, state'ler local'de daha günceldi (K6:464, K7:112)
+2. **klavuz.md** yazıldı ve pushlandı (66813f5): 7 dil (KR/CN/JP/RU/VI/TR/EN) tam terim tabloları + 10 kategori + CODE AND/OR stratejisi + star-band matrisi + rate-limit kuralları
+3. **K7 RCE paketi (X1'in cevabı) TAMAMLANDI**: rce +180, rce language:{cpp,csharp,python,go} ~180'ar, rce exploit +108, rce poc +163, remote code execution +144, game rce +106, rce server +159, rce cve +111, 0day poc, cve poc +108, game server exploit +29, 远程代码执行 +0 (CN'de RCE jargonu yok — 游戏漏洞 kullanılıyor), удаленное выполнение +56
+4. K6: Faz C ikilileri (44 çift × batı MMO'ları dahil) tamamlandı — +51.719 kart; done=679
+5. github_raw rev21 parçalandı (15 × 90MB) ve rev19 parçalarıyla değiştirildi — ham veri artık repoda güvende (1.3GB)
+
+### Sıradaki oturum için notlar
+- K7: 165 sorgunun 162'si bitti; kalan: clientless language:python/go + EN teknik kuyruğu
+- K6: Faz A matrisinde ~480 slot kaldı (auto farm, çoklu istemci sıralarında kesildi)
+- ⚠️ DERS: her oturum kapanışında github_raw'ı MUTLAKA parçalayıp pushla (oturum-20 bunu yapmadı, 57K kartın ham kopyası kayboldu — katalog dedup kurtardı)
