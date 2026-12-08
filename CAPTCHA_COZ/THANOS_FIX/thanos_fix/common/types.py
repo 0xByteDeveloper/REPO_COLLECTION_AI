@@ -29,6 +29,50 @@ class CaptchaKind(str, enum.Enum):
     INCAPSULA = "incapsula"       # Imperva reese84 / __utmvc
     PROOF_OF_WORK = "pow"         # generic PoW challenge
     ALTCHA = "altcha"             # hashcash-style proof
+    # --- v2.1 deep-pass families (harvested from top-100K sweep) ---------
+    ARKOSE = "arkose"              # alias of funcaptcha (marker family name)
+    AWSWAF = "awswaf"              # alias of aws_waf (marker family name)
+    SLIDER_CAPTCHA = "slider_captcha"
+    CLICK_CAPTCHA = "click_captcha"
+    ROTATE_CAPTCHA = "rotate_captcha"
+    AUDIO_CAPTCHA = "audio_captcha"
+    MATH_CAPTCHA = "math_captcha"
+    CHINESE_OCR = "chinese_ocr"
+    RECAPTCHA = "recaptcha"
+    RECAPTCHA_V3 = "recaptcha_v3"
+    MTCAPTCHA = "mtcaptcha"
+    FRIENDLY_CAPTCHA = "friendly_captcha"
+    KEYCAPTCHA = "keycaptcha"
+    IMPERVA = "imperva"
+    AKAMAI_BMP = "akamai_bmp"
+    SHAPE_SECURITY = "shape_security"
+    YUNDUN = "yundun"
+    YIDUN = "yidun"
+    VAPTCHA = "vaptcha"
+    DINGXIANG = "dingxiang"
+    TONGDUN = "tongdun"
+    GEETEST_V4 = "geetest_v4"
+    CLOUDFLARE_TURNSTILE = "cloudflare_turnstile"
+    CLOUDFLARE_CHALLENGE = "cloudflare_challenge"
+    SVG_CAPTCHA = "svg_captcha"
+    GIF_CAPTCHA = "gif_captcha"
+    CANVAS_CAPTCHA = "canvas_captcha"
+    CAPTCHA_GENERATOR = "captcha_generator"
+    RAPIDOCR = "rapidocr"
+    TR_OCR = "tr_ocr"
+    DDDDOCR = "ddddocr"
+    CAPTCHA_TRAINER = "captcha_trainer"
+    CNOCR = "cnocr"
+    MUGGLE_OCR = "muggle_ocr"
+    # --- mined func-name classes (Vn+1) ----------------------------------
+    SOLVER_CLASS = "mined_solver_class"
+    CAPTCHA_SERVICE = "mined_captcha_service"
+    CHALLENGE_FLOW = "mined_challenge_flow"
+    CRYPTO_HELPERS = "mined_crypto_helpers"
+    TRACKER_BIOMETRICS = "mined_tracker_biometrics"
+    SOLVER_STATE = "mined_solver_state"
+    FINGERPRINT_CLASS = "mined_fingerprint_class"
+    PREDICTOR_CLASS = "mined_predictor_class"
     UNKNOWN = "unknown"
 
 

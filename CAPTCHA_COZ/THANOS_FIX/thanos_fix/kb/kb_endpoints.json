@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 188,
+  "evidence_repos": 191,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -18,7 +18,7 @@
    "https://api.anti-captcha.com/createTask",
    "https://api.anti-captcha.com/getTaskResult"
   ],
-  "evidence_repos": 59,
+  "evidence_repos": 60,
   "example_repos": [
    "Fosowl/agenticSeek",
    "VeNoMouS/cloudscraper",
@@ -32,7 +32,7 @@
    "https://api.capmonster.cloud/createTask",
    "https://api.capmonster.cloud/getTaskResult"
   ],
-  "evidence_repos": 31,
+  "evidence_repos": 32,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "TheSmallHanCat/flow2api",
@@ -46,7 +46,7 @@
    "https://api.capsolver.com/createTask",
    "https://api.capsolver.com/getTaskResult"
   ],
-  "evidence_repos": 94,
+  "evidence_repos": 95,
   "example_repos": [
    "projectdiscovery/katana",
    "VeNoMouS/cloudscraper",
@@ -60,7 +60,7 @@
    "https://api.yescaptcha.com/createTask",
    "https://api.yescaptcha.com/getTaskResult"
   ],
-  "evidence_repos": 48,
+  "evidence_repos": 49,
   "example_repos": [
    "sml2h3/ddddocr",
    "lexiforest/curl_cffi",
@@ -112,7 +112,7 @@
  },
  "endpoints": {
   "urls": [],
-  "evidence_repos": 460,
+  "evidence_repos": 463,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
