@@ -297,54 +297,12 @@
 - KATALOG: 46.723 → 63.632 (+16.909, %36 artış!) | sahne 368 → 448 | notlar 900 | filelevel 1.346 depo
 - KOMBİ-4 KALAN: ~150 sorgu state'te (2+ oturumluk hazır iş) — kuyruk: game-hack/popular'dan devam
 
-## [OTURUM 16 / ARA KAPANIŞ-1] 2026-12-07T22:20Z — 10 SAAT BÜTÇE BAŞLADI: KATALOG 67.814
-- KULLANICI YÖNLENDİRMESİ: çalışma REPO_COLLECTION_AI/MMORPG_Clientless_Cheat altına taşındı; yeni token; 1M repo hedefi; 10 saat bütçe
-- SORUŞTURMA SONUÇLARI (kanıtlı):
-  * 50.169→26.892 KAYIP DEĞİL: Oturum 4'te analyze.py normalize hatası düzeltildi (restore kayıtları yanlış skorlanıyordu) → 56k şişmiş → 26.638 dürüst yeniden skorlama (WORKLOG iter-9)
-  * chat.z.ai sohbeti (ae126e83): 33 mesajdan 13'ü kurtarıldı (orchestrator API: GET chats/{id} + POST messages/batch) — tüm talimatlar WORKLOG'da zaten mevcut; kaynak veri kaybı YOK
-  * REPO_COLLECTION_AI/MMORPG_Clientless_Cheat: research_data TAM (catalog 40MB + tüm state'ler); github_raw klasörü orada yok (parçalı yedek ReverseAll'da)
-- OTURUM 16 İLERLEME (bu oturum): Kombi-4 tur2 +13.357+ sürüyor (ghost-client geçildi; aimbot-indie 3432, game-hack 1110, skinchanger 939, anticheat-ac 182...)
-- FL10 (178 depo): Phantom_Strike 2.234 DOSYA (REKOR!), DDTank aimbot 167, ML_Antihack (AI-aimbot ML dedektör!)
-- FL11 (177 depo): Halo-Aimbot 1.108!, Aimbot_Freezer (FİZİK DERSİ aimbotu!), Euler integratör aimbot, IL2CPPBaseByKio, DakataAntiCheat
-- FL12 (177 depo): evm-hack-registry 1.450, AndUEChams 274 (mobil UE chams), LozeeAim (C++20 YOLO), sampml (SA:MP ML AC!), C4US Metin2 kaynak
-- KATALOG: 63.632 → 67.814 | 480 oyun | notlar 932 | filelevel 1.878 depo
-- Kombi-5 (yıldız bandı + yıl dilimi pencereleme, 610+ sorgu) yazıldı, sıraya alındı
-
-## [OTURUM 16 / ARA KAPANIŞ-2] 2026-12-07T22:30Z — kapanış: KATALOG 67.814, kombi-4/5 arka planda sürüyor
-- KOMBI-4 tur2 son: +16.483 (injector +399, dllinject, anticheat-ac +182, ghost-client...) — süreç devam ediyor (bütçe ~23:05)
-- KOMBI-5 (yıldız-bant pencereleme) BAŞLADI: +1.377 (gamecheat/gamehack bantları taranıyor; kuyruk 610+ sorgu — sonraki oturumlara hazır)
-- REPO_COLLECTION_AI senkron-1 yapıldı (6dc37e6); ReverseALL deposu SİLİNMİŞ (404) — tüm push artık REPO_COLLECTION_AI'ya
-- 10 saatlik bütçenin kalanında: kombi-4 bitince kombi-5 tek başına; FL13+ filelevel; periyodik senkron
-
-## [OTURUM 16 / ARA KAPANIŞ-3] 2026-12-07T23:15Z — 🎯 100K BARIYERI KIRILDI: KATALOG 104.454
-- KULLANICI TALİMATI (çok dilli evren): KR/CN/JP/RU/VI/TR dillerinde clientless+cheat+farmbot+hack; 1M repo hedefi
-- KOMBI-6 ÇOK DİLLİ MOTOR kuruldu ve çalışıyor: CN (外挂/挂机/脱机/私服/打金), KR (게임핵/자동사냥/매크로/지멕), JP (チート/自動狩り), RU (чит/взлом), VI (hack game/tool auto), TR (koxp/hile), EN (gold farm/farmbot) × yıldız bantları + 291 sorgu + 23 CODE imzası
-- ÇOK DİLLİ PATLAMALAR: 挂机 s0..1 → 1000!, 私服 s0..1 → 1000!, 打金 → 665+, 脱机 (clientless CN) → 66+, 外挂 → 135+
-- KOMBI-4 tur2 FINAL: +28.937 (128 sorgu; aimbot-indie 3432, game-hack 1110, skinchanger 939...); tur3 başlatıldı
-- KOMBI-5 (yıldız bantları): +15.809+ sürüyor (spoofer 1000+, ghost client 720+, cheat engine 899...)
-- KRİTİK DÜZELTME: analyze.py OOM (572MB ham veri > 4GB RAM) → analyze_stream.py akış-bazlı çözüm (19sn, bellek dostu)
-- KATALOG: 67.814 → 104.454 (+36.640!) | 1.268 oyun bölümü | kayıt-union koruması çalıştı (34.440 eski kayıt geri)
-- Sıradaki: kombi-4/5/6 devam (state'lerde yüzlerce sorgu), FL13+, code-search derin tur
-
-## [OTURUM 16 / KAPANIŞ-4] 2026-12-07T23:55Z — CODE MOTORU + ÇOK DİLLİ DALGA-2
-- KOMBI-7 CODE MOTORU: eski REST /search/code OR desteklemiyor (test edildi: 5+ terim → 0) → v2 tek-terim motoru kuruldu
-- CODE kazançları: 外挂 +180, 透视 +143... toplam +1.350 KOD-KANITLI depo (core API kartlarıyla) — state'te kalan ~90 sorgu
-- KOMBI-6 çok dilli: K6-restart Faz B/C'ye geçti; VI "tool auto" bandı 1000!, 封包 399, KR/JP/RU terimleri tamam — +6.836+ bu dilimde
-- KOMBI-5 tur: +25.370 (177 sorgu; pattern-scan 1000, ghost client 720, cheat engine 899, memory hack bantları)
-- KOMBI-4 tur-3: +4.533 (23 sorgu, 90dk bütçe doldu)
-- HAM VERİ: 3.330 sorgu-blok (572MB+); analyze_stream OOM'suz çalıştı
-- Katalog ve deliverable'lar bu kapanışta yenilendi
-
-## [OTURUM 17] 2026-12-08T10:00Z — SANDBOX RESET KURTARMA + DUPE/EXPLOIT/BUG/GLITCH CODE DALGASI
-- SANDBOX RESET: süreçler ölmüş, github_raw/ boşalmış, .secrets silinmiş → kurtarma: re-clone 1.6G, token restore, ham veri split parçalardan birleşti (3.584 blok / 784MB)
-- K7'ye 36 yeni terim: dupe/exploit/bug/glitch × CN(漏洞利用/复制/无限刷)/KR(버그 악용/복사)/JP(バグ/複製/増殖)/RU(дюп/багоюз)/VI/TR/EN
-- K7 CODE bu oturum: +1.321+ (破解 180, 修改器 165, 游戏脚本 180, 透视 143...) — CN kod-kanıtlı bantlar dolu dolu getiriyor
-- K6 Faz-B oyun adları: +11.478 (ngọc rồng 87, cửu long 36 — VI oyun adları hasat ediliyor)
-- catalog.json artık 58MB → GitHub 50MB uyarısı; sonraki push'ta split edilecek (bu oturum katalog split'i yapılmadı — ham veri split'i güncellendi)
-
-## [OTURUM 18] 2026-12-08T12:20Z — RCE + FAZ-E OYUN LİSTESİ + GZİP YEDEK GEÇİŞİ
-- Sandbox reset YEMEDİ: K6/K7 önceki turdan yaşamaya devam etti, kesintisiz 2. tur kazandı
-- K7'ye 14 RCE terimi: rce/rce poc/rce cve/cve poc/0day poc/远程代码执行/удаленное выполнение...
-- K6'ya Faz-E: ~140 Batı MMO + bot-platformu (runescape/osrs/wow/ffxiv/albion/poe/tera/ultima online/easyuo/macroquest/dreambot/tribot/honorbuddy...) + KR/JP/CN/RU ek oyunlar
-- Kazanç: +7.612 → KATALOG 143.394 (K7 CN oyun+hile ikilileri: 梦幻挂机 57, 问道挂机 46; K6 Faz-D CODE: farmbot:py 100, mmo bot:go 100)
-- YEDEK FORMATI DEĞİŞTİ: catalog.json → catalog.json.gz (60MB→~15MB, GitHub 50MB uyarısı çözüldü); ham veri line-split append-only
+## [OTURUM 19] 2026-12-08T16:30Z — SANDBOX RESET KURTARMA-2 + K6/K7 SCRİPT YENİDEN YAZIMI
+- Sandbox reset yemiş: github_raw/ boş, repo_collection_ai/ boş, token silinmiş, analyze_stream.py + kombi6/7 scriptleri silinmiş
+- Kurtarma: token restore + re-clone 1.9G + ham veri 7.764 blok + katalog 143.394 geri geldi (push 1f6fcac'tan)
+- kombi6_multilang_crawler.py + kombi7_code_or.py state-formatlarıyla uyumlu SIFIRDAN yeniden yazıldı (RCE + Faz-E listeleri korundu)
+- analyze_stream.py artımlı versiyon yeniden yazıldı (eski katalog kayıtları korunur, sadece yeni kartlar işlenir; sarmal+düz kart formatı ikisi de destekli)
+- K6 Faz-E + K7 KR CODE 90dk aktı: ham veri 7.764 → 10.872 blok; KATALOG 143.394 → 143.409 (+15)
+  - Düşük kazanç nedenleri: reset kurtarma oturumu yedi; K6 state-flush sorunuyla kapsanmış oyunları retaradı; K7 '加速' gibi jenerik tek-terimler gürültü döndürdü (481 depo doğruca filtrelendi — filtre sağlıklı)
+  - K7 KR CODE kazançları: 리니지 매크로 +56, 서든어택 핵 +33, 검은사막 매크로 +11 (çoğu katalogda zaten vardı)
+- DERS ALINDI: scriptler BU SEFER repoya push ediliyor (kombi4/5/6/7 + analyze_stream + analyze) — reset yenirse yeniden yazmak gerekmeyecek

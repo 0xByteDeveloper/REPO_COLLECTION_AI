@@ -1,6 +1,6 @@
 # MMORPG Clientless & Cheat Source Kataloğu
 
-> Derin araştırma raporu — üretilme: 2026-12-08T10:42:23Z | GitHub benzersiz repo: 111135 | değerlendirilen: 143394 | gürültü filtrelenen: 0 | web/harici aday: 3381
+> Derin araştırma raporu — üretilme: 2026-12-08T14:24:39Z | GitHub benzersiz repo: 111665 | değerlendirilen: 143409 | gürültü filtrelenen: 0 | web/harici aday: 3381
 
 **Güç Puanı (0–100):** yıldız (max 25) + fork (max 15) + tazelik (max 15) + kod hacmi (max 15) + anahtar kelime ilgililiği (max 30) + kod-araması kanıtı bonusu (+4). Sınıflar: **EFSANE** ≥80, **GÜÇLÜ** 60–79, **ORTA** 40–59, **ZAYIF** 20–39, altı gürültü/ilgisiz.
 
@@ -18,7 +18,7 @@
 - [Throne and Liberty](#throne-and-liberty) — 2944 repo
 - [TERİM:topic:roblox|indie](#teri̇mtopicroblox|indie) — 2787 repo
 - [TERİM:topic:exploit|indie](#teri̇mtopicexploit|indie) — 2785 repo
-- [Minecraft](#minecraft) — 2117 repo
+- [Minecraft](#minecraft) — 2118 repo
 - [TERİM:topic:macro|indie](#teri̇mtopicmacro|indie) — 1919 repo
 - [TERİM:wallhack|indie](#teri̇mwallhack|indie) — 1836 repo
 - [Elder Scrolls Online](#elder-scrolls-online) — 1764 repo
@@ -30,9 +30,9 @@
 - [TERİM:topic:game-mod|indie](#teri̇mtopicgame-mod|indie) — 1358 repo
 - [TERİM:hile|indie](#teri̇mhile|indie) — 1322 repo
 - [TERİM:rbx-hub|indie](#teri̇mrbx-hub|indie) — 1228 repo
-- [MapleStory](#maplestory) — 1221 repo
+- [MapleStory](#maplestory) — 1224 repo
 - [HIT](#hit) — 1219 repo
-- [Tera](#tera) — 1217 repo
+- [Tera](#tera) — 1219 repo
 - [TERİM:game-hack|indie](#teri̇mgame-hack|indie) — 1203 repo
 - [RuneScape](#runescape) — 1195 repo
 - [TERİM:topic:cheat|indie](#teri̇mtopiccheat|indie) — 1195 repo
@@ -83,7 +83,7 @@
 - [TERİM:triggerbot|s0..1](#teri̇mtriggerbot|s0..1) — 961 repo
 - [Growtopia](#growtopia) — 934 repo
 - [Final Fantasy XI](#final-fantasy-xi) — 915 repo
-- [Final Fantasy XIV](#final-fantasy-xiv) — 909 repo
+- [Final Fantasy XIV](#final-fantasy-xiv) — 910 repo
 - [TERİM:"game hacking"|s0..1](#teri̇m"game-hacking"|s0..1) — 901 repo
 - [TERİM:cheat engine|s0..1](#teri̇mcheat-engine|s0..1) — 887 repo
 - [TERİM:game-exploit|indie](#teri̇mgame-exploit|indie) — 884 repo
@@ -213,7 +213,7 @@
 - [TERİM:undetected|indie](#teri̇mundetected|indie) — 255 repo
 - [Aion](#aion) — 252 repo
 - [TERİM:topic:aimbot|popular](#teri̇mtopicaimbot|popular) — 251 repo
-- [Lost Ark](#lost-ark) — 245 repo
+- [Lost Ark](#lost-ark) — 246 repo
 - [Horizons Empire of Istaria](#horizons-empire-of-istaria) — 243 repo
 - [Eve Online](#eve-online) — 237 repo
 - [Shaiya](#shaiya) — 237 repo
@@ -238,7 +238,7 @@
 - [TERİM:maphack|indie](#teri̇mmaphack|indie) — 223 repo
 - [Knight Online](#knight-online) — 222 repo
 - [DOMO Dream of Mirror](#domo-dream-of-mirror) — 221 repo
-- [Lineage 1](#lineage-1) — 215 repo
+- [Lineage 1](#lineage-1) — 217 repo
 - [TERİM:dll inject|s10..49](#teri̇mdll-inject|s10..49) — 213 repo
 - [TERİM:multihack|indie](#teri̇mmultihack|indie) — 211 repo
 - [TERİM:topic:aimbot|indie](#teri̇mtopicaimbot|indie) — 210 repo
@@ -300,15 +300,15 @@
 - [Among Us](#among-us) — 134 repo
 - [TERİM:cheat engine|s10..49](#teri̇mcheat-engine|s10..49) — 133 repo
 - [ML:tool game|s200..799](#mltool-game|s200..799) — 132 repo
+- [Vanguard](#vanguard) — 132 repo
 - [DNF (Dungeon Fighter Online)](#dnf-(dungeon-fighter-online)) — 131 repo
 - [ML:G:剑网3](#mlg剑网3) — 131 repo
-- [Vanguard](#vanguard) — 131 repo
 - [Perfect World](#perfect-world) — 130 repo
 - [CODE:辅助](#code辅助) — 129 repo
 - [ML:P:metin2+bot](#mlpmetin2+bot) — 129 repo
 - [ML:挂机|s10..49](#ml挂机|s10..49) — 127 repo
 - [TERİM:ac-bypass2|indie](#teri̇mac-bypass2|indie) — 127 repo
-- [Arknights](#arknights) — 125 repo
+- [Arknights](#arknights) — 126 repo
 - [ML:tool auto|s200..799](#mltool-auto|s200..799) — 125 repo
 - [ML:辅助工具|s50..199](#ml辅助工具|s50..199) — 125 repo
 - [TERİM:dma-cheat|indie](#teri̇mdma-cheat|indie) — 124 repo
@@ -391,9 +391,9 @@
 - [Blooket](#blooket) — 76 repo
 - [ML:G:剑灵](#mlg剑灵) — 76 repo
 - [TERİM:topic:dll-injection|popular](#teri̇mtopicdll-injection|popular) — 76 repo
+- [Aion 2](#aion-2) — 75 repo
 - [ML:P:mu online+bot](#mlpmu-online+bot) — 75 repo
 - [Vindictus](#vindictus) — 75 repo
-- [Aion 2](#aion-2) — 74 repo
 - [ML:封包|s50..199](#ml封包|s50..199) — 74 repo
 - [TERİM:gamecheat|indie](#teri̇mgamecheat|indie) — 74 repo
 - [TERİM:offset dumper|s2..9](#teri̇moffset-dumper|s2..9) — 74 repo
@@ -540,12 +540,12 @@
 - [TERİM:opcode|s50..199](#teri̇mopcode|s50..199) — 33 repo
 - [TERİM:topic:anticheat|popular](#teri̇mtopicanticheat|popular) — 33 repo
 - [TERİM:waigua-cn|indie](#teri̇mwaigua-cn|indie) — 33 repo
+- [Zhu Xian / Jade Dynasty](#zhu-xian--jade-dynasty) — 33 repo
 - [Axie Infinity](#axie-infinity) — 32 repo
 - [ML:脱机|s10..49](#ml脱机|s10..49) — 32 repo
 - [TERİM:gameha](#teri̇mgameha) — 32 repo
 - [TERİM:offset dumper|s10..49](#teri̇moffset-dumper|s10..49) — 32 repo
 - [TERİM:topic:wallhack|indie](#teri̇mtopicwallhack|indie) — 32 repo
-- [Zhu Xian / Jade Dynasty](#zhu-xian--jade-dynasty) — 32 repo
 - [CODE:koxp language:csharp](#codekoxp-languagecsharp) — 31 repo
 - [CODE:地下城 外挂](#code地下城-外挂) — 31 repo
 - [ML:hack game|s200..799](#mlhack-game|s200..799) — 31 repo
@@ -628,6 +628,7 @@
 - [TERİM:multihack|s10..49](#teri̇mmultihack|s10..49) — 19 repo
 - [TERİM:topic:trainer|popular](#teri̇mtopictrainer|popular) — 19 repo
 - [Yulgang](#yulgang) — 19 repo
+- [Zhu Xian / 诛仙](#zhu-xian--诛仙) — 19 repo
 - [Face of Mankind](#face-of-mankind) — 18 repo
 - [Honkai Impact 3](#honkai-impact-3) — 18 repo
 - [Kiếm Thế](#kiếm-thế) — 18 repo
@@ -635,7 +636,6 @@
 - [Rose Online](#rose-online) — 18 repo
 - [TERİM:"cheat table"|s10..49](#teri̇m"cheat-table"|s10..49) — 18 repo
 - [TERİM:wallha](#teri̇mwallha) — 18 repo
-- [Zhu Xian / 诛仙](#zhu-xian--诛仙) — 18 repo
 - [Hollow Knight Silksong](#hollow-knight-silksong) — 17 repo
 - [ML:приват|s0..1](#mlприват|s0..1) — 17 repo
 - [MapleStory 2](#maplestory-2) — 17 repo
@@ -796,6 +796,7 @@
 - [Ace Online](#ace-online) — 7 repo
 - [Arma Reforger](#arma-reforger) — 7 repo
 - [Drakensang Online](#drakensang-online) — 7 repo
+- [KartRider](#kartrider) — 7 repo
 - [ML:G:マビノギ](#mlgマビノギ) — 7 repo
 - [ML:G:洛奇英雄传](#mlg洛奇英雄传) — 7 repo
 - [ML:G:물약](#mlg물약) — 7 repo
@@ -829,7 +830,6 @@
 - [Diablo 4](#diablo-4) — 6 repo
 - [Dream of Red Chamber](#dream-of-red-chamber) — 6 repo
 - [IMVU](#imvu) — 6 repo
-- [KartRider](#kartrider) — 6 repo
 - [Legend of Mir 3](#legend-of-mir-3) — 6 repo
 - [ML:G:라테일](#mlg라테일) — 6 repo
 - [ML:マクロ|s10..49](#mlマクロ|s10..49) — 6 repo
@@ -914,6 +914,7 @@
 - [Gimkit](#gimkit) — 4 repo
 - [Hay Day](#hay-day) — 4 repo
 - [Insurgency Sandstorm](#insurgency-sandstorm) — 4 repo
+- [KartRider genel](#kartrider-genel) — 4 repo
 - [Legend of Mir 2](#legend-of-mir-2) — 4 repo
 - [Lineage 2 Classic RU](#lineage-2-classic-ru) — 4 repo
 - [ML:G:ドラゴンクエストX](#mlgドラゴンクエストx) — 4 repo
@@ -989,11 +990,11 @@
 - [Traha](#traha) — 4 repo
 - [V4 (KR)](#v4-(kr)) — 4 repo
 - [World of Warcr](#world-of-warcr) — 4 repo
+- [Zhu Xian](#zhu-xian) — 4 repo
 - [Zula](#zula) — 4 repo
 - [CS:GO](#csgo) — 3 repo
 - [Chrono Odyssey](#chrono-odyssey) — 3 repo
 - [Douluo Dalu](#douluo-dalu) — 3 repo
-- [KartRider genel](#kartrider-genel) — 3 repo
 - [Lineage 2M](#lineage-2m) — 3 repo
 - [ML:G](#mlg) — 3 repo
 - [ML:G:](#mlg) — 3 repo
@@ -1073,7 +1074,6 @@
 - [Vampire Survivors](#vampire-survivors) — 3 repo
 - [Warspear Online](#warspear-online) — 3 repo
 - [World of W](#world-of-w) — 3 repo
-- [Zhu Xian](#zhu-xian) — 3 repo
 - [ Fantasy Westward Journey Mobile](#-fantasy-westward-journey-mobile) — 2 repo
 - [CODE:사냥봇](#code사냥봇) — 2 repo
 - [Camelot Unchained](#camelot-unchained) — 2 repo
@@ -15823,7 +15823,6 @@
 - **matthewdean/roblox-web-apis** — *API LİSTESİ (Roblox, ARAÇ)*: Roblox Web API'leri listesi — hesap/trade otomasyonunun referans dokümanı.
 - **vinegarhq/vinegar** — *Linux İstemcisi (Roblox, KANON, 825⭐)*: vinegar — Roblox Studio'yu Linux'ta çalıştıran katman (Sober'in öncülü); platform kaçakçılığı = istemci modifikasyon kültürü.
 - **AlexR32/Parvus** — *Script Hub (Roblox!, ÖZGÜN)*: Parvus — ücretsiz Roblox SCRIPT HUB (77⭐)! Exploit executor'lara yüklenen hazır hile scriptlerinin en bilinen açık kaynağı.
-- **wexicek1/aimbot** — *Aimbot (Roblox+universal, ÖZGÜN)*: Roblox ve diğer oyunlar için aimbot (61 dosya).
 - **whfhhgfh/Internal-Function-Atlas** — *RE Referansı (Roblox, ÖZGÜN)*: Roblox Dahili Fonksiyon Atlası — istemcinin gizli API yüzeyinin haritası (70⭐).
 - **Anaminus/roblox-library** — *Kütüphane (Roblox, KLASİK)*: Anaminus (rbxapi yazarı) modül/script arşivi — Roblox RE'nin tarihî kaynağı.
 
@@ -27557,21 +27556,6 @@
 - **Master-Dream404/Cidia-Rust-Cheat** — *Hile (Rust, External, ÖZGÜN)*: Cidia — Rust external hile (aimbot+ESP, 86 dosya); Rust'un EAC'ine karşı external yaklaşım.
 - **Zackanimates08/Open-Aimbot** — *Aimbot (Universal, ÖZGÜN)*: Open Aimbot — evrensel açık kaynak nişan botu; çok oyuna uyarlanan şablon (16⭐).
 - **NoClueWhoIAm/EmuTarkov_ESP_Plus** — *Hile (EFT Emu, ÖZGÜN)*: EmuTarkov (özel sunucu SPT-AKI) için açık kaynak ESP+Aimbot — EFT'nin offline/PS varyantında hile sahnesi.
-- **arinkharkar/CsgoCheat** — *PoC Hile (CS:GO, ÖZGÜN)*: CS:GO için PoC hile (103 dosya) — eğitim amaçlı internal.
-- **YashasSamaga/sampml** — *ML HİLE TESPİTİ (SA:MP!, ÖZGÜN, NADİR)*: sampml — SA:MP aimbot MAKİNE ÖĞRENMESİYLE TESPİT! ML_Antihack ile aynı hat: oyuncu davranışından aimbot yakalama (68 dosya). GTA SA multiplayer'da istatistiksel AC.
-- **AaronGCProg/Euler.Integrator-Aimbot** — *FİZİK ENTEGRÖRÜ + AIMBOT (ÖZGÜN, NADİR)*: Euler fizik entegratörü + aimbot (139 dosya) — mermi yörüngesi hesabının matematiksel çekirdeği açıkta.
-- **XiaoLozee/LozeeAim** — *AI AIMBOT (C++20 YOLO overlay, ÖZGÜN, CN)*: LozeeAim — evrensel Windows C++20 YOLO overlay (265 dosya); sunone ailesinin Çinli akrabası.
-- **hanyuan97/AI-AimBot** — *AI Aimbot (ÖZGÜN, CN)*: AI-AimBot — görüntü tanıma nişan botu.
-- **khanghh/ddtank_client** — *AIMBOT INJECTION (DDTank!, ÖZGÜN, CN)*: DDTank aimbot enjeksiyonu (167 dosya) — CN'in Flash-tabanlı top oyununda client injection; DDTank PS sahnesinin en büyük hile kaynağı.
-- **LennyTheIntern/ML_Antihack** — *ML ANTI-CHEAT (AI dedektör!, ÖZGÜN, NADİR)*: AI aimbot'ları MAKİNE ÖĞRENMESİYLE TESPİ EDEN proje! Hile-AC yarışının iki tarafı da artık AI: sunone-aimbot (YOLO ile hile) vs ML_Antihack (ML ile av). Bu kataloğun en çarpıcı ikilisi.
-- **un4ckn0wl3z/AC_AIMBOT** — *External Aimbot (AssaultCube, ÖZGÜN)*: AC external aimbot — eğitim sahnesinin external kolu (136 dosya).
-- **Liu-Rain/Aimbot** — *AI Aimbot (YOLOv8, ÖZGÜN, CN)*: FPS oyunları için YOLOv8 aimbot — CN'den AI-hile örneği.
-- **fhavemeyer/Halo-Aimbot** — *AIMBOT (Halo!, ÖZGÜN)*: Halo aimbot — 1.108 DOSYA! Halo'nun CE/Reach PC sahnelerinde en büyük hile deposu.
-- **loading8425/Yolo-Aimbot** — *AI Aimbot (YOLO, ÖZGÜN)*: YOLO tabanlı aimbot (53 dosya) — AI-hile dalgasının bağımsız örneği.
-- **usekarne/AimbotPro** — *AI AIMBOT (YOLOv8 TFLite, ÖZGÜN)*: AimbotPro v4 — YOLOv8n + TFLite canlı aim assist (86 dosya); mobil/hafif donanımda AI hile.
-- **wexicek1/aimbot** — *Aimbot (Roblox+universal, ÖZGÜN)*: Roblox ve diğer oyunlar için aimbot (61 dosya).
-- **Barubear/FPS_for_test** — *TEST OYUNU (Aimbot deneyi, ÖZGÜN)*: Aimbot testi için YAPILMIŞ FPS oyunu (66 dosya) — hile geliştiricilerin kendi laboratuvarı!
-- **paupedra/Aimbot_Freezer** — *EĞİTİM (Fizik aimbot!, ÖZGÜN, NADİR)*: Fizik-2 dersi projesi olarak YAPILMIŞ aimbot (151 dosya)! Üniversite dersinde hile mühendisliği — eğitim sahnesinin en tuhaf örneği.
 
 ## TERİM:mod-menu|indie
 
@@ -37188,7 +37172,6 @@
 - **Neoplayer/allods-macos** — *İstemci (Allods macOS!, ÖZGÜN)*: Allods macOS istemcisi — 150 repoluk Allods ekosisteminin platform taşıması; RU MMO'sunun global topluluğu.
 - **es3n1n/portal2-internal** — *Hile (Internal, ÖZGÜN)*: Portal 2/MEL/Reloaded internal modifikasyon — es3n1n (modern cheat sahnesinin tanınan geliştiricisi) imzalı internal mimari.
 - **infinitygamestudioaps/swarmhive** — *Bot Paketi*: Lineage II parti-bot kiti (L2Swarm) — telefon panosuyla swarm otomasyonu.
-- **TaroYamada08/Hacker** — *Hile Koleksiyonu (ÖZGÜN)*: TaroYamada08 tarafından maintain edilen hile arşivi (36 dosya).
 - **brannow/ffxiv_bot** — *Bot*: FFXIV bot (memory offset tabanlı — offset güncellemesi gerekli notuyla).
 - **TaraJura/NostalePacketLogger** — *Packet Logger (Nostale, ÖZGÜN)*: Nostale paket kaydedici — AI gameplay destekli botun temel aracı.
 - **kyleruss/emu-server** — *Sunucu Emülatörü*: MU Online için başka bir sunucu emülatörü (Go? — detay incelenmeli).
@@ -42791,14 +42774,9 @@
 | [joanvergsox/research-app-toolkit](https://github.com/joanvergsox/research-app-toolkit) | Automate academic research applications with Claude Code and Codex integrations for CV analysis, document drafting, supervisor matching, and interview | 2026-10-13 | **8** | ZAYIF | 4 | | — |
 | [H3R3T1CS/Discrim-Bruteforce](https://github.com/H3R3T1CS/Discrim-Bruteforce) | Discord User Tag Discriminator Bruteforcer Program Written In Python3 By Anwir Prota, Chis & Father Satan. | 2021-05-08 | **6** | ZAYIF | 2 | | — |
 
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **StormWorld0/storm-framework** — *SALDIRI ÇERÇEVESİ (hile-adjacent, ÖZGÜN)*: Storm — RE için saldırı güvenlik çerçevesi (73 dosya); hile geliştiricilerin toolset'i.
-- **sanbir/evm-hack-registry** — *EVM HACK REGISTRY (blokzincir, ÖZGÜN)*: EVM hack-registry (1.450 dosya!) — blokzincir exploit'lerinin offline arşivi; P2E oyun güvenliğinin arka planı.
-
 ## Minecraft
 
-**Bulunan repo sayısı: 2117** | En yüksek güç puanı: **68** | EFSANE: 0 | GÜÇLÜ: 10
+**Bulunan repo sayısı: 2118** | En yüksek güç puanı: **68** | EFSANE: 0 | GÜÇLÜ: 10
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -43852,6 +43830,7 @@
 | [Hallo5000/VelocityVersionBouncer](https://github.com/Hallo5000/VelocityVersionBouncer) | This is a plugin for the Velocity proxy, built for version 4.2.1. It enables automatic redirection upon client connection, routing users to the server | 2026-10-06 | **16** | GÜRÜLTÜ/İLGİSİZ | 6 | | — |
 | [HorionContinued/Signatures](https://github.com/HorionContinued/Signatures) | list of mc:be signatures/offsets | 2023-01-04 | **16** | ZAYIF | 43 | | — |
 | [KizahashiLuca/23w46a-Sidebar-Display](https://github.com/KizahashiLuca/23w46a-Sidebar-Display) | 23w46a-Sidebar-Display | 2023-11-19 | **16** | ZAYIF | 0 | | — |
+| [Lingwcy/mt-wiki](https://api.github.com/repos/Lingwcy/mt-wiki) | minecraft server wiki  for miaotown | 2026-11-04 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [Luminiflux/Luminiflux-MTR-Expansion-Pack](https://github.com/Luminiflux/Luminiflux-MTR-Expansion-Pack) | A client-side Minecraft Transit Railway 3.x addon for MTR3 on Minecraft 1.20.1 Forge: draws a live ghost track of the rail you are about to lay, with  | 2026-11-07 | **16** | ZAYIF | 0 | | — |
 | [NebulaClientTeam/docs](https://github.com/NebulaClientTeam/docs) | Documentation for NebulaClient | 2026-09-21 | **16** | ZAYIF | 0 | | — |
 | [Sc4ros/StringDupePaper](https://github.com/Sc4ros/StringDupePaper) | Paper plugin that restores the pre-1.21.2 string duper, machine only: no hand duping, no lag. Paper 1.20.1 → 26.2. | 2026-11-14 | **16** | ZAYIF | 0 | | — |
@@ -44944,14 +44923,11 @@
 - **AlyaClient/alya** — *Cheat Client (Minecraft)*: Minecraft hack istemcisi (geliştirme aşamasında).
 - **KassuK1/BlackOut** — *Cheat Eklenti (Minecraft)*: Meteor Client için BlackOut eklentisi — cheat istemci ekosistemi.
 - **Metalowy-Robot/BasilClient** — *Cheat Client (Minecraft, ÖZGÜN)*: BasilClient — açık kaynak Minecraft cheat istemcisi! 75 hile-dosyası; Meteor/LiquidBounce ekosisteminin yeni nesli.
-- **retrooper/packetevents** — *PROTOKOL KÜTÜPHANESİ (Minecraft, KANON, ARAÇ)*: packetevents — Minecraft protokol kütüphanesi; paket-seviyesi plugin'lerin (bot + AC) ortak zemini.
 - **xKumorio/Minecraft-Packet-ID-Reference** — *Protokol Referansı (MC, ÖZGÜN)*: TÜM Minecraft paket ID'lerinin kapsamlı referansı — protokol RE'nin ansiklopedisi.
 - **BullyWiiPlaza/Minecraft-Wii-U-Mod-Injector** — *Konsol Injector (Wii U!, ÖZGÜN)*: Minecraft Wii U Mod Injector — İLK/ORİJİNAL konsol mod enjektörü! Nintendo konsolunda code injection; konsol hile sahnesinin Wii U kolu.
 - **PointOfPressure/sunset-client** — *Cheat Client (Minecraft, ÖZGÜN)*: Sunset Client — Horizon'un ilk hile istemcisi (220 dosya); MC cheat client ekosisteminin yeni üyesi.
-- **redsignalofficial/RedSignalAntiCheat** — *ANTI-CHEAT (Minecraft, ÖZGÜN)*: RSAC — özelleştirilebilir Minecraft AC (152 dosya); sunucu-tarafı hile tespiti.
 - **CheataClient/CheataClientSrc** — *Cheat Client (Minecraft, ÖZGÜN)*: Cheata Client — MC 1.9 açık kaynak hack client kaynak kodu (60 dosya).
 - **Physical-Science-Academy/NoCheatPlus** — *Anti-Cheat (Minecraft, KLASİK)*: NoCheatPlus — MC AC efsanesi (fork/kurumsal mirror); AC tarihinin köşe taşı (148 dosya).
-- **dani02021/dakata** — *ANTI-CHEAT (Dakata, ÖZGÜN)*: 'Come here hackers!' — DakataAntiCheat (232 dosya); AC tarafının açık kaynak savaşçıları.
 - **CoolMineman/CheaterDeleter** — *Anti-Cheat (Minecraft, ÖZGÜN)*: CheaterDeleter — MC sunucu-tarafı AC (110 dosya); hile-AC yarışının sunucu bacağı.
 - **GeyserMC/PacketLib** — *Kütüphane (Minecraft, ÖZGÜN)*: PacketLib — Minecraft proxy'lerin (Geyser) paket katmanı kütüphanesi; protokol köprüsünün çekirdeği.
 - **ThomasOM/Pledge** — *Packet API (Minecraft, ÖZGÜN)*: Pledge — Bukkit transaction API; hangi paketin ne zaman geleceğini TAHMİN etme — protokol zamanlaması.
@@ -48748,8 +48724,6 @@
 - **itsvinim/d3d12-wallhack** — *WALLHACK (D3D12!, ÖZGÜN, NADİR)*: D3D12 wallhack + ImGui overlay — DIRECTX 12 komut akışını yakalayıp duvar arkasını çizen driver-seviyesi grafik hilesi! API-hook mimarisinin ders kitabı (40 dosya).
 - **leaksru/cod-warzone-cheat** — *Leak (CoD Warzone, ÖZGÜN şüpheli)*: Battlelog VIP Warzone cheat leak'i — PAID hile pazarının GitHub'a taşınan kopyaları.
 - **hasnainsaleh450-cmyk/aion2-menu** — *Cheat Menu (Aion 2, ÖZGÜN)*: Aion 2 hile menüsü — aimbot/ESP/wallhack paketi; yeni KMMO'da gün-1 hile çıkışının örneği.
-- **arinkharkar/CsgoCheat** — *PoC Hile (CS:GO, ÖZGÜN)*: CS:GO için PoC hile (103 dosya) — eğitim amaçlı internal.
-- **NullPtr-fix/AndUEChams** — *CHAMS WALLHACK (Unreal Android!, ÖZGÜN)*: AndUEChams düzeltilmiş kopyası — Android UE oyunlarında chams duvar-arkası görünümü (274 dosya); mobil UE hile mimarisi.
 
 ## Elder Scrolls Online
 
@@ -50527,7 +50501,6 @@
 - **gmh5225/awesome-game-security** — *AWESOME LİSTESİ (Oyun Güvenliği!, KANON)*: awesome-game-security — oyun güvenliği kaynaklarının DERLENMİŞ LİSTESİ (3.8k⭐)! Bu kataloğun manuel öncülü; oyun-hack ekosisteminin ansiklopedisi.
 - **matiaspalmac/fivem-security-audit** — *Güvenlik Denetimi (FiveM, ÖZGÜN)*: FiveM dupe/malware denetimi — 'parayı bul, malware değil' yaklaşımı; sunucu sahiplerinin dupe avı aracı.
 - **kole07139/defixus-public** — *Anti-Cheat (Minecraft, ÖZGÜN)*: Defixus — Minecraft anticheat + kaynak denetçisi; Meteor-client çağında AC tarafı.
-- **TaroYamada08/Hacker** — *Hile Koleksiyonu (ÖZGÜN)*: TaroYamada08 tarafından maintain edilen hile arşivi (36 dosya).
 - **jhriverasa/wakfu-farmscript** — *Bot (Wakfu, ÖZGÜN)*: Wakfu çiftlik scripti (Python); Ankama protokolü otomasyonu.
 - **BlaMacfly/RappelzCore** — *Sunucu Emülatörü*: Rappelz sunucu çekirdeği; 7.x/9.x dosyalarının açık kaynak türevi.
 - **alexgaoth/awesome-reverse-engineered** — *Liste (RE)*: 17.000+ tersine mühendislik başarısWith 'ikinci kez RE yapma' ilkesi — oyunlar dahil RE edilmiş protokollerin indeksi.
@@ -61980,7 +61953,7 @@
 
 ## MapleStory
 
-**Bulunan repo sayısı: 1221** | En yüksek güç puanı: **65** | EFSANE: 0 | GÜÇLÜ: 1
+**Bulunan repo sayısı: 1224** | En yüksek güç puanı: **65** | EFSANE: 0 | GÜÇLÜ: 1
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -62421,6 +62394,7 @@
 | [beanguri/Maple-Classic-Exp-Overlay](https://api.github.com/repos/beanguri/Maple-Classic-Exp-Overlay) | MapleStory Classic World EXP tracker overlay (Maple Classic Exp Overlay): EXP/hr, mesos/hr, time to level, a log of every map you farm, and the best m | 2026-11-01 | **15** | GÜRÜLTÜ/İLGİSİZ | 29 | | — |
 | [gbrlfaria/rune-breaker](https://github.com/gbrlfaria/rune-breaker) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [kOchirasu/MaplePE](https://github.com/kOchirasu/MaplePE) | Packet Editor for MapleStory | 2015-10-21 | **15** | ZAYIF | 1 | | — |
+| [v3921358/KMS391](https://api.github.com/repos/v3921358/KMS391) | Korean MapleStory 391 | 2025-02-04 | **15** | GÜRÜLTÜ/İLGİSİZ | 5 | | — |
 | [wingunkh/maplestory-chatbot](https://github.com/wingunkh/maplestory-chatbot) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [CohortMinseok/Maplestory-Packet-Editor](https://github.com/CohortMinseok/Maplestory-Packet-Editor) |  | 2023-03-30 | **14** | ZAYIF | 0 | | — |
 | [Descended/Henesys](https://github.com/Descended/Henesys) |  | ? | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
@@ -62480,6 +62454,7 @@
 | [welshe/MapleStory-V259-P-Invoke-Bypass](https://api.github.com/repos/welshe/MapleStory-V259-P-Invoke-Bypass) | Invoke Bypass | 2025-05-18 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [Bakabase/MapleStory](https://github.com/Bakabase/MapleStory) |  | ? | **11** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [liuzhen225588/Mananeko](https://api.github.com/repos/liuzhen225588/Mananeko) | 基于 PySide6 + sing-box 的 Windows 代理客户端，支持 TUN 全局模式给 MapleStory 等游戏加速 (界面参考 nekoray/NekoBox) | 2026-07-17 | **11** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [maplestoryDwang/kms-379](https://api.github.com/repos/maplestoryDwang/kms-379) | amazing kms! | 2025-10-19 | **11** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
 | [maplestoryDwang/tms-245](https://github.com/maplestoryDwang/tms-245) | tms-245 very amazing server! | 2025-11-03 | **11** | ZAYIF | 28 | | — |
 | [s884812/MapleStory_LoginProxy](https://github.com/s884812/MapleStory_LoginProxy) |  | ? | **11** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [Hucaru/maplestory-client-hook](https://github.com/Hucaru/maplestory-client-hook) |  | ? | **10** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
@@ -62521,6 +62496,7 @@
 | [chengse66/momiji](https://github.com/chengse66/momiji) | 国服冒险岛，纸娃娃支持V172版本 由chengse66修改momiji的纸娃娃，去耳朵的WZ源自百度贴吧大佬龙哥带我去冒险，如果有侵权请联系。 | 2020-08-16 | **7** | ZAYIF | 13 | | — |
 | [colemancda/MapleStory](https://github.com/colemancda/MapleStory) |  | ? | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [conchlin/boswell](https://github.com/conchlin/boswell) |  | ? | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [hynnjnn/maplestory-hunt-pattern-analysis](https://api.github.com/repos/hynnjnn/maplestory-hunt-pattern-analysis) | Analyzing Maplestory Hunting Patterns using DTW | 2026-09-06 | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [izarooni/WzVisualizer](https://github.com/izarooni/WzVisualizer) |  | ? | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [jonnylin13/Maple83](https://github.com/jonnylin13/Maple83) |  | ? | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [lastbattle/Harepacker-resurrected](https://github.com/lastbattle/Harepacker-resurrected) |  | ? | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
@@ -64462,7 +64438,7 @@
 
 ## Tera
 
-**Bulunan repo sayısı: 1217** | En yüksek güç puanı: **61** | EFSANE: 0 | GÜÇLÜ: 4
+**Bulunan repo sayısı: 1219** | En yüksek güç puanı: **61** | EFSANE: 0 | GÜÇLÜ: 4
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -65190,6 +65166,7 @@
 | [yiquanshui/dotnet-mmorpg-actor-skeleton](https://api.github.com/repos/yiquanshui/dotnet-mmorpg-actor-skeleton) | Lightweight .NET MMORPG server skeleton with custom actor model, MessagePack protocol, bot load client, AOI grid, supervisor restart, and cross-node r | 2026-10-04 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [Coda3913/BlackJack](https://github.com/Coda3913/BlackJack) | Data Structures FInal Project: Interactive blackjack game/trainer | 2019-04-08 | **14** | ZAYIF | 0 | | — |
 | [D4rk3l/interactive-text-games-hacktoberfest](https://github.com/D4rk3l/interactive-text-games-hacktoberfest) | A place to submit your own or edit others text adventure games in any language! | 2020-10-30 | **14** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
+| [DesireMothRavage/wrtug-zwsx](https://api.github.com/repos/DesireMothRavage/wrtug-zwsx) | Batch created | 2026-11-04 | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [HackShellApp/HackShellWeb](https://github.com/HackShellApp/HackShellWeb) | Interactive Terminal Simulator Hacking Game | 2015-06-11 | **14** | ZAYIF | 23 | | — |
 | [IsThisUniqueEnough/noo_bf](https://api.github.com/repos/IsThisUniqueEnough/noo_bf) | A noob tool for the Grey Hack video game to give quick root access to a remote IP + Port | 2026-04-12 | **14** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [KKonaW/lancer-script](https://github.com/KKonaW/lancer-script) | Lancer script tera online | 2022-07-20 | **14** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
@@ -65320,6 +65297,7 @@
 | [masterai-top/TexasHoldem-Poker-Complete-Solution](https://github.com/masterai-top/TexasHoldem-Poker-Complete-Solution) | 德州扑克源码（德州撲克源碼）完整解决方案：Unity 客户端、C++ 服务端、MySQL/Redis，含俱乐部、联盟、私人局、SNG、MTT与运营后台。Texas Holdem Poker Source Code. | 2026-12-04 | **10** | ZAYIF | 15 | | — |
 | [mdelopo/EvolutionaryGamesToolbox](https://github.com/mdelopo/EvolutionaryGamesToolbox) | MATLAB Toolbox for Analysis and Simulation of Evolutionary Dynamics in Iterated Normal-Form Symmetric Games | 2025-06-02 | **10** | ZAYIF | 10 | | — |
 | [mohsin0176/wow-js-plugin](https://github.com/mohsin0176/wow-js-plugin) | wow js plugin a javascript plugin that reveals plugin when you scroll and very animate with css,easy to custom and set animation like style,delay,leng | 2021-04-02 | **10** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [monologg/GoEmotions-Korean](https://api.github.com/repos/monologg/GoEmotions-Korean) | Korean version of GoEmotions Dataset 😍😢😱 | 2023-06-12 | **10** | GÜRÜLTÜ/İLGİSİZ | 56 | | — |
 | [qiqilelebaobao/tcpdump2wireshark](https://api.github.com/repos/qiqilelebaobao/tcpdump2wireshark) | Remote tcpdump → copy pcap → open in Wireshark | 2026-01-20 | **10** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [razluta/substance-automation-toolkit_samples](https://github.com/razluta/substance-automation-toolkit_samples) | A Python and Command Line based set of samples for interacting with Adobe's Substance Automation Toolkit APIs with the purpose of automating content c | 2020-07-29 | **10** | ZAYIF | 16 | | — |
 | [redtoast/NeetComputers](https://github.com/redtoast/NeetComputers) | N.E.E.T. computers is a Minecraft mod that adds well tested and cleverly implemented computers into the Minecraft world capable of running custom scri | 2026-11-26 | **10** | ZAYIF | 12 | | — |
@@ -73993,7 +73971,6 @@
 - **Nik1011/fishing-bot-mt2** — *Hile (Metin2, CV, ÖZGÜN)*: Metin2 balık otomasyonu — computer vision; piksel/bellek hibrit yaklaşımı.
 - **S7venz/M2-BOT** — *Hile (Metin2, CV, ÖZGÜN)*: Metin2 gerçek-zamanlı BİLGİSAYARLI GÖRÜ projesi (eğitim amaçlı); object detection tabanlı otomasyon.
 - **beazy96/RybakBV** — *Hile (Metin2, AI, ÖZGÜN, KEŞFEDİLMEMİŞ)*: Metin2 balık botu — PyTorch SİNİR AĞI tabanlı! 0 yıldız; yıldız sıralamasıyla asla bulunamaz. AI-oyun hilesi ayrımında gerçek bağımsız çalışma.
-- **PadureanDaniel/C4US-Metin2** — *Multihack (Metin2 C4US kaynak!, ÖZGÜN)*: C4US.pl Metin2 multihack KAYNAK KODU (60 dosya) — TR/PL sahnesinin efsane multihack'inin orijinal kaynağı.
 
 ## Fortnite
 
@@ -82494,7 +82471,6 @@
 - **ankorio/metin2-uriel-patcher** — *İstemci Aracı*: Metin2 paket açıcı + yapısal offset çözücü + DLL değiştirme araç seti.
 - **xorture/autofarmer** — *Hile (Metin2, Pixel, ÖZGÜN, KEŞFEDİLMEMİŞ)*: Metin2 piksel-taramalı çiftlik botu — bellek yerine görüntü; bypass gerektirmeyen yaklaşımın 0-yıldızlı örneği.
 - **halilataay09/M2Bot** — *Hile (Metin2, TR, ÖZGÜN)*: Metin2 PVP çalışma botu — TR! PVP serverlara özel hile türünün kanıtı.
-- **PadureanDaniel/C4US-Metin2** — *Multihack (Metin2 C4US kaynak!, ÖZGÜN)*: C4US.pl Metin2 multihack KAYNAK KODU (60 dosya) — TR/PL sahnesinin efsane multihack'inin orijinal kaynağı.
 
 ## ML:G:mu online
 
@@ -105678,11 +105654,6 @@
 | [zuzinn888-star/AIMBOT](https://github.com/zuzinn888-star/AIMBOT) |  | 2026-08-10 | **22** | ZAYIF | 0 | | — |
 | [zzzZzzz297/aimbot](https://github.com/zzzZzzz297/aimbot) |  | 2024-10-21 | **22** | ZAYIF | 0 | | — |
 
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **usekarne/AimbotPro** — *AI AIMBOT (YOLOv8 TFLite, ÖZGÜN)*: AimbotPro v4 — YOLOv8n + TFLite canlı aim assist (86 dosya); mobil/hafif donanımda AI hile.
-- **wexicek1/aimbot** — *Aimbot (Roblox+universal, ÖZGÜN)*: Roblox ve diğer oyunlar için aimbot (61 dosya).
-
 ## ML:辅助工具|s2..9
 
 **Bulunan repo sayısı: 996** | En yüksek güç puanı: **28** | EFSANE: 0 | GÜÇLÜ: 0
@@ -114667,7 +114638,6 @@
 ### Elle-Analiz Notları (araştırmacı değerlendirmesi)
 
 - **itsvinim/d3d12-wallhack** — *WALLHACK (D3D12!, ÖZGÜN, NADİR)*: D3D12 wallhack + ImGui overlay — DIRECTX 12 komut akışını yakalayıp duvar arkasını çizen driver-seviyesi grafik hilesi! API-hook mimarisinin ders kitabı (40 dosya).
-- **NullPtr-fix/AndUEChams** — *CHAMS WALLHACK (Unreal Android!, ÖZGÜN)*: AndUEChams düzeltilmiş kopyası — Android UE oyunlarında chams duvar-arkası görünümü (274 dosya); mobil UE hile mimarisi.
 
 ## TERİM:triggerbot|s0..1
 
@@ -117587,7 +117557,7 @@
 
 ## Final Fantasy XIV
 
-**Bulunan repo sayısı: 909** | En yüksek güç puanı: **59** | EFSANE: 0 | GÜÇLÜ: 0
+**Bulunan repo sayısı: 910** | En yüksek güç puanı: **59** | EFSANE: 0 | GÜÇLÜ: 0
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -117927,6 +117897,7 @@
 | [ShawnIL/FFXIVAutomation](https://github.com/ShawnIL/FFXIVAutomation) | Automating chocobo racing, crafting & fishing in Python scripts | 2019-09-30 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [Souma-Sumire/FFXIV_Auxiliary_Tools](https://github.com/Souma-Sumire/FFXIV_Auxiliary_Tools) |  | ? | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [canasta/FFXIV_DirectRun](https://github.com/canasta/FFXIV_DirectRun) | Powershell/Python scripts for saving login infos and executing FFXIV client without launcher and login steps. | 2021-02-16 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [ffxivvillein/PLLKOR](https://api.github.com/repos/ffxivvillein/PLLKOR) | Producer Letter Live Korea Comments | 2026-07-25 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [Ayonyx/FFXIVBorderer](https://api.github.com/repos/Ayonyx/FFXIVBorderer) | runs ffxiv in full screen windowed mode | 2010-09-26 | **11** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [Em-Six/FFXIVWaymarkPresets](https://github.com/Em-Six/FFXIVWaymarkPresets) |  | ? | **11** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [NickReinlein/GilGoblin](https://api.github.com/repos/NickReinlein/GilGoblin) | For the game Final Fantasy XIV, this app calculates the most profitable items to craft based on market prices, vendor prices and crafting component co | 2025-12-23 | **11** | GÜRÜLTÜ/İLGİSİZ | 33 | | — |
@@ -124693,10 +124664,6 @@
 | [zx10717/ZXT](https://github.com/zx10717/ZXT) | The game cheats is ..... | 2019-08-29 | **18** | ZAYIF | 0 | | — |
 | [theluckystrike/ext-cheat-sheet](https://github.com/theluckystrike/ext-cheat-sheet) | Game cheat sheets | 2026-03-01 | **17** | ZAYIF | 0 | | — |
 
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **Maotalis/Educational-Game-Cheats** — *EĞİTİM SETİ (ÖZGÜN)*: Eğitsel oyun hileleri demo kodu (113 dosya) — 'öğrenmek için hile yaz' kültürü.
-
 ## GunZ
 
 **Bulunan repo sayısı: 822** | En yüksek güç puanı: **62** | EFSANE: 0 | GÜÇLÜ: 1
@@ -128777,10 +128744,6 @@
 | [BeloyyoleB/Flash-game-cheats](https://github.com/BeloyyoleB/Flash-game-cheats) | This repository will contain Flash games with cheats. Let's have some fun! | 2026-12-06 | **17** | ZAYIF | 0 | | — |
 | [Friday-the-13th-The-Game-Cheats-Hub/.github](https://github.com/Friday-the-13th-The-Game-Cheats-Hub/.github) | Friday the 13th: The Game Cheats Ultimate is a cheat panel for Friday the 13th: The Game with ESP, loot highlights, stamina removal and a panic key, b | 2026-12-06 | **17** | ZAYIF | 0 | | — |
 | [x2288809/SchierGameCheat](https://github.com/x2288809/SchierGameCheat) | 各类自制游戏工具 | 2026-12-06 | **17** | ZAYIF | 0 | | — |
-
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **Maotalis/Educational-Game-Cheats** — *EĞİTİM SETİ (ÖZGÜN)*: Eğitsel oyun hileleri demo kodu (113 dosya) — 'öğrenmek için hile yaz' kültürü.
 
 ## TERİM:waigua2|indie
 
@@ -140352,10 +140315,6 @@
 | [yourluckyday4521/lol-2025-skinchanger](https://github.com/yourluckyday4521/lol-2025-skinchanger) |  | 2025-06-03 | **1** | ZAYIF | 0 | | — |
 | [yuurihh/myskinchangerteste](https://github.com/yuurihh/myskinchangerteste) | teste of skinchanger for c2 asked in the internet for template and study memory reader | 2026-04-13 | **1** | ZAYIF | 0 | | — |
 
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **arinkharkar/CsgoCheat** — *PoC Hile (CS:GO, ÖZGÜN)*: CS:GO için PoC hile (103 dosya) — eğitim amaçlı internal.
-
 ## TERİM:dll inject|s2..9
 
 **Bulunan repo sayısı: 644** | En yüksek güç puanı: **46** | EFSANE: 0 | GÜÇLÜ: 0
@@ -146050,11 +146009,6 @@
 - **ByeTheng/ModernWarfare2-Cpp-External** — *Hile (MW2, C++ External, ÖZGÜN)*: MW2 DLL external hile (86 dosya) — CoD sahnesinin C++ external şablonu.
 - **WANASX/tensorrt-ai-aimbot-triggerbot** — *AI Aimbot (TensorRT, ÖZGÜN, KEŞFEDİLMEMİŞ)*: TensorRT AI aimbot + triggerbot — NVIDIA inference motoruyla gerçek-zaman hedef takibi! Yeni nesil AI hilesinin bağımsız, düşük yıldızlı örneği (filelevel'da az dosya ama README odaklı).
 - **Master-Dream404/Cidia-Rust-Cheat** — *Hile (Rust, External, ÖZGÜN)*: Cidia — Rust external hile (aimbot+ESP, 86 dosya); Rust'un EAC'ine karşı external yaklaşım.
-- **AaronGCProg/Euler.Integrator-Aimbot** — *FİZİK ENTEGRÖRÜ + AIMBOT (ÖZGÜN, NADİR)*: Euler fizik entegratörü + aimbot (139 dosya) — mermi yörüngesi hesabının matematiksel çekirdeği açıkta.
-- **XiaoLozee/LozeeAim** — *AI AIMBOT (C++20 YOLO overlay, ÖZGÜN, CN)*: LozeeAim — evrensel Windows C++20 YOLO overlay (265 dosya); sunone ailesinin Çinli akrabası.
-- **hanyuan97/AI-AimBot** — *AI Aimbot (ÖZGÜN, CN)*: AI-AimBot — görüntü tanıma nişan botu.
-- **khanghh/ddtank_client** — *AIMBOT INJECTION (DDTank!, ÖZGÜN, CN)*: DDTank aimbot enjeksiyonu (167 dosya) — CN'in Flash-tabanlı top oyununda client injection; DDTank PS sahnesinin en büyük hile kaynağı.
-- **un4ckn0wl3z/AC_AIMBOT** — *External Aimbot (AssaultCube, ÖZGÜN)*: AC external aimbot — eğitim sahnesinin external kolu (136 dosya).
 
 ## TERİM:"game trainer"|s0..1
 
@@ -152120,7 +152074,6 @@
 ### Elle-Analiz Notları (araştırmacı değerlendirmesi)
 
 - **nerdsinspace/nocom-explanation** — *Exploit (Minecraft, EFSANE)*: Nocom — Minecraft'ın 'military grade radar'ı! Sunucu-taraflı zamanlama analiziyle harita sızmak; oyun exploit tarihinin en sofistike olaylarından.
-- **TaroYamada08/Hacker** — *Hile Koleksiyonu (ÖZGÜN)*: TaroYamada08 tarafından maintain edilen hile arşivi (36 dosya).
 
 ## TERİM:farming-bot|indie
 
@@ -156346,13 +156299,9 @@
 - **Nova-Committee/CheatDetector** — *Anti-Cheat (Minecraft)*: CheatDetector — Minecraft cheat tespit çerçevesi.
 - **RiseShieldDev/AntiXrayViewer** — *Anti-X-Ray (Minecraft)*: Minecraft anti-xray görüntüleyici — sunucu koruma tarafı.
 - **isLumo/LumoAiDetector** — *Anti-Cheat AI (Minecraft, ÖZGÜN)*: Lumo AI Detector — AI tabanlı Minecraft hile tespiti; AC tarafının yeni nesil silahı.
-- **JustDoom/FlappyAC** — *Anti-Cheat (MC 1.8-1.18, ÖZGÜN)*: FlappyAC — Minecraft AC (43 dosya).
 - **SpyTYX/sentinel** — *Exploit Hub (Roblox)*: Roblox exploit merkezi (sentinel).
 - **03927/NoImportz** — *Hile Tekniği (ÖZGÜN)*: Zero-import tek dosya başlık — PE import tablosu olmadan kod çalıştırma; hile geliştirmenin gizlenme teknikleri.
-- **redsignalofficial/RedSignalAntiCheat** — *ANTI-CHEAT (Minecraft, ÖZGÜN)*: RSAC — özelleştirilebilir Minecraft AC (152 dosya); sunucu-tarafı hile tespiti.
-- **dani02021/dakata** — *ANTI-CHEAT (Dakata, ÖZGÜN)*: 'Come here hackers!' — DakataAntiCheat (232 dosya); AC tarafının açık kaynak savaşçıları.
 - **CoolMineman/CheaterDeleter** — *Anti-Cheat (Minecraft, ÖZGÜN)*: CheaterDeleter — MC sunucu-tarafı AC (110 dosya); hile-AC yarışının sunucu bacağı.
-- **Chichimokers/BF3Antihook** — *ANTI-HOOK (BF3, ÖZGÜN)*: BF3 AntiHook-AntiCheats — oyuncu tarafında hileyi ÖNLEYEN mod; topluluk AC kültürü (74 dosya).
 
 ## TERİM:topic:game-bot|indie
 
@@ -167102,7 +167051,6 @@
 - **Gonzahe24/gf-anticheat-showcase** — *Anti-Cheat*: Grand Fantasia için anti-cheat DLL örneği — oyun-specific AC geliştirme.
 - **MizanAC/gmod-anticheat** — *Anti-Cheat (GMod, AI)*: GMod sunucu AC'si — AI destekli; hile tespiti tarafında modern dal.
 - **ManInMyVan/Minecraft-Anticheat-List** — *Liste (Anti-Cheat, ÖZGÜN)*: Minecraft anticheat LİSTESİ (184 dosya) — hile tarafının ayna görüntüsü: AC ekosisteminin tam indeksi.
-- **redsignalofficial/RedSignalAntiCheat** — *ANTI-CHEAT (Minecraft, ÖZGÜN)*: RSAC — özelleştirilebilir Minecraft AC (152 dosya); sunucu-tarafı hile tespiti.
 
 ## TERİM:cheat engine|s2..9
 
@@ -181070,7 +181018,7 @@
 
 ## Lost Ark
 
-**Bulunan repo sayısı: 245** | En yüksek güç puanı: **61** | EFSANE: 0 | GÜÇLÜ: 1
+**Bulunan repo sayısı: 246** | En yüksek güç puanı: **61** | EFSANE: 0 | GÜÇLÜ: 1
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -181208,6 +181156,7 @@
 | [zor01/Lost_ark_bot_history](https://github.com/zor01/Lost_ark_bot_history) |  | 2025-09-24 | **17** | ZAYIF | 0 | | — |
 | [ITJEONG-DEV/2023_Lostark-Bot](https://github.com/ITJEONG-DEV/2023_Lostark-Bot) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [ITJEONG-DEV/2023_Lostark-Bot_v2](https://github.com/ITJEONG-DEV/2023_Lostark-Bot_v2) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [LimJinOuk/LostArk_Front_ReAct](https://api.github.com/repos/LimJinOuk/LostArk_Front_ReAct) | LostArk전투정보실 FrontEnd | 2026-09-28 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [dalsu1001/lostark-bot](https://github.com/dalsu1001/lostark-bot) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [franmiradev/lostark-bot](https://github.com/franmiradev/lostark-bot) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [mmohamoudd68-ctrl/lostark-bot](https://github.com/mmohamoudd68-ctrl/lostark-bot) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
@@ -184047,7 +183996,6 @@
 - **R4ndomDude/CS-GO-HackClient** — *Hile (CS:GO, ÖZGÜN, KEŞFEDİLMEMİŞ)*: CS:GO ADVANCED HACKCLIENT — 1.161 dosya! [UD]=undetected; ESP/wallhack dahil tam özellikli internal. Kullanıcının 'tam hile' talebinin dosya-kanıtlı cevaplarından.
 - **bobbuilder123/AssaultCubeInternalBobBuilder** — *Internal (AssaultCube, ÖZGÜN)*: AC için tam özellikli INTERNAL aimbot (262 dosya!) — external kardeşinin internal ikizi; eğitim sahnesinde iki mimarinin de kanonu.
 - **NoClueWhoIAm/EmuTarkov_ESP_Plus** — *Hile (EFT Emu, ÖZGÜN)*: EmuTarkov (özel sunucu SPT-AKI) için açık kaynak ESP+Aimbot — EFT'nin offline/PS varyantında hile sahnesi.
-- **YashasSamaga/sampml** — *ML HİLE TESPİTİ (SA:MP!, ÖZGÜN, NADİR)*: sampml — SA:MP aimbot MAKİNE ÖĞRENMESİYLE TESPİT! ML_Antihack ile aynı hat: oyuncu davranışından aimbot yakalama (68 dosya). GTA SA multiplayer'da istatistiksel AC.
 
 ## TERİM:gamehack|indie
 
@@ -187151,7 +187099,7 @@
 
 ## Lineage 1
 
-**Bulunan repo sayısı: 215** | En yüksek güç puanı: **52** | EFSANE: 0 | GÜÇLÜ: 0
+**Bulunan repo sayısı: 217** | En yüksek güç puanı: **52** | EFSANE: 0 | GÜÇLÜ: 0
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -187249,6 +187197,7 @@
 | [end222/lineage_device_omega](https://github.com/end222/lineage_device_omega) |  | ? | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [gothicVI/android_device_motorola_potter-lineage-17.1](https://github.com/gothicVI/android_device_motorola_potter-lineage-17.1) |  | ? | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [gothicVI/android_device_motorola_potter-lineage-18.1](https://github.com/gothicVI/android_device_motorola_potter-lineage-18.1) |  | ? | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [jangfe11/L1J-KR_3.80](https://api.github.com/repos/jangfe11/L1J-KR_3.80) |  | 2024-08-16 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [jrwzs/LineagePLUS-L1Login](https://github.com/jrwzs/LineagePLUS-L1Login) |  | ? | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [manuamarnath/lineage_kernel_r1q](https://github.com/manuamarnath/lineage_kernel_r1q) |  | ? | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [martintl25/lineage18.1](https://github.com/martintl25/lineage18.1) |  | ? | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
@@ -187269,6 +187218,7 @@
 | [dlwodyd4013/pilseung](https://github.com/dlwodyd4013/pilseung) | 사용안함 - 리니지 필승 서버 | 2023-03-17 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [hongya1230-dot/Lineage1230](https://github.com/hongya1230-dot/Lineage1230) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [jdawg867/android_kernel_google_barbet_lineage-18.1](https://github.com/jdawg867/android_kernel_google_barbet_lineage-18.1) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [jrwzs/hillpath-L1J-KR_3.80](https://api.github.com/repos/jrwzs/hillpath-L1J-KR_3.80) |  | 2021-11-20 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [ko9ma7/LineageW-1](https://github.com/ko9ma7/LineageW-1) | 만들오의 리니지W 모니터링 | 2023-04-13 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [ko9ma7/l1j-web](https://github.com/ko9ma7/l1j-web) | 리니지 1 영감을 받은 웹 기반 MMORPG — Elixir + Phoenix LiveView + Channels | 2026-08-07 | **15** | ZAYIF | 1 | | — |
 | [ko9ma7/lineage-choco](https://github.com/ko9ma7/lineage-choco) | 리니지 초코 서버 | 2023-07-04 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
@@ -187818,7 +187768,6 @@
 
 - **knauzdev/fisk_ware** — *Packet Hilesi (WoW 1.12.2, ÖZGÜN)*: fisk_ware (2017) — WoW 1.12.2 PAKET manipülasyonu/multi-boxing aracı; vanilla-era protokole doğrudan müdahale.
 - **MontesPride/Metin2-multihack** — *Cheat*: Metin2 multihack.
-- **PadureanDaniel/C4US-Metin2** — *Multihack (Metin2 C4US kaynak!, ÖZGÜN)*: C4US.pl Metin2 multihack KAYNAK KODU (60 dosya) — TR/PL sahnesinin efsane multihack'inin orijinal kaynağı.
 
 ## TERİM:topic:aimbot|indie
 
@@ -195841,7 +195790,6 @@
 ### Elle-Analiz Notları (araştırmacı değerlendirmesi)
 
 - **chansigit/McCrystal** — *İstemci (Mir2 Crystal, ÖZGÜN)*: Legend of Mir 2 — Crystal istemci portu; 传奇 PS sahnesinin istemci mühendisliği kolu.
-- **paupedra/Aimbot_Freezer** — *EĞİTİM (Fizik aimbot!, ÖZGÜN, NADİR)*: Fizik-2 dersi projesi olarak YAPILMIŞ aimbot (151 dosya)! Üniversite dersinde hile mühendisliği — eğitim sahnesinin en tuhaf örneği.
 
 ## CODE:多开
 
@@ -198400,6 +198348,145 @@
 - **KuhakuPixel/AceTheGame** — *Güvenlik Denetimi (ÖZGÜN)*: Oyun güvenlik denetim araçları — hile değil, savunma tarafının pentest seti.
 - **fuzziqersoftware/newserv** — *EFSANE Sunucu*: Phantasy Star Online game server (newserv) — PSO BB/GC/Xbox çok platform protokol desteği; Fuzziqer'ın efsane projesi.
 
+## Vanguard
+
+**Bulunan repo sayısı: 132** | En yüksek güç puanı: **53** | EFSANE: 0 | GÜÇLÜ: 2
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [quartz-flagstone/vanguards-embers-of-justice-script](https://github.com/quartz-flagstone/vanguards-embers-of-justice-script) | Vanguards: Embers of Justice Script, Vanguards: Embers of Justice Roblox Script GUI, Vanguards: Embers of Justice Autofarm Hack Cheat, Vanguards: Embe | 2026-11-30 | **53** | GÜÇLÜ | 196 | | — |
+| [redscientistlabs/RTCV](https://github.com/redscientistlabs/RTCV) | Real-Time Corruptor, Vanguard, CorruptCore, NetCore2 https://redscientist.com/rtc | 2026-10-05 | **50** | GÜÇLÜ | 403 | | — |
+| [Anime-Vanguards/roblox-engine-emulator](https://github.com/Anime-Vanguards/roblox-engine-emulator) | An emulated Roblox engine that runs a game's own Luau offline: instances, signals, the scheduler, services and the 3D world | 2026-12-02 | **41** | ORTA | 42 | | — |
+| [FOCUSGAMERCH/STP-Vanguard](https://github.com/FOCUSGAMERCH/STP-Vanguard) | Anti-cheat system for GTA San Andreas Multiplayer (SA-MP), with client-side checks and server-side verification. | 2026-11-26 | **41** | ORTA | 0 | | — |
+| [baysidejr/vanguard-soh-server-emulator](https://github.com/baysidejr/vanguard-soh-server-emulator) |  | 2026-11-01 | **41** | ORTA | 5 | | — |
+| [b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail](https://github.com/b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail) | Redacted research on Thunderbolt PCIe DMA bypass via firmware spoofing and commodity adapters. Privately disclosed to Riot Games (HackerOne #35330606) | 2026-04-11 | **37** | ORTA | 36 | | — |
+| [devjorgeluis/Anime-Vanguards-Script](https://github.com/devjorgeluis/Anime-Vanguards-Script) |  | ? | **36** | ZAYIF | 0 | | — |
+| [rayhe/mediascope](https://github.com/rayhe/mediascope) | Open-source toolkit for tracking editorial bias, ownership conflicts, and coverage asymmetry in media publications | 2026-10-11 | **35** | ZAYIF | 1 | | — |
+| [PeterOvermann/WordAssociations](https://github.com/PeterOvermann/WordAssociations) | A large corpus of English-language word associations. | 2026-04-12 | **34** | ZAYIF | 0 | | — |
+| [cMiraka/Shadow-Regions-Research](https://github.com/cMiraka/Shadow-Regions-Research) | External Base for researching Shadow Regions in Valorant | 2026-03-16 | **34** | ORTA | 312 | | — |
+| [septianasade/valor-heroes-valorboost-engine](https://github.com/septianasade/valor-heroes-valorboost-engine) | Heroes of Valor Cheats and Hacks Unlock Rare Boosts and Tips 🛡️🕹️ | 2025-08-04 | **34** | ZAYIF | 0 | | — |
+| [BasinMantisChain/Valorant-Hack-Undetected](https://github.com/BasinMantisChain/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
+| [FirmwareAntiCheat/Inspire.](https://api.github.com/repos/FirmwareAntiCheat/Inspire.) | - [Hacking into Kernel Anti-Cheats: How cheaters bypass Faceit, ESEA and Vanguard anti-cheats](https://youtu.be/RwzIq04vd0M) | 2026-04-02 | **33** | ZAYIF | 1 | | — |
+| [Photonchesnare73/Valorant-External-Undetected](https://github.com/Photonchesnare73/Valorant-External-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
+| [Plankaomarvel/Valorant-Hack-Undetected](https://github.com/Plankaomarvel/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
+| [kcweronike/anime-vanguard-trait-reroll-macro](https://github.com/kcweronike/anime-vanguard-trait-reroll-macro) | Best Anime Vanguards Trait Reroll Macro Guide for Windows 2026: Target Traits, Budget and Stop Rules | 2026-12-02 | **33** | ORTA | 68 | | — |
+| [khanalmanoj1996/COD-Warzone-Vanguard-Cheat-ESP-Aimbot](https://api.github.com/repos/khanalmanoj1996/COD-Warzone-Vanguard-Cheat-ESP-Aimbot) | Call-of-Duty-Warzone-has-gained-significant-popularity-over-time,-attracting-millions-of-global-players.-Lavicheats-offers-cheats-and-hacks-that-can-g | 2025-04-26 | **33** | ZAYIF | 0 | | — |
+| [nessietopblogger/bypass-vanguard](https://api.github.com/repos/nessietopblogger/bypass-vanguard) | Vanguard Bypass Pro is a cutting-edge utility designed to enhance system compatibility and streamline software performance. It offers advanced environ | 2026-11-30 | **33** | ZAYIF | 1 | | — |
+| [Analogouboard/Val-Menu](https://github.com/Analogouboard/Val-Menu) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
+| [Foifur/ares-Vanguard](https://api.github.com/repos/Foifur/ares-Vanguard) | ares is a cross-platform, open source, multi-system emulator, focusing on accuracy and preservation. | 2025-07-27 | **32** | ZAYIF | 0 | | — |
+| [PondKomodoGallery/flmlplst](https://github.com/PondKomodoGallery/flmlplst) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
+| [Sentinelgroshelter/Valorant-Menu-UD](https://github.com/Sentinelgroshelter/Valorant-Menu-UD) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
+| [Watereuworkshop/Valorant-Hack-External](https://github.com/Watereuworkshop/Valorant-Hack-External) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
+| [galip2265-bot/VanguardBypass](https://api.github.com/repos/galip2265-bot/VanguardBypass) |  | 2025-08-31 | **32** | ZAYIF | 0 | | — |
+| [BeatAPI/awesome-ai-games](https://github.com/BeatAPI/awesome-ai-games) | 277+ multi-model AI browser games & 3D worlds (135 playable now, 129 animated GIFs, 100% free prompts) across Claude Fable 5.2, GPT-6/6.2 Astra, Gemin | 2026-11-30 | **31** | ZAYIF | 0 | | — |
+| [Vudgekek/NoMoreVanguard](https://github.com/Vudgekek/NoMoreVanguard) | A simple script to completely disable (and re-enable) Riot's kernel-level Vanguard Anti-Cheat when it is not in use. | 2025-02-24 | **31** | ORTA | 30 | | — |
+| [Edgeterneedle/ctuhitfd](https://github.com/Edgeterneedle/ctuhitfd) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **30** | ORTA | 0 | | — |
+| [Heffnt/mtg](https://github.com/Heffnt/mtg) | Training an LLM to play Magic: the Gathering | 2026-09-14 | **30** | ZAYIF | 0 | | — |
+| [TokuTV/TokuArchive](https://github.com/TokuTV/TokuArchive) | Archive of Toku unavailable on my Internet Archive page | 2026-11-29 | **30** | ZAYIF | 59 | | — |
+| [atongithub/vanguard-additions](https://github.com/atongithub/vanguard-additions) |  | 2026-09-20 | **30** | ZAYIF | 1 | | — |
+| [brynnb/vanguard-saga-of-heroes-asset-extractor](https://github.com/brynnb/vanguard-saga-of-heroes-asset-extractor) | Extracts, converts, and exports all of the 3D models, animations, audio, and many other files from the 2007 MMORPG "Vanguard: Saga of Heroes" | 2026-08-30 | **30** | ZAYIF | 1 | | — |
+| [ewwhardik/RPGWeb](https://github.com/ewwhardik/RPGWeb) | Karmaraj is a high-fidelity behavioral engineering universe. It bridges the gap between delayed real-world achievements (weight training, deep technic | 2026-09-13 | **30** | ZAYIF | 0 | | — |
+| [fexpepe/tcg-collector](https://github.com/fexpepe/tcg-collector) | Colecionador local-first de Pokémon TCG — Pokédex, sets, artistas e coleção por variante, sem backend | 2026-12-01 | **30** | ZAYIF | 0 | | — |
+| [nayberhq/vanguard-raid-planner](https://github.com/nayberhq/vanguard-raid-planner) |  | ? | **30** | ZAYIF | 0 | | — |
+| [nosvasedis/TheGreatClassQuest](https://github.com/nosvasedis/TheGreatClassQuest) | The Class Gameified Award Seals Logbook! | 2026-12-01 | **30** | ZAYIF | 0 | | — |
+| [priyanshchan/Minecraft-mod](https://github.com/priyanshchan/Minecraft-mod) | A Minecraft bedrock edition addon/mod for the overlord anime. | 2026-11-24 | **30** | ZAYIF | 0 | | — |
+| [updateemissarymodify/ugiumbnv](https://github.com/updateemissarymodify/ugiumbnv) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **30** | ORTA | 0 | | — |
+| [speedydivid/CoD-MW4-Vanguard-CHEAT-Menu](https://api.github.com/repos/speedydivid/CoD-MW4-Vanguard-CHEAT-Menu) | Premium Call of Duty MW4 mod menu. Undetected aimbot, full ESP, unlock all, HWID spoofer. External overlay with Ricochet bypass. | 2026-11-17 | **29** | ZAYIF | 13 | | — |
+| [sigseg1v/vanguard-keybind-editor](https://github.com/sigseg1v/vanguard-keybind-editor) | Quick editor for Vanguard Saga of Heroes keybinds | 2026-01-04 | **27** | ZAYIF | 0 | | — |
+| [ussela707/ValorantSkinChanger](https://github.com/ussela707/ValorantSkinChanger) | Never been detected by Vanguard | 2024-04-07 | **27** | ZAYIF | 1 | | — |
+| [Defients/Astrizda-v3](https://github.com/Defients/Astrizda-v3) | WIP canon lore | 2026-07-29 | **26** | ZAYIF | 0 | | — |
+| [aditya0x77/Color-Based-Aimbot](https://github.com/aditya0x77/Color-Based-Aimbot) | An OpenCV based Aimbot for Valorant, uses Arduino Leonardo to bypass Vanguard, Use at your own risk. | 2026-08-27 | **26** | ZAYIF | 4 | | — |
+| [Jacobz888/Vanguard-emulate](https://github.com/Jacobz888/Vanguard-emulate) |  | 2025-12-10 | **24** | ZAYIF | 3 | | — |
+| [toskaman/RBX-Manager-2](https://github.com/toskaman/RBX-Manager-2) | Roblox Account Manager (RAM) — Modern Multi-Roblox tool for Windows. Multi-instance, 320x240 micro-windows, background Anti-AFK & memory optimization. | 2026-10-11 | **24** | ZAYIF | 10 | | — |
+| [Arty3/Vanguard-Exploit-Analysis](https://github.com/Arty3/Vanguard-Exploit-Analysis) | Overview of an exploit used to bypass Vanguard (Valorant's Anticheat) | 2025-03-10 | **23** | ZAYIF | 9 | | — |
+| [P3gEcTH8uJiYFVKb7lIn/awesome-list](https://github.com/P3gEcTH8uJiYFVKb7lIn/awesome-list) | Forked from https://github.com/0xor0ne/awesome-list.git | 2025-10-10 | **23** | ZAYIF | 0 | | — |
+| [anxiangsir/wukong-tiger-engine](https://github.com/anxiangsir/wukong-tiger-engine) | Asset-free browser Tiger Vanguard remake | 2026-11-30 | **23** | ZAYIF | 135 | | — |
+| [hail32wood/Vanguard-Bypass-Tool-v1](https://api.github.com/repos/hail32wood/Vanguard-Bypass-Tool-v1) | Bypass Vanguard anti-cheat layer for testing tools or private clients. | 2025-05-20 | **23** | ZAYIF | 1 | | — |
+| [kolaarionvull/awesome-list](https://github.com/kolaarionvull/awesome-list) | Forked from https://github.com/0xor0ne/awesome-list.git | 2025-10-11 | **23** | ZAYIF | 1 | | — |
+| [mtomas03/MasterKernel](https://github.com/mtomas03/MasterKernel) | Kernel Cheat for Games that use Modern AntiCheat EAC, Vanguard, Battleye etc | 2023-12-02 | **23** | ZAYIF | 11 | | — |
+| [thrzl/antivanguard](https://github.com/thrzl/antivanguard) | simple tray application to kill valorant vanguard automatically when it's not needed | 2024-04-14 | **23** | ZAYIF | 2 | | — |
+| [Ultraneeliminate/Ultraneeliminate](https://github.com/Ultraneeliminate/Ultraneeliminate) | valorant external esp cheat — undetected wallhack overlay with skeleton esp, radar, and glow. zero driver. vanguard bypass 2026. | 2026-10-19 | **22** | ZAYIF | 0 | | — |
+| [nattadasu/nekomimiDb](https://github.com/nattadasu/nekomimiDb) | Your Open-Source SFW Database of Characters (girls/boys) with Cat Ears because life didn't give it enough. | 2024-08-06 | **22** | ZAYIF | 4 | | — |
+| [shinishiz/VanguardSwitch](https://github.com/shinishiz/VanguardSwitch) | Turn Riot Vanguard off when you're not playing, and back on without rebooting. For PCs without Vanguard On-Demand. | 2026-11-01 | **22** | ZAYIF | 1 | | — |
+| [tmarsteel/vanguard-control](https://github.com/tmarsteel/vanguard-control) | Run Riot Games' Vanguard anti-cheat ONLY when needed | 2022-06-15 | **22** | ZAYIF | 1 | | — |
+| [yaniktv71-web/valo-hile-ve-vanguard-bypass](https://github.com/yaniktv71-web/valo-hile-ve-vanguard-bypass) | hıle free ama rage ban yedırebılır haberınız olsun | 2026-08-17 | **22** | ZAYIF | 0 | | — |
+| [VitorFerreiraCode/oficina-cheat-e-anticheat](https://api.github.com/repos/VitorFerreiraCode/oficina-cheat-e-anticheat) | Slides e materiais da oficina "A Guerra Invisível: Cheats vs Anticheats" (TechWeek 2026): como cheats internal, external, kernel e DMA funcionam e com | 2026-10-22 | **21** | ZAYIF | 0 | | — |
+| [bottes3798/shtdkfcbz](https://github.com/bottes3798/shtdkfcbz) | 2025 CoD Vanguard Hack🚀Windows ESP & Wallhack JS | 2025-06-23 | **21** | ZAYIF | 0 | | — |
+| [glasdelvir39/MarvelVanguard](https://github.com/glasdelvir39/MarvelVanguard) | Marvel Rivals Wallhack 2025 - How to Get Free Undetectable Cheats | 2025-04-12 | **21** | ZAYIF | 0 | | — |
+| [Alierkn/vanguard-trust-lab](https://github.com/Alierkn/vanguard-trust-lab) | Evidence-bounded system security research on Vanguard host trust, privilege, platform integrity, and availability. | 2026-10-12 | **20** | ZAYIF | 0 | | — |
+| [Karwmam/Vanguard-Service-Manager-vGK-Control](https://github.com/Karwmam/Vanguard-Service-Manager-vGK-Control) | A lightweight Windows utility to manage Riot Vanguard anti-cheat service startup behavior. Toggle auto-start on/off and monitor service status with ea | 2026-08-15 | **20** | ZAYIF | 0 | | — |
+| [MurkyYT/VanSwitch](https://github.com/MurkyYT/VanSwitch) | VALORANT Anticheat Switcher | 2023-07-16 | **20** | ZAYIF | 0 | | — |
+| [chaoditang/Roblox-Codes](https://github.com/chaoditang/Roblox-Codes) | Roblox Codes Directory 2025 - Daily Updated Game Codes | 2025-07-25 | **20** | ZAYIF | 0 | | — |
+| [mainspoof/VanguardBypass](https://api.github.com/repos/mainspoof/VanguardBypass) |  | 2023-01-29 | **20** | ZAYIF | 0 | | — |
+| [stanekondrej/vgctl](https://github.com/stanekondrej/vgctl) | A utility to enable/disable the Riot Vanguard anticheat kernel space driver. | 2024-08-09 | **20** | ZAYIF | 0 | | — |
+| [xybr-dev/cfph-launcher-wrapper](https://github.com/xybr-dev/cfph-launcher-wrapper) | A lightweight Windows executable that detects running Riot Vanguard processes/vgk driver and launches CrossFire PH — designed for xygelcafe.net comput | 2026-06-15 | **20** | ZAYIF | 0 | | — |
+| [JusticeRox98577/Vanguard-for-Macos](https://github.com/JusticeRox98577/Vanguard-for-Macos) | macOS Apple Silicon security monitor PoC — exploring hardware attestation  as a viable alternative to kernel-level anti-cheat for game developers. | 2026-06-11 | **19** | ZAYIF | 2 | | — |
+| [MARIBYAY/MEPTV](https://github.com/MARIBYAY/MEPTV) | Algo nuevo | 2024-10-16 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Sigil-IE/Sigil](https://github.com/Sigil-IE/Sigil) | A shared directory of mods for Infinity Engine games. | 2023-09-30 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [fermatupotop/L2J_Mobius_Essence_6.2_Vanguard](https://github.com/fermatupotop/L2J_Mobius_Essence_6.2_Vanguard) |  | ? | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [konanda-sg/VOD](https://github.com/konanda-sg/VOD) |  | 2024-01-11 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [reptoralabs/Vanguard-Toggler](https://github.com/reptoralabs/Vanguard-Toggler) | Riot's new game, VALORANT, uses an anti-cheat that is always on unless you disable it. This tool provides an easy way to enable and disable Vanguard ( | 2020-05-08 | **19** | ZAYIF | 2 | | — |
+| [weszion/listawes](https://github.com/weszion/listawes) | canales | 2023-04-27 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [AEFeinstein/NetDraftJ](https://github.com/AEFeinstein/NetDraftJ) | Online Draft Client & Server for Magic: The Gathering | 2020-10-11 | **18** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [BytePalace11/hwid-spoofer-unban](https://github.com/BytePalace11/hwid-spoofer-unban) | hwid-spoofer-unban ( EasyAntiCheat / BattlEye / ACE / Riot Vanguard) | 2026-12-02 | **18** | ZAYIF | 0 | | — |
+| [GoyfAscetic/GathererSucks](https://github.com/GoyfAscetic/GathererSucks) | A Java application which parses Magic: the Gathering sets into JSON | 2014-12-17 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Raider0-0/fortnite-valorant-rust-spoofer](https://github.com/Raider0-0/fortnite-valorant-rust-spoofer) | SPOOFER FOR ANY GAME WITH EAC/BE AND RIOT VANGUARD AS THEIR ANTI CHEAT | 2023-11-09 | **18** | ZAYIF | 0 | | — |
+| [raytlin/iMameAtariArcadeDuo](https://github.com/raytlin/iMameAtariArcadeDuo) | iMame4All with support for the Atari Arcade Duo iPad controller | 2016-07-18 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [xjurkas/game-anticheat-analysis](https://github.com/xjurkas/game-anticheat-analysis) | Educational Python project analyzing game anti-cheat systems through screen-based automation, process-memory experiments, and controlled testing of VA | 2026-06-14 | **18** | ZAYIF | 0 | | — |
+| [LUISCARLOSLUZ/25052021](https://github.com/LUISCARLOSLUZ/25052021) | lista | 2021-04-25 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [MCT237/HellLetLooseVanguardEx](https://github.com/MCT237/HellLetLooseVanguardEx) | Hell Let Loose External Cheat Download and Guide 2025 | 2025-06-05 | **17** | ZAYIF | 0 | | — |
+| [Musthit/Vanguard-OnDemand](https://github.com/Musthit/Vanguard-OnDemand) | This script manages the activation and deactivation of the Vanguard anti-cheat service. It ensures that Vanguard runs only when the game is active and | 2024-06-14 | **17** | ZAYIF | 0 | | — |
+| [PlayFab/vanguard-outrider](https://github.com/PlayFab/vanguard-outrider) |  | ? | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [ab1bas0/Ab1BaS-GameCheck](https://github.com/ab1bas0/Ab1BaS-GameCheck) | Game crash and anti-cheat diagnostics for Windows (FACEIT, Vanguard, EAC). Read-only, no admin rights, no downloads. by Ab1BaS | 2026-12-02 | **17** | ZAYIF | 0 | | — |
+| [bknaa/ue4-internal-cheat-analysis](https://github.com/bknaa/ue4-internal-cheat-analysis) | Static malware analysis and architectural breakdown of an obfuscated internal UE4 cheat DLL vs. Riot Vanguard mitigation mechanics. | 2026-07-12 | **17** | ZAYIF | 0 | | — |
+| [djjrip/vanguard-sentinel](https://github.com/djjrip/vanguard-sentinel) | Real-time game telemetry & anti-cheat SDK — 60fps event ingestion, anomaly detection, and AI-assisted incident triage for esports platforms. | 2026-10-01 | **17** | ZAYIF | 0 | | — |
+| [Anime-Vanguards/roblox-ui-renderer](https://github.com/Anime-Vanguards/roblox-ui-renderer) | Offline Roblox UI renderer at Studio parity: renders UI stories and .rbxm trees as Studio shows them, with a storybook and live preview | 2026-12-02 | **16** | ZAYIF | 46 | | — |
+| [bladescript/lol-script-satin-al](https://github.com/bladescript/lol-script-satin-al) | Lol Script Satın Al hizmetiyle ucuz ve kaliteli vanguard korumalı lol hile satın al. BladeScript güvencesiyle... | 2024-11-18 | **16** | ZAYIF | 2 | | — |
+| [jcclinton/Which-Vanguard-Dungeon](https://github.com/jcclinton/Which-Vanguard-Dungeon) | Webpage to randomly determine which VG dungeon you should choose based on your input parameters | 2012-08-14 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [TeraProxy/Vanguardian](https://github.com/TeraProxy/Vanguardian) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [mbeamer/vanguard_ui](https://github.com/mbeamer/vanguard_ui) | UI Modifications for Vanguard: Saga of Heroes | 2013-09-06 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Anime-Vanguards/roblox-object-renderer](https://github.com/Anime-Vanguards/roblox-object-renderer) | Offline Roblox 3D renderer: renders models, places and recorded scenes the way Roblox Studio draws them | 2026-12-02 | **14** | ZAYIF | 35 | | — |
+| [n101661/vindictus-partholon-vanguard](https://github.com/n101661/vindictus-partholon-vanguard) |  | ? | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [sametakcicek100-pixel/hile](https://github.com/sametakcicek100-pixel/hile) | bana sımdı valorantta legıt hılelı ban yedırmıcek spoofer 100 de 100 yapay zeka taban korumalı hıle kodla bana ama bak seyde olcak vanguardı kaldırcak | 2026-06-30 | **14** | ZAYIF | 0 | | — |
+| [xtremegamer1/xigmapper](https://api.github.com/repos/xtremegamer1/xigmapper) | xigmapper is a driver manual mapper that loads your driver before Vanguard, but after critical system infrastructure has been set up, allowing you to  | 2024-01-18 | **14** | GÜRÜLTÜ/İLGİSİZ | 330 | | — |
+| [JustAP1ayer/AV-Finish-Webhook](https://github.com/JustAP1ayer/AV-Finish-Webhook) | This is used to inform you via discord webhooks if you finish a game of Anime Vanguards. Fully open sourced. This is 100% External and uses images to  | 2024-10-04 | **13** | ZAYIF | 0 | | — |
+| [animevangurds/animevanguards](https://github.com/animevangurds/animevanguards) | Anime Vanguards script with infinite gems, auto farm, unit dupe, & kill aura. This free, updated AV script features an AFK module and auto quest for d | 2026-07-25 | **13** | ZAYIF | 0 | | — |
+| [sprqi/All-in-one](https://github.com/sprqi/All-in-one) | A macro homepage for Anime vanguards a roblox game | 2026-03-16 | **13** | ZAYIF | 0 | | — |
+| [FlintLocksmith77/vanguard-bypass-download](https://api.github.com/repos/FlintLocksmith77/vanguard-bypass-download) | vanguard bypass download | 2026-11-04 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Megant88/VanguardBypassOverWifi](https://api.github.com/repos/Megant88/VanguardBypassOverWifi) | Bypass invasive Vanguard AC with a spare pc and wifi! | 2024-05-18 | **12** | GÜRÜLTÜ/İLGİSİZ | 43 | | — |
+| [ffstudio726-dot/vanguard-bypass-emilator](https://api.github.com/repos/ffstudio726-dot/vanguard-bypass-emilator) | Kernel-mode Vanguard research driver — DKOM, ETW suppression, encrypted IOCTL channel | 2026-11-28 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [iblamethatsociety/Vanguard-Simple-Bypass](https://api.github.com/repos/iblamethatsociety/Vanguard-Simple-Bypass) |  | 2025-07-11 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [savyahimalayan-web/Vanguard-Bypass-AI](https://api.github.com/repos/savyahimalayan-web/Vanguard-Bypass-AI) |  | 2026-09-18 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [voilant-design/Bypasser-V3](https://api.github.com/repos/voilant-design/Bypasser-V3) | This can bypass Vanguard | 2024-08-04 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [1mal3n/ValorantSkinChanger](https://github.com/1mal3n/ValorantSkinChanger) | Nevert detected by Vanguard | 2024-06-07 | **11** | ZAYIF | 2 | | — |
+| [pAditya198/My_Anime_list](https://github.com/pAditya198/My_Anime_list) | All the anime I've watched till now. | 2021-06-25 | **11** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
+| [salchyy/tera-npc-summoner](https://api.github.com/repos/salchyy/tera-npc-summoner) | This mod provides a set of commands and a GUI for easy access to essential game functions like the bank, merchant, vanguard requests, and more. | 2023-12-09 | **11** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [alverelt/ck-spider](https://github.com/alverelt/ck-spider) | A simple cardkingdom spider. | 2021-03-05 | **10** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Svanguard/SuddenVanguard](https://api.github.com/repos/Svanguard/SuddenVanguard) | 서든어택이 조금 더 건강해지길 바라는 마음으로🙏 | 2024-09-27 | **8** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [deaf-tsaritsyn642/valorant-skin-changer-2026](https://github.com/deaf-tsaritsyn642/valorant-skin-changer-2026) | Unlock every Valorant skin for free client-side with zero Vanguard detection. | 2026-10-13 | **8** | ZAYIF | 0 | | — |
+| [rutabello/Barcelona_Hackaton](https://github.com/rutabello/Barcelona_Hackaton) | 💻 Game solution to La Vanguardia (spanish newspaper owned by Grupo Godó) | 2023-01-05 | **8** | ZAYIF | 2 | | — |
+| [Alban1911/LeagueUnlocked](https://github.com/Alban1911/LeagueUnlocked) | WORKS WITH LATEST VANGUARD UPDATE -- Seamless automatic skin changer for League of Legends. | 2025-11-19 | **7** | ZAYIF | 1 | | — |
+| [JackavalancheSwift/valorant-skin-changer-2026-resp](https://github.com/JackavalancheSwift/valorant-skin-changer-2026-resp) | Unlock every Valorant skin, buddy, spray, card, and title locally with zero ban risk—client-side only, visible just to you. | 2026-10-31 | **7** | ZAYIF | 2 | | — |
+| [eewenkajw/ValorantSkinChanger](https://github.com/eewenkajw/ValorantSkinChanger) | Never been detected by Vanguard | 2024-06-16 | **7** | ZAYIF | 1 | | — |
+| [ainterrys/The-Void](https://github.com/ainterrys/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-11-15 | **6** | ZAYIF | 1 | | — |
+| [minnelss/The-Void](https://github.com/minnelss/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-12-01 | **6** | ZAYIF | 1 | | — |
+| [Valorant-External-Hack/.github](https://github.com/Valorant-External-Hack/.github) | 🎯 VALORANT External Hack — A third-party tool concept for VALORANT, featuring a configurable interface, visual options, and gameplay-related settings. | 2026-10-25 | **5** | ZAYIF | 0 | | — |
+| [Valorant-External-Hack/Valorant-External-Hack](https://github.com/Valorant-External-Hack/Valorant-External-Hack) | 🎯 VALORANT External Hack — A third-party tool concept for VALORANT, featuring a configurable interface, visual options, and gameplay-related settings. | 2026-10-25 | **5** | ZAYIF | 0 | | — |
+| [sandstorm7664/GhostVanguard](https://github.com/sandstorm7664/GhostVanguard) | Insurgency Sandstorm Wallhack 2025 - Free Download for PC | 2025-04-15 | **5** | ZAYIF | 0 | | — |
+| [tayssall0/ValorantSkinChanger](https://github.com/tayssall0/ValorantSkinChanger) | Never been detected by Vanguard | 2024-04-23 | **4** | ZAYIF | 1 | | — |
+| [Sygmatch/Vanguard_Fix](https://github.com/Sygmatch/Vanguard_Fix) | **Para qué se usa:**  Script para solucionar de forma rápida problemas comunes de Riot Vanguard. League of Legends y Valorant (cliente colgado, errore | 2026-11-01 | **3** | ZAYIF | 1 | | — |
+| [dmaynor/keyboard-oled-re](https://github.com/dmaynor/keyboard-oled-re) | Reverse engineering keyboard OLED/LCD display protocols for Linux control (ROG Azoth X, SteelSeries Apex Pro Gen 3, Corsair Vanguard 96) | 2026-03-09 | **3** | ZAYIF | 2 | | — |
+| [fumieval/vanguard-starter](https://github.com/fumieval/vanguard-starter) | A template of cabal.project to try out GHC 8.8 | 2019-08-04 | **3** | ZAYIF | 2 | | — |
+| [oOInfodevOo/Valorant-Vanguard-Start-Stop-Script](https://github.com/oOInfodevOo/Valorant-Vanguard-Start-Stop-Script) | Simple start/stop script to manually control vanguard | 2024-04-30 | **3** | ZAYIF | 1 | | — |
+| [kaylix4/Hwid-Spoofer-Valorant-Eac-Be-Vanguard-Permanted-Temporary-Spoofer-main](https://github.com/kaylix4/Hwid-Spoofer-Valorant-Eac-Be-Vanguard-Permanted-Temporary-Spoofer-main) | Hwid-Spoofer-Valorant-Eac-Be-Vanguard-Permanted-Temporary-Spoofer-main | 2023-01-13 | **2** | ZAYIF | 0 | | — |
+| [thebestdev0212/HWID-SPOOFER](https://github.com/thebestdev0212/HWID-SPOOFER) | FREE HWID SPOOFER OAT. EAC,BE,VANGUARD. | 2026-11-12 | **2** | ZAYIF | 0 | | — |
+| [Baxitts-wq/valorant-clean-launcher](https://github.com/Baxitts-wq/valorant-clean-launcher) | Batch script that closes apps conflicting with Vanguard, resets the network stack, and launches Valorant automatically — fixes VAN 102 and VAL 5 error | 2026-06-10 | **1** | ZAYIF | 0 | | — |
+| [Imonholic/anime-vanguards-roblox-scripting-hub](https://github.com/Imonholic/anime-vanguards-roblox-scripting-hub) | Anime Vanguards Script for Roblox Unlock Exclusive Codes and Features 🌟🎮 | 2026-11-30 | **1** | ZAYIF | 0 | | — |
+| [OrOnsight/anime-vanguards-roblox-scripts-hub](https://github.com/OrOnsight/anime-vanguards-roblox-scripts-hub) | Unlock Anime Vanguards Script for Roblox Fun and Power Up Your Game 🚀✨ | 2025-08-06 | **1** | ZAYIF | 0 | | — |
+| [chandlermonk32/anime-vanguards-roblox-scripts-hub](https://github.com/chandlermonk32/anime-vanguards-roblox-scripts-hub) | Anime Vanguards Script for Roblox Unique Codes and Tips 🕹️✨ Anime Adventure Guide | 2025-08-04 | **1** | ZAYIF | 0 | | — |
+| [vip432/valorant-skinchanger-9758](https://github.com/vip432/valorant-skinchanger-9758) | Valorant skinchanger: unlock any weapon skin, knife, and gun buddy client-side, swap skins in-game via injector, bypass Vanguard detection, preview al | 2026-12-01 | **1** | ZAYIF | 0 | | — |
+| [yanpegyn/valorant-autofix-1067](https://github.com/yanpegyn/valorant-autofix-1067) | Script PowerShell capaz de efetuar as principais correções do problema 1067 do Riot Vanguard no jogo Valorant. | 2024-07-09 | **1** | ZAYIF | 0 | | — |
+
 ## DNF (Dungeon Fighter Online)
 
 **Bulunan repo sayısı: 131** | En yüksek güç puanı: **38** | EFSANE: 0 | GÜÇLÜ: 0
@@ -198692,144 +198779,6 @@
 - **yimo0908/JX3_Cleaner** — *Araç (JX3)*: JX3 istemci gereksiz veri temizleyici — istemci dosya yapısı bilgisi.
 - **panda1224-hub/jx3-record.io** — *Takip (JX3)*: JX3 gelir/schedule takip aracı.
 - **jx3pak/PakV4-Extract** — *Extractor (JX3)*: 剑网3 PakV4解包程序 — JX3 istemci paket formatının çözücü kaynağı! CN istemci RE'si.
-
-## Vanguard
-
-**Bulunan repo sayısı: 131** | En yüksek güç puanı: **53** | EFSANE: 0 | GÜÇLÜ: 2
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [quartz-flagstone/vanguards-embers-of-justice-script](https://github.com/quartz-flagstone/vanguards-embers-of-justice-script) | Vanguards: Embers of Justice Script, Vanguards: Embers of Justice Roblox Script GUI, Vanguards: Embers of Justice Autofarm Hack Cheat, Vanguards: Embe | 2026-11-30 | **53** | GÜÇLÜ | 196 | | — |
-| [redscientistlabs/RTCV](https://github.com/redscientistlabs/RTCV) | Real-Time Corruptor, Vanguard, CorruptCore, NetCore2 https://redscientist.com/rtc | 2026-10-05 | **50** | GÜÇLÜ | 403 | | — |
-| [Anime-Vanguards/roblox-engine-emulator](https://github.com/Anime-Vanguards/roblox-engine-emulator) | An emulated Roblox engine that runs a game's own Luau offline: instances, signals, the scheduler, services and the 3D world | 2026-12-02 | **41** | ORTA | 42 | | — |
-| [FOCUSGAMERCH/STP-Vanguard](https://github.com/FOCUSGAMERCH/STP-Vanguard) | Anti-cheat system for GTA San Andreas Multiplayer (SA-MP), with client-side checks and server-side verification. | 2026-11-26 | **41** | ORTA | 0 | | — |
-| [baysidejr/vanguard-soh-server-emulator](https://github.com/baysidejr/vanguard-soh-server-emulator) |  | 2026-11-01 | **41** | ORTA | 5 | | — |
-| [b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail](https://github.com/b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail) | Redacted research on Thunderbolt PCIe DMA bypass via firmware spoofing and commodity adapters. Privately disclosed to Riot Games (HackerOne #35330606) | 2026-04-11 | **37** | ORTA | 36 | | — |
-| [devjorgeluis/Anime-Vanguards-Script](https://github.com/devjorgeluis/Anime-Vanguards-Script) |  | ? | **36** | ZAYIF | 0 | | — |
-| [rayhe/mediascope](https://github.com/rayhe/mediascope) | Open-source toolkit for tracking editorial bias, ownership conflicts, and coverage asymmetry in media publications | 2026-10-11 | **35** | ZAYIF | 1 | | — |
-| [PeterOvermann/WordAssociations](https://github.com/PeterOvermann/WordAssociations) | A large corpus of English-language word associations. | 2026-04-12 | **34** | ZAYIF | 0 | | — |
-| [cMiraka/Shadow-Regions-Research](https://github.com/cMiraka/Shadow-Regions-Research) | External Base for researching Shadow Regions in Valorant | 2026-03-16 | **34** | ORTA | 312 | | — |
-| [septianasade/valor-heroes-valorboost-engine](https://github.com/septianasade/valor-heroes-valorboost-engine) | Heroes of Valor Cheats and Hacks Unlock Rare Boosts and Tips 🛡️🕹️ | 2025-08-04 | **34** | ZAYIF | 0 | | — |
-| [BasinMantisChain/Valorant-Hack-Undetected](https://github.com/BasinMantisChain/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
-| [FirmwareAntiCheat/Inspire.](https://api.github.com/repos/FirmwareAntiCheat/Inspire.) | - [Hacking into Kernel Anti-Cheats: How cheaters bypass Faceit, ESEA and Vanguard anti-cheats](https://youtu.be/RwzIq04vd0M) | 2026-04-02 | **33** | ZAYIF | 1 | | — |
-| [Photonchesnare73/Valorant-External-Undetected](https://github.com/Photonchesnare73/Valorant-External-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
-| [Plankaomarvel/Valorant-Hack-Undetected](https://github.com/Plankaomarvel/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
-| [kcweronike/anime-vanguard-trait-reroll-macro](https://github.com/kcweronike/anime-vanguard-trait-reroll-macro) | Best Anime Vanguards Trait Reroll Macro Guide for Windows 2026: Target Traits, Budget and Stop Rules | 2026-12-02 | **33** | ORTA | 68 | | — |
-| [khanalmanoj1996/COD-Warzone-Vanguard-Cheat-ESP-Aimbot](https://api.github.com/repos/khanalmanoj1996/COD-Warzone-Vanguard-Cheat-ESP-Aimbot) | Call-of-Duty-Warzone-has-gained-significant-popularity-over-time,-attracting-millions-of-global-players.-Lavicheats-offers-cheats-and-hacks-that-can-g | 2025-04-26 | **33** | ZAYIF | 0 | | — |
-| [nessietopblogger/bypass-vanguard](https://api.github.com/repos/nessietopblogger/bypass-vanguard) | Vanguard Bypass Pro is a cutting-edge utility designed to enhance system compatibility and streamline software performance. It offers advanced environ | 2026-11-30 | **33** | ZAYIF | 1 | | — |
-| [Analogouboard/Val-Menu](https://github.com/Analogouboard/Val-Menu) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
-| [Foifur/ares-Vanguard](https://api.github.com/repos/Foifur/ares-Vanguard) | ares is a cross-platform, open source, multi-system emulator, focusing on accuracy and preservation. | 2025-07-27 | **32** | ZAYIF | 0 | | — |
-| [PondKomodoGallery/flmlplst](https://github.com/PondKomodoGallery/flmlplst) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
-| [Sentinelgroshelter/Valorant-Menu-UD](https://github.com/Sentinelgroshelter/Valorant-Menu-UD) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
-| [Watereuworkshop/Valorant-Hack-External](https://github.com/Watereuworkshop/Valorant-Hack-External) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
-| [galip2265-bot/VanguardBypass](https://api.github.com/repos/galip2265-bot/VanguardBypass) |  | 2025-08-31 | **32** | ZAYIF | 0 | | — |
-| [BeatAPI/awesome-ai-games](https://github.com/BeatAPI/awesome-ai-games) | 277+ multi-model AI browser games & 3D worlds (135 playable now, 129 animated GIFs, 100% free prompts) across Claude Fable 5.2, GPT-6/6.2 Astra, Gemin | 2026-11-30 | **31** | ZAYIF | 0 | | — |
-| [Vudgekek/NoMoreVanguard](https://github.com/Vudgekek/NoMoreVanguard) | A simple script to completely disable (and re-enable) Riot's kernel-level Vanguard Anti-Cheat when it is not in use. | 2025-02-24 | **31** | ORTA | 30 | | — |
-| [Edgeterneedle/ctuhitfd](https://github.com/Edgeterneedle/ctuhitfd) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **30** | ORTA | 0 | | — |
-| [Heffnt/mtg](https://github.com/Heffnt/mtg) | Training an LLM to play Magic: the Gathering | 2026-09-14 | **30** | ZAYIF | 0 | | — |
-| [TokuTV/TokuArchive](https://github.com/TokuTV/TokuArchive) | Archive of Toku unavailable on my Internet Archive page | 2026-11-29 | **30** | ZAYIF | 59 | | — |
-| [atongithub/vanguard-additions](https://github.com/atongithub/vanguard-additions) |  | 2026-09-20 | **30** | ZAYIF | 1 | | — |
-| [brynnb/vanguard-saga-of-heroes-asset-extractor](https://github.com/brynnb/vanguard-saga-of-heroes-asset-extractor) | Extracts, converts, and exports all of the 3D models, animations, audio, and many other files from the 2007 MMORPG "Vanguard: Saga of Heroes" | 2026-08-30 | **30** | ZAYIF | 1 | | — |
-| [ewwhardik/RPGWeb](https://github.com/ewwhardik/RPGWeb) | Karmaraj is a high-fidelity behavioral engineering universe. It bridges the gap between delayed real-world achievements (weight training, deep technic | 2026-09-13 | **30** | ZAYIF | 0 | | — |
-| [fexpepe/tcg-collector](https://github.com/fexpepe/tcg-collector) | Colecionador local-first de Pokémon TCG — Pokédex, sets, artistas e coleção por variante, sem backend | 2026-12-01 | **30** | ZAYIF | 0 | | — |
-| [nayberhq/vanguard-raid-planner](https://github.com/nayberhq/vanguard-raid-planner) |  | ? | **30** | ZAYIF | 0 | | — |
-| [nosvasedis/TheGreatClassQuest](https://github.com/nosvasedis/TheGreatClassQuest) | The Class Gameified Award Seals Logbook! | 2026-12-01 | **30** | ZAYIF | 0 | | — |
-| [priyanshchan/Minecraft-mod](https://github.com/priyanshchan/Minecraft-mod) | A Minecraft bedrock edition addon/mod for the overlord anime. | 2026-11-24 | **30** | ZAYIF | 0 | | — |
-| [updateemissarymodify/ugiumbnv](https://github.com/updateemissarymodify/ugiumbnv) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **30** | ORTA | 0 | | — |
-| [speedydivid/CoD-MW4-Vanguard-CHEAT-Menu](https://api.github.com/repos/speedydivid/CoD-MW4-Vanguard-CHEAT-Menu) | Premium Call of Duty MW4 mod menu. Undetected aimbot, full ESP, unlock all, HWID spoofer. External overlay with Ricochet bypass. | 2026-11-17 | **29** | ZAYIF | 13 | | — |
-| [sigseg1v/vanguard-keybind-editor](https://github.com/sigseg1v/vanguard-keybind-editor) | Quick editor for Vanguard Saga of Heroes keybinds | 2026-01-04 | **27** | ZAYIF | 0 | | — |
-| [ussela707/ValorantSkinChanger](https://github.com/ussela707/ValorantSkinChanger) | Never been detected by Vanguard | 2024-04-07 | **27** | ZAYIF | 1 | | — |
-| [Defients/Astrizda-v3](https://github.com/Defients/Astrizda-v3) | WIP canon lore | 2026-07-29 | **26** | ZAYIF | 0 | | — |
-| [aditya0x77/Color-Based-Aimbot](https://github.com/aditya0x77/Color-Based-Aimbot) | An OpenCV based Aimbot for Valorant, uses Arduino Leonardo to bypass Vanguard, Use at your own risk. | 2026-08-27 | **26** | ZAYIF | 4 | | — |
-| [Jacobz888/Vanguard-emulate](https://github.com/Jacobz888/Vanguard-emulate) |  | 2025-12-10 | **24** | ZAYIF | 3 | | — |
-| [toskaman/RBX-Manager-2](https://github.com/toskaman/RBX-Manager-2) | Roblox Account Manager (RAM) — Modern Multi-Roblox tool for Windows. Multi-instance, 320x240 micro-windows, background Anti-AFK & memory optimization. | 2026-10-11 | **24** | ZAYIF | 10 | | — |
-| [Arty3/Vanguard-Exploit-Analysis](https://github.com/Arty3/Vanguard-Exploit-Analysis) | Overview of an exploit used to bypass Vanguard (Valorant's Anticheat) | 2025-03-10 | **23** | ZAYIF | 9 | | — |
-| [P3gEcTH8uJiYFVKb7lIn/awesome-list](https://github.com/P3gEcTH8uJiYFVKb7lIn/awesome-list) | Forked from https://github.com/0xor0ne/awesome-list.git | 2025-10-10 | **23** | ZAYIF | 0 | | — |
-| [anxiangsir/wukong-tiger-engine](https://github.com/anxiangsir/wukong-tiger-engine) | Asset-free browser Tiger Vanguard remake | 2026-11-30 | **23** | ZAYIF | 135 | | — |
-| [hail32wood/Vanguard-Bypass-Tool-v1](https://api.github.com/repos/hail32wood/Vanguard-Bypass-Tool-v1) | Bypass Vanguard anti-cheat layer for testing tools or private clients. | 2025-05-20 | **23** | ZAYIF | 1 | | — |
-| [kolaarionvull/awesome-list](https://github.com/kolaarionvull/awesome-list) | Forked from https://github.com/0xor0ne/awesome-list.git | 2025-10-11 | **23** | ZAYIF | 1 | | — |
-| [mtomas03/MasterKernel](https://github.com/mtomas03/MasterKernel) | Kernel Cheat for Games that use Modern AntiCheat EAC, Vanguard, Battleye etc | 2023-12-02 | **23** | ZAYIF | 11 | | — |
-| [thrzl/antivanguard](https://github.com/thrzl/antivanguard) | simple tray application to kill valorant vanguard automatically when it's not needed | 2024-04-14 | **23** | ZAYIF | 2 | | — |
-| [Ultraneeliminate/Ultraneeliminate](https://github.com/Ultraneeliminate/Ultraneeliminate) | valorant external esp cheat — undetected wallhack overlay with skeleton esp, radar, and glow. zero driver. vanguard bypass 2026. | 2026-10-19 | **22** | ZAYIF | 0 | | — |
-| [nattadasu/nekomimiDb](https://github.com/nattadasu/nekomimiDb) | Your Open-Source SFW Database of Characters (girls/boys) with Cat Ears because life didn't give it enough. | 2024-08-06 | **22** | ZAYIF | 4 | | — |
-| [shinishiz/VanguardSwitch](https://github.com/shinishiz/VanguardSwitch) | Turn Riot Vanguard off when you're not playing, and back on without rebooting. For PCs without Vanguard On-Demand. | 2026-11-01 | **22** | ZAYIF | 1 | | — |
-| [tmarsteel/vanguard-control](https://github.com/tmarsteel/vanguard-control) | Run Riot Games' Vanguard anti-cheat ONLY when needed | 2022-06-15 | **22** | ZAYIF | 1 | | — |
-| [yaniktv71-web/valo-hile-ve-vanguard-bypass](https://github.com/yaniktv71-web/valo-hile-ve-vanguard-bypass) | hıle free ama rage ban yedırebılır haberınız olsun | 2026-08-17 | **22** | ZAYIF | 0 | | — |
-| [VitorFerreiraCode/oficina-cheat-e-anticheat](https://api.github.com/repos/VitorFerreiraCode/oficina-cheat-e-anticheat) | Slides e materiais da oficina "A Guerra Invisível: Cheats vs Anticheats" (TechWeek 2026): como cheats internal, external, kernel e DMA funcionam e com | 2026-10-22 | **21** | ZAYIF | 0 | | — |
-| [bottes3798/shtdkfcbz](https://github.com/bottes3798/shtdkfcbz) | 2025 CoD Vanguard Hack🚀Windows ESP & Wallhack JS | 2025-06-23 | **21** | ZAYIF | 0 | | — |
-| [glasdelvir39/MarvelVanguard](https://github.com/glasdelvir39/MarvelVanguard) | Marvel Rivals Wallhack 2025 - How to Get Free Undetectable Cheats | 2025-04-12 | **21** | ZAYIF | 0 | | — |
-| [Alierkn/vanguard-trust-lab](https://github.com/Alierkn/vanguard-trust-lab) | Evidence-bounded system security research on Vanguard host trust, privilege, platform integrity, and availability. | 2026-10-12 | **20** | ZAYIF | 0 | | — |
-| [Karwmam/Vanguard-Service-Manager-vGK-Control](https://github.com/Karwmam/Vanguard-Service-Manager-vGK-Control) | A lightweight Windows utility to manage Riot Vanguard anti-cheat service startup behavior. Toggle auto-start on/off and monitor service status with ea | 2026-08-15 | **20** | ZAYIF | 0 | | — |
-| [MurkyYT/VanSwitch](https://github.com/MurkyYT/VanSwitch) | VALORANT Anticheat Switcher | 2023-07-16 | **20** | ZAYIF | 0 | | — |
-| [chaoditang/Roblox-Codes](https://github.com/chaoditang/Roblox-Codes) | Roblox Codes Directory 2025 - Daily Updated Game Codes | 2025-07-25 | **20** | ZAYIF | 0 | | — |
-| [mainspoof/VanguardBypass](https://api.github.com/repos/mainspoof/VanguardBypass) |  | 2023-01-29 | **20** | ZAYIF | 0 | | — |
-| [stanekondrej/vgctl](https://github.com/stanekondrej/vgctl) | A utility to enable/disable the Riot Vanguard anticheat kernel space driver. | 2024-08-09 | **20** | ZAYIF | 0 | | — |
-| [xybr-dev/cfph-launcher-wrapper](https://github.com/xybr-dev/cfph-launcher-wrapper) | A lightweight Windows executable that detects running Riot Vanguard processes/vgk driver and launches CrossFire PH — designed for xygelcafe.net comput | 2026-06-15 | **20** | ZAYIF | 0 | | — |
-| [JusticeRox98577/Vanguard-for-Macos](https://github.com/JusticeRox98577/Vanguard-for-Macos) | macOS Apple Silicon security monitor PoC — exploring hardware attestation  as a viable alternative to kernel-level anti-cheat for game developers. | 2026-06-11 | **19** | ZAYIF | 2 | | — |
-| [MARIBYAY/MEPTV](https://github.com/MARIBYAY/MEPTV) | Algo nuevo | 2024-10-16 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Sigil-IE/Sigil](https://github.com/Sigil-IE/Sigil) | A shared directory of mods for Infinity Engine games. | 2023-09-30 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [fermatupotop/L2J_Mobius_Essence_6.2_Vanguard](https://github.com/fermatupotop/L2J_Mobius_Essence_6.2_Vanguard) |  | ? | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [konanda-sg/VOD](https://github.com/konanda-sg/VOD) |  | 2024-01-11 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [reptoralabs/Vanguard-Toggler](https://github.com/reptoralabs/Vanguard-Toggler) | Riot's new game, VALORANT, uses an anti-cheat that is always on unless you disable it. This tool provides an easy way to enable and disable Vanguard ( | 2020-05-08 | **19** | ZAYIF | 2 | | — |
-| [weszion/listawes](https://github.com/weszion/listawes) | canales | 2023-04-27 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [AEFeinstein/NetDraftJ](https://github.com/AEFeinstein/NetDraftJ) | Online Draft Client & Server for Magic: The Gathering | 2020-10-11 | **18** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [BytePalace11/hwid-spoofer-unban](https://github.com/BytePalace11/hwid-spoofer-unban) | hwid-spoofer-unban ( EasyAntiCheat / BattlEye / ACE / Riot Vanguard) | 2026-12-02 | **18** | ZAYIF | 0 | | — |
-| [GoyfAscetic/GathererSucks](https://github.com/GoyfAscetic/GathererSucks) | A Java application which parses Magic: the Gathering sets into JSON | 2014-12-17 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Raider0-0/fortnite-valorant-rust-spoofer](https://github.com/Raider0-0/fortnite-valorant-rust-spoofer) | SPOOFER FOR ANY GAME WITH EAC/BE AND RIOT VANGUARD AS THEIR ANTI CHEAT | 2023-11-09 | **18** | ZAYIF | 0 | | — |
-| [raytlin/iMameAtariArcadeDuo](https://github.com/raytlin/iMameAtariArcadeDuo) | iMame4All with support for the Atari Arcade Duo iPad controller | 2016-07-18 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [xjurkas/game-anticheat-analysis](https://github.com/xjurkas/game-anticheat-analysis) | Educational Python project analyzing game anti-cheat systems through screen-based automation, process-memory experiments, and controlled testing of VA | 2026-06-14 | **18** | ZAYIF | 0 | | — |
-| [LUISCARLOSLUZ/25052021](https://github.com/LUISCARLOSLUZ/25052021) | lista | 2021-04-25 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [MCT237/HellLetLooseVanguardEx](https://github.com/MCT237/HellLetLooseVanguardEx) | Hell Let Loose External Cheat Download and Guide 2025 | 2025-06-05 | **17** | ZAYIF | 0 | | — |
-| [Musthit/Vanguard-OnDemand](https://github.com/Musthit/Vanguard-OnDemand) | This script manages the activation and deactivation of the Vanguard anti-cheat service. It ensures that Vanguard runs only when the game is active and | 2024-06-14 | **17** | ZAYIF | 0 | | — |
-| [PlayFab/vanguard-outrider](https://github.com/PlayFab/vanguard-outrider) |  | ? | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [ab1bas0/Ab1BaS-GameCheck](https://github.com/ab1bas0/Ab1BaS-GameCheck) | Game crash and anti-cheat diagnostics for Windows (FACEIT, Vanguard, EAC). Read-only, no admin rights, no downloads. by Ab1BaS | 2026-12-02 | **17** | ZAYIF | 0 | | — |
-| [bknaa/ue4-internal-cheat-analysis](https://github.com/bknaa/ue4-internal-cheat-analysis) | Static malware analysis and architectural breakdown of an obfuscated internal UE4 cheat DLL vs. Riot Vanguard mitigation mechanics. | 2026-07-12 | **17** | ZAYIF | 0 | | — |
-| [djjrip/vanguard-sentinel](https://github.com/djjrip/vanguard-sentinel) | Real-time game telemetry & anti-cheat SDK — 60fps event ingestion, anomaly detection, and AI-assisted incident triage for esports platforms. | 2026-10-01 | **17** | ZAYIF | 0 | | — |
-| [Anime-Vanguards/roblox-ui-renderer](https://github.com/Anime-Vanguards/roblox-ui-renderer) | Offline Roblox UI renderer at Studio parity: renders UI stories and .rbxm trees as Studio shows them, with a storybook and live preview | 2026-12-02 | **16** | ZAYIF | 46 | | — |
-| [bladescript/lol-script-satin-al](https://github.com/bladescript/lol-script-satin-al) | Lol Script Satın Al hizmetiyle ucuz ve kaliteli vanguard korumalı lol hile satın al. BladeScript güvencesiyle... | 2024-11-18 | **16** | ZAYIF | 2 | | — |
-| [jcclinton/Which-Vanguard-Dungeon](https://github.com/jcclinton/Which-Vanguard-Dungeon) | Webpage to randomly determine which VG dungeon you should choose based on your input parameters | 2012-08-14 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [TeraProxy/Vanguardian](https://github.com/TeraProxy/Vanguardian) |  | ? | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [mbeamer/vanguard_ui](https://github.com/mbeamer/vanguard_ui) | UI Modifications for Vanguard: Saga of Heroes | 2013-09-06 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Anime-Vanguards/roblox-object-renderer](https://github.com/Anime-Vanguards/roblox-object-renderer) | Offline Roblox 3D renderer: renders models, places and recorded scenes the way Roblox Studio draws them | 2026-12-02 | **14** | ZAYIF | 35 | | — |
-| [n101661/vindictus-partholon-vanguard](https://github.com/n101661/vindictus-partholon-vanguard) |  | ? | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [sametakcicek100-pixel/hile](https://github.com/sametakcicek100-pixel/hile) | bana sımdı valorantta legıt hılelı ban yedırmıcek spoofer 100 de 100 yapay zeka taban korumalı hıle kodla bana ama bak seyde olcak vanguardı kaldırcak | 2026-06-30 | **14** | ZAYIF | 0 | | — |
-| [xtremegamer1/xigmapper](https://api.github.com/repos/xtremegamer1/xigmapper) | xigmapper is a driver manual mapper that loads your driver before Vanguard, but after critical system infrastructure has been set up, allowing you to  | 2024-01-18 | **14** | GÜRÜLTÜ/İLGİSİZ | 330 | | — |
-| [JustAP1ayer/AV-Finish-Webhook](https://github.com/JustAP1ayer/AV-Finish-Webhook) | This is used to inform you via discord webhooks if you finish a game of Anime Vanguards. Fully open sourced. This is 100% External and uses images to  | 2024-10-04 | **13** | ZAYIF | 0 | | — |
-| [animevangurds/animevanguards](https://github.com/animevangurds/animevanguards) | Anime Vanguards script with infinite gems, auto farm, unit dupe, & kill aura. This free, updated AV script features an AFK module and auto quest for d | 2026-07-25 | **13** | ZAYIF | 0 | | — |
-| [sprqi/All-in-one](https://github.com/sprqi/All-in-one) | A macro homepage for Anime vanguards a roblox game | 2026-03-16 | **13** | ZAYIF | 0 | | — |
-| [FlintLocksmith77/vanguard-bypass-download](https://api.github.com/repos/FlintLocksmith77/vanguard-bypass-download) | vanguard bypass download | 2026-11-04 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Megant88/VanguardBypassOverWifi](https://api.github.com/repos/Megant88/VanguardBypassOverWifi) | Bypass invasive Vanguard AC with a spare pc and wifi! | 2024-05-18 | **12** | GÜRÜLTÜ/İLGİSİZ | 43 | | — |
-| [ffstudio726-dot/vanguard-bypass-emilator](https://api.github.com/repos/ffstudio726-dot/vanguard-bypass-emilator) | Kernel-mode Vanguard research driver — DKOM, ETW suppression, encrypted IOCTL channel | 2026-11-28 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [iblamethatsociety/Vanguard-Simple-Bypass](https://api.github.com/repos/iblamethatsociety/Vanguard-Simple-Bypass) |  | 2025-07-11 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [savyahimalayan-web/Vanguard-Bypass-AI](https://api.github.com/repos/savyahimalayan-web/Vanguard-Bypass-AI) |  | 2026-09-18 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [voilant-design/Bypasser-V3](https://api.github.com/repos/voilant-design/Bypasser-V3) | This can bypass Vanguard | 2024-08-04 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [1mal3n/ValorantSkinChanger](https://github.com/1mal3n/ValorantSkinChanger) | Nevert detected by Vanguard | 2024-06-07 | **11** | ZAYIF | 2 | | — |
-| [pAditya198/My_Anime_list](https://github.com/pAditya198/My_Anime_list) | All the anime I've watched till now. | 2021-06-25 | **11** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
-| [salchyy/tera-npc-summoner](https://api.github.com/repos/salchyy/tera-npc-summoner) | This mod provides a set of commands and a GUI for easy access to essential game functions like the bank, merchant, vanguard requests, and more. | 2023-12-09 | **11** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [alverelt/ck-spider](https://github.com/alverelt/ck-spider) | A simple cardkingdom spider. | 2021-03-05 | **10** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [deaf-tsaritsyn642/valorant-skin-changer-2026](https://github.com/deaf-tsaritsyn642/valorant-skin-changer-2026) | Unlock every Valorant skin for free client-side with zero Vanguard detection. | 2026-10-13 | **8** | ZAYIF | 0 | | — |
-| [rutabello/Barcelona_Hackaton](https://github.com/rutabello/Barcelona_Hackaton) | 💻 Game solution to La Vanguardia (spanish newspaper owned by Grupo Godó) | 2023-01-05 | **8** | ZAYIF | 2 | | — |
-| [Alban1911/LeagueUnlocked](https://github.com/Alban1911/LeagueUnlocked) | WORKS WITH LATEST VANGUARD UPDATE -- Seamless automatic skin changer for League of Legends. | 2025-11-19 | **7** | ZAYIF | 1 | | — |
-| [JackavalancheSwift/valorant-skin-changer-2026-resp](https://github.com/JackavalancheSwift/valorant-skin-changer-2026-resp) | Unlock every Valorant skin, buddy, spray, card, and title locally with zero ban risk—client-side only, visible just to you. | 2026-10-31 | **7** | ZAYIF | 2 | | — |
-| [eewenkajw/ValorantSkinChanger](https://github.com/eewenkajw/ValorantSkinChanger) | Never been detected by Vanguard | 2024-06-16 | **7** | ZAYIF | 1 | | — |
-| [ainterrys/The-Void](https://github.com/ainterrys/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-11-15 | **6** | ZAYIF | 1 | | — |
-| [minnelss/The-Void](https://github.com/minnelss/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-12-01 | **6** | ZAYIF | 1 | | — |
-| [Valorant-External-Hack/.github](https://github.com/Valorant-External-Hack/.github) | 🎯 VALORANT External Hack — A third-party tool concept for VALORANT, featuring a configurable interface, visual options, and gameplay-related settings. | 2026-10-25 | **5** | ZAYIF | 0 | | — |
-| [Valorant-External-Hack/Valorant-External-Hack](https://github.com/Valorant-External-Hack/Valorant-External-Hack) | 🎯 VALORANT External Hack — A third-party tool concept for VALORANT, featuring a configurable interface, visual options, and gameplay-related settings. | 2026-10-25 | **5** | ZAYIF | 0 | | — |
-| [sandstorm7664/GhostVanguard](https://github.com/sandstorm7664/GhostVanguard) | Insurgency Sandstorm Wallhack 2025 - Free Download for PC | 2025-04-15 | **5** | ZAYIF | 0 | | — |
-| [tayssall0/ValorantSkinChanger](https://github.com/tayssall0/ValorantSkinChanger) | Never been detected by Vanguard | 2024-04-23 | **4** | ZAYIF | 1 | | — |
-| [Sygmatch/Vanguard_Fix](https://github.com/Sygmatch/Vanguard_Fix) | **Para qué se usa:**  Script para solucionar de forma rápida problemas comunes de Riot Vanguard. League of Legends y Valorant (cliente colgado, errore | 2026-11-01 | **3** | ZAYIF | 1 | | — |
-| [dmaynor/keyboard-oled-re](https://github.com/dmaynor/keyboard-oled-re) | Reverse engineering keyboard OLED/LCD display protocols for Linux control (ROG Azoth X, SteelSeries Apex Pro Gen 3, Corsair Vanguard 96) | 2026-03-09 | **3** | ZAYIF | 2 | | — |
-| [fumieval/vanguard-starter](https://github.com/fumieval/vanguard-starter) | A template of cabal.project to try out GHC 8.8 | 2019-08-04 | **3** | ZAYIF | 2 | | — |
-| [oOInfodevOo/Valorant-Vanguard-Start-Stop-Script](https://github.com/oOInfodevOo/Valorant-Vanguard-Start-Stop-Script) | Simple start/stop script to manually control vanguard | 2024-04-30 | **3** | ZAYIF | 1 | | — |
-| [kaylix4/Hwid-Spoofer-Valorant-Eac-Be-Vanguard-Permanted-Temporary-Spoofer-main](https://github.com/kaylix4/Hwid-Spoofer-Valorant-Eac-Be-Vanguard-Permanted-Temporary-Spoofer-main) | Hwid-Spoofer-Valorant-Eac-Be-Vanguard-Permanted-Temporary-Spoofer-main | 2023-01-13 | **2** | ZAYIF | 0 | | — |
-| [thebestdev0212/HWID-SPOOFER](https://github.com/thebestdev0212/HWID-SPOOFER) | FREE HWID SPOOFER OAT. EAC,BE,VANGUARD. | 2026-11-12 | **2** | ZAYIF | 0 | | — |
-| [Baxitts-wq/valorant-clean-launcher](https://github.com/Baxitts-wq/valorant-clean-launcher) | Batch script that closes apps conflicting with Vanguard, resets the network stack, and launches Valorant automatically — fixes VAN 102 and VAL 5 error | 2026-06-10 | **1** | ZAYIF | 0 | | — |
-| [Imonholic/anime-vanguards-roblox-scripting-hub](https://github.com/Imonholic/anime-vanguards-roblox-scripting-hub) | Anime Vanguards Script for Roblox Unlock Exclusive Codes and Features 🌟🎮 | 2026-11-30 | **1** | ZAYIF | 0 | | — |
-| [OrOnsight/anime-vanguards-roblox-scripts-hub](https://github.com/OrOnsight/anime-vanguards-roblox-scripts-hub) | Unlock Anime Vanguards Script for Roblox Fun and Power Up Your Game 🚀✨ | 2025-08-06 | **1** | ZAYIF | 0 | | — |
-| [chandlermonk32/anime-vanguards-roblox-scripts-hub](https://github.com/chandlermonk32/anime-vanguards-roblox-scripts-hub) | Anime Vanguards Script for Roblox Unique Codes and Tips 🕹️✨ Anime Adventure Guide | 2025-08-04 | **1** | ZAYIF | 0 | | — |
-| [vip432/valorant-skinchanger-9758](https://github.com/vip432/valorant-skinchanger-9758) | Valorant skinchanger: unlock any weapon skin, knife, and gun buddy client-side, swap skins in-game via injector, bypass Vanguard detection, preview al | 2026-12-01 | **1** | ZAYIF | 0 | | — |
-| [yanpegyn/valorant-autofix-1067](https://github.com/yanpegyn/valorant-autofix-1067) | Script PowerShell capaz de efetuar as principais correções do problema 1067 do Riot Vanguard no jogo Valorant. | 2024-07-09 | **1** | ZAYIF | 0 | | — |
 
 ## Perfect World
 
@@ -199532,7 +199481,7 @@
 
 ## Arknights
 
-**Bulunan repo sayısı: 125** | En yüksek güç puanı: **63** | EFSANE: 0 | GÜÇLÜ: 1
+**Bulunan repo sayısı: 126** | En yüksek güç puanı: **63** | EFSANE: 0 | GÜÇLÜ: 1
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
@@ -199547,6 +199496,7 @@
 | [DarkSerpent/LechugaPod](https://github.com/DarkSerpent/LechugaPod) | Over 300+ Alternate Card Arts for my MTG Pod from Arknights, Azur Lane, Blue Archive, Fate Grand Order, Honkai: Star Rail, Re:Zero, Kingdom Hearts, To | 2026-09-20 | **30** | ZAYIF | 1 | | — |
 | [QianYiXi0723/HopOn](https://github.com/QianYiXi0723/HopOn) |  | ? | **30** | ZAYIF | 0 | | — |
 | [Mistdreclamp/arknights-endfield-mod-menu](https://api.github.com/repos/Mistdreclamp/arknights-endfield-mod-menu) | Collection of open-source tools for Arknights Endfield — ESP, wallhack, and cheat notes. For educational and single-player use only. | 2026-10-25 | **29** | ZAYIF | 0 | | — |
+| [fexli/ArknightsResource](https://api.github.com/repos/fexli/ArknightsResource) | Arknights Game Resource For Customization Use | 2026-12-03 | **28** | ZAYIF | 101 | | — |
 | [20050401cc/arknights-assistant](https://github.com/20050401cc/arknights-assistant) | 明日方舟自动化助手，基于 MuMu 模拟器 ADB 控制，支持自动战斗、基建管理、公招分析 | 2026-11-17 | **26** | ZAYIF | 0 | | — |
 | [DDD27433/openbachelors-roguelike](https://github.com/DDD27433/openbachelors-roguelike) | 明日方舟集成战略（肉鸽）私服增强补丁：六主题官方网格地图、主题专属系统（骰子/炼金/图腾/铜钱/树洞/实托邦）、跨局天赋树与银行。仅供学习研究。 | 2026-10-06 | **22** | ZAYIF | 13 | | — |
 | [StarryNigh-t09/arknights-stronghold-demo](https://github.com/StarryNigh-t09/arknights-stronghold-demo) | 明日方舟「卫戍协议」自动化 demo：截图→OCR→规则+搜索决策→adb 手势 | 2026-11-15 | **22** | ZAYIF | 1 | | — |
@@ -200607,8 +200557,6 @@
 
 - **Brat1k7/BBR-THIRTEEN-MODS** — *Trainer (BBR, ÖZGÜN)*: Beach Buggy Racing gelişmiş mod trainer — mobil casual hile şablonu.
 - **Kenyamo/BEACH-BUGGY-RACING-MOD-LAB** — *Trainer (Beach Buggy Racing, ÖZGÜN)*: BBR2 mod/trainer — mobil yarış oyununda hile; CASUAL mobil oyun hile sahnesi.
-- **kiocode/IL2CPPBaseByKio** — *BASE (IL2CPP Unity, KANON, ARAÇ)*: Kio'nun IL2CPP Unity oyunları için hile base'i (105 dosya) — Unity mobil hile geliştirmenin standart şablonu.
-- **erfg12/CSharp-Game-Trainers** — *Trainer Koleksiyonu (C#, ÖZGÜN)*: C# PC oyun trainer'ları koleksiyonu (80 dosya) — çok oyunlu trainer şablonu.
 
 ## TERİM:ghost client|s2..9
 
@@ -205206,7 +205154,6 @@
 ### Elle-Analiz Notları (araştırmacı değerlendirmesi)
 
 - **Jire/Overwatcheat** — *Hile (Overwatch, Renk, ÖZGÜN)*: Overwatch RENK cheat'i — renk tabanlı aiming; en az tespit edilen yaklaşım ailelerinden.
-- **Maotalis/Educational-Game-Cheats** — *EĞİTİM SETİ (ÖZGÜN)*: Eğitsel oyun hileleri demo kodu (113 dosya) — 'öğrenmek için hile yaz' kültürü.
 
 ## CODE:传奇 挂机
 
@@ -208507,6 +208454,92 @@
 - **guided-hacking/GuidedHacking-Injector** — *Enjektör (ÖZGÜN, KLASİK)*: GuidedHacking'in DLL injectör kütüphanesi — 'EN İYİ injectör' iddiasıyla; hile eğitim sahnesinin (GH forum) resmi aracı (95 dosya).
 - **xfgryujk/CheatingTutorial** — *EĞİTİM (Cheat yapımı, CN, ÖZGÜN)*: Çince 'oyun modifier yapımı TUTORIAL' örnek kodları — hile geliştirme eğitiminin CN kanonu (89 dosya).
 
+## Aion 2
+
+**Bulunan repo sayısı: 75** | En yüksek güç puanı: **42** | EFSANE: 0 | GÜÇLÜ: 0
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [SolarToxicsteel/aion2-rpocket-atreia-helper](https://github.com/SolarToxicsteel/aion2-rpocket-atreia-helper) | 🎯 Aion 2 Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Stealth Detection, Mob ESP, Resource ESP, Radar, Speedhack, Zoom/FOV Hack, No Fal | 2026-11-23 | **42** | ORTA | 38 | | — |
+| [hasnainsaleh450-cmyk/aion2-menu](https://github.com/hasnainsaleh450-cmyk/aion2-menu) | Aion 2 cheat menu: aimbot, ESP, wallhack, teleport, speed hack, DLL injector and bypass for Aion 2. | 2026-11-21 | **35** | ZAYIF | 0 | | — |
+| [AION-2Cheats/.github](https://github.com/AION-2Cheats/.github) | AION 2 Cheats is a Windows cheat panel for AION 2 with aimbot, ESP, wallhack, teleport, and auto-farm. It shows players, mobs, and resource nodes thro | 2026-11-12 | **33** | ZAYIF | 0 | | — |
+| [Planegloshanty/aion2-trainer](https://github.com/Planegloshanty/aion2-trainer) | AION 2 Trainer — aimbot, ESP/wallhack, speed hack, teleport, inventory editor and anti-cheat bypass for AION 2 with a DLL injector and hotkey GUI. | 2026-10-20 | **33** | ZAYIF | 1 | | — |
+| [SewIndustrials/aion2-atreia-helper](https://github.com/SewIndustrials/aion2-atreia-helper) | 🎯 Aion 2 Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Stealth Detection, Mob ESP, Resource ESP, Radar, Speedhack, Zoom/FOV Hack, No Fal | 2026-10-28 | **33** | ZAYIF | 3 | | — |
+| [Cartsoon/aion2-status](https://github.com/Cartsoon/aion2-status) | Free AION 2 overlay addon: boss timers, interactive map with teleport routes, Abyss bosses, server status & ping. Not a bot or cheat. EN/RU · аддон дл | 2026-11-07 | **31** | ZAYIF | 1 | | — |
+| [candrawidnya23/aion-2-menu-esp](https://github.com/candrawidnya23/aion-2-menu-esp) | Aion 2 cheat menu with ESP wallhack, aimbot, and injector loader — a hobbyist cheat menu for Aion 2 testers exploring bypass and memory dumper researc | 2026-12-01 | **31** | ORTA | 0 | | — |
+| [ShadowSaboteur/Aion-2-ShugoBot-Cheat-Install-Notes](https://github.com/ShadowSaboteur/Aion-2-ShugoBot-Cheat-Install-Notes) | Aion 2 — Aion 2 — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use. | 2026-11-23 | **30** | ORTA | 11 | | — |
+| [afzalansari2910/Aion2-Hidden-Cube-Radar](https://github.com/afzalansari2910/Aion2-Hidden-Cube-Radar) | Detect, track, and navigate to Hidden Cubes in Aion 2 with a lightweight, non-intrusive 3D HUD overlay using passive packet inspection. | 2026-12-01 | **25** | ZAYIF | 5 | | — |
+| [VeterinarianShield25/aion-2-companion-cheat](https://github.com/VeterinarianShield25/aion-2-companion-cheat) | Aion 2 Cheat & Mod Menu Companion — external overlay and profile pack for PC 2026 | 2026-11-27 | **24** | ZAYIF | 12 | | — |
+| [nanhezzb/A2Tools](https://github.com/nanhezzb/A2Tools) | 永恒之塔2 纯视觉防验证一键挂机工具，全新 UI 界面，支持野外、深渊下层，自动挂机、拾取、自动切换角色、防验证码。Aion 2 Pure-Vision Anti-Verification One-Click Botting Tool. Brand-new UI interface. Support | 2026-11-29 | **24** | ZAYIF | 1 | | — |
+| [AION-2-Cheat-Panel/.github](https://github.com/AION-2-Cheat-Panel/.github) | AION 2 Cheat Panel is a Windows cheat menu for the MMORPG with player and mob ESP, Abyss radar, teleport to Nui Statues, speed and flight modifiers, P | 2026-11-05 | **22** | ZAYIF | 0 | | — |
+| [AION2-Scripts/.github](https://github.com/AION2-Scripts/.github) | AION 2 Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized modules, con | 2026-11-18 | **22** | ZAYIF | 0 | | — |
+| [NaxosOne/aion2-group-bot](https://github.com/NaxosOne/aion2-group-bot) |  | 2026-09-17 | **22** | ZAYIF | 1 | | — |
+| [doha1003/sagye-meter-packet-process](https://github.com/doha1003/sagye-meter-packet-process) | Aion 2 packet processor binary — auto-fetched by sagye-meter (v8.0+). Mirror pattern of tmopcode/Aion2-Dps-Meter-Packet-Process. | 2026-06-04 | **22** | ZAYIF | 0 | | — |
+| [ArasHueseyin/aion2-farm-bot](https://github.com/ArasHueseyin/aion2-farm-bot) | Konfigurierbare Windows-App für Kampf- und Sammelrouten mit Klassenprofilen, Vorschau und globalem Stopp-Hotkey. | 2026-10-18 | **21** | ZAYIF | 1 | | — |
+| [Deverror4/sagaws](https://github.com/Deverror4/sagaws) | Aion 2 Chanter bot and Pet Farm tools | 2026-11-06 | **21** | ZAYIF | 1 | | — |
+| [IuryAlmeidaDev/aion2-bot](https://github.com/IuryAlmeidaDev/aion2-bot) | Bot de combate autônomo, targeting e HUD in-game translúcido em C99 Win32 puro para Aion 2. | 2026-10-18 | **21** | ZAYIF | 5 | | — |
+| [logicxking54/aion2-bot](https://github.com/logicxking54/aion2-bot) |  | 2026-03-26 | **21** | ZAYIF | 0 | | — |
+| [Jongmin-Lee-DEV/aion2-boss-timer-bot](https://github.com/Jongmin-Lee-DEV/aion2-boss-timer-bot) | 아이온2 레기온에서 실제 운영한 보스 젠 타이머·참여 랭킹 디스코드 봇 | 2026-11-03 | **20** | ZAYIF | 0 | | — |
+| [byeongyung-dotcom/aion2-kakao-bot](https://github.com/byeongyung-dotcom/aion2-kakao-bot) |  | 2026-10-28 | **20** | ZAYIF | 0 | | — |
+| [sam-t-anderson/Aion-2-fera-discordbot](https://github.com/sam-t-anderson/Aion-2-fera-discordbot) | Fera Bot for Discord & AION 2 | 2026-11-09 | **20** | ZAYIF | 0 | | — |
+| [kectx/aion2-discord-bot](https://github.com/kectx/aion2-discord-bot) |  | 2026-10-21 | **19** | ZAYIF | 1 | | — |
+| [mrcprgt/aion2-timer-bot](https://github.com/mrcprgt/aion2-timer-bot) | Free Discord bot with AION 2 event timers and alerts (JP server, PH time), running on Cloudflare Workers | 2026-10-07 | **19** | ZAYIF | 1 | | — |
+| [songdong7409-creator/aion2-bot-v2](https://github.com/songdong7409-creator/aion2-bot-v2) |  | 2026-06-07 | **19** | ZAYIF | 1 | | — |
+| [Wany917/aether-meter](https://github.com/Wany917/aether-meter) | A clean, game-styled DPS overlay for AION 2. Packet-based meter, per-skill details, fight history, and a community-maintained daily/weekly routine. | 2026-10-16 | **18** | ZAYIF | 2 | | — |
+| [Carmine12328/aion2-discord-bot](https://github.com/Carmine12328/aion2-discord-bot) | Aion 2 Event Notifier bot for Discord (EU Server) with maps and 10min alerts | 2026-10-08 | **17** | ZAYIF | 0 | | — |
+| [HappNJLand/Aion2-Dps-Meter-Packet-Process](https://github.com/HappNJLand/Aion2-Dps-Meter-Packet-Process) | Aion2-Dps-Meter-Packet-Processor | 2026-12-02 | **17** | ZAYIF | 6 | | — |
+| [JianLoong/aion2-timers-bot](https://github.com/JianLoong/aion2-timers-bot) |  | 2026-10-14 | **17** | ZAYIF | 0 | | — |
+| [Kkukku92/aion2-bot](https://github.com/Kkukku92/aion2-bot) |  | 2026-01-12 | **17** | ZAYIF | 0 | | — |
+| [Kyper08/aion2-bot](https://github.com/Kyper08/aion2-bot) |  | 2026-10-19 | **17** | ZAYIF | 0 | | — |
+| [MurasakinoYami/atiel-discord-bot](https://github.com/MurasakinoYami/atiel-discord-bot) | Discord bot for an AION 2 guild community: boss timers, event pings, legions, party voice channels | 2026-10-19 | **17** | ZAYIF | 0 | | — |
+| [RoierNotHere/Aion-2-Helper](https://github.com/RoierNotHere/Aion-2-Helper) | Bot Personal de Aion 2 | 2026-10-24 | **17** | ZAYIF | 0 | | — |
+| [SarunasKir/aion2-event-bot](https://github.com/SarunasKir/aion2-event-bot) |  | 2026-10-20 | **17** | ZAYIF | 0 | | — |
+| [Swellshinider/AcompanION](https://github.com/Swellshinider/AcompanION) | Windows companion for AION 2: passive packet capture and per-character progress tracking | 2026-12-01 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [TaeheeLim/aion2_bot](https://github.com/TaeheeLim/aion2_bot) | discord aion 2 bot | 2026-07-08 | **17** | ZAYIF | 0 | | — |
+| [TaeheeLim/aion2_discord](https://github.com/TaeheeLim/aion2_discord) | AION2 discord bot for gamers | 2026-05-15 | **17** | ZAYIF | 0 | | — |
+| [TheFrenchKix/Aion2Bot](https://github.com/TheFrenchKix/Aion2Bot) |  | 2026-10-20 | **17** | ZAYIF | 0 | | — |
+| [YOONJONGHWAN/aion2-bot](https://github.com/YOONJONGHWAN/aion2-bot) |  | 2026-08-19 | **17** | ZAYIF | 0 | | — |
+| [aion2reminders/reminder-bot](https://github.com/aion2reminders/reminder-bot) | Reminders for certain scheduled Aion 2 events. | 2026-09-27 | **17** | ZAYIF | 0 | | — |
+| [arnosantgaming-jpg/aion2-discord-bot](https://github.com/arnosantgaming-jpg/aion2-discord-bot) |  | 2026-10-19 | **17** | ZAYIF | 0 | | — |
+| [bearzerk7/schatzmeister-reddit-integration](https://github.com/bearzerk7/schatzmeister-reddit-integration) | Read-only Reddit API integration for a private, non-commercial Aion 2 Discord community Bot | 2026-09-28 | **17** | ZAYIF | 0 | | — |
+| [chunma-san/discord-community](https://github.com/chunma-san/discord-community) | A configurable AION 2 Discord community bot with guild areas, events, roles and character profiles. | 2026-10-24 | **17** | ZAYIF | 0 | | — |
+| [cihanmbilgin/aion2-bot](https://github.com/cihanmbilgin/aion2-bot) |  | 2026-12-02 | **17** | ZAYIF | 0 | | — |
+| [dhtngh123/AION2-BOSS-BOT](https://github.com/dhtngh123/AION2-BOSS-BOT) |  | 2026-05-09 | **17** | ZAYIF | 0 | | — |
+| [dogancana/ds-a2-companion](https://github.com/dogancana/ds-a2-companion) | Aion 2 discord bot companion for various cron job tasks. | 2026-10-28 | **17** | ZAYIF | 0 | | — |
+| [gimlolsa1/aion2-bot](https://github.com/gimlolsa1/aion2-bot) |  | 2026-04-13 | **17** | ZAYIF | 0 | | — |
+| [gimlolsa1/aion2-bot1](https://github.com/gimlolsa1/aion2-bot1) |  | 2026-04-13 | **17** | ZAYIF | 0 | | — |
+| [gomes-eric/godfather](https://github.com/gomes-eric/godfather) | Padrinho — Discord bot for the M4F1A legion (Aion 2), controllable through MCP | 2026-11-27 | **17** | ZAYIF | 0 | | — |
+| [goorumtest/aion2-notice-bot](https://github.com/goorumtest/aion2-notice-bot) | AION2 공지/업데이트/CM노트 새 글을 디스코드로 알려주는 봇 | 2026-12-02 | **17** | ZAYIF | 0 | | — |
+| [harrynguon/Scarlet-Meter](https://github.com/harrynguon/Scarlet-Meter) | Scarlet Meter: an AION 2 DPS meter with its own UI on upstream RATmeter's packet pipeline (private) | 2026-11-09 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [hungpv151098/aion2-global-asia-bot](https://github.com/hungpv151098/aion2-global-asia-bot) |  | 2026-10-09 | **17** | ZAYIF | 0 | | — |
+| [iJunnX-lab/aion2-event-bot](https://github.com/iJunnX-lab/aion2-event-bot) |  | 2026-11-10 | **17** | ZAYIF | 0 | | — |
+| [jaaguaar/aion2-glass-meter](https://github.com/jaaguaar/aion2-glass-meter) | Transparent, local DPS meter for Aion 2. No Npcap, no drivers, no data uploads — passive packet reading with built-in Windows APIs. Open source, built | 2026-11-19 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [kadesan/ZENTH-BOT-](https://github.com/kadesan/ZENTH-BOT-) | BOT AION 2 | 2026-11-21 | **17** | ZAYIF | 0 | | — |
+| [lionjelly/aion2-barrier-bot](https://github.com/lionjelly/aion2-barrier-bot) |  | 2026-10-01 | **17** | ZAYIF | 0 | | — |
+| [mimic128/aion2-bot](https://github.com/mimic128/aion2-bot) |  | 2025-11-30 | **17** | ZAYIF | 0 | | — |
+| [namjh0228-ai/aion2-patch-bot](https://github.com/namjh0228-ai/aion2-patch-bot) | AION2 Discord Patch Bot | 2026-07-19 | **17** | ZAYIF | 0 | | — |
+| [oldbear24/aion2bot](https://github.com/oldbear24/aion2bot) | Discord LFG bot for AION 2 (global): cross-server party finder with Components V2 | 2026-11-25 | **17** | ZAYIF | 0 | | — |
+| [xl3lueSkillx/aion2-patchnotes-bot](https://github.com/xl3lueSkillx/aion2-patchnotes-bot) |  | 2026-12-02 | **17** | ZAYIF | 0 | | — |
+| [yiro0/Syncyapper](https://github.com/yiro0/Syncyapper) | Discod bot for aion 2 game sanctuary notification bot system | 2026-12-02 | **17** | ZAYIF | 0 | | — |
+| [yossiloufton-code/aion2-israel-discord-bot](https://github.com/yossiloufton-code/aion2-israel-discord-bot) |  | 2026-09-30 | **17** | ZAYIF | 0 | | — |
+| [8dks/aion2_script](https://github.com/8dks/aion2_script) | K3M2 v50 Python 源码整理版，包含去 QQ/直播广告原版与免认证永久版，附完整运行资源、中文安装说明和 PyInstaller 打包配   置。仅支持 Windows 64 位。 | 2026-08-23 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [afzalansari2910/afzalansari2910.github.io](https://github.com/afzalansari2910/afzalansari2910.github.io) | Detect and track Aion 2 Hidden Cubes in real time with a lightweight 3D navigation HUD overlay using passive packet inspection. | 2026-12-01 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [265ada/aion2-macros](https://github.com/265ada/aion2-macros) | Aion 2 in-game macro sheet: late-game and early-game 4-row slot stacks for all 8 classes, with Taiwan client names and skill icons. | 2026-10-23 | **13** | ZAYIF | 0 | | — |
+| [hazarute/Aion2_Ag_Izleyici](https://github.com/hazarute/Aion2_Ag_Izleyici) | Local network quality monitor for Aion 2 players on Linux (Turkish UI) — latency, jitter, packet loss for game, router and internet side by side. | 2026-12-02 | **13** | ZAYIF | 0 | | — |
+| [laubenjamin/AionDPS](https://github.com/laubenjamin/AionDPS) | Packet reader to calculate user dps in Aion 2 | 2026-10-25 | **13** | ZAYIF | 0 | | — |
+| [mntbliss/aion-2-tracker-dps-meter](https://github.com/mntbliss/aion-2-tracker-dps-meter) | [Aion 2] [DPS Meter] [WPF C# App] Simple packet checks | 2026-10-19 | **13** | ZAYIF | 0 | | — |
+| [us74k5/a2helper](https://github.com/us74k5/a2helper) | Aion2 Helper program designed to simplify the in game macro and provide an overlay for hidden cubes. | 2026-11-29 | **13** | ZAYIF | 0 | | — |
+| [duoluoyuji/Aion2-Global-CN](https://github.com/duoluoyuji/Aion2-Global-CN) | 永恒之塔2 国际服 简繁汉化工具 v0.0.1 \| 英文入口 · 日文入口 × 简体 · 繁体，免费开源，严禁倒卖 | 2026-11-26 | **12** | ZAYIF | 23 | | — |
+| [7owen/aion2-script](https://github.com/7owen/aion2-script) |  | 2026-06-03 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [servaltullius/aion2-dps-meter](https://api.github.com/repos/servaltullius/aion2-dps-meter) |  | 2026-02-11 | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [prxmrrr/ShugoGG-AutoLauncher](https://github.com/prxmrrr/ShugoGG-AutoLauncher) | Script that automatically runs the Shugo.gg companion app when Aion 2 is opened, and closes it when Aion 2 is closed. | 2026-10-24 | **5** | ZAYIF | 0 | | — |
+| [AION-2-Scripts/.github](https://github.com/AION-2-Scripts/.github) | AION 2 Scripts for class builds, skill rotations, cooldown references, gear planning, dungeon preparation, PvP tracking, and character progression too | 2026-11-15 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [AION-2-Skinchanger/.github](https://github.com/AION-2-Skinchanger/.github) | AION 2 Skinchanger is a Windows cosmetic tool that lets you preview and apply costumes, wings, weapon skins, pets, and emotes across every character o | 2026-11-09 | **1** | ZAYIF | 0 | | — |
+
+### Elle-Analiz Notları (araştırmacı değerlendirmesi)
+
+- **hasnainsaleh450-cmyk/aion2-menu** — *Cheat Menu (Aion 2, ÖZGÜN)*: Aion 2 hile menüsü — aimbot/ESP/wallhack paketi; yeni KMMO'da gün-1 hile çıkışının örneği.
+
 ## ML:P:mu online+bot
 
 **Bulunan repo sayısı: 75** | En yüksek güç puanı: **53** | EFSANE: 0 | GÜÇLÜ: 0
@@ -208680,91 +208713,6 @@
 
 - **donaldsa18/VindictusDeserializer** — *RE Aracı (Vindictus)*: Vindictus Deserialize aracı — istemci veri formatı çözücü!
 - **mur1ll0/vindictus-server** — *Sunucu (Vindictus)*: Vindictus Docker sunucusu — kurulumu kolaylaştırılmış PS.
-
-## Aion 2
-
-**Bulunan repo sayısı: 74** | En yüksek güç puanı: **42** | EFSANE: 0 | GÜÇLÜ: 0
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [SolarToxicsteel/aion2-rpocket-atreia-helper](https://github.com/SolarToxicsteel/aion2-rpocket-atreia-helper) | 🎯 Aion 2 Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Stealth Detection, Mob ESP, Resource ESP, Radar, Speedhack, Zoom/FOV Hack, No Fal | 2026-11-23 | **42** | ORTA | 38 | | — |
-| [hasnainsaleh450-cmyk/aion2-menu](https://github.com/hasnainsaleh450-cmyk/aion2-menu) | Aion 2 cheat menu: aimbot, ESP, wallhack, teleport, speed hack, DLL injector and bypass for Aion 2. | 2026-11-21 | **35** | ZAYIF | 0 | | — |
-| [AION-2Cheats/.github](https://github.com/AION-2Cheats/.github) | AION 2 Cheats is a Windows cheat panel for AION 2 with aimbot, ESP, wallhack, teleport, and auto-farm. It shows players, mobs, and resource nodes thro | 2026-11-12 | **33** | ZAYIF | 0 | | — |
-| [Planegloshanty/aion2-trainer](https://github.com/Planegloshanty/aion2-trainer) | AION 2 Trainer — aimbot, ESP/wallhack, speed hack, teleport, inventory editor and anti-cheat bypass for AION 2 with a DLL injector and hotkey GUI. | 2026-10-20 | **33** | ZAYIF | 1 | | — |
-| [SewIndustrials/aion2-atreia-helper](https://github.com/SewIndustrials/aion2-atreia-helper) | 🎯 Aion 2 Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Stealth Detection, Mob ESP, Resource ESP, Radar, Speedhack, Zoom/FOV Hack, No Fal | 2026-10-28 | **33** | ZAYIF | 3 | | — |
-| [Cartsoon/aion2-status](https://github.com/Cartsoon/aion2-status) | Free AION 2 overlay addon: boss timers, interactive map with teleport routes, Abyss bosses, server status & ping. Not a bot or cheat. EN/RU · аддон дл | 2026-11-07 | **31** | ZAYIF | 1 | | — |
-| [candrawidnya23/aion-2-menu-esp](https://github.com/candrawidnya23/aion-2-menu-esp) | Aion 2 cheat menu with ESP wallhack, aimbot, and injector loader — a hobbyist cheat menu for Aion 2 testers exploring bypass and memory dumper researc | 2026-12-01 | **31** | ORTA | 0 | | — |
-| [ShadowSaboteur/Aion-2-ShugoBot-Cheat-Install-Notes](https://github.com/ShadowSaboteur/Aion-2-ShugoBot-Cheat-Install-Notes) | Aion 2 — Aion 2 — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use. | 2026-11-23 | **30** | ORTA | 11 | | — |
-| [afzalansari2910/Aion2-Hidden-Cube-Radar](https://github.com/afzalansari2910/Aion2-Hidden-Cube-Radar) | Detect, track, and navigate to Hidden Cubes in Aion 2 with a lightweight, non-intrusive 3D HUD overlay using passive packet inspection. | 2026-12-01 | **25** | ZAYIF | 5 | | — |
-| [VeterinarianShield25/aion-2-companion-cheat](https://github.com/VeterinarianShield25/aion-2-companion-cheat) | Aion 2 Cheat & Mod Menu Companion — external overlay and profile pack for PC 2026 | 2026-11-27 | **24** | ZAYIF | 12 | | — |
-| [nanhezzb/A2Tools](https://github.com/nanhezzb/A2Tools) | 永恒之塔2 纯视觉防验证一键挂机工具，全新 UI 界面，支持野外、深渊下层，自动挂机、拾取、自动切换角色、防验证码。Aion 2 Pure-Vision Anti-Verification One-Click Botting Tool. Brand-new UI interface. Support | 2026-11-29 | **24** | ZAYIF | 1 | | — |
-| [AION-2-Cheat-Panel/.github](https://github.com/AION-2-Cheat-Panel/.github) | AION 2 Cheat Panel is a Windows cheat menu for the MMORPG with player and mob ESP, Abyss radar, teleport to Nui Statues, speed and flight modifiers, P | 2026-11-05 | **22** | ZAYIF | 0 | | — |
-| [AION2-Scripts/.github](https://github.com/AION2-Scripts/.github) | AION 2 Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized modules, con | 2026-11-18 | **22** | ZAYIF | 0 | | — |
-| [NaxosOne/aion2-group-bot](https://github.com/NaxosOne/aion2-group-bot) |  | 2026-09-17 | **22** | ZAYIF | 1 | | — |
-| [doha1003/sagye-meter-packet-process](https://github.com/doha1003/sagye-meter-packet-process) | Aion 2 packet processor binary — auto-fetched by sagye-meter (v8.0+). Mirror pattern of tmopcode/Aion2-Dps-Meter-Packet-Process. | 2026-06-04 | **22** | ZAYIF | 0 | | — |
-| [ArasHueseyin/aion2-farm-bot](https://github.com/ArasHueseyin/aion2-farm-bot) | Konfigurierbare Windows-App für Kampf- und Sammelrouten mit Klassenprofilen, Vorschau und globalem Stopp-Hotkey. | 2026-10-18 | **21** | ZAYIF | 1 | | — |
-| [Deverror4/sagaws](https://github.com/Deverror4/sagaws) | Aion 2 Chanter bot and Pet Farm tools | 2026-11-06 | **21** | ZAYIF | 1 | | — |
-| [IuryAlmeidaDev/aion2-bot](https://github.com/IuryAlmeidaDev/aion2-bot) | Bot de combate autônomo, targeting e HUD in-game translúcido em C99 Win32 puro para Aion 2. | 2026-10-18 | **21** | ZAYIF | 5 | | — |
-| [logicxking54/aion2-bot](https://github.com/logicxking54/aion2-bot) |  | 2026-03-26 | **21** | ZAYIF | 0 | | — |
-| [Jongmin-Lee-DEV/aion2-boss-timer-bot](https://github.com/Jongmin-Lee-DEV/aion2-boss-timer-bot) | 아이온2 레기온에서 실제 운영한 보스 젠 타이머·참여 랭킹 디스코드 봇 | 2026-11-03 | **20** | ZAYIF | 0 | | — |
-| [byeongyung-dotcom/aion2-kakao-bot](https://github.com/byeongyung-dotcom/aion2-kakao-bot) |  | 2026-10-28 | **20** | ZAYIF | 0 | | — |
-| [sam-t-anderson/Aion-2-fera-discordbot](https://github.com/sam-t-anderson/Aion-2-fera-discordbot) | Fera Bot for Discord & AION 2 | 2026-11-09 | **20** | ZAYIF | 0 | | — |
-| [kectx/aion2-discord-bot](https://github.com/kectx/aion2-discord-bot) |  | 2026-10-21 | **19** | ZAYIF | 1 | | — |
-| [mrcprgt/aion2-timer-bot](https://github.com/mrcprgt/aion2-timer-bot) | Free Discord bot with AION 2 event timers and alerts (JP server, PH time), running on Cloudflare Workers | 2026-10-07 | **19** | ZAYIF | 1 | | — |
-| [songdong7409-creator/aion2-bot-v2](https://github.com/songdong7409-creator/aion2-bot-v2) |  | 2026-06-07 | **19** | ZAYIF | 1 | | — |
-| [Wany917/aether-meter](https://github.com/Wany917/aether-meter) | A clean, game-styled DPS overlay for AION 2. Packet-based meter, per-skill details, fight history, and a community-maintained daily/weekly routine. | 2026-10-16 | **18** | ZAYIF | 2 | | — |
-| [Carmine12328/aion2-discord-bot](https://github.com/Carmine12328/aion2-discord-bot) | Aion 2 Event Notifier bot for Discord (EU Server) with maps and 10min alerts | 2026-10-08 | **17** | ZAYIF | 0 | | — |
-| [HappNJLand/Aion2-Dps-Meter-Packet-Process](https://github.com/HappNJLand/Aion2-Dps-Meter-Packet-Process) | Aion2-Dps-Meter-Packet-Processor | 2026-12-02 | **17** | ZAYIF | 6 | | — |
-| [JianLoong/aion2-timers-bot](https://github.com/JianLoong/aion2-timers-bot) |  | 2026-10-14 | **17** | ZAYIF | 0 | | — |
-| [Kkukku92/aion2-bot](https://github.com/Kkukku92/aion2-bot) |  | 2026-01-12 | **17** | ZAYIF | 0 | | — |
-| [Kyper08/aion2-bot](https://github.com/Kyper08/aion2-bot) |  | 2026-10-19 | **17** | ZAYIF | 0 | | — |
-| [MurasakinoYami/atiel-discord-bot](https://github.com/MurasakinoYami/atiel-discord-bot) | Discord bot for an AION 2 guild community: boss timers, event pings, legions, party voice channels | 2026-10-19 | **17** | ZAYIF | 0 | | — |
-| [RoierNotHere/Aion-2-Helper](https://github.com/RoierNotHere/Aion-2-Helper) | Bot Personal de Aion 2 | 2026-10-24 | **17** | ZAYIF | 0 | | — |
-| [SarunasKir/aion2-event-bot](https://github.com/SarunasKir/aion2-event-bot) |  | 2026-10-20 | **17** | ZAYIF | 0 | | — |
-| [Swellshinider/AcompanION](https://github.com/Swellshinider/AcompanION) | Windows companion for AION 2: passive packet capture and per-character progress tracking | 2026-12-01 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [TaeheeLim/aion2_bot](https://github.com/TaeheeLim/aion2_bot) | discord aion 2 bot | 2026-07-08 | **17** | ZAYIF | 0 | | — |
-| [TaeheeLim/aion2_discord](https://github.com/TaeheeLim/aion2_discord) | AION2 discord bot for gamers | 2026-05-15 | **17** | ZAYIF | 0 | | — |
-| [TheFrenchKix/Aion2Bot](https://github.com/TheFrenchKix/Aion2Bot) |  | 2026-10-20 | **17** | ZAYIF | 0 | | — |
-| [YOONJONGHWAN/aion2-bot](https://github.com/YOONJONGHWAN/aion2-bot) |  | 2026-08-19 | **17** | ZAYIF | 0 | | — |
-| [aion2reminders/reminder-bot](https://github.com/aion2reminders/reminder-bot) | Reminders for certain scheduled Aion 2 events. | 2026-09-27 | **17** | ZAYIF | 0 | | — |
-| [arnosantgaming-jpg/aion2-discord-bot](https://github.com/arnosantgaming-jpg/aion2-discord-bot) |  | 2026-10-19 | **17** | ZAYIF | 0 | | — |
-| [bearzerk7/schatzmeister-reddit-integration](https://github.com/bearzerk7/schatzmeister-reddit-integration) | Read-only Reddit API integration for a private, non-commercial Aion 2 Discord community Bot | 2026-09-28 | **17** | ZAYIF | 0 | | — |
-| [chunma-san/discord-community](https://github.com/chunma-san/discord-community) | A configurable AION 2 Discord community bot with guild areas, events, roles and character profiles. | 2026-10-24 | **17** | ZAYIF | 0 | | — |
-| [cihanmbilgin/aion2-bot](https://github.com/cihanmbilgin/aion2-bot) |  | 2026-12-02 | **17** | ZAYIF | 0 | | — |
-| [dhtngh123/AION2-BOSS-BOT](https://github.com/dhtngh123/AION2-BOSS-BOT) |  | 2026-05-09 | **17** | ZAYIF | 0 | | — |
-| [dogancana/ds-a2-companion](https://github.com/dogancana/ds-a2-companion) | Aion 2 discord bot companion for various cron job tasks. | 2026-10-28 | **17** | ZAYIF | 0 | | — |
-| [gimlolsa1/aion2-bot](https://github.com/gimlolsa1/aion2-bot) |  | 2026-04-13 | **17** | ZAYIF | 0 | | — |
-| [gimlolsa1/aion2-bot1](https://github.com/gimlolsa1/aion2-bot1) |  | 2026-04-13 | **17** | ZAYIF | 0 | | — |
-| [gomes-eric/godfather](https://github.com/gomes-eric/godfather) | Padrinho — Discord bot for the M4F1A legion (Aion 2), controllable through MCP | 2026-11-27 | **17** | ZAYIF | 0 | | — |
-| [goorumtest/aion2-notice-bot](https://github.com/goorumtest/aion2-notice-bot) | AION2 공지/업데이트/CM노트 새 글을 디스코드로 알려주는 봇 | 2026-12-02 | **17** | ZAYIF | 0 | | — |
-| [harrynguon/Scarlet-Meter](https://github.com/harrynguon/Scarlet-Meter) | Scarlet Meter: an AION 2 DPS meter with its own UI on upstream RATmeter's packet pipeline (private) | 2026-11-09 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [hungpv151098/aion2-global-asia-bot](https://github.com/hungpv151098/aion2-global-asia-bot) |  | 2026-10-09 | **17** | ZAYIF | 0 | | — |
-| [iJunnX-lab/aion2-event-bot](https://github.com/iJunnX-lab/aion2-event-bot) |  | 2026-11-10 | **17** | ZAYIF | 0 | | — |
-| [jaaguaar/aion2-glass-meter](https://github.com/jaaguaar/aion2-glass-meter) | Transparent, local DPS meter for Aion 2. No Npcap, no drivers, no data uploads — passive packet reading with built-in Windows APIs. Open source, built | 2026-11-19 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [kadesan/ZENTH-BOT-](https://github.com/kadesan/ZENTH-BOT-) | BOT AION 2 | 2026-11-21 | **17** | ZAYIF | 0 | | — |
-| [lionjelly/aion2-barrier-bot](https://github.com/lionjelly/aion2-barrier-bot) |  | 2026-10-01 | **17** | ZAYIF | 0 | | — |
-| [mimic128/aion2-bot](https://github.com/mimic128/aion2-bot) |  | 2025-11-30 | **17** | ZAYIF | 0 | | — |
-| [namjh0228-ai/aion2-patch-bot](https://github.com/namjh0228-ai/aion2-patch-bot) | AION2 Discord Patch Bot | 2026-07-19 | **17** | ZAYIF | 0 | | — |
-| [oldbear24/aion2bot](https://github.com/oldbear24/aion2bot) | Discord LFG bot for AION 2 (global): cross-server party finder with Components V2 | 2026-11-25 | **17** | ZAYIF | 0 | | — |
-| [xl3lueSkillx/aion2-patchnotes-bot](https://github.com/xl3lueSkillx/aion2-patchnotes-bot) |  | 2026-12-02 | **17** | ZAYIF | 0 | | — |
-| [yiro0/Syncyapper](https://github.com/yiro0/Syncyapper) | Discod bot for aion 2 game sanctuary notification bot system | 2026-12-02 | **17** | ZAYIF | 0 | | — |
-| [yossiloufton-code/aion2-israel-discord-bot](https://github.com/yossiloufton-code/aion2-israel-discord-bot) |  | 2026-09-30 | **17** | ZAYIF | 0 | | — |
-| [8dks/aion2_script](https://github.com/8dks/aion2_script) | K3M2 v50 Python 源码整理版，包含去 QQ/直播广告原版与免认证永久版，附完整运行资源、中文安装说明和 PyInstaller 打包配   置。仅支持 Windows 64 位。 | 2026-08-23 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [afzalansari2910/afzalansari2910.github.io](https://github.com/afzalansari2910/afzalansari2910.github.io) | Detect and track Aion 2 Hidden Cubes in real time with a lightweight 3D navigation HUD overlay using passive packet inspection. | 2026-12-01 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [265ada/aion2-macros](https://github.com/265ada/aion2-macros) | Aion 2 in-game macro sheet: late-game and early-game 4-row slot stacks for all 8 classes, with Taiwan client names and skill icons. | 2026-10-23 | **13** | ZAYIF | 0 | | — |
-| [hazarute/Aion2_Ag_Izleyici](https://github.com/hazarute/Aion2_Ag_Izleyici) | Local network quality monitor for Aion 2 players on Linux (Turkish UI) — latency, jitter, packet loss for game, router and internet side by side. | 2026-12-02 | **13** | ZAYIF | 0 | | — |
-| [laubenjamin/AionDPS](https://github.com/laubenjamin/AionDPS) | Packet reader to calculate user dps in Aion 2 | 2026-10-25 | **13** | ZAYIF | 0 | | — |
-| [mntbliss/aion-2-tracker-dps-meter](https://github.com/mntbliss/aion-2-tracker-dps-meter) | [Aion 2] [DPS Meter] [WPF C# App] Simple packet checks | 2026-10-19 | **13** | ZAYIF | 0 | | — |
-| [us74k5/a2helper](https://github.com/us74k5/a2helper) | Aion2 Helper program designed to simplify the in game macro and provide an overlay for hidden cubes. | 2026-11-29 | **13** | ZAYIF | 0 | | — |
-| [duoluoyuji/Aion2-Global-CN](https://github.com/duoluoyuji/Aion2-Global-CN) | 永恒之塔2 国际服 简繁汉化工具 v0.0.1 \| 英文入口 · 日文入口 × 简体 · 繁体，免费开源，严禁倒卖 | 2026-11-26 | **12** | ZAYIF | 23 | | — |
-| [7owen/aion2-script](https://github.com/7owen/aion2-script) |  | 2026-06-03 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [prxmrrr/ShugoGG-AutoLauncher](https://github.com/prxmrrr/ShugoGG-AutoLauncher) | Script that automatically runs the Shugo.gg companion app when Aion 2 is opened, and closes it when Aion 2 is closed. | 2026-10-24 | **5** | ZAYIF | 0 | | — |
-| [AION-2-Scripts/.github](https://github.com/AION-2-Scripts/.github) | AION 2 Scripts for class builds, skill rotations, cooldown references, gear planning, dungeon preparation, PvP tracking, and character progression too | 2026-11-15 | **3** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [AION-2-Skinchanger/.github](https://github.com/AION-2-Skinchanger/.github) | AION 2 Skinchanger is a Windows cosmetic tool that lets you preview and apply costumes, wings, weapon skins, pets, and emotes across every character o | 2026-11-09 | **1** | ZAYIF | 0 | | — |
-
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **hasnainsaleh450-cmyk/aion2-menu** — *Cheat Menu (Aion 2, ÖZGÜN)*: Aion 2 hile menüsü — aimbot/ESP/wallhack paketi; yeni KMMO'da gün-1 hile çıkışının örneği.
 
 ## ML:封包|s50..199
 
@@ -209671,7 +209619,6 @@
 - **DrNseven/D3D11-Aimbot-Warframe** — *Hile (Warframe, D3D11, ÖZGÜN)*: Warframe D3D11 AIMBOT — grafik API katmanında (hook'lu render) yakalama + aim! engine-level hilenin ders kitabı örneği.
 - **pa1n-dev/nixware_x64** — *Hile (Garry's Mod, ÖZGÜN)*: nixware x64 — GMod hilesi; Source engine x64 döneminin hile örneği.
 - **sevenfyre/Colorant** — *Hile (Valorant, Colorbot, ÖZGÜN)*: Colorant — Valorant COLOR aimbot + triggerbot: piksel rengine göre nişan; memory erişimi gerektirmeyen (ve bu yüzden zor tespit edilen) yeni nesil yaklaşım.
-- **Qinqing1999/yolov5-tensorrt-aimbot** — *AI AIMBOT (YOLOv5 TensorRT, CN, ÖZGÜN)*: FPS AI aim-assist çerçevesi (84 dosya) — CN'den TensorRT-optimize AI hile; sunone ailesinin bağımsız akrabası.
 
 ## ML:P:传奇+打金
 
@@ -211426,7 +211373,6 @@
 ### Elle-Analiz Notları (araştırmacı değerlendirmesi)
 
 - **AlSch092/The-X.ploit.-Files** — *Exploit Dokümantasyonu (ToS, ÖZGÜN)*: Tree of Savior yüksek/düşük seviye exploit dökümanları — hangi açıkların nasıl sömürüldüğünün ansiklopedisi.
-- **Maotalis/Educational-Game-Cheats** — *EĞİTİM SETİ (ÖZGÜN)*: Eğitsel oyun hileleri demo kodu (113 dosya) — 'öğrenmek için hile yaz' kültürü.
 
 ## TERİM:"game hack"|s10..49
 
@@ -212782,7 +212728,6 @@
 - **ai-aimbot/AIMr** — *AI Aimbot (Çoklu Oyun, ÖZGÜN)*: AIMr — Fortnite/Valorant/CS2 için 'en iyi AI aimbot'! Görüntü tanıma tabanlı; zeyad-mansour/lunar ile aynı yeni nesil AI hile ailesi.
 - **LegendaryGaoZheng/Cross-Game-Recoil-Control** — *Hile (Delta Force, CN, ÖZGÜN)*: 跨平台压枪脚本 — CN sahne! 'Ana akım anti-cheat sistemlerini atlatan' çok oyunlu recoil kontrolü; Delta Force (三角洲) için.
 - **SunOner/sunone_aimbot** — *AI AIMBOT (KANON!, 57 güç)*: sunone_aimbot — TÜM FPS oyunları için AI aimbot (aktif, YOLOv8+TensorRT)! Ekran-yakalama tabanlı; AC-friend mimarinin en olgun örneği. sunone-aimbot-2'nin atası.
-- **Qinqing1999/yolov5-tensorrt-aimbot** — *AI AIMBOT (YOLOv5 TensorRT, CN, ÖZGÜN)*: FPS AI aim-assist çerçevesi (84 dosya) — CN'den TensorRT-optimize AI hile; sunone ailesinin bağımsız akrabası.
 
 ## CODE:hackshield bypass
 
@@ -214146,10 +214091,6 @@
 | [stokbrot/CSGO-Multihack](https://github.com/stokbrot/CSGO-Multihack) | basically soem stuff i have on my pc (Probably i didn't make those ) | 2021-12-27 | **8** | ZAYIF | 2 | | — |
 | [valorve/csgo-internal](https://github.com/valorve/csgo-internal) | Full-featured multihack for Counter Strike: Global Offensive | 2023-12-21 | **8** | ZAYIF | 2 | | — |
 
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **PadureanDaniel/C4US-Metin2** — *Multihack (Metin2 C4US kaynak!, ÖZGÜN)*: C4US.pl Metin2 multihack KAYNAK KODU (60 dosya) — TR/PL sahnesinin efsane multihack'inin orijinal kaynağı.
-
 ## 4Story
 
 **Bulunan repo sayısı: 46** | En yüksek güç puanı: **35** | EFSANE: 0 | GÜÇLÜ: 0
@@ -214471,10 +214412,6 @@
 | [Wolf49406/ShellJector](https://github.com/Wolf49406/ShellJector) | Manual map shellcode (aka byte array) injector | 2024-12-20 | **22** | ZAYIF | 84 | | — |
 | [daijro/hazetunnel](https://github.com/daijro/hazetunnel) | 🔮 Vindicate non-organic web traffic via MITM proxy | 2024-07-15 | **22** | ZAYIF | 91 | | — |
 | [shadowctrl/crypto-miner](https://github.com/shadowctrl/crypto-miner) | A automated monero mining (injector) scripts which mines monero for you in targeted system | 2024-07-29 | **22** | ZAYIF | 81 | | — |
-
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **retrooper/packetevents** — *PROTOKOL KÜTÜPHANESİ (Minecraft, KANON, ARAÇ)*: packetevents — Minecraft protokol kütüphanesi; paket-seviyesi plugin'lerin (bot + AC) ortak zemini.
 
 ## CODE:冒险岛 外挂
 
@@ -216684,7 +216621,6 @@
 ### Elle-Analiz Notları (araştırmacı değerlendirmesi)
 
 - **EternityX/DEADCELL-CSGO** — *EFSANE Hile (CS:GO, ÖZGÜN)*: DEADCELL — CS:GO hilesinin TAM KAYNAĞI! Internal cheat'in tüm bileşenleri (hooks/ESP/aim); 'full source' ibaresiyle.
-- **aidenybai/bippy** — *REACT HACK (meşru, ARAÇ)*: bippy — React internals'ı hackleme rehberi; oyun-dışı ama 'hack' teriminin meşru kullanım örneği (gürültü filtresi testi).
 
 ## Last Chaos
 
@@ -217406,6 +217342,51 @@
 | [wingrez/WinminePlugin](https://github.com/wingrez/WinminePlugin) | 经典扫雷游戏外挂 | 2019-07-12 | **19** | ZAYIF | 0 | | — |
 | [zhongdeming428/WechatGameHelper](https://github.com/zhongdeming428/WechatGameHelper) | 微信小游戏外挂 | 2018-01-29 | **19** | ZAYIF | 0 | | — |
 
+## Zhu Xian / Jade Dynasty
+
+**Bulunan repo sayısı: 33** | En yüksek güç puanı: **40** | EFSANE: 0 | GÜÇLÜ: 0
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [redasm-dev/redasm](https://api.github.com/repos/redasm-dev/redasm) | The Open Source Disassembler | 2026-11-26 | **40** | ORTA | 1839 | | — |
+| [TomHarte/CLK](https://api.github.com/repos/TomHarte/CLK) | A latency-hating emulator of: the Acorn Electron, BBC Micro and Archimedes, Amstrad CPC, Apple II/II+/IIe, IIgs and early Macintosh, Atari 2600 and ST | 2026-12-01 | **36** | ZAYIF | 1158 | | — |
+| [EremusOne/ESPectrum](https://api.github.com/repos/EremusOne/ESPectrum) | A Sinclair ZX spectrum 48K, 128K, +2A, +3, Pentagon 128, Microdigital TK90X and TK95 emulator running on the Espressif ESP32 SoC | 2026-03-01 | **33** | ZAYIF | 362 | | — |
+| [atomic14/esp32-zxspectrum](https://api.github.com/repos/atomic14/esp32-zxspectrum) | This is the firmware for the ESP32 Rainbow project - an ESP32 based ZX Spectrum Emulator. | 2025-09-09 | **33** | ZAYIF | 73 | | — |
+| [sneklyudov/ZXSJ](https://github.com/sneklyudov/ZXSJ) | ZXSJ - World of Jade Dynasty Emulator Project | 2025-10-09 | **33** | ZAYIF | 0 | | — |
+| [cuongpzo/trutien_zhuxian_edit_elements](https://github.com/cuongpzo/trutien_zhuxian_edit_elements) |  | ? | **30** | ZAYIF | 0 | | — |
+| [lambdamikel/LambdaSpeak](https://github.com/lambdamikel/LambdaSpeak) | LambdaSpeak - A Next-Generation Speech Synthesizer for the Amstrad (Schneider) CPC, Sinclair ZX Spectrum, and Multitech Microprofessor | 2026-10-17 | **30** | ZAYIF | 13 | | — |
+| [winyannainghtut/zhuxian](https://github.com/winyannainghtut/zhuxian) |  | ? | **30** | ZAYIF | 0 | | — |
+| [chernandezba/zesarux](https://api.github.com/repos/chernandezba/zesarux) | ZEsarUX - ZX Second-Emulator And Released for UniX | 2026-11-30 | **29** | ZAYIF | 445 | | — |
+| [zxinfo-diy-electronics/zx-talkman](https://github.com/zxinfo-diy-electronics/zx-talkman) | DIY Speech Interface for ZX Spectrum & ZX81 published in Ny Elektronik 1984 issue 10 page 36 | 2026-04-14 | **27** | ZAYIF | 4 | | — |
+| [r-lyeh/Spectral](https://api.github.com/repos/r-lyeh/Spectral) | ZX Spectrum emulator for Windows, Linux and MacOS. | 2026-11-26 | **25** | ZAYIF | 84 | | — |
+| [raydac/zxpoly](https://api.github.com/repos/raydac/zxpoly) | a multi-CPU ZX-Spectrum 128 concept platform | 2026-12-01 | **24** | ZAYIF | 112 | | — |
+| [EngstromJimmy/ZXSpectrum](https://api.github.com/repos/EngstromJimmy/ZXSpectrum) | Due to popular demand I have added my ZX Spectrum emulator | 2026-06-12 | **23** | ZAYIF | 103 | | — |
+| [MartianGirl/SpecIde](https://api.github.com/repos/MartianGirl/SpecIde) | Let's try something with SFML. | 2025-11-30 | **20** | ZAYIF | 67 | | — |
+| [TheJare/stardust-48k](https://api.github.com/repos/TheJare/stardust-48k) | Reverse engineered source for the 1987 Sinclair Spectrum game "Stardust" | 2017-12-10 | **20** | ZAYIF | 55 | | — |
+| [Alvaromah/spectral](https://api.github.com/repos/Alvaromah/spectral) | AI agents write ZX Spectrum 48K games — zxs CLI + MCP server over a headless emulator, with screen OCR, source-level debugging and a hang watchdog. Ga | 2026-07-24 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [ZX-Organization/ZXNoter](https://api.github.com/repos/ZX-Organization/ZXNoter) | This is a MusicGame MapEditor,welcome for use! | 2026-01-15 | **18** | GÜRÜLTÜ/İLGİSİZ | 4 | | — |
+| [dpt/The-Great-Escape](https://api.github.com/repos/dpt/The-Great-Escape) | Classic ZX Spectrum game "The Great Escape" reverse engineered | 2024-01-22 | **18** | GÜRÜLTÜ/İLGİSİZ | 91 | | — |
+| [remogatto/gospeccy](https://api.github.com/repos/remogatto/gospeccy) | A ZX Spectrum Emulator written in Go | 2023-12-15 | **18** | GÜRÜLTÜ/İLGİSİZ | 128 | | — |
+| [rodrigorc/raze](https://api.github.com/repos/rodrigorc/raze) | R.A.Z.E. A ZX Spectrum Emulator | 2026-09-27 | **17** | GÜRÜLTÜ/İLGİSİZ | 47 | | — |
+| [ruguevara/zx-reaper](https://api.github.com/repos/ruguevara/zx-reaper) | ZX-REAPER: Retro Engineer Anything, Port Everywhere Rightnow. Agent harness for byte-exact ZX Spectrum game reverse engineering | 2026-11-02 | **17** | GÜRÜLTÜ/İLGİSİZ | 15 | | — |
+| [rustzx/rustzx](https://api.github.com/repos/rustzx/rustzx) | ZX Spectrum emulator written in Rust | 2026-07-29 | **17** | GÜRÜLTÜ/İLGİSİZ | 221 | | — |
+| [jsanchezv/JSpeccy](https://api.github.com/repos/jsanchezv/JSpeccy) | A multiplatform ZX Spectrum emulator written in Java | 2026-03-25 | **16** | GÜRÜLTÜ/İLGİSİZ | 74 | | — |
+| [nzeemin/skoolkit-game-revs](https://api.github.com/repos/nzeemin/skoolkit-game-revs) | Reverse engineering games using SkoolKit | 2026-11-02 | **16** | GÜRÜLTÜ/İLGİSİZ | 17 | | — |
+| [sdima1357/specci48](https://api.github.com/repos/sdima1357/specci48) | stm32f103c8t6 spectrum emulator | 2020-12-20 | **16** | GÜRÜLTÜ/İLGİSİZ | 46 | | — |
+| [strander-db/jd-wine-patch](https://github.com/strander-db/jd-wine-patch) | Patch for Jade Dynasty Classic (or at least Lumen server version) to run on Wine/Proton | 2026-06-26 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [busterscruggsong/maoyan_zhuxian](https://github.com/busterscruggsong/maoyan_zhuxian) |  | ? | **13** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [kmatveev/zx-fred-reveng](https://api.github.com/repos/kmatveev/zx-fred-reveng) | Reverse engineering and optimizations for game Fred for ZX Spectrum | 2025-07-27 | **11** | GÜRÜLTÜ/İLGİSİZ | 13 | | — |
+| [dpt/ChaseHQ](https://api.github.com/repos/dpt/ChaseHQ) | Chase H.Q. for ZX Spectrum — reverse-engineered and reconstructed in portable C | 2026-11-17 | **10** | GÜRÜLTÜ/İLGİSİZ | 38 | | — |
+| [govige4646-gif/3145608718-zhuxian](https://api.github.com/repos/govige4646-gif/3145608718-zhuxian) | ACS1 MOD \| 诛仙青云志 v1.09 | 2026-12-08 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Johnny0710/JadeDynasty](https://github.com/Johnny0710/JadeDynasty) | Perfect World & Jade Dynasty Game server management | 2018-10-02 | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [Saxabar/NEXTflix](https://api.github.com/repos/Saxabar/NEXTflix) | Games menu for the ZX Spectrum Next: list, preview pictures, joystick, starts .nex .snx .sna .tap BASIC and Z-machine games. Freeware. | 2026-10-25 | **3** | GÜRÜLTÜ/İLGİSİZ | 3 | | — |
+| [simon-frankau/head-over-heels](https://api.github.com/repos/simon-frankau/head-over-heels) | A reverse-engineering of the classic isometric ZX Spectrum game "Head Over Heels" | 2017-06-28 | **3** | GÜRÜLTÜ/İLGİSİZ | 32 | | — |
+
+### Elle-Analiz Notları (araştırmacı değerlendirmesi)
+
+- **cuongpzo/trutien_zhuxian_edit_elements** — *İstemci (Zhu Xian)*: Chân Tiên (Zhu Xian VN) element editörü — Vietnam PS sahnesi.
+- **winyannainghtut/zhuxian** — *İstemci (Zhu Xian)*: Zhu Xian (Myanmar sahnesi) — KMMO'nun SEA yayılımı.
+
 ## Axie Infinity
 
 **Bulunan repo sayısı: 32** | En yüksek güç puanı: **36** | EFSANE: 0 | GÜÇLÜ: 0
@@ -217608,50 +217589,6 @@
 | [Sparkolcover/DayZ-Wallhack](https://github.com/Sparkolcover/DayZ-Wallhack) | {title} is a feature-rich third-party modification project for {DayZ Wallhack}. | 2026-11-29 | **11** | ZAYIF | 0 | | — |
 | [anas1412/CS2Denizen](https://github.com/anas1412/CS2Denizen) | CS2 one byte wallhack for Linux written in Go UNDETECTED | 2026-05-28 | **9** | ZAYIF | 0 | | — |
 | [root44xs1/r4](https://github.com/root44xs1/r4) | r4 | 2024-10-31 | **7** | ZAYIF | 1 | | — |
-
-## Zhu Xian / Jade Dynasty
-
-**Bulunan repo sayısı: 32** | En yüksek güç puanı: **40** | EFSANE: 0 | GÜÇLÜ: 0
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [redasm-dev/redasm](https://api.github.com/repos/redasm-dev/redasm) | The Open Source Disassembler | 2026-11-26 | **40** | ORTA | 1839 | | — |
-| [TomHarte/CLK](https://api.github.com/repos/TomHarte/CLK) | A latency-hating emulator of: the Acorn Electron, BBC Micro and Archimedes, Amstrad CPC, Apple II/II+/IIe, IIgs and early Macintosh, Atari 2600 and ST | 2026-12-01 | **36** | ZAYIF | 1158 | | — |
-| [EremusOne/ESPectrum](https://api.github.com/repos/EremusOne/ESPectrum) | A Sinclair ZX spectrum 48K, 128K, +2A, +3, Pentagon 128, Microdigital TK90X and TK95 emulator running on the Espressif ESP32 SoC | 2026-03-01 | **33** | ZAYIF | 362 | | — |
-| [atomic14/esp32-zxspectrum](https://api.github.com/repos/atomic14/esp32-zxspectrum) | This is the firmware for the ESP32 Rainbow project - an ESP32 based ZX Spectrum Emulator. | 2025-09-09 | **33** | ZAYIF | 73 | | — |
-| [sneklyudov/ZXSJ](https://github.com/sneklyudov/ZXSJ) | ZXSJ - World of Jade Dynasty Emulator Project | 2025-10-09 | **33** | ZAYIF | 0 | | — |
-| [cuongpzo/trutien_zhuxian_edit_elements](https://github.com/cuongpzo/trutien_zhuxian_edit_elements) |  | ? | **30** | ZAYIF | 0 | | — |
-| [lambdamikel/LambdaSpeak](https://github.com/lambdamikel/LambdaSpeak) | LambdaSpeak - A Next-Generation Speech Synthesizer for the Amstrad (Schneider) CPC, Sinclair ZX Spectrum, and Multitech Microprofessor | 2026-10-17 | **30** | ZAYIF | 13 | | — |
-| [winyannainghtut/zhuxian](https://github.com/winyannainghtut/zhuxian) |  | ? | **30** | ZAYIF | 0 | | — |
-| [chernandezba/zesarux](https://api.github.com/repos/chernandezba/zesarux) | ZEsarUX - ZX Second-Emulator And Released for UniX | 2026-11-30 | **29** | ZAYIF | 445 | | — |
-| [zxinfo-diy-electronics/zx-talkman](https://github.com/zxinfo-diy-electronics/zx-talkman) | DIY Speech Interface for ZX Spectrum & ZX81 published in Ny Elektronik 1984 issue 10 page 36 | 2026-04-14 | **27** | ZAYIF | 4 | | — |
-| [r-lyeh/Spectral](https://api.github.com/repos/r-lyeh/Spectral) | ZX Spectrum emulator for Windows, Linux and MacOS. | 2026-11-26 | **25** | ZAYIF | 84 | | — |
-| [raydac/zxpoly](https://api.github.com/repos/raydac/zxpoly) | a multi-CPU ZX-Spectrum 128 concept platform | 2026-12-01 | **24** | ZAYIF | 112 | | — |
-| [EngstromJimmy/ZXSpectrum](https://api.github.com/repos/EngstromJimmy/ZXSpectrum) | Due to popular demand I have added my ZX Spectrum emulator | 2026-06-12 | **23** | ZAYIF | 103 | | — |
-| [MartianGirl/SpecIde](https://api.github.com/repos/MartianGirl/SpecIde) | Let's try something with SFML. | 2025-11-30 | **20** | ZAYIF | 67 | | — |
-| [TheJare/stardust-48k](https://api.github.com/repos/TheJare/stardust-48k) | Reverse engineered source for the 1987 Sinclair Spectrum game "Stardust" | 2017-12-10 | **20** | ZAYIF | 55 | | — |
-| [Alvaromah/spectral](https://api.github.com/repos/Alvaromah/spectral) | AI agents write ZX Spectrum 48K games — zxs CLI + MCP server over a headless emulator, with screen OCR, source-level debugging and a hang watchdog. Ga | 2026-07-24 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [ZX-Organization/ZXNoter](https://api.github.com/repos/ZX-Organization/ZXNoter) | This is a MusicGame MapEditor,welcome for use! | 2026-01-15 | **18** | GÜRÜLTÜ/İLGİSİZ | 4 | | — |
-| [dpt/The-Great-Escape](https://api.github.com/repos/dpt/The-Great-Escape) | Classic ZX Spectrum game "The Great Escape" reverse engineered | 2024-01-22 | **18** | GÜRÜLTÜ/İLGİSİZ | 91 | | — |
-| [remogatto/gospeccy](https://api.github.com/repos/remogatto/gospeccy) | A ZX Spectrum Emulator written in Go | 2023-12-15 | **18** | GÜRÜLTÜ/İLGİSİZ | 128 | | — |
-| [rodrigorc/raze](https://api.github.com/repos/rodrigorc/raze) | R.A.Z.E. A ZX Spectrum Emulator | 2026-09-27 | **17** | GÜRÜLTÜ/İLGİSİZ | 47 | | — |
-| [ruguevara/zx-reaper](https://api.github.com/repos/ruguevara/zx-reaper) | ZX-REAPER: Retro Engineer Anything, Port Everywhere Rightnow. Agent harness for byte-exact ZX Spectrum game reverse engineering | 2026-11-02 | **17** | GÜRÜLTÜ/İLGİSİZ | 15 | | — |
-| [rustzx/rustzx](https://api.github.com/repos/rustzx/rustzx) | ZX Spectrum emulator written in Rust | 2026-07-29 | **17** | GÜRÜLTÜ/İLGİSİZ | 221 | | — |
-| [jsanchezv/JSpeccy](https://api.github.com/repos/jsanchezv/JSpeccy) | A multiplatform ZX Spectrum emulator written in Java | 2026-03-25 | **16** | GÜRÜLTÜ/İLGİSİZ | 74 | | — |
-| [nzeemin/skoolkit-game-revs](https://api.github.com/repos/nzeemin/skoolkit-game-revs) | Reverse engineering games using SkoolKit | 2026-11-02 | **16** | GÜRÜLTÜ/İLGİSİZ | 17 | | — |
-| [sdima1357/specci48](https://api.github.com/repos/sdima1357/specci48) | stm32f103c8t6 spectrum emulator | 2020-12-20 | **16** | GÜRÜLTÜ/İLGİSİZ | 46 | | — |
-| [strander-db/jd-wine-patch](https://github.com/strander-db/jd-wine-patch) | Patch for Jade Dynasty Classic (or at least Lumen server version) to run on Wine/Proton | 2026-06-26 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [busterscruggsong/maoyan_zhuxian](https://github.com/busterscruggsong/maoyan_zhuxian) |  | ? | **13** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [kmatveev/zx-fred-reveng](https://api.github.com/repos/kmatveev/zx-fred-reveng) | Reverse engineering and optimizations for game Fred for ZX Spectrum | 2025-07-27 | **11** | GÜRÜLTÜ/İLGİSİZ | 13 | | — |
-| [dpt/ChaseHQ](https://api.github.com/repos/dpt/ChaseHQ) | Chase H.Q. for ZX Spectrum — reverse-engineered and reconstructed in portable C | 2026-11-17 | **10** | GÜRÜLTÜ/İLGİSİZ | 38 | | — |
-| [Johnny0710/JadeDynasty](https://github.com/Johnny0710/JadeDynasty) | Perfect World & Jade Dynasty Game server management | 2018-10-02 | **7** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Saxabar/NEXTflix](https://api.github.com/repos/Saxabar/NEXTflix) | Games menu for the ZX Spectrum Next: list, preview pictures, joystick, starts .nex .snx .sna .tap BASIC and Z-machine games. Freeware. | 2026-10-25 | **3** | GÜRÜLTÜ/İLGİSİZ | 3 | | — |
-| [simon-frankau/head-over-heels](https://api.github.com/repos/simon-frankau/head-over-heels) | A reverse-engineering of the classic isometric ZX Spectrum game "Head Over Heels" | 2017-06-28 | **3** | GÜRÜLTÜ/İLGİSİZ | 32 | | — |
-
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **cuongpzo/trutien_zhuxian_edit_elements** — *İstemci (Zhu Xian)*: Chân Tiên (Zhu Xian VN) element editörü — Vietnam PS sahnesi.
-- **winyannainghtut/zhuxian** — *İstemci (Zhu Xian)*: Zhu Xian (Myanmar sahnesi) — KMMO'nun SEA yayılımı.
 
 ## CODE:koxp language:csharp
 
@@ -218463,11 +218400,6 @@
 | [ksky521/wechat-jump-game-hack](https://github.com/ksky521/wechat-jump-game-hack) | 微信「跳一跳」游戏作弊器 | 2018-01-12 | **37** | ORTA | 59 | | — |
 | [scen/ionlib](https://github.com/scen/ionlib) | c++11 reverse engineering library. bootstraps common tasks in game hacking and reverse engineering | 2014-01-15 | **37** | ZAYIF | 50 | | — |
 | [rsyhack/rxce-colour-prediction-game-hack](https://github.com/rsyhack/rxce-colour-prediction-game-hack) |  | 2024-06-01 | **34** | ORTA | 51 | | — |
-
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **kiocode/IL2CPPBaseByKio** — *BASE (IL2CPP Unity, KANON, ARAÇ)*: Kio'nun IL2CPP Unity oyunları için hile base'i (105 dosya) — Unity mobil hile geliştirmenin standart şablonu.
-- **erfg12/CSharp-Game-Trainers** — *Trainer Koleksiyonu (C#, ÖZGÜN)*: C# PC oyun trainer'ları koleksiyonu (80 dosya) — çok oyunlu trainer şablonu.
 
 ## TERİM:packet-bot|indie
 
@@ -219906,11 +219838,6 @@
 | [l0667781-sudo/reversing-labs-sandbox](https://github.com/l0667781-sudo/reversing-labs-sandbox) | Advanced Memory Manipulation Trainer 2026 for Game Hacking Education | 2026-12-02 | **39** | ORTA | 55 | | — |
 | [scen/ionlib](https://github.com/scen/ionlib) | c++11 reverse engineering library. bootstraps common tasks in game hacking and reverse engineering | 2014-01-15 | **37** | ZAYIF | 50 | | — |
 
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **kiocode/IL2CPPBaseByKio** — *BASE (IL2CPP Unity, KANON, ARAÇ)*: Kio'nun IL2CPP Unity oyunları için hile base'i (105 dosya) — Unity mobil hile geliştirmenin standart şablonu.
-- **erfg12/CSharp-Game-Trainers** — *Trainer Koleksiyonu (C#, ÖZGÜN)*: C# PC oyun trainer'ları koleksiyonu (80 dosya) — çok oyunlu trainer şablonu.
-
 ## TERİM:overlay|indie
 
 **Bulunan repo sayısı: 21** | En yüksek güç puanı: **35** | EFSANE: 0 | GÜÇLÜ: 0
@@ -220396,6 +220323,32 @@
 - **rxjh-emu/server** — *Sunucu Emülatörü*: Yulgang (Scion of Fate) açık kaynak sunucu emülatörü — 热血江湖 sahnesi.
 - **mMellowz/rxjhemu** — *Sunucu Emülatörü*: Yulgang sunucu emülatörü (alternatif).
 
+## Zhu Xian / 诛仙
+
+**Bulunan repo sayısı: 19** | En yüksek güç puanı: **19** | EFSANE: 0 | GÜÇLÜ: 0
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [jinyinpeng/zhuxian-idle](https://github.com/jinyinpeng/zhuxian-idle) | 诛仙问道 · 挂机修仙：纯前端 HTML5 竖屏挂机游戏（无构建、无依赖） | 2026-09-27 | **19** | ZAYIF | 0 | | — |
+| [govige4646-gif/3145608718-zhuxian](https://api.github.com/repos/govige4646-gif/3145608718-zhuxian) | ACS1 MOD \| 诛仙青云志 v1.09 | 2026-12-08 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [BiLboBaGGinss/ZhuXianMidiPlayer](https://github.com/BiLboBaGGinss/ZhuXianMidiPlayer) | 诛仙世界自动演奏 | 2024-12-28 | **5** | ZAYIF | 4 | | — |
+| [massimowei/ok-ZhuXian-World](https://github.com/massimowei/ok-ZhuXian-World) | 诛仙世界工具箱 | 2026-02-01 | **5** | ZAYIF | 4 | | — |
+| [XueQi-Lu/zhuxian-characters](https://github.com/XueQi-Lu/zhuxian-characters) | 《诛仙》陆雪琪 / 碧瑶 / 张小凡 角色蒸馏：Agent Skill 包 + SillyTavern 角色卡（同人二创，非官方） | 2026-11-23 | **4** | ZAYIF | 0 | | — |
+| [myonlystarWang/zx_calculate_damage](https://github.com/myonlystarWang/zx_calculate_damage) | calculate damage of zhuxian3 game  诛仙3伤害计算 | 2024-03-30 | **4** | ZAYIF | 0 | | — |
+| [BiLboBaGGinss/ZhuXianFishingMaster](https://github.com/BiLboBaGGinss/ZhuXianFishingMaster) | 诛仙世界-赛文钓鱼大师 | 2025-02-14 | **3** | ZAYIF | 3 | | — |
+| [chunjie008/zhuxiandiaoyu](https://github.com/chunjie008/zhuxiandiaoyu) | 诛仙世界钓鱼 | 2025-02-06 | **3** | ZAYIF | 1 | | — |
+| [dongriji/ZhuXianSkillSimulator](https://github.com/dongriji/ZhuXianSkillSimulator) | 《诛仙3》19职业技能加点模拟器 | 2019-02-10 | **3** | ZAYIF | 2 | | — |
+| [frandy820/zhuxian-sequel](https://github.com/frandy820/zhuxian-sequel) | 诛仙续作（AI 辅助同人续写·130章完结·约55万字）——卷残铃/断剑/巫疆/归墟/渡，非官方，仅供交流 | 2026-11-10 | **3** | ZAYIF | 1 | | — |
+| [Awful-Leo/zhuxian_zhenling](https://github.com/Awful-Leo/zhuxian_zhenling) | 诛仙阵灵筛选 | 2019-05-31 | **1** | ZAYIF | 0 | | — |
+| [QiusHosens/zhuxian_dati](https://github.com/QiusHosens/zhuxian_dati) | 诛仙答题器，温泉加文曲试炼 | 2020-10-30 | **1** | ZAYIF | 0 | | — |
+| [Timess/ZhuXian-Dump](https://github.com/Timess/ZhuXian-Dump) | ZhuXian Dump 诛仙世界 Dump | 2024-10-21 | **1** | ZAYIF | 0 | | — |
+| [iuvei/ZhuXian](https://github.com/iuvei/ZhuXian) | Spare time to imitate the website of ”诛仙“ | 2016-11-09 | **1** | ZAYIF | 0 | | — |
+| [landandan/zhuxianzhenfa](https://github.com/landandan/zhuxianzhenfa) | 诛仙3-----阵法模拟器 | 2016-12-14 | **1** | ZAYIF | 0 | | — |
+| [lzy1677/ZhuXian_DamageCalculator](https://github.com/lzy1677/ZhuXian_DamageCalculator) | 诛仙世界伤害计算器 | 2025-05-08 | **1** | ZAYIF | 0 | | — |
+| [qy698821/zhuxianPlay](https://github.com/qy698821/zhuxianPlay) | 诛仙演奏系统小脚本 | 2025-01-03 | **1** | ZAYIF | 0 | | — |
+| [starrrrgazer/zhuxian-cards](https://github.com/starrrrgazer/zhuxian-cards) | 计算诛仙世界S3-丹青绘灵卡牌不同组合的花费以及带来的收益 | 2025-12-31 | **1** | ZAYIF | 0 | | — |
+| [vaner9898/zhuxian](https://github.com/vaner9898/zhuxian) | 原生js实现诛仙首页 | 2016-12-15 | **1** | ZAYIF | 0 | | — |
+
 ## Face of Mankind
 
 **Bulunan repo sayısı: 18** | En yüksek güç puanı: **34** | EFSANE: 0 | GÜÇLÜ: 0
@@ -220575,31 +220528,6 @@
 | [valorant-radar-fj16/.github](https://github.com/valorant-radar-fj16/.github) | Valorant Radar \| wallhack + triggerbot — Best Valorant radar with wallhack and triggerbot. Safe & Undetected. | 2026-09-05 | **25** | ZAYIF | 0 | | — |
 | [cs2-aim-assist-hv51/.github](https://github.com/cs2-aim-assist-hv51/.github) | CS2 aim assist \| triggerbot + wallhack — Best CS/CS2 aim assist with triggerbot and wallhack. Safe & Undetected. | 2026-09-12 | **24** | ZAYIF | 0 | | — |
 | [hellloim/CS-GO-esp](https://github.com/hellloim/CS-GO-esp) | This cool wallhack (ESP) is made for CSGO in C++. It's completely free to use. You can take the code and use it in your multihack or make improvements | 2023-09-03 | **10** | ZAYIF | 2 | | — |
-
-## Zhu Xian / 诛仙
-
-**Bulunan repo sayısı: 18** | En yüksek güç puanı: **19** | EFSANE: 0 | GÜÇLÜ: 0
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [jinyinpeng/zhuxian-idle](https://github.com/jinyinpeng/zhuxian-idle) | 诛仙问道 · 挂机修仙：纯前端 HTML5 竖屏挂机游戏（无构建、无依赖） | 2026-09-27 | **19** | ZAYIF | 0 | | — |
-| [BiLboBaGGinss/ZhuXianMidiPlayer](https://github.com/BiLboBaGGinss/ZhuXianMidiPlayer) | 诛仙世界自动演奏 | 2024-12-28 | **5** | ZAYIF | 4 | | — |
-| [massimowei/ok-ZhuXian-World](https://github.com/massimowei/ok-ZhuXian-World) | 诛仙世界工具箱 | 2026-02-01 | **5** | ZAYIF | 4 | | — |
-| [XueQi-Lu/zhuxian-characters](https://github.com/XueQi-Lu/zhuxian-characters) | 《诛仙》陆雪琪 / 碧瑶 / 张小凡 角色蒸馏：Agent Skill 包 + SillyTavern 角色卡（同人二创，非官方） | 2026-11-23 | **4** | ZAYIF | 0 | | — |
-| [myonlystarWang/zx_calculate_damage](https://github.com/myonlystarWang/zx_calculate_damage) | calculate damage of zhuxian3 game  诛仙3伤害计算 | 2024-03-30 | **4** | ZAYIF | 0 | | — |
-| [BiLboBaGGinss/ZhuXianFishingMaster](https://github.com/BiLboBaGGinss/ZhuXianFishingMaster) | 诛仙世界-赛文钓鱼大师 | 2025-02-14 | **3** | ZAYIF | 3 | | — |
-| [chunjie008/zhuxiandiaoyu](https://github.com/chunjie008/zhuxiandiaoyu) | 诛仙世界钓鱼 | 2025-02-06 | **3** | ZAYIF | 1 | | — |
-| [dongriji/ZhuXianSkillSimulator](https://github.com/dongriji/ZhuXianSkillSimulator) | 《诛仙3》19职业技能加点模拟器 | 2019-02-10 | **3** | ZAYIF | 2 | | — |
-| [frandy820/zhuxian-sequel](https://github.com/frandy820/zhuxian-sequel) | 诛仙续作（AI 辅助同人续写·130章完结·约55万字）——卷残铃/断剑/巫疆/归墟/渡，非官方，仅供交流 | 2026-11-10 | **3** | ZAYIF | 1 | | — |
-| [Awful-Leo/zhuxian_zhenling](https://github.com/Awful-Leo/zhuxian_zhenling) | 诛仙阵灵筛选 | 2019-05-31 | **1** | ZAYIF | 0 | | — |
-| [QiusHosens/zhuxian_dati](https://github.com/QiusHosens/zhuxian_dati) | 诛仙答题器，温泉加文曲试炼 | 2020-10-30 | **1** | ZAYIF | 0 | | — |
-| [Timess/ZhuXian-Dump](https://github.com/Timess/ZhuXian-Dump) | ZhuXian Dump 诛仙世界 Dump | 2024-10-21 | **1** | ZAYIF | 0 | | — |
-| [iuvei/ZhuXian](https://github.com/iuvei/ZhuXian) | Spare time to imitate the website of ”诛仙“ | 2016-11-09 | **1** | ZAYIF | 0 | | — |
-| [landandan/zhuxianzhenfa](https://github.com/landandan/zhuxianzhenfa) | 诛仙3-----阵法模拟器 | 2016-12-14 | **1** | ZAYIF | 0 | | — |
-| [lzy1677/ZhuXian_DamageCalculator](https://github.com/lzy1677/ZhuXian_DamageCalculator) | 诛仙世界伤害计算器 | 2025-05-08 | **1** | ZAYIF | 0 | | — |
-| [qy698821/zhuxianPlay](https://github.com/qy698821/zhuxianPlay) | 诛仙演奏系统小脚本 | 2025-01-03 | **1** | ZAYIF | 0 | | — |
-| [starrrrgazer/zhuxian-cards](https://github.com/starrrrgazer/zhuxian-cards) | 计算诛仙世界S3-丹青绘灵卡牌不同组合的花费以及带来的收益 | 2025-12-31 | **1** | ZAYIF | 0 | | — |
-| [vaner9898/zhuxian](https://github.com/vaner9898/zhuxian) | 原生js实现诛仙首页 | 2016-12-15 | **1** | ZAYIF | 0 | | — |
 
 ## Hollow Knight Silksong
 
@@ -223758,6 +223686,25 @@
 
 - **N3agu/drakensang-internal** — *Internal (Drakensang!, ÖZGÜN)*: Drakensang Online için C++ internal hile (46 dosya) — Bigpoint'in tarayıcı-istemci MMO'sunda DWARF/opcode RE örneği.
 
+## KartRider
+
+**Bulunan repo sayısı: 7** | En yüksek güç puanı: **24** | EFSANE: 0 | GÜÇLÜ: 0
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [kbl13350/KartSim](https://api.github.com/repos/kbl13350/KartSim) | **中文：**跑跑卡丁车网页版，完整还原跑跑卡丁车的驾驶手感。 English: A browser-based version of KartRider that faithfully recreates the original driving feel. 한국어: 카트라이더 웹 버전, 원작 | 2026-12-07 | **24** | ZAYIF | 135 | | — |
+| [67-6f-64/GoKart-1](https://api.github.com/repos/67-6f-64/GoKart-1) | A Kartrider emulator | 2016-08-28 | **14** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
+| [kuronekowen/KartRiderPacket](https://github.com/kuronekowen/KartRiderPacket) |  | 2025-07-03 | **13** | ZAYIF | 0 | | — |
+| [R07941023/HackGame](https://github.com/R07941023/HackGame) | The scripts for KartRider/PUBG/CSGO/SF | 2021-12-18 | **7** | ZAYIF | 0 | | — |
+| [brownsugar/kart-patcher](https://api.github.com/repos/brownsugar/kart-patcher) | A modern client patcher of KartRider. | 2023-03-18 | **7** | GÜRÜLTÜ/İLGİSİZ | 14 | | — |
+| [Liyucheng1997/324_game-paopaokart-unity](https://github.com/Liyucheng1997/324_game-paopaokart-unity) | Unity 6 跑跑卡丁车风格赛车游戏 Demo - QQ飞车式氮气系统、程序化赛道、AI 对手 | 2026-09-27 | **3** | ZAYIF | 1 | | — |
+| [cookieskuqi/KartRider-Launcher](https://api.github.com/repos/cookieskuqi/KartRider-Launcher) | 跑跑卡丁车单机版启动器（定制版，基于 yanygm/Launcher_V2 261031） | 2026-11-01 | **3** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
+
+### Elle-Analiz Notları (araştırmacı değerlendirmesi)
+
+- **67-6f-64/GoKart-1** — *Sunucu (KartRider)*: KartRider emülatörü — GoKart! Nexon yarış MMO'sunun RE'si (XignCode3-bypass yazarından!).
+- **brownsugar/kart-patcher** — *Patcher (KartRider)*: KartRider modern istemci patcher'ı.
+
 ## ML:G:マビノギ
 
 **Bulunan repo sayısı: 7** | En yüksek güç puanı: **31** | EFSANE: 0 | GÜÇLÜ: 0
@@ -224235,24 +224182,6 @@
 | [Toyz/Gateway-Wrapper-for-IMVU](https://github.com/Toyz/Gateway-Wrapper-for-IMVU) | This is a Open Source XMLRPC Gateway wrapper for IMVU, the use of this script is very limited due to IMVUs limited XMLRPC. This script is still in the | 2013-03-20 | **8** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
 | [imvu/imvu-scripting-docs](https://github.com/imvu/imvu-scripting-docs) |  | 2024-06-11 | **5** | ZAYIF | 6 | | — |
 | [pavon06060-hub/yocoin3](https://github.com/pavon06060-hub/yocoin3) | <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>YOCOIN3 — | 2026-07-04 | **3** | ZAYIF | 2 | | — |
-
-## KartRider
-
-**Bulunan repo sayısı: 6** | En yüksek güç puanı: **14** | EFSANE: 0 | GÜÇLÜ: 0
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [67-6f-64/GoKart-1](https://api.github.com/repos/67-6f-64/GoKart-1) | A Kartrider emulator | 2016-08-28 | **14** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [kuronekowen/KartRiderPacket](https://github.com/kuronekowen/KartRiderPacket) |  | 2025-07-03 | **13** | ZAYIF | 0 | | — |
-| [R07941023/HackGame](https://github.com/R07941023/HackGame) | The scripts for KartRider/PUBG/CSGO/SF | 2021-12-18 | **7** | ZAYIF | 0 | | — |
-| [brownsugar/kart-patcher](https://api.github.com/repos/brownsugar/kart-patcher) | A modern client patcher of KartRider. | 2023-03-18 | **7** | GÜRÜLTÜ/İLGİSİZ | 14 | | — |
-| [Liyucheng1997/324_game-paopaokart-unity](https://github.com/Liyucheng1997/324_game-paopaokart-unity) | Unity 6 跑跑卡丁车风格赛车游戏 Demo - QQ飞车式氮气系统、程序化赛道、AI 对手 | 2026-09-27 | **3** | ZAYIF | 1 | | — |
-| [cookieskuqi/KartRider-Launcher](https://api.github.com/repos/cookieskuqi/KartRider-Launcher) | 跑跑卡丁车单机版启动器（定制版，基于 yanygm/Launcher_V2 261031） | 2026-11-01 | **3** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
-
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **67-6f-64/GoKart-1** — *Sunucu (KartRider)*: KartRider emülatörü — GoKart! Nexon yarış MMO'sunun RE'si (XignCode3-bypass yazarından!).
-- **brownsugar/kart-patcher** — *Patcher (KartRider)*: KartRider modern istemci patcher'ı.
 
 ## Legend of Mir 3
 
@@ -225336,6 +225265,17 @@
 | [Insurgency-Sandstorm-Triggerbot-archer/.github](https://github.com/Insurgency-Sandstorm-Triggerbot-archer/.github) | Insurgency Sandstorm Triggerbot – Auto Fire When Crosshair Hits 🎯💨 | 2025-08-20 | **18** | ZAYIF | 0 | | — |
 | [sandstorm7664/GhostVanguard](https://github.com/sandstorm7664/GhostVanguard) | Insurgency Sandstorm Wallhack 2025 - Free Download for PC | 2025-04-15 | **5** | ZAYIF | 0 | | — |
 
+## KartRider genel
+
+**Bulunan repo sayısı: 4** | En yüksek güç puanı: **24** | EFSANE: 0 | GÜÇLÜ: 0
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [kbl13350/KartSim](https://api.github.com/repos/kbl13350/KartSim) | **中文：**跑跑卡丁车网页版，完整还原跑跑卡丁车的驾驶手感。 English: A browser-based version of KartRider that faithfully recreates the original driving feel. 한국어: 카트라이더 웹 버전, 원작 | 2026-12-07 | **24** | ZAYIF | 135 | | — |
+| [kuronekowen/KartRiderPacket](https://github.com/kuronekowen/KartRiderPacket) |  | 2025-07-03 | **13** | ZAYIF | 0 | | — |
+| [nixliuxin/KartRider-Tools](https://github.com/nixliuxin/KartRider-Tools) | Extract and convert KartRider game assets into production-ready USD scenes | 2026-11-17 | **13** | ZAYIF | 46 | | — |
+| [R07941023/HackGame](https://github.com/R07941023/HackGame) | The scripts for KartRider/PUBG/CSGO/SF | 2021-12-18 | **7** | ZAYIF | 0 | | — |
+
 ## Legend of Mir 2
 
 **Bulunan repo sayısı: 4** | En yüksek güç puanı: **46** | EFSANE: 0 | GÜÇLÜ: 0
@@ -226211,6 +226151,22 @@
 | [orionopenwow/herald](https://github.com/orionopenwow/herald) | The Open Vanilla Discord bot, the in-game World chat bridge, and Herald Autopilot: he plays a character for you, simulates gear and learns from play. | 2026-10-23 | **24** | ZAYIF | 4 | | — |
 | [impulseffs/NameSpoofer](https://github.com/impulseffs/NameSpoofer) | This Addon is designed for those who want to hide their name while using a rotation bot or script. | 2024-12-04 | **22** | ZAYIF | 3 | | — |
 
+## Zhu Xian
+
+**Bulunan repo sayısı: 4** | En yüksek güç puanı: **30** | EFSANE: 0 | GÜÇLÜ: 0
+
+| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
+|------|----------|----------------|-----------|-------|--------|--------|
+| [cuongpzo/trutien_zhuxian_edit_elements](https://github.com/cuongpzo/trutien_zhuxian_edit_elements) |  | ? | **30** | ZAYIF | 0 | | — |
+| [winyannainghtut/zhuxian](https://github.com/winyannainghtut/zhuxian) |  | ? | **30** | ZAYIF | 0 | | — |
+| [busterscruggsong/maoyan_zhuxian](https://github.com/busterscruggsong/maoyan_zhuxian) |  | ? | **13** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+| [govige4646-gif/3145608718-zhuxian](https://api.github.com/repos/govige4646-gif/3145608718-zhuxian) | ACS1 MOD \| 诛仙青云志 v1.09 | 2026-12-08 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
+
+### Elle-Analiz Notları (araştırmacı değerlendirmesi)
+
+- **cuongpzo/trutien_zhuxian_edit_elements** — *İstemci (Zhu Xian)*: Chân Tiên (Zhu Xian VN) element editörü — Vietnam PS sahnesi.
+- **winyannainghtut/zhuxian** — *İstemci (Zhu Xian)*: Zhu Xian (Myanmar sahnesi) — KMMO'nun SEA yayılımı.
+
 ## Zula
 
 **Bulunan repo sayısı: 4** | En yüksek güç puanı: **5** | EFSANE: 0 | GÜÇLÜ: 0
@@ -226251,16 +226207,6 @@
 | [xufec/DSH-JSTM](https://github.com/xufec/DSH-JSTM) | 斗罗大陆2绝世唐门 回合制 本地私服复原 | 2026-10-26 | **13** | ZAYIF | 0 | | — |
 | [qjngbac/douluo-wheel-life](https://github.com/qjngbac/douluo-wheel-life) | 斗罗大陆全时代命运转盘人生模拟器。体验武魂觉醒、魂兽化形、32位原著角色专属羁绊、多世轮回与神位传承！ | 2026-10-19 | **7** | ZAYIF | 1 | | — |
 | [Code-zn/ChineseAnimationUpdate](https://github.com/Code-zn/ChineseAnimationUpdate) | 国漫持续更新，包括《凡人修仙传》《仙逆》《完美世界》《斗罗大陆》《斗破苍穹》《诛仙》《遮天》等 | 2025-09-10 | **5** | ZAYIF | 1 | | — |
-
-## KartRider genel
-
-**Bulunan repo sayısı: 3** | En yüksek güç puanı: **13** | EFSANE: 0 | GÜÇLÜ: 0
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [kuronekowen/KartRiderPacket](https://github.com/kuronekowen/KartRiderPacket) |  | 2025-07-03 | **13** | ZAYIF | 0 | | — |
-| [nixliuxin/KartRider-Tools](https://github.com/nixliuxin/KartRider-Tools) | Extract and convert KartRider game assets into production-ready USD scenes | 2026-11-17 | **13** | ZAYIF | 46 | | — |
-| [R07941023/HackGame](https://github.com/R07941023/HackGame) | The scripts for KartRider/PUBG/CSGO/SF | 2021-12-18 | **7** | ZAYIF | 0 | | — |
 
 ## Lineage 2M
 
@@ -227110,21 +227056,6 @@
 | [darhanger/SpoofName](https://github.com/darhanger/SpoofName) | A simple addon which changes character name for safe streaming when you use cheats. | 2025-03-11 | **22** | ZAYIF | 3 | | — |
 | [Alkhara/GoldScout-WoW](https://github.com/Alkhara/GoldScout-WoW) | WoW Forever addon that ranks what your character can farm or craft for the most gold per hour, using live auction prices and drop rates shared by play | 2026-12-08 | **15** | ZAYIF | 3 | | — |
 | [kapresoft/wow-addon-macro-plus](https://github.com/kapresoft/wow-addon-macro-plus) | MacroPlus enhances macro tooltips by displaying the full macro name (no more ellipses), with optional inline viewing of macro contents. It also lets y | 2026-01-16 | **15** | ZAYIF | 1 | | — |
-
-## Zhu Xian
-
-**Bulunan repo sayısı: 3** | En yüksek güç puanı: **30** | EFSANE: 0 | GÜÇLÜ: 0
-
-| Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
-|------|----------|----------------|-----------|-------|--------|--------|
-| [cuongpzo/trutien_zhuxian_edit_elements](https://github.com/cuongpzo/trutien_zhuxian_edit_elements) |  | ? | **30** | ZAYIF | 0 | | — |
-| [winyannainghtut/zhuxian](https://github.com/winyannainghtut/zhuxian) |  | ? | **30** | ZAYIF | 0 | | — |
-| [busterscruggsong/maoyan_zhuxian](https://github.com/busterscruggsong/maoyan_zhuxian) |  | ? | **13** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-
-### Elle-Analiz Notları (araştırmacı değerlendirmesi)
-
-- **cuongpzo/trutien_zhuxian_edit_elements** — *İstemci (Zhu Xian)*: Chân Tiên (Zhu Xian VN) element editörü — Vietnam PS sahnesi.
-- **winyannainghtut/zhuxian** — *İstemci (Zhu Xian)*: Zhu Xian (Myanmar sahnesi) — KMMO'nun SEA yayılımı.
 
 ##  Fantasy Westward Journey Mobile
 
