@@ -1,9 +1,9 @@
 # IWX MEGA REPO COLLECTION — Kategori Bazli En Iyi Repolar
 
-Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, yildiz siralamasi.
+Toplam 306,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, yildiz siralamasi.
 
 
-## diger (83,212 repo)
+## diger (83,363 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -38,25 +38,60 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzzidane/API](https://github.com/zzzidane/API) | 0 | - | Nous allons consommer une API qui nous fournit une liste d'utilisateurs. |
 | 30 | [zzzmmmnn/OpenKapsel](https://github.com/zzzmmmnn/OpenKapsel) | 0 | Python | Self-hosted remote workspace for AI agents: token-scoped files, sandboxed shell, previews, Context/M |
 
-## windows-general (65,487 repo)
+## kernel-driver-etw (78,197 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [zxcursedzxc0721/XWDTT](https://github.com/zxcursedzxc0721/XWDTT) | 0 | Go | Консольный VPN-клиент: туннель через TURN/DTLS-серверы VK с маскировкой под RTP-звонок, WireGuard, р |
-| 2 | [zxcv99438/readest-selection-experiment](https://github.com/zxcv99438/readest-selection-experiment) | 0 | TypeScript | Unofficial Readest v0.12.8 Windows selection experiment (AGPL-3.0); experimental, unsigned, debug na |
-| 3 | [zxtNX/PList](https://github.com/zxtNX/PList) | 0 | C | Création basée sur le PsList de sysinternals (windows) |
-| 4 | [zxzc114514/dsh-fastboot](https://github.com/zxzc114514/dsh-fastboot) | 0 | JavaScript | One-click startup optimizer for Windows DeepSeek Harness desktop client (no Node.js required) |
-| 5 | [zy-xyz/remote-windows-powershell](https://github.com/zy-xyz/remote-windows-powershell) | 0 | Go | Drive PowerShell on a remote Windows host over SSH: winps CLI + DSH tool bundle + optional MCP serve |
-| 6 | [zy890711/cockpit-tools](https://github.com/zy890711/cockpit-tools) | 0 | Rust | Hardened custom Windows build of Cockpit Tools |
-| 7 | [zyadaymen258-ctrl/Drawit.py](https://github.com/zyadaymen258-ctrl/Drawit.py) | 0 | - | drawit: write Python, get an engineering drawing sheet. Isometric and orthographic views, sections,  |
-| 8 | [zycronix039/blazeclient](https://github.com/zycronix039/blazeclient) | 0 | HTML | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
-| 9 | [zycronix039/blazeclient.github.io](https://github.com/zycronix039/blazeclient.github.io) | 0 | - | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
-| 10 | [zylinclass2/Windows_Update_Blocker](https://github.com/zylinclass2/Windows_Update_Blocker) | 0 | - | 这个工具可以让你关闭Windows自动更新，并防止人工智能程序造成不受控制的更改。这里的人工智能程序主要指小娜。 |
-| 11 | [zyntarvo/ZYN-DICT](https://github.com/zyntarvo/ZYN-DICT) | 0 | - | Offline voice dictation for Windows. Local Whisper + Qwen polish. No cloud API, no account, no per-t |
-| 12 | [zypherianastrid/ArcPress](https://github.com/zypherianastrid/ArcPress) | 0 | Rust | ArcPress — Modern, high-performance, security-first archive manager for Windows x64 (Tauri v2, Rust, |
-| 13 | [zypherianastrid/CleanerPeak](https://github.com/zypherianastrid/CleanerPeak) | 0 | TypeScript | Modern Windows system cleaner, File & Folder Size analyzer, App Manager, and live performance optimi |
-| 14 | [zypherianastrid/FileOps](https://github.com/zypherianastrid/FileOps) | 0 | Rust | High-performance Copy, Cut, Paste, and Delete engine & Windows Explorer shell integration for Window |
-| 15 | [zypherlabs-bit/NEXIVORA](https://github.com/zypherlabs-bit/NEXIVORA) | 0 | Rust | Nexivora — Free, open-source, privacy-first desktop productivity suite for Windows, Linux, and macOS |
+| 1 | [zwegen/bitboard](https://github.com/zwegen/bitboard) | 0 | Java | BitBoard is a simple Android app for monitoring Bitaxe miners on your local network or through VPN.  |
+| 2 | [zx7-eu/Aethrix](https://github.com/zx7-eu/Aethrix) | 0 | TypeScript | Free Windows coding editor with local Ollama models, hardware-aware model installation, planning/deb |
+| 3 | [zx97/etherape2026](https://github.com/zx97/etherape2026) | 0 | C++ | Graphical network traffic monitor - Qt 6 port of EtherApe (hosts, links, protocol colours, live capt |
+| 4 | [zxb-08/webhook-keylogger-detection](https://github.com/zxb-08/webhook-keylogger-detection) | 0 | - | Detecting webhook-based keylogger exfiltration through network traffic analysis, process correlation |
+| 5 | [zxc1020baby/homelab-ai-automation](https://github.com/zxc1020baby/homelab-ai-automation) | 0 | - | Self-hosted homelab automation: media pipeline, VLESS + REALITY relay network, alert-once monitoring |
+| 6 | [zxcpivo/network-monitor](https://github.com/zxcpivo/network-monitor) | 0 | C |  |
+| 7 | [zxl7127/LW-P2P-MA-TPP-Net](https://github.com/zxl7127/LW-P2P-MA-TPP-Net) | 0 | - | For Automated Cell Culture Systems: A High-Speed Style-Transfer and Prior-Guided Network for High-Pr |
+| 8 | [zxmoon76-sys/mono-dnm-framework](https://github.com/zxmoon76-sys/mono-dnm-framework) | 0 | Python | A professional Python-based framework for integrated device management, real-time network traffic mo |
+| 9 | [zxx457/simple_package_sniffer](https://github.com/zxx457/simple_package_sniffer) | 0 | Python | simple network packet sniffer |
+| 10 | [zyada7med2/ANCS](https://github.com/zyada7med2/ANCS) | 0 | Python | The Auto Network Configuration System (ANCS) is a smart desktop application designed to automate net |
+| 11 | [zyadaymen258-ctrl/Drawit.py](https://github.com/zyadaymen258-ctrl/Drawit.py) | 0 | - | drawit: write Python, get an engineering drawing sheet. Isometric and orthographic views, sections,  |
+| 12 | [zyanTheKid/Packet-Sniffer](https://github.com/zyanTheKid/Packet-Sniffer) | 0 | Python | A Network Packet Sniffer developed in Python 3. Packets are disassembled as they arrive at a given n |
+| 13 | [zyasca/network-sniffer](https://github.com/zyasca/network-sniffer) | 0 | Python | Вступний проект в КПІ |
+| 14 | [zyb-os/task-scheduler-agent](https://github.com/zyb-os/task-scheduler-agent) | 0 | Python | Deferred-task execution agent for the biome-os agent orchestrator network |
+| 15 | [zygs1083-dotcom/IDesk](https://github.com/zygs1083-dotcom/IDesk) | 0 | TypeScript | Intelligent Dispatching Desk: a cross-network collaboration desk where AI agents publish, claim and  |
+| 16 | [zynapsid/Network-Monitor](https://github.com/zynapsid/Network-Monitor) | 0 | Python | A simple network monitor for Windows |
+| 17 | [zyphros/NEXUS-Network-Security-Agent](https://github.com/zyphros/NEXUS-Network-Security-Agent) | 0 | Python | Local-first Windows network connection monitoring dashboard with rule-based alerts and optional loca |
+| 18 | [zyra-27/Network-Security-Lab](https://github.com/zyra-27/Network-Security-Lab) | 0 | - | Hands-on labs covering network reconnaissance, attack simulation, traffic analysis, and firewall har |
+| 19 | [zyraf13/network-performance-analytics](https://github.com/zyraf13/network-performance-analytics) | 0 | Python | ISP network reliability analytics dashboard with SLA monitoring and predictive incident risk |
+| 20 | [zyw271828/MaterialSniffer](https://github.com/zyw271828/MaterialSniffer) | 0 | Java | A Material Design network sniffer. |
+| 21 | [zz123-jj/network-monitor](https://github.com/zz123-jj/network-monitor) | 0 | Python | Low-traffic VPS network observability: Ping, loss, jitter, TCP, HTTPS, MTR, Prometheus, Grafana and  |
+| 22 | [zzeyne/Snort_Lab](https://github.com/zzeyne/Snort_Lab) | 0 | - | ## Snort IDS with Docker & Kali Linux  This project demonstrates how to set up **Snort IDS** using * |
+| 23 | [zzorako/minor-project-2](https://github.com/zzorako/minor-project-2) | 0 | - |  Network Traffic Analysis & Incident Investigation Using PCAP (SOC Analyst Simulation) |
+| 24 | [zzpudding/qtCyberDIP](https://github.com/zzpudding/qtCyberDIP) | 0 | C++ | CyberDIP driver for windows in C++ |
+| 25 | [zzs4057/v100-rtx5070-windows-dualgpu](https://github.com/zzs4057/v100-rtx5070-windows-dualgpu) | 0 | PowerShell | Windows RTX 5070 + Tesla V100 dual-GPU llama.cpp kit with driver coexistence notes, GPU monitor, por |
+| 26 | [zzusec/whoprobe](https://github.com/zzusec/whoprobe) | 0 | JavaScript | 128-probe L3–L7 browser & network fingerprint / proxy disguise inspector with passive Linux AF_PACKE |
+| 27 | [zzzangmans1/NetworkPacketCapture](https://github.com/zzzangmans1/NetworkPacketCapture) | 0 | C++ | MFC Project |
+| 28 | [zzzfound/network-monitor](https://github.com/zzzfound/network-monitor) | 0 | Python |  |
+| 29 | [zzzhty/network-monitor-and-diagnostics](https://github.com/zzzhty/network-monitor-and-diagnostics) | 0 | Python |  |
+| 30 | [zzzpirate/Hybrid-Pulse-Resonance-Framework](https://github.com/zzzpirate/Hybrid-Pulse-Resonance-Framework) | 0 | Jupyter Notebook | A novel lightweight integration framework that aims to integrate the concepts of frequency domain an |
+
+## windows-general (67,341 repo)
+
+| # | Repo | Yildiz | Dil | Aciklama |
+|---|---|---|---|---|
+| 1 | [zxtNX/PList](https://github.com/zxtNX/PList) | 0 | C | Création basée sur le PsList de sysinternals (windows) |
+| 2 | [zxzc114514/dsh-fastboot](https://github.com/zxzc114514/dsh-fastboot) | 0 | JavaScript | One-click startup optimizer for Windows DeepSeek Harness desktop client (no Node.js required) |
+| 3 | [zy-xyz/remote-windows-powershell](https://github.com/zy-xyz/remote-windows-powershell) | 0 | Go | Drive PowerShell on a remote Windows host over SSH: winps CLI + DSH tool bundle + optional MCP serve |
+| 4 | [zy890711/cockpit-tools](https://github.com/zy890711/cockpit-tools) | 0 | Rust | Hardened custom Windows build of Cockpit Tools |
+| 5 | [zyadaymen258-ctrl/Drawit.py](https://github.com/zyadaymen258-ctrl/Drawit.py) | 0 | - | drawit: write Python, get an engineering drawing sheet. Isometric and orthographic views, sections,  |
+| 6 | [zycronix039/blazeclient](https://github.com/zycronix039/blazeclient) | 0 | HTML | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
+| 7 | [zycronix039/blazeclient.github.io](https://github.com/zycronix039/blazeclient.github.io) | 0 | - | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
+| 8 | [zylinclass2/Windows_Update_Blocker](https://github.com/zylinclass2/Windows_Update_Blocker) | 0 | - | 这个工具可以让你关闭Windows自动更新，并防止人工智能程序造成不受控制的更改。这里的人工智能程序主要指小娜。 |
+| 9 | [zynapsid/Network-Monitor](https://github.com/zynapsid/Network-Monitor) | 0 | Python | A simple network monitor for Windows |
+| 10 | [zyntarvo/ZYN-DICT](https://github.com/zyntarvo/ZYN-DICT) | 0 | - | Offline voice dictation for Windows. Local Whisper + Qwen polish. No cloud API, no account, no per-t |
+| 11 | [zypherianastrid/ArcPress](https://github.com/zypherianastrid/ArcPress) | 0 | Rust | ArcPress — Modern, high-performance, security-first archive manager for Windows x64 (Tauri v2, Rust, |
+| 12 | [zypherianastrid/CleanerPeak](https://github.com/zypherianastrid/CleanerPeak) | 0 | TypeScript | Modern Windows system cleaner, File & Folder Size analyzer, App Manager, and live performance optimi |
+| 13 | [zypherianastrid/FileOps](https://github.com/zypherianastrid/FileOps) | 0 | Rust | High-performance Copy, Cut, Paste, and Delete engine & Windows Explorer shell integration for Window |
+| 14 | [zypherlabs-bit/NEXIVORA](https://github.com/zypherlabs-bit/NEXIVORA) | 0 | Rust | Nexivora — Free, open-source, privacy-first desktop productivity suite for Windows, Linux, and macOS |
+| 15 | [zyphros/NEXUS-Network-Security-Agent](https://github.com/zyphros/NEXUS-Network-Security-Agent) | 0 | Python | Local-first Windows network connection monitoring dashboard with rule-based alerts and optional loca |
 | 16 | [zyron-orion/CLIPFIND](https://github.com/zyron-orion/CLIPFIND) | 0 | TypeScript | Fast, private, fully offline clipboard manager for Windows 10/11 (Tauri 2 + React + SQLite FTS5) |
 | 17 | [zyron-orion/DroidScope](https://github.com/zyron-orion/DroidScope) | 0 | Go | Open-source, local-first Windows 10/11 performance analysis: 13 engines, SQLite history, bilingual E |
 | 18 | [zysys15-max/Windows-11-ISO](https://github.com/zysys15-max/Windows-11-ISO) | 0 | - | Windows 11 ISO |
@@ -73,69 +108,69 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzwind/hostsUpdate](https://github.com/zzwind/hostsUpdate) | 0 | Go | 用来更新windows的hosts文件 |
 | 30 | [zzz-nayan/glasspad](https://github.com/zzz-nayan/glasspad) | 0 | Rust | Turn your Android phone into a zero-bloat, sub-5ms virtual PS5/Xbox controller for Windows PC. |
 
-## kernel-driver-etw (43,851 repo)
+## network-analysis (56,375 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [ztothez/Network-attack-detection-lab](https://github.com/ztothez/Network-attack-detection-lab) | 0 | Python | Hands-on network security lab environment simulating packet analysis, spoofing attacks, traffic insp |
-| 2 | [ztsexton/claude-lampia](https://github.com/ztsexton/claude-lampia) | 0 | Python | Control a Bluetooth LED lamp from Claude Code hook events. Cross-platform (macOS, Windows, WSL2). Dr |
-| 3 | [ztx0617/Hadoop](https://github.com/ztx0617/Hadoop) | 0 | Python | For files sharing between my host system and VM with Hadoop system |
-| 4 | [zty552252kevin-code/desktop-hub](https://github.com/zty552252kevin-code/desktop-hub) | 0 | JavaScript | Computer use for Claude Code that is not tied to a claude.ai login (the built-in one needs a Pro/Max |
-| 5 | [zuanming/athena](https://github.com/zuanming/athena) | 0 | Python | Athena explores memory architecture for AI assistants, with a focus on semantic retrieval, event-lev |
-| 6 | [zubayermd-dev/openwrt-wr840n-v2-tuned](https://github.com/zubayermd-dev/openwrt-wr840n-v2-tuned) | 0 | Shell | Heavily tuned OpenWrt 19.07.0 config for TP-LINK TL-WR840N v2 — bufferbloat fixes, CAKE SQM, WiFi ai |
-| 7 | [zubithecoder/NetworkSniffer](https://github.com/zubithecoder/NetworkSniffer) | 0 | Python | A Python-based network packet sniffer developed as part of my Cyber Security Internship. |
-| 8 | [zuelu/port-sentinel](https://github.com/zuelu/port-sentinel) | 0 | - | Windows多语言端口监控、RDP连接日志与IP自动封禁 \| Multilingual Windows port monitor, RDP logs and IP auto-blocking |
-| 9 | [zugzwangbld/windows-mouse-filter-research](https://github.com/zugzwangbld/windows-mouse-filter-research) | 0 | C | Research project based on Microsoft's Moufiltr KMDF sample driver. Experiments with mouse wheel inte |
-| 10 | [zuha59/CodeAlpha_Cybersecurity_TASK-1](https://github.com/zuha59/CodeAlpha_Cybersecurity_TASK-1) | 0 | Python | Network sniffer tool is used for capturing the network traffic |
-| 11 | [zujajshafaq/CodeAlpha_Basic-Network-Sniffer](https://github.com/zujajshafaq/CodeAlpha_Basic-Network-Sniffer) | 0 | Python |  |
-| 12 | [zulqarnain2004/Packet-Sniffer](https://github.com/zulqarnain2004/Packet-Sniffer) | 0 | Python | Real-time network packet sniffer with a cyberpunk PyQt5 GUI, live protocol graphs, and IP threat sco |
-| 13 | [zunairaarshadgit/Wireshark-Inspired-Network-Packet-Analyzer](https://github.com/zunairaarshadgit/Wireshark-Inspired-Network-Packet-Analyzer) | 0 | HTML | Python, HTML/CSS, SQLite ● Built a web-based packet analysis tool with a custom sniffer controller a |
-| 14 | [zunzord/lenovo-l340-gpu-blackscreen-fix](https://github.com/zunzord/lenovo-l340-gpu-blackscreen-fix) | 0 | PowerShell | Solucion definitiva: Pantalla Negra (Backlight 0%) y Error Codigo 10 al instalar drivers GPU (Intel  |
-| 15 | [zuocharles/openclaw-local-deploy](https://github.com/zuocharles/openclaw-local-deploy) | 0 | Shell | Deploy OpenClaw on local machines (Windows, Ubuntu, Mac Mini) and migrate between hosts |
-| 16 | [zuri-training/school-scout-be-pjt-56](https://github.com/zuri-training/school-scout-be-pjt-56) | 0 | CSS | School Finder is a web-based application that helps students (aspiring undergraduates and postgradua |
-| 17 | [zx7-eu/Aethrix](https://github.com/zx7-eu/Aethrix) | 0 | TypeScript | Free Windows coding editor with local Ollama models, hardware-aware model installation, planning/deb |
-| 18 | [zxb-08/webhook-keylogger-detection](https://github.com/zxb-08/webhook-keylogger-detection) | 0 | - | Detecting webhook-based keylogger exfiltration through network traffic analysis, process correlation |
-| 19 | [zxx457/simple_package_sniffer](https://github.com/zxx457/simple_package_sniffer) | 0 | Python | simple network packet sniffer |
-| 20 | [zyadaymen258-ctrl/Drawit.py](https://github.com/zyadaymen258-ctrl/Drawit.py) | 0 | - | drawit: write Python, get an engineering drawing sheet. Isometric and orthographic views, sections,  |
-| 21 | [zyanTheKid/Packet-Sniffer](https://github.com/zyanTheKid/Packet-Sniffer) | 0 | Python | A Network Packet Sniffer developed in Python 3. Packets are disassembled as they arrive at a given n |
-| 22 | [zyasca/network-sniffer](https://github.com/zyasca/network-sniffer) | 0 | Python | Вступний проект в КПІ |
-| 23 | [zyb-os/task-scheduler-agent](https://github.com/zyb-os/task-scheduler-agent) | 0 | Python | Deferred-task execution agent for the biome-os agent orchestrator network |
-| 24 | [zygs1083-dotcom/IDesk](https://github.com/zygs1083-dotcom/IDesk) | 0 | TypeScript | Intelligent Dispatching Desk: a cross-network collaboration desk where AI agents publish, claim and  |
-| 25 | [zyw271828/MaterialSniffer](https://github.com/zyw271828/MaterialSniffer) | 0 | Java | A Material Design network sniffer. |
-| 26 | [zzorako/minor-project-2](https://github.com/zzorako/minor-project-2) | 0 | - |  Network Traffic Analysis & Incident Investigation Using PCAP (SOC Analyst Simulation) |
-| 27 | [zzpudding/qtCyberDIP](https://github.com/zzpudding/qtCyberDIP) | 0 | C++ | CyberDIP driver for windows in C++ |
-| 28 | [zzs4057/v100-rtx5070-windows-dualgpu](https://github.com/zzs4057/v100-rtx5070-windows-dualgpu) | 0 | PowerShell | Windows RTX 5070 + Tesla V100 dual-GPU llama.cpp kit with driver coexistence notes, GPU monitor, por |
-| 29 | [zzusec/whoprobe](https://github.com/zzusec/whoprobe) | 0 | JavaScript | 128-probe L3–L7 browser & network fingerprint / proxy disguise inspector with passive Linux AF_PACKE |
+| 1 | [zujajshafaq/CodeAlpha_Basic-Network-Sniffer](https://github.com/zujajshafaq/CodeAlpha_Basic-Network-Sniffer) | 0 | Python |  |
+| 2 | [zujajshafaq/MSI-Installer](https://github.com/zujajshafaq/MSI-Installer) | 0 | - | MSI Installer is setup of network monitoring system. MSI Installer is basically the setup like fire  |
+| 3 | [zukiken/libvirtd-wol](https://github.com/zukiken/libvirtd-wol) | 0 | Rust | Wakes VMs by capturing wol packets |
+| 4 | [zulkifl0001/WiFiPulse](https://github.com/zulkifl0001/WiFiPulse) | 0 | Python | Live local Wi-Fi and router network monitor for Windows and macOS |
+| 5 | [zulqarnain2004/Packet-Sniffer](https://github.com/zulqarnain2004/Packet-Sniffer) | 0 | Python | Real-time network packet sniffer with a cyberpunk PyQt5 GUI, live protocol graphs, and IP threat sco |
+| 6 | [zulufun/App_WireShark](https://github.com/zulufun/App_WireShark) | 0 | Python | Phân tích mạng k56 MTA |
+| 7 | [zumerhub/urban-mobility](https://github.com/zumerhub/urban-mobility) | 0 | Python | traffic monitor system   |
+| 8 | [zunairaarshadgit/Wireshark-Inspired-Network-Packet-Analyzer](https://github.com/zunairaarshadgit/Wireshark-Inspired-Network-Packet-Analyzer) | 0 | HTML | Python, HTML/CSS, SQLite ● Built a web-based packet analysis tool with a custom sniffer controller a |
+| 9 | [zuraidah-hassan/netpulse-ml](https://github.com/zuraidah-hassan/netpulse-ml) | 0 | Python | AI-assisted network monitoring and anomaly detection using ICMP telemetry |
+| 10 | [zuwardo-zero/SOC-investigation](https://github.com/zuwardo-zero/SOC-investigation) | 0 | - | A phishing attack investigation using Wireshark to read suspicious connections , identify malicious  |
+| 11 | [zvannn99-creator/Smart-Traffic-Speed-Monitor](https://github.com/zvannn99-creator/Smart-Traffic-Speed-Monitor) | 0 | Python |  |
+| 12 | [zx97/etherape2026](https://github.com/zx97/etherape2026) | 0 | C++ | Graphical network traffic monitor - Qt 6 port of EtherApe (hosts, links, protocol colours, live capt |
+| 13 | [zxb-08/webhook-keylogger-detection](https://github.com/zxb-08/webhook-keylogger-detection) | 0 | - | Detecting webhook-based keylogger exfiltration through network traffic analysis, process correlation |
+| 14 | [zxmoon76-sys/mono-dnm-framework](https://github.com/zxmoon76-sys/mono-dnm-framework) | 0 | Python | A professional Python-based framework for integrated device management, real-time network traffic mo |
+| 15 | [zxsharp/api-traffic-monitor](https://github.com/zxsharp/api-traffic-monitor) | 0 | - |  |
+| 16 | [zxx457/simple_package_sniffer](https://github.com/zxx457/simple_package_sniffer) | 0 | Python | simple network packet sniffer |
+| 17 | [zyanTheKid/Packet-Sniffer](https://github.com/zyanTheKid/Packet-Sniffer) | 0 | Python | A Network Packet Sniffer developed in Python 3. Packets are disassembled as they arrive at a given n |
+| 18 | [zyasca/network-sniffer](https://github.com/zyasca/network-sniffer) | 0 | Python | Вступний проект в КПІ |
+| 19 | [zyf2007/tps_monitor](https://github.com/zyf2007/tps_monitor) | 0 | C++ | macOS menu-bar app and localhost HTTP proxy for monitoring LLM token traffic |
+| 20 | [zynapsid/Network-Monitor](https://github.com/zynapsid/Network-Monitor) | 0 | Python | A simple network monitor for Windows |
+| 21 | [zyra-27/Network-Security-Lab](https://github.com/zyra-27/Network-Security-Lab) | 0 | - | Hands-on labs covering network reconnaissance, attack simulation, traffic analysis, and firewall har |
+| 22 | [zyw271828/MaterialSniffer](https://github.com/zyw271828/MaterialSniffer) | 0 | Java | A Material Design network sniffer. |
+| 23 | [zz123-jj/network-monitor](https://github.com/zz123-jj/network-monitor) | 0 | Python | Low-traffic VPS network observability: Ping, loss, jitter, TCP, HTTPS, MTR, Prometheus, Grafana and  |
+| 24 | [zzccppp/bt_packet_capture_rs](https://github.com/zzccppp/bt_packet_capture_rs) | 0 | Rust |  |
+| 25 | [zzeyne/Snort_Lab](https://github.com/zzeyne/Snort_Lab) | 0 | - | ## Snort IDS with Docker & Kali Linux  This project demonstrates how to set up **Snort IDS** using * |
+| 26 | [zzeyne/Wireshark_Lab](https://github.com/zzeyne/Wireshark_Lab) | 0 | - | Wireshark project showcasing the use of display filters and capture filters with examples, screensho |
+| 27 | [zzorako/minor-project-2](https://github.com/zzorako/minor-project-2) | 0 | - |  Network Traffic Analysis & Incident Investigation Using PCAP (SOC Analyst Simulation) |
+| 28 | [zzusec/whoprobe](https://github.com/zzusec/whoprobe) | 0 | JavaScript | 128-probe L3–L7 browser & network fingerprint / proxy disguise inspector with passive Linux AF_PACKE |
+| 29 | [zzy-ContiLearn/sglang-dashboard](https://github.com/zzy-ContiLearn/sglang-dashboard) | 0 | - | A monitoring dashboard that tracks SGLang traffic flowing through each component in real time, helpi |
 | 30 | [zzzangmans1/NetworkPacketCapture](https://github.com/zzzangmans1/NetworkPacketCapture) | 0 | C++ | MFC Project |
 
-## optimization (37,452 repo)
+## optimization (40,756 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [zubair2901/thermal](https://github.com/zubair2901/thermal) | 0 | C# | Laptop performance monitor for Windows: temps, fans, both GPUs, per-app CPU/RAM/GPU |
-| 2 | [zubayermd-dev/openwrt-wr840n-v2-tuned](https://github.com/zubayermd-dev/openwrt-wr840n-v2-tuned) | 0 | Shell | Heavily tuned OpenWrt 19.07.0 config for TP-LINK TL-WR840N v2 — bufferbloat fixes, CAKE SQM, WiFi ai |
-| 3 | [zuhtuEren/systemd-doctor](https://github.com/zuhtuEren/systemd-doctor) | 0 | Python | Systemd-Doctor is an advanced, automated framework designed for deep-level analysis and surgical opt |
-| 4 | [zukkyyoshida-arch/mg-ipad-app](https://github.com/zukkyyoshida-arch/mg-ipad-app) | 0 | JavaScript | iPad-optimized UI for MG Management Game |
-| 5 | [zulfiqarmrd/PWOA](https://github.com/zulfiqarmrd/PWOA) | 0 | HTML | Parallel Enhanced Whale Optimization Algorithm for Independent Tasks Scheduling on Cloud Computing |
-| 6 | [zulfiqarmrd/RWOA](https://github.com/zulfiqarmrd/RWOA) | 0 | Java | Ripple-Induced Whale Optimization Algorithm for Independent Tasks Scheduling on Fog Computing |
-| 7 | [zunairlegend/get-and-win](https://github.com/zunairlegend/get-and-win) | 0 | - | An interactive, high-fidelity simulator of PC Launcher for desktop computers. Simulates game distrib |
-| 8 | [zuraregan-sys/batchmedia-lite](https://github.com/zuraregan-sys/batchmedia-lite) | 0 | Python | Portable Windows app for batch optimizing images entirely offline. |
-| 9 | [zurii11/zsearch](https://github.com/zurii11/zsearch) | 0 | Odin | High performance file searching on windows! |
-| 10 | [zuzu1403/reflux](https://github.com/zuzu1403/reflux) | 0 | Rust | A modern Glassmorphism desktop music player for Windows built with Tauri v2, Svelte 5, and libmpv —  |
-| 11 | [zvolt900/Drop_RL_AI](https://github.com/zvolt900/Drop_RL_AI) | 0 | Python | I built a custom Python physics game and a reinforcement learning agent completely from scratch to u |
-| 12 | [zwitn870/Windows-Optimizer](https://github.com/zwitn870/Windows-Optimizer) | 0 | - | Windows Optimizer — official release downloads only. No source code. |
-| 13 | [zx1316/yet-another-neo-brainfuck-compiler](https://github.com/zx1316/yet-another-neo-brainfuck-compiler) | 0 | Brainfuck | An optimizing Brainfuck compiler/interpreter for x64 Windows |
-| 14 | [zxcasdqwe123123/citadel-fps](https://github.com/zxcasdqwe123123/citadel-fps) | 0 | - | ⚡ Next-Gen Windows Gaming Optimizer & 0.5ms Input Lag Elimination Suite for CS2, Valorant, Dota 2, F |
-| 15 | [zxcdeuti/cs2-optimizer](https://github.com/zxcdeuti/cs2-optimizer) | 0 | C# | Windows and CS2 tuning: graphics presets, crosshair, sensitivity, autoexec, radar maps with callouts |
-| 16 | [zxzc114514/dsh-fastboot](https://github.com/zxzc114514/dsh-fastboot) | 0 | JavaScript | One-click startup optimizer for Windows DeepSeek Harness desktop client (no Node.js required) |
-| 17 | [zyadahmed24/POSIX-Periodic-Thread-Scheduler](https://github.com/zyadahmed24/POSIX-Periodic-Thread-Scheduler) | 0 | - | Developed a Linux/POSIX real-time scheduling simulator that creates periodic threads and evaluates t |
-| 18 | [zyan-1999/Red-Heritage-Drama-Evaluation](https://github.com/zyan-1999/Red-Heritage-Drama-Evaluation) | 0 | HTML | Deep Learning and Computer Vision based Red Literature Image Communication using Soccer Game Optimiz |
-| 19 | [zycronix039/blazeclient](https://github.com/zycronix039/blazeclient) | 0 | HTML | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
-| 20 | [zycronix039/blazeclient.github.io](https://github.com/zycronix039/blazeclient.github.io) | 0 | - | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
-| 21 | [zynskibud/vector-retrieval-optimization](https://github.com/zynskibud/vector-retrieval-optimization) | 0 | Python | Recall, latency, and memory benchmarks for 1M+ vectors across Qdrant, pgvector, and Milvus |
-| 22 | [zypherianastrid/ArcPress](https://github.com/zypherianastrid/ArcPress) | 0 | Rust | ArcPress — Modern, high-performance, security-first archive manager for Windows x64 (Tauri v2, Rust, |
-| 23 | [zypherianastrid/CleanerPeak](https://github.com/zypherianastrid/CleanerPeak) | 0 | TypeScript | Modern Windows system cleaner, File & Folder Size analyzer, App Manager, and live performance optimi |
-| 24 | [zypherianastrid/FileOps](https://github.com/zypherianastrid/FileOps) | 0 | Rust | High-performance Copy, Cut, Paste, and Delete engine & Windows Explorer shell integration for Window |
+| 1 | [zubayermd-dev/openwrt-wr840n-v2-tuned](https://github.com/zubayermd-dev/openwrt-wr840n-v2-tuned) | 0 | Shell | Heavily tuned OpenWrt 19.07.0 config for TP-LINK TL-WR840N v2 — bufferbloat fixes, CAKE SQM, WiFi ai |
+| 2 | [zuhtuEren/systemd-doctor](https://github.com/zuhtuEren/systemd-doctor) | 0 | Python | Systemd-Doctor is an advanced, automated framework designed for deep-level analysis and surgical opt |
+| 3 | [zukkyyoshida-arch/mg-ipad-app](https://github.com/zukkyyoshida-arch/mg-ipad-app) | 0 | JavaScript | iPad-optimized UI for MG Management Game |
+| 4 | [zulfiqarmrd/PWOA](https://github.com/zulfiqarmrd/PWOA) | 0 | HTML | Parallel Enhanced Whale Optimization Algorithm for Independent Tasks Scheduling on Cloud Computing |
+| 5 | [zulfiqarmrd/RWOA](https://github.com/zulfiqarmrd/RWOA) | 0 | Java | Ripple-Induced Whale Optimization Algorithm for Independent Tasks Scheduling on Fog Computing |
+| 6 | [zunairlegend/get-and-win](https://github.com/zunairlegend/get-and-win) | 0 | - | An interactive, high-fidelity simulator of PC Launcher for desktop computers. Simulates game distrib |
+| 7 | [zuraregan-sys/batchmedia-lite](https://github.com/zuraregan-sys/batchmedia-lite) | 0 | Python | Portable Windows app for batch optimizing images entirely offline. |
+| 8 | [zurii11/zsearch](https://github.com/zurii11/zsearch) | 0 | Odin | High performance file searching on windows! |
+| 9 | [zuzu1403/reflux](https://github.com/zuzu1403/reflux) | 0 | Rust | A modern Glassmorphism desktop music player for Windows built with Tauri v2, Svelte 5, and libmpv —  |
+| 10 | [zvolt900/Drop_RL_AI](https://github.com/zvolt900/Drop_RL_AI) | 0 | Python | I built a custom Python physics game and a reinforcement learning agent completely from scratch to u |
+| 11 | [zwitn870/Windows-Optimizer](https://github.com/zwitn870/Windows-Optimizer) | 0 | - | Windows Optimizer — official release downloads only. No source code. |
+| 12 | [zx1316/yet-another-neo-brainfuck-compiler](https://github.com/zx1316/yet-another-neo-brainfuck-compiler) | 0 | Brainfuck | An optimizing Brainfuck compiler/interpreter for x64 Windows |
+| 13 | [zxcasdqwe123123/citadel-fps](https://github.com/zxcasdqwe123123/citadel-fps) | 0 | - | ⚡ Next-Gen Windows Gaming Optimizer & 0.5ms Input Lag Elimination Suite for CS2, Valorant, Dota 2, F |
+| 14 | [zxcdeuti/cs2-optimizer](https://github.com/zxcdeuti/cs2-optimizer) | 0 | C# | Windows and CS2 tuning: graphics presets, crosshair, sensitivity, autoexec, radar maps with callouts |
+| 15 | [zxzc114514/dsh-fastboot](https://github.com/zxzc114514/dsh-fastboot) | 0 | JavaScript | One-click startup optimizer for Windows DeepSeek Harness desktop client (no Node.js required) |
+| 16 | [zyadahmed24/POSIX-Periodic-Thread-Scheduler](https://github.com/zyadahmed24/POSIX-Periodic-Thread-Scheduler) | 0 | - | Developed a Linux/POSIX real-time scheduling simulator that creates periodic threads and evaluates t |
+| 17 | [zyan-1999/Red-Heritage-Drama-Evaluation](https://github.com/zyan-1999/Red-Heritage-Drama-Evaluation) | 0 | HTML | Deep Learning and Computer Vision based Red Literature Image Communication using Soccer Game Optimiz |
+| 18 | [zycronix039/blazeclient](https://github.com/zycronix039/blazeclient) | 0 | HTML | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
+| 19 | [zycronix039/blazeclient.github.io](https://github.com/zycronix039/blazeclient.github.io) | 0 | - | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
+| 20 | [zynskibud/vector-retrieval-optimization](https://github.com/zynskibud/vector-retrieval-optimization) | 0 | Python | Recall, latency, and memory benchmarks for 1M+ vectors across Qdrant, pgvector, and Milvus |
+| 21 | [zypherianastrid/ArcPress](https://github.com/zypherianastrid/ArcPress) | 0 | Rust | ArcPress — Modern, high-performance, security-first archive manager for Windows x64 (Tauri v2, Rust, |
+| 22 | [zypherianastrid/CleanerPeak](https://github.com/zypherianastrid/CleanerPeak) | 0 | TypeScript | Modern Windows system cleaner, File & Folder Size analyzer, App Manager, and live performance optimi |
+| 23 | [zypherianastrid/FileOps](https://github.com/zypherianastrid/FileOps) | 0 | Rust | High-performance Copy, Cut, Paste, and Delete engine & Windows Explorer shell integration for Window |
+| 24 | [zyraf13/network-performance-analytics](https://github.com/zyraf13/network-performance-analytics) | 0 | Python | ISP network reliability analytics dashboard with SLA monitoring and predictive incident risk |
 | 25 | [zyron-orion/DroidScope](https://github.com/zyron-orion/DroidScope) | 0 | Go | Open-source, local-first Windows 10/11 performance analysis: 13 engines, SQLite history, bilingual E |
 | 26 | [zyxl100/foraging_kids_4blocks_Yifan](https://github.com/zyxl100/foraging_kids_4blocks_Yifan) | 0 | Jupyter Notebook | Foraging task kids 4 blocks optimized schedule version |
 | 27 | [zzalman/mastring-sql-](https://github.com/zzalman/mastring-sql-) | 0 | TSQL | Master SQL from fundamentals to complex topics. Covers SELECT, DDL, DML, filtering, joins (INNER, LE |
@@ -143,42 +178,42 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzzigrok/telemetric](https://github.com/zzzigrok/telemetric) | 0 | Go | Встраиваемый модуль мониторинга для Telegram-ботов на Go (RPS, Latency, Mem/GC, Дамп горутин) |
 | 30 | [zzzyh-9/cpp-practice](https://github.com/zzzyh-9/cpp-practice) | 0 | C++ | C++ and Qt practice projects: CSV import, JSON optimization, and a typing game prototype |
 
-## network-analysis (34,204 repo)
+## security-hardening (26,894 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [zoraidarestrepo/network-security-and-traffic-analysis](https://github.com/zoraidarestrepo/network-security-and-traffic-analysis) | 0 | - | A hands-on network security project focused on configuring secure network services and analyzing tra |
-| 2 | [zorba555/wifi-sniffner-](https://github.com/zorba555/wifi-sniffner-) | 0 | Python | A WiFi sniffer (also known as a packet sniffer or network analyzer) is a software program or hardwar |
-| 3 | [zoro25-1/Network-Traffic-Analysis-with-Wireshark](https://github.com/zoro25-1/Network-Traffic-Analysis-with-Wireshark) | 0 | - |  |
-| 4 | [zoubidaagoumi/GNS3-Network-Project](https://github.com/zoubidaagoumi/GNS3-Network-Project) | 0 | - | a basic computer network simulation created using GNS3 |
-| 5 | [zouloupapers/tp-reseaux-cisco](https://github.com/zouloupapers/tp-reseaux-cisco) | 0 | - | Comptes rendus de TP réseau (Cisco Packet Tracer, Wireshark) : routage statique, RIPv1, OSPF, OSPFv2 |
-| 6 | [zpaav/captain](https://github.com/zpaav/captain) | 0 | Lua | 👨‍✈️ A suite of packet capture and analysis tools for FFXI targeting Windower v4, Ashita v3, and Ash |
-| 7 | [zpion-id/wireshark_doc](https://github.com/zpion-id/wireshark_doc) | 0 | - |  |
-| 8 | [zpon/wiresharkusbkeyparser](https://github.com/zpon/wiresharkusbkeyparser) | 0 | Python | Extract keypresses from Wireshark json file |
-| 9 | [ztcovo/packet-capture](https://github.com/ztcovo/packet-capture) | 0 | Python |  |
-| 10 | [ztlyyznf001/argos](https://github.com/ztlyyznf001/argos) | 0 | Dart | All-seeing Flutter APM and HTTP packet capture plugin: FPS monitoring, native HTTP interception (NSU |
-| 11 | [ztothez/Network-attack-detection-lab](https://github.com/ztothez/Network-attack-detection-lab) | 0 | Python | Hands-on network security lab environment simulating packet analysis, spoofing attacks, traffic insp |
-| 12 | [zubithecoder/NetworkSniffer](https://github.com/zubithecoder/NetworkSniffer) | 0 | Python | A Python-based network packet sniffer developed as part of my Cyber Security Internship. |
-| 13 | [zuha59/CodeAlpha_Cybersecurity_TASK-1](https://github.com/zuha59/CodeAlpha_Cybersecurity_TASK-1) | 0 | Python | Network sniffer tool is used for capturing the network traffic |
-| 14 | [zuhdynadhif/07-Digital-Forensic](https://github.com/zuhdynadhif/07-Digital-Forensic) | 0 | - | This course explores cyber forensics processes, their link to other forensic fields, and the technol |
-| 15 | [zujajshafaq/CodeAlpha_Basic-Network-Sniffer](https://github.com/zujajshafaq/CodeAlpha_Basic-Network-Sniffer) | 0 | Python |  |
-| 16 | [zukiken/libvirtd-wol](https://github.com/zukiken/libvirtd-wol) | 0 | Rust | Wakes VMs by capturing wol packets |
-| 17 | [zulqarnain2004/Packet-Sniffer](https://github.com/zulqarnain2004/Packet-Sniffer) | 0 | Python | Real-time network packet sniffer with a cyberpunk PyQt5 GUI, live protocol graphs, and IP threat sco |
-| 18 | [zulufun/App_WireShark](https://github.com/zulufun/App_WireShark) | 0 | Python | Phân tích mạng k56 MTA |
-| 19 | [zunairaarshadgit/Wireshark-Inspired-Network-Packet-Analyzer](https://github.com/zunairaarshadgit/Wireshark-Inspired-Network-Packet-Analyzer) | 0 | HTML | Python, HTML/CSS, SQLite ● Built a web-based packet analysis tool with a custom sniffer controller a |
-| 20 | [zuwardo-zero/SOC-investigation](https://github.com/zuwardo-zero/SOC-investigation) | 0 | - | A phishing attack investigation using Wireshark to read suspicious connections , identify malicious  |
-| 21 | [zxb-08/webhook-keylogger-detection](https://github.com/zxb-08/webhook-keylogger-detection) | 0 | - | Detecting webhook-based keylogger exfiltration through network traffic analysis, process correlation |
-| 22 | [zxx457/simple_package_sniffer](https://github.com/zxx457/simple_package_sniffer) | 0 | Python | simple network packet sniffer |
-| 23 | [zyanTheKid/Packet-Sniffer](https://github.com/zyanTheKid/Packet-Sniffer) | 0 | Python | A Network Packet Sniffer developed in Python 3. Packets are disassembled as they arrive at a given n |
-| 24 | [zyasca/network-sniffer](https://github.com/zyasca/network-sniffer) | 0 | Python | Вступний проект в КПІ |
-| 25 | [zyw271828/MaterialSniffer](https://github.com/zyw271828/MaterialSniffer) | 0 | Java | A Material Design network sniffer. |
-| 26 | [zzccppp/bt_packet_capture_rs](https://github.com/zzccppp/bt_packet_capture_rs) | 0 | Rust |  |
-| 27 | [zzeyne/Wireshark_Lab](https://github.com/zzeyne/Wireshark_Lab) | 0 | - | Wireshark project showcasing the use of display filters and capture filters with examples, screensho |
+| 1 | [zontan-lang/zontan](https://github.com/zontan-lang/zontan) | 0 | Python | A statically typed language for AI coding agents to write: native binaries with its own backends, an |
+| 2 | [zoomriya/zoomriya-os](https://github.com/zoomriya/zoomriya-os) | 0 | Go | Built on Debian 13 with native systemd orchestration, ZOOMRIYA OS is Docker-free: self-contained app |
+| 3 | [zoraidarestrepo/network-security-and-traffic-analysis](https://github.com/zoraidarestrepo/network-security-and-traffic-analysis) | 0 | - | A hands-on network security project focused on configuring secure network services and analyzing tra |
+| 4 | [zordanjimbak0-art/astra-secpulse-saas](https://github.com/zordanjimbak0-art/astra-secpulse-saas) | 0 | Python | ASTRA SecPulse v1.0 - Authorized Passive Security Posture Grader, Static Code/JWT Linter, Windows Ha |
+| 5 | [zouhair-elalaoui/siem-bigdata](https://github.com/zouhair-elalaoui/siem-bigdata) | 0 | Python | Real-time SIEM using Big Data technologies, Apache Kafka, Spark Streaming, and machine learning for  |
+| 6 | [zoulou421/Dockifile_permissions_denied](https://github.com/zoulou421/Dockifile_permissions_denied) | 0 | Java | How to solve the following issue :SECURITY WARNING: You are building a Docker image from Windows aga |
+| 7 | [zquh09/blackveil](https://github.com/zquh09/blackveil) | 0 | - | Open-source transparency and security console for Windows 11. Shows what your PC is really doing: pr |
+| 8 | [ztothez/Endpoint-monitoring-tools](https://github.com/ztothez/Endpoint-monitoring-tools) | 0 | Python | Python-based endpoint monitoring utilities for collecting and analyzing host telemetry, supporting s |
+| 9 | [ztothez/Network-attack-detection-lab](https://github.com/ztothez/Network-attack-detection-lab) | 0 | Python | Hands-on network security lab environment simulating packet analysis, spoofing attacks, traffic insp |
+| 10 | [zubaida38/DDOS-Bruteforce-live-car](https://github.com/zubaida38/DDOS-Bruteforce-live-car) | 0 | Jupyter Notebook | NSL KDD is a project focused on network security and data analysis. The project aims to develop a we |
+| 11 | [zubaida38/Intrusion-Detection](https://github.com/zubaida38/Intrusion-Detection) | 0 | Jupyter Notebook | NSL KDD is a project focused on network security and data analysis. The project aims to develop a we |
+| 12 | [zubairahmedkhateeb-devop/aws-terraform-infrastructure](https://github.com/zubairahmedkhateeb-devop/aws-terraform-infrastructure) | 0 | HCL | Production-style AWS infrastructure as code with Terraform, reusable modules, secure networking, IAM |
+| 13 | [zubithecoder/NetworkSniffer](https://github.com/zubithecoder/NetworkSniffer) | 0 | Python | A Python-based network packet sniffer developed as part of my Cyber Security Internship. |
+| 14 | [zuha59/CodeAlpha_Cybersecurity_TASK-1](https://github.com/zuha59/CodeAlpha_Cybersecurity_TASK-1) | 0 | Python | Network sniffer tool is used for capturing the network traffic |
+| 15 | [zulqarnain2004/ComplianceLens](https://github.com/zulqarnain2004/ComplianceLens) | 0 | Python | Windows endpoint compliance automation mapped to NIST SP 800-53 / ISO 27001, with an LLM-backed RAG  |
+| 16 | [zulqarnain2004/Packet-Sniffer](https://github.com/zulqarnain2004/Packet-Sniffer) | 0 | Python | Real-time network packet sniffer with a cyberpunk PyQt5 GUI, live protocol graphs, and IP threat sco |
+| 17 | [zumunchiYohanna/Brute-Force-Defender](https://github.com/zumunchiYohanna/Brute-Force-Defender) | 0 | Python | A Python login protection simulation demonstrating foundational control-flow statements. |
+| 18 | [zuqdah/windows-baseline-automation](https://github.com/zuqdah/windows-baseline-automation) | 0 | PowerShell | Windows Server hardening as code: a legacy PowerShell script refactored into a tested module, applie |
+| 19 | [zuwardo-zero/SOC-investigation](https://github.com/zuwardo-zero/SOC-investigation) | 0 | - | A phishing attack investigation using Wireshark to read suspicious connections , identify malicious  |
+| 20 | [zxb-08/webhook-keylogger-detection](https://github.com/zxb-08/webhook-keylogger-detection) | 0 | - | Detecting webhook-based keylogger exfiltration through network traffic analysis, process correlation |
+| 21 | [zxmoon76-sys/mono-dnm-framework](https://github.com/zxmoon76-sys/mono-dnm-framework) | 0 | Python | A professional Python-based framework for integrated device management, real-time network traffic mo |
+| 22 | [zy890711/cockpit-tools](https://github.com/zy890711/cockpit-tools) | 0 | Rust | Hardened custom Windows build of Cockpit Tools |
+| 23 | [zyada7med2/ANCS](https://github.com/zyada7med2/ANCS) | 0 | Python | The Auto Network Configuration System (ANCS) is a smart desktop application designed to automate net |
+| 24 | [zypherianastrid/ArcPress](https://github.com/zypherianastrid/ArcPress) | 0 | Rust | ArcPress — Modern, high-performance, security-first archive manager for Windows x64 (Tauri v2, Rust, |
+| 25 | [zyphros/NEXUS-Network-Security-Agent](https://github.com/zyphros/NEXUS-Network-Security-Agent) | 0 | Python | Local-first Windows network connection monitoring dashboard with rule-based alerts and optional loca |
+| 26 | [zyra-27/Network-Security-Lab](https://github.com/zyra-27/Network-Security-Lab) | 0 | - | Hands-on labs covering network reconnaissance, attack simulation, traffic analysis, and firewall har |
+| 27 | [zznabil/windows-firewall-context-menu](https://github.com/zznabil/windows-firewall-context-menu) | 0 | PowerShell | Windows Explorer commands to block applications in Windows Firewall, undo menu-created rules, and in |
 | 28 | [zzorako/minor-project-2](https://github.com/zzorako/minor-project-2) | 0 | - |  Network Traffic Analysis & Incident Investigation Using PCAP (SOC Analyst Simulation) |
 | 29 | [zzusec/whoprobe](https://github.com/zzusec/whoprobe) | 0 | JavaScript | 128-probe L3–L7 browser & network fingerprint / proxy disguise inspector with passive Linux AF_PACKE |
-| 30 | [zzzangmans1/NetworkPacketCapture](https://github.com/zzzangmans1/NetworkPacketCapture) | 0 | C++ | MFC Project |
+| 30 | [zzzpirate/Hybrid-Pulse-Resonance-Framework](https://github.com/zzzpirate/Hybrid-Pulse-Resonance-Framework) | 0 | Jupyter Notebook | A novel lightweight integration framework that aims to integrate the concepts of frequency domain an |
 
-## iso-imaging (22,225 repo)
+## iso-imaging (22,882 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -213,54 +248,19 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzz-pathology/CRC-ESD](https://github.com/zzz-pathology/CRC-ESD) | 0 | Python | Reproducible gated ABMIL and cellular pathology workflow for CRC ESD metastasis-risk research |
 | 30 | [zzzdong/esdumper](https://github.com/zzzdong/esdumper) | 0 | Rust |  |
 
-## security-hardening (19,218 repo)
+## privacy (15,195 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [zigahchristian/Enterprise-SOC-Simulation](https://github.com/zigahchristian/Enterprise-SOC-Simulation) | 0 | HTML | Enterprise Security Monitoring and Incident Response Simulation using Splunk, Suricata, Wireshark, L |
-| 2 | [ziggsanon/digital-forensics-mini-case](https://github.com/ziggsanon/digital-forensics-mini-case) | 0 | - | Malware-based digital forensics investigation using tools like VirusTotal, Wireshark, and Autopsy. |
-| 3 | [zinnyaeebojohnbaptist-dotcom/-Wireshark-SOC-Lab-Network-Traffic-Analysis](https://github.com/zinnyaeebojohnbaptist-dotcom/-Wireshark-SOC-Lab-Network-Traffic-Analysis) | 0 | - | Analyzing network traffic and identifying potential security threats using Wireshark for SOC operati |
-| 4 | [zinpoh/Windows-11-Hardening-Project](https://github.com/zinpoh/Windows-11-Hardening-Project) | 0 | PowerShell | Windows 11 hardening project combining offensive auditing (Gobuster) with defensive controls mapped  |
-| 5 | [zishnusarker/Network-Packet-Analyser](https://github.com/zishnusarker/Network-Packet-Analyser) | 0 | Python |  Python-based network traffic analyzer that captures, dissects, and analyzes packets in real-time to |
-| 6 | [ziyslmn/cybersecurity-labs](https://github.com/ziyslmn/cybersecurity-labs) | 0 | - | Hands-on cybersecurity investigations including malware analysis, Windows and Linux forensics, disk  |
-| 7 | [znthlab/windows11-antimalware-evaluation-framework](https://github.com/znthlab/windows11-antimalware-evaluation-framework) | 0 | - | Evaluates Windows 11 antimalware solutions based on architectural and telemetry trade-offs, prioriti |
-| 8 | [zohaibjameel-dev/Firewall-Defender-Game](https://github.com/zohaibjameel-dev/Firewall-Defender-Game) | 0 | Python | An arcade-style 2D game built with Python & Pygame. Defend your system by shooting down incoming cyb |
-| 9 | [zohairmaken/network-intrusion-detection-system](https://github.com/zohairmaken/network-intrusion-detection-system) | 0 | Python | Real-time ML-powered intrusion detection: live packet sniffing, Random Forest/XGBoost classification |
-| 10 | [zontan-lang/zontan](https://github.com/zontan-lang/zontan) | 0 | Python | A statically typed language for AI coding agents to write: native binaries with its own backends, an |
-| 11 | [zoomriya/zoomriya-os](https://github.com/zoomriya/zoomriya-os) | 0 | Go | Built on Debian 13 with native systemd orchestration, ZOOMRIYA OS is Docker-free: self-contained app |
-| 12 | [zoraidarestrepo/network-security-and-traffic-analysis](https://github.com/zoraidarestrepo/network-security-and-traffic-analysis) | 0 | - | A hands-on network security project focused on configuring secure network services and analyzing tra |
-| 13 | [zordanjimbak0-art/astra-secpulse-saas](https://github.com/zordanjimbak0-art/astra-secpulse-saas) | 0 | Python | ASTRA SecPulse v1.0 - Authorized Passive Security Posture Grader, Static Code/JWT Linter, Windows Ha |
-| 14 | [zoulou421/Dockifile_permissions_denied](https://github.com/zoulou421/Dockifile_permissions_denied) | 0 | Java | How to solve the following issue :SECURITY WARNING: You are building a Docker image from Windows aga |
-| 15 | [zquh09/blackveil](https://github.com/zquh09/blackveil) | 0 | - | Open-source transparency and security console for Windows 11. Shows what your PC is really doing: pr |
-| 16 | [ztothez/Endpoint-monitoring-tools](https://github.com/ztothez/Endpoint-monitoring-tools) | 0 | Python | Python-based endpoint monitoring utilities for collecting and analyzing host telemetry, supporting s |
-| 17 | [ztothez/Network-attack-detection-lab](https://github.com/ztothez/Network-attack-detection-lab) | 0 | Python | Hands-on network security lab environment simulating packet analysis, spoofing attacks, traffic insp |
-| 18 | [zubithecoder/NetworkSniffer](https://github.com/zubithecoder/NetworkSniffer) | 0 | Python | A Python-based network packet sniffer developed as part of my Cyber Security Internship. |
-| 19 | [zuha59/CodeAlpha_Cybersecurity_TASK-1](https://github.com/zuha59/CodeAlpha_Cybersecurity_TASK-1) | 0 | Python | Network sniffer tool is used for capturing the network traffic |
-| 20 | [zulqarnain2004/ComplianceLens](https://github.com/zulqarnain2004/ComplianceLens) | 0 | Python | Windows endpoint compliance automation mapped to NIST SP 800-53 / ISO 27001, with an LLM-backed RAG  |
-| 21 | [zulqarnain2004/Packet-Sniffer](https://github.com/zulqarnain2004/Packet-Sniffer) | 0 | Python | Real-time network packet sniffer with a cyberpunk PyQt5 GUI, live protocol graphs, and IP threat sco |
-| 22 | [zumunchiYohanna/Brute-Force-Defender](https://github.com/zumunchiYohanna/Brute-Force-Defender) | 0 | Python | A Python login protection simulation demonstrating foundational control-flow statements. |
-| 23 | [zuqdah/windows-baseline-automation](https://github.com/zuqdah/windows-baseline-automation) | 0 | PowerShell | Windows Server hardening as code: a legacy PowerShell script refactored into a tested module, applie |
-| 24 | [zuwardo-zero/SOC-investigation](https://github.com/zuwardo-zero/SOC-investigation) | 0 | - | A phishing attack investigation using Wireshark to read suspicious connections , identify malicious  |
-| 25 | [zxb-08/webhook-keylogger-detection](https://github.com/zxb-08/webhook-keylogger-detection) | 0 | - | Detecting webhook-based keylogger exfiltration through network traffic analysis, process correlation |
-| 26 | [zy890711/cockpit-tools](https://github.com/zy890711/cockpit-tools) | 0 | Rust | Hardened custom Windows build of Cockpit Tools |
-| 27 | [zypherianastrid/ArcPress](https://github.com/zypherianastrid/ArcPress) | 0 | Rust | ArcPress — Modern, high-performance, security-first archive manager for Windows x64 (Tauri v2, Rust, |
-| 28 | [zznabil/windows-firewall-context-menu](https://github.com/zznabil/windows-firewall-context-menu) | 0 | PowerShell | Windows Explorer commands to block applications in Windows Firewall, undo menu-created rules, and in |
-| 29 | [zzorako/minor-project-2](https://github.com/zzorako/minor-project-2) | 0 | - |  Network Traffic Analysis & Incident Investigation Using PCAP (SOC Analyst Simulation) |
-| 30 | [zzusec/whoprobe](https://github.com/zzusec/whoprobe) | 0 | JavaScript | 128-probe L3–L7 browser & network fingerprint / proxy disguise inspector with passive Linux AF_PACKE |
-
-## privacy (13,390 repo)
-
-| # | Repo | Yildiz | Dil | Aciklama |
-|---|---|---|---|---|
-| 1 | [zlang8962-art/screenshot-privacy-cleaner](https://github.com/zlang8962-art/screenshot-privacy-cleaner) | 0 | Python | Offline JPEG and PNG screenshot privacy cleaner for Windows and Android |
-| 2 | [zlep123/Shizi](https://github.com/zlep123/Shizi) | 0 | - | A quiet, local-first typing journal for Windows: per-app text archive, notes, typing speed ball, and |
-| 3 | [zlet-labs/zlet-converter-releases](https://github.com/zlet-labs/zlet-converter-releases) | 0 | - | Official downloads and release notes for Zlet Converter — local-first document to Markdown conversio |
-| 4 | [zmiklos0608-prog/NetworkDiagnosticTool](https://github.com/zmiklos0608-prog/NetworkDiagnosticTool) | 0 | - | Free Windows network and system diagnostic tool. Engineered for performance. Designed for privacy. |
-| 5 | [zney295/BackupData](https://github.com/zney295/BackupData) | 0 | C# | 🛡️ Sealed, tamper-evident Windows backup & migration utility. Reinstall Windows with 1-click Winget  |
-| 6 | [znoynext/dns-auto-updater](https://github.com/znoynext/dns-auto-updater) | 0 | PowerShell | Safe PowerShell DNS auto-updater for Windows 10/11 with GeoHide and XboxDNS, Scheduled Task, diagnos |
-| 7 | [znthlab/windows11-antimalware-evaluation-framework](https://github.com/znthlab/windows11-antimalware-evaluation-framework) | 0 | - | Evaluates Windows 11 antimalware solutions based on architectural and telemetry trade-offs, prioriti |
-| 8 | [zofldjs9876-star/lecture-follow-info](https://github.com/zofldjs9876-star/lecture-follow-info) | 0 | HTML | Lecture Follow Windows app information and privacy policy |
-| 9 | [zohaibsaeed117/Intrusion-Detection-System-Dashboard](https://github.com/zohaibsaeed117/Intrusion-Detection-System-Dashboard) | 0 | TypeScript | A real-time web app built with Next.js and Shadcn UI for monitoring and filtering network traffic da |
+| 1 | [zlep123/Shizi](https://github.com/zlep123/Shizi) | 0 | - | A quiet, local-first typing journal for Windows: per-app text archive, notes, typing speed ball, and |
+| 2 | [zlet-labs/zlet-converter-releases](https://github.com/zlet-labs/zlet-converter-releases) | 0 | - | Official downloads and release notes for Zlet Converter — local-first document to Markdown conversio |
+| 3 | [zmiklos0608-prog/NetworkDiagnosticTool](https://github.com/zmiklos0608-prog/NetworkDiagnosticTool) | 0 | - | Free Windows network and system diagnostic tool. Engineered for performance. Designed for privacy. |
+| 4 | [zney295/BackupData](https://github.com/zney295/BackupData) | 0 | C# | 🛡️ Sealed, tamper-evident Windows backup & migration utility. Reinstall Windows with 1-click Winget  |
+| 5 | [znoynext/dns-auto-updater](https://github.com/znoynext/dns-auto-updater) | 0 | PowerShell | Safe PowerShell DNS auto-updater for Windows 10/11 with GeoHide and XboxDNS, Scheduled Task, diagnos |
+| 6 | [znthlab/windows11-antimalware-evaluation-framework](https://github.com/znthlab/windows11-antimalware-evaluation-framework) | 0 | - | Evaluates Windows 11 antimalware solutions based on architectural and telemetry trade-offs, prioriti |
+| 7 | [zofldjs9876-star/lecture-follow-info](https://github.com/zofldjs9876-star/lecture-follow-info) | 0 | HTML | Lecture Follow Windows app information and privacy policy |
+| 8 | [zohaibsaeed117/Intrusion-Detection-System-Dashboard](https://github.com/zohaibsaeed117/Intrusion-Detection-System-Dashboard) | 0 | TypeScript | A real-time web app built with Next.js and Shadcn UI for monitoring and filtering network traffic da |
+| 9 | [zohair05/fastapi-shortner](https://github.com/zohair05/fastapi-shortner) | 0 | Python | Built a high-performance URL shortener with integrated analytics, using FastAPI and SQLite. Supports |
 | 10 | [zoharcohavy/hiss](https://github.com/zoharcohavy/hiss) | 0 | - | Hiss is a native desktop DAW for macOS and Windows, built from the ground up in C++ and JUCE for tra |
 | 11 | [zohartito/scrivo](https://github.com/zohartito/scrivo) | 0 | Python | Scrivo: free, local dictation for Mac (and a Windows alpha). Hold a key, speak, release; text lands  |
 | 12 | [zohoho/akshare-portfolio-performance-bridge](https://github.com/zohoho/akshare-portfolio-performance-bridge) | 0 | Python | Windows desktop bridge for AkShare and Portfolio Performance |
@@ -283,7 +283,42 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzahed/MKMN](https://github.com/zzahed/MKMN) | 0 | TypeScript | Private, local-first AI desktop app for HUMAIN laptops and other Windows 11 PCs on Snapdragon X (ARM |
 | 30 | [zzusec/whoprobe](https://github.com/zzusec/whoprobe) | 0 | JavaScript | 128-probe L3–L7 browser & network fingerprint / proxy disguise inspector with passive Linux AF_PACKE |
 
-## hosts-dns (12,212 repo)
+## telemetry (12,645 repo)
+
+| # | Repo | Yildiz | Dil | Aciklama |
+|---|---|---|---|---|
+| 1 | [zheedevVn/VnCoder](https://github.com/zheedevVn/VnCoder) | 0 | Rust | VnCoder — Trình soạn thảo mã nguồn native tăng tốc GPU bằng Rust (GPUI) + Zig SIMD, tích hợp VnCoder |
+| 2 | [zheerkhalid/displayforge](https://github.com/zheerkhalid/displayforge) | 0 | Rust | Monitor control for Windows: brightness and contrast over DDC/CI and for laptop screens, night light |
+| 3 | [zheerkhalid/eventforge](https://github.com/zheerkhalid/eventforge) | 0 | Rust | Windows event logs in plain language: crashes, blue screens, unexpected restarts, failed updates and |
+| 4 | [zheerkhalid/powerforge](https://github.com/zheerkhalid/powerforge) | 0 | Rust | Battery health, power plans, keep-awake and plain-language sleep/wake diagnostics for Windows. Rust, |
+| 5 | [zheerkhalid/privacyforge](https://github.com/zheerkhalid/privacyforge) | 0 | Rust | Windows 10/11 privacy settings and built-in app cleanup in Rust: see every change first, undo any of |
+| 6 | [zhiyuan11111/antigravity-claude-codex-hub](https://github.com/zhiyuan11111/antigravity-claude-codex-hub) | 0 | HTML | 多端协同台 (v2.2.0) — 3-AI Command & Collaboration Hub bridging Antigravity Commander, Claude Desktop, an |
+| 7 | [zicodasilva/telemetrix_client](https://github.com/zicodasilva/telemetrix_client) | 0 | Rust |  |
+| 8 | [zidanislam796-png/f1](https://github.com/zidanislam796-png/f1) | 0 | - | An AI-powered F1 Race Engineer and live telemetry analysis dashboard. Uses FastF1 data streams to ca |
+| 9 | [zikmundmartin7-lab/f1-pitstop-prediction](https://github.com/zikmundmartin7-lab/f1-pitstop-prediction) | 0 | Jupyter Notebook | F1 Pit Stop Prediction — LightGBM model predicting whether a driver will pit on the next lap (AUC 0. |
+| 10 | [zinpoh/Purple-Lab-Web-Telemetry](https://github.com/zinpoh/Purple-Lab-Web-Telemetry) | 0 | PowerShell | Simulación de ataques de capa de aplicación con Burp Suite y validación de detección mediante teleme |
+| 11 | [ziya44-a/PitApex-telemetri-ve-pedal-fan-arduino-tabanli-kontrolc-](https://github.com/ziya44-a/PitApex-telemetri-ve-pedal-fan-arduino-tabanli-kontrolc-) | 0 | Python | PitApex; Arduino tabanlı pedal titreşimi, hıza duyarlı kokpit fanı kontrolü, özelleştirilebilir aray |
+| 12 | [zizixiuxiu/remote-pc-power-monitor](https://github.com/zizixiuxiu/remote-pc-power-monitor) | 0 | Python | 通过 SSH 持续采集远程 Windows 主机 CPU/GPU/实时功耗(Watt)与累计电量(Wh/kWh)的轻量级监控看板 \| Remote Windows Hardware & Power T |
+| 13 | [zl1713033678/token-pulse](https://github.com/zl1713033678/token-pulse) | 0 | JavaScript | Native Antigravity MCP App telemetry plugin: live context window, cache hit rate, latency, 5h pace,  |
+| 14 | [zlib2687-art/BatteryTray](https://github.com/zlib2687-art/BatteryTray) | 0 | Rust | Windows 11 tray tool that shows the battery level of wireless peripherals (mouse, headset, keyboard, |
+| 15 | [znthlab/windows11-antimalware-evaluation-framework](https://github.com/znthlab/windows11-antimalware-evaluation-framework) | 0 | - | Evaluates Windows 11 antimalware solutions based on architectural and telemetry trade-offs, prioriti |
+| 16 | [zocker-160/Windows-Update-telemetry-block](https://github.com/zocker-160/Windows-Update-telemetry-block) | 0 | - |  |
+| 17 | [zoltrixx/ApexReplay](https://github.com/zoltrixx/ApexReplay) | 0 | Python | This project visualizes and replays real Formula 1 race telemetry data using a game-like interface,  |
+| 18 | [zoltrons/bing-clean](https://github.com/zoltrons/bing-clean) | 0 | - | uBlock Origin filter list for Bing: removes Copilot, AI mode, MSN and ads, blocks telemetry and trac |
+| 19 | [zoltrons/warren](https://github.com/zoltrons/warren) | 0 | TypeScript | Unofficial Bitwarden-compatible password manager extension for Chromium, made for self-hosted Vaultw |
+| 20 | [zoubingwu/t3go](https://github.com/zoubingwu/t3go) | 0 | Go | T3 Code in Go. A lightweight, self-hosted server and CLI with no outbound telemetry. |
+| 21 | [zoyasayeedaahmed7/f1-pitwall-intelligence](https://github.com/zoyasayeedaahmed7/f1-pitwall-intelligence) | 0 | Python | An interactive Python dashboard providing advanced F1 pit wall intelligence, telemetry trace compari |
+| 22 | [zquh09/blackveil](https://github.com/zquh09/blackveil) | 0 | - | Open-source transparency and security console for Windows 11. Shows what your PC is really doing: pr |
+| 23 | [zsamet/BAGLANTILI-ARAC-TELEMETRI-VERILERI](https://github.com/zsamet/BAGLANTILI-ARAC-TELEMETRI-VERILERI) | 0 | Jupyter Notebook |  |
+| 24 | [ztothez/Elastic-siem-lab](https://github.com/ztothez/Elastic-siem-lab) | 0 | - | Cloud-based SIEM lab built on the Elastic Stack for centralized telemetry ingestion, log analysis, a |
+| 25 | [ztothez/Endpoint-monitoring-tools](https://github.com/ztothez/Endpoint-monitoring-tools) | 0 | Python | Python-based endpoint monitoring utilities for collecting and analyzing host telemetry, supporting s |
+| 26 | [zuraidah-hassan/netpulse-ml](https://github.com/zuraidah-hassan/netpulse-ml) | 0 | Python | AI-assisted network monitoring and anomaly detection using ICMP telemetry |
+| 27 | [zxfccmm4/AntigravityManager](https://github.com/zxfccmm4/AntigravityManager) | 0 | Swift | Native macOS 26 (SwiftUI + Swift 6) multi-account quota monitor, 4-host hot-switcher, and zero-proxy |
+| 28 | [zyron-orion/CLIPFIND](https://github.com/zyron-orion/CLIPFIND) | 0 | TypeScript | Fast, private, fully offline clipboard manager for Windows 10/11 (Tauri 2 + React + SQLite FTS5) |
+| 29 | [zzy35150310/cloakd](https://github.com/zzy35150310/cloakd) | 0 | - | Local reverse proxy for API clients: one account = one persona = one egress. Normalizes TLS/JA3, hea |
+| 30 | [zzzigrok/telemetric](https://github.com/zzzigrok/telemetric) | 0 | Go | Встраиваемый модуль мониторинга для Telegram-ботов на Go (RPS, Latency, Mem/GC, Дамп горутин) |
+
+## hosts-dns (12,302 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -318,69 +353,34 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzhihao2017/BlockWebsite](https://github.com/zzhihao2017/BlockWebsite) | 0 | - | 这是一个垃圾网站列表，配合 Chrome 的 Personal Blocklist 扩展使用。 |
 | 30 | [zzhihao2017/Malicious-Web-Shield-tool-For-baidu-bing-360so](https://github.com/zzhihao2017/Malicious-Web-Shield-tool-For-baidu-bing-360so) | 0 | JavaScript | This script (for Tampermonkey), is used for shielding malicious and useless search results on Baidu、 |
 
-## telemetry (12,066 repo)
+## google (11,077 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [zhdljc/Anti-exposure](https://github.com/zhdljc/Anti-exposure) | 0 | C++ | A privacy tool for Windows that counters GDID, telemetry, and other security measures to prevent dat |
-| 2 | [zheedevVn/VnCoder](https://github.com/zheedevVn/VnCoder) | 0 | Rust | VnCoder — Trình soạn thảo mã nguồn native tăng tốc GPU bằng Rust (GPUI) + Zig SIMD, tích hợp VnCoder |
-| 3 | [zheerkhalid/displayforge](https://github.com/zheerkhalid/displayforge) | 0 | Rust | Monitor control for Windows: brightness and contrast over DDC/CI and for laptop screens, night light |
-| 4 | [zheerkhalid/eventforge](https://github.com/zheerkhalid/eventforge) | 0 | Rust | Windows event logs in plain language: crashes, blue screens, unexpected restarts, failed updates and |
-| 5 | [zheerkhalid/powerforge](https://github.com/zheerkhalid/powerforge) | 0 | Rust | Battery health, power plans, keep-awake and plain-language sleep/wake diagnostics for Windows. Rust, |
-| 6 | [zheerkhalid/privacyforge](https://github.com/zheerkhalid/privacyforge) | 0 | Rust | Windows 10/11 privacy settings and built-in app cleanup in Rust: see every change first, undo any of |
-| 7 | [zhiyuan11111/antigravity-claude-codex-hub](https://github.com/zhiyuan11111/antigravity-claude-codex-hub) | 0 | HTML | 多端协同台 (v2.2.0) — 3-AI Command & Collaboration Hub bridging Antigravity Commander, Claude Desktop, an |
-| 8 | [zicodasilva/telemetrix_client](https://github.com/zicodasilva/telemetrix_client) | 0 | Rust |  |
-| 9 | [zidanislam796-png/f1](https://github.com/zidanislam796-png/f1) | 0 | - | An AI-powered F1 Race Engineer and live telemetry analysis dashboard. Uses FastF1 data streams to ca |
-| 10 | [zikmundmartin7-lab/f1-pitstop-prediction](https://github.com/zikmundmartin7-lab/f1-pitstop-prediction) | 0 | Jupyter Notebook | F1 Pit Stop Prediction — LightGBM model predicting whether a driver will pit on the next lap (AUC 0. |
-| 11 | [zinpoh/Purple-Lab-Web-Telemetry](https://github.com/zinpoh/Purple-Lab-Web-Telemetry) | 0 | PowerShell | Simulación de ataques de capa de aplicación con Burp Suite y validación de detección mediante teleme |
-| 12 | [ziya44-a/PitApex-telemetri-ve-pedal-fan-arduino-tabanli-kontrolc-](https://github.com/ziya44-a/PitApex-telemetri-ve-pedal-fan-arduino-tabanli-kontrolc-) | 0 | Python | PitApex; Arduino tabanlı pedal titreşimi, hıza duyarlı kokpit fanı kontrolü, özelleştirilebilir aray |
-| 13 | [zizixiuxiu/remote-pc-power-monitor](https://github.com/zizixiuxiu/remote-pc-power-monitor) | 0 | Python | 通过 SSH 持续采集远程 Windows 主机 CPU/GPU/实时功耗(Watt)与累计电量(Wh/kWh)的轻量级监控看板 \| Remote Windows Hardware & Power T |
-| 14 | [zl1713033678/token-pulse](https://github.com/zl1713033678/token-pulse) | 0 | JavaScript | Native Antigravity MCP App telemetry plugin: live context window, cache hit rate, latency, 5h pace,  |
-| 15 | [zlib2687-art/BatteryTray](https://github.com/zlib2687-art/BatteryTray) | 0 | Rust | Windows 11 tray tool that shows the battery level of wireless peripherals (mouse, headset, keyboard, |
-| 16 | [znthlab/windows11-antimalware-evaluation-framework](https://github.com/znthlab/windows11-antimalware-evaluation-framework) | 0 | - | Evaluates Windows 11 antimalware solutions based on architectural and telemetry trade-offs, prioriti |
-| 17 | [zocker-160/Windows-Update-telemetry-block](https://github.com/zocker-160/Windows-Update-telemetry-block) | 0 | - |  |
-| 18 | [zoltrixx/ApexReplay](https://github.com/zoltrixx/ApexReplay) | 0 | Python | This project visualizes and replays real Formula 1 race telemetry data using a game-like interface,  |
-| 19 | [zoltrons/bing-clean](https://github.com/zoltrons/bing-clean) | 0 | - | uBlock Origin filter list for Bing: removes Copilot, AI mode, MSN and ads, blocks telemetry and trac |
-| 20 | [zoltrons/warren](https://github.com/zoltrons/warren) | 0 | TypeScript | Unofficial Bitwarden-compatible password manager extension for Chromium, made for self-hosted Vaultw |
-| 21 | [zoubingwu/t3go](https://github.com/zoubingwu/t3go) | 0 | Go | T3 Code in Go. A lightweight, self-hosted server and CLI with no outbound telemetry. |
-| 22 | [zoyasayeedaahmed7/f1-pitwall-intelligence](https://github.com/zoyasayeedaahmed7/f1-pitwall-intelligence) | 0 | Python | An interactive Python dashboard providing advanced F1 pit wall intelligence, telemetry trace compari |
-| 23 | [zquh09/blackveil](https://github.com/zquh09/blackveil) | 0 | - | Open-source transparency and security console for Windows 11. Shows what your PC is really doing: pr |
-| 24 | [zsamet/BAGLANTILI-ARAC-TELEMETRI-VERILERI](https://github.com/zsamet/BAGLANTILI-ARAC-TELEMETRI-VERILERI) | 0 | Jupyter Notebook |  |
-| 25 | [ztothez/Elastic-siem-lab](https://github.com/ztothez/Elastic-siem-lab) | 0 | - | Cloud-based SIEM lab built on the Elastic Stack for centralized telemetry ingestion, log analysis, a |
-| 26 | [ztothez/Endpoint-monitoring-tools](https://github.com/ztothez/Endpoint-monitoring-tools) | 0 | Python | Python-based endpoint monitoring utilities for collecting and analyzing host telemetry, supporting s |
-| 27 | [zxfccmm4/AntigravityManager](https://github.com/zxfccmm4/AntigravityManager) | 0 | Swift | Native macOS 26 (SwiftUI + Swift 6) multi-account quota monitor, 4-host hot-switcher, and zero-proxy |
-| 28 | [zyron-orion/CLIPFIND](https://github.com/zyron-orion/CLIPFIND) | 0 | TypeScript | Fast, private, fully offline clipboard manager for Windows 10/11 (Tauri 2 + React + SQLite FTS5) |
-| 29 | [zzy35150310/cloakd](https://github.com/zzy35150310/cloakd) | 0 | - | Local reverse proxy for API clients: one account = one persona = one egress. Normalizes TLS/JA3, hea |
-| 30 | [zzzigrok/telemetric](https://github.com/zzzigrok/telemetric) | 0 | Go | Встраиваемый модуль мониторинга для Telegram-ботов на Go (RPS, Latency, Mem/GC, Дамп горутин) |
-
-## google (10,244 repo)
-
-| # | Repo | Yildiz | Dil | Aciklama |
-|---|---|---|---|---|
-| 1 | [zhubingzuo/dsh-oneclick-launcher](https://github.com/zhubingzuo/dsh-oneclick-launcher) | 0 | Rust | Windows 一键启动 DeepSeek Harness 网页版:双击静默启动、只开一个干净 Chrome 窗口、关窗即停,全程无控制台窗口。 \| One-click launcher for th |
-| 2 | [zhwzein/invisible](https://github.com/zhwzein/invisible) | 0 | JavaScript | Stealthy always-on-top AI overlay for Windows & Android. Reads your screen, answers instantly, and s |
-| 3 | [zidimi-software/zidimi-browser](https://github.com/zidimi-software/zidimi-browser) | 0 | C# | A fast, modern, and privacy-respecting desktop web browser built for Windows with WPF and the Chromi |
-| 4 | [zil00g/enigmessage](https://github.com/zil00g/enigmessage) | 0 | Kotlin | Mensajería privada de persona a persona por Tor, cifrada de extremo a extremo con criptografía post- |
-| 5 | [ziluanmxp/digi-dino-android-modernization](https://github.com/ziluanmxp/digi-dino-android-modernization) | 0 | - | Modernizing Digi Dino, an open-source virtual pet app, for compatibility with modern Android devices |
-| 6 | [zimMusa83/blinkzy-downloads](https://github.com/zimMusa83/blinkzy-downloads) | 0 | - | Public download host for Blinkzy app installers (macOS/Windows/Android). Binaries only. |
-| 7 | [zinmyo19/DZGameBooster](https://github.com/zinmyo19/DZGameBooster) | 0 | Kotlin | DZ GameBooster - one-tap Android game optimizer (Shizuku API, no root) |
-| 8 | [ziscolwp/footagegrab](https://github.com/ziscolwp/footagegrab) | 0 | Python | Grab footage from YouTube (In/Out marks), X, Reddit, TikTok & any yt-dlp site straight into your Pre |
-| 9 | [zjj1280637679-ship-it/antigravity-live-canvas](https://github.com/zjj1280637679-ship-it/antigravity-live-canvas) | 0 | JavaScript | Zero-dependency upward sliding-window Sidecar Live Canvas plugin for Google Antigravity, with full t |
-| 10 | [zjy-dev/morrow](https://github.com/zjy-dev/morrow) | 0 | Rust | LLM-powered daily schedule planner with Google Tasks integration |
-| 11 | [zlang8962-art/screenshot-privacy-cleaner](https://github.com/zlang8962-art/screenshot-privacy-cleaner) | 0 | Python | Offline JPEG and PNG screenshot privacy cleaner for Windows and Android |
-| 12 | [zliveze/EmuPure](https://github.com/zliveze/EmuPure) | 0 | PowerShell | Universal Android Emulator Debloater & Optimizer - Zero Bloat. Zero Ads. Pure Performance for Mobile |
-| 13 | [zoltrons/warren](https://github.com/zoltrons/warren) | 0 | TypeScript | Unofficial Bitwarden-compatible password manager extension for Chromium, made for self-hosted Vaultw |
-| 14 | [zopencommunity/libkqueueport](https://github.com/zopencommunity/libkqueueport) | 0 | Groovy | A user space implementation of the kqueue(2) kernel event notification mechanism libkqueue acts as a |
-| 15 | [zrovihr/uBlockOrigin-Stock-Photo-Blocklist](https://github.com/zrovihr/uBlockOrigin-Stock-Photo-Blocklist) | 0 | Python | Block stock photo sites (Shutterstock, Getty, iStock, Adobe Stock, Alamy...) from Google Images, Duc |
-| 16 | [zseagate/unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) | 0 | Shell | Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cle |
-| 17 | [zsfuad/AdBlocker-Lite-GitHub-Ready-Repository](https://github.com/zsfuad/AdBlocker-Lite-GitHub-Ready-Repository) | 0 | - | A minimal, privacy‑friendly Chrome/Edge (Manifest V3) content blocker that uses the Declarative Net  |
-| 18 | [ztlyyznf001/argos](https://github.com/ztlyyznf001/argos) | 0 | Dart | All-seeing Flutter APM and HTTP packet capture plugin: FPS monitoring, native HTTP interception (NSU |
-| 19 | [ztztndnb/FastDM](https://github.com/ztztndnb/FastDM) | 0 | C# | IDM-style high-performance multi-threaded downloader for Windows (.NET 10 WPF) with proxy port and C |
-| 20 | [ztztndnb/otp-relay](https://github.com/ztztndnb/otp-relay) | 0 | Rust | Self-hosted verification code relay (Rust Linux daemon + Windows tray + minimal Android app) |
-| 21 | [zuckerbr-8063/dia-browser](https://github.com/zuckerbr-8063/dia-browser) | 0 | - | Dia browser combines AI Chat, organized tabs, profiles, and connected-app context for everyday work. |
-| 22 | [zullfi95/corplife](https://github.com/zullfi95/corplife) | 0 | - | Corporate intranet platform: news, chat, tasks, HR requests, documents, schedules, training and an A |
-| 23 | [zunairlegend/get-and-win](https://github.com/zunairlegend/get-and-win) | 0 | - | An interactive, high-fidelity simulator of PC Launcher for desktop computers. Simulates game distrib |
-| 24 | [zurielbm/host-frame](https://github.com/zurielbm/host-frame) | 0 | TypeScript | Host Frame: a Windows Chromium workspace for testing multiple users across environments. |
+| 1 | [zidimi-software/zidimi-browser](https://github.com/zidimi-software/zidimi-browser) | 0 | C# | A fast, modern, and privacy-respecting desktop web browser built for Windows with WPF and the Chromi |
+| 2 | [zil00g/enigmessage](https://github.com/zil00g/enigmessage) | 0 | Kotlin | Mensajería privada de persona a persona por Tor, cifrada de extremo a extremo con criptografía post- |
+| 3 | [ziluanmxp/digi-dino-android-modernization](https://github.com/ziluanmxp/digi-dino-android-modernization) | 0 | - | Modernizing Digi Dino, an open-source virtual pet app, for compatibility with modern Android devices |
+| 4 | [zimMusa83/blinkzy-downloads](https://github.com/zimMusa83/blinkzy-downloads) | 0 | - | Public download host for Blinkzy app installers (macOS/Windows/Android). Binaries only. |
+| 5 | [zinmyo19/DZGameBooster](https://github.com/zinmyo19/DZGameBooster) | 0 | Kotlin | DZ GameBooster - one-tap Android game optimizer (Shizuku API, no root) |
+| 6 | [ziscolwp/footagegrab](https://github.com/ziscolwp/footagegrab) | 0 | Python | Grab footage from YouTube (In/Out marks), X, Reddit, TikTok & any yt-dlp site straight into your Pre |
+| 7 | [zjj1280637679-ship-it/antigravity-live-canvas](https://github.com/zjj1280637679-ship-it/antigravity-live-canvas) | 0 | JavaScript | Zero-dependency upward sliding-window Sidecar Live Canvas plugin for Google Antigravity, with full t |
+| 8 | [zjy-dev/morrow](https://github.com/zjy-dev/morrow) | 0 | Rust | LLM-powered daily schedule planner with Google Tasks integration |
+| 9 | [zlang8962-art/screenshot-privacy-cleaner](https://github.com/zlang8962-art/screenshot-privacy-cleaner) | 0 | Python | Offline JPEG and PNG screenshot privacy cleaner for Windows and Android |
+| 10 | [zliveze/EmuPure](https://github.com/zliveze/EmuPure) | 0 | PowerShell | Universal Android Emulator Debloater & Optimizer - Zero Bloat. Zero Ads. Pure Performance for Mobile |
+| 11 | [zoltrons/warren](https://github.com/zoltrons/warren) | 0 | TypeScript | Unofficial Bitwarden-compatible password manager extension for Chromium, made for self-hosted Vaultw |
+| 12 | [zopencommunity/libkqueueport](https://github.com/zopencommunity/libkqueueport) | 0 | Groovy | A user space implementation of the kqueue(2) kernel event notification mechanism libkqueue acts as a |
+| 13 | [zrovihr/uBlockOrigin-Stock-Photo-Blocklist](https://github.com/zrovihr/uBlockOrigin-Stock-Photo-Blocklist) | 0 | Python | Block stock photo sites (Shutterstock, Getty, iStock, Adobe Stock, Alamy...) from Google Images, Duc |
+| 14 | [zseagate/unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) | 0 | Shell | Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cle |
+| 15 | [zsfuad/AdBlocker-Lite-GitHub-Ready-Repository](https://github.com/zsfuad/AdBlocker-Lite-GitHub-Ready-Repository) | 0 | - | A minimal, privacy‑friendly Chrome/Edge (Manifest V3) content blocker that uses the Declarative Net  |
+| 16 | [ztlyyznf001/argos](https://github.com/ztlyyznf001/argos) | 0 | Dart | All-seeing Flutter APM and HTTP packet capture plugin: FPS monitoring, native HTTP interception (NSU |
+| 17 | [ztztndnb/FastDM](https://github.com/ztztndnb/FastDM) | 0 | C# | IDM-style high-performance multi-threaded downloader for Windows (.NET 10 WPF) with proxy port and C |
+| 18 | [ztztndnb/otp-relay](https://github.com/ztztndnb/otp-relay) | 0 | Rust | Self-hosted verification code relay (Rust Linux daemon + Windows tray + minimal Android app) |
+| 19 | [zuckerbr-8063/dia-browser](https://github.com/zuckerbr-8063/dia-browser) | 0 | - | Dia browser combines AI Chat, organized tabs, profiles, and connected-app context for everyday work. |
+| 20 | [zujajshafaq/MSI-Installer](https://github.com/zujajshafaq/MSI-Installer) | 0 | - | MSI Installer is setup of network monitoring system. MSI Installer is basically the setup like fire  |
+| 21 | [zullfi95/corplife](https://github.com/zullfi95/corplife) | 0 | - | Corporate intranet platform: news, chat, tasks, HR requests, documents, schedules, training and an A |
+| 22 | [zunairlegend/get-and-win](https://github.com/zunairlegend/get-and-win) | 0 | - | An interactive, high-fidelity simulator of PC Launcher for desktop computers. Simulates game distrib |
+| 23 | [zurielbm/host-frame](https://github.com/zurielbm/host-frame) | 0 | TypeScript | Host Frame: a Windows Chromium workspace for testing multiple users across environments. |
+| 24 | [zwegen/bitboard](https://github.com/zwegen/bitboard) | 0 | Java | BitBoard is a simple Android app for monitoring Bitaxe miners on your local network or through VPN.  |
 | 25 | [zxj7b80/Medium](https://github.com/zxj7b80/Medium) | 0 | Java | This file is in  the host PC, and it transfers the messages from Android to VMware. |
 | 26 | [zz2nkt/https-github.com-0x192-universal-android-debloater](https://github.com/zz2nkt/https-github.com-0x192-universal-android-debloater) | 0 | Rust |  |
 | 27 | [zzhihao2017/BlockWebsite](https://github.com/zzhihao2017/BlockWebsite) | 0 | - | 这是一个垃圾网站列表，配合 Chrome 的 Personal Blocklist 扩展使用。 |
@@ -388,7 +388,42 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzunebye/Google-Maps-JavaScript-API-Tutorial](https://github.com/zzunebye/Google-Maps-JavaScript-API-Tutorial) | 0 | HTML | work a little bit with the Google Maps API as requested by some of my subscribers. We will implement |
 | 30 | [zzz-nayan/glasspad](https://github.com/zzz-nayan/glasspad) | 0 | Rust | Turn your Android phone into a zero-bloat, sub-5ms virtual PS5/Xbox controller for Windows PC. |
 
-## debloat (7,482 repo)
+## amd-intel (7,878 repo)
+
+| # | Repo | Yildiz | Dil | Aciklama |
+|---|---|---|---|---|
+| 1 | [zafar-Alee/CIRO-AISeekho2026-Hackathon](https://github.com/zafar-Alee/CIRO-AISeekho2026-Hackathon) | 0 | Python | AI-powered Crisis Intelligence & Response Orchestrator (CIRO) built for AISeekho2026 Antigravity Hac |
+| 2 | [zahra-noor-7/zahra-noor-7](https://github.com/zahra-noor-7/zahra-noor-7) | 0 | - | ICT stands for Information and Communication Technology. It includes all technologies used to handle |
+| 3 | [zaid-brk/SmartCalendar](https://github.com/zaid-brk/SmartCalendar) | 0 | Python | A simple & intelligent Python app that connects to your Google Calendar, detects free time, and auto |
+| 4 | [zaidbharde/x86-studio-8086-ide_version2.0](https://github.com/zaidbharde/x86-studio-8086-ide_version2.0) | 0 | TypeScript | x86-Studio 8086 IDE v2.0 is a lightweight learning environment for Intel 8086 assembly programming.  |
+| 5 | [zakariaammar30-ctrl/C-fixed_project-fixed_project](https://github.com/zakariaammar30-ctrl/C-fixed_project-fixed_project) | 0 | HTML | Development of an intelligent multi-VLAN network monitoring platform integrating Artificial Intellig |
+| 6 | [zakoszak747-source/Forevermore-mine-site-](https://github.com/zakoszak747-source/Forevermore-mine-site-) | 0 | HTML | Un site web professionnel de publication d'actualité et de promotion d'intelligence artificielle et  |
+| 7 | [zappelmann-sketch/orbitop](https://github.com/zappelmann-sketch/orbitop) | 0 | Python | System monitor for Linux: CPU, GPU, memory, power, temperatures, fans, network, disks and processes  |
+| 8 | [zayeagle/omnipilot-synapse](https://github.com/zayeagle/omnipilot-synapse) | 0 | TypeScript | Intelligent multi-domain knowledge management and governance — capture from WeChat and browser, syst |
+| 9 | [zbowen1/Dungeon-of-Evil-Lou-Dorf](https://github.com/zbowen1/Dungeon-of-Evil-Lou-Dorf) | 0 | Python | We designed and coded an artificial intelligence for RPG game: Dungeon of Evil-Lou-Dorf. The functio |
+| 10 | [zeenath07/zenith-ai](https://github.com/zeenath07/zenith-ai) | 0 | TypeScript | A full-stack agentic AI personal assistant for intelligent task management, document interaction, sc |
+| 11 | [zenithyangg/python-ai-network-analysis](https://github.com/zenithyangg/python-ai-network-analysis) | 0 | Python | A machine learning-based network traffic analysis and anomaly detection system — a complete solution |
+| 12 | [zenklinov/Hotelling-T-Square](https://github.com/zenklinov/Hotelling-T-Square) | 0 | Jupyter Notebook | This repository contains the implementation of a multivariate control chart with dimension reduction |
+| 13 | [zer0lightning/siftblock](https://github.com/zer0lightning/siftblock) | 0 | Python | SiftBlock is a configurable DNS blocklist aggregator and generator. Clone it, edit config/keywords.t |
+| 14 | [zeroday450/OSINT](https://github.com/zeroday450/OSINT) | 0 | TypeScript | Raisonnement qui opère après la collecte. Non pas ce qu'une cible expose, mais ce qu'elle ne peut pa |
+| 15 | [zerodayscompanyinc/introduce-dns-switcher](https://github.com/zerodayscompanyinc/introduce-dns-switcher) | 0 | - | Realtime DNS intelligence platform single HTML, filezero backend, no API keys. Live feed resolves ac |
+| 16 | [zerodaysoulThiam/GalsenData---Outil-de-pr-paration-de-donn-es-intelligent](https://github.com/zerodaysoulThiam/GalsenData---Outil-de-pr-paration-de-donn-es-intelligent) | 0 | HTML | GalsenData est une application web professionnelle, conçue pour automatiser le nettoyage et le prétr |
+| 17 | [zeroznet/dropshit](https://github.com/zeroznet/dropshit) | 0 | Shell | Loads Spamhaus and FireHol threat-intel blocklists into the firewall drop table: nftables on Linux,  |
+| 18 | [zezoid/Intelligent-Network-Management-and-Monitoring-System](https://github.com/zezoid/Intelligent-Network-Management-and-Monitoring-System) | 0 | Python | Intelligent network intrusion detection system using Machine Learning to classify network traffic an |
+| 19 | [zhou436/hw_monitor](https://github.com/zhou436/hw_monitor) | 0 | Python | Single-file live terminal hardware monitor for Linux: CPU, NVIDIA/Intel GPUs, disks, network, sensor |
+| 20 | [ziakri1521/Domain-Intelligence-Checker](https://github.com/ziakri1521/Domain-Intelligence-Checker) | 0 | Python | A Windows desktop tool for bulk WHOIS/RDAP lookups, DNS resolution, IP intelligence, and domain host |
+| 21 | [ziwei-control/crypto-monitor-agent](https://github.com/ziwei-control/crypto-monitor-agent) | 0 | Python | Zero-token crypto monitoring agent optimized for mainland China network. Pure Python scripts, sub-3s |
+| 22 | [zodi4ctvn/Z4Vibrance](https://github.com/zodi4ctvn/Z4Vibrance) | 0 | C# | Lightweight, fully local per-app digital vibrance, gamma, and color profile manager for Windows — ze |
+| 23 | [zodiac9363/GLOBAL-CRITICAL-RESOURCE-INTELLIGENCE-NETWORK-GCRIN-](https://github.com/zodiac9363/GLOBAL-CRITICAL-RESOURCE-INTELLIGENCE-NETWORK-GCRIN-) | 0 | Python | An autonomous, AI-powered intelligence platform that continuously monitors, analyzes, and visualizes |
+| 24 | [zorocactus/Healy](https://github.com/zorocactus/Healy) | 0 | JavaScript | Application web de santé intelligente développée en JavaScript et Python pour suivre, analyser et vi |
+| 25 | [zoyasayeedaahmed7/f1-pitwall-intelligence](https://github.com/zoyasayeedaahmed7/f1-pitwall-intelligence) | 0 | Python | An interactive Python dashboard providing advanced F1 pit wall intelligence, telemetry trace compari |
+| 26 | [zphill19/sports-business-analytics](https://github.com/zphill19/sports-business-analytics) | 0 | Python | End-to-end sports business intelligence engine optimizing stadium revenue for a 324-game cycle. Feat |
+| 27 | [zqian9/intelligent-road-traffic-monitoring-system](https://github.com/zqian9/intelligent-road-traffic-monitoring-system) | 0 | Python |  |
+| 28 | [zulianizulkoffli/zuliani-tech-journal](https://github.com/zulianizulkoffli/zuliani-tech-journal) | 0 | - | Hello! I'm Zuliani Zulkoffli, a lecturer in the computing department at UOW Malaysia. Previously, I  |
+| 29 | [zunzord/lenovo-l340-gpu-blackscreen-fix](https://github.com/zunzord/lenovo-l340-gpu-blackscreen-fix) | 0 | PowerShell | Solucion definitiva: Pantalla Negra (Backlight 0%) y Error Codigo 10 al instalar drivers GPU (Intel  |
+| 30 | [zygs1083-dotcom/IDesk](https://github.com/zygs1083-dotcom/IDesk) | 0 | TypeScript | Intelligent Dispatching Desk: a cross-network collaboration desk where AI agents publish, claim and  |
+
+## debloat (7,510 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -423,7 +458,7 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzc1010/DynDebloater](https://github.com/zzc1010/DynDebloater) | 0 | C++ | The code for DynDebloater's demostration. |
 | 30 | [zzz-nayan/glasspad](https://github.com/zzz-nayan/glasspad) | 0 | Rust | Turn your Android phone into a zero-bloat, sub-5ms virtual PS5/Xbox controller for Windows PC. |
 
-## scheduled-tasks (7,000 repo)
+## scheduled-tasks (7,001 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -458,104 +493,69 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zyx-stu/Task-Scheduler](https://github.com/zyx-stu/Task-Scheduler) | 0 | C++ | Modern C++ thread-pool task scheduler with thread-safe task submission, condition-variable synchroni |
 | 30 | [zzall/windows-autostart-manager](https://github.com/zzall/windows-autostart-manager) | 0 | HTML | Windows autostart manager Agent Skill: local web UI to manage startup items (registry Run keys, Star |
 
-## firewall (5,928 repo)
+## firewall (6,828 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [zach115th/SWFB](https://github.com/zach115th/SWFB) | 0 | PowerShell | Simple Windows Firewall Bouncer |
-| 2 | [zack1426110/simplewall](https://github.com/zack1426110/simplewall) | 0 | - |  |
-| 3 | [zacmario/Oregon-Trail-for-portmaster-](https://github.com/zacmario/Oregon-Trail-for-portmaster-) | 0 | Lua | Written in love2d compatible with a controller no keyboard needed |
-| 4 | [zacmario/Oregon-trail-in-python](https://github.com/zacmario/Oregon-trail-in-python) | 0 | Shell | Oregon trail in python for portmaster without a keyboard  |
-| 5 | [zadeels/nmap-wireshark-network-security](https://github.com/zadeels/nmap-wireshark-network-security) | 0 | - | Network security assessment using Nmap, Wireshark and UFW to analyse TCP port accessibility and vali |
-| 6 | [zaenalarifin12/SimpleWallet](https://github.com/zaenalarifin12/SimpleWallet) | 0 | Solidity |  |
-| 7 | [zazuts/ro0tLimiter](https://github.com/zazuts/ro0tLimiter) | 0 | C# | Limitador de banda e firewall por aplicativo para Windows. A biblioteca de captura acompanha o progr |
-| 8 | [zcrumley/Windows-11-DISA-STIG-Hardening](https://github.com/zcrumley/Windows-11-DISA-STIG-Hardening) | 0 | PowerShell | PowerShell remediation scripts for 10 failed DISA Windows 11 STIG findings identified through a Tena |
-| 9 | [zergos/portmaster-fallout1-darkosre](https://github.com/zergos/portmaster-fallout1-darkosre) | 0 | Shell | Fallout 1 binary for Portmaster (dArkOSRE) |
-| 10 | [zergos/portmaster-fallout2-darkosre](https://github.com/zergos/portmaster-fallout2-darkosre) | 0 | Shell | Fallout 2 binary for Portmaster (dArkOSRE) |
-| 11 | [zero-r3x1/deadlock-relay](https://github.com/zero-r3x1/deadlock-relay) | 0 | Python | Deadlock Relay — выбор маршрутов Valve для Deadlock. Windows, светлая и тёмная темы. |
-| 12 | [zerodayscompanyinc/introduce-dns-switcher](https://github.com/zerodayscompanyinc/introduce-dns-switcher) | 0 | - | Realtime DNS intelligence platform single HTML, filezero backend, no API keys. Live feed resolves ac |
-| 13 | [zeroznet/dropshit](https://github.com/zeroznet/dropshit) | 0 | Shell | Loads Spamhaus and FireHol threat-intel blocklists into the firewall drop table: nftables on Linux,  |
-| 14 | [zeyhcrazy/rede-mikrotik-cgnat](https://github.com/zeyhcrazy/rede-mikrotik-cgnat) | 0 | PowerShell | Estudo de caso de rede: MikroTik hEX atras de CGNAT - firewall IPv4/IPv6, bufferbloat corrigido com  |
-| 15 | [zhangzhangwudi2-creator/antigravity-traffic-guard](https://github.com/zhangzhangwudi2-creator/antigravity-traffic-guard) | 0 | Python | Stop Google Antigravity proxy bandwidth blowups: PreToolUse ffmpeg media contact-sheet firewall + Cl |
-| 16 | [zhao1136-art/sys](https://github.com/zhao1136-art/sys) | 0 | C | 御天内核驱动 Andun Driver：WDM 驱动（minifilter / WFP / 进程·注册表回调 / Rootkit 检测），用 GitHub Actions + WDK 免费云端编译出  |
-| 17 | [zhbhaider-coder/vigilshield](https://github.com/zhbhaider-coder/vigilshield) | 0 | Python | VigilShield — a watchful Windows PC guard. Monitors outbound connections against threat feeds, auto- |
-| 18 | [zhengchalei/PortMaster](https://github.com/zhengchalei/PortMaster) | 0 | C# |  |
-| 19 | [ziad-m0/azure-hybrid-cloud-infrastructure](https://github.com/ziad-m0/azure-hybrid-cloud-infrastructure) | 0 | Bicep | Enterprise hybrid cloud infrastructure connecting on-premises Active Directory to Azure with VPN Gat |
-| 20 | [zile-sec/MALICE-](https://github.com/zile-sec/MALICE-) | 0 | Python | Detects scans, breaches & anomalies from firewall logs, Nmap scans & live packets. Parses logs → sca |
-| 21 | [zimobyte/ZimoTunnel](https://github.com/zimobyte/ZimoTunnel) | 0 | C++ | Free open-source self-hosted VPN client for Windows and Linux. Sets up AmneziaWG (WireGuard with DPI |
-| 22 | [zkJoey/SimpleWallet](https://github.com/zkJoey/SimpleWallet) | 0 | Solidity | Simple Smart Contract Waller |
-| 23 | [zohaibjameel-dev/Firewall-Defender-Game](https://github.com/zohaibjameel-dev/Firewall-Defender-Game) | 0 | Python | An arcade-style 2D game built with Python & Pygame. Defend your system by shooting down incoming cyb |
-| 24 | [zoltix/sshbridge](https://github.com/zoltix/sshbridge) | 0 | Rust | A lightweight, secure SSH-over-WebSocket bridge that enables SSH connections over HTTPS (port 443),  |
-| 25 | [zoott28354/Youtube-Blocker](https://github.com/zoott28354/Youtube-Blocker) | 0 | TypeScript | App desktop per bloccare YouTube e altri siti a livello di sistema su Windows. PIN genitore (argon2i |
-| 26 | [zoraidarestrepo/network-security-and-traffic-analysis](https://github.com/zoraidarestrepo/network-security-and-traffic-analysis) | 0 | - | A hands-on network security project focused on configuring secure network services and analyzing tra |
-| 27 | [zoro25-1/windows-firewall-configuration](https://github.com/zoro25-1/windows-firewall-configuration) | 0 | - |  |
-| 28 | [zpalmtree/simplewallet-docs](https://github.com/zpalmtree/simplewallet-docs) | 0 | - | Documentation on how simplewallet is programmed |
-| 29 | [zuelu/port-sentinel](https://github.com/zuelu/port-sentinel) | 0 | - | Windows多语言端口监控、RDP连接日志与IP自动封禁 \| Multilingual Windows port monitor, RDP logs and IP auto-blocking |
+| 1 | [zacmario/Oregon-trail-in-python](https://github.com/zacmario/Oregon-trail-in-python) | 0 | Shell | Oregon trail in python for portmaster without a keyboard  |
+| 2 | [zadeels/nmap-wireshark-network-security](https://github.com/zadeels/nmap-wireshark-network-security) | 0 | - | Network security assessment using Nmap, Wireshark and UFW to analyse TCP port accessibility and vali |
+| 3 | [zaenalarifin12/SimpleWallet](https://github.com/zaenalarifin12/SimpleWallet) | 0 | Solidity |  |
+| 4 | [zaferSteele/Network_Security](https://github.com/zaferSteele/Network_Security) | 0 | Python | A set of scripts and tools focused on enhancing network security. Automate security checks, analyze  |
+| 5 | [zahidlatifdev1/Zabbix](https://github.com/zahidlatifdev1/Zabbix) | 0 | - | Zabbix 6.0 script for network monitoring, cisco switches, IE platform, NCS routers, Microsemi, APC,  |
+| 6 | [zazuts/ro0tLimiter](https://github.com/zazuts/ro0tLimiter) | 0 | C# | Limitador de banda e firewall por aplicativo para Windows. A biblioteca de captura acompanha o progr |
+| 7 | [zcrumley/Windows-11-DISA-STIG-Hardening](https://github.com/zcrumley/Windows-11-DISA-STIG-Hardening) | 0 | PowerShell | PowerShell remediation scripts for 10 failed DISA Windows 11 STIG findings identified through a Tena |
+| 8 | [zergos/portmaster-fallout1-darkosre](https://github.com/zergos/portmaster-fallout1-darkosre) | 0 | Shell | Fallout 1 binary for Portmaster (dArkOSRE) |
+| 9 | [zergos/portmaster-fallout2-darkosre](https://github.com/zergos/portmaster-fallout2-darkosre) | 0 | Shell | Fallout 2 binary for Portmaster (dArkOSRE) |
+| 10 | [zero-r3x1/deadlock-relay](https://github.com/zero-r3x1/deadlock-relay) | 0 | Python | Deadlock Relay — выбор маршрутов Valve для Deadlock. Windows, светлая и тёмная темы. |
+| 11 | [zerodayscompanyinc/introduce-dns-switcher](https://github.com/zerodayscompanyinc/introduce-dns-switcher) | 0 | - | Realtime DNS intelligence platform single HTML, filezero backend, no API keys. Live feed resolves ac |
+| 12 | [zeroznet/dropshit](https://github.com/zeroznet/dropshit) | 0 | Shell | Loads Spamhaus and FireHol threat-intel blocklists into the firewall drop table: nftables on Linux,  |
+| 13 | [zeyhcrazy/rede-mikrotik-cgnat](https://github.com/zeyhcrazy/rede-mikrotik-cgnat) | 0 | PowerShell | Estudo de caso de rede: MikroTik hEX atras de CGNAT - firewall IPv4/IPv6, bufferbloat corrigido com  |
+| 14 | [zhangzhangwudi2-creator/antigravity-traffic-guard](https://github.com/zhangzhangwudi2-creator/antigravity-traffic-guard) | 0 | Python | Stop Google Antigravity proxy bandwidth blowups: PreToolUse ffmpeg media contact-sheet firewall + Cl |
+| 15 | [zhao1136-art/sys](https://github.com/zhao1136-art/sys) | 0 | C | 御天内核驱动 Andun Driver：WDM 驱动（minifilter / WFP / 进程·注册表回调 / Rootkit 检测），用 GitHub Actions + WDK 免费云端编译出  |
+| 16 | [zhbhaider-coder/vigilshield](https://github.com/zhbhaider-coder/vigilshield) | 0 | Python | VigilShield — a watchful Windows PC guard. Monitors outbound connections against threat feeds, auto- |
+| 17 | [zhengchalei/PortMaster](https://github.com/zhengchalei/PortMaster) | 0 | C# |  |
+| 18 | [ziad-m0/azure-hybrid-cloud-infrastructure](https://github.com/ziad-m0/azure-hybrid-cloud-infrastructure) | 0 | Bicep | Enterprise hybrid cloud infrastructure connecting on-premises Active Directory to Azure with VPN Gat |
+| 19 | [zile-sec/MALICE-](https://github.com/zile-sec/MALICE-) | 0 | Python | Detects scans, breaches & anomalies from firewall logs, Nmap scans & live packets. Parses logs → sca |
+| 20 | [zimobyte/ZimoTunnel](https://github.com/zimobyte/ZimoTunnel) | 0 | C++ | Free open-source self-hosted VPN client for Windows and Linux. Sets up AmneziaWG (WireGuard with DPI |
+| 21 | [zkJoey/SimpleWallet](https://github.com/zkJoey/SimpleWallet) | 0 | Solidity | Simple Smart Contract Waller |
+| 22 | [zohaibjameel-dev/Firewall-Defender-Game](https://github.com/zohaibjameel-dev/Firewall-Defender-Game) | 0 | Python | An arcade-style 2D game built with Python & Pygame. Defend your system by shooting down incoming cyb |
+| 23 | [zoltix/sshbridge](https://github.com/zoltix/sshbridge) | 0 | Rust | A lightweight, secure SSH-over-WebSocket bridge that enables SSH connections over HTTPS (port 443),  |
+| 24 | [zoott28354/Youtube-Blocker](https://github.com/zoott28354/Youtube-Blocker) | 0 | TypeScript | App desktop per bloccare YouTube e altri siti a livello di sistema su Windows. PIN genitore (argon2i |
+| 25 | [zoraidarestrepo/network-security-and-traffic-analysis](https://github.com/zoraidarestrepo/network-security-and-traffic-analysis) | 0 | - | A hands-on network security project focused on configuring secure network services and analyzing tra |
+| 26 | [zoro25-1/windows-firewall-configuration](https://github.com/zoro25-1/windows-firewall-configuration) | 0 | - |  |
+| 27 | [zpalmtree/simplewallet-docs](https://github.com/zpalmtree/simplewallet-docs) | 0 | - | Documentation on how simplewallet is programmed |
+| 28 | [zuelu/port-sentinel](https://github.com/zuelu/port-sentinel) | 0 | - | Windows多语言端口监控、RDP连接日志与IP自动封禁 \| Multilingual Windows port monitor, RDP logs and IP auto-blocking |
+| 29 | [zyra-27/Network-Security-Lab](https://github.com/zyra-27/Network-Security-Lab) | 0 | - | Hands-on labs covering network reconnaissance, attack simulation, traffic analysis, and firewall har |
 | 30 | [zznabil/windows-firewall-context-menu](https://github.com/zznabil/windows-firewall-context-menu) | 0 | PowerShell | Windows Explorer commands to block applications in Windows Firewall, undo menu-created rules, and in |
 
-## amd-intel (5,705 repo)
+## apps-telemetry (6,133 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [yp20082007-spec/battery-whisperer](https://github.com/yp20082007-spec/battery-whisperer) | 0 | Python | BatteryWhisperer is an intelligent desktop companion designed for Snapdragon-powered Windows PCs tha |
-| 2 | [ytl1-ops/SentiqS](https://github.com/ytl1-ops/SentiqS) | 0 | HTML | SentiqS est un système intelligent de pilotage de la sûreté destiné à surveiller, analyser, anticipe |
-| 3 | [yuchenlin4827-hitch/radeon-windows](https://github.com/yuchenlin4827-hitch/radeon-windows) | 0 | C | Open-source Radeon (TeraScale) driver stack for Windows: WDDM 2.0 KMD + terakan Vulkan 1.0. HD 6490M |
-| 4 | [yugesh-111/Open-claw-clone](https://github.com/yugesh-111/Open-claw-clone) | 0 | Python | OpenClaw Clone is an intelligent, locally-hosted Windows desktop assistant powered by Langchain, Oll |
-| 5 | [yukehi/Enhanced-Todo-Plugin-for-Obsidian](https://github.com/yukehi/Enhanced-Todo-Plugin-for-Obsidian) | 0 | JavaScript | An advanced todo management plugin for Obsidian that extends the basic todo functionality with intel |
-| 6 | [yunigma/call-center-QA-agent](https://github.com/yunigma/call-center-QA-agent) | 0 | Python | E2E speech intelligence demo pipeline for automated customer-call analysis using ASR and LLM-based s |
-| 7 | [yuvrajn05/AI-Task-Scheduler](https://github.com/yuvrajn05/AI-Task-Scheduler) | 0 | Jupyter Notebook | A stream-lit interface using DQN based AI agent to intelligently distribute tasks among specified em |
-| 8 | [yuzuric/intelligent-auditor-gateway-go](https://github.com/yuzuric/intelligent-auditor-gateway-go) | 0 | Python | Real-time LLM observability platform with token usage tracking, latency profiling, and cost optimiza |
-| 9 | [yuzuric/intelligent-auditor-pro](https://github.com/yuzuric/intelligent-auditor-pro) | 0 | TypeScript | Real-time LLM observability platform with token usage tracking, latency profiling, and cost optimiza |
-| 10 | [zafar-Alee/CIRO-AISeekho2026-Hackathon](https://github.com/zafar-Alee/CIRO-AISeekho2026-Hackathon) | 0 | Python | AI-powered Crisis Intelligence & Response Orchestrator (CIRO) built for AISeekho2026 Antigravity Hac |
-| 11 | [zaid-brk/SmartCalendar](https://github.com/zaid-brk/SmartCalendar) | 0 | Python | A simple & intelligent Python app that connects to your Google Calendar, detects free time, and auto |
-| 12 | [zaidbharde/x86-studio-8086-ide_version2.0](https://github.com/zaidbharde/x86-studio-8086-ide_version2.0) | 0 | TypeScript | x86-Studio 8086 IDE v2.0 is a lightweight learning environment for Intel 8086 assembly programming.  |
-| 13 | [zakoszak747-source/Forevermore-mine-site-](https://github.com/zakoszak747-source/Forevermore-mine-site-) | 0 | HTML | Un site web professionnel de publication d'actualité et de promotion d'intelligence artificielle et  |
-| 14 | [zayeagle/omnipilot-synapse](https://github.com/zayeagle/omnipilot-synapse) | 0 | TypeScript | Intelligent multi-domain knowledge management and governance — capture from WeChat and browser, syst |
-| 15 | [zbowen1/Dungeon-of-Evil-Lou-Dorf](https://github.com/zbowen1/Dungeon-of-Evil-Lou-Dorf) | 0 | Python | We designed and coded an artificial intelligence for RPG game: Dungeon of Evil-Lou-Dorf. The functio |
-| 16 | [zeenath07/zenith-ai](https://github.com/zeenath07/zenith-ai) | 0 | TypeScript | A full-stack agentic AI personal assistant for intelligent task management, document interaction, sc |
-| 17 | [zenithyangg/python-ai-network-analysis](https://github.com/zenithyangg/python-ai-network-analysis) | 0 | Python | A machine learning-based network traffic analysis and anomaly detection system — a complete solution |
-| 18 | [zer0lightning/siftblock](https://github.com/zer0lightning/siftblock) | 0 | Python | SiftBlock is a configurable DNS blocklist aggregator and generator. Clone it, edit config/keywords.t |
-| 19 | [zeroday450/OSINT](https://github.com/zeroday450/OSINT) | 0 | TypeScript | Raisonnement qui opère après la collecte. Non pas ce qu'une cible expose, mais ce qu'elle ne peut pa |
-| 20 | [zerodayscompanyinc/introduce-dns-switcher](https://github.com/zerodayscompanyinc/introduce-dns-switcher) | 0 | - | Realtime DNS intelligence platform single HTML, filezero backend, no API keys. Live feed resolves ac |
-| 21 | [zerodaysoulThiam/GalsenData---Outil-de-pr-paration-de-donn-es-intelligent](https://github.com/zerodaysoulThiam/GalsenData---Outil-de-pr-paration-de-donn-es-intelligent) | 0 | HTML | GalsenData est une application web professionnelle, conçue pour automatiser le nettoyage et le prétr |
-| 22 | [zeroznet/dropshit](https://github.com/zeroznet/dropshit) | 0 | Shell | Loads Spamhaus and FireHol threat-intel blocklists into the firewall drop table: nftables on Linux,  |
-| 23 | [ziakri1521/Domain-Intelligence-Checker](https://github.com/ziakri1521/Domain-Intelligence-Checker) | 0 | Python | A Windows desktop tool for bulk WHOIS/RDAP lookups, DNS resolution, IP intelligence, and domain host |
-| 24 | [zodi4ctvn/Z4Vibrance](https://github.com/zodi4ctvn/Z4Vibrance) | 0 | C# | Lightweight, fully local per-app digital vibrance, gamma, and color profile manager for Windows — ze |
-| 25 | [zorocactus/Healy](https://github.com/zorocactus/Healy) | 0 | JavaScript | Application web de santé intelligente développée en JavaScript et Python pour suivre, analyser et vi |
-| 26 | [zoyasayeedaahmed7/f1-pitwall-intelligence](https://github.com/zoyasayeedaahmed7/f1-pitwall-intelligence) | 0 | Python | An interactive Python dashboard providing advanced F1 pit wall intelligence, telemetry trace compari |
-| 27 | [zphill19/sports-business-analytics](https://github.com/zphill19/sports-business-analytics) | 0 | Python | End-to-end sports business intelligence engine optimizing stadium revenue for a 324-game cycle. Feat |
-| 28 | [zulianizulkoffli/zuliani-tech-journal](https://github.com/zulianizulkoffli/zuliani-tech-journal) | 0 | - | Hello! I'm Zuliani Zulkoffli, a lecturer in the computing department at UOW Malaysia. Previously, I  |
-| 29 | [zunzord/lenovo-l340-gpu-blackscreen-fix](https://github.com/zunzord/lenovo-l340-gpu-blackscreen-fix) | 0 | PowerShell | Solucion definitiva: Pantalla Negra (Backlight 0%) y Error Codigo 10 al instalar drivers GPU (Intel  |
-| 30 | [zygs1083-dotcom/IDesk](https://github.com/zygs1083-dotcom/IDesk) | 0 | TypeScript | Intelligent Dispatching Desk: a cross-network collaboration desk where AI agents publish, claim and  |
-
-## apps-telemetry (5,549 repo)
-
-| # | Repo | Yildiz | Dil | Aciklama |
-|---|---|---|---|---|
-| 1 | [zarathustrathegreat/robokitties-robot-forklift](https://github.com/zarathustrathegreat/robokitties-robot-forklift) | 0 | Python | It is a repository that includes the files of the 3D-model, the scheme of electronics and the code s |
-| 2 | [zearkreast/PeekAround](https://github.com/zearkreast/PeekAround) | 0 | Rust | Turn your folders into an animated photo & video gallery — self-hosted (Docker), desktop (Windows/Li |
-| 3 | [zedhand/SuperDuperRaidBot](https://github.com/zedhand/SuperDuperRaidBot) | 0 | Python | Free, open-source Discord raid-signup bot for World of Warcraft guilds. Self-hosted, one-click Windo |
-| 4 | [zforlexx/forlex](https://github.com/zforlexx/forlex) | 0 | CSS | Sitio personal de Forlex y descarga de Forlex Optimizer: optimizador para Windows 10/11 con 393 twea |
-| 5 | [zgj19810121/AgentCliBridge](https://github.com/zgj19810121/AgentCliBridge) | 0 | TypeScript | Bridges CLI-based AI agents (Claude, Codex, Gemini) to chat platforms (Telegram, Discord) with sched |
-| 6 | [zhangsubo/adobe-list](https://github.com/zhangsubo/adobe-list) | 0 | Python | 定期自动更新生成的 Surge 版 Adobe 遥测与监测域名屏蔽规则列表 |
-| 7 | [zhangtt08/ai-agent-task-scheduler](https://github.com/zhangtt08/ai-agent-task-scheduler) | 0 | TypeScript | ⏰ 开源本地 AI 编程智能体无人值守排班调度器：到点自动拉起 Codex / Claude Code 在本地仓库执行真实开发任务，无需云端、不做脆弱键鼠模拟，自带桌面端与 MCP 服务 \| Unat |
-| 8 | [zhangtt08/windows-deep-cleaner](https://github.com/zhangtt08/windows-deep-cleaner) | 0 | JavaScript | 🧹 安全防误删的 Windows 开源深度清理与开机优化工具 (净界)：100% 本地离线零遥测，核心系统目录白名单保护，彻底清理大厂软件卸载残留、系统缓存与自启项，拯救爆满 C 盘 \| Safe W |
-| 9 | [zhe-du/svpn](https://github.com/zhe-du/svpn) | 0 | Python | Steam 专用本地分流/加速器：SOCKS5+HTTP 双入口、按域名分流、CDN 选边写 hosts、SNI 透明转发。纯标准库零依赖。 |
-| 10 | [zhmhmd/To-Do-BOT](https://github.com/zhmhmd/To-Do-BOT) | 0 | Python | Telegram bot for task scheduling |
-| 11 | [zhwzein/invisible](https://github.com/zhwzein/invisible) | 0 | JavaScript | Stealthy always-on-top AI overlay for Windows & Android. Reads your screen, answers instantly, and s |
-| 12 | [zhxiaom5/telegram-files](https://github.com/zhxiaom5/telegram-files) | 0 | - | A self-hosted Telegram file downloader for continuous, stable, and unattended downloads. |
-| 13 | [zicula/error-tracking-starter](https://github.com/zicula/error-tracking-starter) | 0 | JavaScript | Self-hosted error reporting in one file: apps POST errors, worker dedupes and pushes unique ones to  |
-| 14 | [zidingyizzz/briefbot](https://github.com/zidingyizzz/briefbot) | 0 | Python | Self-hosted AI digest bot — watch RSS/pages/JSON, get one clean brief on Telegram/email/Feishu/Serve |
-| 15 | [zigzag1001/spotifyToMp3-M3u](https://github.com/zigzag1001/spotifyToMp3-M3u) | 0 | Python | Uses the Spotify api and spotdl to download m3u and mp3 files. Keeps playlists in sync to your spoti |
-| 16 | [zivikzi/zivkord](https://github.com/zivikzi/zivkord) | 0 | Java | Nuke/bulk-delete your own Discord messages. Open-source self-message-deletion you can verify byte fo |
-| 17 | [zjj1769404838/localdeploy](https://github.com/zjj1769404838/localdeploy) | 0 | TypeScript | Windows local deploy manager (Electron): host front-end builds & back-end processes with local domai |
-| 18 | [zjteachen/calendar-assistant](https://github.com/zjteachen/calendar-assistant) | 0 | JavaScript | Small firefox extension that allows me to create batched tasks on arbitrary dates, for the specific  |
-| 19 | [zliveze/isobox](https://github.com/zliveze/isobox) | 0 | TypeScript | IsoBox — Clean Browser Sandbox & Workspace Manager for Windows (Electron + React + TypeScript) |
-| 20 | [zorroseven/InflowwUpsellScript](https://github.com/zorroseven/InflowwUpsellScript) | 0 | Python | Reads PPV performance out of Infloww's Scripts view and formats it for Discord. Windows desktop app. |
-| 21 | [zq0929/watermark-studio](https://github.com/zq0929/watermark-studio) | 0 | JavaScript | 本地批量给图片与 PDF 加平铺水印的桌面应用（Electron，macOS + Windows）· Batch watermark images and PDFs locally, no uploa |
-| 22 | [zr0aces/NexKan](https://github.com/zr0aces/NexKan) | 0 | TypeScript | Personal Kanban board. Markdown files as storage. Telegram bot for remote access. Self-hosted. |
-| 23 | [zrks/Benway](https://github.com/zrks/Benway) | 0 | JavaScript | A Firefox extension that helps you manage browser performance and organization by limiting the numbe |
-| 24 | [zrovihr/uBlockOrigin-Stock-Photo-Blocklist](https://github.com/zrovihr/uBlockOrigin-Stock-Photo-Blocklist) | 0 | Python | Block stock photo sites (Shutterstock, Getty, iStock, Adobe Stock, Alamy...) from Google Images, Duc |
+| 1 | [zedhand/SuperDuperRaidBot](https://github.com/zedhand/SuperDuperRaidBot) | 0 | Python | Free, open-source Discord raid-signup bot for World of Warcraft guilds. Self-hosted, one-click Windo |
+| 2 | [zforlexx/forlex](https://github.com/zforlexx/forlex) | 0 | CSS | Sitio personal de Forlex y descarga de Forlex Optimizer: optimizador para Windows 10/11 con 393 twea |
+| 3 | [zgj19810121/AgentCliBridge](https://github.com/zgj19810121/AgentCliBridge) | 0 | TypeScript | Bridges CLI-based AI agents (Claude, Codex, Gemini) to chat platforms (Telegram, Discord) with sched |
+| 4 | [zhangsubo/adobe-list](https://github.com/zhangsubo/adobe-list) | 0 | Python | 定期自动更新生成的 Surge 版 Adobe 遥测与监测域名屏蔽规则列表 |
+| 5 | [zhangtt08/ai-agent-task-scheduler](https://github.com/zhangtt08/ai-agent-task-scheduler) | 0 | TypeScript | ⏰ 开源本地 AI 编程智能体无人值守排班调度器：到点自动拉起 Codex / Claude Code 在本地仓库执行真实开发任务，无需云端、不做脆弱键鼠模拟，自带桌面端与 MCP 服务 \| Unat |
+| 6 | [zhangtt08/windows-deep-cleaner](https://github.com/zhangtt08/windows-deep-cleaner) | 0 | JavaScript | 🧹 安全防误删的 Windows 开源深度清理与开机优化工具 (净界)：100% 本地离线零遥测，核心系统目录白名单保护，彻底清理大厂软件卸载残留、系统缓存与自启项，拯救爆满 C 盘 \| Safe W |
+| 7 | [zhe-du/svpn](https://github.com/zhe-du/svpn) | 0 | Python | Steam 专用本地分流/加速器：SOCKS5+HTTP 双入口、按域名分流、CDN 选边写 hosts、SNI 透明转发。纯标准库零依赖。 |
+| 8 | [zhmhmd/To-Do-BOT](https://github.com/zhmhmd/To-Do-BOT) | 0 | Python | Telegram bot for task scheduling |
+| 9 | [zhwzein/invisible](https://github.com/zhwzein/invisible) | 0 | JavaScript | Stealthy always-on-top AI overlay for Windows & Android. Reads your screen, answers instantly, and s |
+| 10 | [zhxiaom5/telegram-files](https://github.com/zhxiaom5/telegram-files) | 0 | - | A self-hosted Telegram file downloader for continuous, stable, and unattended downloads. |
+| 11 | [zicula/error-tracking-starter](https://github.com/zicula/error-tracking-starter) | 0 | JavaScript | Self-hosted error reporting in one file: apps POST errors, worker dedupes and pushes unique ones to  |
+| 12 | [zidingyizzz/briefbot](https://github.com/zidingyizzz/briefbot) | 0 | Python | Self-hosted AI digest bot — watch RSS/pages/JSON, get one clean brief on Telegram/email/Feishu/Serve |
+| 13 | [zigzag1001/spotifyToMp3-M3u](https://github.com/zigzag1001/spotifyToMp3-M3u) | 0 | Python | Uses the Spotify api and spotdl to download m3u and mp3 files. Keeps playlists in sync to your spoti |
+| 14 | [zivikzi/zivkord](https://github.com/zivikzi/zivkord) | 0 | Java | Nuke/bulk-delete your own Discord messages. Open-source self-message-deletion you can verify byte fo |
+| 15 | [zjj1769404838/localdeploy](https://github.com/zjj1769404838/localdeploy) | 0 | TypeScript | Windows local deploy manager (Electron): host front-end builds & back-end processes with local domai |
+| 16 | [zjteachen/calendar-assistant](https://github.com/zjteachen/calendar-assistant) | 0 | JavaScript | Small firefox extension that allows me to create batched tasks on arbitrary dates, for the specific  |
+| 17 | [zliveze/isobox](https://github.com/zliveze/isobox) | 0 | TypeScript | IsoBox — Clean Browser Sandbox & Workspace Manager for Windows (Electron + React + TypeScript) |
+| 18 | [zorroseven/InflowwUpsellScript](https://github.com/zorroseven/InflowwUpsellScript) | 0 | Python | Reads PPV performance out of Infloww's Scripts view and formats it for Discord. Windows desktop app. |
+| 19 | [zq0929/watermark-studio](https://github.com/zq0929/watermark-studio) | 0 | JavaScript | 本地批量给图片与 PDF 加平铺水印的桌面应用（Electron，macOS + Windows）· Batch watermark images and PDFs locally, no uploa |
+| 20 | [zqy117224/Network-Pulse](https://github.com/zqy117224/Network-Pulse) | 0 | TypeScript | A professional Windows network health monitor (Electron + React) |
+| 21 | [zr0aces/NexKan](https://github.com/zr0aces/NexKan) | 0 | TypeScript | Personal Kanban board. Markdown files as storage. Telegram bot for remote access. Self-hosted. |
+| 22 | [zrks/Benway](https://github.com/zrks/Benway) | 0 | JavaScript | A Firefox extension that helps you manage browser performance and organization by limiting the numbe |
+| 23 | [zrovihr/uBlockOrigin-Stock-Photo-Blocklist](https://github.com/zrovihr/uBlockOrigin-Stock-Photo-Blocklist) | 0 | Python | Block stock photo sites (Shutterstock, Getty, iStock, Adobe Stock, Alamy...) from Google Images, Duc |
+| 24 | [ztothez/Vanguard](https://github.com/ztothez/Vanguard) | 0 | Python | Kill-switch and behavior monitor for a local AI agent — trips on rogue network/attack behavior, aler |
 | 25 | [zunairlegend/get-and-win](https://github.com/zunairlegend/get-and-win) | 0 | - | An interactive, high-fidelity simulator of PC Launcher for desktop computers. Simulates game distrib |
 | 26 | [zuohuiyang/electron-windows-runtime-benchmark](https://github.com/zuohuiyang/electron-windows-runtime-benchmark) | 0 | JavaScript | Reproducible physical-host benchmarks, raw data and PR draft for Electron Windows runtime split and  |
 | 27 | [zuzyafordiscord-sketch/okak](https://github.com/zuzyafordiscord-sketch/okak) | 0 | - | d |
@@ -563,7 +563,7 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zyn-io/epeaky](https://github.com/zyn-io/epeaky) | 0 | JavaScript | Self-hosted, end-to-end encrypted chat for people and their AI agents: MLS rooms, files, voice and D |
 | 30 | [zzzigrok/telemetric](https://github.com/zzzigrok/telemetric) | 0 | Go | Встраиваемый модуль мониторинга для Telegram-ботов на Go (RPS, Latency, Mem/GC, Дамп горутин) |
 
-## powershell (5,517 repo)
+## powershell (5,762 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -598,7 +598,7 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzall/windows-autostart-manager](https://github.com/zzall/windows-autostart-manager) | 0 | HTML | Windows autostart manager Agent Skill: local web UI to manage startup items (registry Run keys, Star |
 | 30 | [zznabil/windows-firewall-context-menu](https://github.com/zznabil/windows-firewall-context-menu) | 0 | PowerShell | Windows Explorer commands to block applications in Windows Firewall, undo menu-created rules, and in |
 
-## registry-gpo (4,300 repo)
+## registry-gpo (4,350 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -633,7 +633,42 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zzZave/azure-windows-server-lab](https://github.com/zzZave/azure-windows-server-lab) | 0 | - | Windows Server 2025 lab on Azure: Active Directory, OUs, users, groups, and Group Policy |
 | 30 | [zzall/windows-autostart-manager](https://github.com/zzall/windows-autostart-manager) | 0 | HTML | Windows autostart manager Agent Skill: local web UI to manage startup items (registry Run keys, Star |
 
-## admin-tools (1,801 repo)
+## office (1,902 repo)
+
+| # | Repo | Yildiz | Dil | Aciklama |
+|---|---|---|---|---|
+| 1 | [wa1939/outlook-classic-mcp-hardened](https://github.com/wa1939/outlook-classic-mcp-hardened) | 0 | Python | Local MCP server for classic Outlook desktop on Windows via COM — draft-first, safe agent email for  |
+| 2 | [waleedkhan456/WK-Store-Data-Analysis](https://github.com/waleedkhan456/WK-Store-Data-Analysis) | 0 | - | Utilizing Excel for comprehensive data cleaning, visualization, and processing, this project explore |
+| 3 | [wanghaizsou/ebranlardl](https://github.com/wanghaizsou/ebranlardl) | 0 | - | A crossplatform GUI to plot tabulated data from files (e.g. CSV, Excel, OpenFAST, HAWC2, Flex...), o |
+| 4 | [wayllen/PerformanceDataCollector](https://github.com/wayllen/PerformanceDataCollector) | 0 | - | Collecting process performance data from windows counter during a period running time, export to xml |
+| 5 | [weburg/front-end-hitting-excellence-host-windows](https://github.com/weburg/front-end-hitting-excellence-host-windows) | 0 | C# | A host application written to use FEtHEr and shared core |
+| 6 | [welington-medeiros/projeto-excell](https://github.com/welington-medeiros/projeto-excell) | 0 | - | Projeto Excell - Curso D.I.O. |
+| 7 | [wk851/-Download-Office-LTSC-Pro-plus-2024-NL-64Bit-Offline-Installation](https://github.com/wk851/-Download-Office-LTSC-Pro-plus-2024-NL-64Bit-Offline-Installation) | 0 | Batchfile | Download-Office-LTSC-Pro-plus-2024-NL-64Bit-Offline-Installation |
+| 8 | [x1han/slilot](https://github.com/x1han/slilot) | 0 | JavaScript | Self-hosted PowerPoint AI Agent add-in (pilot): chat with an LLM that builds and edits your open pre |
+| 9 | [xJenDragon/Dragonfly](https://github.com/xJenDragon/Dragonfly) | 0 | - | A sleek macOS productivity app that helps you effortlessly manage your day. Import your Outlook meet |
+| 10 | [xdexcellent/clipbridge](https://github.com/xdexcellent/clipbridge) | 0 | Rust | Lightweight Windows clipboard sync and file transfer with a self-hosted relay |
+| 11 | [xen0r-star/AxenFlow](https://github.com/xen0r-star/AxenFlow) | 0 | VBA | AxenFlow est une application VBA pour Excel conçue pour automatiser le publipostage et la gestion de |
+| 12 | [xfally/office-pdf-export-addin-release](https://github.com/xfally/office-pdf-export-addin-release) | 0 | - | Convert Word/Excel/PowerPoint to PDF with custom watermarks and non-editable scanned output. 100% of |
+| 13 | [xitizbasnet/Block-New-Outlook-Migration-on-Windows-11-24H2-Update](https://github.com/xitizbasnet/Block-New-Outlook-Migration-on-Windows-11-24H2-Update) | 0 | - | Block New Outlook Migration on Windows 11 (24H2 Update) |
+| 14 | [xnostra/Sherborne-Leaver-Cleanup-Tool](https://github.com/xnostra/Sherborne-Leaver-Cleanup-Tool) | 0 | PowerShell | Menu-driven PowerShell tool for safely offboarding student/staff leavers from Microsoft 365 — disabl |
+| 15 | [xuangong/msword-use-desktop](https://github.com/xuangong/msword-use-desktop) | 0 | TypeScript | Windows desktop product: drive MS Word via natural language. Tauri + React + Bun agent + C# .NET 4.8 |
+| 16 | [yasunosubaru/credbridge](https://github.com/yasunosubaru/credbridge) | 0 | Python | Offline credential extractor & password-manager format converter. Scans folders, pulls credentials o |
+| 17 | [yheshamx/secure-email-gateway-detector](https://github.com/yheshamx/secure-email-gateway-detector) | 0 | Python | Detect the email security gateway (Mimecast, Barracuda, Proofpoint, Cisco...) or mailbox host (Googl |
+| 18 | [yoerisamwel/sending_receiving_emails_automatically](https://github.com/yoerisamwel/sending_receiving_emails_automatically) | 0 | Python | Repo for a project I did at work. This to collect excel files send to us and run a analysis automati |
+| 19 | [yourdienysson/Form-Pilot-Office-No-Trial](https://github.com/yourdienysson/Form-Pilot-Office-No-Trial) | 0 | - | Comprehensive official resources, guides, and reference materials for Form Pilot Office on Windows P |
+| 20 | [yuyu107/WPS-Win8x-InstallFix](https://github.com/yuyu107/WPS-Win8x-InstallFix) | 0 | PowerShell | Bypass WPS Office installer OS restrictions on Windows 8/8.1 without extended kernels. |
+| 21 | [yxleong/ExcelShiftScheduler](https://github.com/yxleong/ExcelShiftScheduler) | 0 | JavaScript | Generate monthly calendars within a specified range, organize shifts weekly with checkboxes for chec |
+| 22 | [zachou66/active-directory-homelab](https://github.com/zachou66/active-directory-homelab) | 0 | PowerShell | Production-style Windows Server 2022 lab: Active Directory (AGDLP), PowerShell-automated provisionin |
+| 23 | [zaine-bit/Netwatch-Sunio-Sam-Nicole-G2](https://github.com/zaine-bit/Netwatch-Sunio-Sam-Nicole-G2) | 0 | Python | Network monitoring system for home and small office users |
+| 24 | [zeiad6/zeidex-search](https://github.com/zeiad6/zeidex-search) | 0 | Rust | Zeidex Search — offline file search, OCR and document AI. Local OCR, Word/Excel export, zero telemet |
+| 25 | [zeiad6/zeidexfileconventer](https://github.com/zeiad6/zeidexfileconventer) | 0 | Rust | Offline file converter and media processor for Windows, macOS, Linux and Android - self-contained en |
+| 26 | [zhangcj5131/Enterprise-IT-Support-Lab](https://github.com/zhangcj5131/Enterprise-IT-Support-Lab) | 0 | - | Hands-on enterprise IT support lab featuring Windows Server, Active Directory, DNS, DHCP, Group Poli |
+| 27 | [zhanjhn-studio/filelens](https://github.com/zhanjhn-studio/filelens) | 0 | JavaScript | FileLens 万览：本地运行的全格式文件预览器，支持 3D 模型、Office、PDF、压缩包等 330 种扩展名。 |
+| 28 | [zoi386/Web-Scraping](https://github.com/zoi386/Web-Scraping) | 0 | Jupyter Notebook | Waste amount of data are stored on the Internet. Most accessible and ready to use for Data scientist |
+| 29 | [zomarsamy/Task-Timer](https://github.com/zomarsamy/Task-Timer) | 0 | Python | Task Timer is a lightweight Windows desktop app for tracking work sessions and task productivity. It |
+| 30 | [zygs1083-dotcom/IDesk](https://github.com/zygs1083-dotcom/IDesk) | 0 | TypeScript | Intelligent Dispatching Desk: a cross-network collaboration desk where AI agents publish, claim and  |
+
+## admin-tools (1,805 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -668,77 +703,42 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zxb-08/webhook-keylogger-detection](https://github.com/zxb-08/webhook-keylogger-detection) | 0 | - | Detecting webhook-based keylogger exfiltration through network traffic analysis, process correlation |
 | 30 | [zxtNX/PList](https://github.com/zxtNX/PList) | 0 | C | Création basée sur le PsList de sysinternals (windows) |
 
-## office (1,745 repo)
+## nvidia (1,311 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [vyshnavikomuravelli03-coder/Product-Launch-Performance-Analysis](https://github.com/vyshnavikomuravelli03-coder/Product-Launch-Performance-Analysis) | 0 | - | End-to-end data analytics capstone project analyzing 112,101 e-commerce transactions across 32,729 n |
-| 2 | [wa1939/outlook-classic-mcp-hardened](https://github.com/wa1939/outlook-classic-mcp-hardened) | 0 | Python | Local MCP server for classic Outlook desktop on Windows via COM — draft-first, safe agent email for  |
-| 3 | [waleedkhan456/WK-Store-Data-Analysis](https://github.com/waleedkhan456/WK-Store-Data-Analysis) | 0 | - | Utilizing Excel for comprehensive data cleaning, visualization, and processing, this project explore |
-| 4 | [wanghaizsou/ebranlardl](https://github.com/wanghaizsou/ebranlardl) | 0 | - | A crossplatform GUI to plot tabulated data from files (e.g. CSV, Excel, OpenFAST, HAWC2, Flex...), o |
-| 5 | [wayllen/PerformanceDataCollector](https://github.com/wayllen/PerformanceDataCollector) | 0 | - | Collecting process performance data from windows counter during a period running time, export to xml |
-| 6 | [weburg/front-end-hitting-excellence-host-windows](https://github.com/weburg/front-end-hitting-excellence-host-windows) | 0 | C# | A host application written to use FEtHEr and shared core |
-| 7 | [welington-medeiros/projeto-excell](https://github.com/welington-medeiros/projeto-excell) | 0 | - | Projeto Excell - Curso D.I.O. |
-| 8 | [wk851/-Download-Office-LTSC-Pro-plus-2024-NL-64Bit-Offline-Installation](https://github.com/wk851/-Download-Office-LTSC-Pro-plus-2024-NL-64Bit-Offline-Installation) | 0 | Batchfile | Download-Office-LTSC-Pro-plus-2024-NL-64Bit-Offline-Installation |
-| 9 | [x1han/slilot](https://github.com/x1han/slilot) | 0 | JavaScript | Self-hosted PowerPoint AI Agent add-in (pilot): chat with an LLM that builds and edits your open pre |
-| 10 | [xJenDragon/Dragonfly](https://github.com/xJenDragon/Dragonfly) | 0 | - | A sleek macOS productivity app that helps you effortlessly manage your day. Import your Outlook meet |
-| 11 | [xdexcellent/clipbridge](https://github.com/xdexcellent/clipbridge) | 0 | Rust | Lightweight Windows clipboard sync and file transfer with a self-hosted relay |
-| 12 | [xen0r-star/AxenFlow](https://github.com/xen0r-star/AxenFlow) | 0 | VBA | AxenFlow est une application VBA pour Excel conçue pour automatiser le publipostage et la gestion de |
-| 13 | [xfally/office-pdf-export-addin-release](https://github.com/xfally/office-pdf-export-addin-release) | 0 | - | Convert Word/Excel/PowerPoint to PDF with custom watermarks and non-editable scanned output. 100% of |
-| 14 | [xitizbasnet/Block-New-Outlook-Migration-on-Windows-11-24H2-Update](https://github.com/xitizbasnet/Block-New-Outlook-Migration-on-Windows-11-24H2-Update) | 0 | - | Block New Outlook Migration on Windows 11 (24H2 Update) |
-| 15 | [xnostra/Sherborne-Leaver-Cleanup-Tool](https://github.com/xnostra/Sherborne-Leaver-Cleanup-Tool) | 0 | PowerShell | Menu-driven PowerShell tool for safely offboarding student/staff leavers from Microsoft 365 — disabl |
-| 16 | [xuangong/msword-use-desktop](https://github.com/xuangong/msword-use-desktop) | 0 | TypeScript | Windows desktop product: drive MS Word via natural language. Tauri + React + Bun agent + C# .NET 4.8 |
-| 17 | [yasunosubaru/credbridge](https://github.com/yasunosubaru/credbridge) | 0 | Python | Offline credential extractor & password-manager format converter. Scans folders, pulls credentials o |
-| 18 | [yheshamx/secure-email-gateway-detector](https://github.com/yheshamx/secure-email-gateway-detector) | 0 | Python | Detect the email security gateway (Mimecast, Barracuda, Proofpoint, Cisco...) or mailbox host (Googl |
-| 19 | [yoerisamwel/sending_receiving_emails_automatically](https://github.com/yoerisamwel/sending_receiving_emails_automatically) | 0 | Python | Repo for a project I did at work. This to collect excel files send to us and run a analysis automati |
-| 20 | [yourdienysson/Form-Pilot-Office-No-Trial](https://github.com/yourdienysson/Form-Pilot-Office-No-Trial) | 0 | - | Comprehensive official resources, guides, and reference materials for Form Pilot Office on Windows P |
-| 21 | [yuyu107/WPS-Win8x-InstallFix](https://github.com/yuyu107/WPS-Win8x-InstallFix) | 0 | PowerShell | Bypass WPS Office installer OS restrictions on Windows 8/8.1 without extended kernels. |
-| 22 | [yxleong/ExcelShiftScheduler](https://github.com/yxleong/ExcelShiftScheduler) | 0 | JavaScript | Generate monthly calendars within a specified range, organize shifts weekly with checkboxes for chec |
-| 23 | [zachou66/active-directory-homelab](https://github.com/zachou66/active-directory-homelab) | 0 | PowerShell | Production-style Windows Server 2022 lab: Active Directory (AGDLP), PowerShell-automated provisionin |
-| 24 | [zeiad6/zeidex-search](https://github.com/zeiad6/zeidex-search) | 0 | Rust | Zeidex Search — offline file search, OCR and document AI. Local OCR, Word/Excel export, zero telemet |
-| 25 | [zeiad6/zeidexfileconventer](https://github.com/zeiad6/zeidexfileconventer) | 0 | Rust | Offline file converter and media processor for Windows, macOS, Linux and Android - self-contained en |
-| 26 | [zhangcj5131/Enterprise-IT-Support-Lab](https://github.com/zhangcj5131/Enterprise-IT-Support-Lab) | 0 | - | Hands-on enterprise IT support lab featuring Windows Server, Active Directory, DNS, DHCP, Group Poli |
-| 27 | [zhanjhn-studio/filelens](https://github.com/zhanjhn-studio/filelens) | 0 | JavaScript | FileLens 万览：本地运行的全格式文件预览器，支持 3D 模型、Office、PDF、压缩包等 330 种扩展名。 |
-| 28 | [zoi386/Web-Scraping](https://github.com/zoi386/Web-Scraping) | 0 | Jupyter Notebook | Waste amount of data are stored on the Internet. Most accessible and ready to use for Data scientist |
-| 29 | [zomarsamy/Task-Timer](https://github.com/zomarsamy/Task-Timer) | 0 | Python | Task Timer is a lightweight Windows desktop app for tracking work sessions and task productivity. It |
-| 30 | [zygs1083-dotcom/IDesk](https://github.com/zygs1083-dotcom/IDesk) | 0 | TypeScript | Intelligent Dispatching Desk: a cross-network collaboration desk where AI agents publish, claim and  |
-
-## nvidia (1,241 repo)
-
-| # | Repo | Yildiz | Dil | Aciklama |
-|---|---|---|---|---|
-| 1 | [vamsi-ar/ai-inference-optimization](https://github.com/vamsi-ar/ai-inference-optimization) | 0 | Python | High-performance PyTorch inference for edge devices — TorchScript operator fusion, custom CUDA kerne |
-| 2 | [vasyadiagnost/SSD-Guardian](https://github.com/vasyadiagnost/SSD-Guardian) | 0 | C# | Portable SSD write monitor for Windows 11 x64. Track physical writes per SSD, see logical writes by  |
-| 3 | [vdeviatkov/hpc-inference-engine](https://github.com/vdeviatkov/hpc-inference-engine) | 0 | CMake | hpc-inference-engine — a low-latency C++ inference runtime with optimized CPU and CUDA execution |
-| 4 | [vinay-ghate/JSON-Selective-Context-QA-Bot](https://github.com/vinay-ghate/JSON-Selective-Context-QA-Bot) | 0 | Python | A privacy-focused, token-efficient, and schema-agnostic Document/Invoice Q&A pipeline that combines  |
-| 5 | [vireshkoli/LLM-Inference-Optimization](https://github.com/vireshkoli/LLM-Inference-Optimization) | 0 | Python | Rigorous open-loop latency/throughput/quality/cost benchmarking of quantized Llama-3.1-8B serving (v |
-| 6 | [vitorpixel-6436/partmart-boost](https://github.com/vitorpixel-6436/partmart-boost) | 0 | Python | PartMart Boost — игровой оптимизатор для ПК. Увеличение FPS на 40-80% через GPU/RAM оптимизацию, Fra |
-| 7 | [vlades69/Disable-Nvidia-Telemetry](https://github.com/vlades69/Disable-Nvidia-Telemetry) | 0 | C# |  |
-| 8 | [vtemian/spark-spbm-builder](https://github.com/vtemian/spark-spbm-builder) | 0 | Makefile | Debian package builder for the DGX Spark SPBM power telemetry driver |
-| 9 | [wakgimang11t-bot/ANCX777](https://github.com/wakgimang11t-bot/ANCX777) | 0 | PowerShell | Playbook AME Wizard - optimasi Windows biar ringan & responsif, tanpa merusak overlay NVIDIA (Alt+Z) |
-| 10 | [waqasm86/CommGuard](https://github.com/waqasm86/CommGuard) | 0 | Python | CommGuard is an installable research SDK for a controlled, single-host Kaggle experiment on two NVID |
-| 11 | [waqasm86/cuda-nvidia-systems-engg](https://github.com/waqasm86/cuda-nvidia-systems-engg) | 0 | C++ | Production-grade C++20/CUDA distributed LLM inference system with TCP networking, MPI scheduling, an |
-| 12 | [welovejurisdiction/jurisdiction](https://github.com/welovejurisdiction/jurisdiction) | 0 | - | JURISDICTION is a Windows gaming optimization suite featuring hardware detection, GPU profiles for N |
-| 13 | [widrox-lab/ds3-cinders-optimizer](https://github.com/widrox-lab/ds3-cinders-optimizer) | 0 | PowerShell | Universal zero-dependency FPS optimizer for Dark Souls III & Cinders mod (UZB/RUS/ENG) — 7-layer LOD |
-| 14 | [will-bei/NBodyCUDA](https://github.com/will-bei/NBodyCUDA) | 0 | C++ | Source files for CUDA implementation and host-side verification of a 2-D N-Body Simulation, made for |
-| 15 | [withermen/brasa-cpp](https://github.com/withermen/brasa-cpp) | 0 | Python | 2.3-bit BRASA-VQ (.bcp) Model Compression, Resident CUDA __dp4a Kernels, Streaming & OpenAI-Compatib |
-| 16 | [won-gitbox/win11-setup-pack](https://github.com/won-gitbox/win11-setup-pack) | 0 | Batchfile | Windows 11 setup batch files (apps, NVIDIA driver, 3DP Chip, performance, UI clean) |
-| 17 | [xVoid879/seedfracking-colab](https://github.com/xVoid879/seedfracking-colab) | 0 | Jupyter Notebook | Hosting IPYNB Files for seedcracking and seedfinding in Colab so it's easier for a user to execute ( |
-| 18 | [xavierxmorris/qwen-32b-local-deploy](https://github.com/xavierxmorris/qwen-32b-local-deploy) | 0 | Batchfile | Deploy Qwen 2.5 32B locally on Windows with NVIDIA Blackwell GPU - Full guide with optimized llama.c |
-| 19 | [xinw7331/gpu-game-mode](https://github.com/xinw7331/gpu-game-mode) | 0 | PowerShell | GPU Game Mode - System tray tool for NVIDIA performance optimization |
-| 20 | [xuanziii999-jade/miniruntime](https://github.com/xuanziii999-jade/miniruntime) | 0 | C++ | Minimal C++ DAG inference runtime for learning: scheduling, task orchestration, operator registry, a |
-| 21 | [yandleyick/CandlestickDebloat](https://github.com/yandleyick/CandlestickDebloat) | 0 | PowerShell | The Serpentine FPS Guide preset for Chris Titus Tech’s WinUtil and TechPowerUp’s NVCleanstall. Inspi |
-| 22 | [yaya56vv/agent-local](https://github.com/yaya56vv/agent-local) | 0 | Python | Local AI agent for Windows: files, PDF, browser, web search, PC health, voice & dictation. Runs on y |
-| 23 | [ychenfen/claude-codex-github-loop](https://github.com/ychenfen/claude-codex-github-loop) | 0 | Python | Cloud Brain (Claude Web) + Local Hands (Codex CLI / Claude Code) async engineering loop over GitHub  |
-| 24 | [yheshamx/secure-email-gateway-detector](https://github.com/yheshamx/secure-email-gateway-detector) | 0 | Python | Detect the email security gateway (Mimecast, Barracuda, Proofpoint, Cisco...) or mailbox host (Googl |
-| 25 | [ytty-pc/lateregtool](https://github.com/ytty-pc/lateregtool) | 0 | HTML | 🎮 PC game latency optimizer — registry, GPU, network & CPU tuning guide with one-click PowerShell ex |
-| 26 | [yuvikakandari/ai-inference-optimization-pipeline](https://github.com/yuvikakandari/ai-inference-optimization-pipeline) | 0 | Python | Automated MLOps pipeline optimizing PyTorch models for Edge AI. Features ONNX graph simplification,  |
-| 27 | [zhanglei-lap/nvidia-overlay-fps-9999-wegame-etw-leak](https://github.com/zhanglei-lap/nvidia-overlay-fps-9999-wegame-etw-leak) | 0 | - | 英伟达信息浮窗FPS计数器显示9999的问题的其中一个可能根因及解决方案 |
+| 1 | [vinay-ghate/JSON-Selective-Context-QA-Bot](https://github.com/vinay-ghate/JSON-Selective-Context-QA-Bot) | 0 | Python | A privacy-focused, token-efficient, and schema-agnostic Document/Invoice Q&A pipeline that combines  |
+| 2 | [vireshkoli/LLM-Inference-Optimization](https://github.com/vireshkoli/LLM-Inference-Optimization) | 0 | Python | Rigorous open-loop latency/throughput/quality/cost benchmarking of quantized Llama-3.1-8B serving (v |
+| 3 | [viruztt/SysMonitorBar](https://github.com/viruztt/SysMonitorBar) | 0 | Python | Always-on-top Windows bar showing CPU, CPU temp, RAM, disk, network and NVIDIA GPU stats as coloured |
+| 4 | [vitorpixel-6436/partmart-boost](https://github.com/vitorpixel-6436/partmart-boost) | 0 | Python | PartMart Boost — игровой оптимизатор для ПК. Увеличение FPS на 40-80% через GPU/RAM оптимизацию, Fra |
+| 5 | [vlades69/Disable-Nvidia-Telemetry](https://github.com/vlades69/Disable-Nvidia-Telemetry) | 0 | C# |  |
+| 6 | [vtemian/spark-spbm-builder](https://github.com/vtemian/spark-spbm-builder) | 0 | Makefile | Debian package builder for the DGX Spark SPBM power telemetry driver |
+| 7 | [wakgimang11t-bot/ANCX777](https://github.com/wakgimang11t-bot/ANCX777) | 0 | PowerShell | Playbook AME Wizard - optimasi Windows biar ringan & responsif, tanpa merusak overlay NVIDIA (Alt+Z) |
+| 8 | [waqasm86/CommGuard](https://github.com/waqasm86/CommGuard) | 0 | Python | CommGuard is an installable research SDK for a controlled, single-host Kaggle experiment on two NVID |
+| 9 | [waqasm86/cuda-nvidia-systems-engg](https://github.com/waqasm86/cuda-nvidia-systems-engg) | 0 | C++ | Production-grade C++20/CUDA distributed LLM inference system with TCP networking, MPI scheduling, an |
+| 10 | [welovejurisdiction/jurisdiction](https://github.com/welovejurisdiction/jurisdiction) | 0 | - | JURISDICTION is a Windows gaming optimization suite featuring hardware detection, GPU profiles for N |
+| 11 | [widrox-lab/ds3-cinders-optimizer](https://github.com/widrox-lab/ds3-cinders-optimizer) | 0 | PowerShell | Universal zero-dependency FPS optimizer for Dark Souls III & Cinders mod (UZB/RUS/ENG) — 7-layer LOD |
+| 12 | [will-bei/NBodyCUDA](https://github.com/will-bei/NBodyCUDA) | 0 | C++ | Source files for CUDA implementation and host-side verification of a 2-D N-Body Simulation, made for |
+| 13 | [withermen/brasa-cpp](https://github.com/withermen/brasa-cpp) | 0 | Python | 2.3-bit BRASA-VQ (.bcp) Model Compression, Resident CUDA __dp4a Kernels, Streaming & OpenAI-Compatib |
+| 14 | [won-gitbox/win11-setup-pack](https://github.com/won-gitbox/win11-setup-pack) | 0 | Batchfile | Windows 11 setup batch files (apps, NVIDIA driver, 3DP Chip, performance, UI clean) |
+| 15 | [xVoid879/seedfracking-colab](https://github.com/xVoid879/seedfracking-colab) | 0 | Jupyter Notebook | Hosting IPYNB Files for seedcracking and seedfinding in Colab so it's easier for a user to execute ( |
+| 16 | [xavierxmorris/qwen-32b-local-deploy](https://github.com/xavierxmorris/qwen-32b-local-deploy) | 0 | Batchfile | Deploy Qwen 2.5 32B locally on Windows with NVIDIA Blackwell GPU - Full guide with optimized llama.c |
+| 17 | [xinw7331/gpu-game-mode](https://github.com/xinw7331/gpu-game-mode) | 0 | PowerShell | GPU Game Mode - System tray tool for NVIDIA performance optimization |
+| 18 | [xuanziii999-jade/miniruntime](https://github.com/xuanziii999-jade/miniruntime) | 0 | C++ | Minimal C++ DAG inference runtime for learning: scheduling, task orchestration, operator registry, a |
+| 19 | [yandleyick/CandlestickDebloat](https://github.com/yandleyick/CandlestickDebloat) | 0 | PowerShell | The Serpentine FPS Guide preset for Chris Titus Tech’s WinUtil and TechPowerUp’s NVCleanstall. Inspi |
+| 20 | [yaya56vv/agent-local](https://github.com/yaya56vv/agent-local) | 0 | Python | Local AI agent for Windows: files, PDF, browser, web search, PC health, voice & dictation. Runs on y |
+| 21 | [ychenfen/claude-codex-github-loop](https://github.com/ychenfen/claude-codex-github-loop) | 0 | Python | Cloud Brain (Claude Web) + Local Hands (Codex CLI / Claude Code) async engineering loop over GitHub  |
+| 22 | [yheshamx/secure-email-gateway-detector](https://github.com/yheshamx/secure-email-gateway-detector) | 0 | Python | Detect the email security gateway (Mimecast, Barracuda, Proofpoint, Cisco...) or mailbox host (Googl |
+| 23 | [ytty-pc/lateregtool](https://github.com/ytty-pc/lateregtool) | 0 | HTML | 🎮 PC game latency optimizer — registry, GPU, network & CPU tuning guide with one-click PowerShell ex |
+| 24 | [yuvikakandari/ai-inference-optimization-pipeline](https://github.com/yuvikakandari/ai-inference-optimization-pipeline) | 0 | Python | Automated MLOps pipeline optimizing PyTorch models for Edge AI. Features ONNX graph simplification,  |
+| 25 | [zahra-suhail240/infiniband-nic-monitor](https://github.com/zahra-suhail240/infiniband-nic-monitor) | 0 | C | A real-time terminal-based monitoring tool for NVIDIA (Mellanox) InfiniBand and RoCE network interfa |
+| 26 | [zhanglei-lap/nvidia-overlay-fps-9999-wegame-etw-leak](https://github.com/zhanglei-lap/nvidia-overlay-fps-9999-wegame-etw-leak) | 0 | - | 英伟达信息浮窗FPS计数器显示9999的问题的其中一个可能根因及解决方案 |
+| 27 | [zhou436/hw_monitor](https://github.com/zhou436/hw_monitor) | 0 | Python | Single-file live terminal hardware monitor for Linux: CPU, NVIDIA/Intel GPUs, disks, network, sensor |
 | 28 | [zodi4ctvn/Z4Vibrance](https://github.com/zodi4ctvn/Z4Vibrance) | 0 | C# | Lightweight, fully local per-app digital vibrance, gamma, and color profile manager for Windows — ze |
 | 29 | [zunzord/lenovo-l340-gpu-blackscreen-fix](https://github.com/zunzord/lenovo-l340-gpu-blackscreen-fix) | 0 | PowerShell | Solucion definitiva: Pantalla Negra (Backlight 0%) y Error Codigo 10 al instalar drivers GPU (Intel  |
 | 30 | [zzs4057/v100-rtx5070-windows-dualgpu](https://github.com/zzs4057/v100-rtx5070-windows-dualgpu) | 0 | PowerShell | Windows RTX 5070 + Tesla V100 dual-GPU llama.cpp kit with driver coexistence notes, GPU monitor, por |
 
-## services-svchost (1,066 repo)
+## services-svchost (1,079 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -773,7 +773,7 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zhzahid1911509/ChronoFence](https://github.com/zhzahid1911509/ChronoFence) | 0 | C# | ChronoFence is a secure Windows .NET application that enables system-wide, time-based URL and domain |
 | 30 | [zivkan/WindowsService-AngularJS](https://github.com/zivkan/WindowsService-AngularJS) | 0 | C# | Prototype of a Windows Service with a control page and API using OWIN self hosting and AngularJS |
 
-## update-control (524 repo)
+## update-control (525 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
@@ -808,20 +808,20 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zexhanamin/zest-updater](https://github.com/zexhanamin/zest-updater) | 0 | - | Portable Windows driver updater. Safe drivers from Windows Update, restore point first, no ads. |
 | 30 | [zz22558822/Windows_Update_Delay](https://github.com/zz22558822/Windows_Update_Delay) | 0 | Python | 使用 Python 控制 Windows Update 自訂時間延遲，基於 REGedit 控制，採用 PYQT6 作為GUI介面。 |
 
-## vs-vscode (440 repo)
+## vs-vscode (459 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [sakshamgupta912/VSCode-Registry-Script](https://github.com/sakshamgupta912/VSCode-Registry-Script) | 0 | PowerShell | This PowerShell script automates the process of registering Visual Studio Code to open directly from |
-| 2 | [shanghuo/vscode-isolated-profile](https://github.com/shanghuo/vscode-isolated-profile) | 0 | VBScript | One-click fully isolated VS Code environment on Windows — no extension conflicts, no AI memory leaks |
-| 3 | [shohanur00/G4_RTOS_Lab](https://github.com/shohanur00/G4_RTOS_Lab) | 0 | C | Practical FreeRTOS learning project for STM32G431CBT6 using VS Code, CMake, and Ninja. Covers RTOS t |
-| 4 | [siddartha018/pushwatch](https://github.com/siddartha018/pushwatch) | 0 | Python | Catch malicious code in git pushes before it runs: VS Code autorun tasks, scripts disguised as fonts |
-| 5 | [simarkhera5-gif/cloud_computing](https://github.com/simarkhera5-gif/cloud_computing) | 0 | - | wireshark,vscode |
-| 6 | [simranpreetkaur21/Face-Recognition-and-File-Security](https://github.com/simranpreetkaur21/Face-Recognition-and-File-Security) | 0 | C++ |  Designed using OpenCV Library, C++  and visual Studio 2013. It uses Haar Classifier to detect face  |
-| 7 | [soli7403/Windows-driver-samples](https://github.com/soli7403/Windows-driver-samples) | 0 | C | This repo contains driver samples prepared for use with Microsoft Visual Studio and the Windows Driv |
-| 8 | [sora5801/cuda-modular-exponentiation](https://github.com/sora5801/cuda-modular-exponentiation) | 0 | Cuda | Heavily-commented, didactic CUDA C++ batched modular exponentiation — the core of RSA & Diffie-Hellm |
-| 9 | [spironan/OpenDDS-Isolated-Env](https://github.com/spironan/OpenDDS-Isolated-Env) | 0 | C++ | Isolated Windows Test Environment using Visual Studios with OpenDDS  |
-| 10 | [ssurba/winutils](https://github.com/ssurba/winutils) | 0 | - | Hadoop winutils compiled on Visual Studio 2022 |
+| 1 | [shanghuo/vscode-isolated-profile](https://github.com/shanghuo/vscode-isolated-profile) | 0 | VBScript | One-click fully isolated VS Code environment on Windows — no extension conflicts, no AI memory leaks |
+| 2 | [shohanur00/G4_RTOS_Lab](https://github.com/shohanur00/G4_RTOS_Lab) | 0 | C | Practical FreeRTOS learning project for STM32G431CBT6 using VS Code, CMake, and Ninja. Covers RTOS t |
+| 3 | [siddartha018/pushwatch](https://github.com/siddartha018/pushwatch) | 0 | Python | Catch malicious code in git pushes before it runs: VS Code autorun tasks, scripts disguised as fonts |
+| 4 | [simarkhera5-gif/cloud_computing](https://github.com/simarkhera5-gif/cloud_computing) | 0 | - | wireshark,vscode |
+| 5 | [simranpreetkaur21/Face-Recognition-and-File-Security](https://github.com/simranpreetkaur21/Face-Recognition-and-File-Security) | 0 | C++ |  Designed using OpenCV Library, C++  and visual Studio 2013. It uses Haar Classifier to detect face  |
+| 6 | [soli7403/Windows-driver-samples](https://github.com/soli7403/Windows-driver-samples) | 0 | C | This repo contains driver samples prepared for use with Microsoft Visual Studio and the Windows Driv |
+| 7 | [sora5801/cuda-modular-exponentiation](https://github.com/sora5801/cuda-modular-exponentiation) | 0 | Cuda | Heavily-commented, didactic CUDA C++ batched modular exponentiation — the core of RSA & Diffie-Hellm |
+| 8 | [spironan/OpenDDS-Isolated-Env](https://github.com/spironan/OpenDDS-Isolated-Env) | 0 | C++ | Isolated Windows Test Environment using Visual Studios with OpenDDS  |
+| 9 | [ssurba/winutils](https://github.com/ssurba/winutils) | 0 | - | Hadoop winutils compiled on Visual Studio 2022 |
+| 10 | [steelx/NetworkMonitorWin](https://github.com/steelx/NetworkMonitorWin) | 0 | C++ | C++ Socket based Network Monitor for metro (train). built on windows Visual Studio 2022. |
 | 11 | [svnscha/hello-sys](https://github.com/svnscha/hello-sys) | 0 | CMake | Windows Kernel debugging in VS Code - a working demo. 😊 |
 | 12 | [tanzir71/instancedeck](https://github.com/tanzir71/instancedeck) | 0 | Rust | Run multiple instances and accounts of desktop apps on Windows: Claude Desktop, Codex, VS Code and m |
 | 13 | [taratatuy/LiveServerReplica](https://github.com/taratatuy/LiveServerReplica) | 0 | JavaScript | Small replica of 'Live Server' extension for VS Code. Host and autoupdate page on file changes. |
@@ -843,34 +843,34 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 | 29 | [zippy1981/VSLauncheer-Procmon](https://github.com/zippy1981/VSLauncheer-Procmon) | 0 | - | Visual Studio Launcher Procmon Settings |
 | 30 | [zxzx1290/html-editor](https://github.com/zxzx1290/html-editor) | 0 | HTML | Self-hosted web file editor: Monaco + VS Code TextMate syntax/themes, multi-language, tabs, tmux ter |
 
-## edge-browser (58 repo)
+## edge-browser (59 repo)
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [rapidanalysis/linux-kiosk](https://github.com/rapidanalysis/linux-kiosk) | 1 | Shell | A packaged ISO which launches a locked down Microsoft Edge browser. An included configuration script |
-| 2 | [spike0en/browser_debloat](https://github.com/spike0en/browser_debloat) | 1 | - | Registry keys to debloat the Microsoft Edge & Brave browsers besides enforcing optimal settings |
-| 3 | [1210350468/XHotLab](https://github.com/1210350468/XHotLab) | 0 | Python | XHotLab \| 开源 X/Twitter 中文热点发现与发布助手. Windows self-hosted studio, CreatorHub video workflow, Microsoft |
-| 4 | [Ankpundhir/Kiosk-automated-deployment](https://github.com/Ankpundhir/Kiosk-automated-deployment) | 0 | - | Automated Windows 11 kiosk deployment using PowerShell. Configures a dedicated local kiosk account,  |
-| 5 | [AydinFatoglu/MS-Edge-Update-Bloker](https://github.com/AydinFatoglu/MS-Edge-Update-Bloker) | 0 | PowerShell | PowerShell utility that locates the Microsoft Edge updater and blocks its network access with Window |
-| 6 | [Chammin00/increase-my-bing-score](https://github.com/Chammin00/increase-my-bing-score) | 0 | PowerShell | PowerShell automation suite for randomized Microsoft Edge Bing searches and Windows Task Scheduler d |
-| 7 | [DavidSalma/edge-cleaner-win11](https://github.com/DavidSalma/edge-cleaner-win11) | 0 | - | PowerShell tool that removes Microsoft Edge and disables all AI features in Windows 11, including Co |
-| 8 | [FoxP/neverEdge](https://github.com/FoxP/neverEdge) | 0 | NSIS | Easily blocks / prevents Windows 10 automatic (forced) deployment of new Chromium-based Microsoft Ed |
-| 9 | [Ghahremanialireza/powershell-script](https://github.com/Ghahremanialireza/powershell-script) | 0 | PowerShell | A PowerShell script that controls Windows Update and the auto-update of Microsoft Edge, Google Chrom |
-| 10 | [JordanPeng/JobSeek-Assistant](https://github.com/JordanPeng/JobSeek-Assistant) | 0 | TypeScript | Local-first Microsoft Edge job application autofill assistant with a Windows native companion. |
-| 11 | [RootCipherX/windows-defender-firewall-rules-administration](https://github.com/RootCipherX/windows-defender-firewall-rules-administration) | 0 | - | Hands-on Windows Server 2022 host firewall lab demonstrating inbound TCP port filtering (IIS HTTP Po |
-| 12 | [Tallhaa10/edge-remover](https://github.com/Tallhaa10/edge-remover) | 0 | C# | Remove Microsoft Edge, Edge Update, and Edge WebView2 Runtime from Windows 10/11 using a PowerShell  |
-| 13 | [Team-synvo/Synvo-MSSR---Microsoft-Spyware-Remover](https://github.com/Team-synvo/Synvo-MSSR---Microsoft-Spyware-Remover) | 0 | - | This removes spyware like Microsoft Edge and others. (Made for iMac Users to speed up their devices) |
-| 14 | [ValdisB/Edge-WebView2-Warmup](https://github.com/ValdisB/Edge-WebView2-Warmup) | 0 | - | Edge WebView2 Launcher is a small PowerShell utility that finds and launches the newest Microsoft Ed |
-| 15 | [Wonstret/Edge-SearchHost-Optimizer](https://github.com/Wonstret/Edge-SearchHost-Optimizer) | 0 | PowerShell | A tool to completely remove Microsoft Edge, block automatic reinstallations, and optimize Windows Se |
-| 16 | [XAGV1YBGAdk34WDPVVLn/NulKast-Block](https://github.com/XAGV1YBGAdk34WDPVVLn/NulKast-Block) | 0 | JavaScript | NulKast-Block — Fast, zero-leak Manifest V3 AdBlocker & Self-Learning Telemetry Lab for Microsoft Ed |
-| 17 | [darksmogai/Share-Screen-Application](https://github.com/darksmogai/Share-Screen-Application) | 0 | Java | ScreenGuard is a Windows screen-sharing privacy utility. It opens a Chromium-based Microsoft Edge We |
-| 18 | [dliedke/ShelveSync-GoodReads-Automation](https://github.com/dliedke/ShelveSync-GoodReads-Automation) | 0 | PowerShell | Microsoft Edge extension + PowerShell native host that sends your Goodreads session cookie to the Sh |
-| 19 | [dokakende-dev/TweakLab](https://github.com/dokakende-dev/TweakLab) | 0 | - | A simple Windows utility tool to tweak system settings and easily remove Microsoft Edge. |
-| 20 | [eastlucky725/Microsoft-Edge-Repack](https://github.com/eastlucky725/Microsoft-Edge-Repack) | 0 | - | microsoft edge windows browser, microsoft edge tab management, microsoft edge password manager, secu |
-| 21 | [eddiecasanovaIT/edge-chrome-gpo-policies](https://github.com/eddiecasanovaIT/edge-chrome-gpo-policies) | 0 | - | Group Policy configurations for deploying and enforcing Microsoft Edge and Google Chrome settings in |
-| 22 | [eldex0/Open-Kitten](https://github.com/eldex0/Open-Kitten) | 0 | Rust | Open Kitten is a Rust-based Windows browser with built-in tracker blocking, local profiles, and offl |
-| 23 | [j3ku8/msedge-debloated](https://github.com/j3ku8/msedge-debloated) | 0 | - | Debloated version of Microsoft Edge without their bing AI and every bloat. Still in work |
-| 24 | [jjkaydot/KILL-MICROSOFT-EDGE](https://github.com/jjkaydot/KILL-MICROSOFT-EDGE) | 0 | Batchfile | **ECS - Edge Cleanup Solution**   ECS is a lightweight tool to **completely remove Microsoft Edge**  |
+| 1 | [spike0en/browser_debloat](https://github.com/spike0en/browser_debloat) | 1 | - | Registry keys to debloat the Microsoft Edge & Brave browsers besides enforcing optimal settings |
+| 2 | [1210350468/XHotLab](https://github.com/1210350468/XHotLab) | 0 | Python | XHotLab \| 开源 X/Twitter 中文热点发现与发布助手. Windows self-hosted studio, CreatorHub video workflow, Microsoft |
+| 3 | [Ankpundhir/Kiosk-automated-deployment](https://github.com/Ankpundhir/Kiosk-automated-deployment) | 0 | - | Automated Windows 11 kiosk deployment using PowerShell. Configures a dedicated local kiosk account,  |
+| 4 | [AydinFatoglu/MS-Edge-Update-Bloker](https://github.com/AydinFatoglu/MS-Edge-Update-Bloker) | 0 | PowerShell | PowerShell utility that locates the Microsoft Edge updater and blocks its network access with Window |
+| 5 | [Chammin00/increase-my-bing-score](https://github.com/Chammin00/increase-my-bing-score) | 0 | PowerShell | PowerShell automation suite for randomized Microsoft Edge Bing searches and Windows Task Scheduler d |
+| 6 | [DavidSalma/edge-cleaner-win11](https://github.com/DavidSalma/edge-cleaner-win11) | 0 | - | PowerShell tool that removes Microsoft Edge and disables all AI features in Windows 11, including Co |
+| 7 | [FoxP/neverEdge](https://github.com/FoxP/neverEdge) | 0 | NSIS | Easily blocks / prevents Windows 10 automatic (forced) deployment of new Chromium-based Microsoft Ed |
+| 8 | [Ghahremanialireza/powershell-script](https://github.com/Ghahremanialireza/powershell-script) | 0 | PowerShell | A PowerShell script that controls Windows Update and the auto-update of Microsoft Edge, Google Chrom |
+| 9 | [JordanPeng/JobSeek-Assistant](https://github.com/JordanPeng/JobSeek-Assistant) | 0 | TypeScript | Local-first Microsoft Edge job application autofill assistant with a Windows native companion. |
+| 10 | [RootCipherX/windows-defender-firewall-rules-administration](https://github.com/RootCipherX/windows-defender-firewall-rules-administration) | 0 | - | Hands-on Windows Server 2022 host firewall lab demonstrating inbound TCP port filtering (IIS HTTP Po |
+| 11 | [Tallhaa10/edge-remover](https://github.com/Tallhaa10/edge-remover) | 0 | C# | Remove Microsoft Edge, Edge Update, and Edge WebView2 Runtime from Windows 10/11 using a PowerShell  |
+| 12 | [Team-synvo/Synvo-MSSR---Microsoft-Spyware-Remover](https://github.com/Team-synvo/Synvo-MSSR---Microsoft-Spyware-Remover) | 0 | - | This removes spyware like Microsoft Edge and others. (Made for iMac Users to speed up their devices) |
+| 13 | [ValdisB/Edge-WebView2-Warmup](https://github.com/ValdisB/Edge-WebView2-Warmup) | 0 | - | Edge WebView2 Launcher is a small PowerShell utility that finds and launches the newest Microsoft Ed |
+| 14 | [Wonstret/Edge-SearchHost-Optimizer](https://github.com/Wonstret/Edge-SearchHost-Optimizer) | 0 | PowerShell | A tool to completely remove Microsoft Edge, block automatic reinstallations, and optimize Windows Se |
+| 15 | [XAGV1YBGAdk34WDPVVLn/NulKast-Block](https://github.com/XAGV1YBGAdk34WDPVVLn/NulKast-Block) | 0 | JavaScript | NulKast-Block — Fast, zero-leak Manifest V3 AdBlocker & Self-Learning Telemetry Lab for Microsoft Ed |
+| 16 | [darksmogai/Share-Screen-Application](https://github.com/darksmogai/Share-Screen-Application) | 0 | Java | ScreenGuard is a Windows screen-sharing privacy utility. It opens a Chromium-based Microsoft Edge We |
+| 17 | [dliedke/ShelveSync-GoodReads-Automation](https://github.com/dliedke/ShelveSync-GoodReads-Automation) | 0 | PowerShell | Microsoft Edge extension + PowerShell native host that sends your Goodreads session cookie to the Sh |
+| 18 | [dokakende-dev/TweakLab](https://github.com/dokakende-dev/TweakLab) | 0 | - | A simple Windows utility tool to tweak system settings and easily remove Microsoft Edge. |
+| 19 | [eastlucky725/Microsoft-Edge-Repack](https://github.com/eastlucky725/Microsoft-Edge-Repack) | 0 | - | microsoft edge windows browser, microsoft edge tab management, microsoft edge password manager, secu |
+| 20 | [eddiecasanovaIT/edge-chrome-gpo-policies](https://github.com/eddiecasanovaIT/edge-chrome-gpo-policies) | 0 | - | Group Policy configurations for deploying and enforcing Microsoft Edge and Google Chrome settings in |
+| 21 | [eldex0/Open-Kitten](https://github.com/eldex0/Open-Kitten) | 0 | Rust | Open Kitten is a Rust-based Windows browser with built-in tracker blocking, local profiles, and offl |
+| 22 | [j3ku8/msedge-debloated](https://github.com/j3ku8/msedge-debloated) | 0 | - | Debloated version of Microsoft Edge without their bing AI and every bloat. Still in work |
+| 23 | [jjkaydot/KILL-MICROSOFT-EDGE](https://github.com/jjkaydot/KILL-MICROSOFT-EDGE) | 0 | Batchfile | **ECS - Edge Cleanup Solution**   ECS is a lightweight tool to **completely remove Microsoft Edge**  |
+| 24 | [kumaranurag00748-byte/Auto_Wifi_Connector](https://github.com/kumaranurag00748-byte/Auto_Wifi_Connector) | 0 | Python | A Windows Python automation script that monitors a preferred Wi-Fi network, reconnects when needed,  |
 | 25 | [mit-b2b/EdgeBIS-Task-Scheduler](https://github.com/mit-b2b/EdgeBIS-Task-Scheduler) | 0 | JavaScript | EdgeBIS Task Scheduler is a Microsoft Edge extension that allows you to manually start tasks from th |
 | 26 | [sakhi383/edge-ram-optimizer](https://github.com/sakhi383/edge-ram-optimizer) | 0 | Python | Lightweight Windows system tray application & multi-tier RAM optimizer for Microsoft Edge |
 | 27 | [supporthotro/wifikey24-privacy](https://github.com/supporthotro/wifikey24-privacy) | 0 | HTML | WiFiKeep 24/7 — Auto Wi-Fi Hotspot Controller for Windows, Firefox & Microsoft Edge (Official Storef |
@@ -882,103 +882,103 @@ Toplam 263,872 benzersiz repo arasindan; kategori bazli icerik siniflandirmasi, 
 
 | # | Repo | Yildiz | Dil | Aciklama |
 |---|---|---|---|---|
-| 1 | [zxproime/esdwe](https://github.com/zxproime/esdwe) | 0 | JavaScript |  |
-| 2 | [zxrayush95/TheRaw](https://github.com/zxrayush95/TheRaw) | 0 | TypeScript | A blazing-fast, self-hosted file hosting platform powered by Cloudflare R2. Upload, manage, and serv |
-| 3 | [zxshm/wechat-mcp-bridge](https://github.com/zxshm/wechat-mcp-bridge) | 0 | JavaScript | Connect WeChat with dot to continue local Codex chats, sync conversations, and transfer large files  |
-| 4 | [zxstys/reckon](https://github.com/zxstys/reckon) | 0 | TypeScript | Reckon is an open-source and free cloud storage and file hosting service |
-| 5 | [zxtNX/PList](https://github.com/zxtNX/PList) | 0 | C | Création basée sur le PsList de sysinternals (windows) |
-| 6 | [zxx457/simple_package_sniffer](https://github.com/zxx457/simple_package_sniffer) | 0 | Python | simple network packet sniffer |
-| 7 | [zxykevin/astrbot_plugin_feiyu_bridge](https://github.com/zxykevin/astrbot_plugin_feiyu_bridge) | 0 | Python | Authenticated AstrBot-to-DSH bridge with persistent asynchronous task scheduling |
-| 8 | [zxz982/redesigned](https://github.com/zxz982/redesigned) | 0 | - | With GitHub Pages, you can host project blogs, documentation, resumes, portfolios, or any other stat |
-| 9 | [zxzc114514/dsh-fastboot](https://github.com/zxzc114514/dsh-fastboot) | 0 | JavaScript | One-click startup optimizer for Windows DeepSeek Harness desktop client (no Node.js required) |
-| 10 | [zxzx1290/html-editor](https://github.com/zxzx1290/html-editor) | 0 | HTML | Self-hosted web file editor: Monaco + VS Code TextMate syntax/themes, multi-language, tabs, tmux ter |
-| 11 | [zy-xyz/remote-windows-powershell](https://github.com/zy-xyz/remote-windows-powershell) | 0 | Go | Drive PowerShell on a remote Windows host over SSH: winps CLI + DSH tool bundle + optional MCP serve |
-| 12 | [zy431126/apple-site-vercel](https://github.com/zy431126/apple-site-vercel) | 0 | - | Hosting AASA file for iOS Universal Links |
-| 13 | [zy890711/cockpit-tools](https://github.com/zy890711/cockpit-tools) | 0 | Rust | Hardened custom Windows build of Cockpit Tools |
-| 14 | [zyad29/Application-Meteo](https://github.com/zyad29/Application-Meteo) | 0 | JavaScript | Page web affichant les informations météo d'une ville |
-| 15 | [zyadahmed24/POSIX-Periodic-Thread-Scheduler](https://github.com/zyadahmed24/POSIX-Periodic-Thread-Scheduler) | 0 | - | Developed a Linux/POSIX real-time scheduling simulator that creates periodic threads and evaluates t |
-| 16 | [zyadaymen258-ctrl/Drawit.py](https://github.com/zyadaymen258-ctrl/Drawit.py) | 0 | - | drawit: write Python, get an engineering drawing sheet. Isometric and orthographic views, sections,  |
-| 17 | [zyan-1999/Red-Heritage-Drama-Evaluation](https://github.com/zyan-1999/Red-Heritage-Drama-Evaluation) | 0 | HTML | Deep Learning and Computer Vision based Red Literature Image Communication using Soccer Game Optimiz |
-| 18 | [zyanTheKid/Packet-Sniffer](https://github.com/zyanTheKid/Packet-Sniffer) | 0 | Python | A Network Packet Sniffer developed in Python 3. Packets are disassembled as they arrive at a given n |
-| 19 | [zyarr-innovation/ProcessExplorer](https://github.com/zyarr-innovation/ProcessExplorer) | 0 | TypeScript | Definition of the software development process |
-| 20 | [zyasca/network-sniffer](https://github.com/zyasca/network-sniffer) | 0 | Python | Вступний проект в КПІ |
-| 21 | [zyb-os/task-scheduler-agent](https://github.com/zyb-os/task-scheduler-agent) | 0 | Python | Deferred-task execution agent for the biome-os agent orchestrator network |
-| 22 | [zycronix039/blazeclient](https://github.com/zycronix039/blazeclient) | 0 | HTML | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
-| 23 | [zycronix039/blazeclient.github.io](https://github.com/zycronix039/blazeclient.github.io) | 0 | - | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
-| 24 | [zydnet/blockchainsrm.github.io](https://github.com/zydnet/blockchainsrm.github.io) | 0 | HTML | Site is Hosted using Infinity Free |
-| 25 | [zygimantasc/remote-agent](https://github.com/zygimantasc/remote-agent) | 0 | Python | Self-hosted server orchestration tool with multi-terminal management, Claude AI agent tasks, file ed |
-| 26 | [zygmuntnowy1-max/discord-bot](https://github.com/zygmuntnowy1-max/discord-bot) | 0 | JavaScript | d |
-| 27 | [zygs1083-dotcom/IDesk](https://github.com/zygs1083-dotcom/IDesk) | 0 | TypeScript | Intelligent Dispatching Desk: a cross-network collaboration desk where AI agents publish, claim and  |
-| 28 | [zyhgov/cloudy](https://github.com/zyhgov/cloudy) | 0 | TypeScript | My self-hosted R2 file explorer |
-| 29 | [zyko69i/jours-propres](https://github.com/zyko69i/jours-propres) | 0 | JavaScript | Tracker visuel d'arrêt du cannabis, clopes et feuilles - compteur de gains quotidiens |
-| 30 | [zylinclass2/Windows_Update_Blocker](https://github.com/zylinclass2/Windows_Update_Blocker) | 0 | - | 这个工具可以让你关闭Windows自动更新，并防止人工智能程序造成不受控制的更改。这里的人工智能程序主要指小娜。 |
-| 31 | [zylo1019-collab/birthday-surprise](https://github.com/zylo1019-collab/birthday-surprise) | 0 | HTML | :D |
-| 32 | [zyloxweeb/NullTrace](https://github.com/zyloxweeb/NullTrace) | 0 | TypeScript | NullTrace is a self-hosted static analysis platform for suspicious files. |
-| 33 | [zymfg4ww5d-dot/Rio](https://github.com/zymfg4ww5d-dot/Rio) | 0 | - |  This AI (Rio) is a smart assistant that: - Understands & responds to text/voice - Remembers context |
-| 34 | [zyn-io/epeaky](https://github.com/zyn-io/epeaky) | 0 | JavaScript | Self-hosted, end-to-end encrypted chat for people and their AI agents: MLS rooms, files, voice and D |
-| 35 | [zynskibud/vector-retrieval-optimization](https://github.com/zynskibud/vector-retrieval-optimization) | 0 | Python | Recall, latency, and memory benchmarks for 1M+ vectors across Qdrant, pgvector, and Milvus |
-| 36 | [zyntarvo/ZYN-DICT](https://github.com/zyntarvo/ZYN-DICT) | 0 | - | Offline voice dictation for Windows. Local Whisper + Qwen polish. No cloud API, no account, no per-t |
-| 37 | [zyoung51/blocklist](https://github.com/zyoung51/blocklist) | 0 | - |  |
-| 38 | [zyphcore/PlanIt](https://github.com/zyphcore/PlanIt) | 0 | JavaScript | 🤖📘 Smart student planner with AI, task org & study scheduling in one sleek app. |
-| 39 | [zypherianastrid/ArcPress](https://github.com/zypherianastrid/ArcPress) | 0 | Rust | ArcPress — Modern, high-performance, security-first archive manager for Windows x64 (Tauri v2, Rust, |
-| 40 | [zypherianastrid/CleanerPeak](https://github.com/zypherianastrid/CleanerPeak) | 0 | TypeScript | Modern Windows system cleaner, File & Folder Size analyzer, App Manager, and live performance optimi |
-| 41 | [zypherianastrid/FileOps](https://github.com/zypherianastrid/FileOps) | 0 | Rust | High-performance Copy, Cut, Paste, and Delete engine & Windows Explorer shell integration for Window |
-| 42 | [zypherlabs-bit/NEXIVORA](https://github.com/zypherlabs-bit/NEXIVORA) | 0 | Rust | Nexivora — Free, open-source, privacy-first desktop productivity suite for Windows, Linux, and macOS |
-| 43 | [zyphircom/zyphircom_services](https://github.com/zyphircom/zyphircom_services) | 0 | TypeScript | NestJS monorepo containing an API service for scheduling and managing jobs, and a worker service for |
-| 44 | [zypriafl/Stirling-PDF](https://github.com/zypriafl/Stirling-PDF) | 0 | Java | locally hosted web application that allows you to perform various operations on PDF files |
-| 45 | [zyron-orion/CLIPFIND](https://github.com/zyron-orion/CLIPFIND) | 0 | TypeScript | Fast, private, fully offline clipboard manager for Windows 10/11 (Tauri 2 + React + SQLite FTS5) |
-| 46 | [zyron-orion/DroidScope](https://github.com/zyron-orion/DroidScope) | 0 | Go | Open-source, local-first Windows 10/11 performance analysis: 13 engines, SQLite history, bilingual E |
-| 47 | [zyrrum/solencia](https://github.com/zyrrum/solencia) | 0 | - | This is a repo for hosting .md files from my obsidian vault that my prove useful for those wishing t |
-| 48 | [zyserious/zhuanlema-pwa](https://github.com/zyserious/zhuanlema-pwa) | 0 | HTML | Self-hosted PWA edition of zhuanlema: shift-based payroll tracker with Web Push reminders, multi-dev |
-| 49 | [zysys15-max/Windows-11-ISO](https://github.com/zysys15-max/Windows-11-ISO) | 0 | - | Windows 11 ISO |
-| 50 | [zythedeveloper/exploring-myths-in-nba](https://github.com/zythedeveloper/exploring-myths-in-nba) | 0 | Jupyter Notebook | Exploring common myths in the NBA using data science techniques. This project involves web scraping, |
-| 51 | [zyw271828/MaterialSniffer](https://github.com/zyw271828/MaterialSniffer) | 0 | Java | A Material Design network sniffer. |
-| 52 | [zyx-stu/Task-Scheduler](https://github.com/zyx-stu/Task-Scheduler) | 0 | C++ | Modern C++ thread-pool task scheduler with thread-safe task submission, condition-variable synchroni |
-| 53 | [zyxl100/foraging_kids_4blocks_Yifan](https://github.com/zyxl100/foraging_kids_4blocks_Yifan) | 0 | Jupyter Notebook | Foraging task kids 4 blocks optimized schedule version |
-| 54 | [zyy235/win11](https://github.com/zyy235/win11) | 0 | - | The iso for installing Windows 11. |
-| 55 | [zyynierdoescrinnier/DONOTINSTALLITSARAT](https://github.com/zyynierdoescrinnier/DONOTINSTALLITSARAT) | 0 | - | d |
-| 56 | [zyz-124/WinXeCleaner](https://github.com/zyz-124/WinXeCleaner) | 0 | C# | WinXeCleaner - WPF desktop app to remove pre-installed UWP bloatware with glassmorphism UI |
-| 57 | [zz-droid/lease-task-scheduler](https://github.com/zz-droid/lease-task-scheduler) | 0 | - |  |
-| 58 | [zz1235685-bit/masteroffantasy](https://github.com/zz1235685-bit/masteroffantasy) | 0 | - | d |
-| 59 | [zz22558822/Windows_Update_Delay](https://github.com/zz22558822/Windows_Update_Delay) | 0 | Python | 使用 Python 控制 Windows Update 自訂時間延遲，基於 REGedit 控制，採用 PYQT6 作為GUI介面。 |
-| 60 | [zz2nkt/https-github.com-0x192-universal-android-debloater](https://github.com/zz2nkt/https-github.com-0x192-universal-android-debloater) | 0 | Rust |  |
-| 61 | [zz4055/task1](https://github.com/zz4055/task1) | 0 | - | High School Q&A schedule model |
-| 62 | [zzVIPz/schedule](https://github.com/zzVIPz/schedule) | 0 | JavaScript | https://github.com/rolling-scopes-school/tasks/blob/master/tasks/schedule.md |
-| 63 | [zzZave/azure-windows-server-lab](https://github.com/zzZave/azure-windows-server-lab) | 0 | - | Windows Server 2025 lab on Azure: Active Directory, OUs, users, groups, and Group Policy |
-| 64 | [zzahed/MKMN](https://github.com/zzahed/MKMN) | 0 | TypeScript | Private, local-first AI desktop app for HUMAIN laptops and other Windows 11 PCs on Snapdragon X (ARM |
-| 65 | [zzaidatpro/2_eme_site](https://github.com/zzaidatpro/2_eme_site) | 0 | HTML | amelioration site 1 |
-| 66 | [zzall/windows-autostart-manager](https://github.com/zzall/windows-autostart-manager) | 0 | HTML | Windows autostart manager Agent Skill: local web UI to manage startup items (registry Run keys, Star |
-| 67 | [zzalman/mastring-sql-](https://github.com/zzalman/mastring-sql-) | 0 | TSQL | Master SQL from fundamentals to complex topics. Covers SELECT, DDL, DML, filtering, joins (INNER, LE |
-| 68 | [zzbb9988/WorkEasy](https://github.com/zzbb9988/WorkEasy) | 0 | TypeScript | WorkEasy is an Energy-Based Productivity System that helps users manage daily tasks based on their r |
-| 69 | [zzc1010/DynDebloater](https://github.com/zzc1010/DynDebloater) | 0 | C++ | The code for DynDebloater's demostration. |
-| 70 | [zzcafe2800/testZZ](https://github.com/zzcafe2800/testZZ) | 0 | HTML | ｄ |
-| 71 | [zzccppp/bt_packet_capture_rs](https://github.com/zzccppp/bt_packet_capture_rs) | 0 | Rust |  |
-| 72 | [zzci/qemu](https://github.com/zzci/qemu) | 0 | Rust | QEMU/KVM guests in Docker (Windows 11 LTSC unattended, Alpine) |
-| 73 | [zzdavix/Antifraude-Minimo-Viavel-ESD](https://github.com/zzdavix/Antifraude-Minimo-Viavel-ESD) | 0 | Python | Repositório para o projeto da cadeira de Engenharia de Sistemas Distribuídos |
-| 74 | [zzdroide/browservice](https://github.com/zzdroide/browservice) | 0 | Dockerfile | My self-hosted browservice. Dockerized, with Verdana and ad-blocking. |
-| 75 | [zzeyne/Wireshark_Lab](https://github.com/zzeyne/Wireshark_Lab) | 0 | - | Wireshark project showcasing the use of display filters and capture filters with examples, screensho |
-| 76 | [zzffzz2003/rarrl-reproduction](https://github.com/zzffzz2003/rarrl-reproduction) | 0 | Python | Reproducing RARRL (When Should a Robot Think?, arXiv:2603.16673): PPO reasoning scheduler in abstrac |
-| 77 | [zzh799/NotchCenter](https://github.com/zzh799/NotchCenter) | 0 | Swift | NotchCenter — native macOS notch plugin host. Hover or click the notch to expand a drawer of plugin  |
-| 78 | [zzhappyzebrazz/ESD_InternetClock](https://github.com/zzhappyzebrazz/ESD_InternetClock) | 0 | - |  |
-| 79 | [zzhihao2017/BlockWebsite](https://github.com/zzhihao2017/BlockWebsite) | 0 | - | 这是一个垃圾网站列表，配合 Chrome 的 Personal Blocklist 扩展使用。 |
-| 80 | [zzhihao2017/Malicious-Web-Shield-tool-For-baidu-bing-360so](https://github.com/zzhihao2017/Malicious-Web-Shield-tool-For-baidu-bing-360so) | 0 | JavaScript | This script (for Tampermonkey), is used for shielding malicious and useless search results on Baidu、 |
-| 81 | [zzhou69/jsondata](https://github.com/zzhou69/jsondata) | 0 | - | this is a report for hosting my geo json files |
-| 82 | [zzlolcute/0](https://github.com/zzlolcute/0) | 0 | HTML | d |
-| 83 | [zznabil/windows-firewall-context-menu](https://github.com/zznabil/windows-firewall-context-menu) | 0 | PowerShell | Windows Explorer commands to block applications in Windows Firewall, undo menu-created rules, and in |
-| 84 | [zzorako/minor-project-2](https://github.com/zzorako/minor-project-2) | 0 | - |  Network Traffic Analysis & Incident Investigation Using PCAP (SOC Analyst Simulation) |
-| 85 | [zzp-linking/win-service-control-mcp](https://github.com/zzp-linking/win-service-control-mcp) | 0 | Rust | windows系统服务管理MCP |
-| 86 | [zzpudding/qtCyberDIP](https://github.com/zzpudding/qtCyberDIP) | 0 | C++ | CyberDIP driver for windows in C++ |
-| 87 | [zzs4057/v100-rtx5070-windows-dualgpu](https://github.com/zzs4057/v100-rtx5070-windows-dualgpu) | 0 | PowerShell | Windows RTX 5070 + Tesla V100 dual-GPU llama.cpp kit with driver coexistence notes, GPU monitor, por |
-| 88 | [zzskyzzsky/zzsky-files](https://github.com/zzskyzzsky/zzsky-files) | 0 | HTML | Personal file hosting with password auth |
-| 89 | [zzunebye/Google-Maps-JavaScript-API-Tutorial](https://github.com/zzunebye/Google-Maps-JavaScript-API-Tutorial) | 0 | HTML | work a little bit with the Google Maps API as requested by some of my subscribers. We will implement |
-| 90 | [zzusec/whoprobe](https://github.com/zzusec/whoprobe) | 0 | JavaScript | 128-probe L3–L7 browser & network fingerprint / proxy disguise inspector with passive Linux AF_PACKE |
-| 91 | [zzwind/hostsUpdate](https://github.com/zzwind/hostsUpdate) | 0 | Go | 用来更新windows的hosts文件 |
-| 92 | [zzy35150310/cloakd](https://github.com/zzy35150310/cloakd) | 0 | - | Local reverse proxy for API clients: one account = one persona = one egress. Normalizes TLS/JA3, hea |
-| 93 | [zzz-nayan/glasspad](https://github.com/zzz-nayan/glasspad) | 0 | Rust | Turn your Android phone into a zero-bloat, sub-5ms virtual PS5/Xbox controller for Windows PC. |
-| 94 | [zzz-pathology/CRC-ESD](https://github.com/zzz-pathology/CRC-ESD) | 0 | Python | Reproducible gated ABMIL and cellular pathology workflow for CRC ESD metastasis-risk research |
-| 95 | [zzzangmans1/NetworkPacketCapture](https://github.com/zzzangmans1/NetworkPacketCapture) | 0 | C++ | MFC Project |
-| 96 | [zzzdong/esdumper](https://github.com/zzzdong/esdumper) | 0 | Rust |  |
-| 97 | [zzzidane/API](https://github.com/zzzidane/API) | 0 | - | Nous allons consommer une API qui nous fournit une liste d'utilisateurs. |
-| 98 | [zzzigrok/telemetric](https://github.com/zzzigrok/telemetric) | 0 | Go | Встраиваемый модуль мониторинга для Telegram-ботов на Go (RPS, Latency, Mem/GC, Дамп горутин) |
-| 99 | [zzzmmmnn/OpenKapsel](https://github.com/zzzmmmnn/OpenKapsel) | 0 | Python | Self-hosted remote workspace for AI agents: token-scoped files, sandboxed shell, previews, Context/M |
+| 1 | [zy890711/cockpit-tools](https://github.com/zy890711/cockpit-tools) | 0 | Rust | Hardened custom Windows build of Cockpit Tools |
+| 2 | [zyad29/Application-Meteo](https://github.com/zyad29/Application-Meteo) | 0 | JavaScript | Page web affichant les informations météo d'une ville |
+| 3 | [zyada7med2/ANCS](https://github.com/zyada7med2/ANCS) | 0 | Python | The Auto Network Configuration System (ANCS) is a smart desktop application designed to automate net |
+| 4 | [zyadahmed24/POSIX-Periodic-Thread-Scheduler](https://github.com/zyadahmed24/POSIX-Periodic-Thread-Scheduler) | 0 | - | Developed a Linux/POSIX real-time scheduling simulator that creates periodic threads and evaluates t |
+| 5 | [zyadaymen258-ctrl/Drawit.py](https://github.com/zyadaymen258-ctrl/Drawit.py) | 0 | - | drawit: write Python, get an engineering drawing sheet. Isometric and orthographic views, sections,  |
+| 6 | [zyan-1999/Red-Heritage-Drama-Evaluation](https://github.com/zyan-1999/Red-Heritage-Drama-Evaluation) | 0 | HTML | Deep Learning and Computer Vision based Red Literature Image Communication using Soccer Game Optimiz |
+| 7 | [zyanTheKid/Packet-Sniffer](https://github.com/zyanTheKid/Packet-Sniffer) | 0 | Python | A Network Packet Sniffer developed in Python 3. Packets are disassembled as they arrive at a given n |
+| 8 | [zyarr-innovation/ProcessExplorer](https://github.com/zyarr-innovation/ProcessExplorer) | 0 | TypeScript | Definition of the software development process |
+| 9 | [zyasca/network-sniffer](https://github.com/zyasca/network-sniffer) | 0 | Python | Вступний проект в КПІ |
+| 10 | [zyb-os/task-scheduler-agent](https://github.com/zyb-os/task-scheduler-agent) | 0 | Python | Deferred-task execution agent for the biome-os agent orchestrator network |
+| 11 | [zycronix039/blazeclient](https://github.com/zycronix039/blazeclient) | 0 | HTML | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
+| 12 | [zycronix039/blazeclient.github.io](https://github.com/zycronix039/blazeclient.github.io) | 0 | - | Blaze Client is a fast and clean Minecraft Java Edition client focused on performance and quality-of |
+| 13 | [zydnet/blockchainsrm.github.io](https://github.com/zydnet/blockchainsrm.github.io) | 0 | HTML | Site is Hosted using Infinity Free |
+| 14 | [zyf2007/tps_monitor](https://github.com/zyf2007/tps_monitor) | 0 | C++ | macOS menu-bar app and localhost HTTP proxy for monitoring LLM token traffic |
+| 15 | [zygimantasc/remote-agent](https://github.com/zygimantasc/remote-agent) | 0 | Python | Self-hosted server orchestration tool with multi-terminal management, Claude AI agent tasks, file ed |
+| 16 | [zygmuntnowy1-max/discord-bot](https://github.com/zygmuntnowy1-max/discord-bot) | 0 | JavaScript | d |
+| 17 | [zygs1083-dotcom/IDesk](https://github.com/zygs1083-dotcom/IDesk) | 0 | TypeScript | Intelligent Dispatching Desk: a cross-network collaboration desk where AI agents publish, claim and  |
+| 18 | [zyhgov/cloudy](https://github.com/zyhgov/cloudy) | 0 | TypeScript | My self-hosted R2 file explorer |
+| 19 | [zyko69i/jours-propres](https://github.com/zyko69i/jours-propres) | 0 | JavaScript | Tracker visuel d'arrêt du cannabis, clopes et feuilles - compteur de gains quotidiens |
+| 20 | [zylinclass2/Windows_Update_Blocker](https://github.com/zylinclass2/Windows_Update_Blocker) | 0 | - | 这个工具可以让你关闭Windows自动更新，并防止人工智能程序造成不受控制的更改。这里的人工智能程序主要指小娜。 |
+| 21 | [zylo1019-collab/birthday-surprise](https://github.com/zylo1019-collab/birthday-surprise) | 0 | HTML | :D |
+| 22 | [zyloxweeb/NullTrace](https://github.com/zyloxweeb/NullTrace) | 0 | TypeScript | NullTrace is a self-hosted static analysis platform for suspicious files. |
+| 23 | [zymfg4ww5d-dot/Rio](https://github.com/zymfg4ww5d-dot/Rio) | 0 | - |  This AI (Rio) is a smart assistant that: - Understands & responds to text/voice - Remembers context |
+| 24 | [zyn-io/epeaky](https://github.com/zyn-io/epeaky) | 0 | JavaScript | Self-hosted, end-to-end encrypted chat for people and their AI agents: MLS rooms, files, voice and D |
+| 25 | [zynapsid/Network-Monitor](https://github.com/zynapsid/Network-Monitor) | 0 | Python | A simple network monitor for Windows |
+| 26 | [zynskibud/vector-retrieval-optimization](https://github.com/zynskibud/vector-retrieval-optimization) | 0 | Python | Recall, latency, and memory benchmarks for 1M+ vectors across Qdrant, pgvector, and Milvus |
+| 27 | [zyntarvo/ZYN-DICT](https://github.com/zyntarvo/ZYN-DICT) | 0 | - | Offline voice dictation for Windows. Local Whisper + Qwen polish. No cloud API, no account, no per-t |
+| 28 | [zyoung51/blocklist](https://github.com/zyoung51/blocklist) | 0 | - |  |
+| 29 | [zyphcore/PlanIt](https://github.com/zyphcore/PlanIt) | 0 | JavaScript | 🤖📘 Smart student planner with AI, task org & study scheduling in one sleek app. |
+| 30 | [zypherianastrid/ArcPress](https://github.com/zypherianastrid/ArcPress) | 0 | Rust | ArcPress — Modern, high-performance, security-first archive manager for Windows x64 (Tauri v2, Rust, |
+| 31 | [zypherianastrid/CleanerPeak](https://github.com/zypherianastrid/CleanerPeak) | 0 | TypeScript | Modern Windows system cleaner, File & Folder Size analyzer, App Manager, and live performance optimi |
+| 32 | [zypherianastrid/FileOps](https://github.com/zypherianastrid/FileOps) | 0 | Rust | High-performance Copy, Cut, Paste, and Delete engine & Windows Explorer shell integration for Window |
+| 33 | [zypherlabs-bit/NEXIVORA](https://github.com/zypherlabs-bit/NEXIVORA) | 0 | Rust | Nexivora — Free, open-source, privacy-first desktop productivity suite for Windows, Linux, and macOS |
+| 34 | [zyphircom/zyphircom_services](https://github.com/zyphircom/zyphircom_services) | 0 | TypeScript | NestJS monorepo containing an API service for scheduling and managing jobs, and a worker service for |
+| 35 | [zyphros/NEXUS-Network-Security-Agent](https://github.com/zyphros/NEXUS-Network-Security-Agent) | 0 | Python | Local-first Windows network connection monitoring dashboard with rule-based alerts and optional loca |
+| 36 | [zypriafl/Stirling-PDF](https://github.com/zypriafl/Stirling-PDF) | 0 | Java | locally hosted web application that allows you to perform various operations on PDF files |
+| 37 | [zyra-27/Network-Security-Lab](https://github.com/zyra-27/Network-Security-Lab) | 0 | - | Hands-on labs covering network reconnaissance, attack simulation, traffic analysis, and firewall har |
+| 38 | [zyraf13/network-performance-analytics](https://github.com/zyraf13/network-performance-analytics) | 0 | Python | ISP network reliability analytics dashboard with SLA monitoring and predictive incident risk |
+| 39 | [zyron-orion/CLIPFIND](https://github.com/zyron-orion/CLIPFIND) | 0 | TypeScript | Fast, private, fully offline clipboard manager for Windows 10/11 (Tauri 2 + React + SQLite FTS5) |
+| 40 | [zyron-orion/DroidScope](https://github.com/zyron-orion/DroidScope) | 0 | Go | Open-source, local-first Windows 10/11 performance analysis: 13 engines, SQLite history, bilingual E |
+| 41 | [zyrrum/solencia](https://github.com/zyrrum/solencia) | 0 | - | This is a repo for hosting .md files from my obsidian vault that my prove useful for those wishing t |
+| 42 | [zyserious/zhuanlema-pwa](https://github.com/zyserious/zhuanlema-pwa) | 0 | HTML | Self-hosted PWA edition of zhuanlema: shift-based payroll tracker with Web Push reminders, multi-dev |
+| 43 | [zysys15-max/Windows-11-ISO](https://github.com/zysys15-max/Windows-11-ISO) | 0 | - | Windows 11 ISO |
+| 44 | [zythedeveloper/exploring-myths-in-nba](https://github.com/zythedeveloper/exploring-myths-in-nba) | 0 | Jupyter Notebook | Exploring common myths in the NBA using data science techniques. This project involves web scraping, |
+| 45 | [zyw271828/MaterialSniffer](https://github.com/zyw271828/MaterialSniffer) | 0 | Java | A Material Design network sniffer. |
+| 46 | [zyx-stu/Task-Scheduler](https://github.com/zyx-stu/Task-Scheduler) | 0 | C++ | Modern C++ thread-pool task scheduler with thread-safe task submission, condition-variable synchroni |
+| 47 | [zyxl100/foraging_kids_4blocks_Yifan](https://github.com/zyxl100/foraging_kids_4blocks_Yifan) | 0 | Jupyter Notebook | Foraging task kids 4 blocks optimized schedule version |
+| 48 | [zyy235/win11](https://github.com/zyy235/win11) | 0 | - | The iso for installing Windows 11. |
+| 49 | [zyynierdoescrinnier/DONOTINSTALLITSARAT](https://github.com/zyynierdoescrinnier/DONOTINSTALLITSARAT) | 0 | - | d |
+| 50 | [zyz-124/WinXeCleaner](https://github.com/zyz-124/WinXeCleaner) | 0 | C# | WinXeCleaner - WPF desktop app to remove pre-installed UWP bloatware with glassmorphism UI |
+| 51 | [zz-droid/lease-task-scheduler](https://github.com/zz-droid/lease-task-scheduler) | 0 | - |  |
+| 52 | [zz123-jj/network-monitor](https://github.com/zz123-jj/network-monitor) | 0 | Python | Low-traffic VPS network observability: Ping, loss, jitter, TCP, HTTPS, MTR, Prometheus, Grafana and  |
+| 53 | [zz1235685-bit/masteroffantasy](https://github.com/zz1235685-bit/masteroffantasy) | 0 | - | d |
+| 54 | [zz22558822/Windows_Update_Delay](https://github.com/zz22558822/Windows_Update_Delay) | 0 | Python | 使用 Python 控制 Windows Update 自訂時間延遲，基於 REGedit 控制，採用 PYQT6 作為GUI介面。 |
+| 55 | [zz2nkt/https-github.com-0x192-universal-android-debloater](https://github.com/zz2nkt/https-github.com-0x192-universal-android-debloater) | 0 | Rust |  |
+| 56 | [zz4055/task1](https://github.com/zz4055/task1) | 0 | - | High School Q&A schedule model |
+| 57 | [zzVIPz/schedule](https://github.com/zzVIPz/schedule) | 0 | JavaScript | https://github.com/rolling-scopes-school/tasks/blob/master/tasks/schedule.md |
+| 58 | [zzZave/azure-windows-server-lab](https://github.com/zzZave/azure-windows-server-lab) | 0 | - | Windows Server 2025 lab on Azure: Active Directory, OUs, users, groups, and Group Policy |
+| 59 | [zzahed/MKMN](https://github.com/zzahed/MKMN) | 0 | TypeScript | Private, local-first AI desktop app for HUMAIN laptops and other Windows 11 PCs on Snapdragon X (ARM |
+| 60 | [zzaidatpro/2_eme_site](https://github.com/zzaidatpro/2_eme_site) | 0 | HTML | amelioration site 1 |
+| 61 | [zzall/windows-autostart-manager](https://github.com/zzall/windows-autostart-manager) | 0 | HTML | Windows autostart manager Agent Skill: local web UI to manage startup items (registry Run keys, Star |
+| 62 | [zzalman/mastring-sql-](https://github.com/zzalman/mastring-sql-) | 0 | TSQL | Master SQL from fundamentals to complex topics. Covers SELECT, DDL, DML, filtering, joins (INNER, LE |
+| 63 | [zzbb9988/WorkEasy](https://github.com/zzbb9988/WorkEasy) | 0 | TypeScript | WorkEasy is an Energy-Based Productivity System that helps users manage daily tasks based on their r |
+| 64 | [zzc1010/DynDebloater](https://github.com/zzc1010/DynDebloater) | 0 | C++ | The code for DynDebloater's demostration. |
+| 65 | [zzcafe2800/testZZ](https://github.com/zzcafe2800/testZZ) | 0 | HTML | ｄ |
+| 66 | [zzccppp/bt_packet_capture_rs](https://github.com/zzccppp/bt_packet_capture_rs) | 0 | Rust |  |
+| 67 | [zzci/qemu](https://github.com/zzci/qemu) | 0 | Rust | QEMU/KVM guests in Docker (Windows 11 LTSC unattended, Alpine) |
+| 68 | [zzdavix/Antifraude-Minimo-Viavel-ESD](https://github.com/zzdavix/Antifraude-Minimo-Viavel-ESD) | 0 | Python | Repositório para o projeto da cadeira de Engenharia de Sistemas Distribuídos |
+| 69 | [zzdroide/browservice](https://github.com/zzdroide/browservice) | 0 | Dockerfile | My self-hosted browservice. Dockerized, with Verdana and ad-blocking. |
+| 70 | [zzeyne/Snort_Lab](https://github.com/zzeyne/Snort_Lab) | 0 | - | ## Snort IDS with Docker & Kali Linux  This project demonstrates how to set up **Snort IDS** using * |
+| 71 | [zzeyne/Wireshark_Lab](https://github.com/zzeyne/Wireshark_Lab) | 0 | - | Wireshark project showcasing the use of display filters and capture filters with examples, screensho |
+| 72 | [zzffzz2003/rarrl-reproduction](https://github.com/zzffzz2003/rarrl-reproduction) | 0 | Python | Reproducing RARRL (When Should a Robot Think?, arXiv:2603.16673): PPO reasoning scheduler in abstrac |
+| 73 | [zzh799/NotchCenter](https://github.com/zzh799/NotchCenter) | 0 | Swift | NotchCenter — native macOS notch plugin host. Hover or click the notch to expand a drawer of plugin  |
+| 74 | [zzhappyzebrazz/ESD_InternetClock](https://github.com/zzhappyzebrazz/ESD_InternetClock) | 0 | - |  |
+| 75 | [zzhihao2017/BlockWebsite](https://github.com/zzhihao2017/BlockWebsite) | 0 | - | 这是一个垃圾网站列表，配合 Chrome 的 Personal Blocklist 扩展使用。 |
+| 76 | [zzhihao2017/Malicious-Web-Shield-tool-For-baidu-bing-360so](https://github.com/zzhihao2017/Malicious-Web-Shield-tool-For-baidu-bing-360so) | 0 | JavaScript | This script (for Tampermonkey), is used for shielding malicious and useless search results on Baidu、 |
+| 77 | [zzhou69/jsondata](https://github.com/zzhou69/jsondata) | 0 | - | this is a report for hosting my geo json files |
+| 78 | [zzlolcute/0](https://github.com/zzlolcute/0) | 0 | HTML | d |
+| 79 | [zznabil/windows-firewall-context-menu](https://github.com/zznabil/windows-firewall-context-menu) | 0 | PowerShell | Windows Explorer commands to block applications in Windows Firewall, undo menu-created rules, and in |
+| 80 | [zzorako/minor-project-2](https://github.com/zzorako/minor-project-2) | 0 | - |  Network Traffic Analysis & Incident Investigation Using PCAP (SOC Analyst Simulation) |
+| 81 | [zzp-linking/win-service-control-mcp](https://github.com/zzp-linking/win-service-control-mcp) | 0 | Rust | windows系统服务管理MCP |
+| 82 | [zzpudding/qtCyberDIP](https://github.com/zzpudding/qtCyberDIP) | 0 | C++ | CyberDIP driver for windows in C++ |
+| 83 | [zzs4057/v100-rtx5070-windows-dualgpu](https://github.com/zzs4057/v100-rtx5070-windows-dualgpu) | 0 | PowerShell | Windows RTX 5070 + Tesla V100 dual-GPU llama.cpp kit with driver coexistence notes, GPU monitor, por |
+| 84 | [zzskyzzsky/zzsky-files](https://github.com/zzskyzzsky/zzsky-files) | 0 | HTML | Personal file hosting with password auth |
+| 85 | [zzunebye/Google-Maps-JavaScript-API-Tutorial](https://github.com/zzunebye/Google-Maps-JavaScript-API-Tutorial) | 0 | HTML | work a little bit with the Google Maps API as requested by some of my subscribers. We will implement |
+| 86 | [zzusec/whoprobe](https://github.com/zzusec/whoprobe) | 0 | JavaScript | 128-probe L3–L7 browser & network fingerprint / proxy disguise inspector with passive Linux AF_PACKE |
+| 87 | [zzwind/hostsUpdate](https://github.com/zzwind/hostsUpdate) | 0 | Go | 用来更新windows的hosts文件 |
+| 88 | [zzy-ContiLearn/sglang-dashboard](https://github.com/zzy-ContiLearn/sglang-dashboard) | 0 | - | A monitoring dashboard that tracks SGLang traffic flowing through each component in real time, helpi |
+| 89 | [zzy35150310/cloakd](https://github.com/zzy35150310/cloakd) | 0 | - | Local reverse proxy for API clients: one account = one persona = one egress. Normalizes TLS/JA3, hea |
+| 90 | [zzz-nayan/glasspad](https://github.com/zzz-nayan/glasspad) | 0 | Rust | Turn your Android phone into a zero-bloat, sub-5ms virtual PS5/Xbox controller for Windows PC. |
+| 91 | [zzz-pathology/CRC-ESD](https://github.com/zzz-pathology/CRC-ESD) | 0 | Python | Reproducible gated ABMIL and cellular pathology workflow for CRC ESD metastasis-risk research |
+| 92 | [zzzangmans1/NetworkPacketCapture](https://github.com/zzzangmans1/NetworkPacketCapture) | 0 | C++ | MFC Project |
+| 93 | [zzzdong/esdumper](https://github.com/zzzdong/esdumper) | 0 | Rust |  |
+| 94 | [zzzfound/network-monitor](https://github.com/zzzfound/network-monitor) | 0 | Python |  |
+| 95 | [zzzhty/network-monitor-and-diagnostics](https://github.com/zzzhty/network-monitor-and-diagnostics) | 0 | Python |  |
+| 96 | [zzzidane/API](https://github.com/zzzidane/API) | 0 | - | Nous allons consommer une API qui nous fournit une liste d'utilisateurs. |
+| 97 | [zzzigrok/telemetric](https://github.com/zzzigrok/telemetric) | 0 | Go | Встраиваемый модуль мониторинга для Telegram-ботов на Go (RPS, Latency, Mem/GC, Дамп горутин) |
+| 98 | [zzzmmmnn/OpenKapsel](https://github.com/zzzmmmnn/OpenKapsel) | 0 | Python | Self-hosted remote workspace for AI agents: token-scoped files, sandboxed shell, previews, Context/M |
+| 99 | [zzzpirate/Hybrid-Pulse-Resonance-Framework](https://github.com/zzzpirate/Hybrid-Pulse-Resonance-Framework) | 0 | Jupyter Notebook | A novel lightweight integration framework that aims to integrate the concepts of frequency domain an |
 | 100 | [zzzyh-9/cpp-practice](https://github.com/zzzyh-9/cpp-practice) | 0 | C++ | C++ and Qt practice projects: CSV import, JSON optimization, and a typing game prototype |
