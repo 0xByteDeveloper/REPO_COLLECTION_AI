@@ -1,79 +1,79 @@
 # IWX MEGA REPO COLLECTION — Istatistikler
 
-Uretim: 2026-12-08 00:57:15 | Kaynak: GitHub Search API | Depo: REPO_COLLECTION_AI/iso_windows_edit
+Uretim: 2026-12-08 02:31:54 | Kaynak: GitHub Search API | Depo: REPO_COLLECTION_AI/iso_windows_edit
 
 ## Genel
 
 | Metrik | Deger |
 |---|---|
-| Toplam benzersiz repo | **204,872** |
+| Toplam benzersiz repo | **263,872** |
 | Taranan chunk dosyasi | 3 |
-| 2024+ itibariyla aktif (push) | 159,300 (77.8%) |
-| Arsivlenmis | 2,868 (1.4%) |
+| 2024+ itibariyla aktif (push) | 208,489 (79.0%) |
+| Arsivlenmis | 3,475 (1.3%) |
 | Bozuk satir (atlandi) | 0 |
 
 ## Kategori dagilimi (icerik bazli, bir repo birden fazla kategoride olabilir)
 
 | Kategori | Repo sayisi |
 |---|---|
-| diger | 82,782 |
-| windows-general | 53,295 |
-| kernel-driver-etw | 22,452 |
-| iso-imaging | 21,270 |
-| privacy | 12,442 |
-| hosts-dns | 12,194 |
-| telemetry | 11,901 |
-| security-hardening | 11,278 |
-| optimization | 10,944 |
-| google | 8,813 |
-| debloat | 7,379 |
-| scheduled-tasks | 6,995 |
-| firewall | 5,463 |
-| apps-telemetry | 4,853 |
-| powershell | 4,845 |
-| amd-intel | 4,453 |
-| registry-gpo | 4,091 |
-| network-analysis | 1,927 |
-| admin-tools | 1,762 |
-| office | 1,530 |
-| services-svchost | 1,021 |
-| nvidia | 858 |
-| update-control | 501 |
-| vs-vscode | 357 |
-| edge-browser | 52 |
+| diger | 83,212 |
+| windows-general | 65,487 |
+| kernel-driver-etw | 43,851 |
+| optimization | 37,452 |
+| network-analysis | 34,204 |
+| iso-imaging | 22,225 |
+| security-hardening | 19,218 |
+| privacy | 13,390 |
+| hosts-dns | 12,212 |
+| telemetry | 12,066 |
+| google | 10,244 |
+| debloat | 7,482 |
+| scheduled-tasks | 7,000 |
+| firewall | 5,928 |
+| amd-intel | 5,705 |
+| apps-telemetry | 5,549 |
+| powershell | 5,517 |
+| registry-gpo | 4,300 |
+| admin-tools | 1,801 |
+| office | 1,745 |
+| nvidia | 1,241 |
+| services-svchost | 1,066 |
+| update-control | 524 |
+| vs-vscode | 440 |
+| edge-browser | 58 |
 
 ## Yildiz dagilimi
 
 | Aralik | Repo sayisi |
 |---|---|
-| 0 yildiz | 147,427 |
-| 1-9 | 48,067 |
-| 10-99 | 7,116 |
-| 100-999 | 1,832 |
-| 1k-10k | 375 |
-| 10k+ | 55 |
+| 0 yildiz | 191,964 |
+| 1-9 | 60,332 |
+| 10-99 | 8,856 |
+| 100-999 | 2,204 |
+| 1k-10k | 454 |
+| 10k+ | 62 |
 
 ## En yaygin diller (ilk 20)
 
 | Dil | Repo sayisi |
 |---|---|
-| bilinmiyor | 49,644 |
-| Python | 32,146 |
-| JavaScript | 17,215 |
-| HTML | 15,505 |
-| TypeScript | 12,124 |
-| C# | 8,780 |
-| C++ | 8,030 |
-| Java | 7,586 |
-| PowerShell | 7,144 |
-| C | 6,456 |
-| Jupyter Notebook | 5,428 |
-| Shell | 5,406 |
-| Rust | 5,054 |
-| Go | 4,232 |
-| PHP | 3,325 |
-| CSS | 2,384 |
-| Batchfile | 2,259 |
-| Kotlin | 1,452 |
-| Dart | 1,124 |
-| Swift | 871 |
+| bilinmiyor | 71,820 |
+| Python | 47,170 |
+| JavaScript | 18,910 |
+| HTML | 17,518 |
+| TypeScript | 13,229 |
+| C# | 10,943 |
+| C++ | 10,550 |
+| Java | 8,768 |
+| C | 8,565 |
+| PowerShell | 8,206 |
+| Jupyter Notebook | 6,814 |
+| Shell | 6,276 |
+| Rust | 6,209 |
+| Go | 4,968 |
+| PHP | 3,412 |
+| Batchfile | 2,795 |
+| CSS | 2,579 |
+| Kotlin | 1,630 |
+| Lua | 1,537 |
+| Dart | 1,225 |

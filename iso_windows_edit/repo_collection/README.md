@@ -9,9 +9,9 @@ repo koleksiyonu. Nihai hedef: GOD SSS TIER MVP PROGRAM (tum kan emicileri kapat
 
 | Metrik | Deger |
 |---|---|
-| Koleksiyondaki benzersiz repo | **204,872** |
-| Crawler istegi (GitHub Search API) | 749 |
-| Tarama suresi (bu oturum) | 0 sa 57 dk |
+| Koleksiyondaki benzersiz repo | **263,872** |
+| Crawler istegi (GitHub Search API) | 1,946 |
+| Tarama suresi (bu oturum) | 2 sa 32 dk |
 | Chunk dosyasi | 3 x ~100.000 kayit (jsonl.gz) |
 
 Ayrinti: [STATS.md](STATS.md) | En iyiler: [TOP_REPOS.md](TOP_REPOS.md)
@@ -41,26 +41,26 @@ Her satir bir repo (UTF-8 JSON, gzip):
 
 | Kategori | Repo sayisi |
 |---|---|
-| diger | 82,782 |
-| windows-general | 53,295 |
-| kernel-driver-etw | 22,452 |
-| iso-imaging | 21,270 |
-| privacy | 12,442 |
-| hosts-dns | 12,194 |
-| telemetry | 11,901 |
-| security-hardening | 11,278 |
-| optimization | 10,944 |
-| google | 8,813 |
-| debloat | 7,379 |
-| scheduled-tasks | 6,995 |
-| firewall | 5,463 |
-| apps-telemetry | 4,853 |
-| powershell | 4,845 |
-| amd-intel | 4,453 |
-| registry-gpo | 4,091 |
-| network-analysis | 1,927 |
-| admin-tools | 1,762 |
-| office | 1,530 |
+| diger | 83,212 |
+| windows-general | 65,487 |
+| kernel-driver-etw | 43,851 |
+| optimization | 37,452 |
+| network-analysis | 34,204 |
+| iso-imaging | 22,225 |
+| security-hardening | 19,218 |
+| privacy | 13,390 |
+| hosts-dns | 12,212 |
+| telemetry | 12,066 |
+| google | 10,244 |
+| debloat | 7,482 |
+| scheduled-tasks | 7,000 |
+| firewall | 5,928 |
+| amd-intel | 5,705 |
+| apps-telemetry | 5,549 |
+| powershell | 5,517 |
+| registry-gpo | 4,300 |
+| admin-tools | 1,801 |
+| office | 1,745 |
 
 ## Koleksiyonu Buyutmek (devam ettirme)
 
@@ -77,4 +77,4 @@ Token repoda DEGILDIR; kendi tokeninizi verin. Durdurmak icin
 
 ---
 
-*0xByteDeveloper / REPO_COLLECTION_AI / iso_windows_edit — otomatik uretim:* 2026-12-08 00:57
+*0xByteDeveloper / REPO_COLLECTION_AI / iso_windows_edit — otomatik uretim:* 2026-12-08 02:31
