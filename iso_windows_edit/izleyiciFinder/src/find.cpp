@@ -173,9 +173,9 @@ void find_registry(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
             tally(r, f);
             continue;
         }
-        // değer karşılaştır
+        // değer karşılaştır (x4: good dizge/sayı polimorf — get_long_any)
         bool ok = false;
-        if (j->get_str("type") == "dword") ok = (res.data == j->get_long("good", 0));
+        if (j->get_str("type") == "dword") ok = (res.data == j->get_long_any("good", 0));
         else ok = util::iequals(res.sdata, good);
         if (ok) {
             f.verdict = Verdict::TEMIZ;

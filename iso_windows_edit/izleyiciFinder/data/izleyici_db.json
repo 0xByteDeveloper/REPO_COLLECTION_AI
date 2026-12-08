@@ -16,9 +16,9 @@
    "net_classification"
   ],
   "deep_analysis": {
-   "repos_scanned": 84561,
-   "lines_scanned": 458322318,
-   "findings": 2439137
+   "repos_scanned": 94554,
+   "lines_scanned": 495352704,
+   "findings": 2439139
   }
  },
  "services": [
@@ -18537,7 +18537,7 @@
    "good": "0",
    "why": "Zaman Çizelgesi/Etkinlik akışı — hangi dosyayı ne zaman açtığın Microsoft hesabına",
    "cat": "gizlilik",
-   "repos": 0
+   "repos": 1
   },
   {
    "hive": "HKLM",
@@ -19441,7 +19441,7 @@
   {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CDP",
-   "value": "RomeSdkChannelUserAuthzPolicy -PropertyType DWord",
+   "value": "RomeSdkChannelUserAuthzPolicy",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -20615,7 +20615,7 @@
   {
    "hive": "HKLM",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "DisableEdgeDesktopShortcutCreation -PropertyType DWORD",
+   "value": "DisableEdgeDesktopShortcutCreation",
    "type": "dword",
    "good": "1",
    "family": "ucuncuparti",
@@ -20703,7 +20703,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\SystemRestore",
-   "value": "SystemRestorePointCreationFrequency -PropertyType DWord",
+   "value": "SystemRestorePointCreationFrequency",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -20713,19 +20713,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
-   "value": "MaxTelemetryAllowed -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "telemetri",
-   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 3
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsMitigation",
-   "value": "UserPreference -PropertyType DWord",
+   "value": "UserPreference",
    "type": "dword",
    "good": "3",
    "family": "topluluk",
@@ -20736,7 +20725,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\International\\User Profile",
-   "value": "HttpAcceptLanguageOptOut -PropertyType DWord",
+   "value": "HttpAcceptLanguageOptOut",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -20747,7 +20736,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Desktop",
-   "value": "JPEGImportQuality -PropertyType DWord",
+   "value": "JPEGImportQuality",
    "type": "dword",
    "good": "100",
    "family": "topluluk",
@@ -20757,19 +20746,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
-   "value": "LongPathsEnabled -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 3
-  },
-  {
-   "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
-   "value": "DisplayParameters -PropertyType DWord",
+   "value": "DisplayParameters",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -20780,7 +20758,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "RestartNotificationsAllowed2 -PropertyType DWord",
+   "value": "RestartNotificationsAllowed2",
    "type": "dword",
    "good": "1",
    "family": "wu",
@@ -20791,7 +20769,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "IsExpedited -PropertyType DWord",
+   "value": "IsExpedited",
    "type": "dword",
    "good": "1",
    "family": "wu",
@@ -20802,7 +20780,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "SmartActiveHoursState -PropertyType DWord",
+   "value": "SmartActiveHoursState",
    "type": "dword",
    "good": "1",
    "family": "wu",
@@ -20813,7 +20791,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Keyboard",
-   "value": "PrintScreenKeyForSnippingEnabled -PropertyType DWord",
+   "value": "PrintScreenKeyForSnippingEnabled",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -20835,7 +20813,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Accessibility\\StickyKeys",
-   "value": "Flags -PropertyType String",
+   "value": "Flags",
    "type": "dword",
    "good": "506",
    "family": "topluluk",
@@ -20845,19 +20823,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
-   "value": "HwSchMode -PropertyType DWord",
-   "type": "dword",
-   "good": "2",
-   "family": "topluluk",
-   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 3
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ModuleLogging",
-   "value": "EnableModuleLogging -PropertyType DWord -Value 1 -Force",
+   "value": "EnableModuleLogging",
    "type": "dword",
    "good": "0",
    "family": "telemetri",
@@ -20867,19 +20834,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "SmartScreenEnabled -PropertyType String",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 3
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "ConsentPromptBehaviorAdmin -PropertyType DWord",
+   "value": "ConsentPromptBehaviorAdmin",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -20949,17 +20905,6 @@
    "type": "dword",
    "good": "1",
    "family": "wu",
-   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 3
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "ConsentPromptBehaviorAdmin",
-   "type": "dword",
-   "good": "2",
-   "family": "topluluk",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 3
@@ -21330,28 +21275,6 @@
    "repos": 2
   },
   {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
-   "value": "AllowTelemetry -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Siuf\\Rules",
-   "value": "NumberOfSIUFInPeriod -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
    "value": "SubscribedContent-310093Enabled -PropertyType DWord",
@@ -21408,28 +21331,6 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
-   "value": "SilentInstalledAppsEnabled -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "cbm",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement",
-   "value": "ScoobeSystemSettingEnabled -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
    "value": "DisableSearchBoxSuggestions -PropertyType DWord -Value 1 -Fo",
    "type": "dword",
@@ -21442,7 +21343,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "AutoCheckSelect -PropertyType DWord",
+   "value": "AutoCheckSelect",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21453,54 +21354,10 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "Hidden -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "HideFileExt -PropertyType DWord",
+   "value": "HideMergeConflicts",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "HideMergeConflicts -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "LaunchTo -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ShowSyncProviderNotifications -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -21508,7 +21365,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\OperationStatusManager",
-   "value": "EnthusiastMode -PropertyType DWord",
+   "value": "EnthusiastMode",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21519,7 +21376,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "ShellState -PropertyType Binary",
+   "value": "ShellState",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21530,7 +21387,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "ShowRecent -PropertyType DWord",
+   "value": "ShowRecent",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21541,7 +21398,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "ShowFrequent -PropertyType DWord",
+   "value": "ShowFrequent",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21552,29 +21409,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "NavPaneExpandToCurrentFolder -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
-   "value": "SearchboxTaskbarMode -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ShowTaskViewButton -PropertyType DWord",
+   "value": "NavPaneExpandToCurrentFolder",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21585,7 +21420,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Feeds",
-   "value": "ShellFeedsTaskbarViewMode -PropertyType DWord",
+   "value": "ShellFeedsTaskbarViewMode",
    "type": "dword",
    "good": "2",
    "family": "topluluk",
@@ -21596,7 +21431,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\StuckRects3",
-   "value": "Settings -PropertyType Binary",
+   "value": "Settings",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21607,7 +21442,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ShowSecondsInSystemClock -PropertyType DWord",
+   "value": "ShowSecondsInSystemClock",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21618,40 +21453,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ControlPanel",
-   "value": "AllItemsIconView -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ControlPanel",
-   "value": "AllItemsIconView -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
-   "value": "SystemUsesLightTheme -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
-   "value": "AppsUseLightTheme -PropertyType DWord",
+   "value": "AllItemsIconView",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21662,7 +21464,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
-   "value": "EnableFirstLogonAnimation -PropertyType DWord",
+   "value": "EnableFirstLogonAnimation",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21673,7 +21475,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\NamingTemplates",
-   "value": "ShortcutNameTemplate -PropertyType String",
+   "value": "ShortcutNameTemplate",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21684,7 +21486,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "SnapAssist -PropertyType DWord",
+   "value": "SnapAssist",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21695,7 +21497,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "DisallowShaking -PropertyType DWord",
+   "value": "DisallowShaking",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21706,7 +21508,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "AppStarting -PropertyType ExpandString",
+   "value": "AppStarting",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21717,7 +21519,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "Arrow -PropertyType ExpandString",
+   "value": "Arrow",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21728,7 +21530,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "Hand -PropertyType ExpandString",
+   "value": "Hand",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21739,7 +21541,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "Help -PropertyType ExpandString",
+   "value": "Help",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21750,7 +21552,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "IBeam -PropertyType ExpandString",
+   "value": "IBeam",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21761,7 +21563,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "No -PropertyType ExpandString",
+   "value": "No",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21772,7 +21574,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "NWPen -PropertyType ExpandString",
+   "value": "NWPen",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21783,7 +21585,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "Person -PropertyType ExpandString",
+   "value": "Person",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21794,7 +21596,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "Pin -PropertyType ExpandString",
+   "value": "Pin",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21816,7 +21618,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "SizeAll -PropertyType ExpandString",
+   "value": "SizeAll",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21827,7 +21629,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "SizeNESW -PropertyType ExpandString",
+   "value": "SizeNESW",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21838,7 +21640,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "SizeNS -PropertyType ExpandString",
+   "value": "SizeNS",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21849,7 +21651,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "SizeNWSE -PropertyType ExpandString",
+   "value": "SizeNWSE",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21860,7 +21662,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "SizeWE -PropertyType ExpandString",
+   "value": "SizeWE",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21871,7 +21673,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "UpArrow -PropertyType ExpandString",
+   "value": "UpArrow",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21882,7 +21684,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "Wait -PropertyType ExpandString",
+   "value": "Wait",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21893,7 +21695,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
-   "value": "AutoRestartShell -PropertyType DWord",
+   "value": "AutoRestartShell",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21904,29 +21706,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
-   "value": "01 -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
-   "value": "04 -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
-   "value": "2048 -PropertyType DWord",
+   "value": "2048",
    "type": "dword",
    "good": "30",
    "family": "topluluk",
@@ -21937,7 +21717,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Windows",
-   "value": "LegacyDefaultPrinterMode -PropertyType DWord",
+   "value": "LegacyDefaultPrinterMode",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21948,7 +21728,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "IsContinuousInnovationOptedIn -PropertyType DWord",
+   "value": "IsContinuousInnovationOptedIn",
    "type": "dword",
    "good": "0",
    "family": "wu",
@@ -21959,7 +21739,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "SeparateProcess -PropertyType DWord",
+   "value": "SeparateProcess",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21970,7 +21750,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\AutoplayHandlers",
-   "value": "DisableAutoplay -PropertyType DWord",
+   "value": "DisableAutoplay",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21981,20 +21761,9 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VolumeCaches\\Thumbnail Cache",
-   "value": "Autorun -PropertyType DWord -Value 0 -Force",
+   "value": "Autorun",
    "type": "dword",
    "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VolumeCaches\\Thumbnail Cache",
-   "value": "Autorun -PropertyType DWord -Value 3 -Force",
-   "type": "dword",
-   "good": "3",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
@@ -22003,29 +21772,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
-   "value": "RestartApps -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
-   "value": "AppCaptureEnabled -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
-   "value": "AppCaptureEnabled -PropertyType DWord -Value 1 -Force",
+   "value": "RestartApps",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -22036,7 +21783,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\GameBar",
-   "value": "ShowStartupPanel -PropertyType DWord",
+   "value": "ShowStartupPanel",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -22058,7 +21805,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging",
-   "value": "EnableScriptBlockLogging -PropertyType DWord -Value 1 -Force",
+   "value": "EnableScriptBlockLogging",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -22069,7 +21816,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Attachments",
-   "value": "SaveZoneInformation -PropertyType DWord -Value 1 -Force",
+   "value": "SaveZoneInformation",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -22080,40 +21827,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "NoUseStoreOpenWith -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
-   "value": "Enabled -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "UseCompactMode -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "TaskbarAl -PropertyType DWord",
+   "value": "NoUseStoreOpenWith",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -22124,7 +21838,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "TaskbarDa -PropertyType DWord",
+   "value": "UseCompactMode",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -22133,20 +21847,9 @@
    "repos": 2
   },
   {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\Lsa",
-   "value": "RunAsPPL -PropertyType DWord -Value 2 -Force",
-   "type": "dword",
-   "good": "2",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "Start_Layout -PropertyType DWord",
+   "value": "Start_Layout",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -22507,17 +22210,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\GameBar",
-   "value": "ShowStartupPanel",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Mozilla\\Firefox",
    "value": "DisableTelemetry",
@@ -22784,7 +22476,7 @@
   {
    "hive": "HKCU",
    "path": "Environment",
-   "value": "TMP -PropertyType ExpandString",
+   "value": "TMP",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -22795,7 +22487,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment",
-   "value": "TEMP -PropertyType ExpandString",
+   "value": "TEMP",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -22806,7 +22498,7 @@
   {
    "hive": "HKCU",
    "path": "Environment",
-   "value": "TEMP -PropertyType ExpandString",
+   "value": "TEMP",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -22817,7 +22509,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment",
-   "value": "TMP -PropertyType ExpandString",
+   "value": "TMP",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -22828,7 +22520,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "EnableLinkedConnections -PropertyType DWord",
+   "value": "EnableLinkedConnections",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -22839,18 +22531,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\.NETFramework",
-   "value": "OnlyUseLatestCLR -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Control Panel\\International\\User Profile",
-   "value": "HttpAcceptLanguageOptOut",
+   "value": "OnlyUseLatestCLR",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -23148,17 +22829,6 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Feeds",
-   "value": "ShellFeedsTaskbarViewMode",
-   "type": "dword",
-   "good": "2",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "System\\GameConfigStore",
    "value": "GameDVR_HonorUserFSEBehaviorMode",
    "type": "dword",
@@ -23328,17 +22998,6 @@
    "value": "BootProgressAnimation",
    "type": "dword",
    "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Control Panel\\Mouse",
-   "value": "MouseSpeed -PropertyType String -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
@@ -23566,17 +23225,6 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting",
-   "value": "Disabled -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Privacy",
    "value": "TailoredExperiencesWithDiagnosticDataEnabled -PropertyType",
    "type": "dword",
@@ -23588,19 +23236,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "DisableSearchBoxSuggestions -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ShowCortanaButton -PropertyType DWord",
+   "value": "ShowCortanaButton",
    "type": "dword",
    "good": "0",
    "family": "copilot",
@@ -23611,18 +23248,7 @@
   {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Ribbon",
-   "value": "MinimizedStateTabletModeOff -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\People",
-   "value": "PeopleBand -PropertyType DWord",
+   "value": "MinimizedStateTabletModeOff",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -23633,7 +23259,7 @@
   {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\PenWorkspace",
-   "value": "PenWorkspaceButtonDesiredVisibility -PropertyType DWord",
+   "value": "PenWorkspaceButtonDesiredVisibility",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -23644,7 +23270,7 @@
   {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "EnableAutoTray -PropertyType DWord",
+   "value": "EnableAutoTray",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -23655,7 +23281,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "NoNewAppAlert -PropertyType DWord",
+   "value": "NoNewAppAlert",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -23666,7 +23292,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "EnableFirstLogonAnimation -PropertyType DWord",
+   "value": "EnableFirstLogonAnimation",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -23677,7 +23303,7 @@
   {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\TaskManager",
-   "value": "Preferences -PropertyType Binary",
+   "value": "Preferences",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -23688,7 +23314,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
-   "value": "SyncForegroundPolicy -PropertyType DWord",
+   "value": "SyncForegroundPolicy",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -23697,20 +23323,9 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
-   "value": "RestartApps",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "HideRecentlyAddedApps -PropertyType DWord",
+   "value": "HideRecentlyAddedApps",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -23732,7 +23347,7 @@
   {
    "hive": "HKCU",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "LockedStartLayout -Value 1 -Force",
+   "value": "LockedStartLayout",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -23754,7 +23369,7 @@
   {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows Security Health\\State",
-   "value": "AppAndBrowser_EdgeSmartScreenOff -PropertyType DWord",
+   "value": "AppAndBrowser_EdgeSmartScreenOff",
    "type": "dword",
    "good": "0",
    "family": "ucuncuparti",
@@ -23763,31 +23378,9 @@
    "repos": 2
   },
   {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Audit",
-   "value": "ProcessCreationIncludeCmdLine_Enabled -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Attachments",
-   "value": "SaveZoneInformation -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "MultipleInvokePromptMinimum -PropertyType DWord",
+   "value": "MultipleInvokePromptMinimum",
    "type": "dword",
    "good": "300",
    "family": "topluluk",
@@ -23798,18 +23391,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "NoUseStoreOpenWith -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "NoPreviousVersionsPage -PropertyType DWord",
+   "value": "NoUseStoreOpenWith",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24248,17 +23830,6 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Attachments",
-   "value": "SaveZoneInformation",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AppHost",
    "value": "ContentEvaluation",
    "type": "dword",
@@ -24677,17 +24248,6 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "ShowRecent",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "Console",
    "value": "ForceV2",
    "type": "dword",
@@ -24744,7 +24304,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "AllowMUUpdateService -PropertyType DWord",
+   "value": "AllowMUUpdateService",
    "type": "dword",
    "good": "1",
    "family": "wu",
@@ -24753,20 +24313,9 @@
    "repos": 2
   },
   {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
-   "value": "MaxTelemetryAllowed -PropertyType DWord -Value 3 -Force",
-   "type": "dword",
-   "good": "3",
-   "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "TaskbarGlomLevel -PropertyType DWord",
+   "value": "TaskbarGlomLevel",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24777,7 +24326,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Desktop",
-   "value": "WindowArrangementActive -PropertyType String",
+   "value": "WindowArrangementActive",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24788,7 +24337,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "Crosshair -PropertyType ExpandString",
+   "value": "Crosshair",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24799,7 +24348,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "Start_AccountNotifications -PropertyType DWord",
+   "value": "Start_AccountNotifications",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24809,19 +24358,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
-   "value": "LongPathsEnabled -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Configuration Manager",
-   "value": "EnablePeriodicBackup -PropertyType DWord",
+   "value": "EnablePeriodicBackup",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24843,7 +24381,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "EnableSecureUIAPaths -PropertyType DWord -Value 1 -Force",
+   "value": "EnableSecureUIAPaths",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24854,7 +24392,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "EnableVirtualization -PropertyType DWord -Value 1 -Force",
+   "value": "EnableVirtualization",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24865,18 +24403,20 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
-   "value": "IsDynamicSearchBoxEnabled -PropertyType DWord",
+   "value": "IsDynamicSearchBoxEnabled",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "gizlilik",
+   "why": "Dinamik arama kutusu (web önerileri — Bing sızıntısı)"
   },
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\PolicyManager\\default\\Search\\DisableSearch",
-   "value": "value -PropertyType DWord",
+   "value": "value",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24887,18 +24427,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ShowClockInNotificationCenter -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\TaskbarDeveloperSettings",
-   "value": "TaskbarEndTask -PropertyType DWord",
+   "value": "ShowClockInNotificationCenter",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24909,7 +24438,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Start",
-   "value": "ShowRecentList -PropertyType DWord",
+   "value": "ShowRecentList",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24920,7 +24449,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "ConfigureStartPins -PropertyType DWord -Value 1 -Force",
+   "value": "ConfigureStartPins",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24931,7 +24460,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Start",
-   "value": "AllAppsViewMode -PropertyType DWord",
+   "value": "AllAppsViewMode",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24942,7 +24471,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Start",
-   "value": "ShowFrequentList -PropertyType DWord",
+   "value": "ShowFrequentList",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24953,29 +24482,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "Start_IrisRecommendations -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "Start_TrackDocs -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "PersistBrowsers -PropertyType DWord",
+   "value": "PersistBrowsers",
    "type": "dword",
    "good": "0",
    "family": "ucuncuparti",
@@ -24986,7 +24493,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\PolicyManager\\default\\WindowsAI\\DisableAIDataAnalysis",
-   "value": "value -PropertyType DWord",
+   "value": "value",
    "type": "dword",
    "good": "0",
    "family": "copilot",
@@ -25099,17 +24606,6 @@
    "value": "StartLayoutFile",
    "type": "sz",
    "good": "",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Control Panel\\Accessibility\\StickyKeys",
-   "value": "Flags",
-   "type": "dword",
-   "good": "506",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
@@ -25765,17 +25261,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "ShowFrequent",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\.NETFramework\\v4.0.30319",
    "value": "SchUseStrongCrypto",
@@ -25986,19 +25471,6 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
-   "value": "IsDynamicSearchBoxEnabled",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2,
-   "cat": "gizlilik",
-   "why": "Dinamik arama kutusu (web önerileri — Bing sızıntısı)"
-  },
-  {
-   "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\AppSync",
    "value": "Enabled",
    "type": "dword",
@@ -26166,17 +25638,6 @@
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CDP",
    "value": "NearShareChannelUserAuthzPolicy",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CDP",
-   "value": "RomeSdkChannelUserAuthzPolicy",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -26702,17 +26163,6 @@
    "repos": 2
   },
   {
-   "hive": "HKLM",
-   "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\SystemRestore",
-   "value": "SystemRestorePointCreationFrequency",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
    "value": "SubscribedContentEnabled",
@@ -26878,17 +26328,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "Start_AccountNotifications",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\WOW6432Node\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
    "value": "NoAutoUpdate",
@@ -26928,17 +26367,6 @@
    "type": "dword",
    "good": "4",
    "family": "ucuncuparti",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging",
-   "value": "EnableScriptBlockLogging",
-   "type": "dword",
-   "good": "1",
-   "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -27055,28 +26483,6 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\AutoplayHandlers",
-   "value": "DisableAutoplay",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "ShellState",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer",
    "value": "ScreenshotIndex",
    "type": "dword",
@@ -27093,17 +26499,6 @@
    "type": "dword",
    "good": "0",
    "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
-   "value": "DisplayParameters",
-   "type": "dword",
-   "good": "0",
-   "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -27137,28 +26532,6 @@
    "type": "dword",
    "good": "0",
    "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ShowSecondsInSystemClock",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "UseCompactMode",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -27671,17 +27044,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "IsContinuousInnovationOptedIn",
-   "type": "dword",
-   "good": "0",
-   "family": "wu",
-   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 3
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows Defender",
    "value": "ServiceKeepAlive",
    "type": "dword",
@@ -27759,17 +27121,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ModuleLogging",
-   "value": "EnableModuleLogging",
-   "type": "dword",
-   "good": "1",
-   "family": "telemetri",
-   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 3
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Kerberos\\Parameters",
    "value": "SupportedEncryptionTypes",
    "type": "dword",
@@ -27778,17 +27129,6 @@
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 3
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "Start_Layout",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
   },
   {
    "hive": "HKCU",
@@ -27902,17 +27242,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
-   "value": "AllowTelemetry -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
    "value": "DisableTailoredExperiencesWithDiagnosticData",
    "type": "dword",
@@ -28003,17 +27332,6 @@
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize",
    "value": "StartupDelayInMSec",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "SnapAssist",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -28374,17 +27692,6 @@
    "repos": 2
   },
   {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CurrentVersion\\PushNotifications",
-   "value": "NoCloudApplicationNotification -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Taskband",
    "value": "Favorites",
@@ -28419,30 +27726,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "TaskbarSmallIcons -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "Control Panel\\Desktop\\WindowMetrics",
-   "value": "MinAnimate -PropertyType String -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Control Panel\\Desktop\\WindowMetrics",
-   "value": "CaptionHeight -PropertyType String",
+   "value": "CaptionHeight",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -28486,7 +27771,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\SmartScreen",
-   "value": "ConfigureAppInstallControlEnabled -PropertyType DWord",
+   "value": "ConfigureAppInstallControlEnabled",
    "type": "dword",
    "good": "0",
    "family": "guvenlik",
@@ -28586,17 +27871,6 @@
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\Maintenance",
    "value": "Activation Boundary",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\DeviceGuard\\Scenarios\\HypervisorEnforcedCodeIntegrity",
-   "value": "Enabled -PropertyType DWord",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -28913,64 +28187,9 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Diagnostics\\DiagTrack",
-   "value": "ShowedToastAtLevel -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "System\\CurrentControlSet\\Control\\WMI\\Autologger\\DiagLog",
-   "value": "Start -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "Start_TrackProgs -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\FindMyDevice",
-   "value": "AllowFindMyDevice -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
-   "value": "DisableSoftLanding -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "cbm",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\GameBar",
-   "value": "ShowStartupPanel -PropertyType DWord -Value 0 -Force",
+   "value": "Start_TrackProgs",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -28981,7 +28200,7 @@
   {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\GameBar",
-   "value": "GamePanelStartupTipIndex -PropertyType DWord -Value 3 -Force",
+   "value": "GamePanelStartupTipIndex",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -28992,42 +28211,9 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\MTCUVC",
-   "value": "EnableMtcUvc -PropertyType DWord -Value 0 -Force",
+   "value": "EnableMtcUvc",
    "type": "dword",
    "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\PriorityControl",
-   "value": "IRQ16Priority -PropertyType DWord -Value 2 -Force",
-   "type": "dword",
-   "good": "26",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile",
-   "value": "SystemResponsiveness -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "10000",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile",
-   "value": "NetworkThrottlingIndex -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "18",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
@@ -29058,28 +28244,6 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\ServiceProvider",
-   "value": "LocalPriority -PropertyType DWord -Value 4 -Force",
-   "type": "dword",
-   "good": "5",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\ServiceProvider",
-   "value": "DnsPriority -PropertyType DWord -Value 6 -Force",
-   "type": "dword",
-   "good": "7",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\ServiceProvider",
    "value": "Class",
    "type": "dword",
    "good": "8",
@@ -29091,29 +28255,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Netlogon\\Parameters",
-   "value": "FullSecureChannelProtection -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "System\\CurrentControlSet\\Services\\NlaSvc\\Parameters\\Internet",
-   "value": "EnableActiveProbing -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "copilot",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "TCPNoDelay -PropertyType DWord -Value 1 -Force",
+   "value": "FullSecureChannelProtection",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29124,18 +28266,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "TcpDelAckTicks -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "64",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "EnableTCPA -PropertyType DWord -Value 1 -Force",
+   "value": "EnableTCPA",
    "type": "dword",
    "good": "30",
    "family": "topluluk",
@@ -29146,7 +28277,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "InterfaceMetric -PropertyType DWord -Value 70 -Force",
+   "value": "InterfaceMetric",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29157,7 +28288,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "SynAttackProtect -PropertyType DWord -Value 2 -Force",
+   "value": "SynAttackProtect",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29168,7 +28299,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "Tcp1323Opts -PropertyType DWord -Value 1 -Force",
+   "value": "EnableDca",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29179,18 +28310,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "EnableDca -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "TcpMaxPortsExhausted -PropertyType DWord -Value 1 -Force",
+   "value": "TcpMaxPortsExhausted",
    "type": "dword",
    "good": "2",
    "family": "topluluk",
@@ -29201,7 +28321,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "TCPMaxDataRetransmissions -PropertyType DWord",
+   "value": "TCPMaxDataRetransmissions",
    "type": "dword",
    "good": "7",
    "family": "topluluk",
@@ -29212,7 +28332,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "TcpMaxDupAcks -PropertyType DWord -Value 2 -Force",
+   "value": "TcpMaxDupAcks",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29223,7 +28343,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "EnableConnectionRateLimiting -PropertyType DWord",
+   "value": "EnableConnectionRateLimiting",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -29234,18 +28354,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "DisableTaskOffload -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Control Panel\\Mouse",
-   "value": "MouseThreshold2 -PropertyType String -Value 0 -Force",
+   "value": "DisableTaskOffload",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29256,7 +28365,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Input\\Settings\\ControllerProcessor\\CursorSpeed",
-   "value": "CursorUpdateInterval -PropertyType DWord -Value 1 -Force",
+   "value": "CursorUpdateInterval",
    "type": "dword",
    "good": "1",
    "family": "wu",
@@ -29267,7 +28376,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Reliability",
-   "value": "TimeStampInterval -PropertyType DWord -Value 0 -Force",
+   "value": "TimeStampInterval",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29278,21 +28387,10 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "RunStartupScriptSync -PropertyType DWord",
+   "value": "RunStartupScriptSync",
    "type": "dword",
    "good": "0",
    "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize",
-   "value": "StartupDelayInMSec -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -29398,17 +28496,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control",
-   "value": "WaitToKillServiceTimeout -PropertyType DWord",
-   "type": "dword",
-   "good": "1000",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Dnscache\\Parameters",
    "value": "NegativeCacheTime",
    "type": "dword",
@@ -29442,8 +28529,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\MSMQ\\Parameters",
-   "value": "TCPNoDelay -PropertyType DWord -Value 1 -Force",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ReserveManager",
+   "value": "MiscPolicyInfo",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -29454,18 +28541,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ReserveManager",
-   "value": "MiscPolicyInfo -PropertyType DWord -Value 2 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ReserveManager",
-   "value": "PassedPolicy -PropertyType DWord -Value 0 -Force",
+   "value": "PassedPolicy",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -29476,7 +28552,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\Power\\EnergyEstimation\\TaggedEnergy",
-   "value": "DisableTaggedEnergyLogging -PropertyType DWord",
+   "value": "DisableTaggedEnergyLogging",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -29487,7 +28563,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\Power\\EnergyEstimation\\TaggedEnergy",
-   "value": "TelemetryMaxApplication -PropertyType DWord -Value 0 -Force",
+   "value": "TelemetryMaxApplication",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -29564,7 +28640,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\PriorityControl",
-   "value": "ConvertibleSlateMode -PropertyType DWord",
+   "value": "ConvertibleSlateMode",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -29575,7 +28651,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\TabletPC",
-   "value": "TurnOffPenFeedback -PropertyType DWord -Value 1 -Force",
+   "value": "TurnOffPenFeedback",
    "type": "dword",
    "good": "18",
    "family": "telemetri",
@@ -29586,7 +28662,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\I\\O System",
-   "value": "CountOperations -PropertyType DWord -Value 0 -Force",
+   "value": "CountOperations",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29784,7 +28860,7 @@
   {
    "hive": "HKLM",
    "path": "System\\CurrentControlSet\\Control\\Session Manager\\kernel",
-   "value": "KernelSEHOPEnabled -PropertyType DWord -Value 0 -Force",
+   "value": "KernelSEHOPEnabled",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -29850,7 +28926,7 @@
   {
    "hive": "HKLM",
    "path": "System\\CurrentControlSet\\Control\\Session Manager",
-   "value": "AlpcWakePolicy -PropertyType DWord -Value 1 -Force",
+   "value": "AlpcWakePolicy",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -29861,7 +28937,7 @@
   {
    "hive": "HKLM",
    "path": "System\\CurrentControlSet\\Control\\Session Manager",
-   "value": "ImageExecutionOptions -PropertyType DWord -Value 0 -Force",
+   "value": "ImageExecutionOptions",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -30191,7 +29267,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options",
-   "value": "TracingFlags -PropertyType DWord -Value 0 -Force",
+   "value": "TracingFlags",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -30675,7 +29751,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\SOFTWARE\\Microsoft\\Input\\Buttons",
-   "value": "HardwareButtonsAsVKeys -PropertyType DWord",
+   "value": "HardwareButtonsAsVKeys",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -30697,7 +29773,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Cursors",
-   "value": "ContactVisualization -PropertyType DWord -Value 0 -Force",
+   "value": "ContactVisualization",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -30718,55 +29794,11 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Personalization\\Settings",
-   "value": "AcceptedPrivacyPolicy -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
-   "value": "04 -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
-   "value": "08 -PropertyType DWord -Value 1 -Force",
+   "value": "08",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\StorageSense",
-   "value": "AllowStorageSenseGlobal -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
-   "value": "HibernateEnabled -PropertyType DWord",
-   "type": "dword",
-   "good": "0",
-   "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -30796,18 +29828,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "BranchReadinessLevel -PropertyType DWord -Value 20 -Force",
-   "type": "dword",
-   "good": "365",
-   "family": "wu",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "DeferQualityUpdatesPeriodInDays -PropertyType DWord",
+   "value": "DeferQualityUpdatesPeriodInDays",
    "type": "dword",
    "good": "4",
    "family": "wu",
@@ -30829,7 +29850,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "LastToastAction -PropertyType DWord -Value 0 -Force",
+   "value": "LastToastAction",
    "type": "dword",
    "good": "0",
    "family": "wu",
@@ -30840,7 +29861,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "ActiveHoursEnd -Value 1 -Force",
+   "value": "ActiveHoursEnd",
    "type": "dword",
    "good": "10",
    "family": "wu",
@@ -30905,30 +29926,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\ControlSet001\\Control",
-   "value": "SvcHostSplitThresholdInKB -PropertyType DWord -Value 8388608",
-   "type": "dword",
-   "good": "8388608",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control",
-   "value": "SvcHostSplitThresholdInKB -PropertyType DWord",
-   "type": "dword",
-   "good": "8388608",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SYSTEM\\ControlSet001\\Services\\FDResPub",
-   "value": "Start -PropertyType DWord",
+   "value": "Start",
    "type": "dword",
    "good": "2",
    "family": "topluluk",
@@ -30939,7 +29938,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
-   "value": "DisableLogonBackgroundImage -PropertyType DWord",
+   "value": "DisableLogonBackgroundImage",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -30950,7 +29949,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\NetworkConnectivityStatusIndicator",
-   "value": "NoActiveProbe -PropertyType DWord -Value 1 -Force",
+   "value": "NoActiveProbe",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31269,7 +30268,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Desktop",
-   "value": "ActiveWndTrackTimeout -PropertyType String -Value 0 -Force",
+   "value": "ActiveWndTrackTimeout",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31280,7 +30279,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Desktop",
-   "value": "FontSmoothing -PropertyType String -Value 2 -Force",
+   "value": "FontSmoothing",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31291,18 +30290,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Desktop",
-   "value": "MenuShowDelay -PropertyType String -Value 1 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Control Panel\\Desktop",
-   "value": "AutoColorization -PropertyType String -Value 1 -Force",
+   "value": "AutoColorization",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31335,7 +30323,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "AltTabSettings -PropertyType DWord -Value 1 -Force",
+   "value": "AltTabSettings",
    "type": "dword",
    "good": "0",
    "family": "telemetri",
@@ -31346,7 +30334,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "DesktopReadyTimeout -PropertyType DWord -Value 0 -Force",
+   "value": "DesktopReadyTimeout",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31357,7 +30345,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "TelemetrySalt -PropertyType DWord -Value 0 -Force",
+   "value": "TelemetrySalt",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -31368,18 +30356,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ListviewAlphaSelect -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "DisableThumbnailCache -PropertyType DWord -Value 1 -Force",
+   "value": "DisableThumbnailCache",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31390,7 +30367,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "DisableThumbsDBOnNetworkFolders -PropertyType DWord -Value 1",
+   "value": "DisableThumbsDBOnNetworkFolders",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31401,18 +30378,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "EnableBalloonTips -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ShowInfoTip -PropertyType DWord -Value 0 -Force",
+   "value": "ShowInfoTip",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31423,40 +30389,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "IconsOnly -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "TaskbarMn -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "TaskbarAnimations -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "NoTaskGrouping -PropertyType DWord -Value 0 -Force",
+   "value": "NoTaskGrouping",
    "type": "dword",
    "good": "2",
    "family": "topluluk",
@@ -31467,7 +30400,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ClassicViewState -PropertyType DWord -Value 1 -Force",
+   "value": "ClassicViewState",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -31478,7 +30411,7 @@
   {
    "hive": "HKLM",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ImmersiveShell",
-   "value": "UseWin32BatteryFlyout -PropertyType DWord -Value 1 -Force",
+   "value": "UseWin32BatteryFlyout",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31500,7 +30433,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\DWM",
-   "value": "Blur -PropertyType DWord -Value 0 -Force",
+   "value": "Blur",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31511,7 +30444,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\DWM",
-   "value": "ColorPrevalence -PropertyType DWord -Value 1 -Force",
+   "value": "ColorPrevalence",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31522,7 +30455,7 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\DWM",
-   "value": "DWMWA_TRANSITIONS_FORCEDISABLED -PropertyType DWord -Value 1",
+   "value": "DWMWA_TRANSITIONS_FORCEDISABLED",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31543,19 +30476,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
-   "value": "EnableTransparency -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Privacy",
-   "value": "Favorites -PropertyType DWord",
+   "value": "Favorites",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -32061,18 +30983,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Psched",
-   "value": "NonBestEffortLimit -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Psched",
-   "value": "TimerResolution -PropertyType DWord -Value 1 -Force",
+   "value": "TimerResolution",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -32083,7 +30994,7 @@
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Psched",
-   "value": "MaxOutstandingSends -PropertyType DWord -Value 1 -Force",
+   "value": "MaxOutstandingSends",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -32094,7 +31005,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Mouse",
-   "value": "DoubleClickHeight -PropertyType String",
+   "value": "DoubleClickHeight",
    "type": "dword",
    "good": "6",
    "family": "topluluk",
@@ -32105,7 +31016,7 @@
   {
    "hive": "HKCU",
    "path": "Control Panel\\Mouse",
-   "value": "DoubleClickWidth -PropertyType String",
+   "value": "DoubleClickWidth",
    "type": "dword",
    "good": "6",
    "family": "topluluk",
@@ -32116,7 +31027,7 @@
   {
    "hive": "HKLM",
    "path": "SYSTEM\\ControlSet001\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\0cc5b647-c1df-4637-891a-dec35c318583",
-   "value": "ValueMin -PropertyType DWord -Value 0 -Force",
+   "value": "ValueMin",
    "type": "dword",
    "good": "0",
    "family": "telemetri",
@@ -32456,17 +31367,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\Power\\PowerThrottling",
-   "value": "PowerThrottlingOff -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\WUDF",
    "value": "LogLevel",
    "type": "dword",
@@ -32675,17 +31575,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "SeparateProcess",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Games",
    "value": "GPU Priority",
@@ -32731,28 +31620,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
-   "value": "LongPathsEnabled -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location",
-   "value": "Value -PropertyType String -Value Allow -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization",
    "value": "SystemSettingsDownloadMode",
    "type": "dword",
@@ -32779,17 +31646,6 @@
    "value": "Value",
    "type": "sz",
    "good": "Deny",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\DWM",
-   "value": "ColorPrevalence",
-   "type": "dword",
-   "good": "1",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
@@ -33446,32 +32302,10 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ReserveManager",
-   "value": "PassedPolicy",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
    "value": "NtfsMftZoneReservation",
    "type": "dword",
    "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "TcpMaxDataRetransmissions",
-   "type": "dword",
-   "good": "5",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
@@ -33586,17 +32420,6 @@
    "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 4
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "EnableFirstLogonAnimation",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 3
   },
   {
    "hive": "HKLM",
@@ -33756,17 +32579,6 @@
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Communications",
    "value": "ConfigureChatAutoInstall",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "NoUseStoreOpenWith",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -34799,17 +33611,6 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
-   "value": "EnableAutoTray",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
    "path": "Software\\Microsoft\\Wisp\\Touch",
    "value": "TouchGate",
    "type": "dword",
@@ -34963,17 +33764,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "DisallowShaking",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters",
    "value": "DisableBandwidthThrottling",
@@ -35087,17 +33877,6 @@
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
    "value": "TdrLimitTime",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "DisableTaskOffload",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -35227,31 +34006,9 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
-   "value": "08 -PropertyType DWord -Value 1 -Force",
-   "type": "dword",
-   "good": "30",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
-   "value": "08 -PropertyType DWord -Value 0 -Force",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VolumeCaches\\Thumbnail Cache",
-   "value": "Autorun -PropertyType DWord",
+   "value": "Autorun",
    "type": "dword",
    "good": "3",
    "family": "topluluk",
@@ -35260,20 +34017,9 @@
    "repos": 2
   },
   {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging",
-   "value": "EnableScriptBlockLogging -PropertyType DWord",
-   "type": "dword",
-   "good": "1",
-   "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCU",
    "path": "SOFTWARE\\Microsoft\\Windows Script Host\\Settings",
-   "value": "Enabled -PropertyType DWord",
+   "value": "Enabled",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -35415,17 +34161,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
-   "value": "ActiveHoursEnd",
-   "type": "dword",
-   "good": "23",
-   "family": "wu",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
    "value": "DisableConsumerAccountStateContent",
    "type": "dword",
@@ -35449,34 +34184,12 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\NamingTemplates",
-   "value": "ShortcutNameTemplate",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCR",
    "path": "Applications\\photoviewer.dll\\shell\\open\\DropTarget",
    "value": "Clsid",
    "type": "sz",
    "good": "{FFE2A43C-56B9-4bf5-9A79-CC6D428",
    "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
-   "value": "NoNewAppAlert",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -36175,17 +34888,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "TaskbarGlomLevel",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Personalization",
    "value": "NoLockScreenSlideshow",
@@ -36335,17 +35037,6 @@
    "type": "dword",
    "good": "0",
    "family": "telemetri",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "EnableConnectionRateLimiting",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -36527,17 +35218,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\GameBar",
-   "value": "GamePanelStartupTipIndex",
-   "type": "dword",
-   "good": "3",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\bluetoothSync",
    "value": "Value",
@@ -36617,17 +35297,6 @@
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
-   "value": "ShowCortanaButton",
-   "type": "dword",
-   "good": "0",
-   "family": "copilot",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
    "value": "ShowStatusBar",
    "type": "dword",
    "good": "1",
@@ -36697,17 +35366,6 @@
    "value": "fAllowFullControl",
    "type": "dword",
    "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "EnableLinkedConnections",
-   "type": "dword",
-   "good": "1",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
@@ -36814,17 +35472,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
-   "value": "EnableVirtualization",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Control\\Lsa",
    "value": "EveryoneIncludesAnonymous",
    "type": "dword",
@@ -36880,17 +35527,6 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Psched",
-   "value": "TimerResolution",
-   "type": "dword",
-   "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Dnscache\\Parameters",
    "value": "EnableAutoDoh",
    "type": "dword",
@@ -36906,17 +35542,6 @@
    "value": "UserAuthentication",
    "type": "dword",
    "good": "1",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
-   "value": "TcpMaxDupAcks",
-   "type": "dword",
-   "good": "2",
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
@@ -37088,17 +35713,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCU",
-   "path": "Control Panel\\Desktop",
-   "value": "FontSmoothing",
-   "type": "dword",
-   "good": "2",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\NetBT\\Parameters",
    "value": "EnableLMHOSTS",
@@ -37223,17 +35837,6 @@
    "hive": "HKLM",
    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
    "value": "EnablePMTUBDetect",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Psched",
-   "value": "MaxOutstandingSends",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -37424,6 +36027,303 @@
    "why": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
    "deep": false,
    "repos": 0
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+   "value": "ShowedToastAtLevel",
+   "type": "dword",
+   "good": "1",
+   "family": "telemetri",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ControlPanel",
+   "value": "StartupPage",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Lsa",
+   "value": "RunAsPPLBoot",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 4
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+   "value": "EnableUIADesktopToggle",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
+   "value": "ConfigureStartPinsJSON",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 3
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
+   "value": "256",
+   "type": "dword",
+   "good": "30",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Diagnostics\\DiagTrack",
+   "value": "EnableEventTranscript",
+   "type": "dword",
+   "good": "0",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "Start_TrackDocs",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\GameBar",
+   "value": "AppCaptureEnabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+   "value": "DeferFeatureUpdatesPeriodInDays",
+   "type": "dword",
+   "good": "365",
+   "family": "wu",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\NetworkConnectivityStatusIndicator",
+   "value": "DisablePassivePolling",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+   "value": "FirstRunTelemetryComplete",
+   "type": "dword",
+   "good": "0",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+   "value": "ExplorerStartupTraceRecorded",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+   "value": "DesktopProcess",
+   "type": "dword",
+   "good": "1",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "HideDrivesWithNoMedia",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "SharingWizardOn",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "TaskbarGlomming",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "LoosenRudeAppCheck",
+   "type": "dword",
+   "good": "2",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "UseWin32TrayClockExperience",
+   "type": "dword",
+   "good": "1",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ImmersiveShell",
+   "value": "PromoteOEMTiles",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "AnimationAttributionHashingEnabled",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "EnableWindowColorization",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "Composition",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "DisableAccentGradient",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "DisallowFlip3d",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+   "value": "EnableBlurBehind",
+   "type": "dword",
+   "good": "0",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\ControlSet001\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\0cc5b647-c1df-4637-891a-dec35c318583",
+   "value": "ValueMax",
+   "type": "dword",
+   "good": "0",
+   "family": "telemetri",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
   }
  ],
  "etw_autologgers": [

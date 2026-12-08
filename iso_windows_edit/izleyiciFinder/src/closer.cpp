@@ -127,7 +127,7 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
             std::string verdict = e->get_str("verdict");
             std::string close = e->get_str("close");
             if (e->get_str("port") == "5355") continue;   // LLMNR: 5. adımda ağ bulgusundan gelir
-            if (verdict == "kapat" || verdict == "kapatılabilir") {
+            if (util::starts_with(verdict, "kapat")) {
                 if (!close.empty())
                     add_item(p, "port", close,
                              "port " + e->get_str("port") + " (" + e->get_str("service") + ") — " +

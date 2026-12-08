@@ -56,14 +56,17 @@ public:
                 r.exists = true;
                 if (dirty_) {
                     // kötü değer: good'un tersi (teknik olarak mümkün değerlerden)
-                    r.data = (good->is_num()) ? (good->get_long("good", 0) == 0 ? 1 : 0) : 0;
+                    // x4: good dizge ("0") veya sayı olabilir — get_long_any ikisini de çözer
+                    r.data = (good->get_long_any("good", 0) == 0 ? 1 : 0);
                     if (util::contains(util::lower(p.path), "DeliveryOptimization") && p.value == "DODownloadMode")
                         r.data = 3;  // internet P2P — en kötü
                     if (util::contains(util::lower(p.path), "windowsupdate") && p.value == "NoAutoUpdate")
                         r.data = 0;
+                    if (util::contains(util::lower(p.path), "appprivacy") && p.value == "LetAppsAccessLocation")
+                        r.data = 0;   // iyi=2 (tamamen reddet); vanilla=0 (kullanıcı seçer) — kötü
                     r.sdata = (good->is_str()) ? "" : "";
                 } else {
-                    r.data = good->get_long("good", 0);
+                    r.data = good->get_long_any("good", 0);
                     r.sdata = good->get_str("good", "");
                 }
             } else {

@@ -1155,21 +1155,35 @@ def merge(min_n=None, dry=False):
 
     # --- x4 KATMAN: KİMLİK/REKLAM/GİZLİK REGISTRY (curated kanon + derin hasat) ---
     # 0) ONARIM: eski hasatta '-Name X -PropertyType DWord -Value 0' kalıntısı
-    #    yola sızmış satırlar — adı/iyi-değeri kurtar, kurtulamayanı at
+    #    yola/değer adına sızmış satırlar — adı/iyi-değeri kurtar, kurtulamayanı at
+    seen_repaired = set()
     for i, row in enumerate(db["registry"]):
         p = row.get("path", "")
-        if " -Name " not in p and " -Value " not in p and " -Property" not in p:
+        v = row.get("value", "")
+        # 0a) YOL sızıntısı: '...\System -Name EnableActivityFeed -Value 0'
+        if " -Name " in p or " -Value " in p or " -Property" in p:
+            m = re.match(r"^(.*?)\s+-Name\s+\"?([\w .()-]{2,60})\"?"
+                         r"(?:\s+-PropertyType\s+\w+|\s+-Type\s+\w+)?"
+                         r"(?:\s+-Value\s+(\S{1,40}))?", p, re.I)
+            if m and m.group(2):
+                row["path"] = m.group(1).rstrip(" -").rstrip("\\")
+                # ' -Value 0' gibi kuyrukları değer adından kopar
+                row["value"] = re.split(r"\s+-[A-Za-z]", m.group(2).strip())[0].strip()
+                if m.group(3) and m.group(3).isdigit():
+                    row["good"] = m.group(3)
+            else:
+                db["registry"][i] = None
+                continue
+        # 0b) DEĞER ADI sızıntısı: '08 -PropertyType DWord -Value 1 -Force'
+        if " -Property" in v or " -Value " in v or " -Force" in v or " -Name " in v:
+            m2 = re.match(r"^([\w .()#]{1,60}?)(?:\s+-PropertyType\s+\w+)?(?:\s+-Value\s+(\S{1,20}))?(?:\s+-Force)?\s*$", v, re.I)
+            if m2 and m2.group(1) and m2.group(1).strip():
+                row["value"] = m2.group(1).strip()
+        k = (row.get("hive", "") + "\\" + row.get("path", "") + "|" + row.get("value", "")).lower()
+        if k in seen_repaired:
+            db["registry"][i] = None    # onarım sonrası çift kayıt — tekle
             continue
-        m = re.match(r"^(.*?)\s+-Name\s+\"?([\w .()-]{2,60})\"?"
-                     r"(?:\s+-PropertyType\s+\w+|\s+-Type\s+\w+)?"
-                     r"(?:\s+-Value\s+(\S{1,40}))?", p, re.I)
-        if m and m.group(2):
-            row["path"] = m.group(1).rstrip(" -").rstrip("\\")
-            row["value"] = m.group(2)
-            if m.group(3) and m.group(3).isdigit():
-                row["good"] = m.group(3)
-        else:
-            db["registry"][i] = None    # kurtarılamaz — sil (aşağıda süzülür)
+        seen_repaired.add(k)
     db["registry"] = [r for r in db["registry"] if r is not None]
     # 1) mevcut satırlara cat etiketi işle (SubscribedContent-NNN gibi önceki
     #    genel hasattan gelmiş olanlar dahil)

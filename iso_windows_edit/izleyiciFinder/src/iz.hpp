@@ -60,6 +60,17 @@ struct Json {
     long get_long(const std::string& key, long def = 0) const {
         return static_cast<long>(get_num(key, static_cast<double>(def)));
     }
+    // x4: 'good' alanı DB'de dizge ("0") ya da sayı (0) olabilir — ikisini de
+    // çözümleyen tip-polimorf okuyucu (demo tersleme + karşılaştırma bunu kullanır)
+    long get_long_any(const std::string& key, long def = 0) const {
+        const Json* j = get(key);
+        if (!j) return def;
+        if (j->is_num()) return static_cast<long>(j->num);
+        if (j->is_str()) {
+            try { return std::stol(j->str); } catch (...) { return def; }
+        }
+        return def;
+    }
     bool get_bool(const std::string& key, bool def = false) const {
         const Json* j = get(key); return (j && j->is_num()) ? (j->num != 0) : def;
     }
