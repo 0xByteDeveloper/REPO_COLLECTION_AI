@@ -341,3 +341,10 @@
 - K7 CODE bu oturum: +1.321+ (破解 180, 修改器 165, 游戏脚本 180, 透视 143...) — CN kod-kanıtlı bantlar dolu dolu getiriyor
 - K6 Faz-B oyun adları: +11.478 (ngọc rồng 87, cửu long 36 — VI oyun adları hasat ediliyor)
 - catalog.json artık 58MB → GitHub 50MB uyarısı; sonraki push'ta split edilecek (bu oturum katalog split'i yapılmadı — ham veri split'i güncellendi)
+
+## [OTURUM 18] 2026-12-08T12:20Z — RCE + FAZ-E OYUN LİSTESİ + GZİP YEDEK GEÇİŞİ
+- Sandbox reset YEMEDİ: K6/K7 önceki turdan yaşamaya devam etti, kesintisiz 2. tur kazandı
+- K7'ye 14 RCE terimi: rce/rce poc/rce cve/cve poc/0day poc/远程代码执行/удаленное выполнение...
+- K6'ya Faz-E: ~140 Batı MMO + bot-platformu (runescape/osrs/wow/ffxiv/albion/poe/tera/ultima online/easyuo/macroquest/dreambot/tribot/honorbuddy...) + KR/JP/CN/RU ek oyunlar
+- Kazanç: +7.612 → KATALOG 143.394 (K7 CN oyun+hile ikilileri: 梦幻挂机 57, 问道挂机 46; K6 Faz-D CODE: farmbot:py 100, mmo bot:go 100)
+- YEDEK FORMATI DEĞİŞTİ: catalog.json → catalog.json.gz (60MB→~15MB, GitHub 50MB uyarısı çözüldü); ham veri line-split append-only
