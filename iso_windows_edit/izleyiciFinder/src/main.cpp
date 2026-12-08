@@ -1,0 +1,234 @@
+// main.cpp — izleyiciFinder CLI
+// Kullanım: izleyici <komut> [seçenekler]
+#include "iz.hpp"
+#include <cstring>
+
+using namespace iz;
+
+static void print_version() {
+    std::cout << "izleyiciFinder — CANLI Windows kan emici tarayıcısı v" << VERSION
+              << "\nGOD SSS TIER MVP · tek ikili · gömülü bilgi bankası (306.872 repo)\n";
+}
+
+static void print_help() {
+    print_version();
+    std::cout <<
+        "\nNE YAPAR\n"
+        "  ISO'ya ihtiyaç YOKTUR: çalışan Windows'un üzerindeki TÜM telemetri/kan emicileri\n"
+        "  bulur (svchost, servisler, zamanlayıcı, regedit, kernel/ETW, sürücüler,\n"
+        "  ağ [Wireshark gözlemi], NVIDIA/VS/Edge/Google/Office) ve kapatır.\n"
+        "\nKOMUTLAR\n"
+        "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
+        "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
+        "                         --temiz (GOD SSS TIER sonrası) simülasyonu\n"
+        "  kapat [--dry|--uygula] GOD SSS TIER planı. --dry: komutları göster;\n"
+        "        [--perm]         --uygula: admin haklarıyla ÇALIŞTIR;\n"
+        "                         --perm: ACL kilidi + bekci (WaaSMedicSvc geri açma\n"
+        "                         vektörüne karşı — x3.3)\n"
+        "  izle [--sn N]          canlı ağ izleme: bağlantıları sınıflandır (TELEMETRİ/\n"
+        "                         NCSI/LLMNR/CRL/BİLİNMİYEN) — svchost atfıyla\n"
+        "  atama                  PID → svchost servisleri haritası (x3.3: hangi svchost\n"
+        "                         hangi servisi taşıyor, hangisi MS'ye bağlanıyor)\n"
+        "  bekci kur|calis        WU geri açılma bekçisi: kur → 60 sn'de bir görev;\n"
+        "                         calis → tek seferlik kontrol\n"
+        "  gui [--port N]         web paneli — 127.0.0.1:BOŞ PORT (port verilmezse\n"
+        "                         işletim sistemi boş port atar)\n"
+        "  db <liste>             bilgi bankası: services|tasks|registry|etw|drivers|\n"
+        "                         domains|thirdparty|svchost|net\n"
+        "  selfcheck              gömülü DB doğrula\n";
+}
+
+static std::shared_ptr<SystemSnapshot> pick_snapshot(const char* const* argv, int argc,
+                                                     int& i) {
+    // --demo → dirty; --temiz → god-tier-sonrası; --canli → gerçek
+    std::string mode = "canli";
+    for (int k = i; k < argc; ++k) {
+        if (util::contains(argv[k], "--demo")) mode = "demo";
+        if (util::contains(argv[k], "--temiz")) mode = "temiz";
+        if (util::contains(argv[k], "--canli")) mode = "canli";
+    }
+    if (mode == "demo") return make_demo_snapshot(true);
+    if (mode == "temiz") return make_demo_snapshot(false);
+    auto live = make_live_snapshot();
+    if (live) return live;
+    std::cerr << "UYARI: canlı toplama yalnızca Windows'ta — DEMO (vanilla) kullanılıyor\n";
+    return make_demo_snapshot(true);
+}
+
+static int cmd_db(const std::string& what) {
+    auto& db = data::db();
+    if (what == "services") {
+        for (auto& j : db.services)
+            std::cout << "  " << j->get_str("name") << " — " << j->get_str("display")
+                      << " [" << j->get_str("family") << "] " << (j->get_bool("perm", false) ? " (perm)" : "") << "\n";
+    } else if (what == "tasks") {
+        for (auto& j : db.tasks)
+            std::cout << "  " << j->get_str("path") << " [" << j->get_str("family", "Windows")
+                      << "]\n      " << j->get_str("risk") << "\n";
+    } else if (what == "registry") {
+        for (auto& j : db.registry)
+            std::cout << "  " << j->get_str("hive") << "\\" << j->get_str("path")
+                      << " :: " << j->get_str("value") << " → iyi: " << j->get_str("good")
+                      << (j->get_str("family").empty() ? "" : " [" + j->get_str("family") + "]") << "\n";
+    } else if (what == "etw") {
+        for (auto& j : db.autologgers)
+            std::cout << "  " << j->get_str("name") << " — " << j->get_str("risk") << "\n";
+    } else if (what == "drivers") {
+        for (auto& j : db.drivers)
+            std::cout << "  " << j->get_str("name") << " [" << j->get_str("family", "?")
+                      << "] → " << j->get_str("verdict") << "\n      " << j->get_str("risk") << "\n";
+    } else if (what == "domains") {
+        if (db.domains) {
+            auto dump = [&](const char* k) {
+                if (const Json* a = db.domains->get(k)) {
+                    std::cout << "  [" << k << "]\n";
+                    for (auto& e : a->arr) if (e->is_str())
+                        std::cout << "    " << e->str << "\n";
+                }
+            };
+            dump("ms_telemetry"); dump("ncsi"); dump("crl_ocsp"); dump("update");
+            if (const Json* tp = db.domains->get("thirdparty"))
+                for (auto& fam : tp->obj) {
+                    std::cout << "  [üçüncü parti/" << fam.first << "]\n";
+                    for (auto& e : fam.second->arr) if (e->is_str())
+                        std::cout << "    " << e->str << "\n";
+                }
+        }
+    } else if (what == "thirdparty") {
+        if (db.thirdparty)
+            for (auto& fam : db.thirdparty->obj) {
+                std::cout << "  [" << fam.first << "]\n    kaynaklar: "
+                          << fam.second->get_str("sources")
+                          << "\n    kapatma: " << fam.second->get_str("close") << "\n";
+            }
+    } else if (what == "svchost") {
+        if (db.svchost_groups)
+            for (auto& g : db.svchost_groups->arr)
+                std::cout << "  " << g->get_str("group") << ": "
+                          << g->get_str("members") << "\n      " << g->get_str("note") << "\n";
+    } else if (what == "net") {
+        if (db.net_class.size() == 0) { std::cout << "  (yok)\n"; return 0; }
+        for (auto& j : db.net_class) {
+            std::cout << "  " << j->get_str("pattern") << " → " << j->get_str("class")
+                      << " [" << j->get_str("verdict") << "]\n      " << j->get_str("why") << "\n";
+        }
+    } else {
+        std::cout << "bilinmeyen liste: " << what << "\n";
+        return 1;
+    }
+    return 0;
+}
+
+int main(int argc, char* argv[]) {
+    if (argc < 2) { print_help(); return 0; }
+    std::string cmd = argv[1];
+    if (cmd == "help" || cmd == "--help" || cmd == "-h") { print_help(); return 0; }
+    if (cmd == "version" || cmd == "--version") { print_version(); return 0; }
+
+    if (cmd == "selfcheck") {
+        auto& db = data::db();
+        int errs = 0;
+        if (db.services.empty()) { std::cerr << "HATA: services boş\n"; ++errs; }
+        if (db.tasks.empty())    { std::cerr << "HATA: tasks boş\n"; ++errs; }
+        if (db.registry.empty()) { std::cerr << "HATA: registry boş\n"; ++errs; }
+        if (!db.domains)         { std::cerr << "HATA: domains yok\n"; ++errs; }
+        if (!db.wu_res)          { std::cerr << "HATA: wu_resilience yok\n"; ++errs; }
+        if (!db.thirdparty)      { std::cerr << "HATA: thirdparty yok\n"; ++errs; }
+        std::cout << (errs == 0 ?
+            "OK — bilgi bankası bütün: " + std::to_string(db.services.size()) + " servis, " +
+            std::to_string(db.tasks.size()) + " görev, " + std::to_string(db.registry.size()) +
+            " reg, " + std::to_string(db.autologgers.size()) + " ETW oturumu, " +
+            std::to_string(db.drivers.size()) + " sürücü\n" :
+            "BOZUK — " + std::to_string(errs) + " hata\n");
+        return errs == 0 ? 0 : 1;
+    }
+
+    if (cmd == "db") {
+        return cmd_db(argc > 2 ? argv[2] : "");
+    }
+
+    if (cmd == "bul") {
+        int i = 2;
+        auto snap = pick_snapshot(argv, argc, i);
+        auto r = find::run(snap);
+        return report::console(r, snap->label());
+    }
+
+    if (cmd == "kapat") {
+        bool dry = false, apply_ = false, perm = false;
+        std::string mode = "canli";
+        for (int k = 2; k < argc; ++k) {
+            if (util::contains(argv[k], "--dry")) dry = true;
+            if (util::contains(argv[k], "--uygula")) apply_ = true;
+            if (util::contains(argv[k], "--perm")) perm = true;
+            if (util::contains(argv[k], "--demo")) mode = "demo";
+            if (util::contains(argv[k], "--temiz")) mode = "temiz";
+        }
+        auto snap = mode == "demo" ? make_demo_snapshot(true)
+                  : mode == "temiz" ? make_demo_snapshot(false)
+                  : ([] { auto l = make_live_snapshot(); return l ? l : make_demo_snapshot(true); })();
+        auto r = find::run(snap);
+        auto plan = closer::build_god_plan(r, perm);
+        std::cout << "GOD SSS TIER planı: " << plan.count() << " adım"
+                  << (perm ? " (perm: ACL + bekci)" : "") << "\n\n";
+        for (auto& it : plan.items) {
+            std::cout << "  [" << it.kind << "] " << it.cmd
+                      << (it.explain.empty() ? "" : "\n        # " + it.explain) << "\n";
+        }
+        if (dry || !apply_) {
+            std::cout << "\nUygulamak için: izleyici kapat --uygula"
+                      << (perm ? " --perm" : "") << "  (yönetici olarak)\n";
+            report::write_all(r, plan, fs::path("rapor_izleyici"));
+            std::cout << "Rapor: rapor_izleyici/ (rapor.json, rapor.html, plan.cmd)\n";
+            return 0;
+        }
+        return closer::apply(plan, false);
+    }
+
+    if (cmd == "izle") {
+        int sn = 60;
+        for (int k = 2; k < argc; ++k)
+            if (util::starts_with(argv[k], "--sn"))
+                sn = atoi(argv[k] + 4);
+        return netmon::live_loop(sn, "izleyici_akis.tsv");
+    }
+
+    if (cmd == "atama") {
+        auto live = make_live_snapshot();
+        if (!live) { std::cerr << "Windows'ta çalışır (netstat + tasklist /svc)\n"; return 1; }
+        std::cout << "PID → svchost servis haritası (atama)\n";
+        std::cout << "==========================================================\n";
+        for (auto& c : live->connections()) {
+            if (c.pid == 0) continue;
+            std::string svcs = netmon::svchost_attribution(c.pid);
+            if (!util::contains(util::lower(c.process), "svchost") && svcs.empty()) continue;
+            std::cout << "  PID " << c.pid << " " << c.process
+                      << (svcs.empty() ? "" : " :: " + svcs)
+                      << " → " << c.remote << " [" << c.state << "]\n";
+        }
+        return 0;
+    }
+
+    if (cmd == "bekci") {
+        std::string sub = argc > 2 ? argv[2] : "calis";
+        if (sub == "kur") return closer::install_watchdog();
+        std::cerr << "tek seferlik kontrol: Windows'ta bekci PS1 çalışır\n";
+        return 1;
+    }
+
+    if (cmd == "gui") {
+        int port = 0;
+        for (int k = 2; k < argc; ++k)
+            if (util::starts_with(argv[k], "--port"))
+                port = atoi(argv[k] + 6);
+        auto snap = make_live_snapshot();
+        if (!snap) {
+            std::cerr << "UYARI: canlı toplama yok — panel demo veriyle çalışır\n";
+            snap = make_demo_snapshot(true);
+        }
+        return web::serve(port, snap);
+    }
+
+    std::cerr << "bilinmeyen komut: " << cmd << " (yardım: izleyici help)\n";
+    return 1;
+}

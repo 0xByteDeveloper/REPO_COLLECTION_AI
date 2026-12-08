@@ -1,0 +1,434 @@
+// find.cpp — ana bulucu: her kan emici ailesini DB × anlık görüntü ile karşılaştır
+// Aileler: servis(ler) | görev(ler) | reg | etw | sürücü(ler) | ağ | wu | üçüncü taraf
+#include "iz.hpp"
+
+namespace iz {
+namespace find {
+namespace {
+
+void tally(Result& r, const Finding& f) {
+    r.findings.push_back(f);
+    switch (f.verdict) {
+        case Verdict::KAN_EMICI: ++r.kan_emici; break;
+        case Verdict::SUPHELI:   ++r.supheli;   break;
+        case Verdict::BILGI:     ++r.bilgi;     break;
+        default:                 ++r.temiz;     break;
+    }
+}
+
+std::string host_of(const std::string& remote) {
+    size_t p = remote.find(':');
+    return (p == std::string::npos) ? remote : remote.substr(0, p);
+}
+
+std::string reg_fix(const JsonPtr& j) {
+    std::string type = j->get_str("type") == "dword" ? "REG_DWORD" : "REG_SZ";
+    return "reg add \"" + j->get_str("hive") + "\\" + j->get_str("path") +
+           "\" /v " + j->get_str("value") + " /t " + type +
+           " /d " + j->get_str("good") + " /f";
+}
+
+// ---------------------------------------------------------------------------
+// 1) SERVİSLER — svchost'taki ve sc'deki kan emiciler
+// ---------------------------------------------------------------------------
+void find_services(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    // DB'de adı geçen servisler
+    std::set<std::string> known;
+    for (auto& j : db.services) {
+        std::string name = j->get_str("name");
+        known.insert(util::lower(name));
+        // anlık görüntüde ara
+        const ServiceSnapshot* hit = nullptr;
+        for (auto& s : snap->services())
+            if (util::iequals(s.name, name)) { hit = &s; break; }
+        Finding f;
+        f.module = "servis"; f.id = "svc:" + name;
+        f.title = name + " — " + j->get_str("display");
+        f.source = j->get_str("family") + " ailesi";
+        if (!hit) {
+            // sistemde yok — çoktan sökülmüş ya da bu Windows'ta mevcut değil
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "sistemde mevcut değil (sökülmüş ya da bu sürümde yok)";
+            tally(r, f);
+            continue;
+        }
+        bool disabled = hit->start == 4;
+        if (disabled && !hit->running) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "devre dışı — kapalı";
+            f.fix = "";
+            tally(r, f);
+        } else {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = (j->get_str("family") == "telemetri") ? 9 : 7;
+            std::string start_str = hit->start == 2 ? "OTOMATİK" :
+                                     hit->start == 3 ? "ELLE" : "?";
+            f.detail = "ÇALIŞIYOR/AYAKTA (" + start_str + (hit->running ? ", çalışıyor" : "") + ")";
+            if (!hit->svchost_group.empty())
+                f.detail += " · svchost grubu: -k " + hit->svchost_group;
+            f.why = j->get_str("risk");
+            f.fix = "sc stop \"" + name + "\" & sc config \"" + name + "\" start= disabled";
+            tally(r, f);
+        }
+    }
+    // DB dışı şüpheli isim taraması (telemetri kelimesi geçen servisler)
+    for (auto& s : snap->services()) {
+        if (known.count(util::lower(s.name))) continue;
+        std::string lname = util::lower(s.name + " " + s.display);
+        if (util::contains(lname, "telemetry") || util::contains(lname, "telemetri") ||
+            util::contains(lname, "diagtrack") || util::contains(lname, "ceip")) {
+            Finding f;
+            f.module = "servis"; f.id = "svc?: " + s.name;
+            f.title = s.name + " — " + s.display;
+            f.verdict = Verdict::SUPHELI;
+            f.severity = 6;
+            f.detail = "adında telemetri izi taşıyor — DB dışı";
+            f.why = "bilgi bankamda yok ama adı telemetri çağrıştıyor — incele";
+            f.fix = "sc qc \"" + s.name + "\"";
+            tally(r, f);
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 2) GÖREVLER — zamanlayıcı kan emicileri
+// ---------------------------------------------------------------------------
+void find_tasks(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    for (auto& j : db.tasks) {
+        std::string path = j->get_str("path");
+        std::string fam = j->get_str("family");
+        const TaskSnapshot* hit = nullptr;
+        for (auto& t : snap->tasks()) {
+            if (util::iequals(t.path, path)) { hit = &t; break; }
+            // joker: InstallService\*
+            if (util::ends_with(path, "\\*") &&
+                util::starts_with(util::lower(t.path), util::lower(path.substr(0, path.size() - 1)))) {
+                hit = &t; break;
+            }
+        }
+        Finding f;
+        f.module = "görev"; f.id = "task:" + path;
+        f.title = path;
+        f.source = fam.empty() ? "Windows" : fam;
+        if (!hit) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "görev mevcut değil";
+            tally(r, f);
+            continue;
+        }
+        if (!hit->enabled || util::contains(util::lower(hit->state), "devre")) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "devre dışı";
+            tally(r, f);
+        } else {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = 7;
+            f.detail = "ETKİN — " + hit->state + (hit->next_run.empty() ? "" : " · sonraki: " + hit->next_run);
+            f.why = j->get_str("risk");
+            f.fix = "schtasks /change /tn \"" + path + "\" /disable";
+            tally(r, f);
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 3) KAYIT DEFTERİ — regedit kayıtları
+// ---------------------------------------------------------------------------
+void find_registry(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    std::vector<RegSnapshot> probes;
+    for (auto& j : db.registry) {
+        RegSnapshot p;
+        p.hive = j->get_str("hive");
+        p.path = j->get_str("path");
+        p.value = j->get_str("value");
+        probes.push_back(p);
+    }
+    auto results = snap->registry_scan(probes);
+    // probe -> db eşlemesi (aynı sıra)
+    for (size_t i = 0; i < results.size() && i < db.registry.size(); ++i) {
+        auto& j = db.registry[i];
+        auto& res = results[i];
+        Finding f;
+        f.module = "reg"; f.id = "reg:" + j->get_str("value") + "@" + j->get_str("path");
+        f.title = j->get_str("value") + " @ " + j->get_str("hive") + "\\" + j->get_str("path");
+        f.source = j->get_str("family").empty() ? "Windows" : j->get_str("family");
+        std::string good = j->get_str("good");
+        if (!res.exists) {
+            f.verdict = Verdict::SUPHELI;
+            f.severity = 4;
+            f.detail = "değer YOK — politika uygulanmamış";
+            f.why = j->get_str("why").empty() ? j->get_str("risk") : j->get_str("why");
+            f.fix = reg_fix(j);
+            tally(r, f);
+            continue;
+        }
+        // değer karşılaştır
+        bool ok = false;
+        if (j->get_str("type") == "dword") ok = (res.data == j->get_long("good", 0));
+        else ok = util::iequals(res.sdata, good);
+        if (ok) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "iyi değerde: " + std::to_string(res.data) + (res.sdata.empty() ? "" : "/" + res.sdata);
+            tally(r, f);
+        } else {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = 6;
+            std::string cur = j->get_str("type") == "dword" ?
+                ("0x" + [] (long v) { char b[16]; snprintf(b, sizeof b, "%lx", v); return std::string(b); }(res.data))
+                : res.sdata;
+            f.detail = "KÖTÜ değerde: " + cur + " (iyisi: " + good + ")";
+            f.why = j->get_str("why").empty() ? j->get_str("risk") : j->get_str("why");
+            f.fix = reg_fix(j);
+            tally(r, f);
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 4) ETW / AUTOLOGGER — kernel tarafı (x3.3: "kerneldeki kan emiciler")
+// ---------------------------------------------------------------------------
+void find_etw(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    for (auto& j : db.autologgers) {
+        std::string name = j->get_str("name");
+        const EtwSnapshot* hit = nullptr;
+        for (auto& e : snap->etw_sessions())
+            if (util::iequals(e.name, name) ||
+                util::starts_with(util::lower(e.name), util::lower(name))) { hit = &e; break; }
+        Finding f;
+        f.module = "etw"; f.id = "etw:" + name;
+        f.title = "OTURUM: " + name;
+        f.source = "kernel/ETW";
+        bool untouchable = util::contains(name, "EventLog");
+        if (untouchable) {
+            f.verdict = Verdict::BILGI;
+            f.detail = "sistem oturumu — DOKUNMA";
+            f.why = "Olay günlüğü sistemin kendisi; kapatan kırar";
+            tally(r, f);
+            continue;
+        }
+        if (!hit) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "oturum mevcut değil";
+            tally(r, f);
+            continue;
+        }
+        if (hit->active || hit->autolog_start) {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = 8;
+            f.detail = "AKTİF" + std::string(hit->autolog_start ? " · boot'ta otomatik (Autologger Start=1)" : "");
+            f.why = j->get_str("risk");
+            f.fix = "reg add \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\" +
+                    name + "\" /v Start /t REG_DWORD /d 0 /f  &  logman stop \"" + name + "\"";
+            tally(r, f);
+        } else {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "kapalı";
+            tally(r, f);
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 5) SÜRÜCÜLER — driver katmanı
+// ---------------------------------------------------------------------------
+void find_drivers(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    for (auto& j : db.drivers) {
+        std::string name = j->get_str("name");
+        const DriverSnapshot* hit = nullptr;
+        for (auto& d : snap->drivers())
+            if (util::iequals(d.name, name)) { hit = &d; break; }
+        Finding f;
+        f.module = "sürücü"; f.id = "drv:" + name;
+        f.title = name;
+        f.source = j->get_str("family", "ucuncuparti");
+        if (!hit) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "yüklü değil";
+            tally(r, f);
+            continue;
+        }
+        std::string verdict_s = j->get_str("verdict");
+        if (verdict_s == "kapat" || verdict_s == "kaldir") {
+            if (hit->running) {
+                f.verdict = Verdict::KAN_EMICI;
+                f.severity = 6;
+                f.detail = "yüklü ve ÇALIŞIYOR — AKTİF";
+                f.why = j->get_str("risk");
+                f.fix = "sc stop \"" + name + "\" (varsa) — sürücü kaldırma: pnputil /delete-driver";
+            } else {
+                f.verdict = Verdict::SUPHELI;
+                f.severity = 4;
+                f.detail = "yüklü ama duruyor — pasif taşıcı";
+                f.why = j->get_str("risk") + " (aktif değil; kalkmalı)";
+                f.fix = "sürücü kaldırma: pnputil /delete-driver (yedekle)";
+            }
+            tally(r, f);
+        } else if (verdict_s == "izle") {
+            f.verdict = Verdict::BILGI;
+            f.severity = 3;
+            f.detail = std::string("yüklü (") + (hit->running ? "çalışıyor" : "duruyor") + ")";
+            f.why = j->get_str("risk") + " — sürücü kendisi veri GÖNDERMEZ; telemetriyi besleyen servis/göreve bak";
+            tally(r, f);
+        } else {  // bilgi / ayar
+            f.verdict = Verdict::BILGI;
+            f.detail = hit->display;
+            f.why = j->get_str("risk");
+            tally(r, f);
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 6) AĞ — Wireshark gözleminin otomasyonu (x3.3)
+// ---------------------------------------------------------------------------
+void find_net(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    for (auto& c : snap->connections()) {
+        std::string remote_l = util::lower(c.remote);
+        std::string cls = netmon::classify_remote(c.remote);
+        if (cls == "temiz") continue;   // rapora gerek yok
+        Finding f;
+        f.module = "ağ"; f.id = "net:" + c.process + ":" + c.remote;
+        std::string who = c.process;
+        if (!c.svchost_services.empty()) who += " (" + c.svchost_services + ")";
+        f.title = who + " → " + c.remote + " [" + c.state + "]";
+        f.detail = "sınıf: " + cls;
+        if (cls == "TELEMETRİ") {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = 10;   // x3.3: svchost sürekli MS'ye veri gönderiyor
+            f.why = "KAN EMİCİ ucu — DiagTrack/telemetri ailesi buraya GÖNDERİYOR (Wireshark gözlemi)";
+            f.fix = "hosts'a ekle: 0.0.0.0 " + host_of(c.remote) +
+                    " — sonra: izleyici kapat --uygula";
+            f.detail += " · süreç: " + who;
+        } else if (cls == "LLMNR" || cls == "mDNS") {
+            f.verdict = Verdict::SUPHELI;
+            f.severity = 5;
+            f.why = "Yerel ad çözümleme yayınları — gizlilik sızıntısı + spoofing riski";
+            f.fix = "gpedit: Bilgisayar Yapılandırması → Yönetim Şablonları → Ağ → DNS → 'Çok noktaya yayın ad çözümlemesini kapat'";
+        } else if (cls == "NCSI") {
+            f.verdict = Verdict::BILGI;
+            f.why = "Ağ bağlantı durumu bildirimi — telemetri DEĞİL (wireshark'ta 'kaynağı belirsiz' görünen trafiğin büyük kısmı bu)";
+            f.fix = "kapatmak istersen: gpedit 'NCSI' ilkesi (bağlantı ikonu bozulur)";
+        } else if (cls == "CRL/OCSP") {
+            f.verdict = Verdict::BILGI;
+            f.why = "Sertifika iptal listesi — normal güvenlik trafiği";
+            f.fix = "";
+        } else {  // BİLİNMİYEN
+            f.verdict = Verdict::SUPHELI;
+            f.severity = 7;
+            f.why = "Kaynağı belirsiz trafik (x3.3) — atıf yap: pktmon start --comp nics; pktmon etl2pcapng";
+            f.fix = "izleyici izle --atama → süreç haritası çıkarır";
+        }
+        tally(r, f);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 7) WU DAYANIKLILIĞI — "kapatsan bile geri açar" vektörleri (x3.3)
+// ---------------------------------------------------------------------------
+void find_wu(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    WuState w = snap->wu_state();
+    auto& db = data::db();
+    Finding f;
+    f.module = "wu"; f.id = "wu:dayaniklilik";
+    f.title = "Windows Update geri açılma riski: " + std::to_string(w.reopen_risk) + "/10";
+    f.source = "wu_resilience";
+    f.detail = "wuauserv: " + std::string(w.wuauserv_running ? "ÇALIŞIYOR" : (w.wuauserv_disabled ? "devre dışı" : "?")) +
+               " · WaaSMedicSvc: " + std::string(w.waasmedic_disabled ? "devre dışı" : "AYAKTA") +
+               " · UsoSvc: " + std::string(w.uso_disabled ? "devre dışı" : "AYAKTA") +
+               " · DoSvc: " + std::string(w.dosvc_disabled ? "devre dışı" : (w.dosvc_running ? "ÇALIŞIYOR" : "ayakta")) +
+               " · NoAutoUpdate=" + (w.noautoupdate < 0 ? "?" : std::to_string(w.noautoupdate)) +
+               " · DODownloadMode=" + (w.dodownload_mode < 0 ? "?" : std::to_string(w.dodownload_mode));
+    if (w.reopen_risk >= 6) {
+        f.verdict = Verdict::KAN_EMICI;
+        f.severity = 9;
+        f.why = db.wu_res ? db.wu_res->get_str("problem") :
+                "WaaSMedicSvc kendini onarıp WU'yu GERİ AÇAR (x3.3 gözlemi: 'kapatsan bile zorla açması')";
+        f.fix = "izleyici kapat --perm  (ACL kilidi) + bekci kur";
+        tally(r, f);
+    } else if (w.reopen_risk >= 3) {
+        f.verdict = Verdict::SUPHELI;
+        f.severity = 5;
+        f.why = "Kısmi kilit — medic ACL'i yoksa geri açabilir";
+        f.fix = "izleyici kapat --perm";
+        tally(r, f);
+    } else {
+        f.verdict = Verdict::TEMIZ;
+        f.detail += " · kilitli";
+        tally(r, f);
+    }
+    // DoSvc P2P upload özel uyarısı
+    if (w.dodownload_mode != 100 && w.dodownload_mode != 1 && w.dodownload_mode != 0) {
+        Finding g;
+        g.module = "wu"; g.id = "wu:dosvc";
+        g.title = "Delivery Optimization P2P modu AÇIK";
+        g.verdict = Verdict::KAN_EMICI;
+        g.severity = 8;
+        g.detail = "DODownloadMode=" + std::to_string(w.dodownload_mode) + " — internetten gelen YÜKLER, İNTERNETE GÖNDERİR (upload)";
+        g.why = "PC'n hem indiriyor hem DİĞER İPERE PC'LERE paket DAĞITIYOR — senin bant genişliğin MS'nin CDN'i";
+        g.fix = "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization\" /v DODownloadMode /t REG_DWORD /d 100 /f";
+        tally(r, g);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 8) ÜÇÜNCÜ PARTİ — NVIDIA / VS / Edge / Google / Office aileleri (özet)
+// ---------------------------------------------------------------------------
+void find_thirdparty(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    if (!db.thirdparty) return;
+    const Json* tp = db.thirdparty.get();
+    static const char* fams[] = {"nvidia", "visualstudio", "edge", "google", "office"};
+    for (const char* fam : fams) {
+        const Json* f = tp->get(fam);
+        if (!f) continue;
+        // aile bulgularını topla: servis+görev+reg'lerde family == fam olan kaç açık?
+        int open = 0, total = 0;
+        for (auto& x : r.findings) {
+            if (util::iequals(x.source, fam)) {
+                ++total;
+                if (x.verdict == Verdict::KAN_EMICI) ++open;
+            }
+        }
+        if (total == 0) continue;
+        Finding g;
+        g.module = "üçüncü parti"; g.id = "tp:" + std::string(fam);
+        g.title = std::string(fam) + " telemetri ailesi";
+        g.detail = std::to_string(open) + "/" + std::to_string(total) + " bileşen açık";
+        g.why = f->get_str("sources");
+        if (open > 0) {
+            g.verdict = Verdict::KAN_EMICI;
+            g.severity = 7;
+            g.fix = f->get_str("close");
+        } else {
+            g.verdict = Verdict::TEMIZ;
+            g.fix = "";
+        }
+        tally(r, g);
+    }
+}
+
+}  // namespace
+
+Result run(const std::shared_ptr<SystemSnapshot>& snap) {
+    Result r;
+    find_services(snap, r);
+    find_tasks(snap, r);
+    find_registry(snap, r);
+    find_etw(snap, r);
+    find_drivers(snap, r);
+    find_net(snap, r);
+    find_wu(snap, r);
+    find_thirdparty(snap, r);
+    // skor: kan emici azaltıcı
+    int bad = r.kan_emici;
+    r.score = bad == 0 ? 100 : std::max(0, 100 - bad * 7 - r.supheli * 2);
+    return r;
+}
+
+}  // namespace find
+}  // namespace iz

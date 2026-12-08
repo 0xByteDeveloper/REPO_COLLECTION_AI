@@ -1,0 +1,338 @@
+// iz.hpp — izleyiciFinder ortak başlığı
+// CANLI Windows'taki (ISO'suz) tüm telemetri/kan emicileri BUL + KAPAT motoru
+// GOD SSS TIER MVP — v1.0.0
+// Kaynak bilgi bankası: 306.872 repo koleksiyonu + elle küreleme (izleyici_db.json)
+#pragma once
+
+#include <algorithm>
+#include <cstdio>
+#include <cstdint>
+#include <cstring>
+#include <filesystem>
+#include <fstream>
+#include <functional>
+#include <iostream>
+#include <map>
+#include <memory>
+#include <optional>
+#include <set>
+#include <sstream>
+#include <string>
+#include <vector>
+
+namespace fs = std::filesystem;
+
+namespace iz {
+
+inline const char* VERSION = "1.0.0";
+inline const char* CODENAME = "GOD SSS TIER MVP";
+
+// ---------------------------------------------------------------------------
+// Minik JSON (IWX motoruyla aynı yaklaşım — tek ikili, bağımlılıksız)
+// ---------------------------------------------------------------------------
+struct Json;
+using JsonPtr = std::shared_ptr<Json>;
+
+struct Json {
+    enum class Type { Null, Bool, Num, Str, Arr, Obj } type = Type::Null;
+    bool b = false;
+    double num = 0;
+    std::string str;
+    std::vector<JsonPtr> arr;
+    std::vector<std::pair<std::string, JsonPtr>> obj;
+
+    bool is_null() const { return type == Type::Null; }
+    bool is_str() const { return type == Type::Str; }
+    bool is_num() const { return type == Type::Num; }
+    bool is_arr() const { return type == Type::Arr; }
+    bool is_obj() const { return type == Type::Obj; }
+
+    const Json* get(const std::string& key) const {
+        for (auto& [k, v] : obj) if (k == key) return v.get();
+        return nullptr;
+    }
+    std::string get_str(const std::string& key, const std::string& def = "") const {
+        const Json* j = get(key); return (j && j->is_str()) ? j->str : def;
+    }
+    double get_num(const std::string& key, double def = 0) const {
+        const Json* j = get(key); return (j && j->is_num()) ? j->num : def;
+    }
+    long get_long(const std::string& key, long def = 0) const {
+        return static_cast<long>(get_num(key, static_cast<double>(def)));
+    }
+    bool get_bool(const std::string& key, bool def = false) const {
+        const Json* j = get(key); return (j && j->is_num()) ? (j->num != 0) : def;
+    }
+    std::vector<std::string> get_str_list(const std::string& key) const {
+        std::vector<std::string> out;
+        const Json* j = get(key);
+        if (j && j->is_arr())
+            for (auto& e : j->arr) if (e->is_str()) out.push_back(e->str);
+        return out;
+    }
+    static std::string escape(const std::string& s) {
+        std::string o;
+        for (char c : s) {
+            switch (c) {
+                case '"': o += "\\\""; break;
+                case '\\': o += "\\\\"; break;
+                case '\n': o += "\\n"; break;
+                case '\r': o += "\\r"; break;
+                case '\t': o += "\\t"; break;
+                default:
+                    if (static_cast<unsigned char>(c) < 0x20) {
+                        char buf[8]; std::snprintf(buf, sizeof buf, "\\u%04x", c);
+                        o += buf;
+                    } else o += c;
+            }
+        }
+        return o;
+    }
+    std::string dump(int indent = 0) const {
+        std::string pad(indent * 2, ' '), pad2((indent + 1) * 2, ' ');
+        switch (type) {
+            case Type::Null: return "null";
+            case Type::Bool: return b ? "true" : "false";
+            case Type::Num: {
+                char buf[32]; std::snprintf(buf, sizeof buf, "%g", num);
+                return buf;
+            }
+            case Type::Str: return "\"" + escape(str) + "\"";
+            case Type::Arr: {
+                std::string o = "[";
+                for (size_t i = 0; i < arr.size(); ++i) {
+                    if (i) o += ",";
+                    if (indent) o += "\n" + pad2;
+                    o += arr[i]->dump(indent + 1);
+                }
+                if (indent && !arr.empty()) o += "\n" + pad;
+                return o + "]";
+            }
+            case Type::Obj: {
+                std::string o = "{";
+                for (size_t i = 0; i < obj.size(); ++i) {
+                    if (i) o += ",";
+                    if (indent) o += "\n" + pad2;
+                    o += "\"" + escape(obj[i].first) + "\": " + obj[i].second->dump(indent + 1);
+                }
+                if (indent && !obj.empty()) o += "\n" + pad;
+                return o + "}";
+            }
+        }
+        return "null";
+    }
+};
+
+JsonPtr json_parse(const std::string& text);
+inline JsonPtr json_load(const fs::path& p) {
+    std::ifstream f(p, std::ios::binary);
+    if (!f) return nullptr;
+    std::stringstream ss; ss << f.rdbuf();
+    return json_parse(ss.str());
+}
+
+// ---------------------------------------------------------------------------
+// Yardımcılar
+// ---------------------------------------------------------------------------
+namespace util {
+inline bool starts_with(const std::string& s, const std::string& p) {
+    return s.size() >= p.size() && 0 == s.compare(0, p.size(), p);
+}
+inline bool ends_with(const std::string& s, const std::string& p) {
+    return s.size() >= p.size() && 0 == s.compare(s.size() - p.size(), p.size(), p);
+}
+inline bool contains(const std::string& s, const std::string& p) {
+    return s.find(p) != std::string::npos;
+}
+inline std::string lower(std::string s) {
+    for (auto& c : s) c = static_cast<char>(::tolower(static_cast<unsigned char>(c)));
+    return s;
+}
+inline bool iequals(const std::string& a, const std::string& b) {
+    return lower(a) == lower(b);
+}
+inline std::vector<std::string> split(const std::string& s, char d) {
+    std::vector<std::string> out;
+    std::string cur;
+    for (char c : s) {
+        if (c == d) { out.push_back(cur); cur.clear(); }
+        else cur += c;
+    }
+    out.push_back(cur);
+    return out;
+}
+inline std::string trim(const std::string& s) {
+    size_t a = s.find_first_not_of(" \t\r\n");
+    if (a == std::string::npos) return "";
+    size_t b = s.find_last_not_of(" \t\r\n");
+    return s.substr(a, b - a + 1);
+}
+}  // namespace util
+
+// ---------------------------------------------------------------------------
+// Veri modeli — bulgular
+// ---------------------------------------------------------------------------
+enum class Verdict { KAN_EMICI, SUPHELI, BILGI, TEMIZ };
+
+inline const char* verdict_str(Verdict v) {
+    switch (v) {
+        case Verdict::KAN_EMICI: return "KAN EMİCİ";
+        case Verdict::SUPHELI:   return "ŞÜPHELİ";
+        case Verdict::BILGI:     return "BİLGİ";
+        default:                 return "TEMİZ";
+    }
+}
+
+struct Finding {
+    std::string module;      // servis | görev | reg | etw | driver | ağ | wu | üçüncü parti
+    std::string id;          // benzersiz kimlik (örn. svc:DiagTrack)
+    std::string title;
+    Verdict verdict = Verdict::TEMIZ;
+    int severity = 0;        // 0-10
+    std::string detail;      // ne görüldü
+    std::string why;         // neden riskli (yöntemler.md referansı)
+    std::string fix;         // kapatma komutu (GOD SSS TIER motoru bunları toplar)
+    std::string source;      // bilgi bankası kaynağı
+};
+
+// ---------------------------------------------------------------------------
+// Sistem anlık görüntüsü soyutlaması — izleyiciFinder'ın gözleri
+// Windows: gerçek API'ler; Linux geliştirme: demo (mock) verisi
+// ---------------------------------------------------------------------------
+struct ServiceSnapshot {
+    std::string name;        // servis adı (DiagTrack)
+    std::string display;
+    long start = -1;         // 2=auto 3=demand 4=disabled
+    bool running = false;
+    std::string svchost_group;  // varsa -k grubu
+    std::string image;       // çalıştırılabilir
+};
+
+struct TaskSnapshot {
+    std::string path;        // \Microsoft\Windows\...\Görev
+    bool enabled = true;
+    std::string last_run, next_run;
+    std::string state;
+};
+
+struct RegSnapshot {
+    std::string hive, path, value;
+    long data = 0;
+    std::string sdata;
+    bool exists = false;
+};
+
+struct DriverSnapshot {
+    std::string name;        // nvlddmkm.sys
+    std::string display;
+    std::string type;        // kernel / fs / user
+    bool running = false;
+};
+
+struct EtwSnapshot {
+    std::string name;        // oturum adı
+    bool active = false;
+    bool autolog_start = false;  // registry Start=1
+};
+
+struct ConnSnapshot {
+    long pid = 0;
+    std::string process;     // svchost.exe ise grup bilgisi eklenir
+    std::string svchost_services;  // "DiagTrack,UsoSvc" — tasklist /svc atfı
+    std::string remote;      // ip:port
+    std::string host_hint;   // reverse-DNS/host eşleşmesi (varsa)
+    std::string proto;
+    std::string state;
+};
+
+struct WuState {
+    bool wuauserv_disabled = false, wuauserv_running = false;
+    bool waasmedic_disabled = false, waasmedic_running = false;
+    bool uso_disabled = false, uso_running = false;
+    bool dosvc_disabled = false, dosvc_running = false;
+    bool bits_disabled = false, bits_running = false;
+    long noautoupdate = -1, dodownload_mode = -1, allow_telemetry = -1;
+    bool medic_can_heal = true;   // ACL kilidi yoksa true
+    int reopen_risk = 0;          // 0-10
+};
+
+class SystemSnapshot {
+public:
+    virtual ~SystemSnapshot() = default;
+    virtual std::string label() const = 0;   // "canlı (Windows)" | "demo"
+    virtual std::vector<ServiceSnapshot> services() const = 0;
+    virtual std::vector<TaskSnapshot> tasks() const = 0;
+    virtual std::vector<RegSnapshot> registry_scan(const std::vector<RegSnapshot>& probes) const = 0;
+    virtual std::vector<DriverSnapshot> drivers() const = 0;
+    virtual std::vector<EtwSnapshot> etw_sessions() const = 0;
+    virtual std::vector<ConnSnapshot> connections() const = 0;
+    virtual WuState wu_state() const = 0;
+    virtual bool is_admin() const = 0;
+};
+
+// ---------------------------------------------------------------------------
+// Modül API'leri (iz.cpp'ler)
+// ---------------------------------------------------------------------------
+namespace data {
+struct Db {
+    JsonPtr root;
+    std::vector<JsonPtr> services, tasks, registry, autologgers, drivers, net_class;
+    JsonPtr domains, wu_res, thirdparty, svchost_groups;
+    std::string error;
+    bool load(const fs::path& json_path);   // gömülü dizge veya dosya
+};
+const Db& db();
+}  // namespace data
+
+namespace find {
+struct Result {
+    std::vector<Finding> findings;
+    int kan_emici = 0, supheli = 0, bilgi = 0, temiz = 0;
+    int score = 0;   // 0-100 (100 = tüm kan emiciler kapalı)
+};
+Result run(const std::shared_ptr<SystemSnapshot>& snap);
+}
+
+namespace closer {
+// plan üret (komut listesi) — uygula modunda admin haklarıyla çalıştırır
+struct PlanItem {
+    std::string kind;     // sc | schtasks | reg | etw | hosts | watchdog | note
+    std::string cmd;      // çalıştırılacak/önerilen komut
+    std::string explain;
+    bool risky = false;   // kullanıcı onayı ister
+};
+struct Plan {
+    std::vector<PlanItem> items;
+    int count() const { return static_cast<int>(items.size()); }
+};
+Plan build_god_plan(const find::Result& result, bool permanent);
+int apply(const Plan& plan, bool dry_run);
+int install_watchdog();
+}
+
+namespace report {
+int console(const find::Result& r, const std::string& mode);
+bool write_all(const find::Result& r, const closer::Plan& plan,
+               const fs::path& outdir);
+}
+
+namespace netmon {
+// canlı ağ izleme döngüsü: bağlantıları sınıflandır + svchost atfı
+struct LiveConn {
+    std::string time, process, services, remote, cls, verdict;
+};
+int live_loop(int seconds, const fs::path& out_tsv);
+std::string classify_remote(const std::string& host_or_ip);
+std::string svchost_attribution(long pid);
+}
+
+namespace web {
+int serve(int port, const std::shared_ptr<SystemSnapshot>& snap);
+}
+
+// demo (Linux) — IWX tarzı mock: "kan emiciler tam açık" vanilla Vista
+std::shared_ptr<SystemSnapshot> make_demo_snapshot(bool dirty);
+// Windows gerçek toplama
+std::shared_ptr<SystemSnapshot> make_live_snapshot();
+
+}  // namespace iz

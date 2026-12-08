@@ -1,0 +1,408 @@
+# yöntemler.md — GOD SSS TIER YÖNTEM BİLGİ BANKASI
+## Windows'taki TÜM kan emicileri BULMA ve KAPATMA yöntemleri
+
+> **Kaynak**: 306.872 repo koleksiyonu (`repo_collection/data/chunk_0000..0003.jsonl.gz`) +
+> elle kürelenmiş çekirdek bilgi bankası (`izleyiciFinder/data/izleyici_db.json`).
+> **Uygulayıcı**: `izleyiciFinder` (C++) — CANLI Windows'ta, ISO'suz çalışır.
+> **ISO hattı**: `isowx` / `cpp` (IWX) — ISO editleme + canlı Windows'u ISO'ya paketleme (Bölüm 13).
+>
+> Sürüm 1.0.0 · REPO_COLLECTION_AI/iso_windows_edit
+
+Bu dosya, projedeki TÜM bilginin tek yöntem dosyasında toplanmış halidir. Her bölüm:
+**1) nedir → 2) nasıl bulunur (izleyiciFinder komutu) → 3) nasıl kapatılır → 4) nasıl doğrulanır** sırasını izler.
+
+---
+
+## 0. KULLANIM HARI TASİ (30 saniyede GOD SSS TIER)
+
+```bat
+:: Yönetici olarak:
+izleyici bul                 REM 1) CANLI sistemde tüm kan emicileri bul
+izleyici kapat --dry         REM 2) planı gör (rapor_izleyici/plan.cmd)
+izleyici kapat --uygula --perm  REM 3) UYGULA + ACL kilidi + bekci kurulumu
+izleyici izle --sn 120       REM 4) 2 dk canlı doğrulama: ağ sessizleşmeli
+izleyici bul                 REM 5) skor 100/100 olmalı
+```
+
+---
+
+## 1. SVCHOST AİLESİ — "içinde 10 servis birden" (x3.3 gözlemi)
+
+### Nedir?
+`svchost.exe` birden çok servisi tek süreçte taşır. Görev Yöneticisi'nde "svchost ağ
+kullanıyor" görünür ama **hangi servis** olduğu söylenmez — x3.3'te şok yaşanan nokta
+tam burası: svchost sürekli Microsoft'a port açıp veri gönderir, kaynak yöneticisinde
+sadece "svchost" görünür. Suçlu servis gizlidir.
+
+### Nasıl bulunur?
+```bat
+:: a) PID → servisler eşlemesi (atama) — izleyiciFinder'ın otomasyonu:
+izleyici atama
+::    eşdeğeri (elle):
+tasklist /svc /fo list | findstr /i "PID"
+netstat -ano | findstr ESTABLISHED
+:: b) -k grubuna göre:
+sc qc DiagTrack        → BINARY_PATH_NAME: svchost.exe -k netsvcs
+```
+Svchost grupları ve suçluları (bilgi bankası):
+| Grup | Taşıdığı suçlular |
+|---|---|
+| `-k netsvcs` | **DiagTrack, BITS, UsoSvc, DoSvc, WaaSMedicSvc**, TrkWks, PcaSvc, WSearch, SysMain |
+| `-k LocalService` | lfsvc (konum), WPCSvc (aile), SSDPSRV, PhoneSvc |
+| `-k LocalServiceNetworkRestricted` | MapsBroker, SSDPSRV, WpcMonSvc |
+| `-k LocalSystemNetworkRestricted` | **DoSvc**, diagnosticshub.standardcollector |
+| `-k NetworkService` | DoSvc, gupdate (Google) |
+
+### Nasıl kapatılır?
+Suçluyu **svchost'tan çıkarmak** değil, **servisi kapatmak**tır (svchost'u öldürmek
+sistemi bozar):
+```bat
+sc stop "DiagTrack" & sc config "DiagTrack" start= disabled
+```
+
+### Doğrulama
+```bat
+izleyici izle --sn 60     :: svchost kaynağı belirsiz bağlantı kalmamalı
+:: elle: netstat -ano | findstr :443  → PID'leri izleyici atama ile çöz
+```
+
+---
+
+## 2. SERVİSLER AİLESİ — 41 kan emici/kapatılabilir servis
+
+Tam liste `izleyici db services` komutunda; kritik olanlar:
+
+| Servis | Aile | Risk notu | Yan etki (kapatınca) |
+|---|---|---|---|
+| **DiagTrack** | telemetri | ANA toplayıcı — uygulama/donanım kullanımını MS'ye gönderir | yok |
+| **dmwappushservice** | telemetri | cihaz yönetim kanalı | MDM kayıtlı cihazda olmaz |
+| **WerSvc** | telemetri | hata raporları (crash dökümleri) MS'ye | hata gönderilmez |
+| **WaaSMedicSvc** | WU dayanıklılık | WU'yu kapatsan da kendini onarıp GERİ AÇAR (x3.3) | ACL kilidi şart (Bölüm 9) |
+| **UsoSvc** | WU dayanıklılık | güncelleme orkestratörü — yeniden başlatır | WU bozulur (kasten) |
+| **DoSvc** | WU dayanıklılık | P2P: hem indirir hem İNTERNETE yÜKLER (upload!) | güncelleme dağıtımı ölür |
+| **BITS** | WU dayanıklılık | arka plan aktarım (WU + DiagTrack kullanır) | `demand` bırak, `disabled` değil |
+| **NvTelemetryContainer** | NVIDIA | NVIDIA kullanım telemetrisi | GeForce Experience raporu ölür |
+| **VSCEIP** | Visual Studio | VS kullanım telemetrisi | yok |
+| **WpnService** | telemetri | anlık bildirim kanalı | bildirimler bozulur — tercihe bağlı |
+| lfsvc / MapsBroker | konum | Wi-Fi konum taraması MS'ye | konum uygulamaları ölür |
+| Spooler | güvenlik | yazıcı yoksa saldırı yüzeyi (PrintNightmare) | yazıcı kullanan KAPATMASIN |
+
+### Kapatma
+```bat
+sc stop "SERVIS" & sc config "SERVIS" start= disabled
+```
+`izleyici kapat --uygula` bu komutları DB'den üretir; `--perm` ekleyince ACL kilidi
+uygular (Bölüm 9).
+
+### Dikkat: geri açılma
+Bazı servisler (WaaSMedicSvc, UsoSvc, NvTelemetryContainer, VSCEIP) **kilitlenmeden
+kapatılırsa** bir saat içinde kendilerini geri açar → Bölüm 9 (WU dayanıklılığı).
+
+---
+
+## 3. ZAMANLAYICI AİLESİ — 40 kan emici görev
+
+Tam liste `izleyici db tasks`. En kritikler:
+
+| Görev | Ne çalar |
+|---|---|
+| `\Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser` | donanım/program envanteri (x3.3 ana suçlu) |
+| `...\Application Experience\ProgramDataUpdater` | program kullanım verisi |
+| `...\Customer Experience Improvement Program\Consolidator` | CEIP günlük raporu |
+| `...\CEIP\UsbCeip` | **USB kullanım telemetrisi** |
+| `...\CEIP\KernelCeipTask` | **ÇEKİRDEK olay telemetrisi** (x3.3: kerneldeki kan emiciler) |
+| `...\Autochk\Proxy` | bakım penceresinde veri yükleme |
+| `...\Power Efficiency Diagnostics\AnalyzeSystem` | güç/donanım kullanım raporu |
+| `...\Windows Error Reporting\QueueReporting` | crash verisi |
+| `\Microsoft\Office\OfficeTelemetryAgentFallBackTask` | Office kullanım telemetrisi |
+| `NvTmMon_1 / NvTmRep_1 / NvTmRepOnLogon_1` | NVIDIA telemetri görevleri |
+| `GoogleUpdateTaskMachineCore/UA` | Google güncelleme+metrics |
+| `MicrosoftEdgeUpdateTaskMachineCore/UA` | Edge güncelleme |
+| `\Microsoft\Windows\WindowsUpdate\Scheduled Start` | kapalı WU'yu sessizce AÇABİLİR |
+
+### Kapatma
+```bat
+schtasks /change /tn "\Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser" /disable
+```
+`izleyici kapat --uygula` hepsini üretir. **Bilinen gerçek**: `schtasks /disable`
+kalıcı değildir — Windows bakımı bazı görevleri geri açabilir; izleyiciFinder **bekçisi**
+(Bölüm 9.4) düzenli kontrol eder.
+
+### Doğrulama
+`izleyici bul` → görev bulguları TEMİZ olmalı; `schtasks /query /fo list | findstr /i "Appraiser"`
+
+---
+
+## 4. REGEDIT KAYITLARI — 71 politika anahtarı
+
+Tam liste `izleyici db registry`. Gruplar:
+
+**Telemetri seviyesi (en kritik 3'lü):**
+```
+HKLM\SOFTWARE\Policies\Microsoft\Windows\DataCollection :: AllowTelemetry = 0
+HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\DataCollection :: AllowTelemetry = 0
+HKLM\SOFTWARE\Policies\Microsoft\Windows\DeliveryOptimization :: DODownloadMode = 100
+```
+> `DODownloadMode=100` = bypass: P2P upload/down tamamen kapalı. `0` yazarsan LAN'a
+> bile yükler; `1` sadece LAN; **100 en katı**.
+
+**Reklam kimliği / kişiselleştirme:** `AdvertisingInfo\Enabled=0` (HKCU),
+`TailoredExperiencesWithDiagnosticDataEnabled=0`, `InputPersonalization\RestrictImplicitInkCollection=1`
+
+**Arama:** `BingSearchEnabled=0` (HKCU), `CortanaConsent=0`, `AllowCortana=0` (politika)
+
+**Aktivite/zaman çizelgesi:** `EnableActivityFeed=0, PublishActivities=0, UploadUserActivities=0`
+
+**Arka plan uygulamaları:** `LetAppsRunInBackground=2` (2=zorla engelle)
+
+**NVIDIA:** `HKLM\SOFTWARE\NVIDIA Corporation\Global\FTS :: EnableRID44231/64640/66610 = 0`
+
+**Edge:** `MetricsReportingEnabled=0, PersonalizationReportingEnabled=0, SearchSuggestEnabled=0`
+
+**Office:** `office\16.0\common\clienttelemetry :: SendTelemetry=0`
+
+**ETW autologger (kernel):** `HKLM\SYSTEM\CurrentControlSet\Control\WMI\Autologger\<Oturum> :: Start=0`
+(DiagLog, SQMLogger, WdiSessionHub, WBPOtherSession)
+
+### Kapatma
+`izleyici kapat --uygula` — DB'deki `good` değerlerini yazar (`reg add ... /f`).
+Elle: `reg add "HKLM\..." /v AllowTelemetry /t REG_DWORD /d 0 /f`
+
+### Dikkat
+- Home sürümde `AllowTelemetry=0` "gerekli" seviyeye iner (Pro: Temel). Kalanı
+  hosts/ETW kapatması telafi eder.
+- Bu anahtarlara SACL denetimi ekle (Bölüm 9) — Windows güncellemeleri geri yazabilir.
+
+---
+
+## 5. KERNEL / ETW AİLESİ — dürüst denetim (x3.3: "kerneldeki kan emiciler")
+
+### Dürüst tespit (yanlış bilgi YOK)
+Windows'ta **"telemetri sürücüsü" diye bir çekirdek modülü YOKTUR** (`.sys` listesinde
+"telemetry.sys" aramak boşunadır — kanıtlanmış, 306k repo taramasında da çıkmadı).
+Kernel tarafındaki veri toplama **ETW (Event Tracing for Windows) oturumlarıyla** yapılır:
+boot'ta `Autologger` kayıtlarından başlar (x3.3: "driverlerin verilerimizi çalma çağrıları"
+→ aslında bunlar).
+
+### Nasıl bulunur?
+```bat
+logman query                          :: aktif oturumlar
+reg query HKLM\SYSTEM\CurrentControlSet\Control\WMI\Autologger /s /v Start
+izleyici bul    :: "etw" modülü: DB'deki 7 oturum × canlı durum
+```
+
+### Kapatılır (dokunulmazlar hariç)
+| Oturum | Karar |
+|---|---|
+| **DiagLog** | KAPAT (Start=0) — telemetri tanılama |
+| **SQMLogger** | KAPAT — CEIP ölçüm |
+| **WdiSessionHub** | KAPAT — WDI tanılama |
+| **WBPOtherSession** | KAPAT — performans sayaç |
+| AutoLogger-Diagtrack-Listener | KAPAT — telemetri kernel dinleyicisi |
+| Circular Kernel Context Logger | DİKKATLİ — boot analizi zayıflar |
+| **EventLog-\*** | **DOKUNMA** — sistem olay günlüğü; kapatan kırar |
+
+```bat
+reg add "HKLM\SYSTEM\CurrentControlSet\Control\WMI\Autologger\DiagLog" /v Start /t REG_DWORD /d 0 /f
+logman stop "DiagLog"
+```
+
+### Sürüü dürüst listesi
+- `nvlddmkm.sys` (NVIDIA): sürücü veri GÖNDERMEZ; NvTelemetryContainer **servisini** kapat.
+- `IntelME`: ring -1 — telemetri değil ama en derin katman; BIOS/MEBx'ten kapatılabilir
+  (anakart desteğine bağlı). MEBx şifresini değiştir.
+- `WdFilter.sys` (Defender): dosya erişimlerini izler; bulut örnek gönderimi
+  `Spynet\SubmitSamplesConsent` ile kısılanır.
+
+---
+
+## 6. AĞ AİLESİ — Wireshark gözleminin sınıflandırması (x3.3)
+
+Kaynak yöneticisinde/Wireshark'ta gördüğün "kaynağı belirsiz" trafiğin sınıfları —
+**izleyiciFinder `izle`/`bul` otomatik yapar** (`classify_remote`):
+
+| Sınıf | Örnek | Karar |
+|---|---|---|
+| **TELEMETRİ** | `settings-win.data.microsoft.com`, `vortex.data.microsoft.com`, `*.events.data.microsoft.com` | **ENGELLE** (KAN EMİCİ — DiagTrack buraya gönderir) |
+| **NCSI** | `msftconnecttest.com/connecttest.txt`, `dns.msftncsi.com` | BİLGİ — telemetri DEĞİL; ağ ikonu bunu sorar. Kapatılırsa bağlantı görünümü bozulur |
+| **LLMNR** | UDP 5355 → 224.0.0.252 | KAPAT — gizlilik sızıntısı + spoofing (CVE'lerin anası) |
+| **mDNS** | UDP 5353 → 224.0.0.251 | gerek yoksa KAPAT |
+| **CRL/OCSP** | `ctldl.windowsupdate.com`, `crl.microsoft.com` | BİLGİ — sertifika kontrolü, normal |
+| **WU/DO** | `*.windowsupdate.com`, `do.dsp.mp.microsoft.com` | tercihe bağlı (güvenlik dengesi) |
+| **ÜÇÜNCÜ PARTİ** | `telemetry.nvidia.com`, `update.googleapis.com` | ENGELLE |
+| **BİLİNMİYEN** | MS/Google IP'sine giden, süreci belirsiz | ATIF YAP: `pktmon` |
+
+### LLMNR kapatma
+```bat
+reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows NT\DNSClient" /v EnableMulticast /t REG_DWORD /d 0 /f
+```
+
+### Bilinmeyen trafiğe atıf (pktmon prosedürü)
+```bat
+pktmon start --comp nics --pkt-size 128 -f C:\izleyici.etl
+:: ... trafiği bekle ...
+pktmon stop
+pktmon etl2pcapng C:\izleyici.etl -o C:\izleyici.pcapng
+:: pcapng'i Wireshark'ta aç; süreç kimliği için:
+izleyici atama
+```
+
+### Doğrulama
+`izleyici izle --sn 120` → TELEMETRİ sınıfı kaybolmalı; NCSI/CRL kalabilir (zararsız).
+
+---
+
+## 7. DOMAİN ENGELLEME — hosts + firewall
+
+### hosts (DNS düzeyi — Wireshark'ta bile susarlar)
+`izleyici db domains` tam listeyi basar. Kurallar:
+- **`0.0.0.0` kullan** (127.0.0.1 değil): 0.0.0.0 sessizce keser, TIME_WAIT/bağlantı
+  hatası üretmez, gecikme yok.
+- Engellenecek set: `ms_telemetry` (34 uç) + `thirdparty` (nvidia/google/edge/vs/office).
+- WU uçlarını (`update` seti) engellemek **güvenlik tercihidir** — dengeli olmak için
+  sadece `settings-win.data...` gibi telemetri uçlarını engelle, `windowsupdate.com`'u
+  açık bırak (yamalar) ya da bilinçli seç.
+
+### firewall (WFP) — daha sert
+```bat
+netsh advfirewall firewall add rule name="izleyici TELEMETRI" dir=out action=block remoteip="SET" profile=any
+```
+`izleyiciFinder planı`da hosts bloğu üretilir; IWX `gen firewall` tam WFP kural seti üretir.
+
+### Kaynak domain listeleri
+WindowsSpyBlocker (spy 347 / extra 400 / update 539 uç) temel alınmıştır; Faz-3
+analiziyle hosts-depolardan taze uçlar eklenir (`data/izleyici/hosts/`).
+
+---
+
+## 8. ÜÇÜNCÜ PARTİ TELEMETRİ AİLELERİ
+
+| Aile | Kaynaklar | Kapatma |
+|---|---|---|
+| **NVIDIA** | NvTelemetryContainer servisi, NvTmMon/NvTmRep görevleri, `Global\FTS` RID reg'leri, `%ProgramData%\NVIDIA Corporation\NvTelemetry` | servis+görev disabled + reg=0 + GeForce Experience'ta 'Usage & Experience' kapat |
+| **Visual Studio** | VSCEIP servisi, VS görevleri, `%ProgramData%\Microsoft\VisualStudio\ServicesStandby` | VSCEIP disabled + Help→Send Feedback→Settings kapat |
+| **Edge** | MicrosoftEdgeUpdate görevleri (Core/UA), edgeupdate servisleri, Edge politikaları | görev+servis disabled + policy reg'leri; arka plan modu kapat |
+| **Google/Chrome** | gupdate/gupdatem servisleri, GoogleUpdate görevleri, `Policies\Google\Chrome` | servis+görev disabled + MetricsEnabled=0 |
+| **Office** | OfficeTelemetryAgent görevleri, `clienttelemetry` reg | görevler disabled + SendTelemetry=0 |
+| **AMD/Intel** | Intel ME (MEBx), AMD User Experience Program | BIOS/MEBx; program kaldır |
+
+---
+
+## 9. WU DAYANIKLILIĞI — "kapatsan bile geri açar" (x3.3 ana savaşı)
+
+### Problem (x3.3 gözlemi)
+"Windows updateyi kapatsan bile zorla açması ile veri alabilmek" — WaaSMedicSvc
+kendini **onarır** (heal), wuauserv/UsoSvc'yi geri açar, `Scheduled Start` görevi
+sessizce tetikler. Bu yüzden düz `sc config disabled` **bir saat dayanır**.
+
+### Geri açma vektörleri ve kilidi
+| Vektör | Kilidi |
+|---|---|
+| WaaSMedicSvc self-heal | **ACL kilidi**: `Set-ItemProperty ...\Services\<svc> Start=4` + izin reddi (izleyiciFinder `--perm`: ACL_LOCK_PS) |
+| UsoSvc orkestrasyon | UsoSvc disabled + ACL |
+| Görev geri açma | `WindowsUpdate\Scheduled Start` + `InstallService\*` disable + **bekçi** |
+| Registry geri yazımı | SACL denetim + bekçi |
+
+### Bekçi (izleyiciFinder Bekci)
+```bat
+izleyici bekci kur
+```
+→ `schtasks` ile 60 sn'de bir çalışan SYSTEM görevi kurulur
+(`%ProgramData%\izleyiciFinder\watchdog.log`):
+- geri açılan servisi durdurur, `Start=4` yazar, olayı loglar
+- izlenen: wuauserv, UsoSvc, WaaSMedicSvc, DoSvc, BITS, DiagTrack, NvTelemetryContainer
+
+### Doğrulama
+`izleyici bul` → "Windows Update geri açılma riski" bulgusu 0-2/10 olmalı.
+Bekçi logu: `%ProgramData%\izleyiciFinder\watchdog.log`
+
+---
+
+## 10. GOD SSS TIER UYGULAMA SIRASI (önerilen 12 adım)
+
+1. `izleyici bul` — fotoğraf (önceki durum)
+2. Yedek: `reg export HKLM\SOFTWARE\Policies ...` + sistem geri dönüşüm noktası
+3. `izleyici kapat --dry` — planı incele (yan etkileri oku)
+4. Servisler (Bölüm 2)
+5. Görevler (Bölüm 3)
+6. Registry politikaları (Bölüm 4)
+7. ETW autologger (Bölüm 5)
+8. LLMNR + ağ (Bölüm 6)
+9. hosts domain bloğu (Bölüm 7)
+10. Üçüncü parti aileleri (Bölüm 8)
+11. `izleyici kapat --uygula --perm` — ACL kilitleri (Bölüm 9)
+12. `izleyici bekci kur` + `izleyici izle --sn 120` + `izleyici bul` — **skor 100/100**
+
+(1-10 tek komutta: `izleyici kapat --uygula --perm` — yukarıdaki sırayı otomatik üretir.)
+
+---
+
+## 11. DOĞRULAMA VE ÖLÇÜM
+
+| Araç | Ne ölçer |
+|---|---|
+| `izleyici bul` | GOD skoru (0-100): 100 = tüm kan emiciler kapalı |
+| `izleyici izle` | canlı ağ sınıfları: TELEMETRİ satırları 0 olmalı |
+| `izleyici atama` | svchost PID→servis haritası — "hangi svchost ne yapıyor" |
+| bekçi logu | geri açılma olayları (x3.3 gerçekleşme kaydı) |
+| IWX `verify` | tshark döngüsü ile paket düzeyi doğrulama (IWX cpp) |
+
+---
+
+## 12. BİLGİ BANKASININ KAYNAĞI
+
+- **Koleksiyon**: `repo_collection/` — 306.872 benzersiz repo, 24 içerik kategorisi
+  (telemetri 12.645, hosts-dns 12.302, kernel-driver-etw 78.197, network 56.375,
+  nvidia 1.311, edge 59, vs 459 ...). `README.md` metodoloji + `STATS.md` canlı sayılar.
+- **Faz-1**: kategori adayları (`data/izleyici/top_candidates.json`).
+- **Faz-2/3**: aday repolardan README + gerçek hosts/domain dosyaları çekimi
+  (`data/izleyici/readme/`, `data/izleyici/hosts/`).
+- **Faz-4**: IOC çıkarımı — servis/görev/reg/driver/etw/domain imzaları
+  (`data/izleyici/ioc.json`) → izleyici DB'sine işlenir.
+- Temel kürelenmiş depolar (referans): WindowsSpyBlocker (domain listeleri),
+  Destroy-Windows-10-Spying, ShutUp10, WPD, O&O ShutUp10++, ABL (Atlas playbook),
+  Tiny11 builder, NVCleanstall (NVIDIA telemetri çıkarımı), debloat_SCRIPTS ailesi.
+
+---
+
+## 13. ISO HATTI (IWX) — iso editleme + canlı Windows'u ISO'ya paketleme
+
+### 13.1 Var olan ISO'yu editleme
+```bat
+iwx iso scan C:\iso\win11.iso         :: ayıkla + özet + editli kestirme tespit
+iwx iso wiminfo <wim>                  :: sürüm/editions
+iwx iso apply <wim> C:\mnt 1           :: WIM'i dizine uygula
+iwx gen hosts/firewall/reg/unattend    :: blok listeleri üret
+iwx apply debloat|harden|killswitch    :: imaja uygula
+iwx iso rebuild C:\mnt C:\yeni.iso     :: ISO'yu geri üret (oscdmg/xorriso)
+```
+
+### 13.2 Mevcut yüklü Windows'u ISO olarak paketleme
+```bat
+:: 1) Çalışan C:'i yakala (dism — online capture; tutarlılık için WinPE'den önerilir):
+dism /Capture-Image /ImageFile:D:\yedek\install.wim /CaptureDir:C:\ /Name:"BenimWin"
+   /Compress:recovery /ExcludeDirectory:C:\Windows\Temp ...
+:: 2) boot.wim: orijinal ISO'nun boot.wim'i kullanılır (winpe iso'sundan kopyala)
+:: 3) ISO üret:
+iwx iso rebuild <dizin> <yeni.iso>
+```
+IWX eşdeğeri: `iwx iso capture <dizin> <wim>` + `iwx iso rebuild`.
+**Not**: online capture "kirli" olur (açık dosyalar); mükemmel kopya için
+WinPE/Restore medyasından boot edip `dism /Capture-Image` çalıştır.
+Sysprep (`/generalize`) istenirse: `C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe`
+— ama lisans/etkinleştirme durumunu değiştirir; yedek amacıyla sysprep'siz capture önerilir.
+
+---
+
+## 14. SÖZLÜK (kısa)
+
+- **KAN EMİCİ**: veri toplayıp dışarı gönderen bileşen (telemetri ailesi).
+- **BİLGİ**: zararsız ama Wireshark'ta "kaynağı belirsiz" görünen sınıf (NCSI, CRL).
+- **ACL kilidi**: servisin `Start` değerini değiştirenlere izin reddi (WaaSMedicSvc panzehiri).
+- **Autologger**: boot'ta otomatik başlayan ETW oturumu kaydı (kernel toplayıcı).
+- **DODownloadMode=100**: Delivery Optimization'ı tamamen bypass eden değer.
+
+---
+
+*Bu dosya `izleyiciFinder` ve IWX'in ortak yöntem kaynağıdır. DB güncellendiğinde
+(`tools/db_enrich.py` ile Faz-4 IOC'leri işlendiğinde) bu dosya da güncellenir.*

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>izleyiciFinder — CANLI Windows kan emici paneli</title>
+<style>
+  body{font-family:"Segoe UI",system-ui,sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:20px}
+  header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  h1{color:#58a6ff;margin:0;font-size:22px}
+  .sub{color:#8b949e}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+  .stat{border:1px solid #30363d;border-radius:10px;padding:12px;text-align:center}
+  .stat b{display:block;font-size:30px;margin-top:4px}
+  .kan b{color:#f85149}.sup b{color:#d29922}.bil b{color:#58a6ff}.tem b{color:#3fb950}
+  .skor{border-color:#da3633}
+  .skor b{background:linear-gradient(90deg,#f85149,#d29922,#3fb950);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .bar{height:10px;background:#21262d;border-radius:6px;overflow:hidden;margin:6px 0 0}
+  .bar>i{display:block;height:100%;background:#f85149;width:0;transition:width .5s}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+  .filters button{background:#21262d;color:#e6edf3;border:1px solid #30363d;border-radius:20px;padding:6px 14px;cursor:pointer}
+  .filters button.on{background:#1f6feb;border-color:#1f6feb;color:#fff}
+  .card{border:1px solid #30363d;border-left-width:4px;border-radius:8px;padding:10px 14px;margin:8px 0}
+  .card.kan{border-left-color:#f85149}.card.sup{border-left-color:#d29922}
+  .card.bil{border-left-color:#58a6ff}.card.tem{border-left-color:#3fb950;display:none}
+  .card h3{margin:0 0 4px;font-size:15px}
+  .muted{color:#8b949e}
+  code{background:#161b22;padding:1px 6px;border-radius:4px;color:#7ee787;font-size:12px;word-break:break-all}
+  .why{margin:4px 0 0;color:#c9d1d9;font-size:13px}
+  footer{margin-top:24px;color:#8b949e;font-size:12px}
+  #auto{margin-left:auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>izleyiciFinder</h1>
+  <span class="sub">CANLI Windows kan emici paneli — GOD SSS TIER MVP</span>
+  <label id="auto"><input type="checkbox" id="autock" checked> 5 sn'de bir yenile</label>
+</header>
+
+<div class="grid">
+  <div class="stat kan"><span class="muted">KAN EMİCİ</span><b id="n-kan">–</b></div>
+  <div class="stat sup"><span class="muted">ŞÜPHELİ</span><b id="n-sup">–</b></div>
+  <div class="stat bil"><span class="muted">BİLGİ</span><b id="n-bil">–</b></div>
+  <div class="stat tem"><span class="muted">TEMİZ</span><b id="n-tem">–</b></div>
+  <div class="stat skor">GOD skoru<b id="skor">–</b>
+    <div class="bar"><i id="skorbar"></i></div>
+  </div>
+</div>
+
+<div class="filters">
+  <button data-f="kan" class="on">KAN EMİCİ</button>
+  <button data-f="sup">ŞÜPHELİ</button>
+  <button data-f="bil">BİLGİ</button>
+  <button data-f="tem">TEMİZ</button>
+</div>
+<div id="liste"></div>
+<footer>izleyiciFinder — REPO_COLLECTION_AI/iso_windows_edit/izleyiciFinder ·
+  bilgi bankası: 306.872 repo · <span id="src"></span></footer>
+
+<script>
+const filtre = {kan:true, sup:false, bil:false, tem:false};
+document.querySelectorAll(".filters button").forEach(b=>{
+  b.onclick=()=>{
+    const f=b.dataset.f;
+    filtre[f]=!filtre[f];
+    b.classList.toggle("on", filtre[f]);
+    render(lastData);
+  };
+});
+let lastData=null;
+const clsMap={};
+function trMap(h){
+  return {"KAN EMİCİ":"kan","ŞÜPHELİ":"sup","BİLGİ":"bil","TEMİZ":"tem"}[h]||"tem";
+}
+async function tick(){
+  try{
+    const r=await fetch("/api");
+    lastData=await r.json();
+    render(lastData);
+  }catch(e){ document.getElementById("src").textContent="bağlantı yok — izleyici çalışıyor mu?"; }
+}
+function esc(s){return (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function render(d){
+  if(!d) return;
+  document.getElementById("n-kan").textContent=d.kan_emici;
+  document.getElementById("n-sup").textContent=d.supheli;
+  document.getElementById("n-bil").textContent=d.bilgi;
+  document.getElementById("n-tem").textContent=d.temiz;
+  document.getElementById("skor").textContent=d.skor+"/100";
+  document.getElementById("skorbar").style.width=d.skor+"%";
+  document.getElementById("skorbar").style.background=d.skor>=90?"#3fb950":(d.skor>=50?"#d29922":"#f85149");
+  document.getElementById("src").textContent=d.kaynak||"";
+  const L=document.getElementById("liste");
+  L.innerHTML=(d.bulgular||[]).map(f=>{
+    const c=trMap(f.hukum);
+    if(!filtre[c] && !(c==="kan")) { if(!filtre[c]) return ""; }
+    return `<div class="card ${c}"><h3>${esc(f.baslik)}
+      <span class="muted">[${esc(f.hukum)} · ${f.onem}/10 · ${esc(f.modul)}]</span></h3>
+      <div class="muted">${esc(f.detay)}</div>
+      ${f.neden?`<p class="why">${esc(f.neden)}</p>`:""}
+      ${f.kapat?`<div>kapat: <code>${esc(f.kapat)}</code></div>`:""}
+    </div>`;
+  }).join("");
+}
+tick();
+setInterval(()=>{ if(document.getElementById("autock").checked) tick(); }, 5000);
+</script>
+</body>
+</html>

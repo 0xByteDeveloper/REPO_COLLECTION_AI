@@ -1,0 +1,165 @@
+// netmon.cpp — ağ sınıflandırma + canlı izleme + svchost atfı (x3.3)
+#include "iz.hpp"
+#include <cstdio>
+#include <cstdlib>
+#ifdef _WIN32
+#include <windows.h>
+#else
+#include <ctime>
+#endif
+
+namespace iz {
+namespace netmon {
+
+// ---------------------------------------------------------------------------
+// Uzak uç sınıflandırıcı — Wireshark'ta "kaynağı belirsiz" trafiğin robotu
+// ---------------------------------------------------------------------------
+std::string classify_remote(const std::string& host_or_ip) {
+    std::string h = util::lower(host_or_ip);
+    // port ayrımı
+    std::string host = h;
+    size_t p = h.rfind(':');
+    if (p != std::string::npos && h.find(']') == std::string::npos)
+        host = h.substr(0, p);
+
+    auto& db = data::db();
+    // 1) MS telemetri uçları (etki alanı listesi)
+    if (db.domains) {
+        if (const Json* t = db.domains->get("ms_telemetry"))
+            for (auto& e : t->arr)
+                if (e->is_str() && (util::contains(host, util::lower(e->str)) ||
+                                    util::contains(util::lower(e->str), host)))
+                    return "TELEMETRİ";
+        if (const Json* n = db.domains->get("ncsi"))
+            for (auto& e : n->arr)
+                if (e->is_str() && util::contains(host, util::lower(e->str)))
+                    return "NCSI";
+        if (const Json* c = db.domains->get("crl_ocsp"))
+            for (auto& e : c->arr)
+                if (e->is_str() && util::contains(host, util::lower(e->str)))
+                    return "CRL/OCSP";
+        if (const Json* u = db.domains->get("update"))
+            for (auto& e : u->arr)
+                if (e->is_str() && util::ends_with(host, util::lower(e->str)))
+                    return "WU/DO";
+        // hosts depolarından türetilmiş (Faz-3/4 analizi)
+        if (const Json* hd = db.domains->get("hosts_derived"))
+            for (auto& e : hd->arr)
+                if (e->is_str() && util::contains(host, util::lower(e->str)))
+                    return "TELEMETRİ";
+        if (const Json* tp = db.domains->get("thirdparty"))
+            for (auto& fam : tp->obj)
+                for (auto& e : fam.second->arr)
+                    if (e->is_str() && util::contains(host, util::lower(e->str)))
+                        return "ÜÇÜNCÜ PARTİ (" + fam.first + ")";
+    }
+    // 2) çok noktaya yayın / yerel çözümleme
+    if (util::contains(h, "5355") || util::contains(h, "224.0.0.252") ||
+        util::contains(h, "ff02::fb"))
+        return "LLMNR";
+    if (util::contains(h, "5353") || util::contains(h, "224.0.0.251") ||
+        util::contains(h, "ff02::fb"))
+        return "mDNS";
+    if (util::contains(h, "239.255.255.250")) return "SSDP";
+    if (util::contains(h, "255.255.255.255")) return "broadcast";
+    if (util::starts_with(h, "224.") || util::starts_with(h, "239.")) return "multicast";
+    if (util::starts_with(h, "10.") || util::starts_with(h, "192.168.") ||
+        util::contains(h, "127.0.0.1") || util::starts_with(h, "169.254."))
+        return "temiz";   // yerel ağ — raporlama dışı
+    // 3) bilinen dürüst uçlar (gürültüyü azalt)
+    if (util::contains(host, "github") || util::contains(host, "gitlab") ||
+        util::contains(host, "steam") || util::contains(host, "cloudflare"))
+        return "temiz";
+    // 4) bilinmeyen
+    return "BİLİNMİYEN";
+}
+
+// ---------------------------------------------------------------------------
+// svchost atfı — PID'nin içindeki servisler (x3.3: "svchostu gördüm, şok oldum")
+// ---------------------------------------------------------------------------
+std::string svchost_attribution(long pid) {
+#ifdef _WIN32
+    if (pid <= 0) return "";
+    std::string cmd = "tasklist /svc /fi \"PID eq " + std::to_string(pid) + "\" /fo list";
+    FILE* f = _popen((cmd + " 2>nul").c_str(), "r");
+    if (!f) return "";
+    std::string out;
+    char buf[2048];
+    size_t n;
+    while ((n = fread(buf, 1, sizeof buf, f)) > 0) out.append(buf, n);
+    _pclose(f);
+    // "Hizmetler:" satırını bul
+    for (auto& line : util::split(out, '\n')) {
+        if (util::contains(line, "Hizmetler:") || util::contains(line, "Services:")) {
+            size_t c = line.find(':');
+            return util::trim(line.substr(c + 1));
+        }
+    }
+    return "";
+#else
+    (void)pid;
+    return "(Windows'ta: tasklist /svc ile çözülür)";
+#endif
+}
+
+// ---------------------------------------------------------------------------
+// Canlı döngü — izle: her anlık görüntüde bağlantıları sınıfla, TSV'ye yaz
+// ---------------------------------------------------------------------------
+int live_loop(int seconds, const fs::path& out_tsv) {
+    std::cout << "izleyici izle — canlı ağ sınıflandırma (x3.3 otomasyonu)\n"
+              << "Süre: " << seconds << " sn · Ctrl+C ile durdur\n"
+              << "==========================================================\n";
+    FILE* tsv = nullptr;
+    if (!out_tsv.empty()) {
+        tsv = fopen(out_tsv.string().c_str(), "a");
+        if (tsv) fprintf(tsv, "time\tprocess\tservices\tremote\tclass\n");
+    }
+    int rounds = 0;
+    time_t t_end = time(nullptr) + seconds;
+    do {
+        ++rounds;
+        auto snap = make_live_snapshot();
+        if (!snap) snap = make_demo_snapshot(true);
+        std::string stamp;
+        {
+            char b[32];
+            time_t now = time(nullptr);
+            struct tm lt{};
+#ifdef _WIN32
+            localtime_s(&lt, &now);
+#else
+            localtime_r(&now, &lt);
+#endif
+            strftime(b, sizeof b, "%H:%M:%S", &lt);
+            stamp = b;
+        }
+        std::cout << "[" << stamp << "] tur " << rounds << "\n";
+        for (auto& c : snap->connections()) {
+            if (c.state != "ESTABLISHED" && !util::contains(c.state, "MULTICAST")) continue;
+            std::string cls = classify_remote(c.remote);
+            if (cls == "temiz") continue;
+            std::string who = c.process;
+            if (!c.svchost_services.empty()) who += " (" + c.svchost_services + ")";
+            const char* icon = cls == "TELEMETRİ" ? "!!" : (cls == "BİLİNMİYEN" ? "? " : "  ");
+            std::cout << "  " << icon << " " << who << " -> " << c.remote
+                      << " [" << c.state << "]  " << cls << "\n";
+            if (tsv) fprintf(tsv, "%s\t%s\t%s\t%s\t%s\n",
+                             stamp.c_str(), c.process.c_str(),
+                             c.svchost_services.c_str(), c.remote.c_str(), cls.c_str());
+        }
+        std::cout << "\n";
+        if (tsv) fflush(tsv);
+#ifdef _WIN32
+        Sleep(5000);
+#else
+        struct timespec ts{5, 0};
+        nanosleep(&ts, nullptr);
+#endif
+    } while (time(nullptr) < t_end);
+    if (tsv) fclose(tsv);
+    std::cout << "Tamamlandı. Sonraki adım: izleyici kapat\n";
+    return 0;
+}
+
+}  // namespace netmon
+}  // namespace iz
