@@ -463,11 +463,21 @@ def scan_text(text, rel, repo):
 
 
 def fetch_repo_tarball(full_name, timeout=40):
+    """Codeload HEAD tarball — PARÇALI okuma: MAX_REPO_BYTES aşınca indirme
+    yarıda kesilir (1GB'lik repolar RAM'i yemesin — 2.2GB balonun asıl kaynağı)."""
     url = f"https://codeload.github.com/{full_name}/tar.gz/HEAD"
     req = Request(url, headers={"User-Agent": "izleyiciFinder-deep/2.0"})
     with urlopen(req, timeout=timeout) as r:
-        data = r.read()
-    return data
+        chunks, total = [], 0
+        while True:
+            b = r.read(1 << 20)          # 1MB parça
+            if not b:
+                break
+            total += len(b)
+            if total > MAX_REPO_BYTES:
+                return b""                # çok büyük — tamamen indirilmeden vazgeç
+            chunks.append(b)
+        return b"".join(chunks)
 
 
 def process_repo(full_name, stars=0):
@@ -645,6 +655,7 @@ def run(n_repos, workers=8):
                 else:
                     st["failed"] += 1
                     st.setdefault("repos_failed", []).append(r["repo"])
+                    print(f"    [hata] {r['repo']}: {r.get('err','?')}", flush=True)
                 # flush her 100 repo (büyük blocklist repo'larında RAM spike'ı düşürür)
                 if len(buf) >= 100:
                     flush_and_save()
