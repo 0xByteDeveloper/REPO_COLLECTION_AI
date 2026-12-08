@@ -125,6 +125,93 @@ Her dilin kendi MMORPG hile jargonu vardır. Aşağıdaki tablo crawler'larımı
 | `metin2 hile` / `metin2 bot` | Metin2 hile/bot |
 | `çoklu istemci` | çoklu-istemci (multi-boxing) |
 
+### 🇹🇭 Tayland dili (TH) — oturum-22
+| Terim | Anlam |
+|-------|-------|
+| `บอท เกม` | oyun botu |
+| `แฮ็ก เกม` | oyun hack'i |
+| `มาโคร เกม` | oyun makrosu |
+| `บอท เกมออนไลน์` | online oyun botu |
+| `โปรแกรม บอท` | bot programı |
+| `โกง เกม` | oyun hilesi (casual hile) |
+| `มิว ออนไลน์ บอท` | MU Online botu |
+| `แร็ค บอท` | RAK botu |
+
+### 🇸🇦 Arapça (AR) — oturum-22
+| Terim | Anlam |
+|-------|-------|
+| `هاك لعبة` | oyun hack'i |
+| `هاك ألعاب` | oyunlar hack'i |
+| `بوت لعبة` | oyun botu |
+| `غش لعبة` | oyun hilesi (casual) |
+| `برنامج هاك` | hack programı |
+| `خدع الألعاب` | oyun hileleri |
+| `شفرات الألعاب` | oyun şifreleri (cheat codes) |
+| `سيرفر خاص` | özel sunucu (private server) |
+
+### 🇮🇩 Endonezce (ID) — oturum-22
+| Terim | Anlam |
+|-------|-------|
+| `bot game` | oyun botu |
+| `cheat game` | oyun hilesi |
+| `hack game online` | online oyun hack'i |
+| `auto hunting` | otomatik av |
+| `cheat engine` | Cheat Engine (memory editör — SEA sahnesinde evrensel) |
+| `top up bug` | yükleme bug'ı (diamond/gold dupe'nin SEA formu!) |
+| `npc hack` | NPC hack'i |
+| `script auto` | auto script |
+
+### 🇪🇸 İspanyolca (ES) — oturum-22
+| Terim | Anlam |
+|-------|-------|
+| `hack de juegos` | oyunlar hack'i |
+| `bot para juego` | oyun için bot |
+| `trampa juego` | oyun hilesi |
+| `cheat mmorpg` | mmorpg hilesi |
+| `hack mmorpg` | mmorpg hack'i |
+| `bug de juego` | oyun bug'ı |
+| `servidor privado mmorpg` | özel mmorpg sunucusu |
+
+### 🇧🇷 Portekizce (PT-BR) — oturum-22
+| Terim | Anlam |
+|-------|-------|
+| `hack de jogo` | oyun hack'i |
+| `bot para jogo` | oyun için bot |
+| `hack online jogo` | online oyun hack'i |
+| `bug de jogo` | oyun bug'ı |
+| `trapaça jogo` | oyun hilesi |
+| `servidor privado brasileiro` | Brezilya özel sunucusu |
+
+### 🇵🇱 Lehçe (PL) — oturum-22
+| Terim | Anlam |
+|-------|-------|
+| `bot do gry` | oyun botu |
+| `hack do gry` | oyun hack'i |
+| `czity do gry` | oyun hileleri (czit = cheat'in yazımı) |
+| `program do botów` | bot programı |
+| `prywatny serwer gry` | özel oyun sunucusu |
+| `własny serwer gry` | kendi oyun sunucun |
+
+### 🇩🇪 Almanca (DE) — oturum-22
+| Terim | Anlam |
+|-------|-------|
+| `bot für spiel` | oyun için bot |
+| `hack für spiel` | oyun için hack |
+| `cheat engine spiel` | oyun için Cheat Engine |
+| `privat server spiel` | özel oyun sunucusu |
+| `mmorpg bot deutsch` | Almanca mmorpg botu |
+
+### 🇫🇷 Fransızca (FR) — oturum-22
+| Terim | Anlam |
+|-------|-------|
+| `bot de jeu` | oyun botu |
+| `hack de jeu` | oyun hack'i |
+| `cheat mmorpg français` | Fransızca mmorpg hilesi |
+| `serveur privé jeu` | özel oyun sunucusu (Dofus/Tankarie sahnesi) |
+| `duplication d'objet` | **eşya dupe'si (FR dupe jargonu!)** |
+| `bug de jeu` | oyun bug'ı |
+| `triche jeu` | oyun hilesi |
+
 ### 🇬🇧 İngilizce (EN) — Batı MMO Sahnesi
 | Terim | Not |
 |-------|-----|
@@ -159,6 +246,43 @@ Katalogdaki her repo şu kategorilerden birine işlenir (analyze motoru):
 | 8 | **Private server** | `私服`, `server emulator`, `swgemu` | özgün sunucu yeniden yazımları |
 | 9 | **Anti-cheat bypass** | `hackshield bypass`, `xigncode bypass`, `themida bypass` | koruma atlatma |
 | 10 | **Injector/Tooling** | `dll inject`, `injector`, `pattern scan`, `修改器` | hile altyapı araçları |
+| 11 | **Packet tools** | `packet editor`, `opcode dump`, `socket bot`, `packet tool`, `封包分析` | ağ katmanı araçları (oturum-22) |
+| 12 | **Memory edit** | `cheat engine table`, `ct file`, `pointer scan`, `mem write`, `memory editor` | CE tabanlı düzenleme (oturum-22) |
+| 13 | **Multi-box / Macro** | `multibox`, `multi box`, `macro recorder`, `auto clicker`, `autoit`, `autohotkey`, `多开` | çoklu istemci + makro otomasyonu (oturum-22) |
+| 14 | **Web/Browser** | `swf hack`, `flash game hack`, `as3 bot`, `html5 game hack`, `browser game cheat`, `websocket bot` | tarayıcı MMORPG ekosistemi (oturum-22) |
+| 15 | **Account tools** | `combo list`, `account checker`, `credential stuffer`, `crack game account` | hesap araçları (oturum-22) |
+| 16 | **Griefing/Speed** | `speed hack`, `teleport hack`, `noclip`, `fly hack`, `esp`, `radar hack`, `maphack` | hareket/ESP istismarları (oturum-22) |
+
+## 2B. Web & Browser Platformları (SWF, AS3, HTML5, JS, Java) — oturum-22
+
+Kullanıcı talimatı: "web (swf, html, browser, as3, js, java...) pc hepsi için tüm MMORPGler". Bu blok tarayıcı-tabanlı MMORPG'leri ve Flash/Java istemcilerini kapsar:
+
+| Platform | Arama kalıpları | Ekosistem |
+|----------|-----------------|-----------|
+| **SWF/Flash** | `swf hack`, `swf cheat`, `swf edit`, `swf exploit`, `flash game hack`, `flash mmorpg`, `flash mmo` | Flash oyunlarda SWF dosyası decompile/edit edilerek hile yazılır (Dofus, Transformice, eski Habbo) |
+| **AS3** | `actionscript mmo`, `as3 bot`, `as3 cheat`, `as3 socket`, `actionscript game hack` | ActionScript 3 ile yazılmış istemciler; AMF3 protokolü |
+| **HTML5/JS** | `html5 mmorpg`, `html5 mmo`, `html5 game hack`, `javascript mmo bot`, `node mmo server`, `websocket mmo`, `websocket bot`, `canvas game cheat`, `webgl game hack` | modern tarayıcı MMO'ları; WebSocket sniffing + Node sunucuları |
+| **Java** | `java mmorpg`, `java mmo`, `java game server`, `java mmo server`, `java game hack`, `applet game` | Java istemcili MMO'lar (RuneScape klasikleri, eski tarayıcı oyunları) |
+| **Browser retro** | `habbo retro`, `habbo emulator`, `retro habbo`, `dofus retro`, `club penguin rewritten`, `cp private server`, `panfu`, `transformice` | Habbo/Club Penguin/Dofus retro sunucu ekosistemi — GitHub'da çok aktif |
+
+## 2C. Metin2-Ailesi (SF/Root/Packer) RCE & Dupe — oturum-22
+
+Kullanıcı talimatı: "özellikle metin2 gibi mmorpglerdeki rce ler ve dupeler". Metin2 priv-server (SF = özel sunucu) dünyası Türkçe/Almanca/Rusça ekosistemdir; "root" = VPS, "pack" = packer:
+
+```
+metin2 dupe     metin2 rce      metin2 exploit   metin2 hack      metin2 cheat
+metin2 macro    metin2 packet   metin2 root      metin2 source    metin2 core
+metin2 sf       mt2 source      mt2 files        sf source        root server files
+flyff dupe      flyff exploit   flyff rce        silkroad dupe    silkroad exploit
+silkroad rce    cabal dupe      cabal exploit    cabal rce        mu online dupe
+knight online dupe              knight online exploit            knight online rce
+lineage dupe    lineage exploit lineage rce      perfect world dupe
+kal online dupe                 4story dupe      last chaos exploit
+hackshield root                 hackshield game  sf packer       mt2 packer
+lua hack game                   vhost game       vhost mmo
+```
+
+> **Bulgu (oturum-22):** `root server files` tek başına +299 repo getirdi — Metin2/root/sf ekosistemi GitHub'da tahminin ötesinde büyük. `browser mmorpg` +286, `browser game hack` +221.
 
 ---
 
@@ -218,6 +342,7 @@ terim stars:200..799 fork:false  terim stars:800..100000 fork:false
 |--------|-------|----------------|
 | `kombi6_multilang_crawler.py` | Faz A (terim×bant matrisi), Faz B (oyun adları G:), Faz C (ikililer P:), Faz D (CODE imzaları CODE|), Faz E (batı MMO'ları) | `kombi6_state.json` |
 | `kombi7_code_or.py` | CODE arama motoru: tek-terim + dil filtreleri (5 dil), dilli terimler filtresiz; dupe/RCE paketleri | `kombi7_state.json` |
+| `kombi8_web_rce_dupe.py` | **oturum-22:** W (web/browser: swf, as3, html5, js, java, retro), M (Metin2-ailesi dupe/rce + root/sf/packer), X (8 yeni dil: TH/AR/ID/ES/PT/PL/DE/FR), P (PC teknik: CE tabloları, multibox, macro, packet, account) | `kombi8_state.json` |
 | `analyze_stream.py` | artımlı analiz: ham kartlar → filtre (MMORPG_EVIDENCE, HARD_NOISE) → skor → catalog.json | `.stream_offset` |
 
 ## 6. Kalan kuyruk (oturum-21 başı itibarıyla)
