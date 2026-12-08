@@ -342,3 +342,28 @@
 - K7: 165 sorgunun 162'si bitti; kalan: clientless language:python/go + EN teknik kuyruğu
 - K6: Faz A matrisinde ~480 slot kaldı (auto farm, çoklu istemci sıralarında kesildi)
 - ⚠️ DERS: her oturum kapanışında github_raw'ı MUTLAKA parçalayıp pushla (oturum-20 bunu yapmadı, 57K kartın ham kopyası kayboldu — katalog dedup kurtardı)
+
+## Oturum 22 (2026-12-08) — WEB/BROWSER + METIN2-AILESI RCE/DUPE + 8 YENI DIL + klavuz v2
+
+**Katalog: 157.609 → 158.503 (+894 net)** — ham veri 68.305 → 82.871 (+14.566 kart)
+
+### Bu oturumda olanlar
+1. Sandbox reset YEMEDI (ilk kez!) — token, ham veri, state'ler, repo klonu hep yerinde
+2. **kombi8_web_rce_dupe.py** yazildi (215 sorgu, 4 blok):
+   - **W (web/browser, 56)**: swf, as3, html5, js, java, websocket, habbo retro, club penguin, transformice, dofus retro → +4.979 depo (crash sonrasi restart ile; browser mmorpg +286, browser game hack +221, flash mmorpg...)
+   - **M (Metin2-ailesi, 55)**: metin2 dupe/rce/exploit/hack, flyff, silkroad, cabal, mu online, knight online, lineage, perfect world dupe/rce + root/sf/packer imzalari → +1.133 depo (root server files +299!)
+   - **X (8 yeni dil, 57)**: TH/AR/ID/ES/PT/PL/DE/FR → +3.189 depo
+   - **P (PC teknik, 47)**: cheat engine tablolari, packet editor, multibox, macro, auto clicker, speed/teleport/noclip/fly/esp/radar/maphack, combo list → +1.544 depo
+3. **K7 tamamen bitti**: 179/179 sorgu (bu oturum +230: clientless lang:py +166, opcode dump +180, hackshield bypass +115, xigncode +129, socket bot +34, server emulator mmo +50)
+4. **klavuz.md v2** pushlandi (d80c757): 8 yeni dil bölümü (TH/AR/ID/ES/PT/PL/DE/FR) + 6 yeni kategori (#11 Packet tools, #12 Memory edit, #13 Multi-box/Macro, #14 Web/Browser, #15 Account tools, #16 Griefing/Speed) + 2B Web & Browser Platformlari bölümü (SWF/AS3/HTML5/JS/Java) + 2C Metin2-Ailesi RCE & Dupe bölümü
+5. analyze_stream: 14.566 yeni kart → 10.107 yeni repo → +894 katalog (9.213 gurultu elendi, 63 kod-kanitli)
+
+### Onemli bulgular
+- Metin2 priv-server (SF) dunyasi GitHub'da tahminin otesinde buyuk: root server files +299, sf source +300, mt2 files +44
+- Browser/flash ekosistemi ilk kez tarandi: browser mmorpg +286, browser game hack +221, habbo retro cok aktif
+- top up bug (ID) — SEA'daki dupe jargonu; duplication d'objet (FR) — FR dupe jargonu bulundu
+
+### Sıradaki oturum için notlar
+- K6 Faz A matrisi hâlâ ~480 slot bekliyor (auto farm, coklu istemci band'larda kesilmisti)
+- K8: W/X/M/P bloklari bitti; yeni bloklar eklenebilir: habbo retro derinlemesine, packet editor tool'lari, gitee (CN mirror) aramasi
+- catalog.json 158.503; github_raw rev22 (16 parca, 1.4GB) pushlandi
