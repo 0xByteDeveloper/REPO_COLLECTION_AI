@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 11,
+  "evidence_repos": 24,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -18,11 +18,13 @@
    "https://api.anti-captcha.com/createTask",
    "https://api.anti-captcha.com/getTaskResult"
   ],
-  "evidence_repos": 3,
+  "evidence_repos": 6,
   "example_repos": [
    "Fosowl/agenticSeek",
    "VeNoMouS/cloudscraper",
-   "pyload/pyload"
+   "pyload/pyload",
+   "shenhao-stu/ohmycaptcha",
+   "luk6xff/Packt-Publishing-Free-Learning"
   ]
  },
  "capmonster": {
@@ -30,10 +32,11 @@
    "https://api.capmonster.cloud/createTask",
    "https://api.capmonster.cloud/getTaskResult"
   ],
-  "evidence_repos": 2,
+  "evidence_repos": 3,
   "example_repos": [
    "VeNoMouS/cloudscraper",
-   "TheSmallHanCat/flow2api"
+   "TheSmallHanCat/flow2api",
+   "V4NSH4J/discord-mass-DM-GO"
   ]
  },
  "capsolver": {
@@ -41,12 +44,13 @@
    "https://api.capsolver.com/createTask",
    "https://api.capsolver.com/getTaskResult"
   ],
-  "evidence_repos": 4,
+  "evidence_repos": 9,
   "example_repos": [
    "projectdiscovery/katana",
    "VeNoMouS/cloudscraper",
    "lxf746/any-auto-register",
-   "TheSmallHanCat/flow2api"
+   "TheSmallHanCat/flow2api",
+   "tiantianGPU/reg-factory"
   ]
  },
  "yescaptcha": {
@@ -54,7 +58,7 @@
    "https://api.yescaptcha.com/createTask",
    "https://api.yescaptcha.com/getTaskResult"
   ],
-  "evidence_repos": 5,
+  "evidence_repos": 12,
   "example_repos": [
    "sml2h3/ddddocr",
    "lexiforest/curl_cffi",
@@ -68,12 +72,13 @@
    "https://api.nopecha.com/token/",
    "https://api.nopecha.com/ocr/"
   ],
-  "evidence_repos": 4,
+  "evidence_repos": 10,
   "example_repos": [
    "Fosowl/agenticSeek",
    "omkarcloud/botasaurus",
    "vogler/free-games-claimer",
-   "sarperavci/CloudflareBypassForScraping"
+   "sarperavci/CloudflareBypassForScraping",
+   "NopeCHALLC/nopecha-python"
   ]
  },
  "ezcaptcha": {
@@ -81,24 +86,27 @@
    "https://api.ez-captcha.com/createTask",
    "https://api.ez-captcha.com/getTaskResult"
   ],
-  "evidence_repos": 1,
+  "evidence_repos": 3,
   "example_repos": [
-   "TheSmallHanCat/flow2api"
+   "TheSmallHanCat/flow2api",
+   "tiantianGPU/reg-factory",
+   "lxf746/outlook-auto-register"
   ]
  },
  "deathbycaptcha": {
   "urls": [
    "http://api.dbcapi.me/api/captcha"
   ],
-  "evidence_repos": 2,
+  "evidence_repos": 3,
   "example_repos": [
    "VeNoMouS/cloudscraper",
-   "pyload/pyload"
+   "pyload/pyload",
+   "mcrapet/plowshare"
   ]
  },
  "endpoints": {
   "urls": [],
-  "evidence_repos": 62,
+  "evidence_repos": 145,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",

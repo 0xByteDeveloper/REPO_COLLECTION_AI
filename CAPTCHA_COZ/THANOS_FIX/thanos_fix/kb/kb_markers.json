@@ -4,12 +4,13 @@
    "ddddocr",
    "DdddOcr"
   ],
-  "evidence_repos": 4,
+  "evidence_repos": 12,
   "example_repos": [
    "NaiboWang/EasySpider",
    "sml2h3/ddddocr",
    "qd-today/qd",
-   "NanmiCoder/CrawlerTutorial"
+   "NanmiCoder/CrawlerTutorial",
+   "f0ng/captcha-killer-modified"
   ]
  },
  "geetest": {
@@ -19,7 +20,7 @@
    "gt.js",
    "\u6781\u9a8c"
   ],
-  "evidence_repos": 21,
+  "evidence_repos": 50,
   "example_repos": [
    "Yuan1z0825/nature-skills",
    "Jack-Cherish/python-spider",
@@ -34,12 +35,13 @@
    "funcaptcha",
    "arkoselabs"
   ],
-  "evidence_repos": 4,
+  "evidence_repos": 21,
   "example_repos": [
    "sml2h3/ddddocr",
    "3441293738/creatorhub",
    "lanqian528/chat2api",
-   "botswin/BotBrowser"
+   "botswin/BotBrowser",
+   "DanOps-1/Gpt-Agreement-Payment"
   ]
  },
  "datadome": {
@@ -48,7 +50,7 @@
    "__ddg",
    "ddg9"
   ],
-  "evidence_repos": 11,
+  "evidence_repos": 28,
   "example_repos": [
    "D4Vinci/Scrapling",
    "CloakHQ/CloakBrowser",
@@ -64,7 +66,7 @@
    "human-security",
    "px-cdn"
   ],
-  "evidence_repos": 7,
+  "evidence_repos": 18,
   "example_repos": [
    "projectdiscovery/katana",
    "seleniumbase/SeleniumBase",
@@ -79,7 +81,7 @@
    "visid_incap",
    "incap_ses"
   ],
-  "evidence_repos": 11,
+  "evidence_repos": 26,
   "example_repos": [
    "D4Vinci/Scrapling",
    "soxoj/maigret",
@@ -94,12 +96,13 @@
    "kpsdk",
    "x-kpsdk-ct"
   ],
-  "evidence_repos": 4,
+  "evidence_repos": 5,
   "example_repos": [
    "D4Vinci/Scrapling",
    "seleniumbase/SeleniumBase",
    "autoscrape-labs/pydoll",
-   "botswin/BotBrowser"
+   "botswin/BotBrowser",
+   "stanislav-web/OpenDoor"
   ]
  },
  "awswaf": {
@@ -108,10 +111,13 @@
    "aws-waf",
    "challenge.js"
   ],
-  "evidence_repos": 2,
+  "evidence_repos": 9,
   "example_repos": [
    "EnableSecurity/wafw00f",
-   "remorses/playwriter"
+   "remorses/playwriter",
+   "0xMassi/webclaw",
+   "epsylon/xsser",
+   "germondai/trawl"
   ]
  },
  "cloudflare_turnstile": {
@@ -120,7 +126,7 @@
    "cf-turnstile",
    "turnstile.js"
   ],
-  "evidence_repos": 52,
+  "evidence_repos": 124,
   "example_repos": [
    "D4Vinci/Scrapling",
    "Yuan1z0825/nature-skills",
@@ -135,7 +141,7 @@
    "h-captcha",
    "hcaptcha"
   ],
-  "evidence_repos": 39,
+  "evidence_repos": 98,
   "example_repos": [
    "browser-use/browser-use",
    "browser-use/browser-harness",
@@ -150,7 +156,7 @@
    "g-recaptcha",
    "grecaptcha"
   ],
-  "evidence_repos": 58,
+  "evidence_repos": 160,
   "example_repos": [
    "browser-use/browser-use",
    "Yuan1z0825/nature-skills",
@@ -164,9 +170,12 @@
    "mtcaptcha",
    "mtcv1"
   ],
-  "evidence_repos": 1,
+  "evidence_repos": 4,
   "example_repos": [
-   "botswin/BotBrowser"
+   "botswin/BotBrowser",
+   "aydinnyunus/ai-captcha-bypass",
+   "trueai-org/midjourney-proxy",
+   "2captcha/2captcha-python"
   ]
  },
  "friendly_captcha": {
@@ -175,28 +184,31 @@
    "friendly-challenge",
    "frc-captcha"
   ],
-  "evidence_repos": 4,
+  "evidence_repos": 7,
   "example_repos": [
    "seleniumbase/SeleniumBase",
    "pk910/PoWFaucet",
    "divinelabio/Argus",
-   "botswin/BotBrowser"
+   "botswin/BotBrowser",
+   "ltb-project/self-service-password"
   ]
  },
  "keycaptcha": {
   "markers": [
    "keycaptcha"
   ],
-  "evidence_repos": 1,
+  "evidence_repos": 3,
   "example_repos": [
-   "pyload/pyload"
+   "pyload/pyload",
+   "2captcha/2captcha-python",
+   "LubomirGeorgiev/cloudflare-workers-nextjs-saas-template"
   ]
  },
  "altcha": {
   "markers": [
    "altcha"
   ],
-  "evidence_repos": 9,
+  "evidence_repos": 24,
   "example_repos": [
    "dromara/Sa-Token",
    "HIllya51/LunaTranslator",
@@ -211,7 +223,7 @@
    "jigsaw",
    "\u6ed1\u5757"
   ],
-  "evidence_repos": 111,
+  "evidence_repos": 286,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -226,7 +238,7 @@
    "\u6587\u5b57\u70b9\u9009",
    "click-captcha"
   ],
-  "evidence_repos": 75,
+  "evidence_repos": 203,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -241,20 +253,27 @@
    "\u65cb\u8f6c\u9a8c\u8bc1\u7801",
    "rotcaptcha"
   ],
-  "evidence_repos": 0,
-  "example_repos": []
+  "evidence_repos": 5,
+  "example_repos": [
+   "wenlng/go-captcha",
+   "raodv/captcha",
+   "dromara/tianai-captcha",
+   "java-up-up/damai",
+   "2captcha/2captcha-python"
+  ]
  },
  "audio_captcha": {
   "markers": [
    "audio-captcha",
    "\u8bed\u97f3\u9a8c\u8bc1\u7801"
   ],
-  "evidence_repos": 4,
+  "evidence_repos": 13,
   "example_repos": [
    "bailicangdu/vue2-elm",
    "pjialin/py12306",
    "bailicangdu/node-elm",
-   "cosmicstack-labs/mercury-agent"
+   "cosmicstack-labs/mercury-agent",
+   "mojocn/base64Captcha"
   ]
  },
  "math_captcha": {
@@ -262,9 +281,13 @@
    "math-captcha",
    "\u8ba1\u7b97\u9a8c\u8bc1\u7801"
   ],
-  "evidence_repos": 1,
+  "evidence_repos": 5,
   "example_repos": [
-   "chinabugotech/hutool"
+   "chinabugotech/hutool",
+   "mojocn/base64Captcha",
+   "dromara/tianai-captcha",
+   "JaguarJack/catch-admin",
+   "SideCloudGroup/BetterForward"
   ]
  },
  "chinese_ocr": {
@@ -272,7 +295,12 @@
    "\u4e2d\u6587\u9a8c\u8bc1\u7801",
    "\u6c49\u5b57\u9a8c\u8bc1\u7801"
   ],
-  "evidence_repos": 0,
-  "example_repos": []
+  "evidence_repos": 4,
+  "example_repos": [
+   "build-admin/buildadmin",
+   "DDDMUC/dsh-free-search",
+   "fastadminnet/fastadmin",
+   "idinging/freemail"
+  ]
  }
 }

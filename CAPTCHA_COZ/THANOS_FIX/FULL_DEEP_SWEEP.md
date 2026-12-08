@@ -11,74 +11,74 @@
 | metric | value |
 |---|---|
 | universe | **1,008,272 repos** |
-| repos streamed so far | **1,424** (0.1%) |
-| — scanned fully (unique content) | 1,165 |
-| — collapsed as identical forks (dedup) | 259 |
-| evidence rows collected | 3,061 |
-| repos carrying ≥1 signal | 735 |
-| distinct signals observed | 69 |
-| elapsed | 0.6 h |
-| current rate | 2238 repos/hour |
-| projected completion | ~450 h at current rate |
+| repos streamed so far | **3,544** (0.4%) |
+| — scanned fully (unique content) | 2,964 |
+| — collapsed as identical forks (dedup) | 580 |
+| evidence rows collected | 7,420 |
+| repos carrying ≥1 signal | 2,002 |
+| distinct signals observed | 71 |
+| elapsed | 1.4 h |
+| current rate | 2489 repos/hour |
+| projected completion | ~404 h at current rate |
 
 ## Top algorithm signals (by distinct repo count)
 
 | signal | repos |
 |---|---|
-| rsa_blob | 596 |
-| trajectory | 314 |
-| bezier | 175 |
-| pow_sha256 | 114 |
-| slider_captcha | 111 |
-| tls_impersonate | 98 |
-| opencv | 97 |
-| proto_encode | 83 |
-| iframe_shadow | 79 |
-| click_captcha | 75 |
-| endpoints | 62 |
-| recaptcha | 58 |
-| cloudflare_turnstile | 52 |
-| sitekey | 46 |
-| ssim | 42 |
+| rsa_blob | 1538 |
+| trajectory | 827 |
+| bezier | 466 |
+| pow_sha256 | 325 |
+| slider_captcha | 286 |
+| opencv | 247 |
+| tls_impersonate | 240 |
+| proto_encode | 236 |
+| click_captcha | 203 |
+| iframe_shadow | 180 |
+| recaptcha | 160 |
+| endpoints | 145 |
+| sitekey | 143 |
+| cloudflare_turnstile | 124 |
+| route_fulfill | 122 |
 
 ## Family evidence table (feeds `detect_html_kb`)
 
 | family | evidence repos | top markers |
 |---|---|---|
-| slider_captcha | 111 | slider, jigsaw, 滑块 |
-| click_captcha | 75 | 点选, 文字点选, click-captcha |
-| recaptcha | 58 | google.com/recaptcha, g-recaptcha, grecaptcha |
-| cloudflare_turnstile | 52 | challenges.cloudflare.com/turnstile, cf-turnstile, turnstile.js |
-| hcaptcha | 39 | hcaptcha.com, h-captcha, hcaptcha |
-| geetest | 21 | geetest, gee-test, gt.js |
-| datadome | 11 | datadome, __ddg, ddg9 |
-| incapsula | 11 | incapsula, visid_incap, incap_ses |
-| altcha | 9 | altcha |
-| perimeterx | 7 | perimeterx, _pxhd, human-security |
-| ddddocr | 4 | ddddocr, DdddOcr |
-| arkose | 4 | arkose, funcaptcha, arkoselabs |
-| kasada | 4 | kasada, kpsdk, x-kpsdk-ct |
-| friendly_captcha | 4 | friendlycaptcha, friendly-challenge, frc-captcha |
-| audio_captcha | 4 | audio-captcha, 语音验证码 |
-| awswaf | 2 | awswaf, aws-waf, challenge.js |
-| mtcaptcha | 1 | mtcaptcha, mtcv1 |
-| keycaptcha | 1 | keycaptcha |
-| math_captcha | 1 | math-captcha, 计算验证码 |
-| rotate_captcha | 0 | rotate-captcha, 旋转验证码, rotcaptcha |
-| chinese_ocr | 0 | 中文验证码, 汉字验证码 |
+| slider_captcha | 286 | slider, jigsaw, 滑块 |
+| click_captcha | 203 | 点选, 文字点选, click-captcha |
+| recaptcha | 160 | google.com/recaptcha, g-recaptcha, grecaptcha |
+| cloudflare_turnstile | 124 | challenges.cloudflare.com/turnstile, cf-turnstile, turnstile.js |
+| hcaptcha | 98 | hcaptcha.com, h-captcha, hcaptcha |
+| geetest | 50 | geetest, gee-test, gt.js |
+| datadome | 28 | datadome, __ddg, ddg9 |
+| incapsula | 26 | incapsula, visid_incap, incap_ses |
+| altcha | 24 | altcha |
+| arkose | 21 | arkose, funcaptcha, arkoselabs |
+| perimeterx | 18 | perimeterx, _pxhd, human-security |
+| audio_captcha | 13 | audio-captcha, 语音验证码 |
+| ddddocr | 12 | ddddocr, DdddOcr |
+| awswaf | 9 | awswaf, aws-waf, challenge.js |
+| friendly_captcha | 7 | friendlycaptcha, friendly-challenge, frc-captcha |
+| kasada | 5 | kasada, kpsdk, x-kpsdk-ct |
+| rotate_captcha | 5 | rotate-captcha, 旋转验证码, rotcaptcha |
+| math_captcha | 5 | math-captcha, 计算验证码 |
+| mtcaptcha | 4 | mtcaptcha, mtcv1 |
+| chinese_ocr | 4 | 中文验证码, 汉字验证码 |
+| keycaptcha | 3 | keycaptcha |
 
 ## Most signal-dense repos scanned so far
 
 | repo | distinct signals |
 |---|---|
+| botswin/BotBrowser | 32 |
 | seleniumbase/SeleniumBase | 26 |
 | TheSmallHanCat/flow2api | 24 |
 | bunkerity/bunkerweb | 24 |
+| germondai/trawl | 23 |
+| tiantianGPU/reg-factory | 23 |
 | OneDragon-Anything/ZenlessZoneZero-OneDragon | 22 |
-| CYQawa/YunX | 20 |
-| chthollyphile/folia-major | 20 |
-| lxf746/any-auto-register | 19 |
-| Lee-xeo/Claude-Cage | 18 |
+| DanOps-1/Gpt-Agreement-Payment | 21 |
 
 ## What the KB powers
 
@@ -93,4 +93,4 @@ where the signal was actually observed — and `example_repos`, the live
 witnesses. The detector prefers high-evidence markers; zero-evidence
 entries are held back until the sweep proves them.
 
-_regenerated: 2026-12-07 23:27:42 (UTC)_
+_regenerated: 2026-12-08 00:14:56 (UTC)_
