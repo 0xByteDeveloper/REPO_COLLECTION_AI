@@ -306,3 +306,23 @@
   - Düşük kazanç nedenleri: reset kurtarma oturumu yedi; K6 state-flush sorunuyla kapsanmış oyunları retaradı; K7 '加速' gibi jenerik tek-terimler gürültü döndürdü (481 depo doğruca filtrelendi — filtre sağlıklı)
   - K7 KR CODE kazançları: 리니지 매크로 +56, 서든어택 핵 +33, 검은사막 매크로 +11 (çoğu katalogda zaten vardı)
 - DERS ALINDI: scriptler BU SEFER repoya push ediliyor (kombi4/5/6/7 + analyze_stream + analyze) — reset yenirse yeniden yazmak gerekmeyecek
+
+## Oturum 20 (2026-12-08) — K6 STATE-FLUSH KÖK NEDENİ DÜZELTİLDİ + FAZ-E BATI MMO HASADI
+
+**Katalog: 143.409 → 157.602 (+14.193 net)**
+
+### Kök neden bulundu (oturum-19'un düşük kazancının açıklaması)
+- Script `P:{oyun}`/`C:{a}+{b}`/`D:{imza}` anahtarları üretirken state `G:{oyun}|{oyun}`/`P:{a}+{b}|{a} {b}`/`CODE|{imza}` formatında işaretliyordu → 73 taranmış oyun + 69 ikili + 18 imza sessizce RETARANIYORDU.
+- Kod-dedup listesi `seen_code_repos` (768 kayıt) yerine boş `done_repos` okunuyordu.
+- REGION_GAMES listesine bulaşan 'evrende daha cok oyun' çöp sorgusu temizlendi.
+
+### Hasat (85dk paralel K6+K7)
+- Ham veri: 10.872 → 59.047 blok (+48.175 kart)
+- K6 Faz-E batı MMO'ları İLK KEZ tarandı: runescape 1000, osrs 1000, wow 1000, ffxiv 1000, gw2, albion, poe, ultima online, tibia, dofus, dreambot, tribot...
+- K7: JP/RU/VI/TR paketleri + dupe paketi (dupe 180, dupe exploit 180, item dupe, gold dupe, bug abuse 180, mmo exploit 176, infinite gold 175...) — toplam +7.180 kart
+- analyze_stream: 48.175 yeni satır → 7.261 zaten var, 38.928 yeni → +14.193 depo kataloğa (gürültü 24.735 elendi, 198 kod-kanıtlı)
+
+### Sıradaki oturum için notlar
+- K7 RCE paketi (13 sorgu: rce, rce exploit, game rce, rce cve, 0day poc, cve poc...) HENÜZ TARANMADI — 아이템 복사'da kaldı, ilk iş olsun
+- K6'da game hack language:cpp imzası 403'te takıldı; Faz A 120 band + Faz D kalan 5 imza bekliyor
+- Kombinler listesi (kombi7_state.json) JP/RU/VI sonrası EN teknik bloka geçecek
