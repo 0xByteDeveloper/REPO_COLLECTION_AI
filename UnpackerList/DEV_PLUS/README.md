@@ -37,3 +37,31 @@ Test: `bash tests/run_tests.sh` (35+) + `bash tests/devplus_tests.sh` (4/4) +
 
 Kullanım: `thanos_up decrypt|carve|unpack|plan|envanter|yontemler|graf|sss|tarama`
 + `thanos --diff` (Spinel TAM port) · `thanos --gen-sig` · `thanos --gen-yara`.
+
+---
+
+# GOD MOD SSS TIER (v3.0) — AVENGERS_PLUS_HARDCORE UNPACKER
+
+**796 depo · 24 DEEP kategorisi tamamı · satır-satır denetim** — eksik
+algoritmaların tamamı tek projede (detay: `docs/GOD_MOD_SSS_TIER_AVENGERS.md`):
+
+- `gm_crypto` — AES-128/256 (ECB/CBC/CTR) · MD5 · SHA-1/256 · HMAC · PBKDF2 ·
+  RC4 · XTEA · MT19937 · RANROT-B (RFC/FIPS vektörlü, oracle doğrulamalı)
+- `up_gm_formats(2)` — AutoIt A3X (EA05/EA06 bayt-özdeş) · EVB+aPLib · Steam
+  DRM · PyArmor v8 statik · Hermes HBC · bytenode · CRX3 · Inno/NSIS/ISc/MSI/
+  MSCF/inx · oyun biçimleri (IL2CPP/Unity/Unreal/VPK/Godot/GameMaker/RPA/
+  RGSSAD) · firmware (binwalk tablosu + uImage/boot/AVB + D-Link AES) ·
+  Android (DEX oyma+onarım + ZIP + imza bloğu) · wxapkg V1MMWX çözme · XPACK ·
+  VMP EP imzaları + PACKER_INFO + filigran · Themida merdiveni + makine-ID
+- `up_gm_js` — obfuscator.io (dizi + döndürme + base64 + RC4 statik) ·
+  p.a.c.k.e.r (radix çözümü) · JSFuck/sojson/Akamai/webpack tespitleri
+- `up_gm_detect` — de4dot ~100-obfuscator tablosu + ConfuserEx kripto sabitleri
+  + KoiVM + JVM şekilleri + Electron fuses + Mach-O cryptid + Android .so
+  tablosu → `sss` motoruna katman
+- **3 kritik hata düzeltmesi**: asar LE pickle zinciri · wxapkg mutlak-ofset
+  düzeni · DEX map_list girdi düzeni
+
+Yeni komutlar: `a3x` `evb` `steam` `pyarmor` `dex` `jsdec` `bicim` `wxadec`
+
+Testler: **51/51 GOD MOD** + 34/34 AVENGERS + 35 v4.0 + 4/4 DEV_PLUS +
+59/59 öz-denetim · 0 FP

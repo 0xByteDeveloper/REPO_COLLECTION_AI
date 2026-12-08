@@ -111,24 +111,29 @@ int main(int argc, char** argv){
   return 2; }
 EOF
 g++ -std=c++17 -I. $TB/fmt_main.cpp src/up_formats.cpp src/up_algo.cpp -o $TB/fmt_test 2>/dev/null
-# wxapkg: elle üret (0xBE + BE index)
+# wxapkg: elle üret — GERÇEK biçim (GOD MOD düzeltmesi: 0xED@13, fileCount@14,
+#   MUTLAK ofsetler, veri@14+indexLen — KillWxapkg/wux1an/7-depo teyitli)
 python3 - <<EOF
 import struct
 files = [(b"app.js", b"console.log(1);"), (b"page/home.js", b"export default {};"), (b"app.json", b'{"a":1}')]
-idx = struct.pack('>I', len(files))
+dataStart = 14
+index = struct.pack('>I', len(files))   # fileCount @14
 data = b''
-index = b''
+entries = b''
 for name, content in files:
-    off = len(data)
+    off = dataStart + len(data)          # MUTLAK (dosya başından)
     data += content
-    index += struct.pack('>I', len(name)) + name + struct.pack('>II', off, len(content))
-indexAll = struct.pack('>I', len(files)) + index
-blob = b'\xbe' + struct.pack('>I', 0x11223344) + struct.pack('>I', len(indexAll)) + struct.pack('>I', len(data)) + indexAll + data + b'\xed'
+    entries += struct.pack('>I', len(name)) + name + struct.pack('>II', off, len(content))
+indexAll = index + entries
+blob = b'\xbe' + struct.pack('>I', 0x11223344) + struct.pack('>I', len(indexAll)) \
+       + struct.pack('>I', len(data)) + b'\xed' + indexAll + data
 open('$TB/t.wxapkg','wb').write(blob)
 EOF
 [ -f $TB/fmt_test ] && $TB/fmt_test $TB/t.wxapkg w >/dev/null 2>&1 \
   && ok "wxapkg: 0xBE + BE indeks (3 dosya)" || bad "wxapkg"
-# asar: elle üret
+# asar: elle üret — GERÇEK çift chromium-Pickle LE zinciri (electron/asar disk.ts)
+#   @0 u32LE=4 · @4 headerSize=4+payloadSize · @8 payloadSize=align4(4+jsonLen)
+#   @12 jsonLen · @16 JSON(+pad) · veri @8+headerSize
 python3 - <<EOF
 import struct, json
 files = {"a.txt": b"AAA", "b/c.bin": bytes(range(64))}
@@ -137,10 +142,13 @@ for name, content in files.items():
     entries[name] = {"offset": str(len(data)), "size": str(len(content))}
     data += content
 js = json.dumps({"files": entries}, separators=(',',':'))
-pad = (-len(js)) % 4
-jsPadded = js + ' ' * pad
-hdr = struct.pack('>II', 8 + len(jsPadded), len(js))
-open('$TB/t.asar','wb').write(hdr + jsPadded.encode() + data)
+jsonLen = len(js)
+payloadSize = (4 + jsonLen + 3) & ~3
+headerSize = 4 + payloadSize
+jsPadded = js + ' ' * (payloadSize - 4 - jsonLen)
+blob = struct.pack('<I', 4) + struct.pack('<I', headerSize) + struct.pack('<I', payloadSize) \
+       + struct.pack('<I', jsonLen) + jsPadded.encode() + data
+open('$TB/t.asar','wb').write(blob)
 EOF
 [ -f $TB/fmt_test ] && $TB/fmt_test $TB/t.asar a >/dev/null 2>&1 \
   && ok "asar: BE başlık + JSON indeks (2 dosya)" || bad "asar"

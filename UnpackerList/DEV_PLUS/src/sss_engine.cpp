@@ -5,6 +5,12 @@
 // girişi kaynak depoyla ilişkilidir. Bkz. docs/GOD_MOD_SSS_TIER.md
 // ============================================================================
 #include "sss_engine.hpp"
+#include "up_gm_formats.hpp"
+#include "parsers.hpp"
+
+namespace thanos { namespace up { namespace gmd {
+    std::vector<SssMatch> detectExtras(const BinaryInfo& bin);
+}}} 
 #include "sigengine.hpp"
 #include <cstdio>
 #include <cstring>
@@ -2013,6 +2019,10 @@ SssResult SssEngine::run(const BinaryInfo& bin) {
         sss::scanUpx(cx, bin, add);
     // ---- DEEP FULL-SWEEP hasat katmanı (v5.0): 70.866 depo süpürmesi ----
     sss::scanHarvest(cx, bin, add);
+    // ---- GOD MOD SSS TIER (796-depo denetimi): de4dot/ConfuserEx/VMP-EP/Themida/
+    //      JVM/Android/Electron/Kurulum/Oyun/Firmware/PyArmor/EVB/Steam katmanı ----
+    for (auto& m : up::gmd::detectExtras(bin))
+        all.push_back(std::move(m));
 
     // ---- puanlama ----
     // kategori grupları: packer-anlamı olanlar skoru yukarı çeker
@@ -2068,6 +2078,22 @@ SssResult SssEngine::run(const Bytes& data, const std::string& fileName) {
                   bin.fmt == FileFormat::MACHO_FAT;
     bin.is64 = bin.fmt == FileFormat::PE32_PLUS || bin.fmt == FileFormat::ELF64 ||
                bin.fmt == FileFormat::MACHO64;
+    // GOD MOD: PE için TAM ayrıştırma (bölümler + EP dosya-ofseti + importlar —
+    // detectExtras'in VMP-EP/PACKER_INFO/Themida merdiveni buna dayanır)
+    if (bin.isPE) {
+        BinaryInfo full;
+        parseBinary(fileName, data, full);
+        // yalnız zenginleştirme: kalan alanlar aynı kalsın
+        bin.sections = std::move(full.sections);
+        bin.imports = std::move(full.imports);
+        bin.totalImports = full.totalImports;
+        bin.entryRva = full.entryRva;
+        bin.entryFileOff = full.entryFileOff;
+        bin.entrySection = full.entrySection;
+        bin.isDotNet = full.isDotNet;
+        bin.machine = full.machine;
+        bin.isDLL = full.isDLL;
+    }
     // ELF ayrıştırma (bölüm adları + bölüm tablosu varlığı — hafif yürüyüş)
     if (bin.isELF && data.size() >= 64) {
         uint8_t cls = data[4];

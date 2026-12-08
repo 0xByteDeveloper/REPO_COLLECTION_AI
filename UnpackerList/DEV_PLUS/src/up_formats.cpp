@@ -149,6 +149,166 @@ bool pyinstaller_extract(const uint8_t* d, size_t n, const std::string& outDir,
 // Biçim: [u32 BE: headerSize][u32 BE: jsonSize][JSON (headerSize-8, 4-bayt hizali)]
 //        + dosya verileri. JSON: {"files": {ad: {"offset": "N", "size": "M"}}}
 // (offset'ler veri bölgesi başına göre)
+// ============================================================ asar (Electron)
+// electron/asar src/disk.ts BİREBİR (v2.0'daki BE okuma hatası düzeltildi —
+// gerçek biçim: çift chromium-Pickle zinciri, LITTLE-ENDIAN):
+//   u32LE@0 == 4 (pickle#1 yük boyutu — sabit)
+//   u32LE@4  = headerSize (pickle#2 toplam boyut = 4 + align4(4 + jsonLen))
+//   u32LE@8  = payloadSize (pickle#2 yükü = align4(4 + jsonLen))
+//   u32LE@12 = jsonLen
+//   '{' @16; JSON jsonLen bayt + 4'e hizalama sıfırları
+//   VERİ BAŞLANGICI = 8 + headerSize  (tüm ofsetler buna göre)
+// girdi: {offset:"ondalık-dize", size, unpacked?, executable?, integrity?}
+namespace {
+// mini JSON çözümleyici (asar TOC için yeterli: obj/dizi/dize/sayı)
+struct AsarJson {
+    std::string src; size_t p = 0;
+    void ws() { while (p < src.size() && (src[p]==' '||src[p]=='\t'||src[p]=='\r'||src[p]=='\n')) ++p; }
+    bool str(std::string& out) {
+        ws();
+        if (p >= src.size() || src[p] != '"') return false;
+        ++p; out.clear();
+        while (p < src.size() && src[p] != '"') {
+            if (src[p] == '\\' && p + 1 < src.size()) { ++p; out.push_back(src[p]); }
+            else out.push_back(src[p]);
+            ++p;
+        }
+        if (p < src.size()) ++p;
+        return true;
+    }
+    bool num(double& out) {
+        ws(); size_t q = p;
+        if (q < src.size() && (src[q]=='-'||src[q]=='+')) ++q;
+        while (q < src.size() && isdigit((unsigned char)src[q])) ++q;
+        if (q == p) return false;
+        out = atof(src.substr(p, q - p).c_str());
+        p = q; return true;
+    }
+    void skipValue() {
+        ws();
+        if (p >= src.size()) return;
+        char c = src[p];
+        if (c == '"') { std::string s; str(s); }
+        else if (c == '{' || c == '[') {
+            char open = c, close = (c=='{' ? '}' : ']');
+            int depth = 0;
+            while (p < src.size()) {
+                if (src[p] == '"') { std::string s; str(s); continue; }
+                if (src[p] == open) ++depth;
+                else if (src[p] == close) { --depth; ++p; if (!depth) return; }
+                ++p;
+            }
+        } else while (p < src.size() && src[p]!=',' && src[p]!='}' && src[p]!=']') ++p;
+    }
+};
+// TOC yürüyüşü: {"files":{ad:{...,"files":{...}}}}
+void asarWalk(const std::string& json, size_t objStart, const std::string& dir,
+              const uint8_t* data, size_t n, size_t dataStart,
+              const std::string& outDir, AsarResult& res) {
+    AsarJson j; j.src = json; j.p = objStart;
+    j.ws();
+    if (j.p >= json.size() || json[j.p] != '{') return;
+    ++j.p;
+    while (true) {
+        j.ws();
+        if (j.p >= json.size() || json[j.p] == '}') return;
+        std::string key;
+        if (!j.str(key)) return;
+        j.ws();
+        if (j.p >= json.size() || json[j.p] != ':') return;
+        ++j.p;
+        j.ws();
+        if (key == "files" && j.p < json.size() && json[j.p] == '{') {
+            // iç dosya tablosu — özyinelemeli yürüyüş
+            size_t inner = j.p;
+            ++inner; // '{'
+            while (true) {
+                // inner: ad: değer
+                AsarJson k; k.src = json; k.p = inner;
+                k.ws();
+                if (k.p >= json.size() || json[k.p] == '}') break;
+                std::string fname;
+                if (!k.str(fname)) break;
+                k.ws();
+                if (k.p >= json.size() || json[k.p] != ':') break;
+                ++k.p;
+                k.ws();
+                size_t valStart = k.p;
+                // bu değer: dosya objesi ya da dizi — tara
+                if (k.p < json.size() && json[k.p] == '{') {
+                    // dosya objesi: offset/size/unpacked/files/integrity
+                    AsarJson v; v.src = json; v.p = valStart + 1;
+                    std::string offStr, sizeStr, note = "ok";
+                    double size = 0; bool unpacked = false, isDir = false; bool hasFiles = false;
+                    while (true) {
+                        v.ws();
+                        if (v.p >= json.size() || json[v.p] == '}') break;
+                        std::string fk;
+                        if (!v.str(fk)) break;
+                        v.ws();
+                        if (v.p >= json.size() || json[v.p] != ':') break;
+                        ++v.p;
+                        if (fk == "offset") v.str(offStr);
+                        else if (fk == "size") {
+                            // gerçek asar: size dize ya da sayı olabilir (disk.ts acceptBoth)
+                            v.ws();
+                            if (v.p < json.size() && json[v.p] == '"') v.str(sizeStr);
+                            else v.num(size);
+                        }
+                        else if (fk == "unpacked") { double x; v.num(x); unpacked = x != 0; }
+                        else if (fk == "files") { hasFiles = true; v.skipValue(); }
+                        else if (fk == "integrity") {
+                            v.skipValue();
+                            if (note == "ok") note = "bütünlük-alanı";
+                        }
+                        else v.skipValue();
+                        v.ws();
+                        if (v.p < json.size() && json[v.p] == ',') ++v.p;
+                    }
+                    std::string full = dir.empty() ? fname : dir + "/" + fname;
+                    if (hasFiles) {
+                        asarWalk(json, valStart, full, data, n, dataStart, outDir, res);
+                    } else {
+                        uint64_t off = 0;
+                        for (char c : offStr) if (isdigit((unsigned char)c)) off = off * 10 + (c - '0');
+                        if (!sizeStr.empty()) {
+                            size = 0;
+                            for (char c : sizeStr) if (isdigit((unsigned char)c)) size = size * 10 + (c - '0');
+                        }
+                        res.entries.push_back({full, uint32_t(off), uint32_t(size), note});
+                        if (unpacked) {
+                            res.entries.back().note = "unpacked (yan-dizin)";
+                        } else if (!outDir.empty() && dataStart + off + size <= n) {
+                            std::string path = outDir + (outDir.back()=='/' ? "" : "/") + full;
+                            std::error_code ec;
+                            std::filesystem::create_directories(std::filesystem::path(path).parent_path(), ec);
+                            FILE* f = fopen(path.c_str(), "wb");
+                            if (f) { fwrite(data + dataStart + off, 1, size, f); fclose(f); res.written++; }
+                            // asarmor-bloat: ofset >= 2^40 ya da ofset+boyut > veri
+                            if (off >= (1ull << 40) || size == 1073741824)
+                                res.entries.back().note = "asarmor-bloat (atlandı)";
+                        } else if (!unpacked && dataStart + off + size > n) {
+                            res.entries.back().note = "asarmor-bloat/taşma";
+                        }
+                    }
+                }
+                // sonraki anahtar
+                AsarJson nx; nx.src = json; nx.p = k.p;
+                nx.skipValue();
+                nx.ws();
+                if (nx.p < json.size() && json[nx.p] == ',') { inner = nx.p + 1; }
+                else break;
+            }
+        } else {
+            j.skipValue();
+        }
+        j.ws();
+        if (j.p < json.size() && json[j.p] == ',') ++j.p;
+        else break;
+    }
+}
+} // namespace
+
 bool asar_extract(const uint8_t* d, size_t n, const std::string& outDir,
                   AsarResult* r) {
     AsarResult dummy;
@@ -156,58 +316,23 @@ bool asar_extract(const uint8_t* d, size_t n, const std::string& outDir,
     res = AsarResult{};
     if (!outDir.empty()) { std::error_code ec; std::filesystem::create_directories(outDir, ec); }
     if (n < 16) { res.error = "cok kisa"; return false; }
-    uint32_t headerSize = getbe32(d);
-    uint32_t jsonSize = getbe32(d + 4);
-    if (headerSize < 8 || jsonSize == 0 || headerSize > n || jsonSize > headerSize) {
-        res.error = "asar basligi gecersiz"; return false;
+    // çift pickle zinciri (LE) — electron/asar disk.ts readArchiveHeaderSync
+    uint32_t p1 = rd32(d);                 // == 4
+    uint32_t headerSize = rd32(d + 4);
+    uint32_t payloadSize = rd32(d + 8);
+    uint32_t jsonLen = rd32(d + 12);
+    if (p1 != 4 || headerSize < 8 || headerSize > n || jsonLen == 0 || jsonLen > payloadSize
+        || payloadSize != ((jsonLen + 4 + 3) & ~3u) || 16 + jsonLen > n || d[16] != '{') {
+        res.error = "asar pickle zinciri gecersiz (LE kontrolu)";
+        return false;
     }
-    if ((size_t)headerSize + 8 > n) { res.error = "baslik tasma"; return false; }
-    // JSON: d+8 .. d+8+jsonSize
-    std::string json((const char*)d + 8, jsonSize);
-    size_t dataStart = headerSize;           // veri bölgesi (header blok tamami)
-    // basit JSON taramasi: "ad": {"offset": "N", "size": "M"}
-    size_t pos = 0;
-    size_t count = 0;
-    auto extractNum = [&](const std::string& key, size_t from, uint32_t* out) -> bool {
-        std::string pat = "\"" + key + "\":\"";
-        size_t p = json.find(pat, from);
-        if (p == std::string::npos) return false;
-        p += pat.size();
-        uint32_t v = 0;
-        while (p < json.size() && json[p] >= '0' && json[p] <= '9') { v = v * 10 + (json[p] - '0'); ++p; }
-        *out = v;
-        return true;
-    };
-    while (true) {
-        size_t offPos = json.find("\"offset\":\"", pos);
-        if (offPos == std::string::npos) break;
-        uint32_t off = 0, sz = 0;
-        bool ok1 = extractNum("offset", pos, &off);
-        bool ok2 = extractNum("size", pos, &sz);
-        if (!ok1 || !ok2) break;
-        // ad: onceki "ad": { kalibindan
-        size_t nameQuote = json.rfind("\":{", offPos);
-        if (nameQuote != std::string::npos) {
-            size_t s = json.rfind('"', nameQuote - 1);   // acilis tirnagi (nameQuote'in kendisi degil)
-            if (s != std::string::npos && s + 1 < nameQuote) {
-                std::string nm = json.substr(s + 1, nameQuote - s - 1);
-                if (!nm.empty()) {
-                    res.entries.push_back({nm, off, sz, "ok"});
-                    if (!outDir.empty() && off + sz <= n - dataStart) {
-                        std::string path = outDir + (outDir.back() == '/' ? "" : "/") + nm;
-                        FILE* f = fopen(path.c_str(), "wb");
-                        if (f) { fwrite(d + dataStart + off, 1, sz, f); fclose(f); res.written++; }
-                    }
-                }
-            }
-        }
-        pos = offPos + 9;
-        if (++count > 100000) break;
-    }
+    std::string json((const char*)d + 16, jsonLen);
+    size_t dataStart = 8 + headerSize;     // VERİ = 8 + headerSize (düzeltildi!)
+    asarWalk(json, 0, "", d, n, dataStart, outDir, res);
     res.ok = !res.entries.empty();
-    char buf[128];
-    snprintf(buf, sizeof buf, "baslik=%u JSON=%u veri@%zu, %zu dosya",
-             headerSize, jsonSize, dataStart, res.entries.size());
+    char buf[160];
+    snprintf(buf, sizeof buf, "pickle zinciri LE: headerSize=%u json=%u veri@%zu, %zu dosya",
+             headerSize, jsonLen, dataStart, res.entries.size());
     res.detail = buf;
     return res.ok;
 }
@@ -222,47 +347,50 @@ bool wxapkg_extract(const uint8_t* d, size_t n, const std::string& outDir,
                     WxaResult* r) {
     WxaResult dummy;
     WxaResult& res = r ? *r : dummy;
+    // ---- GOD MOD düzeltmesi (KillWxapkg/wux1an denetimi — 3 hata giderildi):
+    //   1) lastMark 0xED @13 (EOF değil!)   2) fileCount u32BE @14
+    //   3) girdi ofsetleri DOSYA BAŞINDAN MUTLAK; dataStart = 14 + indexLen
     res = WxaResult{};
     if (!outDir.empty()) { std::error_code ec; std::filesystem::create_directories(outDir, ec); }
-    if (n < 14) { res.error = "cok kisa"; return false; }
+    if (n < 18) { res.error = "cok kisa"; return false; }
     if (d[0] != 0xBE) { res.error = "0xBE magic yok"; return false; }
-    uint32_t reserved = getbe32(d + 1);
     uint32_t indexLen = getbe32(d + 5);
     uint32_t dataLen = getbe32(d + 9);
-    if (13 + indexLen > n) { res.error = "index tasma"; return false; }
-    const uint8_t* idx = d + 13;
-    const uint8_t* idxEnd = idx + indexLen;
-    if (idx + 4 > idxEnd) { res.error = "index bos"; return false; }
-    uint32_t fileCount = getbe32(idx);
-    size_t dataStart = 13 + indexLen;
-    const uint8_t* q = idx + 4;
+    bool lastOk = d[13] == 0xED;                      // @13 (eski kod EOF'a bakıyordu!)
+    if (!lastOk) { res.error = "0xED son-isaret @13 yok"; return false; }
+    if (14 + indexLen > n) { res.error = "index tasma"; return false; }
+    uint32_t fileCount = getbe32(d + 14);             // @14 (eski kod @13 okuyordu!)
+    if (fileCount > 102400) { res.error = "dosya sayisi sinir disi"; return false; }
+    size_t dataStart = 14 + indexLen;
+    const uint8_t* q = d + 18;
+    const uint8_t* idxEnd = d + 14 + indexLen;
     for (uint32_t fi = 0; fi < fileCount && q + 12 <= idxEnd; ++fi) {
         uint32_t nameLen = getbe32(q);
         q += 4;
-        if (q + nameLen + 8 > idxEnd) break;
+        if (nameLen > 1024 || q + nameLen + 8 > idxEnd) break;
         std::string name((const char*)q, nameLen);
         q += nameLen;
-        uint32_t off = getbe32(q);
+        uint32_t off = getbe32(q);        // MUTLAK (dosya başından!)
         uint32_t sz = getbe32(q + 4);
         q += 8;
-        if (off + sz > dataLen || dataStart + off + sz > n) {
+        if (off < dataStart || off + sz > n || sz > 10 * 1024 * 1024) {
             res.entries.push_back({name, off, sz, "tasma"});
             continue;
         }
         res.entries.push_back({name, off, sz, "ok"});
         if (!outDir.empty()) {
             std::string path = outDir + (outDir.back() == '/' ? "" : "/") + name;
+            std::error_code ec;
+            std::filesystem::create_directories(std::filesystem::path(path).parent_path(), ec);
             FILE* f = fopen(path.c_str(), "wb");
-            if (f) { fwrite(d + dataStart + off, 1, sz, f); fclose(f); res.written++; }
+            if (f) { fwrite(d + off, 1, sz, f); fclose(f); res.written++; }   // MUTLAK
         }
     }
     res.ok = !res.entries.empty();
     char buf[128];
-    snprintf(buf, sizeof buf, "index=%u veri=%u, %zu dosya (0xED=%s)",
-             indexLen, dataLen, res.entries.size(),
-             (n >= 13 + indexLen + dataLen && d[13 + indexLen + dataLen] == 0xED) ? "evet" : "hayir");
+    snprintf(buf, sizeof buf, "index=%u veri=%u 0xED@13=evet, %zu dosya (mutlak ofset)",
+             indexLen, dataLen, res.entries.size());
     res.detail = buf;
-    (void)reserved;
     return res.ok;
 }
 

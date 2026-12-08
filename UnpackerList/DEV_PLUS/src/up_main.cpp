@@ -11,14 +11,25 @@
 #include "up_engine.hpp"
 #include "up_crypt.hpp"
 #include "up_carve.hpp"
+#include "up_gm_formats.hpp"
+#include <memory>
 #include <cstdio>
 #include <cstring>
 #include <sys/stat.h>
+#include <filesystem>
 
 namespace thanos { namespace sssselftest { int run(); } }
 
 using namespace thanos;
 using namespace thanos::up;
+
+// ---- GOD MOD köprüleri (gm ad-alanı basitleştirmesi)
+static bool dex_repair_wrap(Bytes& dex) { return up::gm::dex_repair(dex); }
+static std::string android_packer_wrap(const uint8_t* d, size_t n) { return up::gm::android_packer_from_dex(d, n); }
+struct JsDetW { const char* engine; const char* detail; int conf; };
+static std::vector<JsDetW> gmjs_detect_wrap(const uint8_t* d, size_t n);
+struct JsDeobfW { bool ok = false; std::string engine, detail; size_t decodedCalls = 0; std::string output; };
+static JsDeobfW gmjs_deobf_wrap(const uint8_t* d, size_t n);
 
 static void usage() {
     printf("THANOS_PLUS_HARDCORE_FULL_CPP — AVENGERS_PLUS_HARDCORE (DEV_PLUS v2.0)\n");
@@ -32,6 +43,15 @@ static void usage() {
     printf("  unpack <dosya> [-o DIZIN] [--yontem N]   GERÇEK açma (statik yollar)\n");
     printf("  decrypt <dosya> [-o dosya]      şifreli-PE KPA deşifresi (XOR/ADD/SUB klen 1-20)\n");
     printf("  carve <dosya> [-o DIZIN]        gömülü nesne çıkarma (18+11 magic, boyut çözücülü)\n");
+    printf("GOD MOD biçim motorları (796-depo denetimi):\n");
+    printf("  a3x <dosya> [-o DIZIN]          AutoIt A3X (EA05/EA06, MT19937/RANROT-B + LZSS)\n");
+    printf("  evb <dosya> [-o DIZIN]          Enigma Virtual Box (VFS + aPLib + parçalı)\n");
+    printf("  steam <dosya>                   Steam DRM incelemesi (SteamXor/XTEA/AES anahtarları)\n");
+    printf("  pyarmor <dosya> <runtime> [-o D] PyArmor v8 statik açma (PY0 + AES-CTR)\n");
+    printf("  dex <dosya> [-o DIZIN] [--derin] DEX oyma + onarım (map_list + SHA1/adler)\n");
+    printf("  jsdec <dosya>                   JS deobfuscation (obfuscator.io/p.a.c.k.e.r statik)\n");
+    printf("  biçim <dosya>                   biçim kimliği (oyun/kurulum/firmware/HBC/CRX3)\n");
+    printf("  wxadec <dosya> <wxid> [-o dosya] PC wxapkg AES-256-CBC çözme (V1MMWX)\n");
     printf("  yontemler <dosya>               bu tespit için seçilebilir yöntemler\n");
     printf("  graf                            bilgi grafi istatistikleri\n");
     printf("  ozdenetim                       öz-denetim paketi\n");
@@ -133,6 +153,191 @@ int main(int argc, char** argv) {
         auto tools = inventoryFor(arg);
         printf("%s", inventoryReportText(tools, arg).c_str());
         return 0;
+    }
+    // ================= GOD MOD biçim motorları =================
+    if (cmd == "a3x" && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        std::string outDir;
+        for (int i = 3; i < argc; ++i) if (!strcmp(argv[i], "-o") && i + 1 < argc) outDir = argv[++i];
+        gm::A3xResult r;
+        bool ok = gm::a3x_extract(data.data(), data.size(), outDir, &r);
+        printf("%s: %s\n", ok ? "AÇILDI" : "HATA", ok ? r.detail.c_str() : r.error.c_str());
+        printf("  %zu kayıt, %zu dosya yazıldı\n", r.files.size(), r.written);
+        for (auto& f : r.files) {
+            printf("  %-6s %-40s %8zu bayt%s\n", f.isScript ? "BETİK" : "DOSYA",
+                   f.path.substr(0, 40).c_str(), f.data.size(),
+                   f.compressed ? " (LZSS çözüldü)" : "");
+        }
+        return ok ? 0 : 1;
+    }
+    if (cmd == "evb" && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        std::string outDir;
+        for (int i = 3; i < argc; ++i) if (!strcmp(argv[i], "-o") && i + 1 < argc) outDir = argv[++i];
+        gm::EvbResult r;
+        bool ok = gm::evb_extract(data.data(), data.size(), outDir, &r);
+        printf("%s: %s\n", ok ? "AÇILDI" : "HATA", ok ? r.detail.c_str() : r.error.c_str());
+        printf("  %zu dosya (%zu aPLib ile çözüldü), %zu yazıldı\n",
+               r.files.size(), r.decompressed, r.written);
+        return ok ? 0 : 1;
+    }
+    if (cmd == "steam" && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        gm::SteamResult r;
+        bool ok = gm::steam_unpack(data.data(), data.size(), &r);
+        printf("%s\n", ok ? r.detail.c_str() : r.error.c_str());
+        if (ok) {
+            printf("  appId=%u  OEP=0x%llx  payload=%zu bayt\n", r.appId,
+                   (unsigned long long)r.oep, r.payload.size());
+        }
+        return ok ? 0 : 1;
+    }
+    if (cmd == "pyarmor" && argc >= 4) {
+        Bytes data, rt;
+        if (!loadFile(argv[2], data) || !loadFile(argv[3], rt)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        std::string outDir;
+        for (int i = 4; i < argc; ++i) if (!strcmp(argv[i], "-o") && i + 1 < argc) outDir = argv[++i];
+        gm::PyArmorResult r;
+        bool ok = gm::pyarmor_v8_unpack(data.data(), data.size(), rt, outDir, &r);
+        printf("%s: %s\n", ok ? "AÇILDI" : "HATA", ok ? r.detail.c_str() : r.error.c_str());
+        if (ok) printf("  %zu blob, %zu dosya yazıldı (marshal akışları)\n", r.blobs, r.written);
+        return ok ? 0 : 1;
+    }
+    if (cmd == "dex" && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        std::string outDir;
+        bool deep = false;
+        for (int i = 3; i < argc; ++i) {
+            if (!strcmp(argv[i], "-o") && i + 1 < argc) outDir = argv[++i];
+            else if (!strcmp(argv[i], "--derin") || !strcmp(argv[i], "--deep")) deep = true;
+        }
+        std::vector<gm::DexHit> hits;
+        gm::dex_carve(data.data(), data.size(), hits, deep);
+        printf("DEX oyma: %zu aday\n", hits.size());
+        std::error_code ec;
+        if (!outDir.empty()) std::filesystem::create_directories(outDir, ec);
+        for (size_t i = 0; i < hits.size() && i < 64; ++i) {
+            auto& h = hits[i];
+            Bytes dex(data.begin() + h.off, data.begin() + h.off + (h.size ? h.size : 0x70));
+            if (h.size && dex_repair_wrap(dex))
+                printf("  @%-8zu %8zu bayt  %s [ONARILDI]  %s\n", h.off, h.size,
+                       h.mapValid ? "map ✓" : "map ✗", android_packer_wrap(data.data() + h.off, data.size() - h.off).c_str());
+            else
+                printf("  @%-8zu %8zu bayt  %s  %s\n", h.off, h.size,
+                       h.mapValid ? "map ✓" : "map ✗", h.note.c_str());
+            if (!outDir.empty() && h.size) {
+                char nm[64]; snprintf(nm, sizeof nm, "dex_%zu.dex", i);
+                FILE* f = fopen((outDir + "/" + nm).c_str(), "wb");
+                if (f) { fwrite(dex.data(), 1, dex.size(), f); fclose(f); }
+            }
+        }
+        std::string apkDet;
+        if (gm::apk_sigblock(data.data(), data.size(), &apkDet))
+            printf("APK imza bloğu: %s\n", apkDet.c_str());
+        std::vector<gm::ZipEntry> zes;
+        std::string zdet;
+        if (gm::zip_parse(data.data(), data.size(), zes, &zdet)) {
+            printf("ZIP: %s\n", zdet.c_str());
+            size_t dexN = 0, soN = 0;
+            for (auto& e : zes) {
+                if (e.name.size() > 4 && e.name.compare(e.name.size()-4, 4, ".dex") == 0) ++dexN;
+                if (e.name.size() > 3 && e.name.compare(e.name.size()-3, 3, ".so") == 0) ++soN;
+            }
+            printf("  %zu .dex · %zu .so girdisi\n", dexN, soN);
+        }
+        return !hits.empty() || !zes.empty() ? 0 : 1;
+    }
+    if (cmd == "jsdec" && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        // tespit tablosu
+        for (auto& t : gmjs_detect_wrap(data.data(), data.size()))
+            printf("TESPIT %-24s güven=%d  %s\n", t.engine, t.conf, t.detail);
+        auto r = gmjs_deobf_wrap(data.data(), data.size());
+        if (r.ok) {
+            printf("ÇÖZÜM: %s — %s\n", r.engine.c_str(), r.detail.c_str());
+            printf("  %zu çağrı çözüldü, çıktı %zu bayt\n", r.decodedCalls, r.output.size());
+            for (size_t i = 0; i < r.output.size() && i < 400; ++i) putchar(r.output[i]);
+            printf("\n");
+        } else printf("statik çözüm yolu yok (tespit tablosuna bakın)\n");
+        return r.ok ? 0 : 1;
+    }
+    if ((cmd == "bicim" || cmd == "format") && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        printf("== Biçim kimliği (GOD MOD — 796-depo algoritmaları) ==\n");
+        std::string det;
+        gm::GameResult g;
+        if (gm::game_detect(data.data(), data.size(), &g))
+            printf("  OYUN   : %s — %s\n", g.family.c_str(), g.detail.c_str());
+        gm::FwResult f;
+        if (gm::fw_detect(data.data(), data.size(), &f))
+            printf("  IOT    : %s — %s\n", f.format.c_str(), f.detail.c_str());
+        gm::InnoResult inno;
+        if (gm::inno_detect(data.data(), data.size(), &inno))
+            printf("  KURULUM: Inno Setup %s (%s) %s\n", inno.version.c_str(), inno.unicode.c_str(), inno.detail.c_str());
+        gm::NsisResult nsis;
+        if (gm::nsis_detect(data.data(), data.size(), &nsis))
+            printf("  KURULUM: NSIS (%s)\n", nsis.detail.c_str());
+        gm::IscResult isc;
+        if (gm::isc_detect(data.data(), data.size(), &isc))
+            printf("  KURULUM: InstallShield CAB %s\n", isc.detail.c_str());
+        gm::MsiResult msi;
+        if (gm::msi_cfb_detect(data.data(), data.size(), &msi))
+            printf("  KURULUM: MSI %s\n", msi.detail.c_str());
+        if (gm::inx_detect(data.data(), data.size(), &det))
+            printf("  KURULUM: InstallShield InstallScript %s\n", det.c_str());
+        gm::HbcResult hbc;
+        if (gm::hbc_detect(data.data(), data.size(), &hbc))
+            printf("  HERMES : %s (SHA1 altbilgi: %s)\n", hbc.detail.c_str(),
+                   hbc.sha1FooterValid ? "doğrulandı" : "yok/hatalı");
+        if (gm::bytenode_detect(data.data(), data.size(), &det))
+            printf("  NODE   : %s\n", det.c_str());
+        if (gm::crx3_detect(data.data(), data.size(), &det))
+            printf("  CRX    : %s\n", det.c_str());
+        gm::RepkgResult rr;
+        if (gm::repkg_detect(data.data(), data.size(), &rr))
+            printf("  WALLP. : %s\n", rr.detail.c_str());
+        std::string mdet;
+        if (gm::mscf_detect(data.data(), data.size(), &mdet))
+            printf("  KABIN  : %s\n", mdet.c_str());
+        if (gm::avb_detect(data.data(), data.size(), &mdet))
+            printf("  ANDROID: %s\n", mdet.c_str());
+        if (gm::steam_detect(data.data(), data.size()))
+            printf("  STEAM  : Steam DRM (.bind)\n");
+        if (gm::a3x_detect(data.data(), data.size()))
+            printf("  AUTOIT : A3X imzası\n");
+        std::string var;
+        if (gm::evb_detect(data.data(), data.size(), &var))
+            printf("  EVB    : Enigma Virtual Box (%s)\n", var.c_str());
+        if (gm::pyarmor_v8_detect(data.data(), data.size()))
+            printf("  PYARMOR: v8 PY0 blob\n");
+        if (data.size() >= 8 && memcmp(data.data(), "V1MMWX", 6) == 0)
+            printf("  WXAPKG : PC şifreli (V1MMWX) — wxadec <dosya> <wxid> ile çözün\n");
+        std::vector<gm::DexHit> dh;
+        if (gm::dex_carve(data.data(), data.size(), dh))
+            printf("  DEX    : %zu aday (dex komutu ile oyma yapın)\n", dh.size());
+        return 0;
+    }
+    if (cmd == "wxadec" && argc >= 4) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        std::string out;
+        for (int i = 4; i < argc; ++i) if (!strcmp(argv[i], "-o") && i + 1 < argc) out = argv[++i];
+        gm::WxaDecryptResult r;
+        bool ok = gm::wxapkg_pc_decrypt(data.data(), data.size(), argv[3], &r);
+        printf("%s\n", ok ? "ÇÖZÜLDÜ: V1MMWX AES-256-CBC + XOR kuyruk" : r.error.c_str());
+        if (ok) {
+            if (out.empty()) out = std::string(argv[2]) + ".dec.wxapkg";
+            FILE* f = fopen(out.c_str(), "wb");
+            if (f) { fwrite(r.plain.data(), 1, r.plain.size(), f); fclose(f); }
+            printf("  %zu bayt -> %s (artık unpack ile açılabilir)\n", r.plain.size(), out.c_str());
+        }
+        return ok ? 0 : 1;
     }
     if (cmd == "unpack" && argc >= 3) {
         Bytes data;
@@ -272,4 +477,24 @@ int main(int argc, char** argv) {
     }
     usage();
     return 1;
+}
+
+
+// ---- GOD MOD köprü uygulamaları (up_gm_js.cpp arayüzü)
+namespace thanos { namespace up { namespace gmjs {
+    struct JsDetect { const char* engine; const char* detail; int conf; };
+    std::vector<JsDetect> js_detect(const uint8_t* d, size_t n);
+    struct JsDeobfResult { bool ok = false; std::string engine, detail; size_t decodedCalls = 0; std::string output; };
+    JsDeobfResult js_deobfuscate(const uint8_t* d, size_t n);
+}}}
+static std::vector<JsDetW> gmjs_detect_wrap(const uint8_t* d, size_t n) {
+    std::vector<JsDetW> out;
+    for (auto& t : up::gmjs::js_detect(d, n)) out.push_back({t.engine, t.detail, t.conf});
+    return out;
+}
+static JsDeobfW gmjs_deobf_wrap(const uint8_t* d, size_t n) {
+    auto r = up::gmjs::js_deobfuscate(d, n);
+    JsDeobfW w; w.ok = r.ok; w.engine = r.engine; w.detail = r.detail;
+    w.decodedCalls = r.decodedCalls; w.output = r.output;
+    return w;
 }
