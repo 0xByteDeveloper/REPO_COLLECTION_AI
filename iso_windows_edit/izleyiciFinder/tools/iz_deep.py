@@ -1184,6 +1184,11 @@ def merge(min_n=None, dry=False):
             db["registry"][i] = None    # onarım sonrası çift kayıt — tekle
             continue
         seen_repaired.add(k)
+        # 0c) gürültü: HKCR kabuk menüsü/uygulama ilişkisi ince ayarları
+        #     (runas menüsü, photoviewer CLSID...) — telemetri DEĞİL, kan emici listesine girmez
+        if row.get("hive") == "HKCR" and re.search(r"(?i)\\shell\\|^Applications\\|photoviewer", row.get("path", "")):
+            db["registry"][i] = None
+            continue
     db["registry"] = [r for r in db["registry"] if r is not None]
     # 1) mevcut satırlara cat etiketi işle (SubscribedContent-NNN gibi önceki
     #    genel hasattan gelmiş olanlar dahil)

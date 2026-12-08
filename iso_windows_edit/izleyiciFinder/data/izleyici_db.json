@@ -16,9 +16,9 @@
    "net_classification"
   ],
   "deep_analysis": {
-   "repos_scanned": 94554,
-   "lines_scanned": 495352704,
-   "findings": 2439139
+   "repos_scanned": 300,
+   "lines_scanned": 526038947,
+   "findings": 2632350
   }
  },
  "services": [
@@ -18431,7 +18431,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Cortana ana şalteri — politika düzeyi",
-   "repos": 0
+   "repos": 1
   },
   {
    "hive": "HKLM",
@@ -18537,7 +18537,7 @@
    "good": "0",
    "why": "Zaman Çizelgesi/Etkinlik akışı — hangi dosyayı ne zaman açtığın Microsoft hesabına",
    "cat": "gizlilik",
-   "repos": 1
+   "repos": 3
   },
   {
    "hive": "HKLM",
@@ -26383,28 +26383,6 @@
    "repos": 2
   },
   {
-   "hive": "HKCR",
-   "path": "*\\shell\\runas",
-   "value": "NoWorkingDirectory",
-   "type": "sz",
-   "good": "",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCR",
-   "path": "*\\shell\\runas\\command",
-   "value": "IsolatedCommand",
-   "type": "sz",
-   "good": "cmd.exe",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
    "hive": "HKCU",
    "path": "Control Panel\\Desktop",
    "value": "DpiScalingVer",
@@ -26430,28 +26408,6 @@
    "hive": "HKCU",
    "path": "Control Panel\\Desktop",
    "value": "LogPixels",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCR",
-   "path": "Directory\\shell\\runas",
-   "value": "NoWorkingDirectory",
-   "type": "dword",
-   "good": "0",
-   "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCR",
-   "path": "Directory\\shell\\runas\\command",
-   "value": "IsolatedCommand",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -34179,17 +34135,6 @@
    "type": "dword",
    "good": "1",
    "family": "topluluk",
-   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
-   "deep": true,
-   "repos": 2
-  },
-  {
-   "hive": "HKCR",
-   "path": "Applications\\photoviewer.dll\\shell\\open\\DropTarget",
-   "value": "Clsid",
-   "type": "sz",
-   "good": "{FFE2A43C-56B9-4bf5-9A79-CC6D428",
-   "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2

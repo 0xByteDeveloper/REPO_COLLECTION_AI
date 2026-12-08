@@ -87,8 +87,26 @@ Uretim: 2026-12-08 03:28:25 | Kaynak: GitHub Search API | Depo: REPO_COLLECTION_
 | Tespit (provenance'li) | **2,054,877** |
 | Konsensus tavanlari | DiagTrack 677 repo · dmwappushservice 503 · wuauserv 498 |
 
-izleyiciFinder DB v2.0.0 uretimi: **928 servis · 1,540 gorev · 1,758 registry ·
+izleyiciFinder DB v2.0.0 uretimi: **928 servis · 1,540 gorev · 1,662+ registry ·
 63 ETW · 255 surucu · 12,049 alan adi · 900 appx · 44 surec**
--> `bul --demo` **3,493 kan emici** · `bul --temiz` **100/100 (TUM KAN EMICILER KAPALI)**
 
-Maraton faz-2 (skor >=10, 153,255 repo) ayni oturumda suruyor.
+## x4 KATMAN — kimlik avi (GDID) + reklam + gizlilik + port (2026-12-08)
+
+FAZ-5 sonrasi kritik metrik duzeltmesi: `good` alani dizge olarak kalınca demo
+karsilastirmasi 1,600+ kayit defteri bulgusunu sessizce TEMIZ saniyordu.
+`get_long_any` (dizge/sayi polimorf) ile duzeltildi:
+
+- **`bul --demo` (vanilla Windows): 5,345 kan emici** (3,493 degil — durust metrik)
+- `bul --temiz`: **0 kan emici · 100/100 (TUM KAN EMICILER KAPALI)**
+
+Yeni katmanlar: **6 kimlik bilgisi** (GDID/Reklam Kimligi, MachineGuid, SQM ID,
+UserAssist, Insider, ProductId) + **11 port bilgisi** (7680 DoSvc P2P, 3544
+Teredo, 5355 LLMNR, 1900 SSDP, 5357 WSD, 137 NetBIOS, 5228 Google FCM...) +
+registry `cat` etiketleri (kimlik/reklam/gizlilik — 37+ anahtar: AdvertisingInfo,
+CloudContent 4'lusu, SubscribedContent slotlari, Spotlight, BingSearch, Cortana,
+ActivityFeed, Recall/WindowsAI, Copilot, OnlineSpeech, ink/text toplama,
+Start_TrackProgs, WiFi Sense, konum).
+
+Re-scan maratoni: bulgu uretmis **10,745 repo** yeni motorla (x4 + lazy parser
++ onarim) yeniden taraniyor — konsensus sayaclari gercek degerlerine oturur.
+Tier-2 (skor >=10) kuyrugu sonrasi devam eder.
