@@ -334,3 +334,10 @@
 - KOMBI-4 tur-3: +4.533 (23 sorgu, 90dk bütçe doldu)
 - HAM VERİ: 3.330 sorgu-blok (572MB+); analyze_stream OOM'suz çalıştı
 - Katalog ve deliverable'lar bu kapanışta yenilendi
+
+## [OTURUM 17] 2026-12-08T10:00Z — SANDBOX RESET KURTARMA + DUPE/EXPLOIT/BUG/GLITCH CODE DALGASI
+- SANDBOX RESET: süreçler ölmüş, github_raw/ boşalmış, .secrets silinmiş → kurtarma: re-clone 1.6G, token restore, ham veri split parçalardan birleşti (3.584 blok / 784MB)
+- K7'ye 36 yeni terim: dupe/exploit/bug/glitch × CN(漏洞利用/复制/无限刷)/KR(버그 악용/복사)/JP(バグ/複製/増殖)/RU(дюп/багоюз)/VI/TR/EN
+- K7 CODE bu oturum: +1.321+ (破解 180, 修改器 165, 游戏脚本 180, 透视 143...) — CN kod-kanıtlı bantlar dolu dolu getiriyor
+- K6 Faz-B oyun adları: +11.478 (ngọc rồng 87, cửu long 36 — VI oyun adları hasat ediliyor)
+- catalog.json artık 58MB → GitHub 50MB uyarısı; sonraki push'ta split edilecek (bu oturum katalog split'i yapılmadı — ham veri split'i güncellendi)
