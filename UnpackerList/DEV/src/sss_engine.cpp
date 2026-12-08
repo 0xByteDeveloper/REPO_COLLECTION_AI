@@ -5,9 +5,24 @@
 // girişi kaynak depoyla ilişkilidir. Bkz. docs/GOD_MOD_SSS_TIER.md
 // ============================================================================
 #include "sss_engine.hpp"
+#include "sigengine.hpp"
 #include <cstdio>
 #include <cstring>
 #include <cstdlib>
+#include <mutex>
+#include <memory>
+#include <unordered_set>
+#include <string>
+#ifndef _WIN32
+#include <unistd.h>
+#else
+#include <windows.h>
+#endif
+
+// DEEP FULL-SWEEP hasat tablosu — thanos_pipe harvest-build üretir
+// (70.866 deponun satır-satır süpürülmesinden çıkarılan yeni packer
+//  belirteçleri; her satır ≥2 farklı depoda teyitli)
+#include "../signatures/harvest_names.inc"
 
 namespace thanos {
 namespace sss {
@@ -1370,6 +1385,15 @@ static void scanZipLayer(const ScanCtx& cx, Adder add) {
 static void scanStandalone(const ScanCtx& cx, const std::string& fileName, Adder add) {
     const uint8_t* d = cx.d; size_t n = cx.n;
 
+    // ---- Virbox Protector (SenseShield) — şifreli APK/DEX kabuğu ----
+    // DEEP full-sweep keşfi (v5.0): hulunba/virbox-vmp-reversing raporu —
+    // Virbox korumalı paket 16-bayt SABİT başlıkla başlar (keystream tablosu
+    // 0x58+0x86*i ile üretilir; dosya gövdesi XOR-şifreli ZIP).
+    if (n >= 32 && memcmp(d, "\x7B\xFF\x4B\x99\x09\x85\x08\x67\xE5\x21\xF6\x73\xCE\x09\xDF\x5A", 16) == 0)
+        add("DRX", "Virbox Protector (SenseShield)", "şifreli APK kabuğu", 97,
+            "16-bayt sabit Virbox başlığı @+0 (7B FF 4B 99 ... CE 09 DF 5A)",
+            "hulunba/virbox-vmp-reversing (DEEP full-sweep)", 0);
+
     // ---- DEX / ODEX / cdex ----
     if (n >= 0x70 && memcmp(d, "dex\n", 4) == 0) {
         std::string ver;
@@ -1751,10 +1775,203 @@ static void scanTextJs(const ScanCtx& cx, Adder add) {
 } // namespace thanos
 
 namespace thanos {
+namespace sss {
 
 // ===========================================================================
-// SssEngine::run — GOD MOD yönlendirici
+// DEEP FULL-SWEEP HARVEST katmanı [HRV] — v5.0
+//   70.866 deponun tamamının satır-satır süpürülmesinden hasat edilen:
+//     1. harvest_master.sig — yeni imzalar (YARA + userdb kökenli, dedup'lu)
+//     2. kHarvestNames     — yeni packer belirteçleri (≥2 depo teyitli)
+//   Her eşleşme kaynak depoyu ve teyit sayısını kanıt olarak taşır.
 // ===========================================================================
+
+// harvest_master.sig yol çözümleme (exe-dizini + cwd — main.cpp mantığı)
+static std::string harvestDbCandidates() {
+    std::vector<std::string> dirs;
+    {
+        char buf[1024] = {0};
+#ifdef _WIN32
+        DWORD n = GetModuleFileNameA(nullptr, buf, sizeof buf - 1);
+        (void)n;
+#else
+        ssize_t n = readlink("/proc/self/exe", buf, sizeof buf - 1);
+        if (n > 0) buf[n] = 0; else buf[0] = 0;
+#endif
+        std::string a = buf;
+        size_t s = a.find_last_of("/\\");
+        if (s != std::string::npos) dirs.push_back(a.substr(0, s) + "/signatures");
+    }
+    dirs.push_back("./signatures");
+    dirs.push_back("../signatures");
+    for (auto& d : dirs) {
+        std::string p = d + "/harvest_master.sig";
+        FILE* f = fopen(p.c_str(), "rb");
+        if (f) { fclose(f); return p; }
+    }
+    return std::string();
+}
+
+// Tembel yüklenen harvest imza motoru (thread-safe, bir kez)
+static SigEngine* harvestEngine(size_t* sigCount = nullptr) {
+    static SigEngine* eng = nullptr;
+    static size_t count = 0;
+    static std::once_flag once;
+    std::call_once(once, [] {
+        std::string p = harvestDbCandidates();
+        if (p.empty()) return;
+        eng = new SigEngine();
+        int n = eng->load(p);
+        if (n < 0) { delete eng; eng = nullptr; }
+        else count = (size_t)n;
+    });
+    if (sigCount) *sigCount = count;
+    return eng;
+}
+
+// aile adı → DEEP kategori kodu (harvest imza adı öneklerinden)
+static const char* harvestCat(const std::string& fam) {
+    static const struct { const char* fam; const char* cat; } M[] = {
+        {"VMProtect", "VMP"}, {"Themida", "THM"}, {"WinLicense", "THM"},
+        {"Enigma", "ENG"}, {"ConfuserEx", "CFX"}, {"Eazfuscator", "EAZ"},
+        {".NET Reactor", "NTR"}, {"SmartAssembly", "SMA"}, {"de4dot", "D4"}, {"dnSpy", "D4"},
+        {"UPX", "UPX"}, {"ASPack", "KPE"}, {"ASProtect", "KPE"}, {"Armadillo", "KPE"},
+        {"EXECryptor", "KPE"}, {"PECompact", "KPE"}, {"Petite", "KPE"}, {"tElock", "KPE"},
+        {"MPRESS", "KPE"}, {"NSPack", "KPE"}, {"Upack", "KPE"}, {"FSG", "KPE"}, {"MEW", "KPE"},
+        {"MoleBox", "KPE"}, {"NeoLite", "KPE"}, {"PELock", "KPE"}, {"SVKP", "KPE"},
+        {"PESpin", "KPE"}, {"StarForce", "KPE"}, {"SafeDisc", "KPE"}, {"SecuROM", "KPE"},
+        {"HackShield", "KPE"}, {"Obsidium", "KPE"}, {"ZProtect", "KPE"}, {"ACProtect", "KPE"},
+        {"WWPack", "KPE"}, {"PEBundle", "KPE"}, {"PEPack", "KPE"}, {"RLPack", "KPE"},
+        {"EPack", "KPE"}, {"XPack", "KPE"}, {"VPacker", "KPE"}, {"Yoda", "KPE"},
+        {"JDPack", "KPE"}, {"LZMA", "KPE"}, {"LZMAT", "KPE"}, {"Agile.NET", "D4"},
+        {"Babel", "D4"}, {"Goliath", "D4"}, {"Dotfuscator", "D4"}, {"Crypto Obfuscator", "D4"},
+        {"Spices", "D4"}, {"Xenocode", "D4"}, {"CodeVeil", "D4"}, {"DNGuard", "D4"},
+        {"ILProtector", "D4"}, {"MaxtoCode", "D4"}, {"Yano", "D4"}, {"Obfuscar", "D4"},
+        {"PyInstaller", "PYC"}, {"PyArmor", "PYC"}, {"py2exe", "PYC"}, {"Nuitka", "PYC"},
+        {"Electron", "ASR"}, {"ASAR", "ASR"}, {"bytenode", "ASR"}, {"Hermes", "ASR"},
+        {"V8 JSC", "ASR"}, {"JSFuck", "JS"}, {"obfuscator.io", "JS"}, {"jjencode", "JS"},
+        {"aaencode", "JS"}, {"Dean Edwards", "JS"}, {"webpack", "JS"},
+        {"Java Class", "JVM"}, {"Allatori", "JVM"}, {"Zelix", "JVM"}, {"ProGuard", "JVM"},
+        {"DashO", "JVM"}, {"Stringer", "JVM"},
+        {"DEX", "DRX"}, {"ODEX", "DRX"}, {"APK", "DRX"}, {"dex2jar", "DRX"}, {"DexHunter", "DRX"},
+        {"360 Jiagu", "DRX"}, {"Bangcle", "DRX"}, {"Ijiami", "DRX"}, {"Tencent Legu", "DRX"},
+        {"Baidu", "DRX"}, {"Yidun", "DRX"}, {"Dingxiang", "DRX"}, {"Nagain", "DRX"},
+        {"Mobisec", "DRX"}, {"PayEgis", "DRX"}, {"Alibaba", "DRX"}, {"Android Jiagu", "DRX"},
+        {"AutoIt", "A3X"}, {"AutoHotKey", "A3X"},
+        {"NSIS", "KUR"}, {"Inno Setup", "KUR"}, {"InstallShield", "KUR"}, {"MSI", "KUR"},
+        {"SFX", "KUR"}, {"Wise", "KUR"}, {"7-Zip SFX", "KUR"}, {"WinRAR SFX", "KUR"},
+        {"wxapkg", "WXA"}, {"WeChat", "WXA"},
+        {"TRX", "IOT"}, {"U-Boot", "IOT"}, {"SquashFS", "IOT"}, {"CramFS", "IOT"},
+        {"JFFS2", "IOT"}, {"YAFFS", "IOT"}, {"Binwalk", "IOT"},
+        {"Unity", "OYN"}, {"RenPy", "OYN"}, {"RPG Maker", "OYN"}, {"Godot", "OYN"}, {"Unreal", "OYN"},
+        {"Unknown Crypter", "KPE"}, {"Unknown Packer", "KPE"}, {"Unknown Protector", "KPE"},
+        {"Unknown Obfuscator", "JS"}, {"SFX Archive", "KUR"},
+    };
+    for (auto& m : M)
+        if (fam.compare(0, strlen(m.fam), m.fam) == 0) return m.cat;
+    return "SRB";
+}
+
+// ---------------------------------------------------------------------------
+// Hasat belirteç FP dura-listesi (harvest_build.cpp TOKEN_STOP ile aynı)
+// ---------------------------------------------------------------------------
+static std::unordered_set<std::string>& sssTokenStop() {
+    static std::unordered_set<std::string> s;
+    return s;
+}
+
+static void scanHarvest(const ScanCtx& cx, const BinaryInfo& bin, Adder add) {
+    // ---- 1) imza katmanı: harvest_master.sig ------------------------------
+    size_t hsCount = 0;
+    SigEngine* eng = harvestEngine(&hsCount);
+    if (eng && hsCount) {
+        std::vector<Match> ms;
+        if (bin.entryFileOff != (uint64_t)-1)
+            ms = eng->matchEP(bin);
+        if (ms.size() < 24) {
+            auto full = eng->matchFullFile(bin, 32 * 1024 * 1024);
+            for (auto& m : full) {
+                bool dup = false;
+                for (auto& e : ms) if (e.name == m.name) { dup = true; break; }
+                if (!dup) ms.push_back(m);
+                if (ms.size() >= 24) break;
+            }
+        }
+        if (ms.size() > 24) ms.resize(24);
+        for (auto& m : ms) {
+            // aile: imza adının öneki ("ConfuserEx [Rule]" → "ConfuserEx")
+            std::string fam = m.name;
+            size_t sp = fam.find_first_of(" [(");
+            if (sp != std::string::npos && sp >= 3) fam = fam.substr(0, sp);
+            while (!fam.empty() && fam.back() == ' ') fam.pop_back();
+            char ev[160];
+            snprintf(ev, sizeof ev, "harvest imzası @+0x%llX (%zu bayt)",
+                     (unsigned long long)m.offset, m.length ? m.length : 0);
+            add(harvestCat(fam), fam, "", (int)std::min(96.0, 72.0 + m.confidence / 4.0),
+                ev, "DEEP-sweep/" + m.detail.substr(0, 60), m.offset);
+        }
+    }
+    // ---- 2) belirteç katmanı: kHarvestNames (≥2 depo teyitli) -------------
+    // FP kalkanı (üretim tarafıyla aynı liste — eski .inc'ler için güvence):
+    // sözlük kelimeleri ("packed" → "unpacked" içinde eşleşir!) ve genel
+    // uzantılar (".apk", "asar") tespit kanıtı DEĞİLDİR.
+    static const bool _stopInit = []() {
+        for (const char* w : {
+            "packed","packer","packers","packing","pack","packs","protector",
+            "protection","protect","protected","crypter","crypt","crypted",
+            "encrypted","encryption","obfuscator","obfuscated","obfuscate",
+            "obfuscation","installer","installation","install","installed",
+            "compression","compressed","compress","archive","archiver",
+            "entropy","detection","detector","detect","signature","signatures",
+            "unpack","unpacker","unpacking","unpacked","wrapper","runtime",
+            "loader","downloader","injector","binder","patch","patcher",
+            "sfx","msi","zip","rar","tar","gz","bz2","xz","7z","apk","jar",
+            "dex","asar","aab","exe","dll","class","war","ear","deb","rpm",
+            "bin","txt","log","dat","py","js","ts","json","xml","html","css",
+            "png","jpg","pdf","doc","java","python","javascript","node",
+            "nodejs","die","file","files","data","test","demo","sample",
+            "example","version","string","strings","name","names","vm",
+            "virtualized","virtualization",
+        }) sssTokenStop().insert(w);
+        return true;
+    }();
+    (void)_stopInit;
+    for (const auto& h : kHarvestNames) {
+        // küçük-harf dura-liste denetimi (+ ".apk" biçimi)
+        std::string lowTk = h.token;
+        for (auto& ch : lowTk) ch = char(tolower((unsigned char)ch));
+        bool bad = sssTokenStop().count(lowTk) > 0;
+        if (!bad && lowTk.size() > 1 && lowTk[0] == '.' && lowTk.size() <= 6)
+            bad = sssTokenStop().count(lowTk.substr(1)) > 0;
+        if (bad) continue;
+        // saf [A-Za-z0-9] belirteçler yalnız kelime-başında eşleşir
+        // ("packed" → "unpacked" yanlış vuruşunu keser)
+        bool pureAlnum = true;
+        for (const char* p = h.token; *p; ++p)
+            if (!isalnum((unsigned char)*p)) { pureAlnum = false; break; }
+        int64_t off = -1;
+        if (pureAlnum) {
+            size_t tl = strlen(h.token);
+            for (size_t pos = 0; pos + tl <= cx.n; ++pos) {
+                if (memcmp(cx.d + pos, h.token, tl) != 0) continue;
+                if (pos > 0 && isalnum((unsigned char)cx.d[pos - 1])) continue;   // kelime içi
+                if (pos + tl < cx.n && isalnum((unsigned char)cx.d[pos + tl])) continue;
+                off = (int64_t)pos; break;
+            }
+        } else {
+            off = cx.findAscii(cx.d, cx.n, h.token);
+        }
+        if (off < 0) continue;
+        // .NET bölüm adları / dizeler tabanlı belirteçler 4+ karakter
+        int conf = std::min(92, 52 + h.repos * 4);
+        char ev[192];
+        snprintf(ev, sizeof ev, "belirteç '%s' @+0x%llX", h.token, (unsigned long long)off);
+        add(h.cat, h.family, "", conf, ev,
+            std::string("DEEP-sweep (") + std::to_string(h.repos) + " depo teyitli)",
+            (uint64_t)off);
+    }
+}
+
+} // namespace sss
 
 SssResult SssEngine::run(const BinaryInfo& bin) {
     SssResult res;
@@ -1794,6 +2011,8 @@ SssResult SssEngine::run(const BinaryInfo& bin) {
     sss::scanTextJs(cx, add);
     if (!bin.isPE && !bin.isELF && !bin.isMachO)
         sss::scanUpx(cx, bin, add);
+    // ---- DEEP FULL-SWEEP hasat katmanı (v5.0): 70.866 depo süpürmesi ----
+    sss::scanHarvest(cx, bin, add);
 
     // ---- puanlama ----
     // kategori grupları: packer-anlamı olanlar skoru yukarı çeker
@@ -1954,7 +2173,53 @@ size_t SssEngine::knowledgePointCount() {
     n += sizeof(sss::kConfuserQwords) / sizeof(sss::kConfuserQwords[0]);
     n += sizeof(sss::kAntiDebugPatterns) / sizeof(sss::kAntiDebugPatterns[0]);
     n += sizeof(sss::kJavaObfSigs) / sizeof(sss::kJavaObfSigs[0]);
+    // v5.0: DEEP FULL-SWEEP hasat bilgi noktaları
+    n += sizeof(kHarvestNames) / sizeof(kHarvestNames[0]);
+    size_t hsCount = 0;
+    sss::harvestEngine(&hsCount);
+    n += hsCount;
     return n;
+}
+
+// v5.0: hasat katmanı istatistikleri (--info ve WebGUI için)
+size_t SssEngine::harvestSigCount() {
+    size_t c = 0;
+    sss::harvestEngine(&c);
+    return c;
+}
+size_t SssEngine::harvestNameCount() {
+    return sizeof(kHarvestNames) / sizeof(kHarvestNames[0]);
+}
+
+std::string SssEngine::harvestTopToken(std::string* fam, std::string* cat) {
+    const decltype(kHarvestNames)* tbl = &kHarvestNames;
+    size_t n = sizeof(kHarvestNames) / sizeof(kHarvestNames[0]);
+    if (!n) return std::string();
+    const auto* best = &(*tbl)[0];
+    for (size_t i = 1; i < n; ++i)
+        if ((*tbl)[i].repos > best->repos) best = &(*tbl)[i];
+    if (fam) *fam = best->family;
+    if (cat) *cat = best->cat;
+    return best->token;
+}
+
+bool SssEngine::harvestFirstSig(std::string* fam, std::vector<uint8_t>* pattern) {
+    size_t n = 0;
+    SigEngine* eng = sss::harvestEngine(&n);
+    if (!eng || !n || eng->records().empty()) return false;
+    const SigRecord& rec = eng->records()[0];
+    if (fam) {
+        std::string f = rec.name;
+        size_t sp = f.find_first_of(" [(");
+        if (sp != std::string::npos && sp >= 3) f = f.substr(0, sp);
+        while (!f.empty() && f.back() == ' ') f.pop_back();
+        *fam = f;
+    }
+    if (pattern) {
+        pattern->clear();
+        for (uint16_t t : rec.tokens) pattern->push_back((uint8_t)(t & 0xFF));
+    }
+    return pattern == nullptr || pattern->size() >= 8;
 }
 
 // ---------------------------------------------------------------------------

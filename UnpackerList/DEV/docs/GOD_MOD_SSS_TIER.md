@@ -1,9 +1,17 @@
 # GOD MOD SSS TIER — Kanıt Belgesi (v5.0)
 
 > **GOD MOD gerçekleştirildi — "her satır, her algoritma, her kod, her kelime, her işlev".**
-> DEEP listesindeki 24 kategorinin **62 amiral gemisi deposu** klonlandı ve
-> satır-satır madencilikle tespit algoritmaları çıkarıldı; TÜMÜ tek bir C++17
-> motorunda (Ω — SssEngine, `src/sss_engine.cpp` + `src/sss_selftest.cpp`) birleştirildi.
+> DEEP listesi **24 kategori / 70.866 benzersiz depo** iki katmanda işlendi:
+>
+> 1. **KATMAN 1 — TAM SÜPÜRME (70.866 depo):** her depo indirildi, her metin
+>    dosyasının her satırı tarandı, packer-tespit sinyalleri hasat edildi ve
+>    FP-kalkanlı üretim hattıyla imza DB'lerine dönüştürüldü. Makine-ölçülü
+>    kanıt: **`docs/FULL_DEEP_SWEEP.md`** (kategori-kategori kapsama matrisi).
+> 2. **KATMAN 2 — AMİRAL GEMİSİ DERİN MADENCİLİĞİ (62 depo):** her kategorinin
+>    yıldızlı depoları klonlandı ve tespit ALGORİTMALARI (yapısal
+>    doğrulayıcılar, sürüm ayrımı, davranışsal desenler) satır-satır elle
+>    çıkarılarak tek bir C++17 motorunda (Ω — SssEngine, `src/sss_engine.cpp` +
+>    `src/sss_selftest.cpp`) birleştirildi. Bu belge Katman 2'nin kanıtıdır.
 
 ---
 

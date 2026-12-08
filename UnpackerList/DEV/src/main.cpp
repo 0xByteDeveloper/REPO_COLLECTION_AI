@@ -170,6 +170,7 @@ int main(int argc, char** argv) {
     resolveAssetPaths(cfg.sigdb, cfg.rules, argc ? argv[0] : nullptr);
     resolveAssetPaths(cfg.fmtSigdb, cfg.rules, argc ? argv[0] : nullptr);
     resolveAssetPaths(cfg.cryptoSigdb, cfg.rules, argc ? argv[0] : nullptr);
+    resolveAssetPaths(cfg.harvestSigdb, cfg.rules, argc ? argv[0] : nullptr);
     std::string err;
     if (!core.init(cfg, &err)) {
         // imza DB yanında aranabilir: exe'nin kendi dizini
@@ -185,8 +186,10 @@ int main(int argc, char** argv) {
         printf("  Motorlar  : T(İmza) T+(ImportHash) H(Heuristik) H+(DosX) A(Entropi)\n"
                "              N(Metadata+Go/Rust) S(Kurallar) + O(Füzyon+Risk)\n");
         printf("  Modlar    : normal (EP) | deep (EP+bölüm) | hardcore (EP+bölüm+tüm dosya)\n");
-        printf("  GOD MOD SSS TIER: %zu bilgi noktası (DEEP 24 kategori / 62 depo madenciliği)\n",
+        printf("  GOD MOD SSS TIER v5.0: %zu bilgi noktası (DEEP 24 kategori / 70.866 depo TAM SÜPÜRME)\n",
                SssEngine::knowledgePointCount());
+        printf("    └ hasat katmanı: %zu imza + %zu belirteç (her satır ≥2 depo teyitli)\n",
+               SssEngine::harvestSigCount(), SssEngine::harvestNameCount());
         printf("  Ek araçlar: --diff (Spinel yapısal-diff), --gen-sig (packing-box imza üretimi), sss (GOD MOD)\n");
         return 0;
     }

@@ -1,4 +1,4 @@
-# THANOS_PLUS_HARDCORE_FULL_C++ — Makefile (v5.0 GOD MOD SSS TIER)
+# THANOS_PLUS_HARDCORE_FULL_C++ — Makefile (v5.0 GOD MOD SSS TIER — FULL DEEP SWEEP)
 # %100 C++: çözümleyici (thanos) + veri hattı (thanos_pipe) — HİÇ Python yok.
 # Linux (g++) ve Windows çapraz derleme (llvm-mingw: x86_64-w64-mingw32).
 CXX      ?= g++
@@ -6,19 +6,22 @@ CXXWIN   ?= x86_64-w64-mingw32-g++
 CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -Wno-unused-parameter -Wno-missing-field-initializers
 LDFLAGS  := -pthread
 SRC      := src/parsers.cpp src/entropy.cpp src/sigengine.cpp src/heuristics.cpp \
-            src/analyzer.cpp src/pe_meta.cpp src/rules.cpp src/fusion.cpp \
-            src/hardcore.cpp src/tools.cpp src/sss_engine.cpp src/sss_selftest.cpp \
-            src/httpserver.cpp src/web_assets.cpp src/main.cpp
+	    src/analyzer.cpp src/pe_meta.cpp src/rules.cpp src/fusion.cpp \
+	    src/hardcore.cpp src/tools.cpp src/sss_engine.cpp src/sss_selftest.cpp \
+	    src/httpserver.cpp src/web_assets.cpp src/main.cpp
 PIPE_SRC := tools/pipe/die_ep.cpp tools/pipe/merge_userdb.cpp tools/pipe/extract.cpp \
-            tools/pipe/gen_inc.cpp tools/pipe/embed_web.cpp tools/pipe/make_tests.cpp \
-            tools/pipe/pipe_main.cpp
+	    tools/pipe/gen_inc.cpp tools/pipe/harvest_build.cpp tools/pipe/embed_web.cpp \
+	    tools/pipe/make_tests.cpp tools/pipe/pipe_main.cpp
 
 all: thanos thanos_pipe thanos.exe thanos_pipe.exe
 
-thanos: $(SRC) src/*.hpp
+INC_ASSETS := signatures/harvest_names.inc signatures/importhash_tables.inc \
+	signatures/dosx_tables.inc signatures/rust_versions.inc src/compid_table.inc
+
+thanos: $(SRC) src/*.hpp $(INC_ASSETS)
 	$(CXX) $(CXXFLAGS) $(SRC) -o thanos $(LDFLAGS)
 
-thanos.exe: $(SRC) src/*.hpp
+thanos.exe: $(SRC) src/*.hpp $(INC_ASSETS)
 	$(CXXWIN) $(CXXFLAGS) $(SRC) -o thanos.exe -lws2_32 -static
 
 # Veri hattı: 95 depo → imza DB'leri + .inc tabloları + test varlıkları (saf C++)

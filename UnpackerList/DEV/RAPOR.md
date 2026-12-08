@@ -1,15 +1,21 @@
 # THANOS_PLUS_HARDCORE_FULL_C++ v5.0 — Teslimat Raporu (GOD MOD SSS TIER)
 
-> **v5.0 eklenti özeti:** DEEP 24 kategorisi / 62 amiral gemisi deposundan satır-satır
-> madencilikle çıkarılan TÜM tespit algoritmaları tek Ω motorunda (SssEngine) birleşti.
-> 219 bilgi noktası + yapısal doğrulayıcılar (UPX %251 sağlaması, DEX map_list
-> doğrulaması, Inno ofset-çift sağlaması, PyInstaller TOC yürüyüşü, MoleBox XOR-değişmezleri,
-> MSI akış-adı şifre çözümü…). Öz-denetim: **56/56 PASS** — `thanos sss --selftest`.
-> Kanıt belgesi: `docs/GOD_MOD_SSS_TIER.md`. 
+> **v5.0 özeti — DEEP FULL SWEEP:** DEEP listesinin **24 kategorisi / 70.866
+> benzersiz deposunun TAMAMI** süpürüldü (100,0%): **289 GB** indirildi,
+> **20,3 milyon metin dosyası** satır-satır tarandı (67.298 tam + 3.080 dev-depo
+> kısmi + 103 ölü + 384 arşiv-alınamaz), 7,09 milyon ham sinyal hasat edildi ve
+> FP-kalkanlı saf-C++ üretim hattıyla **1.395 imza + 534 belirteç**e dönüştürüldü
+> (kanıt: `docs/FULL_DEEP_SWEEP.md`). Ayrıca 62 amiral gemisi deposu satır-satır derin
+> madencilikle Ω motorunda (SssEngine) birleştirildi: 219+ bilgi noktası +
+> yapısal doğrulayıcılar (UPX %251 sağlaması, DEX map_list doğrulaması, Inno
+> ofset-çift sağlaması, PyInstaller TOC yürüyüşü, MoleBox XOR-değişmezleri,
+> MSI akış-adı şifre çözümü…). Öz-denetim: **59/59 PASS** — `thanos sss
+> --selftest` · FP: **0/60 sistem ikilisi**. Kanıt belgeleri:
+> `docs/GOD_MOD_SSS_TIER.md` + `docs/FULL_DEEP_SWEEP.md`.
 
 **T.H.A.N.O.S. PLUS HARDCORE FULL C++**
 (The Heuristic ANalyzer of Obfuscation Signatures)
-Kategori 12 "Packer Tespit & Analiz" — 95 depo · v1.0 → v2.0 (PLUS) → v3.0 (HARDCORE) → v4.0 (FULL_C++) → **v5.0 (GOD MOD SSS TIER — DEEP 24 kategori/62 depo)**
+Kategori 12 "Packer Tespit & Analiz" — 95 depo · v1.0 → v2.0 (PLUS) → v3.0 (HARDCORE) → v4.0 (FULL_C++) → **v5.0 (GOD MOD SSS TIER — DEEP 24 kategori / 70.866 depo TAM SÜPÜRME)**
 
 ---
 

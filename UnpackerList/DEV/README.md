@@ -2,20 +2,29 @@
 
 **T**he **H**euristic **AN**alyzer of **O**bfuscation **S**ignatures — Packer Tespit & Analiz Mega Motoru
 
-> "Thanos'un eldiveni gibi" — **95 GitHub packer-dedektör deposunun** tespit gücü,
+> "Thanos'un eldiveni gibi" — packer-dedektör ekosisteminin tespit gücü,
 > tek bir eldivende birleşti. Biri kaçırdığını öbürü yakalar.
 >
-> **v5.0 (GOD MOD SSS TIER):** DEEP listesi — **24 kategori / 62 amiral gemisi
-> deposu** (NoVmp, unlicense, evbunpack, ConfuserEx, de4dot, upx, SafeDiscShim,
-> Molebox, SecuROMLoader, jadx, Apktool, dex2jar, BlackDex, frida-dexdump,
-> pyinstxtractor, pycdc, bytenode, electron/asar, hermes-dec, synchrony, webcrack,
-> Krakatau, myAut2Exe, innoextract, innounp, unshield, lessmsi, KillWxapkg, binwalk,
-> Il2CppDumper, UtinyRipper, unrpyc, VTIL-Core…) — satır-satır madencilikle
-> tespit algoritmaları çıkarıldı ve **tek bir Ω motorunda** (SssEngine) birleştirildi:
-> .NET koruyucular, native packer'lar, Android paketleyicileri, kurulum paketleri,
-> Python/AutoIt/Hermes/asar biçimleri, firmware magiс'leri, oyun motorları, JS
-> obfuscator'ları. **219 bilgi noktası + yapısal doğrulayıcılar** — kanıt:
-> `docs/GOD_MOD_SSS_TIER.md`. `thanos sss <dosya>` · `thanos sss --selftest` (56/56).
+> **v5.0 (GOD MOD SSS TIER — DEEP FULL SWEEP):** DEEP listesi — **24 kategori /
+> 70.866 benzersiz depo** — süpürüldü: her depo indirildi (**289 GB**), **20,3
+> milyon metin dosyasının her satırı** tarandı ve packer-tespit sinyalleri
+> (YARA kuralları, PEiD/userdb girişleri, hex imzalar, magic dizeleri, bölüm
+> adları, entropi eşikleri) hasat edilip imza DB'lerine dönüştürüldü:
+> **`harvest_master.sig` 1.395 imza** + **`harvest_names.inc` 534 belirteç**
+> (FP kalkanlarıyla: aile kapısı, ≥8 bayt, joker ≤%60, API-adı/sözlük-kelimesi
+> reddi — 0/60 yanlış pozitif). Süpürmenin makine-ölçülü kanıtı:
+> **`docs/FULL_DEEP_SWEEP.md`**.
+> Ayrıca 62 amiral gemisi depo (NoVmp, unlicense, evbunpack, ConfuserEx, de4dot,
+> upx, SafeDiscShim, Molebox, SecuROMLoader, jadx, Apktool, dex2jar, BlackDex,
+> frida-dexdump, pyinstxtractor, pycdc, bytenode, electron/asar, hermes-dec,
+> synchrony, webcrack, Krakatau, myAut2Exe, innoextract, innounp, unshield,
+> lessmsi, KillWxapkg, binwalk, Il2CppDumper, UtinyRipper, unrpyc, VTIL-Core…)
+> **satır-satır derin madencilikle** tespit algoritmaları çıkarıldı ve **tek bir
+> Ω motorunda** (SssEngine) birleştirildi: .NET koruyucular, native packer'lar,
+> Android paketleyicileri, kurulum paketleri, Python/AutoIt/Hermes/asar
+> biçimleri, firmware magic'leri, oyun motorları, JS obfuscator'ları — **219+
+> bilgi noktası + yapısal doğrulayıcılar** (kanıt: `docs/GOD_MOD_SSS_TIER.md`).
+> `thanos sss <dosya>` · `thanos sss --selftest` (59/59).
 >
 > **v4.0 (FULL_C++):** TÜM üretim hattı Python'sız — veri hattı da (95 depo →
 > imza DB'leri + .inc tabloları + test varlıkları) saf C++17'ye çevrildi ve
@@ -88,7 +97,7 @@ make            # thanos + thanos_pipe (Linux) + .exe'ler (MinGW varsa)
 make thanos     # yalnız çözümleyici
 make thanos_pipe  # yalnız veri hattı (saf C++)
 ./thanos_pipe embed-web --root .   # web/ değiştiyse varlıkları yeniden göm (Python yok!)
-bash tests/run_tests.sh      # 43 testlik doğrulama paketi (Python yok!)
+bash tests/run_tests.sh      # doğrulama paketi: derleme→üretime→tespit→FP→süreklilik
 ```
 
 ### Kullanım
@@ -148,7 +157,8 @@ dosya → parseBinary() ─┬─ PE (PE32/PE32+, import, Rich, TLS, debug, over
 
 ```
 DEV/
-├── README.md · RAPOR.md · docs/ (ANALYSIS_95 · HARDCORE_95_MATRIX · SOURCES · FULL_CPP_MIGRATION)
+├── README.md · RAPOR.md · docs/ (ANALYSIS_95 · HARDCORE_95_MATRIX · SOURCES ·
+│   FULL_CPP_MIGRATION · GOD_MOD_SSS_TIER · FULL_DEEP_SWEEP)
 ├── Makefile                # thanos + thanos_pipe hedefleri (%100 C++)
 ├── src/                 # C++17 çözümleyici çekirdeği (bağımlılıksız)
 │   ├── common.hpp       # ortak tipler
@@ -168,20 +178,27 @@ DEV/
 │   │                    #              embed-web|make-tests|all|jsoncheck
 │   ├── die_ep.cpp · merge_userdb.cpp · extract.cpp · gen_inc.cpp
 │   ├── embed_web.cpp · make_tests.cpp   # MT19937 (CPython random birebir)
+│   ├── harvest_build.cpp # v5.0: DEEP 70.866-depo süpürme KB'sini imza DB'sine
+│   │                    #   çeviren üretim halkası (FP kalkanlı)
 │   ├── pjson.hpp        # sıralı-JSON (json.dumps/loads birebir)
 │   ├── ziparc.hpp       # ZIP okuyucu + ham DEFLATE (RFC 1951) açıcı
 │   └── pipe_util.hpp    # Python-uyumlu UTF-8/regex/dosya yardımcıları
+├── tools/sweep/         # DEEP full-sweep sürücüsü (DENEY aracı — üretimde değil)
+│   └── pipeline.py · run_forever.sh · repos.tsv (70.866 depo)
+├── tools/gen_sweep_stats.py · gen_full_sweep_doc.py  # canlı-istatistik → kanıt belgesi
 ├── signatures/          # TÜMÜ saf C++ hattıyla üretilmiş (bayt-özdeş doğrulanmış)
 │   ├── peid_master.sig  # 7.084 imza (v2 master · 22 kaynak birleşimi)
 │   ├── peid_master_v3.sig # 8.685 PE imzası (v3 · 19 kaynak)
 │   ├── die_fmt_sigs.sig # 1.097 çok-biçimli (ELF 96 · Mach-O 9 · MSDOS 909 · LE 55)
 │   ├── crypto_constants.sig # 184 kripto sabiti (AES/SHA/MD5/RC4...)
+│   ├── harvest_master.sig # v5.0: DEEP süpürmesinden hasat imzaları (HRV katmanı)
+│   ├── harvest_names.inc # v5.0: ≥2 depo teyitli hasat belirteçleri (gömülü)
 │   ├── importhash_tables.inc # 540 NFD/DosX import-hash kaydı
 │   ├── dosx_tables.inc  # 227+11+16+9+34+19+5+461 girişli 8 DosX sözlüğü
 │   ├── die_ep_sigs.txt · master_stats.json · hardcore_extract.json
-│   └── thanos_rules.conf · rust_versions.inc
+│   └── thanos_rules.conf · rust_versions.inc · harvest_stats.json
 ├── web/                 # Gauntlet WebGUI (index.html/app.js/style.css)
-└── tests/run_tests.sh   # 43 test: derleme→üretime→tespit→süreklilik kanıtı
+└── tests/run_tests.sh   # derleme→üretime→tespit→FP→süreklilik kanıt zinciri
 ```
 
 ## Sınırlar / Bilinen Durumlar
@@ -200,4 +217,5 @@ DEV/
 
 ---
 *Koleksiyon: [REPO_COLLECTION_AI/UnpackerList/DEV](https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/tree/main/UnpackerList/DEV) ·
-95-depo analizi: [docs/ANALYSIS_95_REPOS.md](docs/ANALYSIS_95_REPOS.md)*
+95-depo analizi: [docs/ANALYSIS_95_REPOS.md](docs/ANALYSIS_95_REPOS.md) ·
+70.866-depo süpürme kanıtı: [docs/FULL_DEEP_SWEEP.md](docs/FULL_DEEP_SWEEP.md)*

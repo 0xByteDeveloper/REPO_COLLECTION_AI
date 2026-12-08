@@ -32,8 +32,10 @@ make thanos
 
 echo "[5/5] Windows çapraz-derleme (llvm-mingw varsa)..."
 M=""
-for c in /home/z/my-project/scripts/deep_build/llvm-mingw x86_64-w64-mingw32; do
-  if [ -x "$c/bin/x86_64-w64-mingw32-clang++" ]; then M=$c; break; fi
+for c in /home/z/my-project/scripts/llvm-mingw-*-ubuntu-*-x86_64 /home/z/my-project/scripts/deep_build/llvm-mingw; do
+  if [ -x "$c/bin/x86_64-w64-mingw32-g++" ] || [ -x "$c/bin/x86_64-w64-mingw32-clang++" ]; then
+    M=$c; export PATH="$c/bin:$PATH"; break
+  fi
 done
 if command -v x86_64-w64-mingw32-g++ >/dev/null 2>&1; then
   make thanos.exe thanos_pipe.exe

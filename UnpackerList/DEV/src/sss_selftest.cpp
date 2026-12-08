@@ -117,10 +117,10 @@ static Bytes makeZip(const std::vector<ZEntry>& entries) {
 
 // ---- test vakaları ----------------------------------------------------------
 struct Case {
-    const char* name;          // vaka adı
+    std::string name;          // vaka adı
     Bytes data;                // varlık
-    const char* expectCat;     // beklenen DEEP kategorisi
-    const char* expectSub;     // beklenen tespit adı alt-dizesi
+    std::string expectCat;     // beklenen DEEP kategorisi ("*" = herhangi)
+    std::string expectSub;     // beklenen tespit adı alt-dizesi
     int minConf;               // beklenen en düşük güven
 };
 
@@ -594,6 +594,40 @@ static std::vector<Case> buildCases() {
         appendStr(pe, "GetVMResourceStream");
         cs.push_back({"Eazfuscator VM", std::move(pe), "EAZ", "Eazfuscator", 90});
     }
+    // [DRX] — Virbox Protector 16-bayt sabit başlığı (DEEP full-sweep keşfi)
+    {
+        Bytes b;
+        appendStr(b, "\x7B\xFF\x4B\x99\x09\x85\x08\x67\xE5\x21\xF6\x73\xCE\x09\xDF\x5A");
+        appendStr(b, "virbox-encrypted-payload-payload-payload-payload");
+        cs.push_back({"Virbox Protector başlığı", std::move(b), "DRX", "Virbox", 90});
+    }
+    // ---- v5.0: DEEP FULL-SWEEP hasat katmanı (dinamik — tablo değişse de çalışır) ----
+    // [HRV-1] — en çok teyitli hasat belirteci
+    {
+        std::string fam, cat;
+        std::string tok = SssEngine::harvestTopToken(&fam, &cat);
+        if (!tok.empty()) {
+            Bytes b;
+            appendStr(b, "MZpaddingpaddingpaddingpaddingpadding ");
+            appendStr(b, tok.c_str());
+            appendStr(b, " padding-tail-padding-tail");
+            cs.push_back({std::string("hasat belirteci ('") + tok.substr(0, 16) + "')", std::move(b),
+                          cat, fam, 52});
+        }
+    }
+    // [HRV-2] — harvest_master.sig'in ilk imzasından sentetik eşleşme
+    {
+        std::string fam;
+        std::vector<uint8_t> pat;
+        if (SssEngine::harvestFirstSig(&fam, &pat) && !fam.empty()) {
+            Bytes withPad;
+            appendStr(withPad, "MZpadpadpad");
+            withPad.insert(withPad.end(), pat.begin(), pat.end());
+            appendStr(withPad, "tailpadtailpad");
+            cs.push_back({"hasat imzası (" + fam.substr(0, 24) + ")", std::move(withPad),
+                          "*", fam, 70});
+        }
+    }
     return cs;
 }
 
@@ -607,7 +641,7 @@ int run() {
         bool ok = false;
         const SssMatch* best = nullptr;
         for (const auto& m : r.matches) {
-            if (m.category != c.expectCat) continue;
+            if (c.expectCat != "*" && m.category != c.expectCat) continue;
             if (m.name.find(c.expectSub) == std::string::npos) continue;
             if (m.confidence < c.minConf) continue;
             if (!best || m.confidence > best->confidence) best = &m;
@@ -615,12 +649,12 @@ int run() {
         ok = best != nullptr;
         if (ok) {
             ++pass;
-            printf("  [PASS] %-38s → [%s] %s (güven %d)\n", c.name, best->category.c_str(),
+            printf("  [PASS] %-38s → [%s] %s (güven %d)\n", c.name.c_str(), best->category.c_str(),
                    best->name.c_str(), best->confidence);
         } else {
             ++fail;
             printf("  [FAIL] %-38s → beklenen [%s] '%s' (≥%d) — %zu tespit döndü\n",
-                   c.name, c.expectCat, c.expectSub, c.minConf, r.matches.size());
+                   c.name.c_str(), c.expectCat.c_str(), c.expectSub.c_str(), c.minConf, r.matches.size());
             for (size_t i = 0; i < r.matches.size() && i < 4; ++i)
                 printf("          · [%s] %s (%d) %s\n", r.matches[i].category.c_str(),
                        r.matches[i].name.c_str(), r.matches[i].confidence,

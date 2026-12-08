@@ -20,7 +20,7 @@ async function apiInfo() {
     const j = await r.json();
     $("dbInfo").innerHTML =
       `<b>${j.signatures.toLocaleString("tr")}</b> imza · <b>${j.rules}</b> ThanosRule<br>` +
-      `<b>7</b> motor aktif (T T+ H H+ A N S) — v${j.version}`;
+      `<b>9</b> motor + hasat katmanı (T T+ H H+ A N S Ω HRV) — v${j.version}`;
   } catch (e) { $("dbInfo").textContent = "API'ye ulaşılamadı"; }
 }
 

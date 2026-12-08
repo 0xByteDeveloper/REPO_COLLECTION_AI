@@ -29,6 +29,7 @@ namespace extract      { int run(const std::string& dev, const std::string& fres
 namespace gen_inc      { int run(const std::string& sigDir); }
 namespace embed_web    { int run(const std::string& root); }
 namespace make_tests   { int run(const std::string& outDir, bool v2, bool hardcore); }
+namespace harvest_build{ int run(const std::string& kb, const std::string& outDir, const std::string& engineSrc); }
 
 // jsoncheck — python3 -c "import json; d=json.load(open(f)); assert ..." karşılığı
 //   thanos_pipe jsoncheck F.json [--has K] [--ge K N] [--in-array ARR KEY VAL] [--len K N]
@@ -93,6 +94,7 @@ static void usage() {
     "  thanos_pipe merge-userdb [--dev D] [--thanos D] [--yara-zip F]\n"
     "  thanos_pipe extract [--dev D] [--die D] [--spec D] [--out D] [--nfd F]\n"
     "  thanos_pipe gen-inc [--sig D]\n"
+    "  thanos_pipe harvest-build [--kb D] [--out D] [--engine-src F]\n"
     "  thanos_pipe embed-web [--root D]\n"
     "  thanos_pipe make-tests [--out D] [--v2] [--hardcore]\n"
     "  thanos_pipe all [--dev D] [--die D] [--spec D] [--root D]\n"
@@ -119,6 +121,7 @@ int main(int argc, char** argv) {
 
     std::string dev = devDefault, die = dieDefault, spec = specDefault;
     std::string master, out, sig, thanosDir, yaraZip, nfdFile, testsOut = "/tmp/thanos_plus_tests";
+    std::string kb, engineSrc;
     bool v2 = false, hardcore = false;
 
     for (int i = 2; i < argc; ++i) {
@@ -131,6 +134,8 @@ int main(int argc, char** argv) {
         else if (a == "--die") die = next("--die");
         else if (a == "--spec") spec = next("--spec");
         else if (a == "--root") root = next("--root");
+        else if (a == "--kb") kb = next("--kb");
+        else if (a == "--engine-src") engineSrc = next("--engine-src");
         else if (a == "--master") master = next("--master");
         else if (a == "--out") out = next("--out");
         else if (a == "--sig") sig = next("--sig");
@@ -161,6 +166,12 @@ int main(int argc, char** argv) {
         if (sig.empty()) sig = pathJoin(root, "signatures");
         return gen_inc::run(sig);
     }
+    if (cmd == "harvest-build") {
+        if (kb.empty()) kb = env("THANOS_HARVEST", pathJoin(root, "../harvest"));
+        if (engineSrc.empty()) engineSrc = pathJoin(root, "src/sss_engine.cpp");
+        std::string outDir = out.empty() ? pathJoin(root, "signatures") : out;
+        return harvest_build::run(kb, outDir, engineSrc);
+    }
     if (cmd == "embed-web") return embed_web::run(root);
     if (cmd == "make-tests") {
         if (!v2 && !hardcore) { v2 = hardcore = true; }   // varsayılan: ikisi de
@@ -168,24 +179,28 @@ int main(int argc, char** argv) {
         return make_tests::run(testsOut, v2, hardcore);
     }
     if (cmd == "all") {
-        // Tam sıra: die-ep → merge-userdb → extract → gen-inc → embed-web
-        printf("=== [1/5] DIE .sg compareEP cikarimi ===\n");
+        // Tam sıra: die-ep → merge-userdb → extract → gen-inc → harvest-build → embed-web
+        printf("=== [1/6] DIE .sg compareEP cikarimi ===\n");
         int r = die_ep::run(dev, pathJoin(root, "signatures/peid_master.sig"),
                             pathJoin(root, "signatures/die_ep_sigs.txt"));
         if (r) return r;
-        printf("\n=== [2/5] master DB birlestirme ===\n");
+        printf("\n=== [2/6] master DB birlestirme ===\n");
         r = merge_userdb::run(dev, root, pathJoin(dev, "K-atc__PEiD/data/rules.zip"));
         if (r) return r;
-        printf("\n=== [3/5] 95-depo varlik cikarma ===\n");
+        printf("\n=== [3/6] 95-depo varlik cikarma ===\n");
         r = extract::run(dev, die, spec, pathJoin(root, "signatures"), nfdFile);
         if (r) return r;
-        printf("\n=== [4/5] .inc tablo uretimi ===\n");
+        printf("\n=== [4/6] .inc tablo uretimi ===\n");
         r = gen_inc::run(pathJoin(root, "signatures"));
         if (r) return r;
-        printf("\n=== [5/5] WebGUI gomme ===\n");
+        printf("\n=== [5/6] DEEP full-sweep hasat konsolidasyonu ===\n");
+        r = harvest_build::run(kb.empty() ? env("THANOS_HARVEST", pathJoin(root, "../harvest")) : kb,
+                               pathJoin(root, "signatures"), pathJoin(root, "src/sss_engine.cpp"));
+        if (r) return r;
+        printf("\n=== [6/6] WebGUI gomme ===\n");
         r = embed_web::run(root);
         if (r) return r;
-        printf("\nTAMAMINDE: imzalar + tablolar + web varliklari saf C++ hattiyla uretildi.\n");
+        printf("\nTAMAMINDE: imzalar + tablolar + hasat + web varliklari saf C++ hattiyla uretildi.\n");
         return 0;
     }
     usage();

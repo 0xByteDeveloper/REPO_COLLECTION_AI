@@ -55,6 +55,14 @@ public:
 
     // SSS test istatistikleri (--info için)
     static size_t knowledgePointCount();
+
+    // v5.0 — DEEP FULL-SWEEP hasat katmanı sayaçları
+    static size_t harvestSigCount();
+    static size_t harvestNameCount();
+    // öz-denetim için: en çok teyitli hasat belirteci (boş: tablo yok)
+    static std::string harvestTopToken(std::string* fam, std::string* cat);
+    // öz-denetim için: ilk hasat imzasının ailesi + değer-bayt deseni
+    static bool harvestFirstSig(std::string* fam, std::vector<uint8_t>* pattern);
 };
 
 // SSS sonucunu insan-okur rapora dönüştürür (thanos sss <dosya>)

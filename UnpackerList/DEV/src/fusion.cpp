@@ -370,6 +370,11 @@ bool Thanos::init(const Config& cfg, std::string* err) {
     // THANOS_PLUS_HARDCORE: çok-biçimli DIE desenleri (ELF/Mach-O/MSDOS/LE) ayrı yüklenir
     int nf = sig_.load(cfg.fmtSigdb);
     int nc = cryptoSigs_.load(cfg.cryptoSigdb);   // kripto sabit katmanı (ayrı trie)
+    // v5.0: DEEP FULL-SWEEP hasat imzaları da T motoruna katılır (EP + hardcore)
+    if (!cfg.harvestSigdb.empty()) {
+        int nh = sig_.load(cfg.harvestSigdb);
+        if (nh > 0) harvestCount_ = (size_t)nh;
+    }
     if (n < 0) { if (err) *err = "imza DB açılamadı: " + cfg.sigdb; return false; }
     int m = rules_.load(cfg.rules);
     if (m < 0) { if (err) *err = "kural dosyası açılamadı: " + cfg.rules; return false; }

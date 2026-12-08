@@ -46,6 +46,7 @@ public:
         std::string sigdb = "signatures/peid_master_v3.sig";   // HARDCORE v3
         std::string fmtSigdb = "signatures/die_fmt_sigs.sig";    // HARDCORE: ELF/Mach-O/MSDOS/LE
         std::string cryptoSigdb = "signatures/crypto_constants.sig"; // HARDCORE: kripto sabitleri
+        std::string harvestSigdb = "signatures/harvest_master.sig"; // v5.0: DEEP full-sweep hasatı
         std::string rules = "signatures/thanos_rules.conf";
         // THANOS+ v2: 3-mod tarama (PackiD MODE_* / neoz Mode::*)
         //   NORMAL   → yalnız EP çapası (hızlı)
@@ -62,12 +63,14 @@ public:
     size_t sigMachCount() const { return sig_.machCount(); }      // HARDCORE
     size_t cryptoCount() const { return cryptoSigs_.count(); }    // HARDCORE
     size_t ruleCount() const { return rules_.count(); }
+    size_t harvestCount() const { return harvestCount_; }        // v5.0: hasat imzaları (T içinde)
     const Config& config() const { return cfg_; }
 
 private:
     Config cfg_;
     SigEngine sig_;   // dolayısıyla sigengine.hpp dahil edilir
     SigEngine cryptoSigs_;   // HARDCORE: ayrı trie — kripto sabit katmanı
+    size_t harvestCount_ = 0;   // v5.0: harvest_master.sig'den yüklenen imza sayısı
     RuleEngine rules_;
     bool ok_ = false;
     ScanResult scanInternal(const std::string& path, const Bytes& data, EntropyDetail& detail);
