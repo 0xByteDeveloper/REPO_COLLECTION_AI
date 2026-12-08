@@ -33,6 +33,8 @@ std::string reg_fix(const JsonPtr& j) {
 // ---------------------------------------------------------------------------
 void find_services(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
     auto& db = data::db();
+    // ASAN FIX: snap->services() değer döndürür — tek kopya al, sarkan işaretçi olmasın
+    const auto services = snap->services();
     // DB'de adı geçen servisler
     std::set<std::string> known;
     for (auto& j : db.services) {
@@ -40,7 +42,7 @@ void find_services(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
         known.insert(util::lower(name));
         // anlık görüntüde ara
         const ServiceSnapshot* hit = nullptr;
-        for (auto& s : snap->services())
+        for (auto& s : services)
             if (util::iequals(s.name, name)) { hit = &s; break; }
         Finding f;
         f.module = "servis"; f.id = "svc:" + name;
@@ -73,7 +75,7 @@ void find_services(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
         }
     }
     // DB dışı şüpheli isim taraması (telemetri kelimesi geçen servisler)
-    for (auto& s : snap->services()) {
+    for (auto& s : services) {
         if (known.count(util::lower(s.name))) continue;
         std::string lname = util::lower(s.name + " " + s.display);
         if (util::contains(lname, "telemetry") || util::contains(lname, "telemetri") ||
@@ -96,11 +98,12 @@ void find_services(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
 // ---------------------------------------------------------------------------
 void find_tasks(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
     auto& db = data::db();
+    const auto tasks = snap->tasks();  // ASAN FIX: tek kopya
     for (auto& j : db.tasks) {
         std::string path = j->get_str("path");
         std::string fam = j->get_str("family");
         const TaskSnapshot* hit = nullptr;
-        for (auto& t : snap->tasks()) {
+        for (auto& t : tasks) {
             if (util::iequals(t.path, path)) { hit = &t; break; }
             // joker: InstallService\*
             if (util::ends_with(path, "\\*") &&
@@ -192,10 +195,11 @@ void find_registry(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
 // ---------------------------------------------------------------------------
 void find_etw(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
     auto& db = data::db();
+    const auto etw_sessions = snap->etw_sessions();  // ASAN FIX: tek kopya
     for (auto& j : db.autologgers) {
         std::string name = j->get_str("name");
         const EtwSnapshot* hit = nullptr;
-        for (auto& e : snap->etw_sessions())
+        for (auto& e : etw_sessions)
             if (util::iequals(e.name, name) ||
                 util::starts_with(util::lower(e.name), util::lower(name))) { hit = &e; break; }
         Finding f;
@@ -237,10 +241,11 @@ void find_etw(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
 // ---------------------------------------------------------------------------
 void find_drivers(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
     auto& db = data::db();
+    const auto drivers = snap->drivers();  // ASAN FIX: tek kopya
     for (auto& j : db.drivers) {
         std::string name = j->get_str("name");
         const DriverSnapshot* hit = nullptr;
-        for (auto& d : snap->drivers())
+        for (auto& d : drivers)
             if (util::iequals(d.name, name)) { hit = &d; break; }
         Finding f;
         f.module = "sürücü"; f.id = "drv:" + name;
@@ -280,6 +285,64 @@ void find_drivers(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
             f.why = j->get_str("risk");
             tally(r, f);
         }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 5b) APPX — mağaza paketi kan emicileri (derin analiz: 306k repo birikimi)
+// ---------------------------------------------------------------------------
+void find_appx(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    const auto pkgs = snap->appx();  // ASAN FIX: tek kopya
+    for (auto& j : db.appx_pkgs) {
+        std::string name = j->get_str("name");
+        const AppxSnapshot* hit = nullptr;
+        for (auto& a : pkgs)
+            if (util::iequals(a.name, name) || util::contains(util::lower(a.name), util::lower(name))) {
+                hit = &a; break;
+            }
+        Finding f;
+        f.module = "appx"; f.id = "appx:" + name;
+        f.title = name;
+        f.source = "mağaza paketi";
+        if (!hit) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "kurulu değil";
+            tally(r, f);
+            continue;
+        }
+        f.verdict = Verdict::KAN_EMICI;
+        f.severity = 6;
+        f.detail = std::string("KURULU") + (hit->provisioned ? " · sağlanmış (provisioned — yeni hesaplarda da geri gelir)" : "") +
+                   " — " + hit->full;
+        f.why = j->get_str("risk");
+        f.fix = "powershell -c \"Get-AppxPackage " + name + " | Remove-AppxPackage\"" +
+                (hit->provisioned ? " & powershell -c \"Remove-AppxProvisionedPackage -Online -DisplayName " + name + "\"" : "");
+        tally(r, f);
+    }
+    // süreç bulucusu (derin analiz: taskkill hedefleri)
+    for (auto& j : db.processes) {
+        std::string name = j->get_str("name");
+        // süreç anlık görüntüsü yok — bağlantılardan dolayımdan bakılır;
+        // bilgi amaçlı: kapatma planına girer
+        Finding f;
+        f.module = "süreç"; f.id = "proc:" + name;
+        f.title = name;
+        f.source = "derin analiz";
+        f.verdict = Verdict::BILGI;
+        f.severity = 3;
+        f.detail = "topluluk tespiti — çalışıyorsa kapatma adayı";
+        f.why = j->get_str("risk");
+        f.fix = "taskkill /f /im \"" + name + "\"";
+        // yalnızca ağ bağlantısında görünenler kan emici sayılır
+        for (auto& c : snap->connections())
+            if (util::iequals(c.process, name)) {
+                f.verdict = Verdict::KAN_EMICI;
+                f.detail = "ÇALIŞIYOR ve ağa bağlı — " + c.remote;
+                f.severity = 7;
+                break;
+            }
+        tally(r, f);
     }
 }
 
@@ -421,6 +484,7 @@ Result run(const std::shared_ptr<SystemSnapshot>& snap) {
     find_registry(snap, r);
     find_etw(snap, r);
     find_drivers(snap, r);
+    find_appx(snap, r);
     find_net(snap, r);
     find_wu(snap, r);
     find_thirdparty(snap, r);

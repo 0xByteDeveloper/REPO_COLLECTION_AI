@@ -67,7 +67,7 @@ Her satir bir repo (UTF-8 JSON, gzip):
 `tools/iwx_crawl.py` kendi makinenizde calistirilabilir:
 
 ```bash
-export GH_TOKEN=github_pat_XXXX   # sizin tokeniniz
+export GH_TOKEN=< kendi tokenin >   # sizin tokeniniz
 mkdir -p data/repos/{raw,state}
 python3 tools/iwx_crawl.py             # kaldigi yerden devam eder
 ```

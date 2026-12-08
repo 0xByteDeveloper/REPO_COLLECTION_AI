@@ -245,6 +245,12 @@ struct ConnSnapshot {
     std::string state;
 };
 
+struct AppxSnapshot {
+    std::string name;        // Microsoft.BingWeather
+    std::string full;        // PackageFullName (versiyonlu)
+    bool provisioned = false; // kurulum görüntüsünde önceden sağlanmış
+};
+
 struct WuState {
     bool wuauserv_disabled = false, wuauserv_running = false;
     bool waasmedic_disabled = false, waasmedic_running = false;
@@ -266,6 +272,7 @@ public:
     virtual std::vector<DriverSnapshot> drivers() const = 0;
     virtual std::vector<EtwSnapshot> etw_sessions() const = 0;
     virtual std::vector<ConnSnapshot> connections() const = 0;
+    virtual std::vector<AppxSnapshot> appx() const = 0;
     virtual WuState wu_state() const = 0;
     virtual bool is_admin() const = 0;
 };
@@ -277,6 +284,7 @@ namespace data {
 struct Db {
     JsonPtr root;
     std::vector<JsonPtr> services, tasks, registry, autologgers, drivers, net_class;
+    std::vector<JsonPtr> appx_pkgs, processes;   // derin analiz girişleri
     JsonPtr domains, wu_res, thirdparty, svchost_groups;
     std::string error;
     bool load(const fs::path& json_path);   // gömülü dizge veya dosya

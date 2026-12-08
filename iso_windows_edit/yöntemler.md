@@ -376,6 +376,66 @@ Bekçi logu: `%ProgramData%\izleyiciFinder\watchdog.log`
   O&O ShutUp10++, ABL (Atlas playbook), Tiny11 builder, NVCleanstall
   (NVIDIA telemetri çıkarımı), debloat_SCRIPTS ailesi.
 
+## 12B. FAZ-5 — DERİN KOD ANALİZ MOTORU (iz_deep.py, GOD SSS TIER sıçraması)
+
+Faz-1..4 README/hosts düzeyindeydi; **Faz-5 her projenin KAYNAK KODUNU satır satır
+tarar**. `scripts/iz_deep.py` (repo içi kopya: `izleyiciFinder/tools/iz_deep.py`):
+
+- **Kuyruk**: 306.872'lik koleksiyondan konu eşleşmesi + star ağırlığıyla skor
+  (telemetry/debloat/spy +40-25, svchost +25, copilot +25, registry +15,
+  powershell +10 ...; star/20, tavan 200) → **skor ≥30 = S-tier**; puana göre
+  sıralı **64.465 repo** kuyruğu (`deep/queue.jsonl`).
+- **İndirme**: repo başına TEK istek — `codeload.github.com/<repo>/tar.gz/HEAD`
+  (varsayılan dal otomatik; API kotası harcamaz). RAM muhafızları: dosya başına
+  1.5 MB, repo başına 20 MB, derinlik ≤6, binary/NUL koruması, 200K satır.
+- **Tarama** (`scan_text`, her dosya her satır): 20 desen ailesi —
+  `sc config/stop`, `Stop/Set-Service`, registry'den servis kapatma
+  (`Services\X ... Start=4`), `schtasks /Change|/Delete` (/Create hariç),
+  `Disable-ScheduledTask`, literal görev yolları, `reg add /v /d`
+  (tam + /v'li), PS provider yolları, `New-ItemProperty`,
+  `Set-Registry` tarzı yardımcılar, pipe-ayraçlı batch tabloları
+  (Aetherinox), Autologger/`logman`, sürücü `.sys`, hosts `0.0.0.0` satırları,
+  firewall `RemoteAddress`, `taskkill/Stop-Process`, appx bağlamı,
+  PS dizisi hasadı (dansymon/Windows10Debloater kalibrasyonu: dizi sonrası
+  300 karakterlik bağlamda servis/görev/appx/domain ayrımı).
+- **Provenance**: her tespit `t/v/f/e` (tip, değer, dosya, bağlam etiketi) ile
+  yazılır → `deep/findings/f_*.jsonl` (200 repoda bir flush).
+- **Konsensüs** (`agg`): tip→değer→{kaç ayrı repo, vuruş, trusted} kümelemesi —
+  repo bazlı olduğu için **idempotent** (aynı findings tekrar okunursa sayaç
+  şişmez). Kanıtlanmış blocklist kaynakları (StevenBlack, hagezi, WindowsSpyBlocker
+  ...) tek başına yeterli sayılır (trusted).
+- **Birleştirme** (`merge`, konsensüs → `data/izleyici_db.json` v2):
+  - servis/görev/registry/etw/appx/süreç: **≥2 bağımsız repo**; aile tahmini
+    (telemetri/copilot/onedrive/wu/cbm/üçüncü parti...);
+  - güvenlik servisleri (WinDefend, wdnissvc, BFE...) kapatma listesine GİRMEZ;
+  - registry: **değer adı + iyi-değer + tip** desenin `/v /d` bloğundan
+    (`dword|0`, `helper|1`, `reg_sz|...`); hive öneki yoldan koparılır
+    (`HKLM\HKLM\...` tuzağı); `Services\X` doğrudan anahtarı = servis kapatma
+    olduğundan REGISTRY olarak GİRMEZ; `$`/`%`/`{}` şablon sızıntıları elenir;
+  - görevler: `schtasks /TN` ile yakalanan GERÇEK görev adıdır (birebir);
+    literal/ps-dst yakalamaları ağırlıklı klasördür → C++ jokeriyle
+    (`\Microsoft\Windows\Device\*` biçimi) TÜM alt görevleri kapsar;
+  - alan adları: ≥2 repo VEYA trusted tekil → `domains.hosts_derived`
+    (marka filtresi + üst sınırlar: KEEP_TOP).
+- **Üretim zinciri** (`part`): 5000 repo tara → agg → merge → `tools/embed_db.py`
+  (DB'yi `src/db_data.cpp`'ye gömer) → `make` → `izleyici bul --demo` testi.
+  10 saatlik maraton `scripts/maraton.sh` ile part part döngülenir.
+- **Dayanıklılık**: `deep/state.json` (qpos asla hazır olmayan indeksi atlamaz;
+  done_idx/repos_failed ile ölü repo yeniden denenmez); işçi havuzu koptuğunda
+  (OOM/sinyal) buffer findings'e yazılır + durum kaydedilir — en çok 200 repo
+  kayıp. FAZ-5 öncesi C++ tarafında bulunan ve düzeltilen iki kritik hata:
+  (1) `find_*` ailelerinde range-for geçici vectorüne referans →
+  heap-use-after-free (41 serviste şansla çalışıyor, 400'de bad_alloc) —
+  `find.cpp` + `netmon.cpp:137`; (2) demo anlık görüntüsünde `enabled=!dirty`
+  yüzünden vanilla Windows'ta görevler "devre dışı" sanılıyordu —
+  `collect.cpp` (artık vanilla = görevler ETKİN).
+- **Sonuç (714 repo taranmışken)**: DB 326 servis · 627 görev (jokerli) ·
+  215 değer-adlı registry · 14 ETW · 543 appx · 3.049 alan adı;
+  `bul --demo` **1.523 kan emici** (Faz-4 sonrası 143 idi). Maraton
+  (64.465 repo) tamamlanıkça sayılar `STATS.md`/`README.md`'ye işlenir.
+
+
+
 ---
 
 ## 13. ISO HATTI (IWX) — iso editleme + canlı Windows'u ISO'ya paketleme

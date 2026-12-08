@@ -77,6 +77,7 @@ public:
     std::vector<DriverSnapshot> drivers() const override { return drivers_; }
     std::vector<EtwSnapshot> etw_sessions() const override { return etw_; }
     std::vector<ConnSnapshot> connections() const override { return conns_; }
+    std::vector<AppxSnapshot> appx() const override { return appx_; }
     WuState wu_state() const override { return wu_; }
     bool is_admin() const override { return true; }  // demo: admin varsay
 
@@ -88,6 +89,7 @@ private:
     std::vector<DriverSnapshot> drivers_;
     std::vector<EtwSnapshot> etw_;
     std::vector<ConnSnapshot> conns_;
+    std::vector<AppxSnapshot> appx_;
     WuState wu_;
 
     // probe'un DB karşılığı
@@ -123,7 +125,7 @@ private:
             TaskSnapshot t;
             t.path = j->get_str("path");
             t.state = dirty_ ? "Hazır" : "Devre dışı";
-            t.enabled = !dirty_;
+            t.enabled = dirty_;  // vanilla = görevler ETKİN (servis running=true ile tutarlı); GOD mod = kapalı
             t.next_run = dirty_ ? "bir sonraki bakım penceresi" : "";
             tasks_.push_back(t);
         }
@@ -161,6 +163,14 @@ private:
             conns_.push_back(conn(468, "svchost.exe", "NlaSvc", "224.0.0.252:5355", "MULTICAST"));  // LLMNR
             conns_.push_back(conn(988, "svchost.exe", "", "ctldl.windowsupdate.com:80", "ESTABLISHED"));  // CRL
             conns_.push_back(conn(0, "svchost.exe", "DPS,DiagTrack", "13.107.4.50:443", "ESTABLISHED"));  // bilinmeyen → atıf gerek
+        }
+        // appx — DB'deki paketler vanilla'da kurulu, temiz modda sökülmüş
+        for (auto& j : db.appx_pkgs) {
+            AppxSnapshot a;
+            a.name = j->get_str("name");
+            a.full = a.name + "_1.0.0.0_neutral__cw5n1h2txyewy";
+            a.provisioned = dirty_;
+            if (dirty_) appx_.push_back(a);  // temiz modda yok sayılır
         }
         // WU
         wu_.wuauserv_disabled = !dirty_; wu_.wuauserv_running = dirty_;
@@ -382,6 +392,55 @@ public:
             c.pid = pid; c.remote = remote; c.state = state; c.proto = "TCP";
             fill_proc(c);
             out.push_back(c);
+        }
+        return out;
+    }
+
+    // APPX — kurulu mağaza paketleri (derin analiz: kan emici appx'ler)
+    std::vector<AppxSnapshot> appx() const override {
+        std::vector<AppxSnapshot> out;
+        // kullanıcı paketleri: Get-AppxPackage
+        std::string q = run_capture(
+            "powershell -NoProfile -Command \"Get-AppxPackage | Select-Object Name,PackageFullName | ConvertTo-Csv -NoTypeInformation\"");
+        std::istringstream iss(q);
+        std::string line;
+        while (std::getline(iss, line)) {
+            line = util::trim(line);
+            if (line.empty() || util::starts_with(line, "\"Name\"")) continue;
+            std::vector<std::string> toks;
+            for (auto& t : util::split(line, ',')) {
+                t = util::trim(t);
+                if (t.size() >= 2 && t.front() == '\"' && t.back() == '\"')
+                    t = t.substr(1, t.size() - 2);
+                toks.push_back(t);
+            }
+            if (toks.size() >= 2 && !toks[0].empty()) {
+                AppxSnapshot a;
+                a.name = toks[0];
+                a.full = toks[1];
+                out.push_back(a);
+            }
+        }
+        // provisioned (kurulum görüntüsünde): Get-AppxProvisionedPackage
+        std::string pv = run_capture(
+            "powershell -NoProfile -Command \"Get-AppxProvisionedPackage -Online | Select-Object DisplayName | ConvertTo-Csv -NoTypeInformation\"");
+        std::istringstream iss2(pv);
+        while (std::getline(iss2, line)) {
+            line = util::trim(line);
+            if (line.empty() || util::starts_with(line, "\"DisplayName\"")) continue;
+            if (line.size() >= 2 && line.front() == '\"' && line.back() == '\"')
+                line = line.substr(1, line.size() - 2);
+            if (line.empty()) continue;
+            bool known = false;
+            for (auto& a : out)
+                if (util::iequals(a.name, line)) { a.provisioned = true; known = true; break; }
+            if (!known) {
+                AppxSnapshot a;
+                a.name = line;
+                a.full = line + " (provisioned)";
+                a.provisioned = true;
+                out.push_back(a);
+            }
         }
         return out;
     }

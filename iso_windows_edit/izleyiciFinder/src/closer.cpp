@@ -96,6 +96,14 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
     for (auto& f : result.findings)
         if (f.module == "etw" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
             add_item(p, "etw", f.fix, f.title);
+    // 4b) APPX — mağaza paketi kan emicileri (derin analiz)
+    for (auto& f : result.findings)
+        if (f.module == "appx" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
+            add_item(p, "appx", f.fix, f.title + " — mağaza paketini sök");
+    // 4c) SÜREÇ — çalışan kan emici süreçler
+    for (auto& f : result.findings)
+        if (f.module == "süreç" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
+            add_item(p, "taskkill", f.fix, f.title + " — çalışan kan emici süreci kes");
     // 5) LLMNR (ağ bulgusundan gelen gpolicy reg'i)
     for (auto& f : result.findings)
         if (f.module == "ağ" && f.verdict == Verdict::SUPHELI &&
@@ -112,6 +120,7 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
                 if (e->is_str()) hosts += "0.0.0.0 " + e->str + "\n";
         };
         push(db.domains->get("ms_telemetry"));
+        push(db.domains->get("hosts_derived"));   // derin analiz: 306k repo blocklist birikimi
         if (const Json* tp = db.domains->get("thirdparty"))
             for (auto& fam : tp->obj) push(fam.second.get());
         if (!hosts.empty()) {
