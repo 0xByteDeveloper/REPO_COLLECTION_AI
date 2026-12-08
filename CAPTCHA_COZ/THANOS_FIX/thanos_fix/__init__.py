@@ -2,7 +2,7 @@
 GOD MOD SSS TIER.
 
 Born from the analysis of 1,008,272 GitHub repositories (CAPTCHA_COZ corpus)
-with a continuous deep sweep: every repo tarball streamed line-by-line, all
+with a continuous deep sweep (top-100K priority pass): every repo tarball streamed line-by-line, all
 signals distilled into a live knowledge base (kb/) that feeds the detector.
 Python 3.9+, zero hard dependencies for the CV core (numpy/Pillow/OpenCV
 optional but auto-used). Architecture:
@@ -17,7 +17,7 @@ optional but auto-used). Architecture:
     server/     — FastAPI HTTP microservice
 """
 
-__version__ = "2.0.0"
+__version__ = "2.1.0"
 __codename__ = "GOD MOD SSS TIER"
 __corpus__ = "1,008,272 repos — continuous deep sweep, live KB"
 
