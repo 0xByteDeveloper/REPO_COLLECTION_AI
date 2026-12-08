@@ -177,6 +177,8 @@ bool Db::load(const fs::path& json_path) {
     if (auto* a = root->get("net_classification"); a && a->is_arr()) net_class = a->arr;
     if (auto* a = root->get("appx"); a && a->is_arr()) appx_pkgs = a->arr;          // derin analiz: appx paketleri
     if (auto* a = root->get("processes"); a && a->is_arr()) processes = a->arr;     // derin analiz: süreçler
+    if (auto* a = root->get("identifiers"); a && a->is_arr()) identifiers = a->arr; // x4: GDID/kimlik bankası
+    if (auto* a = root->get("ports"); a && a->is_arr()) ports = a->arr;             // x4: telemetri port bankası
     if (const Json* d = root->get("domains"))
         domains = std::shared_ptr<Json>(root, const_cast<Json*>(d));  // alias: root hayatta kaldıkça geçerli
     if (const Json* w = root->get("wu_resilience"))

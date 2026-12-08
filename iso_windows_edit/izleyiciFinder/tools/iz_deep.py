@@ -127,6 +127,220 @@ def _self_rss_mb():
         pass
     return 0
 
+# ============================================================================
+# x4 KAN EMİCİ KATMANI — KİMLİK AVI (GDID/ADID/SQM) + REKLAM + GİZLİLİK + PORT
+# Curated kanon: iyi-bilgili (well-documented) anahtarlar; derin analizde
+# kaç repo'nun da aynı anahtarı kapattığı sayılır (konsensüs kanıtı).
+# ============================================================================
+# (hive, path, value, good, cat, needle, why)
+IDENT_REG_KEYS = [
+    # --- KİMLİK (kimlik takibi / reklam kimliği ailesi) ---
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo", "Enabled", "0", "kimlik",
+     "advertisinginfo",
+     "Reklam Kimliği (ADID/GDID kaynağı): uygulamalar bu kimlikle seni izler — Microsoft'un gizli takip mekanizması"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\AdvertisingInfo", "DisabledByGroupPolicy", "1", "kimlik",
+     "advertisinginfo",
+     "Reklam Kimliği'ni politika düzeyinde öldürür (HKCU'yu ezer, geri dönmez)"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\Privacy", "TailoredExperiencesWithDiagnosticDataEnabled", "0", "kimlik",
+     "tailoredexperiences",
+     "Tanılama verisiyle 'kişiselleştirilmiş deneyim' = reklam hedefleme — kimliğe bağlanır"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo", "Id", "", "kimlik",
+     "advertisinginfo",
+     "GDID/ADID değerinin kendisi — Enabled=0 yeni üretimi durdurur, Id silinirse mevcut kimlik ölür"),
+    # --- REKLAM (Başlat/kilit ekranı 'içerik' = reklam kanalları) ---
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager", "SilentInstalledAppsEnabled", "0", "reklam",
+     "silentinstalledapps",
+     "İzinsiz kurulan 'önerilen' uygulamalar (Candy Crush sınıfı) — sessiz kurulum reklamı"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager", "SystemPaneSuggestionsEnabled", "0", "reklam",
+     "systempanesuggestions",
+     "Bildirim/ sistem bölmesi 'önerileri' — Microsoft'un reklam alanı"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager", "PreInstalledAppsEnabled", "0", "reklam",
+     "preinstalledapps",
+     "Önceden kurulmuş mağaza önerileri (reklam anlaşmaları)"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager", "OemPreInstalledAppsEnabled", "0", "reklam",
+     "oempreinstalledapps",
+     "OEM anlaşmalı çöp uygulamaları"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager", "RotatingLockScreenEnabled", "0", "reklam",
+     "rotatinglockscreen",
+     "Spotlight kilit ekranı — Microsoft'un günlük reklam panosu"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager", "RotatingLockScreenOverlayEnabled", "0", "reklam",
+     "rotatinglockscreenoverlay",
+     "Kilit ekranı reklam katmanı ('Windows'u deneyin' sınıfı)"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\CloudContent", "DisableWindowsConsumerFeatures", "1", "reklam",
+     "consumerfeatures",
+     "Tüketici özellikleri (mağaza önerileri/bildirim reklamları) — grup ilkesi ana şalteri"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\CloudContent", "DisableSoftLanding", "1", "reklam",
+     "softlanding",
+     "'İpucu' ve Windows deneyim önerileri — beyaz alan reklamı"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\CloudContent", "DisableCloudOptimizedContent", "1", "reklam",
+     "cloudoptimizedcontent",
+     "Bulut kaynaklı 'içerik' enjeksiyonu (reklam)"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\CloudContent", "DisableConsumerAccountStateContent", "1", "reklam",
+     "consumeraccountstatecontent",
+     "Hesap durumuna göre hedeflenen içerik/reklam"),
+    # --- GİZLİLİK (davranış telemetrisi anahtarları) ---
+    ("HKCU", r"Software\Microsoft\Siuf\Rules", "NumberOfSIUFInPeriod", "0", "gizlilik",
+     "numberofsiufinperiod",
+     "Geri bildirim ('Bunu beğendin mi?') sıklığı — pop-up tacizi"),
+    ("HKCU", r"Software\Microsoft\Siuf\Rules", "PeriodInNanoSeconds", "0", "gizlilik",
+     "periodinnanoseconds",
+     "Geri bildirim pencere süresi"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced", "Start_TrackProgs", "0", "gizlilik",
+     "start_trackprogs",
+     "Uygulama başlatma takibi — 'en çok kullanılanlar' öneri motorunun verisi"),
+    ("HKCU", r"Software\Microsoft\Speech_OneCore\Settings", "OnlineSpeechPrivacy", "0", "gizlilik",
+     "onlinespeechprivacy",
+     "Bulut konuşma tanıma — mikrofon kaydı Microsoft'a gider"),
+    ("HKCU", r"Software\Microsoft\InputPersonalization", "RestrictImplicitInkCollection", "1", "gizlilik",
+     "restrictimplicitink",
+     "Mürekkep (el yazısı) örtük toplama — 1=kısıtla (dikkat: iyi değer 1)"),
+    ("HKCU", r"Software\Microsoft\InputPersonalization", "RestrictImplicitTextCollection", "1", "gizlilik",
+     "restrictimplicittext",
+     "Yazma örtük toplama — 1=kısıtla (dikkat: iyi değer 1)"),
+    ("HKCU", r"Software\Microsoft\InputPersonalization\TrainedDataStore", "HarvestTelemetry", "0", "gizlilik",
+     "harvesttelemetry",
+     "Eğitilmiş yazım sözlüğünden telemetri hasadı"),
+    ("HKCU", r"Software\Microsoft\Personalization\Settings", "AcceptedPrivacyPolicy", "0", "gizlilik",
+     "acceptedprivacypolicy",
+     "Kişiselleştirme gizlilik ilkesi kabulü — geri çevir"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\Search", "BingSearchEnabled", "0", "gizlilik",
+     "bingsearchenabled",
+     "Başlat menüsü araması Bing'e gider — her arama 'izleme' sinyali"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\Search", "CortanaConsent", "0", "gizlilik",
+     "cortanaconsent",
+     "Cortana veri onayı"),
+    ("HKCU", r"Software\Microsoft\Windows\CurrentVersion\SearchSettings", "IsDynamicSearchBoxEnabled", "0", "gizlilik",
+     "isdynamicsearchbox",
+     "Dinamik arama kutusu (web önerileri — Bing sızıntısı)"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\Windows Search", "AllowCortana", "0", "gizlilik",
+     "allowcortana",
+     "Cortana ana şalteri — politika düzeyi"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\Windows Search", "DisableWebSearch", "1", "gizlilik",
+     "disablewebsearch",
+     "Başlat menüsünde web aramasını öldürür — Bing'e giden sorgu kalmaz"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\System", "EnableActivityFeed", "0", "gizlilik",
+     "activityfeed",
+     "Zaman Çizelgesi/Etkinlik akışı — hangi dosyayı ne zaman açtığın Microsoft hesabına"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\System", "PublishActivities", "0", "gizlilik",
+     "publishactivities",
+     "Etkinlik geçmişinin buluta yayınlanması"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\System", "AllowActivityHistory", "0", "gizlilik",
+     "allowactivityhistory",
+     "Etkinlik geçmişi ana şalteri (1903+)"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\WindowsAI", "DisableAIDataAnalysis", "1", "gizlilik",
+     "disableaidataanalysis",
+     "Copilot+ Recall: ekran görüntüsü + OCR analizini kapatır (yeni nesil kan emici)"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\WindowsCopilot", "TurnOffWindowsCopilot", "1", "gizlilik",
+     "turnoffwindowscopilot",
+     "Copilot şalteri — Bing'e bağlam gönderir"),
+    ("HKLM", r"SOFTWARE\Microsoft\Settings\FindMyDevice", "LocationIsEnabled", "0", "gizlilik",
+     "findmydevice",
+     "Cihazımı Bul konum takibi (Microsoft hesabına rapor)"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\DataCollection", "DoNotShowFeedbackNotifications", "1", "gizlilik",
+     "donotshowfeedbacknotifications",
+     "Geri bildirim bildirimleri kapat"),
+    ("HKLM", r"SOFTWARE\Microsoft\WcmSvc\wifinetworkmanager\config", "AutoConnectAllowedOEM", "0", "gizlilik",
+     "wifinetworkmanager",
+     "WiFi Sense — bilinen ağları kontaklarına/paylaşır (isim+sızıntı)"),
+    ("HKLM", r"SOFTWARE\Microsoft\PolicyManager\default\WiFi\AllowWiFiHotSpotReporting", "Value", "0", "gizlilik",
+     "allowwifihotspotreporting",
+     "Hotspot raporlama — çevredeki ağları Microsoft'a bildirir"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\LocationAndSensors", "DisableLocation", "1", "gizlilik",
+     "locationandsensors",
+     "Konum sensörü — politika ana şalteri"),
+    ("HKLM", r"SOFTWARE\Policies\Microsoft\Windows\AppPrivacy", "LetAppsAccessLocation", "2", "gizlilik",
+     "letappsaccesslocation",
+     "Uygulamalara konum erişimi: 2=tamamen reddet (0=kullanıcı seçer)"),
+]
+
+# ---- KİMLİK BİLGİ BANKASI (db["identifiers"]) — GDID sınıfı gizli takip kimlikleri ----
+# kind: rotate (sil/yenile güvenli) | clear (birikmiş veriyi sil) | rapor (bilgi — silme riskli)
+IDENTIFIERS_KNOWLEDGE = [
+    {"id": "gdid", "name": "GDID / Reklam Kimliği (Advertising ID)",
+     "key": r"HKCU\Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo\Id",
+     "kind": "rotate",
+     "why": "Windows'un reklam için atadığı gizli cihaz kimliği: uygulamalar ve web'i bu kimlikle izler. "
+            "Ayarlar>Gizlilik'den kapatınca 'kapalı' görünür ama kimlik dosyada kalır — silinmeli.",
+     "reset": r'reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo" /v Enabled /t REG_DWORD /d 0 /f'
+              r' & reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo" /v Id /f'},
+    {"id": "machineguid", "name": "MachineGuid — donanım parmak izi",
+     "key": r"HKLM\SOFTWARE\Microsoft\Cryptography\MachineGuid",
+     "kind": "rapor",
+     "why": "Kurulumda üretilen kararlı cihaz kimliği; WU/aktivasyon kullanır. SİLMEK SİSTEMİ KIRAR — "
+            "yalnızca raporlanır; isteyen yedekleyip döndürebilir (riskli).",
+     "reset": "(silme! rapor) — döndürme: değeri not al, yeni GUID yaz, WU oturumunu sıfırla"},
+    {"id": "sqmid", "name": "SQM ID — Müşteri Deneyimi (CEIP) makine kimliği",
+     "key": r"HKLM\SOFTWARE\Microsoft\SQMClient\MachineId",
+     "kind": "rotate",
+     "why": "CEIP/SQM telemetri programının makine kimliği; CEIP kapalıyken ölür ama iz kalır.",
+     "reset": r'reg delete "HKLM\SOFTWARE\Microsoft\SQMClient" /v MachineId /f'
+              r' & reg add "HKLM\SOFTWARE\Policies\Microsoft\SQMClient\Windows" /v CEIPEnable /t REG_DWORD /d 0 /f'},
+    {"id": "userassist", "name": "UserAssist — program kullanım günlüğü",
+     "key": r"HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\UserAssist",
+     "kind": "clear",
+     "why": "Hangi GUI programını ne zaman kaç kez çalıştırdığını ROT13 ile saklar — "
+            "adli analizin ilk durağı; 'kapat' seçeneği yok, sadece temizlenir (yeniden dolar).",
+     "reset": r'reg delete "HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\UserAssist" /f'},
+    {"id": "insider", "name": "Windows Insider uçuş kimliği",
+     "key": r"HKLM\SOFTWARE\Microsoft\WindowsSelfHost\Applicability",
+     "kind": "rapor",
+     "why": "Insider programına katıldıysan yapı/kanal kimliği — telemetry yoğunluğu Insider'da en yüksek.",
+     "reset": "(silme) — Insider'dan çık: Ayarlar>Windows Update>Windows Insider Programı"},
+    {"id": "productid", "name": "ProductId / lisans kimliği",
+     "key": r"HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProductId",
+     "kind": "rapor",
+     "why": "Lisans tanımlayıcısı — telemetri paketlerinde cihaz eşlemesi için kullanılır; değiştirilemez.",
+     "reset": "(silme — aktivasyon bozulur)"},
+]
+
+# ---- PORT BİLGİ BANKASI (db["ports"]) — kan emici izleyici portları ----
+PORTS_KNOWLEDGE = [
+    {"port": "7680", "proto": "TCP+UDP", "service": "DoSvc — Teslim İyileştirme P2P",
+     "cls": "P2P-İNDİRME", "verdict": "kapat",
+     "close": r'reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows\DeliveryOptimization" /v DODownloadMode /t REG_DWORD /d 1 /f'
+              "  (1=sadece LAN, 0=tamamen — bazı güncellemeler gecikir)",
+     "why": "Güncelleme parçalarını yabancı PC'lere ve İnternet'e upload eder — bant + IP sızıntısı"},
+    {"port": "3544", "proto": "UDP", "service": "Teredo (IP-HTTPS tünel)",
+     "cls": "TÜNEL", "verdict": "kapat", "close": "netsh interface teredo set state disabled",
+     "why": "IPv6 over IPv4 tüneli — NAT'ı delip Microsoft'a gizli kanal açar"},
+    {"port": "5355", "proto": "UDP", "service": "Dnscache — LLMNR",
+     "cls": "AD-ÇÖZÜMLEME", "verdict": "kapat",
+     "close": r'reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows NT\DNSClient" /v EnableMulticast /t REG_DWORD /d 0 /f',
+     "why": "Yerel ad çok noktaya yayını — ağdaki saldırgan isim çalar (poison)"},
+    {"port": "5353", "proto": "UDP", "service": "Dnscache — mDNS",
+     "cls": "AD-ÇÖZÜMLEME", "verdict": "bilgi",
+     "close": "", "why": "Bonjour tarzı yerel keşif — IoT cihazlarınla konuşuyorsan gerekli"},
+    {"port": "1900", "proto": "UDP", "service": "SSDPSRV/upnphost — SSDP",
+     "cls": "KEŞİF", "verdict": "kapatılabilir",
+     "close": "sc config SSDPSRV start= disabled & sc config upnphost start= disabled",
+     "why": "Ağ keşfi çok noktaya yayını — DLNA/medya akışı kullanmıyorsa kapat"},
+    {"port": "5357", "proto": "TCP", "service": "WSDAPI — Function Discovery",
+     "cls": "KEŞİF", "verdict": "kapatılabilir", "close": "",
+     "why": "Ağ yazıcısı/PC keşfi — 'Ağdaki cihazlar' görünümünü besler"},
+    {"port": "137", "proto": "UDP+TCP", "service": "LanmanServer/Workstation — NetBIOS",
+     "cls": "ESKİ-PROTOKOL", "verdict": "kapat (bağdaştırıcıdan)",
+     "close": "PowerShell: Get-NetAdapterBinding -ComponentID ms_netbt | Disable-NetAdapterBinding",
+     "why": "SMB1 çağı kalıntısı — ağda ad/adres sızıntısı"},
+    {"port": "5228", "proto": "TCP", "service": "Google FCM (Phone Link/Android)",
+     "cls": "ÜÇÜNCÜ-PARTİ", "verdict": "bilgi", "close": "",
+     "why": "Telefon-PC köprüsü itmesi — Phone Link kullanmıyorsa gereksiz"},
+    {"port": "443", "proto": "TCP", "service": "telemetri uçları (vortex, settings-win, events.data)",
+     "cls": "TELEMETRİ", "verdict": "hosts ile engelle",
+     "close": "izleyici kapat planındaki hosts bloğu (0.0.0.0 vortex.data.microsoft.com ...)",
+     "why": "TLS içinde tanılama verisi gider — süreç bazlı atıf: DiagTrack/svchost (izle modülü)"},
+    {"port": "123", "proto": "UDP", "service": "W32Time — time.windows.com",
+     "cls": "DURUM", "verdict": "temiz", "close": "",
+     "why": "Saat senkronu — telemetri değil (kapatma: Kerberos bozulur)"},
+    {"port": "49152-65535", "proto": "TCP", "service": "svchost dinamik dinleme",
+     "cls": "DİNAMİK", "verdict": "izle", "close": "",
+     "why": "RPC/dinamik aralık — svchost atfıyla süreci çöz (izle modülü)"},
+]
+
+# needle -> (hive, path, value) eşlemesi (tarama için hızlı indeks)
+IDENT_NEEDLE_MAP = {}
+for _hive, _path, _val, _good, _cat, _needle, _why in IDENT_REG_KEYS:
+    IDENT_NEEDLE_MAP.setdefault(_needle, []).append((_hive, _path, _val))
+
 # ---- güvenlik filtreleri (yanlış pozitif kalibrasyonu) ----
 FAKE_DRIVERS = {"pagefile.sys", "hiberfil.sys", "swapfile.sys", "dump_dumpfve.sys",
                 "dump_diskdump.sys", "dump_sdump.sys", "dump_dumpstack.sys",
@@ -236,8 +450,8 @@ R = {
     "reg_add": re.compile(r'reg\s+add\s+"?((?:HKLM|HKCU|HKCR|HKU|HKCC|HKEY_\w+)[\\/][^"\s|]{3,200})"?\s+/v\s+(\w[\w .()-]{0,60})\s+(?:/t\s+(\w+)\s+)?/d\s+(\S{1,60})', re.I),
     "reg_add_v": re.compile(r'reg\s+add\s+"?((?:HKLM|HKCU|HKCR|HKU|HKCC|HKEY_\w+)[\\/][^"\s|]{3,200})"?\s+/v\s+(\w[\w .()-]{0,60})', re.I),
     "ps_regpath": re.compile(r'["\']((?:HKLM|HKCU|HKCR|HKU|HKCC|HKEY_\w+):[\\/][^"\']{3,200})["\']'),
-    "ps_newprop": re.compile(r'New-ItemProperty\s+(?:[^;\n]*?-Path\s+)?"?((?:HKLM|HKCU|HKCR|HKU|HKCC|HKEY_\w+):[^"\n;]{3,200})"?\s+(?:[^;\n]*?-Name\s+)"?([\w .()-]{1,60})"?\s+(?:[^;\n]*?-Value\s+)(\S{1,60})', re.I),
-    "set_registry": re.compile(r'(?:Set-Registry|Set-RegKey|Set-RegistryValue|Set-ItemPropertyforced?)\s+(?:[^;\n]*?-Path\s+)["\']?((?:HKLM|HKCU|HKCR|HKU|HKCC|HKEY_\w+)[:\\/][^"\n;]{3,200})["\']?\s+(?:[^;\n]*?-Name\s+)"?([\w .()-]{1,60})"?\s+(?:[^;\n]*?-[Vv]alue\s+)(\S{1,60})', re.I),
+    "ps_newprop": re.compile(r'New-ItemProperty\s+(?:[^;\n]*?-Path\s+)?"?((?:HKLM|HKCU|HKCR|HKU|HKCC|HKEY_\w+):[^"\n;]{3,200}?)"?\s+(?:[^;\n]*?-Name\s+)"?([\w .()-]{1,60})"?\s+(?:[^;\n]*?-Value\s+)(\S{1,60})', re.I),
+    "set_registry": re.compile(r'(?:Set-Registry|Set-RegKey|Set-RegistryValue|Set-ItemPropertyforced?)\s+(?:[^;\n]*?-Path\s+)["\']?((?:HKLM|HKCU|HKCR|HKU|HKCC|HKEY_\w+)[:\\/][^"\n;]{3,200}?)["\']?\s+(?:[^;\n]*?-Name\s+)"?([\w .()-]{1,60})"?\s+(?:[^;\n]*?-[Vv]alue\s+)(\S{1,60})', re.I),
     "batch_tab": re.compile(r'^\s*reg\s+add\s+([^|&\r\n]{4,200})\|([^|&\r\n]{1,60})\|([^|&\r\n]{1,40})\|([^|&\r\n]{1,60})', re.I | re.M),
     # ETW
     "autologger": re.compile(r'[Aa]utologger[\\/]+([\w][\w -]{1,60})'),
@@ -247,6 +461,10 @@ R = {
     # domain
     "hosts": re.compile(r'^(?:0\.0\.0\.0|127\.0\.0\.1|::1|0)\s+([\w.-]+)\s*$', re.M),
     "fw_addr": re.compile(r'-RemoteAddress\s+(?:\[)?(?:\()?([\w.,/-]{2,300})', re.I),
+    # x4 katman: kimlik/reklam/port hasadı
+    "subc":    re.compile(r'SubscribedContent-?(\d{3,8})', re.I),
+    "fw_rule": re.compile(r'(?:New-NetFirewallRule|netsh\s+advfirewall|FirewallRule)', re.I),
+    "fw_port": re.compile(r'-(?:Remote|Local)Port\s+(?:\[)?(\d{2,5})\b|(?:remote|local)port=(\d{2,5})\b', re.I),
     # süreç
     "taskkill": re.compile(r'taskkill\s+[^/\n]*/(?:im|IM)\s+([\w.-]+)', re.I),
     "ps_kill": re.compile(r'(?:Stop|Kill)-Process\s+(?:[^\n-]*?-Name\s+)["\']?([\w.-]+\.(?:exe|dll))["\']?', re.I),
@@ -353,14 +571,16 @@ def scan_text(text, rel, repo):
     # 9) New-ItemProperty -Path -Name -Value
     for m in R["ps_newprop"].finditer(text):
         p = norm_reg_path(m.group(1))
-        if hive_of(p):
-            add("registry", p + "|" + m.group(2).strip(), "ps|" + m.group(3).strip())
+        name = re.split(r"\s+-[A-Z]", m.group(2).strip(), flags=re.I)[0].strip()
+        if hive_of(p) and name:
+            add("registry", p + "|" + name, "ps|" + m.group(3).strip())
 
     # 10) Set-Registry tarzı yardımcılar
     for m in R["set_registry"].finditer(text):
         p = norm_reg_path(m.group(1))
-        if hive_of(p):
-            add("registry", p + "|" + m.group(2).strip(), "helper|" + m.group(3).strip())
+        name = re.split(r"\s+-[A-Z]", m.group(2).strip(), flags=re.I)[0].strip()
+        if hive_of(p) and name:
+            add("registry", p + "|" + name, "helper|" + m.group(3).strip())
 
     # 11) pipe-ayraçlı batch tabloları (Aetherinox tarzı)
     for m in R["batch_tab"].finditer(text):
@@ -444,6 +664,31 @@ def scan_text(text, rel, repo):
                 add("appx", e, "ps-array")
             elif is_svc and "." not in e and "\\" not in e and valid_name(e, "service"):
                 add("service", e, "ps-array")
+
+    # 18b) x4 KATMAN: KİMLİK/REKLAM/GİZLİLİK — curated kanon taraması
+    #      (sözdiziminden bağımsız: .reg/.ps1/.bat/.md/.py — needle metin içinde
+    #       geçiyorsa o anahtar bu repo'da kapatılıyor demektir; konsensüs sayılır)
+    CAT_KIND = {"kimlik": "identreg", "reklam": "adtechreg", "gizlilik": "privreg"}
+    for _hive, _path, _val, _good, _cat, _needle, _why in IDENT_REG_KEYS:
+        if _needle in low:
+            add(CAT_KIND[_cat], _hive + "\\" + _path + "|" + _val, "curated")
+
+    # 18c) SubscribedContent-NNNNN hasadı — her numara ayrı reklam slotu
+    for m in R["subc"].finditer(text):
+        num = m.group(1)
+        if num in ("338387", "338388", "338389", "338393", "310093", "353694",
+                   "353695", "353696", "353697", "353698", "359633", "33926",
+                   "88000327", "88000328"):
+            add("adtechreg",
+                r"HKCU\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager|SubscribedContent-" + num + "Enabled",
+                "harvest")
+
+    # 18d) PORT hasadı — güvenlik duvarı kurallarıyla kapatılan telemetri portları
+    #      (yalnız kural bağlamı + telemetri anahtar kelimesi varsa — gürültü kapısı)
+    if R["fw_rule"].search(text) and re.search(
+            r"vortex|telemetri|telemetry|diagtrack|watson|data\.microsoft|microsoft\.com|msft|msftconnect|settings-win|events\.data|delivery|optimization|teredo|llmnr", low):
+        for m in R["fw_port"].finditer(text):
+            add("port", m.group(1) or m.group(2), "fw-rule")
 
     # 19) registry'den görev devre dışı bırakma (TaskCache) — literal görev yolundan
     # (yukarıda task_lit kapsıyor)
@@ -907,6 +1152,114 @@ def merge(min_n=None, dry=False):
             "deep": True, "repos": info["n"]})
         reg_seen.add(key)
         stats["reg+"] += 1
+
+    # --- x4 KATMAN: KİMLİK/REKLAM/GİZLİK REGISTRY (curated kanon + derin hasat) ---
+    # 0) ONARIM: eski hasatta '-Name X -PropertyType DWord -Value 0' kalıntısı
+    #    yola sızmış satırlar — adı/iyi-değeri kurtar, kurtulamayanı at
+    for i, row in enumerate(db["registry"]):
+        p = row.get("path", "")
+        if " -Name " not in p and " -Value " not in p and " -Property" not in p:
+            continue
+        m = re.match(r"^(.*?)\s+-Name\s+\"?([\w .()-]{2,60})\"?"
+                     r"(?:\s+-PropertyType\s+\w+|\s+-Type\s+\w+)?"
+                     r"(?:\s+-Value\s+(\S{1,40}))?", p, re.I)
+        if m and m.group(2):
+            row["path"] = m.group(1).rstrip(" -").rstrip("\\")
+            row["value"] = m.group(2)
+            if m.group(3) and m.group(3).isdigit():
+                row["good"] = m.group(3)
+        else:
+            db["registry"][i] = None    # kurtarılamaz — sil (aşağıda süzülür)
+    db["registry"] = [r for r in db["registry"] if r is not None]
+    # 1) mevcut satırlara cat etiketi işle (SubscribedContent-NNN gibi önceki
+    #    genel hasattan gelmiş olanlar dahil)
+    cur_by_key = {}
+    for hive, path, val, good, cat, needle, why in IDENT_REG_KEYS:
+        if good == "":       # Id gibi 'değer döndürme' satırları registry'de DEĞİL
+            continue         # (bilgi bankasında: identifiers)
+        cur_by_key[(hive + "\\" + path + "|" + val).lower()] = (hive, path, val, good, cat, why)
+    for row in db["registry"]:
+        k = (row.get("hive", "") + "\\" + row.get("path", "") + "|" + row.get("value", "")).lower()
+        if k in cur_by_key:
+            hive, path, val, good, cat, why = cur_by_key[k]
+            row["cat"] = cat
+            row["good"] = good
+            row["why"] = why
+    # 2) curated satırları garanti et + derin konsensüs sayacı işle
+    kind_map = {"identreg": "kimlik", "adtechreg": "reklam", "privreg": "gizlilik"}
+    cur_consensus = {}
+    for kind in kind_map:
+        for v, info in ag.get(kind, {}).items():
+            if v.lower() in cur_by_key:
+                cur_consensus[v.lower()] = info["n"]
+    for k, (hive, path, val, good, cat, why) in cur_by_key.items():
+        exists = any((r.get("hive", "") + "\\" + r.get("path", "") + "|" +
+                      r.get("value", "")).lower() == k for r in db["registry"])
+        if exists:
+            for r_ in db["registry"]:
+                if (r_.get("hive", "") + "\\" + r_.get("path", "") + "|" +
+                        r_.get("value", "")).lower() == k:
+                    r_["repos"] = max(r_.get("repos", 0), cur_consensus.get(k, 0))
+            continue
+        n = cur_consensus.get(k, 0)
+        db["registry"].append({
+            "hive": hive, "path": path, "value": val,
+            "type": "dword", "good": good, "cat": cat, "family": "microsoft",
+            "risk": why + (f" — {n} repo'da da kapatılıyor" if n else ""),
+            "why": why, "deep": False, "repos": n})
+        stats["ident+"] += 1
+    # 3) derin hasat: curated olmayan yeni anahtarlar (SubscribedContent-NNN ...)
+    reg_seen_x4 = set()
+    for row in db["registry"]:
+        reg_seen_x4.add((row.get("hive", "") + "\\" + row.get("path", "") + "|" +
+                         row.get("value", "")).lower())
+    for kind, cat in kind_map.items():
+        for v, info in items_sorted(kind):
+            if v.lower() in cur_by_key or v.lower() in reg_seen_x4:
+                continue
+            if "|" not in v or "\\" not in v:
+                continue
+            path_, val_ = v.rsplit("|", 1)
+            if "\\" not in path_:
+                continue
+            hive_, pth_ = path_.split("\\", 1)
+            pth_ = re.sub(r"^(?:HKLM|HKCU|HKEY_LOCAL_MACHINE|HKEY_CURRENT_USER)\\", "",
+                          pth_, flags=re.I)
+            if not pth_ or len(pth_) > 200 or "$" in v or "%" in v:
+                continue
+            if info["n"] < max(2, MERGE_MIN["registry"] if min_n is None else min_n):
+                continue
+            db["registry"].append({
+                "hive": hive_, "path": pth_, "value": val_,
+                "type": "dword", "good": "0", "cat": cat, "family": "microsoft",
+                "risk": f"derin analiz: {info['n']} repo bu reklam/kişiselleştirme anahtarını kapatıyor",
+                "deep": True, "repos": info["n"]})
+            reg_seen_x4.add(v.lower())
+            stats["x4deep+"] += 1
+
+    # --- KİMLİK BİLGİ BANKASI (GDID sınıfı) + PORT BİLGİ BANKASI ---
+    db["identifiers"] = IDENTIFIERS_KNOWLEDGE
+    ports_out = list(PORTS_KNOWLEDGE)          # curated kanon her zaman temel
+    port_cons = {v: info["n"] for v, info in ag.get("port", {}).items()}
+    known_portnums = {p["port"] for p in ports_out}
+    # derin: güvenlik duvarıyla kapatılan portlar (n>=3 bağımsız repo) — yeni satır
+    for v, n in sorted(port_cons.items(), key=lambda kv: -kv[1]):
+        if n < 3 or v in known_portnums or not v.isdigit() or not (1 <= int(v) <= 65535):
+            continue
+        ports_out.append({"port": v, "proto": "TCP/UDP", "service": "derin analiz",
+                          "cls": "DERİN-BLOK", "verdict": "izle",
+                          "close": "",
+                          "why": f"{n} bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+                          "deep": True, "repos": n})
+        known_portnums.add(v)
+    # curated portlara da konsensüs sayacı ekle
+    for p_ in ports_out:
+        for alias in (p_["port"], p_["port"].split("-")[0]):
+            if alias in port_cons and not p_.get("deep"):
+                p_["repos"] = port_cons[alias]
+                break
+    db["ports"] = ports_out
+    stats["ports"] = len(ports_out)
 
     # --- ETW ---
     for v, info in items_sorted("etw"):

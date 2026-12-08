@@ -155,9 +155,14 @@ void find_registry(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
         auto& j = db.registry[i];
         auto& res = results[i];
         Finding f;
-        f.module = "reg"; f.id = "reg:" + j->get_str("value") + "@" + j->get_str("path");
+        // x4 katman: cat etiketi varsa modül adı o kategori olur (kimlik/reklam/gizlilik)
+        std::string cat = j->get_str("cat");
+        f.module = cat.empty() ? "reg" : cat;
+        if (!cat.empty()) f.source = cat == "kimlik" ? "kimlik-avı" : (cat == "reklam" ? "reklam-içerik" : "gizlilik-davranış");
+        f.id = f.module + ":" + j->get_str("value") + "@" + j->get_str("path");
         f.title = j->get_str("value") + " @ " + j->get_str("hive") + "\\" + j->get_str("path");
-        f.source = j->get_str("family").empty() ? "Windows" : j->get_str("family");
+        if (f.source.empty()) f.source = j->get_str("family").empty() ? "Windows" : j->get_str("family");
+        else if (!j->get_str("family").empty()) f.source += " (" + j->get_str("family") + ")";
         std::string good = j->get_str("good");
         if (!res.exists) {
             f.verdict = Verdict::SUPHELI;
@@ -347,6 +352,61 @@ void find_appx(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
 }
 
 // ---------------------------------------------------------------------------
+// 5f) KİMLİK AVI — GDID sınıfı gizli takip kimlikleri (x4: kan emici katmanı)
+//     MachineGuid/ADID/SQM ID/UserAssist: "kapalı" görünse de iz bırakanlar
+// ---------------------------------------------------------------------------
+void find_identities(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    for (auto& j : db.identifiers) {
+        std::string name = j->get_str("name");
+        std::string key = j->get_str("key");
+        std::string kind = j->get_str("kind");
+        std::string why = j->get_str("why");
+        std::string reset = j->get_str("reset");
+        Finding f;
+        f.module = "kimlik"; f.id = "ident:" + j->get_str("id");
+        f.title = name;
+        f.source = "kimlik-avı (GDID katmanı)";
+        f.why = why;
+        // varlık tespiti: canlı modda reg query (probe); demo'da vanilla=var
+        bool present = false;
+        bool live = util::contains(snap->label(), "canlı");
+        if (live) {
+            // "HKCU\Software\...\Id" -> hive / path / value üçlüsü
+            size_t bs1 = key.find('\\');
+            size_t bsl = key.rfind('\\');
+            if (bs1 != std::string::npos && bsl != bs1) {
+                RegSnapshot p;
+                p.hive = key.substr(0, bs1);
+                p.path = key.substr(bs1 + 1, bsl - bs1 - 1);
+                p.value = key.substr(bsl + 1);
+                auto res = snap->registry_scan({p});
+                present = !res.empty() && res[0].exists;
+            } else {
+                present = true;   // anahtar-düzeyi kimlik (UserAssist gibi) — var kabul
+            }
+        } else {
+            present = util::contains(util::lower(snap->label()), "vanilla");
+        }
+        if (kind == "rapor") {
+            f.verdict = Verdict::BILGI;
+            f.severity = 3;
+            f.detail = present ? "mevcut (kurulum kimliği)" : "yok";
+            f.fix = reset;   // "(silme — aktivasyon bozulur)" gibi açıklamalar
+        } else if (!present) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "iz yok";
+        } else {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = kind == "rotate" ? 7 : 5;
+            f.detail = kind == "rotate" ? "KİMLİK DURUYOR — döndür/sil" : "birikmiş kullanım günlüğü";
+            f.fix = reset;
+        }
+        tally(r, f);
+    }
+}
+
+// ---------------------------------------------------------------------------
 // 6) AĞ — Wireshark gözleminin otomasyonu (x3.3)
 // ---------------------------------------------------------------------------
 void find_net(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
@@ -482,6 +542,7 @@ Result run(const std::shared_ptr<SystemSnapshot>& snap) {
     find_services(snap, r);
     find_tasks(snap, r);
     find_registry(snap, r);
+    find_identities(snap, r);   // x4: GDID/kimlik avı katmanı
     find_etw(snap, r);
     find_drivers(snap, r);
     find_appx(snap, r);

@@ -16,8 +16,8 @@
    "net_classification"
   ],
   "deep_analysis": {
-   "repos_scanned": 64564,
-   "lines_scanned": 388725691,
+   "repos_scanned": 84561,
+   "lines_scanned": 458322318,
    "findings": 2439137
   }
  },
@@ -18241,7 +18241,10 @@
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
    "value": "LetAppsAccessLocation",
    "type": "dword",
-   "good": "2"
+   "good": "2",
+   "cat": "gizlilik",
+   "why": "Uygulamalara konum erişimi: 2=tamamen reddet (0=kullanıcı seçer)",
+   "repos": 0
   },
   {
    "hive": "HKLM",
@@ -18277,7 +18280,9 @@
    "value": "DisableWindowsConsumerFeatures",
    "type": "dword",
    "good": "1",
-   "why": "Mağaza öneri/kutlu (candy crush) kurulumlarını keser"
+   "why": "Tüketici özellikleri (mağaza önerileri/bildirim reklamları) — grup ilkesi ana şalteri",
+   "cat": "reklam",
+   "repos": 0
   },
   {
    "hive": "HKLM",
@@ -18291,7 +18296,10 @@
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
    "value": "DisableCloudOptimizedContent",
    "type": "dword",
-   "good": "1"
+   "good": "1",
+   "cat": "reklam",
+   "why": "Bulut kaynaklı 'içerik' enjeksiyonu (reklam)",
+   "repos": 0
   },
   {
    "hive": "HKLM",
@@ -18319,7 +18327,10 @@
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
    "value": "SilentInstalledAppsEnabled",
    "type": "dword",
-   "good": "0"
+   "good": "0",
+   "cat": "reklam",
+   "why": "İzinsiz kurulan 'önerilen' uygulamalar (Candy Crush sınıfı) — sessiz kurulum reklamı",
+   "repos": 0
   },
   {
    "hive": "HKCU",
@@ -18327,7 +18338,9 @@
    "value": "Enabled",
    "type": "dword",
    "good": "0",
-   "why": "Reklam kimliği (ADHL) — uygulamalara reklam takibi"
+   "why": "Reklam Kimliği (ADID/GDID kaynağı): uygulamalar bu kimlikle seni izler — Microsoft'un gizli takip mekanizması",
+   "cat": "kimlik",
+   "repos": 0
   },
   {
    "hive": "HKCU",
@@ -18341,14 +18354,20 @@
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo",
    "value": "DisabledByGroupPolicy",
    "type": "dword",
-   "good": "1"
+   "good": "1",
+   "cat": "kimlik",
+   "why": "Reklam Kimliği'ni politika düzeyinde öldürür (HKCU'yu ezer, geri dönmez)",
+   "repos": 0
   },
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
    "value": "TailoredExperiencesWithDiagnosticDataEnabled",
    "type": "dword",
-   "good": "0"
+   "good": "0",
+   "cat": "kimlik",
+   "why": "Tanılama verisiyle 'kişiselleştirilmiş deneyim' = reklam hedefleme — kimliğe bağlanır",
+   "repos": 0
   },
   {
    "hive": "HKCU",
@@ -18363,7 +18382,9 @@
    "value": "RestrictImplicitInkCollection",
    "type": "dword",
    "good": "1",
-   "why": "El yazısı/ink örnekleri MS'ye gitmesin"
+   "why": "Mürekkep (el yazısı) örtük toplama — 1=kısıtla (dikkat: iyi değer 1)",
+   "cat": "gizlilik",
+   "repos": 0
   },
   {
    "hive": "HKCU",
@@ -18377,7 +18398,10 @@
    "path": "Software\\Microsoft\\Personalization\\Settings",
    "value": "AcceptedPrivacyPolicy",
    "type": "dword",
-   "good": "0"
+   "good": "0",
+   "cat": "gizlilik",
+   "why": "Kişiselleştirme gizlilik ilkesi kabulü — geri çevir",
+   "repos": 0
   },
   {
    "hive": "HKCU",
@@ -18385,21 +18409,29 @@
    "value": "BingSearchEnabled",
    "type": "dword",
    "good": "0",
-   "why": "Start menü aramaları BING'e gider"
+   "why": "Başlat menüsü araması Bing'e gider — her arama 'izleme' sinyali",
+   "cat": "gizlilik",
+   "repos": 0
   },
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
    "value": "CortanaConsent",
    "type": "dword",
-   "good": "0"
+   "good": "0",
+   "cat": "gizlilik",
+   "why": "Cortana veri onayı",
+   "repos": 0
   },
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
    "value": "AllowCortana",
    "type": "dword",
-   "good": "0"
+   "good": "0",
+   "cat": "gizlilik",
+   "why": "Cortana ana şalteri — politika düzeyi",
+   "repos": 0
   },
   {
    "hive": "HKLM",
@@ -18503,14 +18535,19 @@
    "value": "EnableActivityFeed",
    "type": "dword",
    "good": "0",
-   "why": "Zaman çizelgesi/aktivite akışı — MS hesabına senkron"
+   "why": "Zaman Çizelgesi/Etkinlik akışı — hangi dosyayı ne zaman açtığın Microsoft hesabına",
+   "cat": "gizlilik",
+   "repos": 0
   },
   {
    "hive": "HKLM",
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
    "value": "PublishActivities",
    "type": "dword",
-   "good": "0"
+   "good": "0",
+   "cat": "gizlilik",
+   "why": "Etkinlik geçmişinin buluta yayınlanması",
+   "repos": 0
   },
   {
    "hive": "HKLM",
@@ -18546,21 +18583,30 @@
    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
    "value": "DoNotShowFeedbackNotifications",
    "type": "dword",
-   "good": "1"
+   "good": "1",
+   "cat": "gizlilik",
+   "why": "Geri bildirim bildirimleri kapat",
+   "repos": 0
   },
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Siuf\\Rules",
    "value": "NumberOfSIUFInPeriod",
    "type": "dword",
-   "good": "0"
+   "good": "0",
+   "cat": "gizlilik",
+   "why": "Geri bildirim ('Bunu beğendin mi?') sıklığı — pop-up tacizi",
+   "repos": 0
   },
   {
    "hive": "HKCU",
    "path": "Software\\Microsoft\\Siuf\\Rules",
    "value": "PeriodInNanoSeconds",
    "type": "dword",
-   "good": "0"
+   "good": "0",
+   "cat": "gizlilik",
+   "why": "Geri bildirim pencere süresi",
+   "repos": 0
   },
   {
    "hive": "HKLM",
@@ -18813,7 +18859,9 @@
    "family": "copilot",
    "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 5
+   "repos": 5,
+   "cat": "gizlilik",
+   "why": "Copilot şalteri — Bing'e bağlam gönderir"
   },
   {
    "hive": "HKCU",
@@ -18835,7 +18883,9 @@
    "family": "cbm",
    "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 4
+   "repos": 4,
+   "cat": "reklam",
+   "why": "'İpucu' ve Windows deneyim önerileri — beyaz alan reklamı"
   },
   {
    "hive": "HKCU",
@@ -18945,7 +18995,9 @@
    "family": "cbm",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 3
+   "repos": 3,
+   "cat": "reklam",
+   "why": "Önceden kurulmuş mağaza önerileri (reklam anlaşmaları)"
   },
   {
    "hive": "HKCU",
@@ -19110,7 +19162,9 @@
    "family": "topluluk",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 3
+   "repos": 3,
+   "cat": "gizlilik",
+   "why": "Konum sensörü — politika ana şalteri"
   },
   {
    "hive": "HKLM",
@@ -19154,7 +19208,9 @@
    "family": "topluluk",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 3
+   "repos": 3,
+   "cat": "gizlilik",
+   "why": "Uygulama başlatma takibi — 'en çok kullanılanlar' öneri motorunun verisi"
   },
   {
    "hive": "HKLM",
@@ -19297,7 +19353,9 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "reklam",
+   "why": "OEM anlaşmalı çöp uygulamaları"
   },
   {
    "hive": "HKCU",
@@ -19330,7 +19388,9 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "gizlilik",
+   "why": "Yazma örtük toplama — 1=kısıtla (dikkat: iyi değer 1)"
   },
   {
    "hive": "HKLM",
@@ -19341,7 +19401,9 @@
    "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "gizlilik",
+   "why": "WiFi Sense — bilinen ağları kontaklarına/paylaşır (isim+sızıntı)"
   },
   {
    "hive": "HKLM",
@@ -19660,7 +19722,9 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "reklam",
+   "why": "Bildirim/ sistem bölmesi 'önerileri' — Microsoft'un reklam alanı"
   },
   {
    "hive": "HKLM",
@@ -19825,7 +19889,9 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "gizlilik",
+   "why": "Başlat menüsünde web aramasını öldürür — Bing'e giden sorgu kalmaz"
   },
   {
    "hive": "HKCU",
@@ -19990,7 +20056,9 @@
    "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "gizlilik",
+   "why": "Hotspot raporlama — çevredeki ağları Microsoft'a bildirir"
   },
   {
    "hive": "HKLM",
@@ -20243,7 +20311,9 @@
    "family": "copilot",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "gizlilik",
+   "why": "Copilot+ Recall: ekran görüntüsü + OCR analizini kapatır (yeni nesil kan emici)"
   },
   {
    "hive": "HKLM",
@@ -20643,8 +20713,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection -Name MaxTelemetryAllowed -PropertyType DWord -Value 1 -Force",
-   "value": "ShowedToastAtLevel -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+   "value": "MaxTelemetryAllowed -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -21200,7 +21270,9 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "reklam",
+   "why": "Kilit ekranı reklam katmanı ('Windows'u deneyin' sınıfı)"
   },
   {
    "hive": "HKLM",
@@ -21303,8 +21375,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager -Name SubscribedContent-338393Enabled -PropertyType DWord -Value 0 -Force",
-   "value": "SubscribedContent-353694Enabled -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "value": "SubscribedContent-338393Enabled -PropertyType DWord -Value 0",
    "type": "dword",
    "good": "0",
    "family": "cbm",
@@ -21325,8 +21397,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager -Name SubscribedContent-338393Enabled -PropertyType DWord -Value 1 -Force",
-   "value": "SubscribedContent-353694Enabled -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+   "value": "SubscribedContent-338393Enabled -PropertyType DWord -Value 1",
    "type": "dword",
    "good": "1",
    "family": "cbm",
@@ -21358,8 +21430,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Policies\\Microsoft\\Windows\\Explorer -Name DisableSearchBoxSuggestions -PropertyType DWord -Value 1 -Force",
-   "value": "DisableSearchBoxSuggestions -Type DWORD",
+   "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
+   "value": "DisableSearchBoxSuggestions -PropertyType DWord -Value 1 -Fo",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21545,8 +21617,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ControlPanel -Name AllItemsIconView -PropertyType DWord -Value 0 -Force",
-   "value": "StartupPage -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ControlPanel",
+   "value": "AllItemsIconView -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21556,8 +21628,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ControlPanel -Name AllItemsIconView -PropertyType DWord -Value 1 -Force",
-   "value": "StartupPage -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ControlPanel",
+   "value": "AllItemsIconView -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21941,8 +22013,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR -Name AppCaptureEnabled -PropertyType DWord -Value 0 -Force",
-   "value": "GameDVR_Enabled -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+   "value": "AppCaptureEnabled -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -21952,8 +22024,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR -Name AppCaptureEnabled -PropertyType DWord -Value 1 -Force",
-   "value": "GameDVR_Enabled -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+   "value": "AppCaptureEnabled -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21974,8 +22046,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Audit -Name ProcessCreationIncludeCmdLine_Enabled -PropertyType DWord -Value 1 -Force",
-   "value": "ProcessCreationIncludeCmdLine_Enabled -Type DWORD",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Audit",
+   "value": "ProcessCreationIncludeCmdLine_Enabled -PropertyType DWord -V",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -21985,8 +22057,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging -Name EnableScriptBlockLogging -PropertyType DWord -Value 1 -Force",
-   "value": "EnableScriptBlockLogging -Type DWORD",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging",
+   "value": "EnableScriptBlockLogging -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -21996,8 +22068,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Attachments -Name SaveZoneInformation -PropertyType DWord -Value 1 -Force",
-   "value": "SaveZoneInformation -Type DWORD",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Attachments",
+   "value": "SaveZoneInformation -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -22007,8 +22079,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Policies\\Microsoft\\Windows\\Explorer -Name NoUseStoreOpenWith -PropertyType DWord -Value 1 -Force",
-   "value": "NoUseStoreOpenWith -Type DWORD",
+   "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
+   "value": "NoUseStoreOpenWith -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -22062,8 +22134,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\Lsa -Name RunAsPPL -PropertyType DWord -Value 2 -Force",
-   "value": "RunAsPPLBoot -PropertyType DWord",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Lsa",
+   "value": "RunAsPPL -PropertyType DWord -Value 2 -Force",
    "type": "dword",
    "good": "2",
    "family": "topluluk",
@@ -22766,8 +22838,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\.NETFramework -Name OnlyUseLatestCLR -PropertyType DWord -Value 1 -Force",
-   "value": "OnlyUseLatestCLR -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\.NETFramework",
+   "value": "OnlyUseLatestCLR -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -23037,7 +23109,9 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "reklam",
+   "why": "Spotlight kilit ekranı — Microsoft'un günlük reklam panosu"
   },
   {
    "hive": "HKLM",
@@ -23657,8 +23731,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer -Name LockedStartLayout -Value 1 -Force",
-   "value": "StartLayoutFile",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
+   "value": "LockedStartLayout -Value 1 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24680,8 +24754,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection -Name MaxTelemetryAllowed -PropertyType DWord -Value 3 -Force",
-   "value": "AllowTelemetry -PropertyType DWord -Value 3 -Force",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+   "value": "MaxTelemetryAllowed -PropertyType DWord -Value 3 -Force",
    "type": "dword",
    "good": "3",
    "family": "telemetri",
@@ -24735,8 +24809,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem -Name LongPathsEnabled -PropertyType DWord -Value 1 -Force",
-   "value": "LongPathsEnabled -Type DWORD",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+   "value": "LongPathsEnabled -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24757,8 +24831,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System -Name ConsentPromptBehaviorUser -PropertyType DWord -Value 3 -Force",
-   "value": "EnableInstallerDetection -PropertyType DWord -Value 1 -Force",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+   "value": "ConsentPromptBehaviorUser -PropertyType DWord -Value 3 -Forc",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -24768,8 +24842,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System -Name EnableSecureUIAPaths -PropertyType DWord -Value 1 -Force",
-   "value": "EnableLUA -PropertyType DWord -Value 1 -Force",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+   "value": "EnableSecureUIAPaths -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24779,8 +24853,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System -Name EnableVirtualization -PropertyType DWord -Value 1 -Force",
-   "value": "EnableUIADesktopToggle -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+   "value": "EnableVirtualization -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -24845,8 +24919,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Policies\\Microsoft\\Windows\\Explorer -Name ConfigureStartPins -PropertyType DWord -Value 1 -Force",
-   "value": "ConfigureStartPinsJSON -PropertyType ExpandString",
+   "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
+   "value": "ConfigureStartPins -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -25919,7 +25993,9 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "gizlilik",
+   "why": "Dinamik arama kutusu (web önerileri — Bing sızıntısı)"
   },
   {
    "hive": "HKCU",
@@ -27826,8 +27902,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection -Name AllowTelemetry -PropertyType DWord -Value 0 -Force",
-   "value": "MaxTelemetryAllowed -PropertyType DWord -Value 1 -Force",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+   "value": "AllowTelemetry -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -28838,8 +28914,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Diagnostics\\DiagTrack -Name ShowedToastAtLevel -PropertyType DWord -Value 1 -Force",
-   "value": "EnableEventTranscript -PropertyType DWord -Value 0 -Force",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Diagnostics\\DiagTrack",
+   "value": "ShowedToastAtLevel -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "0",
    "family": "telemetri",
@@ -28849,8 +28925,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "System\\CurrentControlSet\\Control\\WMI\\Autologger\\DiagLog -Name Start -PropertyType DWord -Value 0 -Force",
-   "value": "Start -PropertyType DWord",
+   "path": "System\\CurrentControlSet\\Control\\WMI\\Autologger\\DiagLog",
+   "value": "Start -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -28860,8 +28936,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name Start_TrackProgs -PropertyType DWord -Value 0 -Force",
-   "value": "Start_TrackDocs -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "Start_TrackProgs -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -28871,8 +28947,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\FindMyDevice -Name AllowFindMyDevice -PropertyType DWord -Value 0 -Force",
-   "value": "LocationSyncEnabled -PropertyType DWord",
+   "path": "SOFTWARE\\Policies\\Microsoft\\FindMyDevice",
+   "value": "AllowFindMyDevice -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "telemetri",
@@ -28882,8 +28958,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent -Name DisableSoftLanding -PropertyType DWord -Value 0 -Force",
-   "value": "DisableWindowsConsumerFeatures -PropertyType DWord",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+   "value": "DisableSoftLanding -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "cbm",
@@ -28893,8 +28969,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\GameBar -Name ShowStartupPanel -PropertyType DWord -Value 0 -Force",
-   "value": "UseNexusForGameBarEnabled -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\GameBar",
+   "value": "ShowStartupPanel -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -28904,8 +28980,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\GameBar -Name GamePanelStartupTipIndex -PropertyType DWord -Value 3 -Force",
-   "value": "AppCaptureEnabled -PropertyType DWord -Value 0 -Force",
+   "path": "SOFTWARE\\Microsoft\\GameBar",
+   "value": "GamePanelStartupTipIndex -PropertyType DWord -Value 3 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -30631,8 +30707,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications -Name BackgroundAppGlobalToggle -PropertyType DWord -Value 0 -Force",
-   "value": "GlobalUserDisabled -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+   "value": "BackgroundAppGlobalToggle -PropertyType DWord -Value 0 -Forc",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -30653,8 +30729,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy -Name 04 -PropertyType DWord -Value 1 -Force",
-   "value": "01 -PropertyType DWord -Value 1 -Force",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
+   "value": "04 -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -30664,8 +30740,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy -Name 08 -PropertyType DWord -Value 1 -Force",
-   "value": "256 -PropertyType DWord -Value 1 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
+   "value": "08 -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -30697,8 +30773,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System -Name ConsentPromptBehaviorAdmin -PropertyType DWord -Value 0 -Force",
-   "value": "PromptOnSecureDesktop -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+   "value": "ConsentPromptBehaviorAdmin -PropertyType DWord -Value 0 -For",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -30708,8 +30784,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System -Name ConsentPromptBehaviorAdmin -PropertyType DWord -Value 5 -Force",
-   "value": "PromptOnSecureDesktop -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+   "value": "ConsentPromptBehaviorAdmin -PropertyType DWord -Value 5 -For",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -30719,8 +30795,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings -Name BranchReadinessLevel -PropertyType DWord -Value 20 -Force",
-   "value": "DeferFeatureUpdatesPeriodInDays -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+   "value": "BranchReadinessLevel -PropertyType DWord -Value 20 -Force",
    "type": "dword",
    "good": "365",
    "family": "wu",
@@ -30741,8 +30817,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings -Name AllowAutoWindowsUpdateDownloadOverMeteredNetwork -PropertyType DWord -Value 0 -Force",
-   "value": "SmartActiveHoursState -PropertyType DWord -Value 2 -Force",
+   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+   "value": "AllowAutoWindowsUpdateDownloadOverMeteredNetwork -PropertyTy",
    "type": "dword",
    "good": "0",
    "family": "wu",
@@ -30752,8 +30828,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings -Name LastToastAction -PropertyType DWord -Value 0 -Force",
-   "value": "UxOption -PropertyType DWord -Value 0 -Force",
+   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+   "value": "LastToastAction -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "wu",
@@ -30763,8 +30839,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings -Name ActiveHoursEnd -Value 1 -Force",
-   "value": "ActiveHoursStart",
+   "path": "SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+   "value": "ActiveHoursEnd -Value 1 -Force",
    "type": "dword",
    "good": "10",
    "family": "wu",
@@ -30829,8 +30905,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\ControlSet001\\Control -Name SvcHostSplitThresholdInKB -PropertyType DWord -Value 8388608 -Force",
-   "value": "SvcHostSplitThresholdInKB -PropertyType DWord",
+   "path": "SYSTEM\\ControlSet001\\Control",
+   "value": "SvcHostSplitThresholdInKB -PropertyType DWord -Value 8388608",
    "type": "dword",
    "good": "8388608",
    "family": "topluluk",
@@ -30873,8 +30949,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\NetworkConnectivityStatusIndicator -Name NoActiveProbe -PropertyType DWord -Value 1 -Force",
-   "value": "DisablePassivePolling -PropertyType DWord",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\NetworkConnectivityStatusIndicator",
+   "value": "NoActiveProbe -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31258,8 +31334,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer -Name AltTabSettings -PropertyType DWord -Value 1 -Force",
-   "value": "FirstRunTelemetryComplete -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+   "value": "AltTabSettings -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "0",
    "family": "telemetri",
@@ -31269,8 +31345,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer -Name DesktopReadyTimeout -PropertyType DWord -Value 0 -Force",
-   "value": "ExplorerStartupTraceRecorded -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+   "value": "DesktopReadyTimeout -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31280,8 +31356,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer -Name TelemetrySalt -PropertyType DWord -Value 0 -Force",
-   "value": "DesktopProcess -PropertyType DWord -Value 1 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+   "value": "TelemetrySalt -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -31291,8 +31367,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name ListviewAlphaSelect -PropertyType DWord -Value 0 -Force",
-   "value": "ListviewShadow -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "ListviewAlphaSelect -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31302,8 +31378,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name DisableThumbnailCache -PropertyType DWord -Value 1 -Force",
-   "value": "DisallowShaking -PropertyType DWord -Value 1 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "DisableThumbnailCache -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31313,8 +31389,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name DisableThumbsDBOnNetworkFolders -PropertyType DWord -Value 1 -Force",
-   "value": "HideDrivesWithNoMedia -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "DisableThumbsDBOnNetworkFolders -PropertyType DWord -Value 1",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31324,8 +31400,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name EnableBalloonTips -PropertyType DWord -Value 0 -Force",
-   "value": "SharingWizardOn -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "EnableBalloonTips -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31335,8 +31411,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name ShowInfoTip -PropertyType DWord -Value 0 -Force",
-   "value": "ShowTaskViewButton -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "ShowInfoTip -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31346,8 +31422,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name IconsOnly -PropertyType DWord -Value 1 -Force",
-   "value": "UseCompactMode -PropertyType DWord -Value 1 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "IconsOnly -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31357,8 +31433,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name TaskbarMn -PropertyType DWord -Value 0 -Force",
-   "value": "TaskbarGlomming -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "TaskbarMn -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31368,8 +31444,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name TaskbarAnimations -PropertyType DWord -Value 0 -Force",
-   "value": "ExtendedUIHoverTime -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "TaskbarAnimations -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31379,8 +31455,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name NoTaskGrouping -PropertyType DWord -Value 0 -Force",
-   "value": "LoosenRudeAppCheck -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "NoTaskGrouping -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "2",
    "family": "topluluk",
@@ -31390,8 +31466,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced -Name ClassicViewState -PropertyType DWord -Value 1 -Force",
-   "value": "UseWin32TrayClockExperience -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+   "value": "ClassicViewState -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "1",
    "family": "telemetri",
@@ -31401,8 +31477,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ImmersiveShell -Name UseWin32BatteryFlyout -PropertyType DWord -Value 1 -Force",
-   "value": "PromoteOEMTiles -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ImmersiveShell",
+   "value": "UseWin32BatteryFlyout -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31412,8 +31488,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\DWM -Name AnimationAttributionEnabled -PropertyType DWord -Value 0 -Force",
-   "value": "AnimationAttributionHashingEnabled -PropertyType DWord",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "AnimationAttributionEnabled -PropertyType DWord -Value 0 -Fo",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31423,8 +31499,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\DWM -Name Blur -PropertyType DWord -Value 0 -Force",
-   "value": "EnableWindowColorization -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "Blur -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31434,8 +31510,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\DWM -Name ColorPrevalence -PropertyType DWord -Value 1 -Force",
-   "value": "Composition -PropertyType DWord -Value 0 -Force",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "ColorPrevalence -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -31445,8 +31521,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\DWM -Name DWMWA_TRANSITIONS_FORCEDISABLED -PropertyType DWord -Value 1 -Force",
-   "value": "DisableAccentGradient -PropertyType DWord -Value 1 -Force",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "DWMWA_TRANSITIONS_FORCEDISABLED -PropertyType DWord -Value 1",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31456,8 +31532,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "Software\\Microsoft\\Windows\\DWM -Name DisallowColorizationColorChanges -PropertyType DWord -Value 1 -Force",
-   "value": "DisallowFlip3d -PropertyType DWord -Value 1 -Force",
+   "path": "Software\\Microsoft\\Windows\\DWM",
+   "value": "DisallowColorizationColorChanges -PropertyType DWord -Value ",
    "type": "dword",
    "good": "1",
    "family": "topluluk",
@@ -31467,8 +31543,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize -Name EnableTransparency -PropertyType DWord -Value 0 -Force",
-   "value": "EnableBlurBehind -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+   "value": "EnableTransparency -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -32039,8 +32115,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\ControlSet001\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\0cc5b647-c1df-4637-891a-dec35c318583 -Name ValueMin -PropertyType DWord -Value 0 -Force",
-   "value": "ValueMax -PropertyType DWord",
+   "path": "SYSTEM\\ControlSet001\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\0cc5b647-c1df-4637-891a-dec35c318583",
+   "value": "ValueMin -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "telemetri",
@@ -32655,8 +32731,8 @@
   },
   {
    "hive": "HKLM",
-   "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem -Name LongPathsEnabled -PropertyType DWord -Value 0 -Force",
-   "value": "LongPathsEnabled -Type DWORD",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+   "value": "LongPathsEnabled -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -32666,7 +32742,7 @@
   },
   {
    "hive": "HKLM",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location -Name Value -PropertyType String -Value Allow -Force",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location",
    "value": "Value -PropertyType String -Value Allow -Force",
    "type": "dword",
    "good": "0",
@@ -35152,8 +35228,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy -Name 08 -PropertyType DWord -Value 1 -Force",
-   "value": "256 -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
+   "value": "08 -PropertyType DWord -Value 1 -Force",
    "type": "dword",
    "good": "30",
    "family": "topluluk",
@@ -35163,8 +35239,8 @@
   },
   {
    "hive": "HKCU",
-   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy -Name 08 -PropertyType DWord -Value 0 -Force",
-   "value": "256 -PropertyType DWord",
+   "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
+   "value": "08 -PropertyType DWord -Value 0 -Force",
    "type": "dword",
    "good": "0",
    "family": "topluluk",
@@ -35357,7 +35433,9 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 2
+   "repos": 2,
+   "cat": "reklam",
+   "why": "Hesap durumuna göre hedeflenen içerik/reklam"
   },
   {
    "hive": "HKLM",
@@ -37294,6 +37372,58 @@
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\Speech_OneCore\\Settings",
+   "value": "OnlineSpeechPrivacy",
+   "type": "dword",
+   "good": "0",
+   "cat": "gizlilik",
+   "family": "microsoft",
+   "risk": "Bulut konuşma tanıma — mikrofon kaydı Microsoft'a gider",
+   "why": "Bulut konuşma tanıma — mikrofon kaydı Microsoft'a gider",
+   "deep": false,
+   "repos": 0
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Microsoft\\InputPersonalization\\TrainedDataStore",
+   "value": "HarvestTelemetry",
+   "type": "dword",
+   "good": "0",
+   "cat": "gizlilik",
+   "family": "microsoft",
+   "risk": "Eğitilmiş yazım sözlüğünden telemetri hasadı",
+   "why": "Eğitilmiş yazım sözlüğünden telemetri hasadı",
+   "deep": false,
+   "repos": 0
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+   "value": "AllowActivityHistory",
+   "type": "dword",
+   "good": "0",
+   "cat": "gizlilik",
+   "family": "microsoft",
+   "risk": "Etkinlik geçmişi ana şalteri (1903+)",
+   "why": "Etkinlik geçmişi ana şalteri (1903+)",
+   "deep": false,
+   "repos": 0
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\Settings\\FindMyDevice",
+   "value": "LocationIsEnabled",
+   "type": "dword",
+   "good": "0",
+   "cat": "gizlilik",
+   "family": "microsoft",
+   "risk": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
+   "why": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
+   "deep": false,
+   "repos": 0
   }
  ],
  "etw_autologgers": [
@@ -57379,6 +57509,157 @@
    "name": "wu_reg_persist",
    "repos": 5,
    "hits": 6
+  }
+ ],
+ "identifiers": [
+  {
+   "id": "gdid",
+   "name": "GDID / Reklam Kimliği (Advertising ID)",
+   "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo\\Id",
+   "kind": "rotate",
+   "why": "Windows'un reklam için atadığı gizli cihaz kimliği: uygulamalar ve web'i bu kimlikle izler. Ayarlar>Gizlilik'den kapatınca 'kapalı' görünür ama kimlik dosyada kalır — silinmeli.",
+   "reset": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo\" /v Enabled /t REG_DWORD /d 0 /f & reg delete \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo\" /v Id /f"
+  },
+  {
+   "id": "machineguid",
+   "name": "MachineGuid — donanım parmak izi",
+   "key": "HKLM\\SOFTWARE\\Microsoft\\Cryptography\\MachineGuid",
+   "kind": "rapor",
+   "why": "Kurulumda üretilen kararlı cihaz kimliği; WU/aktivasyon kullanır. SİLMEK SİSTEMİ KIRAR — yalnızca raporlanır; isteyen yedekleyip döndürebilir (riskli).",
+   "reset": "(silme! rapor) — döndürme: değeri not al, yeni GUID yaz, WU oturumunu sıfırla"
+  },
+  {
+   "id": "sqmid",
+   "name": "SQM ID — Müşteri Deneyimi (CEIP) makine kimliği",
+   "key": "HKLM\\SOFTWARE\\Microsoft\\SQMClient\\MachineId",
+   "kind": "rotate",
+   "why": "CEIP/SQM telemetri programının makine kimliği; CEIP kapalıyken ölür ama iz kalır.",
+   "reset": "reg delete \"HKLM\\SOFTWARE\\Microsoft\\SQMClient\" /v MachineId /f & reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows\" /v CEIPEnable /t REG_DWORD /d 0 /f"
+  },
+  {
+   "id": "userassist",
+   "name": "UserAssist — program kullanım günlüğü",
+   "key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist",
+   "kind": "clear",
+   "why": "Hangi GUI programını ne zaman kaç kez çalıştırdığını ROT13 ile saklar — adli analizin ilk durağı; 'kapat' seçeneği yok, sadece temizlenir (yeniden dolar).",
+   "reset": "reg delete \"HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\" /f"
+  },
+  {
+   "id": "insider",
+   "name": "Windows Insider uçuş kimliği",
+   "key": "HKLM\\SOFTWARE\\Microsoft\\WindowsSelfHost\\Applicability",
+   "kind": "rapor",
+   "why": "Insider programına katıldıysan yapı/kanal kimliği — telemetry yoğunluğu Insider'da en yüksek.",
+   "reset": "(silme) — Insider'dan çık: Ayarlar>Windows Update>Windows Insider Programı"
+  },
+  {
+   "id": "productid",
+   "name": "ProductId / lisans kimliği",
+   "key": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\ProductId",
+   "kind": "rapor",
+   "why": "Lisans tanımlayıcısı — telemetri paketlerinde cihaz eşlemesi için kullanılır; değiştirilemez.",
+   "reset": "(silme — aktivasyon bozulur)"
+  }
+ ],
+ "ports": [
+  {
+   "port": "7680",
+   "proto": "TCP+UDP",
+   "service": "DoSvc — Teslim İyileştirme P2P",
+   "cls": "P2P-İNDİRME",
+   "verdict": "kapat",
+   "close": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization\" /v DODownloadMode /t REG_DWORD /d 1 /f  (1=sadece LAN, 0=tamamen — bazı güncellemeler gecikir)",
+   "why": "Güncelleme parçalarını yabancı PC'lere ve İnternet'e upload eder — bant + IP sızıntısı"
+  },
+  {
+   "port": "3544",
+   "proto": "UDP",
+   "service": "Teredo (IP-HTTPS tünel)",
+   "cls": "TÜNEL",
+   "verdict": "kapat",
+   "close": "netsh interface teredo set state disabled",
+   "why": "IPv6 over IPv4 tüneli — NAT'ı delip Microsoft'a gizli kanal açar"
+  },
+  {
+   "port": "5355",
+   "proto": "UDP",
+   "service": "Dnscache — LLMNR",
+   "cls": "AD-ÇÖZÜMLEME",
+   "verdict": "kapat",
+   "close": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient\" /v EnableMulticast /t REG_DWORD /d 0 /f",
+   "why": "Yerel ad çok noktaya yayını — ağdaki saldırgan isim çalar (poison)"
+  },
+  {
+   "port": "5353",
+   "proto": "UDP",
+   "service": "Dnscache — mDNS",
+   "cls": "AD-ÇÖZÜMLEME",
+   "verdict": "bilgi",
+   "close": "",
+   "why": "Bonjour tarzı yerel keşif — IoT cihazlarınla konuşuyorsan gerekli"
+  },
+  {
+   "port": "1900",
+   "proto": "UDP",
+   "service": "SSDPSRV/upnphost — SSDP",
+   "cls": "KEŞİF",
+   "verdict": "kapatılabilir",
+   "close": "sc config SSDPSRV start= disabled & sc config upnphost start= disabled",
+   "why": "Ağ keşfi çok noktaya yayını — DLNA/medya akışı kullanmıyorsa kapat"
+  },
+  {
+   "port": "5357",
+   "proto": "TCP",
+   "service": "WSDAPI — Function Discovery",
+   "cls": "KEŞİF",
+   "verdict": "kapatılabilir",
+   "close": "",
+   "why": "Ağ yazıcısı/PC keşfi — 'Ağdaki cihazlar' görünümünü besler"
+  },
+  {
+   "port": "137",
+   "proto": "UDP+TCP",
+   "service": "LanmanServer/Workstation — NetBIOS",
+   "cls": "ESKİ-PROTOKOL",
+   "verdict": "kapat (bağdaştırıcıdan)",
+   "close": "PowerShell: Get-NetAdapterBinding -ComponentID ms_netbt | Disable-NetAdapterBinding",
+   "why": "SMB1 çağı kalıntısı — ağda ad/adres sızıntısı"
+  },
+  {
+   "port": "5228",
+   "proto": "TCP",
+   "service": "Google FCM (Phone Link/Android)",
+   "cls": "ÜÇÜNCÜ-PARTİ",
+   "verdict": "bilgi",
+   "close": "",
+   "why": "Telefon-PC köprüsü itmesi — Phone Link kullanmıyorsa gereksiz"
+  },
+  {
+   "port": "443",
+   "proto": "TCP",
+   "service": "telemetri uçları (vortex, settings-win, events.data)",
+   "cls": "TELEMETRİ",
+   "verdict": "hosts ile engelle",
+   "close": "izleyici kapat planındaki hosts bloğu (0.0.0.0 vortex.data.microsoft.com ...)",
+   "why": "TLS içinde tanılama verisi gider — süreç bazlı atıf: DiagTrack/svchost (izle modülü)"
+  },
+  {
+   "port": "123",
+   "proto": "UDP",
+   "service": "W32Time — time.windows.com",
+   "cls": "DURUM",
+   "verdict": "temiz",
+   "close": "",
+   "why": "Saat senkronu — telemetri değil (kapatma: Kerberos bozulur)"
+  },
+  {
+   "port": "49152-65535",
+   "proto": "TCP",
+   "service": "svchost dinamik dinleme",
+   "cls": "DİNAMİK",
+   "verdict": "izle",
+   "close": "",
+   "why": "RPC/dinamik aralık — svchost atfıyla süreci çöz (izle modülü)"
   }
  ]
 }

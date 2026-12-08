@@ -87,9 +87,12 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
     for (auto& f : result.findings)
         if (f.module == "görev" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
             add_item(p, "schtasks", f.fix, f.title);
-    // 3) registry
+    // 3) registry (x4 dahil: kimlik/reklam/gizlilik kategorili anahtarlar)
+    //    (ident: önekli kimlik bankası bulguları 5b'de — burada değil)
     for (auto& f : result.findings)
-        if (f.module == "reg" && (f.verdict == Verdict::KAN_EMICI || f.verdict == Verdict::SUPHELI)
+        if ((f.module == "reg" || f.module == "kimlik" || f.module == "reklam" ||
+             f.module == "gizlilik") && !util::starts_with(f.id, "ident:") &&
+            (f.verdict == Verdict::KAN_EMICI || f.verdict == Verdict::SUPHELI)
             && !f.fix.empty())
             add_item(p, "reg", f.fix, f.title + " → iyi değer");
     // 4) ETW
@@ -111,6 +114,28 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
             add_item(p, "reg",
                      "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient\" /v EnableMulticast /t REG_DWORD /d 0 /f",
                      "LLMNR çok noktaya yayın ad çözümlemesini kapat");
+    // 5b) KİMLİK DÖNDÜRME (x4: GDID/ADID/SQM/UserAssist — bulgu tabanlı)
+    //     (ident: önekli = bilgi bankası bulgusu; reg kaynağı kimlik anahtarları 3. adımda)
+    for (auto& f : result.findings)
+        if (f.module == "kimlik" && util::starts_with(f.id, "ident:") &&
+            f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
+            add_item(p, "reg", f.fix, f.title + " — gizli takip kimliğini öldür");
+    // 5c) PORT kapatma (x4: kan emici izleyici portları — db.ports kanonu)
+    {
+        auto& dbp = db.ports;
+        for (auto& e : dbp) {
+            std::string verdict = e->get_str("verdict");
+            std::string close = e->get_str("close");
+            if (e->get_str("port") == "5355") continue;   // LLMNR: 5. adımda ağ bulgusundan gelir
+            if (verdict == "kapat" || verdict == "kapatılabilir") {
+                if (!close.empty())
+                    add_item(p, "port", close,
+                             "port " + e->get_str("port") + " (" + e->get_str("service") + ") — " +
+                             e->get_str("why"),
+                             verdict == "kapatılabilir");   // kullanıcı onayı ister
+            }
+        }
+    }
     // 6) hosts bloğu — tüm telemetri + üçüncü parti uçları
     if (db.domains) {
         std::string hosts;

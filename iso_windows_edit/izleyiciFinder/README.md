@@ -43,8 +43,11 @@ src/iz.hpp        ortak tipler: JSON, Finding, SystemSnapshot soyutlaması
 src/iz.cpp        JSON parser + gömülü DB yükleyici
 src/collect.cpp   kolektörler: canlı Windows (sc/schtasks/reg/driverquery/logman/
                   netstat/tasklist) + demo mock (Linux test)
-src/find.cpp      bulucular: 8 aile × DB × anlık görüntü → Finding + GOD skoru
-src/netmon.cpp    ağ sınıflandırıcı (TELEMETRI/NCSI/LLMNR/CRL/BILINMEYEN) + canlı döngü
+src/find.cpp      bulucular: 9 aile × DB × anlık görüntü → Finding + GOD skoru
+                  (x4: kimlik-avı ailesi — GDID/ADID/SQM/UserAssist bankası)
+src/netmon.cpp    ağ sınıflandırıcı (TELEMETRI/NCSI/LLMNR/CRL/BILINMEYEN +
+                  x4 port bankası: 7680 DoSvc P2P · 3544 Teredo · 5355 LLMNR ...)
+                  + canlı döngü
 src/closer.cpp    GOD SSS TIER kapatma motoru: plan üret + uygula + ACL kilidi + bekçi
 src/report.cpp    konsol (renkli) + rapor.json + rapor.html + plan.cmd
 src/web.cpp       mini HTTP sunucu (127.0.0.1, boş port) + /api JSON
@@ -53,9 +56,11 @@ tools/embed_db.py DB'yi ikiliye gömer
 tools/iz_deep.py FAZ-5 derin analiz motoru (306k koleksiyon → konsensüs DB)
 tools/maraton.sh  10 saatlik part-part maraton sürücüsü (5000 repo/part)
 data/izleyici_db.json  bilgi bankası v2.0.0 (928 servis · 1.540 görev ·
-                        1.758 registry · 63 ETW · 255 sürücü · 12.049 alan adı ·
-                        900 appx · 44 süreç; 64.465 S-tier repo · 345M satır ·
-                        2.05M tespit konsensüsü — faz-2 maraton sürüyor)
+                        1.762 registry · 63 ETW · 255 sürücü · 12.049 alan adı ·
+                        900 appx · 44 süreç · 6 kimlik (GDID bankası) · 11 port;
+                        registry cat etiketli: kimlik/reklam/gizlilik —
+                        64.465 S-tier repo · 345M satır · 2.05M tespit konsensüsü —
+                        faz-2 maraton (153k repo) sürüyor)
 ```
 
 ## Bulguların hükümleri

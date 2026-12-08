@@ -439,7 +439,63 @@ tarar**. `scripts/iz_deep.py` (repo içi kopya: `izleyiciFinder/tools/iz_deep.py
   **Maraton faz-2** (skor ≥10 kuyruğu, 153.255 repo) aynı 10 saatlik bütçeyle
   sürüyor; bulgular her part sonunda otomatik birleşir.
 
+## 12C. x4 KATMAN — KİMLİK AVI (GDID) + REKLAM + GİZLİLİK + PORT
 
+**Soru**: "Windowsun reklam için bile kan emme yolları — GDID (Global Device
+Identifier) adı verilen gizli takip mekanizmasını ve benzerlerini bul" —
+cevap: x4 katmanı. FAZ-5 "ne kapatılıyor"u tarıyordu; x4 "seni izleyen
+**kimlikleri**, reklam kanallarını, davranış telemetrisi anahtarlarını ve
+**izleyici portlarını**" ayrı bir kategori olarak söker.
+
+### 12C.1 Dört yeni tespit ailesi (iz_deep.py + DB + C++)
+
+| Kategori | DB alanı | Ne yakalar | Örnek |
+|---|---|---|---|
+| **kimlik** | `registry` (cat=kimlik) + `identifiers` | Reklam/kimlik anahtarları | AdvertisingInfo\Enabled, DisabledByGroupPolicy, TailoredExperiences |
+| **reklam** | `registry` (cat=reklam) | İçerik/reklam kanalları | SubscribedContent-338388Enabled, CloudContent 4'lüsü, Spotlight |
+| **gizlilik** | `registry` (cat=gizlilik) | Davranış telemetrisi | BingSearch, Cortana, ActivityFeed, Recall (WindowsAI), Copilot, OnlineSpeech, ink/text toplama, Siuf geri bildirim, Start_TrackProgs, WiFi Sense, konum |
+| **port** | `ports` (yeni banka) | İzleyici portları | 7680 DoSvc P2P, 3544 Teredo, 5355 LLMNR, 1900 SSDP, 5357 WSD, 137 NetBIOS, 5228 Google FCM |
+
+Curated kanon: 40 iyi-bilgili (well-documented) anahtar + 6 kimlik bilgisi +
+11 port bilgisi motorun içine gömülü; derin analiz her partta kaç bağımsız
+repo'nun da aynı anahtarı kapattığını sayar (konsensüs kanıtı — `repos`
+alanı). SubscribedContent-NNNNN gibi numaralı reklam slotları serbest hasatla
+toplanır (338387/338388/338393/353694-98/359633... her numara ayrı slot).
+
+### 12C.2 GDID sınıfı gizli kimlikler (`db.identifiers`)
+
+| Kimlik | Anahtar | Eylem |
+|---|---|---|
+| **GDID / Reklam Kimliği (ADID)** | `HKCU\...\AdvertisingInfo\Id` | rotate — Enabled=0 + Id sil |
+| MachineGuid | `HKLM\SOFTWARE\Microsoft\Cryptography\MachineGuid` | rapor — silmek sistemi KIRAR |
+| SQM ID (CEIP) | `HKLM\SOFTWARE\Microsoft\SQMClient\MachineId` | rotate + CEIPEnable=0 |
+| UserAssist | `HKCU\...\Explorer\UserAssist` | clear — ROT13 program kullanım günlüğü |
+| Insider uçuş kimliği | `HKLM\SOFTWARE\Microsoft\WindowsSelfHost` | rapor |
+| ProductId | `HKLM\...\CurrentVersion\ProductId` | rapor |
+
+C++ tarafında `find_identities` (find.cpp) bu bankayı tarar: canlı modda
+reg-query probe, demo'da vanilla=var. `kapat` planı rotate/clear komutlarını
+üretir; "rapor" sınıfı (MachineGuid/ProductId) bilinçli olarak **silmez** —
+aktivasyonu bozmamak için dürüst tasarım.
+
+### 12C.3 Port katmanı (`db.ports` + netmon)
+
+`izleyici izle` canlı döngüsünde IP:port biçimindeki bağlantılar port
+bankasından sınıflanır (443/80 hariç — onlarda alan adı belirleyici):
+`13.107.4.50:443` → TELEMETRİ (domain), `x.x.x.x:7680` → P2P-İNDİRME (DoSvc),
+`:3544` → TÜNEL (Teredo). `kapat` planı port kapatma komutlarını da ekler
+(DODownloadMode=1, teredo disable, SSDP kapat, NetBIOS bağdaştırıcıdan
+kapat...). Derin analizden gelen "N repo bu portu duvarla kapatıyor"
+konsensüsü de bankaya işlenir (DERİN-BLOK satırları).
+
+### 12C.4 Parser sertleşmesi (x4 sırasında bulunanlar)
+
+- `New-ItemProperty`/`Set-Registry` yol yakalaması açgözlüydü: yolsuz
+  parametrelerde `-Name X -Value 0` yola sızmış + satır ötesi kesişme (65
+  eski DB satırı) → lazy capture + isim bölmesi düzeltmesi + merge'de onarım
+  (isim/iyi-değer kurtarılamayan satır silinir).
+- `netsh advfirewall ... remoteport=3544` biçimi de artık yakalanıyor
+  (`-RemotePort 3544` PowerShell biçimi yanında).
 
 ---
 

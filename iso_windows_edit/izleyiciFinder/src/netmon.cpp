@@ -66,6 +66,26 @@ std::string classify_remote(const std::string& host_or_ip) {
     if (util::starts_with(h, "10.") || util::starts_with(h, "192.168.") ||
         util::contains(h, "127.0.0.1") || util::starts_with(h, "169.254."))
         return "temiz";   // yerel ağ — raporlama dışı
+    // 3b) PORT sınıflandırması (x4: kan emici izleyici portları — db.ports)
+    //     "13.107.4.50:443" biçiminde IP:port'ta port, sınıfı belirler
+    //     (host'tan port daha önce koparıldı — ham h'den oku)
+    {
+        size_t pp = h.rfind(':');
+        if (pp != std::string::npos && h.find(']') == std::string::npos) {
+            std::string port = h.substr(pp + 1);
+            if (port.size() >= 2 && port.find_first_not_of("0123456789") == std::string::npos &&
+                port != "443" && port != "80") {   // genel HTTPS/HTTP: sınıfı alan adı belirler
+                for (auto& e : db.ports) {
+                    if (e->get_str("port") == port) {
+                        std::string cls = e->get_str("cls");
+                        if (cls != "DURUM" && cls != "DİNAMİK")   // saat senkronu vb. rapor dışı
+                            return cls + " · " + e->get_str("service");
+                        break;
+                    }
+                }
+            }
+        }
+    }
     // 3) bilinen dürüst uçlar (gürültüyü azalt)
     if (util::contains(host, "github") || util::contains(host, "gitlab") ||
         util::contains(host, "steam") || util::contains(host, "cloudflare"))

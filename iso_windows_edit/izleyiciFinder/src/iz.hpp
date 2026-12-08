@@ -285,6 +285,7 @@ struct Db {
     JsonPtr root;
     std::vector<JsonPtr> services, tasks, registry, autologgers, drivers, net_class;
     std::vector<JsonPtr> appx_pkgs, processes;   // derin analiz girişleri
+    std::vector<JsonPtr> identifiers, ports;     // x4: GDID/kimlik bankası + port bankası
     JsonPtr domains, wu_res, thirdparty, svchost_groups;
     std::string error;
     bool load(const fs::path& json_path);   // gömülü dizge veya dosya
