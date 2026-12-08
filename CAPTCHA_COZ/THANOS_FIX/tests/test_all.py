@@ -547,6 +547,13 @@ class TestV20HarvesterLogic:
             "god_harvest", "/home/z/my-project/scripts/thanos/god_harvest.py")
         gh = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(gh)
+        # simulate a top-100K list containing the starred repo
+        import tempfile as tf
+        with tf.NamedTemporaryFile("w", suffix=".jsonl",
+                                   delete=False) as f:
+            f.write(json.dumps({"n": "a/big-star", "score": 27}) + "\n")
+            top_path = f.name
+        gh.TOP100K = top_path
         rows = [
             {"n": "a/big-star", "s": 500, "a": 0, "fam": ""},
             {"n": "b/zero-spam", "s": 0, "a": 0, "fam": "", "d": "", "t": []},
@@ -560,5 +567,9 @@ class TestV20HarvesterLogic:
         gh.CORPUS = path
         q, bands = gh.build_queue()
         os.unlink(path)
-        assert q.index("a/big-star") < q.index("b/zero-spam")   # stars first
+        os.unlink(top_path)
+        # v2 order: A top-100K -> B starred -> C hinted -> D tail
+        assert bands["A_top100k"] == 1 and bands["C_hinted"] == 1
+        assert bands["D_tail"] == 1 and bands["B_starred"] == 0
+        assert q.index("a/big-star") < q.index("c/captcha-hint")   # top-100K first
         assert q.index("c/captcha-hint") < q.index("b/zero-spam")  # hints beat spam
