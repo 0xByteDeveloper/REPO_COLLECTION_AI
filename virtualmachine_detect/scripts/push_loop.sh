@@ -23,11 +23,38 @@ except Exception:
     st = {}
 done = st.get("done_total", 0)
 sel = st.get("selected", 0)
-hits = st.get("repos_with_findings", 0)
 errs = st.get("errors", 0)
-kept = st.get("kept_bytes", 0)
 last = st.get("last_repo", "?")
 ts = st.get("ts", 0)
+
+# Kümülatif sayımlar (parti-başı sıfırlanan status sayaçları yerine): bulgulu repo
+# sayısı findings.jsonl'den (dedup), korunan bayt parti_files ağacından ölçülür.
+hits = 0
+try:
+    seen = set()
+    with open(os.path.join(SCR, "data", "parti1_findings.jsonl")) as f:
+        for line in f:
+            try:
+                d = json.loads(line)
+                if d.get("families") and d.get("repo") not in seen:
+                    seen.add(d["repo"])
+                    hits += 1
+            except Exception:
+                pass
+except Exception:
+    pass
+
+kept = 0
+try:
+    import os.path as _p
+    for _root, _dirs, _files in os.walk(os.path.join(SCR, "data", "parti1_files")):
+        for _fn in _files:
+            try:
+                kept += _p.getsize(_p.join(_root, _fn))
+            except Exception:
+                pass
+except Exception:
+    pass
 
 # DEV metrik sayısı (canlı derlemeden)
 try:

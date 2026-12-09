@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 19:53:10)
+## Şu anki durum  (güncelleme: 2026-12-09 20:00:29)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 6007 / 60.676 |
+| İşlenen repo | 6349 / 60.676 |
 | Seçim penceresi | 8000 (bu zincir koşusu) |
-| Bulgulu repo | 0 |
-| Hata (boş/silinmiş) | 1 |
-| Korunan kaynak | 0.0 MB (%80 disk kuralı) |
+| Bulgulu repo | 2281 |
+| Hata (boş/silinmiş) | 54 |
+| Korunan kaynak | 35.1 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | Blocknova123/AntiCheat |
-| Son koşu zamanı | 2026-12-09 19:53:06 |
+| Son repo | Traveler114514/TRAnticheat |
+| Son koşu zamanı | 2026-12-09 20:00:28 |
 
 ## Zincir
 
@@ -29,4 +29,8 @@
 - D1: Parti 1 (2000 repo) — 48 metrik iskeleti + besleme kanıtı
 - D2: 12 Windows kanalı (WMI/RSMB/RSDT/NtQSI/VMXh-SEH/GetAdaptersInfo/IOCTL_STORAGE/
   snapshot/GetUserNameA/NtQueryDirectoryObject/PnP-ACPI/services) → 101 metrik;
-  Parti 2 koşuyor; Windows CI iş akışı eklendi.
+  Parti 2 bitti; Windows CI YEŞİL (MSVC+MASM, Azure koşucu VM yakalandı).
+- D3 (bu oturum): DUVAR v2 — VMP 3.x runtime kazıması (xiangu) → katmanlı zırh
+  (integrity core, anti-debug core, geç-ölüm zehri, kapı) 15/15 test; FP katmanı:
+  Hyper-V kök-partisyon istisnası + JSON katı-geçerli + --audit FP matrisi → 102 metrik;
+  Parti 3 koşuyor; kullanıcı emri: TEK OTURUMDA 4+ PART (3→4→5→6, →12000/60676).
