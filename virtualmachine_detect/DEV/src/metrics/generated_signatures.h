@@ -1,17 +1,20 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 985
+//Kaynak: data/parti1_findings.jsonl | repo: 1662
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
     "HARDWARE\\DESCRIPTION\\System\\BIOS",
     "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
-    "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
-    "HKLM\\HARDWARE\\Description\\System \\",
     "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
+    "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
+    "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
+    "HKLM\\HARDWARE\\Description\\System \\",
+    "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "SYSTEM\\ControlSet001\\Services\\VBoxGuest",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS",
-    "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
     "HARDWARE\\DESCRIPTION\\System",
+    "HARDWARE\\DEVICEMAP\\Scsi",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
     "SYSTEM\\ControlSet001\\Services\\VBoxMouse",
     "HKLM\\HARDWARE\\Description\\System",
     "HARDWARE\\DESCRIPTION\\System -Name SystemBiosVersion -Value",
@@ -19,7 +22,8 @@ static const char* gParti1RegistryKeys[] = {
     "HARDWARE\\DESCRIPTION\\System -Name SystemBiosDate -Value",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\SystemBiosVersion",
     "HARDWARE\\DESCRIPTION\\System\\SystemBiosVersion",
-    "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
+    "SYSTEM\\CurrentControlSet\\Services\\vmmouse",
+    "HKLM\\HARDWARE\\DEVICEMAP\\Scsi",
     "SYSTEM\\ControlSet001\\Services\\VirtIO-FS Service",
     "SYSTEM\\ControlSet001\\Services\\VirtioSerial",
     "SYSTEM\\ControlSet001\\Services\\vmci",
@@ -34,10 +38,8 @@ static const char* gParti1RegistryKeys[] = {
     "SYSTEM\\ControlSet001\\Services\\VBoxService",
     "SYSTEM\\ControlSet001\\Services\\VBoxSF",
     "HKLM\\SYSTEM\\",
-    "HARDWARE\\DEVICEMAP\\Scsi",
     "HKEY_LOCAL_MACHINE\\SOFTWARE\\VMware",
     "HKLM\\SOFTWARE\\VMWare isnt done automatically yet",
-    "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "HKLM\\...\\DeviceGuard\\Scenarios\\HypervisorEnforcedCodeIntegrity\\Enabled",
     "HKLM\\SOFTWARE\\VMware",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS\\SystemManufacturer",
@@ -46,9 +48,11 @@ static const char* gParti1RegistryKeys[] = {
     "ControlSet001\\Services\\VBoxSF",
     "ControlSet001\\Services\\VBoxGuest",
     "ControlSet001\\Services\\VBoxMouse",
-    "SYSTEM\\CurrentControlSet\\Services\\vmmouse",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\",
-    "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\"
+    "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\",
+    "HKLM\\SOFTWARE\\Microsoft\\Cryptography",
+    "HKLM\\SOFTWARE\\Microsoft\\Cryptograph",
+    "HARDWARE\\DESCRIPTION\\System\\CentralProcessor"
 };
 
 static const char* gParti1ArtifactFiles[] = {
@@ -57,61 +61,86 @@ static const char* gParti1ArtifactFiles[] = {
     "vboxservice.exe",
     "VBoxGuest.sys",
     "vmmouse.sys",
-    "VBoxSF.sys",
     "vboxtray.exe",
+    "VBoxSF.sys",
     "vmci.sys",
     "vmwaretray.exe",
-    "VBoxVideo.sys",
     "VMwareService.exe",
-    "vboxdrv.sys",
-    "vboxsup.sys",
-    "vboxmrxnp.dll",
-    "vmsrvc.exe",
-    "vmware.exe",
     "prl_cc.exe",
-    "vboxogl.dll",
-    "vmhgfs.sys",
-    "vmscsi.sys",
-    "VBoxWindowsAdditions.exe",
     "prl_tools.exe",
-    "vmacthlp.exe",
+    "VBoxVideo.sys",
     "vmwareuser.exe",
+    "vboxdrv.sys",
+    "vmsrvc.exe",
+    "vmacthlp.exe",
+    "vmhgfs.sys",
+    "vboxsup.sys",
+    "xenservice.exe",
+    "vboxmrxnp.dll",
+    "vmware.exe",
+    "vmhgfs.dll",
+    "VBoxGuest.dll",
+    "vmmouse.dll",
+    "vmwaretrat.exe",
+    "vmdetect.exe",
+    "vboxogl.dll",
+    "vmscsi.sys",
+    "vmGuestLib.dll",
+    "VBoxSF.dll",
+    "VBoxControl.exe",
+    "prlcc_.exe",
+    "VBoxWindowsAdditions.exe",
     "vboxdisp.dll",
     "vmx_fb.sys",
     "VBoxHook.dll",
     "vmmemctl.sys",
     "vmmouse_bak.sys",
     "VBoxOGLrenderspu.dll",
-    "VMwareHostOpen.exe"
+    "VMwareHostOpen.exe",
+    "vmx.exe",
+    "vm3dservice.exe",
+    "vmxnet3.sys",
+    "vm_detector.exe",
+    "VBoxNetAdp.sys",
+    "vmrun.exe"
 };
 
 static const char* gParti1ProcessNames[] = {
     "vmtoolsd.exe",
     "vboxservice.exe",
     "vboxtray.exe",
-    "vmwaretray.exe",
     "qemu-ga.exe",
+    "vmwaretray.exe",
     "prl_cc.exe",
     "prl_tools.exe",
-    "vmwareuser.exe"
+    "vmwareuser.exe",
+    "xenservice.exe",
+    "vmware-vmx.exe"
 };
 
 static const char* gParti1MacPrefixes[] = {
     "52:54:00",
     "00:15:5D",
+    "00:0C:29",
+    "00:50:56",
     "E0:61:28",
     "59:5E:96",
-    "00:0C:29"
+    "00:25:86",
+    "08:00:27"
 };
 
 static const char* gParti1DiskModels[] = {
-    "QEMU HARDDISK",
     "VBOX HARDDISK",
+    "QEMU HARDDISK",
+    "QEMU DVD-ROM",
+    "VMware Virtual Platform",
     "VMwareVirtualPlatform",
+    "VMware Player or VirtualBox",
     "virtio-scsi disk",
     "virtio disk",
     "QEMU HARDDISK inside of",
     "QEMU DVD-ROM  inside of",
+    "VBOX CD-ROM",
     "VBOX",
     "virtiofs VirtualBuddyShared",
     "VirtIO root disk controller",
@@ -126,13 +155,15 @@ static const char* gParti1DiskModels[] = {
     "VMware Virtual SATA Hard",
     "VMware Virtual SATA Hard Drive",
     "VMware Virtual SATA Har",
-    "VMware Virtual Platform",
     "QEMU disks backed by a template",
     "VirtIO disks",
     "QEMU Virtual CPU",
     "VMware Virtual disk",
     "VMware Horizon is a VDI",
-    "QEMU CD-ROM   inside of"
+    "QEMU CD-ROM   inside of",
+    "Virtual machines",
+    "QEMU Virtual CPU version 2",
+    "Virtualisation avec Virtualbox"
 };
 
 static const char* gParti1VendorStrings[] = {
@@ -143,8 +174,8 @@ static const char* gParti1VendorStrings[] = {
     "XenVMMXenVMM",
     "TCGTCGTCGTCG",
     "prl hyperv",
-    "lrpepyh vr",
-    "prl hypervisor"
+    "prl hypervisor",
+    "lrpepyh vr"
 };
 
 static const char* gParti1WmiClasses[] = {
@@ -154,21 +185,26 @@ static const char* gParti1WmiClasses[] = {
     "Win32_BaseBoard",
     "Win32_Processor",
     "Win32_ComputerSystemProduct",
-    "Win32_NetworkAdapterConfiguration",
     "Win32_CacheMemory",
-    "Win32_VideoController",
+    "Win32_NetworkAdapter",
+    "Win32_NetworkAdapterConfiguration",
     "Win32_Fan",
     "Win32_VoltageProbe",
-    "Win32_NetworkAdapter",
     "Win32_PnPEntity",
-    "Win32_PortConnector",
+    "Win32_VideoController",
     "Win32_OperatingSystem",
+    "Win32_PortConnector",
+    "Win32_LogicalDisk",
     "Win32_NTEventlogFile",
     "Win32_Process",
     "Win32_PnPEnti",
     "Win32_DesktopMonitor",
     "Win32_NetworkAd",
-    "Win32_LogicalDisk"
+    "Win32_DeviceGuard",
+    "Win32_Moth",
+    "Win32_ComputerSystemProd",
+    "Win32_ShadowCop",
+    "Win32_ShadowCopy"
 };
 
-static constexpr int gParti1Counts[7] = {46,31,8,5,28,9,21};
+static constexpr int gParti1Counts[7] = {50,47,10,8,34,9,26};
