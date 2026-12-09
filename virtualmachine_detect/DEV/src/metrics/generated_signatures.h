@@ -1,21 +1,21 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 2377
+//Kaynak: data/parti1_findings.jsonl | repo: 3238
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
     "HARDWARE\\DESCRIPTION\\System\\BIOS",
-    "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
+    "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
     "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
-    "HARDWARE\\DESCRIPTION\\System",
     "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "SYSTEM\\ControlSet001\\Services\\VBoxGuest",
-    "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
+    "HARDWARE\\DESCRIPTION\\System",
     "SYSTEM\\ControlSet001\\Services\\VBoxMouse",
+    "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS",
-    "HKLM\\HARDWARE\\Description\\System \\",
     "SYSTEM\\ControlSet001\\Services\\VBoxService",
     "SYSTEM\\ControlSet001\\Services\\VBoxSF",
+    "HKLM\\HARDWARE\\Description\\System \\",
     "HARDWARE\\DEVICEMAP\\Scsi",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxMouse",
@@ -36,6 +36,7 @@ static const char* gParti1RegistryKeys[] = {
     "SYSTEM\\CurrentControlSet\\Services\\VBoxService",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxSF",
     "HARDWARE\\DESCRIPTION\\System\\MultifunctionAdapter\\0\\DiskController\\0",
+    "CurrentControlSet\\Services\\VboxGuest",
     "SYSTEM\\ControlSet001\\Services\\VirtIO-FS Service",
     "SYSTEM\\ControlSet001\\Services\\VirtioSerial",
     "SYSTEM\\ControlSet001\\Services\\vmci",
@@ -69,62 +70,69 @@ static const char* gParti1RegistryKeys[] = {
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS. some tools read it",
     "HARDWARE\\DESCRIPTION\\System\\BIOS. some tools read it",
     "HARDWARE\\DESCRIPTION\\System\\BIOS strings",
-    "HARDWARE\\DESCRIPTION\\Sys"
+    "HARDWARE\\DESCRIPTION\\Sys",
+    "HKLM\\SOFTWARE\\Microso"
 };
 
 static const char* gParti1ArtifactFiles[] = {
     "vmtoolsd.exe",
-    "VBoxMouse.sys",
     "vboxservice.exe",
+    "VBoxMouse.sys",
     "VBoxGuest.sys",
+    "vboxtray.exe",
     "vmmouse.sys",
     "VBoxSF.sys",
-    "vboxtray.exe",
     "vmci.sys",
     "vmwaretray.exe",
+    "vmware.exe",
+    "xenservice.exe",
     "VBoxVideo.sys",
+    "prl_tools.exe",
     "VMwareService.exe",
     "prl_cc.exe",
-    "prl_tools.exe",
     "vmwareuser.exe",
     "vboxdrv.sys",
-    "vmware.exe",
-    "vmhgfs.sys",
     "vmsrvc.exe",
-    "xenservice.exe",
     "vmacthlp.exe",
-    "vboxsup.sys",
+    "vmhgfs.sys",
     "vboxmrxnp.dll",
+    "vboxsup.sys",
+    "vm3dservice.exe",
+    "vboxogl.dll",
+    "VBoxHook.dll",
     "vmhgfs.dll",
     "vmGuestLib.dll",
     "VBoxGuest.dll",
     "vmmouse.dll",
+    "VBoxControl.exe",
     "vmwaretrat.exe",
     "vmdetect.exe",
-    "vboxogl.dll",
+    "vboxoglpassthroughspu.dll",
     "vmscsi.sys",
     "vboxdisp.dll",
-    "VBoxHook.dll",
     "vmmemctl.sys",
     "VBoxSF.dll",
-    "VBoxControl.exe",
     "prlcc_.exe",
     "vboxguest.exe",
     "vmxnet.sys",
+    "vmmousever.dll",
+    "vmserv.exe",
     "VBoxWindowsAdditions.exe",
     "vmx_fb.sys",
     "vmmouse_bak.sys",
     "VBoxOGLrenderspu.dll",
     "VMwareHostOpen.exe",
     "vmx.exe",
-    "vm3dservice.exe",
     "vmxnet3.sys",
     "vm_detector.exe",
     "VBoxNetAdp.sys",
     "vmrun.exe",
     "vboxdrv_316.sys",
     "vbox.exe",
-    "XenHypercallLib.inf"
+    "XenHypercallLib.inf",
+    "vboxoglcrutil.dll",
+    "vboxoglfeedbackspu.dll",
+    "VMDetector.exe"
 };
 
 static const char* gParti1ProcessNames[] = {
@@ -133,10 +141,10 @@ static const char* gParti1ProcessNames[] = {
     "vboxtray.exe",
     "qemu-ga.exe",
     "vmwaretray.exe",
-    "prl_cc.exe",
-    "prl_tools.exe",
-    "vmwareuser.exe",
     "xenservice.exe",
+    "prl_tools.exe",
+    "prl_cc.exe",
+    "vmwareuser.exe",
     "vmware-vmx.exe"
 };
 
@@ -145,23 +153,29 @@ static const char* gParti1MacPrefixes[] = {
     "00:15:5D",
     "00:0C:29",
     "00:50:56",
+    "FF:FF:FF",
+    "AA:BB:CC",
     "E0:61:28",
     "59:5E:96",
     "00:25:86",
     "08:00:27",
     "00:00:0C",
-    "70:F1:A1"
+    "70:F1:A1",
+    "00:01:00",
+    "96:5D:00"
 };
 
 static const char* gParti1DiskModels[] = {
     "VBOX HARDDISK",
     "QEMU HARDDISK",
     "VMware Virtual Platform",
+    "virtio disk",
     "QEMU DVD-ROM",
+    "VMware Virtual USB CCID",
+    "VMware Virtual Disk",
     "VMwareVirtualPlatform",
     "VMware Player or VirtualBox",
     "virtio-scsi disk",
-    "virtio disk",
     "QEMU HARDDISK inside of",
     "QEMU DVD-ROM  inside of",
     "VBOX CD-ROM",
@@ -184,7 +198,6 @@ static const char* gParti1DiskModels[] = {
     "QEMU disks backed by a template",
     "VirtIO disks",
     "QEMU Virtual CPU",
-    "VMware Virtual disk",
     "VMware Horizon is a VDI",
     "QEMU CD-ROM   inside of",
     "Virtual machines",
@@ -194,7 +207,18 @@ static const char* gParti1DiskModels[] = {
     "VMware and VirtualBox need th",
     "VMware or VirtualBox",
     "VBOX_HARDDISK",
-    "Virtualisation software"
+    "Virtualisation software",
+    "QEMU disk image",
+    "VMware Virtual SCSI Hard Drive",
+    "virtio disk drivers for",
+    "virtio-blk disk",
+    "virtio-mmio transport for disks",
+    "VMware",
+    "virtio-block disk driver",
+    "Virtual Machine VirtualBox",
+    "VMware Virtual Machine Monitor",
+    "virtio-blk disks at create",
+    "VMware Virtual Machine"
 };
 
 static const char* gParti1VendorStrings[] = {
@@ -203,8 +227,8 @@ static const char* gParti1VendorStrings[] = {
     "KVMKVMKVM",
     "VBoxVBoxVBox",
     "XenVMMXenVMM",
-    "TCGTCGTCGTCG",
     "prl hyperv",
+    "TCGTCGTCGTCG",
     "lrpepyh vr",
     "prl hypervisor"
 };
@@ -212,8 +236,8 @@ static const char* gParti1VendorStrings[] = {
 static const char* gParti1WmiClasses[] = {
     "Win32_ComputerSystem",
     "Win32_BIOS",
-    "Win32_DiskDrive",
     "Win32_BaseBoard",
+    "Win32_DiskDrive",
     "Win32_Processor",
     "Win32_ComputerSystemProduct",
     "Win32_NetworkAdapter",
@@ -224,9 +248,10 @@ static const char* gParti1WmiClasses[] = {
     "Win32_OperatingSystem",
     "Win32_VideoController",
     "Win32_PnPEntity",
+    "Win32_LogicalDisk",
     "Win32_Process",
     "Win32_PortConnector",
-    "Win32_LogicalDisk",
+    "Win32_BIOSInfo",
     "Win32_NTEventlogFile",
     "Win32_PnPEnti",
     "Win32_DesktopMonitor",
@@ -244,4 +269,4 @@ static const char* gParti1WmiClasses[] = {
     "Win32_Tpm"
 };
 
-static constexpr int gParti1Counts[7] = {67,52,10,10,41,9,32};
+static constexpr int gParti1Counts[7] = {69,58,10,14,53,9,33};

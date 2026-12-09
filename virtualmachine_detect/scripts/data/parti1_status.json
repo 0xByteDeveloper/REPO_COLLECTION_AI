@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 10000, "processed_new": 1989, "errors": 9, "repos_with_findings": 855, "done_total": 9989, "kept_bytes": 11750585, "keep_budget": 3673492684, "last_repo": "kaiiyer/awesome-vulnerable", "ts": 1796853106.0431654}
+{"parti": 1, "selected": 10000, "processed_new": 2000, "errors": 9, "repos_with_findings": 861, "done_total": 10000, "kept_bytes": 11750585, "keep_budget": 3673492684, "last_repo": "notque/vexjoy-agent", "ts": 1796853138.0593486}

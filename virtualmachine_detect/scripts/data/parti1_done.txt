@@ -9987,3 +9987,14 @@ kstenerud/yoloai
 carlcastanas/Cybersecurity-Roadmap
 weitianxin/Awesome-Agentic-Reasoning
 kaiiyer/awesome-vulnerable
+eltavine/Duck-Detector-Refactoring
+MrRobinOfficial/Guide-UnrealEngine
+hove-io/navitia
+poppopjmp/VMDragonSlayer
+reefyai/reefy
+Trevohack/Venom
+binsnake/omill
+lucacadalora/oyenza-studio
+aroum/fm1-custom-fw
+TastSong/GameProgrammerStudyNotes
+notque/vexjoy-agent
