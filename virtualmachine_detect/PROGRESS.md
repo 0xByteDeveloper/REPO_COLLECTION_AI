@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 17:41:07)
+## Şu anki durum  (güncelleme: 2026-12-09 17:51:17)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 4653 / 60.676 |
+| İşlenen repo | 4955 / 60.676 |
 | Seçim penceresi | 6000 (bu zincir koşusu) |
-| Bulgulu repo | 182 |
+| Bulgulu repo | 280 |
 | Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 1.0 MB (%80 disk kuralı) |
+| Korunan kaynak | 2.0 MB (%80 disk kuralı) |
 | DEV metrik motoru | Linux x64 |
-| Son repo | AndrzejRPiotrowski/HWID-shifter |
-| Son koşu zamanı | 2026-12-09 17:41:04 |
+| Son repo | a1ive/nwinfo |
+| Son koşu zamanı | 2026-12-09 17:51:16 |
 
 ## Zincir
 
