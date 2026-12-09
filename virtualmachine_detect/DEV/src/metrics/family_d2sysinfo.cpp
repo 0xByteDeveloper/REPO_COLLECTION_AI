@@ -189,6 +189,7 @@ std::vector<std::string> list_dir(const char* dir) {
 #if defined(VMD_OS_WINDOWS)
         // NtQueryDirectoryObject ile "\" kökünde / \KernelObjects içinde Hyper-V adları
         typedef struct _UNI { USHORT Length; USHORT MaxLen; PWCHAR Buffer; } UNI;
+        typedef struct _ODI { UNI Name; UNI Type; } ObjDirInfo;   // OBJECT_DIRECTORY_INFORMATION
         typedef struct _OA { ULONG Length; HANDLE RootDir; UNI* Name; ULONG Attr; PVOID Sec; PVOID SecQ; } OA;
         typedef LONG (WINAPI *PFN_NtOpenDirectoryObject)(PHANDLE, ULONG, OA*);
         typedef LONG (WINAPI *PFN_NtQueryDirectoryObject)(HANDLE, PVOID, ULONG, BOOLEAN, BOOLEAN,
@@ -217,7 +218,7 @@ std::vector<std::string> list_dir(const char* dir) {
                     ULONG ctx = 0, ret_len = 0;
                     while (pQuery(h, buf, sizeof buf, TRUE, FALSE, &ctx, &ret_len) == 0) {
                         // OBJECT_DIRECTORY_INFORMATION: {UNI Name; UNI TypeName;}
-                        auto* inf = (struct { UNI Name; UNI Type; }*)buf;
+                        ObjDirInfo* inf = (ObjDirInfo*)buf;
                         for (int i = 0; inf[i].Name.Buffer != nullptr; ++i) {
                             std::wstring w(inf[i].Name.Buffer, inf[i].Name.Length / 2);
                             std::string s(w.begin(), w.end());
