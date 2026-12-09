@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 15:29:55 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 15:40:12 (otomatik — her 10 dk)
 
-- **Taranan repo:** 7,301 / 70,864 (%10.3)
-- **Bekleyen:** 63,471
+- **Taranan repo:** 7,451 / 70,864 (%10.5)
+- **Bekleyen:** 63,321
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 892 | 4416 | 8 | — | 🔄 koşuyor |
+| P03 | D4-A | 1042 | 4266 | 8 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -39,16 +39,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 6: inen=150/150 (dl:11s ex:11s tara:416s) | part-toplam: done=892 empty=3 fail=5 | 5815s`
 - `[P03] toplam=5316 önceceden-bitti=900 bu-koşu=4416`
+- `[P03] dalga 1: inen=150/150 (dl:9s ex:4s tara:343s) | part-toplam: done=150 empty=0 fail=0 | 357s`
 
 ## Push döngüsü
 
-- `error: cannot pull with rebase: You have unstaged changes.`
-- `error: Please commit or stash them.`
-- `2026-12-09 15:28:54 pull-rebase gecikmesi — 60s sonra tekrar`
-- `error: cannot pull with rebase: You have unstaged changes.`
-- `error: Please commit or stash them.`
+- ` multiclient_guard_data.json                       | 1532664 +-----------------`
+- ` 5 files changed, 2306 insertions(+), 1530577 deletions(-)`
+- ` create mode 100644 data_shards/multiclient_guard_data_part01.json`
+- ` create mode 100644 data_shards/multiclient_guard_data_part02.json`
+- ` create mode 100644 iso_windows_edit/izleyiciFinder/tools/iz_tier3.py`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
