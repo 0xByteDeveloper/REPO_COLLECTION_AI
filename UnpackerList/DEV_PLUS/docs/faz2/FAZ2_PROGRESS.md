@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 17:13:33 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 17:23:59 (otomatik — her 10 dk)
 
 - **Taranan repo:** 8,499 / 70,864 (%12.0)
 - **Bekleyen:** 62,271
@@ -44,11 +44,11 @@
 
 ## Push döngüsü
 
-- ` create mode 100644 iso_windows_edit/izleyiciFinder/state/queue_tier3.jsonl`
-- ` create mode 100644 iso_windows_edit/izleyiciFinder/state/tier3_fails.json`
-- ` create mode 100644 iso_windows_edit/izleyiciFinder/tools/iz_queue_build.py`
-- ` create mode 100644 iso_windows_edit/izleyiciFinder/tools/iz_recover.sh`
-- ` create mode 100644 iso_windows_edit/izleyiciFinder/tools/iz_state_sync.py`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt |    400 +`
+- ` .../scripts/data/parti1_findings.jsonl             |   4082 +`
+- ` .../scripts/data/parti1_status.json                |      2 +-`
+- ` 20 files changed, 103809 insertions(+), 98801 deletions(-)`
+- ` create mode 100755 virtualmachine_detect/scripts/data/parti1_findings.jsonl`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
