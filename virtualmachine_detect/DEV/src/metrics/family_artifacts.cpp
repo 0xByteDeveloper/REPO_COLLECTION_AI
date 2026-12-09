@@ -5,7 +5,9 @@
 #include "vmd/metric.h"
 #include <cstdio>
 #include <string>
-#include <dirent.h>
+#if defined(VMD_OS_LINUX)
+  #include <dirent.h>   // POSIX (yalnız Linux eşlenikleri)
+#endif
 #include <vector>
 
 #if defined(VMD_OS_WINDOWS)

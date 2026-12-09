@@ -7,7 +7,9 @@
 #include <cstdio>
 #include <string>
 #include <vector>
-#include <dirent.h>
+#if defined(VMD_OS_LINUX)
+  #include <dirent.h>   // POSIX (yalnız Linux eşlenikleri)
+#endif
 
 namespace vmd {
 namespace {
