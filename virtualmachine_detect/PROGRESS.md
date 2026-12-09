@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 20:51:07)
+## Şu anki durum  (güncelleme: 2026-12-09 21:01:18)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 8277 / 60.676 |
+| İşlenen repo | 8556 / 60.676 |
 | Seçim penceresi | 10000 (bu zincir koşusu) |
-| Bulgulu repo | 2506 |
+| Bulgulu repo | 2629 |
 | Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 36.3 MB (%80 disk kuralı) |
+| Korunan kaynak | 38.6 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | xialeiliu/Awesome-Incremental-Learning |
-| Son koşu zamanı | 2026-12-09 20:51:04 |
+| Son repo | vladmandic/human |
+| Son koşu zamanı | 2026-12-09 21:01:17 |
 
 ## Zincir
 
