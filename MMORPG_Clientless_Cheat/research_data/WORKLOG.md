@@ -502,3 +502,26 @@ Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-sourc
 - Kalan ~110k kart buyuk olcude MD-olum-link (404) — hizli akar, gercek ok orani %56
 - retry_errors.py hala yararli (kesik-akis 1.568 kayit)
 - Logo turlari 429'da bekliyor (~174 eksik logo)
+
+## Oturum 27b (2026-12-09) — KALICI OYUN KESIFI + 10DK OTOMATIK PUSH + PART-SUZ DEVAM
+
+**Kullanici talimati:** (1) 472 oyun az — daha fazla oyun var; (2) oturum asla sonlanmayacak, part bitince sonraki part; (3) her 10 dakikada GitHub push + kalinan yer.
+
+### Yapilanlar
+1. **Candidates havuzu isleme** (merge_loop_findings.py yeni asama): loop.db candidates tablosundaki oyun-adi adaylari, KATI guvenilirlik filtresiyle (repocu adinda slug eslesmesi VEYA 5+ repo sinyali; jenerik kelime orani >0.5 ve 3+ jenerik cumleler elendi) kataloga islendi
+2. **Kirik etiket temizligi**: 'Minecraft;' / 'Ragnarok Mobile;' / 'World of Tanks;' gibi sonunda-noktalı etiketler 705 kartta duzeltildi → 200+ sahte oyun kaydi eridi, gercek oyunlar aciga cikti
+3. **Varyant birlestirme**: Lineage II/C4/Classic/Revolution/2M → 'Lineage 2' (1459 repo); 'fork of Arcturus' → Arcturus
+4. **uim 472 → 697 OYUN / 124.272 eslesme** — kalite denetimi temiz (supheli: 0 cop)
+5. **Windows derleme krizi cozuldu**: sandbox zig mingw basliklarini bozmustu → mingw-w64 g++-posix cross toolchain indirildi ve KALICI kuruldu (tools_bin/mingwcc, 583MB) — statik EXE 2.7MB
+6. **10dk otomatik push dongusu** (scripts/auto_push_loop.sh): her tur loop-kontrol→restart, merge, build, katman yenile (scripts/refresh_uim_layers.py), cift derleme, loop.db senkron, push — calisiyor (tur 4+)
+7. **Repo kurtarma**: sandbox repo_collection_ai'yi silmis → remote klonlandi (tum oturum-27 commitleri origin'de duruyordu, KAYIP YOK; paralel oturumlarin faz-2 commitleriyle rebase uyumlu)
+
+### Durum
+- Dongu: analyzed 92412 / 183.024 (ok 63848, err 25189 — buyuk kismi HTTP404 olu link, skip 3375) | kalan 90612
+- uim: 697 oyun canli (API dogrulandi), v1.4 paketler download/'ta
+- Otomatik push: her 10dk — oturum part mantigiyla kesintisiz
+
+### Siradaki
+- Loop katalog bitene dek surer (kalan 90612); her tur bulgu isleniyor
+- Aday havuzu buyudukce candidates asamasi yeni oyunlar ekler
+- Part sonlarinda paket tazele + WORKLOG
