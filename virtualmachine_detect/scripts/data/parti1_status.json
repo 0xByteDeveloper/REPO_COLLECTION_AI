@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 12000, "processed_new": 255, "errors": 0, "repos_with_findings": 77, "done_total": 10255, "kept_bytes": 501463, "keep_budget": 3640220057, "last_repo": "miroslavdanutalexandru-alt/Resistance2Port", "ts": 1796853713.9244237}
+{"parti": 1, "selected": 12000, "processed_new": 212, "errors": 1, "repos_with_findings": 71, "done_total": 10557, "kept_bytes": 734165, "keep_budget": 3636356710, "last_repo": "f3rb123/kill_flutter", "ts": 1796854321.6612382}

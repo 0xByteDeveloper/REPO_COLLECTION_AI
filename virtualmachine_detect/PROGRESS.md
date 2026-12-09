@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 22:01:54)
+## Şu anki durum  (güncelleme: 2026-12-09 22:12:00)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 10254 / 60.676 |
+| İşlenen repo | 10555 / 60.676 |
 | Seçim penceresi | 12000 (bu zincir koşusu) |
-| Bulgulu repo | 3315 |
-| Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 47.5 MB (%80 disk kuralı) |
+| Bulgulu repo | 3428 |
+| Hata (boş/silinmiş) | 1 |
+| Korunan kaynak | 48.4 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | vvswift/RedTeam-Arsenal |
-| Son koşu zamanı | 2026-12-09 22:01:49 |
+| Son repo | lucid-fabrics/osx-proxmox-next |
+| Son koşu zamanı | 2026-12-09 22:11:58 |
 
 ## Zincir
 
