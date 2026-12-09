@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 17:56:11 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 18:18:15 (otomatik — her 10 dk)
 
-- **Taranan repo:** 8,648 / 70,864 (%12.2)
-- **Bekleyen:** 62,121
+- **Taranan repo:** 8,748 / 70,864 (%12.3)
+- **Bekleyen:** 61,971
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2239 | 3066 | 11 | — | 🔄 koşuyor |
+| P03 | D4-A | 2339 | 2916 | 61 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -29,25 +29,25 @@
 
 ## Son pipeline olayları
 
-- `23:20:45 [P02] BİTTİ`
-- `c-6b186451-1463cd94-37afa57675a6-rootfs  9.9G  2.8G  6.6G  30% /`
-- `23:20:45 [P03] BAŞLIYOR (5316 repo pending)`
-- `15:28:53 [P01] zaten tamam, atlanıyor`
-- `15:28:53 [P02] zaten tamam, atlanıyor`
-- `15:28:53 [P03] BAŞLIYOR (4416 repo pending)`
+- `Terminated`
+- `18:11:19 [P03] BİTTİ`
+- `c-6b197289-1463cd94-4b32e79af7bb-rootfs  9.9G  4.6G  4.8G  49% /`
+- `18:11:25 [P01] zaten tamam, atlanıyor`
+- `18:11:25 [P02] zaten tamam, atlanıyor`
+- `18:11:25 [P03] BAŞLIYOR (2916 repo pending)`
 - `[P01] dalga 24: inen=14/14 (dl:4s ex:1s tara:7s) | part-toplam: done=3400 empty=1 fail=63 | 5696s`
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 8: inen=149/150 (dl:13s ex:40s tara:1621s) | part-toplam: done=1198 empty=0 fail=2 | 4293s`
-- `[P03] dalga 9: inen=149/150 (dl:20s ex:120s tara:2587s) | part-toplam: done=1347 empty=0 fail=3 | 7034s`
+- `[P03] toplam=5316 önceceden-bitti=2400 bu-koşu=2916`
+- `[dalga-boyut] disk free=6.0G inode=647547 — dalga 150->82`
 
 ## Push döngüsü
 
-- `error: Please commit or stash them.`
-- `2026-12-09 17:55:10 pull-rebase gecikmesi — 60s sonra tekrar`
 - `error: cannot pull with rebase: You have unstaged changes.`
-- `error: additionally, your index contains uncommitted changes.`
+- `error: Please commit or stash them.`
+- `2026-12-09 18:17:14 pull-rebase gecikmesi — 60s sonra tekrar`
+- `error: cannot pull with rebase: You have unstaged changes.`
 - `error: Please commit or stash them.`
 
 ---
