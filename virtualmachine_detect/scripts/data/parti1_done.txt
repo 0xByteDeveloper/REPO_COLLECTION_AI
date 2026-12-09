@@ -6014,3 +6014,12 @@ vextrawx/license
 123111123/anticheat
 GAMERcoder006/QW50aUNoZWF0X0FSQ19YX0dpdEh1Yl9SZXBvc2l0b3J5
 Jeromebro06/Anvil-Anticheat
+Mattia941/Plugin-AntiCheat
+che2281337/AMXAC
+VoidX2026/Vulcan_2.8.6
+layminloooooool/lokitac
+TheAnhh-dev/Liver-AntiCheat
+Kais2Discord/Axios-AC
+xrichyxdevalt/Zero-Point
+justinbredemeier168-ai/FiveM-Anticheat
+YaboiReuben/anticheatKfcClickerTycoon
