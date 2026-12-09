@@ -77,8 +77,11 @@ std::string hosts_block_text() {
 
 // ---------------------------------------------------------------------------
 // GOD SSS TIER planı — bulgulardan tüm kapatma komutlarını üret
+// x10: with_ports/with_hosts=false → DB geneli adımları plana GİRMEZ
+//      (seçmeli kapatma: yalnız kullanıcı seçimi uygulanır)
 // ---------------------------------------------------------------------------
-Plan build_god_plan(const find::Result& result, bool permanent) {
+Plan build_god_plan(const find::Result& result, bool permanent,
+                    bool with_ports, bool with_hosts) {
     Plan p;
     auto& db = data::db();
 
@@ -161,7 +164,7 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
                      f.module == "sertifika");   // sertifika silme kullanıcı onayı ister
     }
     // 5c) PORT kapatma (x4: kan emici izleyici portları — db.ports kanonu)
-    {
+    if (with_ports) {
         auto& dbp = db.ports;
         for (auto& e : dbp) {
             std::string verdict = e->get_str("verdict");
@@ -177,7 +180,7 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
         }
     }
     // 6) hosts bloğu — tüm telemetri + üçüncü parti uçları (x8: 466k birikim)
-    if (db.domains) {
+    if (with_hosts && db.domains) {
         std::string full = hosts_block_text();
         if (!full.empty()) {
             // gösterim: ilk 30 satır — tam blok kapat --uygula'da dosyaya yazılır
@@ -218,8 +221,12 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
 
 // ---------------------------------------------------------------------------
 // Uygulama — Windows'ta komutları çalıştır; dry_run yazdır
+// x10: log_out verilirse her adımın sonucu oraya da yazılır (web paneli için)
 // ---------------------------------------------------------------------------
-int apply(const Plan& plan, bool dry_run) {
+int apply(const Plan& plan, bool dry_run, std::vector<std::string>* log_out) {
+    auto not_et = [&](const std::string& satir) {
+        if (log_out) log_out->push_back(satir);
+    };
     int ok = 0, fail = 0;
     for (auto& it : plan.items) {
         if (it.kind == "note") continue;
@@ -228,6 +235,7 @@ int apply(const Plan& plan, bool dry_run) {
 #ifdef _WIN32
             if (dry_run) {
                 std::cout << "[DRY] hosts: tam blok yazılacak (işarete kadar idempotent)\n";
+                not_et("[DRY] hosts");
                 ++ok;
                 continue;
             }
@@ -238,6 +246,7 @@ int apply(const Plan& plan, bool dry_run) {
             { std::ifstream hf(hp); std::string l; while (hf && std::getline(hf, l)) existing += l + "\n"; }
             if (util::contains(existing, "# izleyiciFinder hosts bloğu BAŞLANGIÇ")) {
                 std::cout << "[OK ] hosts: blok zaten yazılmış — atlandı\n";
+                not_et("[OK ] hosts: blok zaten yazılmış");
                 ++ok;
                 continue;
             }
@@ -248,19 +257,24 @@ int apply(const Plan& plan, bool dry_run) {
                  << full
                  << "# izleyiciFinder hosts bloğu SON\n"; }
             std::cout << "[OK ] hosts: " << lines << " uç bloğa eklendi\n";
+            not_et("[OK ] hosts: " + std::to_string(lines) + " uç bloğa eklendi");
             ++ok;
             continue;
 #else
             std::cout << (dry_run ? "[DRY] " : "[OK ] ") << "hosts: tam blok (Linux'ta yazım yok)\n";
+            not_et("[OK ] hosts (Linux sim)");
             ++ok;
             continue;
 #endif
         }
         std::cout << (dry_run ? "[DRY] " : "[OK ] ") << it.cmd << "\n";
+        not_et((dry_run ? "[DRY] " : "[OK ] ") + it.cmd);
         if (dry_run) { ++ok; continue; }
 #ifdef _WIN32
         int rc = std::system(it.cmd.c_str());
-        if (rc == 0) ++ok; else { ++fail; std::cerr << "  HATA (" << rc << "): " << it.cmd << "\n"; }
+        if (rc == 0) ++ok;
+        else { ++fail; std::cerr << "  HATA (" << rc << "): " << it.cmd << "\n";
+               not_et("[HATA " + std::to_string(rc) + "] " + it.cmd); }
 #else
         ++ok;  // Linux test: çalıştırma yok
 #endif

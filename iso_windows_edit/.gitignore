@@ -14,5 +14,7 @@ iwx
 izleyiciFinder/izleyici
 izleyiciFinder/izleyici.exe
 izleyiciFinder/src/db_data.cpp
+izleyiciFinder/src/web_data.cpp
 izleyiciFinder/data/izleyici_db.json.bak
 izleyiciFinder/rapor_izleyici/
+izleyiciFinder/izleyiciFinder.exe

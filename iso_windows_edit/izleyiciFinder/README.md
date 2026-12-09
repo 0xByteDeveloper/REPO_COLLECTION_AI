@@ -175,3 +175,45 @@ data/izleyici_db.json  bilgi bankası v2.1.0 (928 servis · 1.540 görev ·
 >    remote URL'sinden kurtarılır); `iz_queue_build.py` idempotent kuyruk (md-gap +
 >    free-lunch + doküman grafiği + harf-duyarsız dedup: Winhance/winhance dersi).
 > GOD döngüsü: **1.134.802/0-100 -> 0/100-100 (dogrula --temiz exit 0)**.
+
+---
+
+## x10 — 3 MODLU UI: TARAYICI · KAPATAN · CANLI İZLEME (Web panel, tek ikili)
+
+`izleyici gui [--port N]` → `http://127.0.0.1:<boş port>/` — panel HTML'i
+ikilinin İÇİNE gömülü (`src/web_data.cpp` ← `tools/embed_web.py`); yanında
+dosya istemez. `gitignore`'dan `web/panel.html` çıkarıldı (artık repo kaynağı).
+
+**1 · KAN EMİCİLERİ TARAYICI** (`tarayici` komutu)
+- TAM TARAMA butonu → katman kartları (19 katman × kan emici/şüpheli kırılımı)
+  → karta tıkla → sayfalı bulgu listesi (arama + hüküm filtresi)
+- LOG kartı: raporu kullanıcının İSTEDİĞİ dosyaya yaz (TXT/CSV/JSON; uzantı
+  otomatik) veya tarayıcıya indir (`/api/kaydet` · `/api/indir` — chunked,
+  1,14M bulgu belleğe alınmadan akıtılır; tam TXT ≈ 427 MB / CSV ≈ 400 MB)
+- CLI: `izleyici tarayici --demo --log C:\rapor\kan_emici.txt`
+
+**2 · KAN EMİCİLERİ KAPATAN** (`kapatan` = Optimizer/winutil tarzı seçim)
+- Katman kutusu işaretle (o katmanın TÜM kan emicileri) VEYA tek tek madde seç
+  → `PLAN ÖNİZLEME (--dry)` → `UYGULA` (Windows'ta yönetici komutları gerçek
+  çalışır; Linux'ta önizleme) — hosts bloğu (1.113.476 uç) ve port kilidi
+  ayrı seçilebilir (`build_god_plan(result, perm, with_ports, with_hosts)`)
+- CLI: `izleyici kapat --sec secim.txt --uygula` (satır satın ID; `hosts`/
+  `port` anahtar kelimeleri)
+
+**3 · CANLI İZLEME** (`canli.cpp` olay motoru — `izle`/`canli` komutu)
+- Windows: her turda gerçek snapshot farkı → senin iznin DIŞINDA kurulan TCP
+  bağlantısı + izinsiz güncelleme denemesi (UsoSvc/wuauclt/BraveUpdate/
+  EdgeUpdate/GoogleUpdate...) + tetiklenen CEIP görevi (offline topla →
+  internet gelince gönder) + başlayan kan emici servisi → olay akışı
+- OTOMATİK ENGELLE: kan emici olay anında kesilir (taskkill + sc + schtasks)
+- Linux: DEMO senaryoları (kullanıcının Wireshark/VS2019/CEIP gözlemleri)
+- Olay logu TSV/CSV kaydı (`/api/canli/kaydet`, `izleyici akış.tsv`)
+
+**Ek:** `--port`/`--sn` ayrık değer ayrıştırması, `SO_REUSEADDR` (hızlı
+restart), panel sekme 3 otomatik akış bağlama, `apply()` sonuç logu,
+GUI/console UTF-8 kutu çizimi. Windows derleme: **llvm-mingw 20261202
+(x86_64-w64-mingw32-clang++ 23.1.7) — `-static` PE32+ 42 MB** (db_data.cpp
+ayrı `-O1` nesnesi: 40 MB raw literal clang'ta -O2 OOM yiyordu; g++ -O2 sorunsuz).
+Üretim ikilisi: `izleyiciFinder.exe` (PE32+ x86-64, 14 bölüm).
+
+GOD zinciri x10 sonrası değişmedi: **demo 1.134.802 / temiz 0 / dogrula --temiz exit 0.**

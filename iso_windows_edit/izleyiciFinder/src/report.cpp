@@ -215,5 +215,150 @@ bool write_all(const find::Result& r, const closer::Plan& plan, const fs::path& 
     return true;
 }
 
+// ---------------------------------------------------------------------------
+// x10 LOG — bulgu listesini kullanıcı seçimi dosyaya yaz (TXT/CSV/JSON)
+// ---------------------------------------------------------------------------
+namespace {
+
+std::string bicim_coz(std::string bicim, const fs::path& yol) {
+    std::string b = util::lower(bicim);
+    if (b != "txt" && b != "csv" && b != "json") {
+        std::string u = util::lower(yol.extension().string());
+        if (u == ".csv") b = "csv";
+        else if (u == ".json") b = "json";
+        else b = "txt";
+    }
+    return b;
+}
+
+void csv_hucre(std::string& cikti, const std::string& s) {
+    bool tirnak = s.find(';') != std::string::npos || s.find('"') != std::string::npos ||
+                  s.find('\n') != std::string::npos;
+    if (!tirnak) { cikti += s; return; }
+    cikti += '"';
+    for (char ch : s) {
+        if (ch == '"') cikti += "\"\"";
+        else cikti += ch;
+    }
+    cikti += '"';
+}
+
+}  // namespace
+
+long save_log_akis(const find::Result& r, const std::string& bicim_istenen,
+                   const std::function<void(const std::string&)>& parca_yaz) {
+    const std::string bicim = bicim_coz(bicim_istenen, "");
+    long satir = 0;
+    std::string buf;
+    buf.reserve(65536);
+    auto akit = [&](const std::string& parca) {
+        buf += parca;
+        if (buf.size() >= 32768) { parca_yaz(buf); buf.clear(); buf.reserve(65536); }
+    };
+    auto hucre = [&](const std::string& k, const std::string& v) {
+        akit(k); akit(": "); akit(v); akit("\n"); ++satir;
+    };
+
+    if (bicim == "txt") {
+        akit("izleyiciFinder — KAN EMİCİ RAPORU\n");
+        akit("sürüm: " + std::string(VERSION) + " (" + CODENAME + ")\n");
+        hucre("üretim", ([] {
+            char b[40];
+            time_t now = time(nullptr);
+            struct tm lt{};
+#ifdef _WIN32
+            localtime_s(&lt, &now);
+#else
+            localtime_r(&now, &lt);
+#endif
+            strftime(b, sizeof b, "%Y-%m-%d %H:%M:%S", &lt);
+            return std::string(b);
+        })());
+        akit("özet: " + std::to_string(r.kan_emici) + " kan emici · " +
+             std::to_string(r.supheli) + " şüpheli · " + std::to_string(r.bilgi) +
+             " bilgi · " + std::to_string(r.temiz) + " temiz · GOD skoru " +
+             std::to_string(r.score) + "/100\n");
+        akit("toplam bulgu: " + std::to_string(r.findings.size()) + "\n");
+        akit(std::string(72, '=') + "\n\n");
+        satir += 6;
+        for (auto& f : r.findings) {
+            akit("[" + std::string(verdict_str(f.verdict)) + "] (" +
+                 std::to_string(f.severity) + "/10) " + f.title + "\n");
+            ++satir;
+            if (!f.module.empty()) hucre("    katman", f.module);
+            if (!f.detail.empty()) hucre("    durum", f.detail);
+            if (!f.why.empty())    hucre("    neden", f.why);
+            if (!f.fix.empty())    hucre("    kapat", f.fix);
+            akit("\n");
+            ++satir;
+        }
+    } else if (bicim == "csv") {
+        akit("hukum;onem;modul;baslik;detay;neden;kapat;id\n");
+        ++satir;
+        for (auto& f : r.findings) {
+            csv_hucre(buf, verdict_str(f.verdict)); buf += ";";
+            csv_hucre(buf, std::to_string(f.severity)); buf += ";";
+            csv_hucre(buf, f.module); buf += ";";
+            csv_hucre(buf, f.title); buf += ";";
+            csv_hucre(buf, f.detail); buf += ";";
+            csv_hucre(buf, f.why); buf += ";";
+            csv_hucre(buf, f.fix); buf += ";";
+            csv_hucre(buf, f.id); buf += "\n";
+            ++satir;
+            if (buf.size() >= 32768) { parca_yaz(buf); buf.clear(); buf.reserve(65536); }
+        }
+    } else {   // json — 1,1M satır taşmasın diye kayıt sınırı + özet notu
+        const size_t JSON_SINIR = 50000;
+        akit("{\"arac\":\"izleyiciFinder\",\"surum\":\"" + std::string(VERSION) +
+             "\",\"kod_ad\":\"" + CODENAME + "\",");
+        akit("\"ozet\":{\"kan_emici\":" + std::to_string(r.kan_emici) +
+             ",\"supheli\":" + std::to_string(r.supheli) +
+             ",\"bilgi\":" + std::to_string(r.bilgi) +
+             ",\"temiz\":" + std::to_string(r.temiz) +
+             ",\"god_skoru\":" + std::to_string(r.score) + "},");
+        akit("\"bulgular\":[");
+        size_t n = 0;
+        for (auto& f : r.findings) {
+            if (n >= JSON_SINIR) break;
+            if (n) akit(",");
+            akit(finding_json(f)->dump());
+            ++n;
+            ++satir;
+        }
+        akit("],\"not\":\"");
+        if (r.findings.size() > JSON_SINIR)
+            akit("toplam " + std::to_string(r.findings.size()) + " bulgunun ilk " +
+                 std::to_string(JSON_SINIR) + " kaydı yazıldı — tam liste için TXT/CSV");
+        else akit("tam liste");
+        akit("\"}");
+        ++satir;
+    }
+    if (!buf.empty()) parca_yaz(buf);
+    return satir;
+}
+
+std::tuple<bool, long, long, std::string> save_log(const find::Result& r,
+                                                   const fs::path& yol,
+                                                   const std::string& bicim) {
+    if (yol.empty())
+        return {false, 0, 0, "dosya yolu boş"};
+    // üst dizin yoksa oluştur (kullanıcı istediği yere kaydedebilsin)
+    std::error_code ec;
+    if (yol.has_parent_path()) {
+        fs::create_directories(yol.parent_path(), ec);
+        if (ec) return {false, 0, 0, "dizin oluşturulamadı: " + yol.parent_path().string()};
+    }
+    std::ofstream f(yol, std::ios::binary | std::ios::trunc);
+    if (!f) return {false, 0, 0, "dosya açılamadı: " + yol.string()};
+    long boyut = 0;
+    long satir = save_log_akis(r, bicim_coz(bicim, yol), [&](const std::string& p) {
+        f.write(p.data(), p.size());
+        boyut += (long)p.size();
+    });
+    f.flush();
+    if (!f.good()) return {false, satir, boyut, "yazma hatası: " + yol.string()};
+    return {true, satir, boyut, ""};
+}
+
 }  // namespace report
 }  // namespace iz

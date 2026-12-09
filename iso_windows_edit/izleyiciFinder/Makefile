@@ -1,7 +1,7 @@
-# Makefile — izleyiciFinder (C++17, tek ikili: izleyici)
-# Linux: make && ./izleyici bul --demo
-# Windows (MSYS2/MinGW): make CXX=x86_64-w64-mingw32-g++ TARGET=izleyici.exe
-# Windows (MSVC): cl /std:c++17 /EHsc src\*.cpp /Fe:izleyici.exe
+# Makefile — izleyiciFinder (C++17, tek ikili: izleyici + gömülü DB + gömülü web paneli)
+# Linux: make && ./izleyici gui --port 18080
+# Windows (llvm-mingw): make CXX=x86_64-w64-mingw32-clang++ TARGET=izleyici.exe LDFLAGS="-static -lws2_32"
+# Windows (MSVC): cl /std:c++17 /EHsc src\*.cpp /Fe:izleyici.exe ws2_32.lib
 
 CXX      ?= g++
 CXXFLAGS ?= -std=c++17 -O2 -Wall -Wextra -Wno-unused-parameter
@@ -10,7 +10,7 @@ TARGET   ?= izleyici
 
 # db_data.cpp uretilir (wildcard onu gormez) — SRCLIST'e statik eklenir:
 # taze klonda "make" tek seferde calismali (embed once calisir, sonra derleme)
-SRC := $(filter-out src/db_data.cpp,$(wildcard src/*.cpp)) src/db_data.cpp
+SRC := $(filter-out src/db_data.cpp src/web_data.cpp,$(wildcard src/*.cpp)) src/db_data.cpp src/web_data.cpp
 HDR := $(wildcard src/*.hpp)
 
 .PHONY: all embed clean demo test
@@ -20,10 +20,13 @@ all: embed $(TARGET)
 $(TARGET): $(SRC) $(HDR)
 	$(CXX) $(CXXFLAGS) -o $@ $(SRC) $(LDFLAGS)
 
-embed: src/db_data.cpp
+embed: src/db_data.cpp src/web_data.cpp
 
 src/db_data.cpp: data/izleyici_db.json tools/embed_db.py
 	python3 tools/embed_db.py
+
+src/web_data.cpp: web/panel.html tools/embed_web.py
+	python3 tools/embed_web.py
 
 demo: $(TARGET)
 	./$(TARGET) bul --demo

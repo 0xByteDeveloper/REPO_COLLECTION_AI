@@ -30,7 +30,22 @@ static void print_help() {
         "  (kernel/WFP: CompatTelRunner/EdgeUpdate/BraveUpdate/NvTelemetry...).\n"
         "  Bilgi evreni: 4782 servis · 4565 görev · 5944 reg · 6862 sürücü —\n"
         "  toplam ~486 bin kan emici tanımı (demo: 486.173).\n"
-        "\nKOMUTLAR\n"
+        "\nKOMUTLAR — 3 MOD\n"
+        "  1·tarayici [--demo|--temiz] [--log YOL]\n"
+        "                        KAN EMİCİLERİ TARAYICI: tara + katman kırılımı.\n"
+        "                        --log YOL: bulgu listesini seçtiğin dosyaya yaz\n"
+        "                        (TXT/CSV/JSON — uzantıdan)\n"
+        "  2·kapatan / kapat [--dry|--uygula] [--perm] [--sec DOSYA]\n"
+        "                        KAN EMİCİLERİ KAPATAN — Optimizer/winutil tarzı.\n"
+        "                        --sec DOSYA: yalnız dosyadaki ID'leri kapat\n"
+        "                        (satır satın ID; 'hosts' ve 'port' anahtar kelime)\n"
+        "  3·izle|canli [--sn N]  CANLI İZLEME: bağlantıları sınıflandır (TELEMETRİ/\n"
+        "                         NCSI/LLMNR/CRL/BİLİNMİYEN) — svchost atfıyla\n"
+        "  gui [--port N] [--demo|--temiz]\n"
+        "                         WEB PANELİ — 127.0.0.1:BOŞ PORT: 3 mod birden\n"
+        "                         (tarayıcı+log, seçerek kapat, canlı izleme +\n"
+        "                         otomatik engelleme) — panel ikilinin içinde\n"
+        "\nKOMUTLAR — diğer\n"
         "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
         "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
         "                         --temiz (GOD SSS TIER sonrası) simülasyonu\n"
@@ -218,11 +233,41 @@ int main(int argc, char* argv[]) {
         return cmd_db(argc > 2 ? argv[2] : "");
     }
 
-    if (cmd == "bul") {
+    if (cmd == "bul" || cmd == "tarayici") {
         int i = 2;
+        std::string log_yol;
+        for (int k = 2; k < argc; ++k)
+            if (util::starts_with(argv[k], "--log")) {
+                std::string v = argv[k] + 5;
+                if (!v.empty() && v[0] == '=' ) v = v.substr(1);
+                if (v.empty() && k + 1 < argc) log_yol = argv[++k];
+                else log_yol = v;
+            }
         auto snap = pick_snapshot(argv, argc, i);
         auto r = find::run(snap);
-        return report::console(r, snap->label());
+        int rc = report::console(r, snap->label());
+        if (cmd == "tarayici") {   // 1. MOD: katman kırılımı
+            std::cout << "\nKatman katman tarama (1·KAN EMİCİLERİ TARAYICI):\n";
+            std::map<std::string, std::array<int, 2>> mod;
+            for (auto& f : r.findings) {
+                if (f.verdict == Verdict::KAN_EMICI) ++mod[f.module][0];
+                else if (f.verdict == Verdict::SUPHELI) ++mod[f.module][1];
+            }
+            for (auto& kv : mod)
+                std::cout << "  " << std::left << std::setw(16) << kv.first
+                          << " kan emici: " << std::setw(7) << kv.second[0]
+                          << " şüpheli: " << kv.second[1] << "\n";
+            std::cout << "\nLOG: izleyici tarayici --demo --log C:\\rapor\\kan_emici.txt\n";
+        }
+        if (!log_yol.empty()) {
+            auto [ok, satir, boyut, hata] = report::save_log(r, log_yol, "");
+            if (ok)
+                std::cout << "\nLOG kaydedildi: " << log_yol << " (" << satir
+                          << " satır · " << boyut << " bayt)\n";
+            else
+                std::cerr << "LOG hatası: " << hata << "\n";
+        }
+        return rc;
     }
 
     if (cmd == "dogrula") {
@@ -285,22 +330,56 @@ int main(int argc, char* argv[]) {
         return r.kan_emici == 0 ? 0 : 1;
     }
 
-    if (cmd == "kapat") {
+    if (cmd == "kapat" || cmd == "kapatan") {   // 2. MOD: KAN EMİCİLERİ KAPATAN
         bool dry = false, apply_ = false, perm = false;
         std::string mode = "canli";
+        std::string sec_dosya;
         for (int k = 2; k < argc; ++k) {
             if (util::contains(argv[k], "--dry")) dry = true;
             if (util::contains(argv[k], "--uygula")) apply_ = true;
             if (util::contains(argv[k], "--perm")) perm = true;
             if (util::contains(argv[k], "--demo")) mode = "demo";
             if (util::contains(argv[k], "--temiz")) mode = "temiz";
+            if (util::starts_with(argv[k], "--sec")) {
+                std::string v = argv[k] + 5;
+                if (!v.empty() && v[0] == '=') v = v.substr(1);
+                if (v.empty() && k + 1 < argc) v = argv[++k];
+                sec_dosya = v;
+            }
         }
         auto snap = mode == "demo" ? make_demo_snapshot(true)
                   : mode == "temiz" ? make_demo_snapshot(false)
                   : ([] { auto l = make_live_snapshot(); return l ? l : make_demo_snapshot(true); })();
         auto r = find::run(snap);
-        auto plan = closer::build_god_plan(r, perm);
-        std::cout << "GOD SSS TIER planı: " << plan.count() << " adım"
+        bool hosts = true, portlar = true;
+        std::set<std::string> sec_ids;
+        if (!sec_dosya.empty()) {   // x10: seçmeli kapatma — --sec dosyası ID listesi
+            std::ifstream sf(sec_dosya);
+            if (!sf) { std::cerr << "--sec dosyası açılamadı: " << sec_dosya << "\n"; return 1; }
+            hosts = portlar = false;
+            std::string satir;
+            while (std::getline(sf, satir)) {
+                satir = util::trim(satir);
+                if (satir.empty() || satir[0] == '#') continue;
+                if (util::iequals(satir, "hosts")) hosts = true;
+                else if (util::iequals(satir, "port")) portlar = true;
+                else sec_ids.insert(satir);
+            }
+            std::cout << "Seçim dosyası: " << sec_dosya << " — " << sec_ids.size()
+                      << " ID · hosts=" << (hosts ? "evet" : "hayır")
+                      << " · port=" << (portlar ? "evet" : "hayır") << "\n";
+        }
+        find::Result sec;
+        if (!sec_ids.empty()) {
+            for (auto& f : r.findings)
+                if (sec_ids.count(f.id)) sec.findings.push_back(f);
+            if (sec.findings.empty()) {
+                std::cerr << "uyarı: seçimde eşleşen bulgu yok — boş plan\n";
+            }
+        }
+        auto plan = closer::build_god_plan(sec_ids.empty() ? r : sec, perm, portlar, hosts);
+        std::cout << (sec_ids.empty() ? "GOD SSS TIER planı" : "SEÇMELİ plan")
+                  << ": " << plan.count() << " adım"
                   << (perm ? " (perm: ACL + bekci)" : "") << "\n\n";
         for (auto& it : plan.items) {
             std::cout << "  [" << it.kind << "] " << it.cmd
@@ -308,7 +387,9 @@ int main(int argc, char* argv[]) {
         }
         if (dry || !apply_) {
             std::cout << "\nUygulamak için: izleyici kapat --uygula"
-                      << (perm ? " --perm" : "") << "  (yönetici olarak)\n";
+                      << (perm ? " --perm" : "")
+                      << (!sec_dosya.empty() ? " --sec " + sec_dosya : "")
+                      << "  (yönetici olarak)\n";
             report::write_all(r, plan, fs::path("rapor_izleyici"));
             std::cout << "Rapor: rapor_izleyici/ (rapor.json, rapor.html, plan.cmd)\n";
             return 0;
@@ -316,11 +397,15 @@ int main(int argc, char* argv[]) {
         return closer::apply(plan, false);
     }
 
-    if (cmd == "izle") {
+    if (cmd == "izle" || cmd == "canli") {   // 3. MOD: CANLI İZLEME
         int sn = 60;
         for (int k = 2; k < argc; ++k)
-            if (util::starts_with(argv[k], "--sn"))
-                sn = atoi(argv[k] + 4);
+            if (util::starts_with(argv[k], "--sn")) {
+                std::string v = argv[k] + 4;
+                if (!v.empty() && v[0] == '=') v = v.substr(1);
+                if (v.empty() && k + 1 < argc) v = argv[++k];
+                sn = atoi(v.c_str());
+            }
         return netmon::live_loop(sn, "izleyici_akis.tsv");
     }
 
@@ -349,15 +434,24 @@ int main(int argc, char* argv[]) {
 
     if (cmd == "gui") {
         int port = 0;
-        for (int k = 2; k < argc; ++k)
-            if (util::starts_with(argv[k], "--port"))
-                port = atoi(argv[k] + 6);
-        auto snap = make_live_snapshot();
-        if (!snap) {
-            std::cerr << "UYARI: canlı toplama yok — panel demo veriyle çalışır\n";
-            snap = make_demo_snapshot(true);
+        std::string mod = "canli";
+        for (int k = 2; k < argc; ++k) {
+            if (util::starts_with(argv[k], "--port")) {
+                std::string v = argv[k] + 6;
+                if (!v.empty() && v[0] == '=') v = v.substr(1);
+                if (v.empty() && k + 1 < argc) v = argv[++k];
+                port = atoi(v.c_str());
+            }
+            if (util::contains(argv[k], "--demo")) mod = "demo";
+            if (util::contains(argv[k], "--temiz")) mod = "temiz";
         }
-        return web::serve(port, snap);
+#ifndef _WIN32
+        if (mod == "canli") {
+            std::cerr << "UYARI: canlı toplama yalnızca Windows'ta — panel DEMO veriyle çalışır\n";
+            mod = "demo";
+        }
+#endif
+        return web::serve(port, mod);
     }
 
     std::cerr << "bilinmeyen komut: " << cmd << " (yardım: izleyici help)\n";

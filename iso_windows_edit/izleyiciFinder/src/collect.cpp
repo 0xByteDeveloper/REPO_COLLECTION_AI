@@ -967,7 +967,7 @@ public:
     }
 
 private:
-    std::map<std::string, std::pair<std::string, std::string>> svchost_map_;  // servis -> (görüntü, -k grubu)
+    mutable std::map<std::string, std::pair<std::string, std::string>> svchost_map_;  // servis -> (görüntü, -k grubu)
     std::map<long, std::string> pid_procs_, pid_svcs_;
 
     static std::string trim_after_colon(const std::string& l) {
@@ -978,7 +978,7 @@ private:
         EtwSnapshot e; e.name = nm; e.active = act; return e;
     }
 
-    void parse_tasklist(const std::string& tl) {
+    void parse_tasklist(const std::string& tl) const {
         std::istringstream iss(tl);
         std::string line;
         std::string cur_image, cur_svcs;
@@ -1010,7 +1010,7 @@ private:
         flush();
     }
 
-    void fill_proc(ConnSnapshot& c) {
+    void fill_proc(ConnSnapshot& c) const {
         if (c.pid == 0) { c.process = "?"; return; }
         std::string q = run_capture("tasklist /fi \"PID eq " + std::to_string(c.pid) + "\" /fo list");
         std::istringstream iss(q);

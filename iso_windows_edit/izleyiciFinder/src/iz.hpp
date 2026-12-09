@@ -5,6 +5,7 @@
 #pragma once
 
 #include <algorithm>
+#include <array>
 #include <cstdio>
 #include <cstdint>
 #include <cstring>
@@ -18,6 +19,7 @@
 #include <set>
 #include <sstream>
 #include <string>
+#include <tuple>
 #include <vector>
 
 namespace fs = std::filesystem;
@@ -322,6 +324,9 @@ public:
 // Modül API'leri (iz.cpp'ler)
 // ---------------------------------------------------------------------------
 namespace data {
+// web_data.cpp'de tanımlı (üretilecek — tools/embed_web.py):
+extern const char* EMBEDDED_PANEL_HTML();
+
 struct Db {
     JsonPtr root;
     std::vector<JsonPtr> services, tasks, registry, autologgers, drivers, net_class;
@@ -358,8 +363,12 @@ struct Plan {
     std::vector<PlanItem> items;
     int count() const { return static_cast<int>(items.size()); }
 };
-Plan build_god_plan(const find::Result& result, bool permanent);
-int apply(const Plan& plan, bool dry_run);
+// x10: with_ports/with_hosts — seçmeli kapatmada DB geneli adımları (ports/hosts)
+// dışarıda bırakabilmek için (varsayılan=true eski davranış)
+Plan build_god_plan(const find::Result& result, bool permanent,
+                    bool with_ports = true, bool with_hosts = true);
+int apply(const Plan& plan, bool dry_run,
+          std::vector<std::string>* log_out = nullptr);
 int install_watchdog();
 }
 
@@ -367,6 +376,13 @@ namespace report {
 int console(const find::Result& r, const std::string& mode);
 bool write_all(const find::Result& r, const closer::Plan& plan,
                const fs::path& outdir);
+// x10 LOG: bulgu listesini kullanıcı seçimi dosyaya/karakter akışına yaz
+// biçim: txt | csv | json (uzantıdan da çözülür)
+long save_log_akis(const find::Result& r, const std::string& bicim,
+                   const std::function<void(const std::string&)>& parca_yaz);
+std::tuple<bool, long, long, std::string> save_log(const find::Result& r,
+                                                    const fs::path& yol,
+                                                    const std::string& bicim);
 }
 
 namespace netmon {
@@ -379,8 +395,28 @@ std::string classify_remote(const std::string& host_or_ip);
 std::string svchost_attribution(long pid);
 }
 
+namespace canli {
+// 3. MOD — canlı izleme olay motoru (canli.cpp)
+struct Event {
+    long id = 0;
+    std::string saat, tur, surec, hedef, sinif, hukum, neden, aksiyon;
+};
+void basla(int sn);            // izleme başlat (sn: tur aralığı saniye)
+void durdur();
+bool calisiyor();
+void otomatik_engelle(bool on);   // kan emici olayı anında kes
+bool otomatik_mi();
+std::vector<Event> olaylar(long son_id, int azami);
+long sayac();
+long kan_sayisi();
+long engellenen_sayisi();
+long bilgi_sayisi();
+int kaydet(const fs::path& yol, const std::string& bicim);   // TSV/CSV
+void kapat();                 // süreç çıkışı: thread temizliği
+}
+
 namespace web {
-int serve(int port, const std::shared_ptr<SystemSnapshot>& snap);
+int serve(int port, const std::string& mod);   // mod: canli|demo|temiz
 }
 
 // demo (Linux) — IWX tarzı mock: "kan emiciler tam açık" vanilla Vista
