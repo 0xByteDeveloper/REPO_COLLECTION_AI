@@ -10,7 +10,7 @@
 
 | Mod | Ne yapar |
 |---|---|
-| **1 — Bizim engelleyicimiz** | Exe'miz bir oyun gibi davranır; **tüm çalışan metrikler** konsolda + `mcg_debug.log`'da listelenir. VM taraması (36 vektör), anti-debug (15 vektör), HWID (SHA-256 bileşim) ve multiclient engelleyici (7 mekanizma: Global mutex, event, shared-memory örnek tablosu, dosya kilidi, pencere sınıfı, oturum, per-HWID sayaç). İkinci örnek simülasyonu: `--second` → **BLOKLANDI** (çıkış kodu 2). |
+| **1 — Bizim engelleyicimiz** | Exe'miz bir oyun gibi davranır; **tüm çalışan metrikler** konsolda + `mcg_debug.log`'da listelenir. VM taraması (36 vektör), anti-debug (18 vektör: IsDebuggerPresent, PEB, NtQIP DebugPort/DebugObject/**DebugFlags**, DR kayıtları, INT3+**INT2D taraması**, CloseHandle/OutputDebugString hileleri, debugger süreç/pencere taraması, ebeveyn süreç, **QPC zamanlama**, **ThreadHideFromDebugger öz-koruması**), HWID (SHA-256 bileşim; MAC artık GetAdaptersAddresses ile gerçek) ve multiclient engelleyici (7 mekanizma: Global mutex, event, shared-memory örnek tablosu, dosya kilidi, pencere sınıfı, oturum, per-HWID sayaç). İkinci örnek simülasyonu: `--second` → **BLOKLANDI** (çıkış kodu 2). |
 | **2 — Process incelemesi** | Çalışan herhangi bir multiclient process'i inceler: PID/oturum/modüller, koruma DLL'leri, debugger, hedef exe'nin IAT'ında CreateMutex/OpenMutex importları, belleğindeki mutex adayları, VM/anti-debug byte izleri → **"multiclient koruması VAR MI?" kararı**. |
 | **3 — Korumalı exe/dll çözümü** | Dosyayı **AÇMADAN**: Windows yükleyicisinin yapacağı **bellek haritası** (section'lar VA düzeyinde, i4M PEManualMapper eşdeğeri), import/IAT slot adresleri, TLS callback'leri (çalıştırılmaz — rapor), string + opcode madenciliği (cpuid `0F A2`, rdtsc `0F 31`, SIDT/SGDT, `VMXh`, port `0x5658`), **koruma tespiti** ve **somut adresli bypass planı**. `--emu` ile **Unicorn** üzerinde stack'li koşu: CreateMutexW → GetLastError → ExitProcess akışı emüle edilir; `--bypass` modunda guard'ın koruması **etkisiz** görünümü doğrulanır (ExitProcess(0)). |
 
@@ -48,7 +48,7 @@ DEV/
 ├── include/mg/checks.h        # tüm modüllerin API'leri
 ├── src/main.cpp               # CLI + rapor + mcg_debug.log
 ├── src/core/vm_detect.cpp     # 36 vektörlü VMware/VBox/Hyper-V/KVM algılayıcı
-├── src/core/anti_debug.cpp    # 15 vektörlü anti-debug seti
+├── src/core/anti_debug.cpp    # 18 vektörlü anti-debug seti (batch-2 beslemesi)
 ├── src/core/hwid.cpp          # HWID bileşenleri + SHA-256 bileşim
 ├── src/core/multiclient.cpp   # 7 mekanizmalı engelleyici (mod 1)
 ├── src/core/process_inspect.cpp # mod 2: hedef process metrikleri

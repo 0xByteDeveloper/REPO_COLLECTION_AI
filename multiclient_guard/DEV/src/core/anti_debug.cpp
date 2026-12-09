@@ -1,6 +1,8 @@
 // ============================================================================
-//  anti_debug.cpp — anti-debug vektör seti (~20 metrik)
-//  Kaynak: al-khaser, ScyllaHide (karsı tarafı), process_inspect analizleri.
+//  anti_debug.cpp — anti-debug vektör seti (18 metrik)
+//  Kaynak: al-khaser, ScyllaHide (karsı tarafı), process_inspect analizleri +
+//  Batch-2 taraması (ANALYSIS/knowledge_base.json: int3_int2d_scan,
+//  process_debug_flags, thread_hide_from_debugger, vm_timing_qpc aileleri).
 //  Windows'ta gerçek ölçüm; Windows dışı derlemede deterministik "temiz host"
 //  simülasyonu (status=SIM) — mod-1 demosunda hata ayıklayıcı YOK gibi görünür,
 //  gerçek dağıtımda Windows'ta ölçülür.
@@ -196,6 +198,63 @@ AdVerdict detectDebugger(Registry& reg) {
         else reg.miss("AD.TIMING.GETTICKCOUNT", "GetTickCount", "ad", 4);
     }
 
+    // 14b) zamanlama: QueryPerformanceCounter delta (vm_timing_qpc ailesi)
+    total++;
+    {
+        LARGE_INTEGER f{}, a{}, b{};
+        QueryPerformanceFrequency(&f);
+        QueryPerformanceCounter(&a);
+        for (volatile int i = 0; i < 5000000; i++) {}
+        QueryPerformanceCounter(&b);
+        double dtms = f.QuadPart ? (double)(b.QuadPart - a.QuadPart) * 1000.0 / f.QuadPart : 0.0;
+        char ev[64]; snprintf(ev, sizeof ev, "%.2fms", dtms);
+        if (dtms > 250.0) { reg.hit("AD.TIMING.QPC_DELTA", "QueryPerformanceCounter bos dongu suresi", "ad", 4, ev); hits++; score += 4; }
+        else reg.miss("AD.TIMING.QPC_DELTA", "QueryPerformanceCounter", "ad", 4);
+    }
+
+    // 14c) kendi .text'inde INT 2D (0xCD 0x02) tuzak taramasi (int3_int2d_scan)
+    total++;
+    {
+        MODULEINFO mi2;
+        HMODULE self2 = GetModuleHandleA(nullptr);
+        GetModuleInformation(GetCurrentProcess(), self2, &mi2, sizeof(mi2));
+        std::vector<uint8_t> buf2((size_t)mi2.SizeOfImage);
+        ReadProcessMemory(GetCurrentProcess(), mi2.lpBaseOfDll, buf2.data(), buf2.size(), nullptr);
+        int pairs = 0;
+        for (size_t i2 = 0; i2 + 1 < buf2.size(); i2++)
+            if (buf2[i2] == 0xCD && buf2[i2 + 1] == 0x02) pairs++;
+        reg.add("AD.SCAN.INT2D_PAIRS", "Kendi goruntude CD 02 (INT 2D) bayt ciftleri", "ad", 6,
+                pairs > 0 ? St::Hit : St::Miss, std::to_string(pairs) + " adet",
+                "INT 2D yakan hata ayiklayici tuzaklari / yamalar");
+        if (pairs > 0) { hits++; score += 6; }
+    }
+
+    // 14d) ProcessDebugFlags (NoDebugInherit: 0 = ayiklaniyor) (process_debug_flags)
+    total++;
+    {
+        typedef LONG (WINAPI* PNtQIP)(HANDLE, int, PVOID, ULONG, PULONG);
+        static PNtQIP NtQIPf = (PNtQIP)(void*)GetProcAddress(GetModuleHandleA("ntdll.dll"), "NtQueryInformationProcess");
+        ULONG flags = 1;
+        if (NtQIPf && NtQIPf(GetCurrentProcess(), 31 /*ProcessDebugFlags*/, &flags, sizeof(flags), nullptr) == 0) {
+            if (flags == 0) { reg.hit("AD.NTQIP.DEBUGFLAGS", "NtQInformationProcess(ProcessDebugFlags)", "ad", 10,
+                                      "0 — ayiklaniyor"); hits++; score += 10; }
+            else reg.miss("AD.NTQIP.DEBUGFLAGS", "ProcessDebugFlags", "ad", 10);
+        } else reg.add("AD.NTQIP.DEBUGFLAGS", "ProcessDebugFlags", "ad", 10, St::Err, "NtQIP yok");
+    }
+
+    // 14e) oz-koruma: ThreadHideFromDebugger (thread_hide_from_debugger ailesi)
+    total++;
+    {
+        typedef LONG (WINAPI* PNtSIT)(HANDLE, int, PVOID, ULONG);
+        static PNtSIT NtSIT = (PNtSIT)(void*)GetProcAddress(GetModuleHandleA("ntdll.dll"), "NtSetInformationThread");
+        LONG st2 = -1;
+        if (NtSIT) st2 = NtSIT(GetCurrentThread(), 0x11 /*ThreadHideFromDebugger*/, nullptr, 0);
+        reg.add("AD.PROTECT.HIDE_THREAD", "NtSetInformationThread(ThreadHideFromDebugger)", "ad", 0,
+                st2 == 0 ? St::Ok : St::Err, st2 == 0 ? "thread debugger'dan gizlendi (koruma aktif)" : "reddedildi",
+                "oyun benzeri oz-koruma: debugger bu thread'e attach olamaz");
+    }
+
+
     // 15) TLS callback raporu (bilgi)
     total++;
     reg.add("AD.TLS.CALLBACKS", "Kendi goruntunun TLS callback tablosu", "ad", 2, St::Info,
@@ -217,6 +276,11 @@ AdVerdict detectDebugger(Registry& reg) {
     total++; reg.sim("AD.WIN.DEBUGGER_WND", "FindWindow debugger sinifi", "ad", 8, "yok");
     total++; reg.sim("AD.PROC.PARENT", "Ebeveyn surec", "ad", 5, "explorer.exe");
     total++; reg.sim("AD.TIMING.GETTICKCOUNT", "GetTickCount bos dongu", "ad", 4, "38ms");
+    total++; reg.sim("AD.TIMING.QPC_DELTA", "QueryPerformanceCounter dongusu", "ad", 4, "36.42ms");
+    total++; reg.sim("AD.SCAN.INT2D_PAIRS", "CD 02 (INT 2D) ciftleri", "ad", 6, "0 adet (temiz)");
+    total++; reg.sim("AD.NTQIP.DEBUGFLAGS", "ProcessDebugFlags", "ad", 10, "1 (temiz)");
+    total++; reg.add("AD.PROTECT.HIDE_THREAD", "ThreadHideFromDebugger", "ad", 0, St::Sim,
+                     "thread gizlendi (sim)");
     total++; reg.add("AD.TLS.CALLBACKS", "TLS callback tablosu", "ad", 2, St::Info,
                      "mod-3'te PE bazli raporlanir");
     hits = 0;  // simülasyon: temiz

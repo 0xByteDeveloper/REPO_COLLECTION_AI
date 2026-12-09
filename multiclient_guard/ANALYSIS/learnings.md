@@ -1,108 +1,108 @@
-# multiclient_guard — Öğrenme Raporu (Batch-1)
+# multiclient_guard — Öğrenme Raporu (Birikimli)
 
-Oluşturuldu: 2026-12-09 21:01 | Diskte repo: 1727 | Taralı toplam: 1727
+Üretim: 2026-12-09 22:51 | Toplam taranan: 3526 | Diskte repo: 2372
 
-Aşağıdaki tablo, indirilen repos'lar içinde TEK TEK taranan kaynak kodlardan çıkarılan
-teknik sıklıklarıdır. DEV C++ projesinin modüller bu öncelik sırasına göre beslenir.
+Aşağıdaki tablo, indirilen repolarda TEK TEK taranan kaynak kodlardan çıkarılan
+teknik sıklıklarıdır. DEV C++ projesinin modülleri bu öncelik sırasına göre beslenir.
 
 | Kategori | Teknik | İzleyen repo sayısı |
 |---|---|---|
-| bp | iat_patch | 1112 |
-| mc | singleton_patterns | 319 |
-| bp | function_hooking | 278 |
-| vm | vm_smbios_strings | 263 |
-| mc | mutex_guid_name | 259 |
-| ad | parent_process_check | 214 |
-| hw | mac_address | 188 |
-| hw | disk_serial | 182 |
-| bp | unhooking | 173 |
-| hw | cpu_id | 158 |
-| vm | vm_drivers_services | 144 |
-| vm | vm_misc_hints | 124 |
-| ad | hardware_breakpoints | 115 |
-| vm | vm_smbios_firmware | 114 |
-| vm | vm_sidt_sgdt_sldt | 106 |
-| vm | vm_timing_rdtsc | 102 |
-| vm | registry_vmware_keys | 100 |
-| ad | debugger_process_names | 94 |
-| hw | hwid_composite | 93 |
-| mc | file_lock | 91 |
-| bp | emulation_bypass | 83 |
-| vm | vm_processes_files | 79 |
-| vm | vm_mac_oui | 74 |
-| vm | cpuid_brand_string | 73 |
-| ad | int3_int2d_scan | 73 |
-| mc | process_enumeration | 64 |
-| bp | injection | 64 |
-| ad | is_debugger_present | 63 |
-| vm | vm_timing_qpc | 61 |
-| ad | ntqueryinformationprocess | 61 |
-| vm | cpuid_hypervisor_leaf | 57 |
-| bp | memory_write_patch | 56 |
-| mc | findwindow_scan | 47 |
-| vm | vmware_backdoor_rpci | 47 |
-| hw | hwid_smbios_board | 46 |
-| vm | cpuid_vendor_others | 42 |
-| vm | registry_bios_check | 42 |
-| mc | named_event | 41 |
-| ad | peb_being_debugged | 40 |
-| ad | output_debug_string | 39 |
-| mc | shared_memory_lock | 39 |
-| mc | named_mutex | 37 |
-| ad | timing_anti_debug | 35 |
-| vm | vm_wmi_queries | 34 |
-| vm | vm_pci_vendor | 31 |
-| vm | cpuid_vendor_vmware | 30 |
-| ad | check_remote_debugger | 30 |
-| ad | seh_vectored | 30 |
-| ad | debug_object_checks | 30 |
-| vm | vm_gpu_display | 29 |
-| bp | anti_anti_debug | 28 |
-| vm | vmware_backdoor_port | 23 |
-| ad | thread_hide_from_debugger | 22 |
-| ad | process_debug_flags | 22 |
-| vm | vm_disk_model | 22 |
-| bp | mutex_bypass | 21 |
-| ad | tls_callbacks | 19 |
-| hw | volume_serial | 17 |
-| vm | registry_vbox_keys | 17 |
-| mc | session_terminal | 12 |
-| hw | machine_guid | 11 |
-| vm | cpuid_hypervisor_bit | 11 |
-| ad | debugger_window_scan | 4 |
-| ad | closehandle_trick | 1 |
+| bp | iat_patch | 1285 |
+| mc | mutex_guid_name | 697 |
+| mc | singleton_patterns | 533 |
+| bp | function_hooking | 532 |
+| ad | debugger_process_names | 528 |
+| ad | parent_process_check | 488 |
+| bp | emulation_bypass | 452 |
+| bp | unhooking | 402 |
+| vm | vm_smbios_strings | 360 |
+| mc | named_mutex | 351 |
+| hw | mac_address | 309 |
+| bp | memory_write_patch | 304 |
+| mc | file_lock | 298 |
+| vm | vm_misc_hints | 285 |
+| ad | process_enumeration | 283 |
+| vm | vm_timing_qpc | 276 |
+| bp | injection | 272 |
+| mc | shared_memory_lock | 263 |
+| hw | disk_serial | 261 |
+| vm | vm_wmi_queries | 252 |
+| ad | hardware_breakpoints | 245 |
+| ad | int3_int2d_scan | 230 |
+| vm | vm_timing_rdtsc | 217 |
+| hw | cpu_id | 202 |
+| vm | vm_drivers_services | 202 |
+| ad | is_debugger_present | 195 |
+| ad | ntqueryinformationprocess | 191 |
+| ad | timing_anti_debug | 176 |
+| hw | hwid_composite | 161 |
+| ad | peb_being_debugged | 159 |
+| mc | session_terminal | 157 |
+| ad | anti_anti_debug | 156 |
+| vm | vm_sidt_sgdt_sldt | 144 |
+| vm | vm_smbios_firmware | 142 |
+| vm | registry_vmware_keys | 131 |
+| ad | tls_callbacks | 129 |
+| ad | output_debug_string | 124 |
+| vm | vm_processes_files | 118 |
+| ad | findwindow_scan | 116 |
+| vm | cpuid_brand_string | 114 |
+| vm | vm_mac_oui | 110 |
+| ad | check_remote_debugger | 105 |
+| ad | seh_vectored | 100 |
+| vm | cpuid_hypervisor_leaf | 96 |
+| ad | debug_object_checks | 95 |
+| ad | thread_hide_from_debugger | 76 |
+| ad | process_debug_flags | 75 |
+| vm | vmware_backdoor_rpci | 73 |
+| vm | vm_gpu_display | 72 |
+| mc | named_event | 69 |
+| vm | registry_bios_check | 64 |
+| vm | cpuid_hypervisor_bit | 63 |
+| vm | cpuid_vendor_others | 62 |
+| ad | debugger_window_scan | 62 |
+| hw | hwid_smbios_board | 60 |
+| vm | cpuid_vendor_vmware | 59 |
+| vm | vm_pci_vendor | 46 |
+| vm | vmware_backdoor_port | 45 |
+| vm | registry_vbox_keys | 40 |
+| vm | vm_disk_model | 40 |
+| hw | volume_serial | 38 |
+| ad | closehandle_trick | 38 |
+| bp | mutex_bypass | 34 |
+| hw | machine_guid | 21 |
 
 ## En zengin repolar (en çok teknik barındıran)
 
 | Repo | Teknik sayısı | Dosya |
 |---|---|---|
 | ayoubfaouzi/al-khaser | 55 | 153 |
+| arasuaswin/CloudCrucible | 50 | 152 |
 | x3ucher/hooxbox | 46 | 67 |
+| xhscfq/UnrealVTDbg | 45 | 465 |
+| mallgrab/CWHook | 44 | 424 |
+| MulanYueh/VMProtect3.5.1 | 42 | 501 |
+| sjkim1127/Reversecore_MCP | 42 | 501 |
+| HiyokoSauna37/claudecode-re-toolkit | 40 | 177 |
+| Leksa667/AntiDBG-Technique-Anti-DebugAnti-Reverse-Engineering-System | 39 | 6 |
 | vmware/open-vm-tools | 38 | 500 |
+| fengjixuchui/khaleesi | 37 | 119 |
 | arxhr007/Sandbox-Detection-Techniques | 36 | 8 |
 | Cr4sh/s6_pcie_microblaze | 35 | 269 |
 | HalfTimeOfLife/GhidraMAT | 35 | 29 |
+| guoxing2024/magicmida-rs | 35 | 122 |
+| andreottigiulio/VirtDetect | 34 | 17 |
+| season-lab/bluepill | 34 | 50 |
 | HyperDbg/HyperDbg | 33 | 500 |
+| A-new/aidbg | 33 | 198 |
+| AlSch092/UltimateDRM | 33 | 61 |
+| NotRequiem/antidbg | 33 | 139 |
 | NotRequiem/VMAware | 32 | 32 |
 | btwmarcel/vmaware-rs | 31 | 9 |
 | ohtox/PafishX | 31 | 8 |
 | zhihuiyuze/OpenHuizeBox | 31 | 62 |
+| lilify-jp/Squre | 31 | 60 |
+| ridpath/gamehacking-cheatsheet | 31 | 1 |
 | appdoze/VM_Detection_Techniques | 30 | 2 |
 | sandboxie/sandboxie | 30 | 445 |
 | x64dbg/ScyllaHide | 30 | 102 |
-| tklengyel/drakvuf | 27 | 352 |
-| Gbps/gbhv | 26 | 56 |
-| a0rtega/pafish | 26 | 33 |
-| conix-security/zer0m0n | 26 | 136 |
-| bodanator/lockdown-browser-reversal | 25 | 7 |
-| mrexodia/TitanHide | 24 | 114 |
-| Nwflower/Reims-Go | 23 | 500 |
-| gmh5225/Themidie2 | 23 | 33 |
-| lauw70/node-vm-detection | 23 | 19 |
-| Athang-codes/Core | 22 | 57 |
-| Justsenger/ExHyperV | 22 | 500 |
-| changeofpace/VivienneVMM | 22 | 119 |
-| chtzvt/AVD | 22 | 9 |
-| fobricia/VirtualBox-Hardened-Loader | 22 | 41 |
-| genodelabs/genode | 22 | 500 |
-| hfiref0x/VBoxHardenedLoader | 22 | 43 |

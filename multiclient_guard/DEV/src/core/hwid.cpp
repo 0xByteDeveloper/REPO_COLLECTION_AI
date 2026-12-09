@@ -2,12 +2,15 @@
 //  hwid.cpp — HWID / parmak izi bileşenleri + SHA-256 bileşim
 // ============================================================================
 #include "mg/checks.h"
+#include <vector>
 
 #ifdef _WIN32
 #define WIN32_LEAN_AND_MEAN
 #include <Windows.h>
+#include <iphlpapi.h>
 #include <intrin.h>
 #pragma comment(lib, "advapi32.lib")
+#pragma comment(lib, "iphlpapi.lib")
 #else
 #include <cpuid.h>
 #endif
@@ -48,9 +51,27 @@ HwidResult computeHwid(Registry& reg) {
     DWORD vs = 0;
     GetVolumeInformationA("C:\\", nullptr, 0, &vs, nullptr, nullptr, nullptr);
     char vsb[32]; snprintf(vsb, sizeof vsb, "%08X", vs);
-    // MAC
-    // (vm_detect ile aynı API ailesi; kısa tutuldu)
-    std::string mac = "n/a";
+    // MAC (GetAdaptersAddresses — vm_detect ile aynı API ailesi)
+    std::string mac = "-";
+    {
+        ULONG sz = 0;
+        if (GetAdaptersAddresses(AF_UNSPEC, 0, nullptr, nullptr, &sz) == ERROR_BUFFER_OVERFLOW && sz) {
+            std::vector<uint8_t> abuf(sz);
+            auto* aa = (IP_ADAPTER_ADDRESSES*)abuf.data();
+            if (GetAdaptersAddresses(AF_UNSPEC, 0, nullptr, aa, &sz) == NO_ERROR) {
+                for (auto* a2 = aa; a2; a2 = a2->Next) {
+                    if (a2->OperStatus == IfOperStatusUp && a2->PhysicalAddressLength == 6) {
+                        char mb[32];
+                        snprintf(mb, sizeof mb, "%02X:%02X:%02X:%02X:%02X:%02X",
+                                 a2->PhysicalAddress[0], a2->PhysicalAddress[1], a2->PhysicalAddress[2],
+                                 a2->PhysicalAddress[3], a2->PhysicalAddress[4], a2->PhysicalAddress[5]);
+                        mac = mb;
+                        break;
+                    }
+                }
+            }
+        }
+    }
     // Disk seri (IOCTL_STORAGE_QUERY_PROPERTY)
     std::string diskSerial = "n/a";
     {
