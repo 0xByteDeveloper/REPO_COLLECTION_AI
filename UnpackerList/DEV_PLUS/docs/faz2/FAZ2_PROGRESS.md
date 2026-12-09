@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 18:18:15 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 18:28:28 (otomatik — her 10 dk)
 
 - **Taranan repo:** 8,748 / 70,864 (%12.3)
 - **Bekleyen:** 61,971
@@ -44,11 +44,11 @@
 
 ## Push döngüsü
 
-- `error: cannot pull with rebase: You have unstaged changes.`
-- `error: Please commit or stash them.`
-- `2026-12-09 18:17:14 pull-rebase gecikmesi — 60s sonra tekrar`
-- `error: cannot pull with rebase: You have unstaged changes.`
-- `error: Please commit or stash them.`
+- ` .../UIManager/bin/UIManager.exe                    | Bin 2704808 -> 2704808 bytes`
+- ` .../UIManager/detail/uim_detail.json               |   2 +-`
+- ` MMORPG_Clientless_Cheat/UIManager/src/data.hpp     | 344 ++++++++++-----------`
+- ` MMORPG_Clientless_Cheat/research_data/loop.db      | Bin 32870400 -> 34091008 bytes`
+- ` 5 files changed, 173 insertions(+), 173 deletions(-)`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
