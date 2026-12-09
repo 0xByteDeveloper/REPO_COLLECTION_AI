@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 16:26:58)
+## Şu anki durum  (güncelleme: 2026-12-09 16:37:20)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 2391 / 60.676 |
+| İşlenen repo | 2695 / 60.676 |
 | Seçim penceresi | 4000 (bu zincir koşusu) |
-| Bulgulu repo | 142 |
-| Hata (boş/silinmiş) | 20 |
-| Korunan kaynak | 2.0 MB (%80 disk kuralı) |
+| Bulgulu repo | 127 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 2.4 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | jordelmir/Elysium-Vanguard-Sentinel-Audit |
-| Son koşu zamanı | 2026-12-09 16:26:57 |
+| Son repo | nearai/ironclaw |
+| Son koşu zamanı | 2026-12-09 16:37:17 |
 
 ## Zincir
 

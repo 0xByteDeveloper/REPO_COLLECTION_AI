@@ -33,9 +33,9 @@ ts = st.get("ts", 0)
 try:
     import subprocess
     out = subprocess.run(["/home/z/my-project/download/DEV/build/vmd_scan"],
-                         capture_output=True, text=True, timeout=60).stdout
+                         capture_output=True, text=True, timeout=120).stdout
     line = [l for l in out.split("\n") if "metrik" in l]
-    metrics = line[0].split("—")[1].strip().split(",")[0] if line else "?"
+    metrics = [s for s in line[0].split("—") if "metrik" in s][0].strip().split()[0] if line else "?"
 except Exception:
     metrics = "?"
 
