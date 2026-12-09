@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 16:58:43)
+## Şu anki durum  (güncelleme: 2026-12-09 17:09:36)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 3379 / 60.676 |
+| İşlenen repo | 3680 / 60.676 |
 | Seçim penceresi | 4000 (bu zincir koşusu) |
-| Bulgulu repo | 449 |
+| Bulgulu repo | 567 |
 | Hata (boş/silinmiş) | 1 |
-| Korunan kaynak | 6.3 MB (%80 disk kuralı) |
+| Korunan kaynak | 7.6 MB (%80 disk kuralı) |
 | DEV metrik motoru | Linux x64 |
-| Son repo | Machux133/Nebula-antidetect |
-| Son koşu zamanı | 2026-12-09 16:58:42 |
+| Son repo | okyssta/RedoxGuard |
+| Son koşu zamanı | 2026-12-09 17:09:33 |
 
 ## Zincir
 
