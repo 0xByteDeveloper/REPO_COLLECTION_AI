@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 267,
+  "evidence_repos": 271,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -46,7 +46,7 @@
    "https://api.capsolver.com/createTask",
    "https://api.capsolver.com/getTaskResult"
   ],
-  "evidence_repos": 124,
+  "evidence_repos": 125,
   "example_repos": [
    "projectdiscovery/katana",
    "VeNoMouS/cloudscraper",
@@ -74,7 +74,7 @@
    "https://api.nopecha.com/token/",
    "https://api.nopecha.com/ocr/"
   ],
-  "evidence_repos": 52,
+  "evidence_repos": 53,
   "example_repos": [
    "Fosowl/agenticSeek",
    "omkarcloud/botasaurus",
@@ -127,7 +127,7 @@
  },
  "endpoints": {
   "urls": [],
-  "evidence_repos": 585,
+  "evidence_repos": 604,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
