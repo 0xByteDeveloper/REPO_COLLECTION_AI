@@ -566,3 +566,11 @@ Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-sourc
 - keywords alanlari terim (bypass/hack) — oyun degil, kaynak tukendi
 - **uim: 565 oyun / 133.284 eslesme** (oturum basi 121.5k → +11.8%)
 - Dongu: analyzed 117552/183.024 | kalan 65472
+
+### Oturum 27c kapanis (20:35)
+- Son temizlik: 1.399 kart junk ('data', 'different') temizlendi
+- **FINAL: 565 GERCEK oyun / 133.373 eslesme** (oturum baslangici 696 gorunumlu/121.5k — 130 sahte oyun ayiklandi, eslesme %9.8 buyudu)
+- Dongu: analyzed 126732/183.024 | kalan 56292 — loop + auto-push calisiyor (tur 9)
+- Kaynaklar tukendi: README baslik/govde, repo-adi, MD bolum, desc, topics, keywords — 7 vektor
+- v1.7 paketler download/'ta (565 oyun, 133.3k eslesme)
+- Siradaki oturum: loop bitir (57k kalan) + yeni dongu bulgularini ayni 7 vektorle isle + part mantigi kesintisiz
