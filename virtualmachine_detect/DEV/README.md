@@ -54,6 +54,29 @@ DEV/
 Ek çapraz kanallar: konteyner/docker, CPU steal time, virtio aygıtları,
 paylaşılan klasörler, hipervizör modülleri, cpuinfo bayrağı.
 
+
+## DUVAR v2 — katmanlı zırh (D3; kaynak: VMP 3.x runtime kazıması)
+
+`src/wall/wall2.cpp` — VMProtect runtime'ından (xiangu/universalObfusPublicSrc,
+görev D3-WALL-ANALYZE) dosya:satır kanıtlı taşınan katmanlar:
+
+| Katman | Teknik | VMP kaynağı |
+| --- | --- | --- |
+| A. Integrity Core | CRC bölge tablosu + tablonun self-CRC'si + rastgele pencere boyu | intel.cc:21444-21513 |
+| A. Tembel örnekleme | her kapıda 1 rastgele bölge doğrulaması (amortize) | intel.cc:9366-9428 |
+| A. Açılış tam tarama | bölge tablosu + self-CRC tek geçişte | loader.cc:1910-1935 |
+| B. Anti-Debug | PEB doğrudan GS/FS okuma (API yok) | core.cc:759-765 |
+| B. Anti-Debug | NtQIP ProcessDebugPort(0x7)/DebugObjectHandle(0x1e) | core.cc:785-801 |
+| B. Anti-Debug | CloseHandle(0xDEADC0DE) hilesi (SEH) | loader.cc:2427-2440 |
+| B. Anti-Debug | 0xCC (INT3) giriş taraması — kritik fonksiyonlar | loader.cc:2113-2127 |
+| B. Anti-Debug | Linux: TracerPid harf-harf parse + SIGTRAP yutma testi | core.cc:407-443 |
+| C. Geç-ölüm zehri | ihlalde mesaj yok; kapı çağrıları doğal hatalarla başarısız | intel.cc:9366 (dönüş-adr. zehri deseni) |
+| D. Kapı | motor kararı + zırh oyları; karar zamana yayılır | — |
+
+Davranış: temiz konakta hiçbir iz yoktur; VM/tamper'da yaptırım sessiz ve
+rastgele-zamanlıdır. `WallV2::gate()` her export çağrısında rastgele bir katman
+örnekler — tek yama noktası yoktur.
+
 ## Derleme
 
 - **Windows (birincil):** `cmake -B build && cmake --build build --config Release`
@@ -68,6 +91,7 @@ paylaşılan klasörler, hipervizör modülleri, cpuinfo bayrağı.
 vmd_scan            # tablo raporu (aile: metrik: kanıt)
 vmd_scan --json     # makine-okur JSON (maske beslemesi/Madde-4 testleri için)
 vmd_scan --wall     # 2.2: VM kararı → sessiz çıkış (EXE kılığı)
+vmd_scan --wall2    # D3: DUVAR v2 — katmanlı zırh (aşağıda) + sessiz yaptırım
 ```
 
 `vmd_guard.dll` (2.1): herhangi bir sürece inject/yükle — DllMain sessizce karar verir;

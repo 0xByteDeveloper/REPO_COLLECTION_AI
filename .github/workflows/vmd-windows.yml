@@ -39,3 +39,16 @@ jobs:
           # CI koşucunun kendisi Azure VM olduğundan 2 tipik sonuçtur.
           if ($code -eq 0 -or $code -eq 2) { Write-Host "vmd_scan kararı: $code (başarılı)"; exit 0 }
           exit 1
+
+      - name: DUVAR v2 kanıtı (Azure VM'de sessiz duvar — Madde 2)
+        if: always()
+        run: |
+          .\build\vmd_scan.exe --wall2 > wall2_report.txt
+          $code = $LASTEXITCODE
+          # wall2 = zırh katmanları (integrity+antidebug+geç-ölüm) + sessiz yaptırım:
+          # VM'de rapor basılır sonra DUVAR sessizce çıkış verir (exit 0); temiz konakta
+          # da iz yoktur. İkisi de duvarın doğru davranışıdır — kanıt adımıdır, geçiş değil.
+          Write-Host "DUVAR v2 wall2 çıkış kodu: $code (Azure koşucu = VM → sessiz duvar)"
+          $hit = Select-String -Path wall2_report.txt -Pattern "VIRTUAL_MACHINE" -SimpleMatch
+          if ($hit) { Write-Host "DUVAR: VM kararı alındı ve yaptırım sessizce uygulandı" }
+          exit 0
