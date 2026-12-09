@@ -1,5 +1,5 @@
 {
- "total": 155459,
+ "total": 159120,
  "queries": [
   {
    "job": 34,
@@ -667,6 +667,15 @@
    "fetched_at": "2026-12-09 11:14"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2025-07-01..2025-12-31",
+   "sort": "best",
+   "total_count": 31970,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:22"
+  },
+  {
    "job": 22,
    "cat": "cheat",
    "q": "kernel driver filename:README.md",
@@ -919,6 +928,15 @@
    "total_count": 403,
    "n": 300,
    "fetched_at": "2026-12-09 01:14"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 10979,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:25"
   },
   {
    "job": 27,
@@ -2942,6 +2960,15 @@
    "fetched_at": "2026-12-09 02:47"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 10101,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:23"
+  },
+  {
    "job": 13,
    "cat": "cheat",
    "q": "dayz cheat",
@@ -3652,6 +3679,15 @@
    "total_count": 6840,
    "n": 500,
    "fetched_at": "2026-12-08 23:50"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2026-01-01..2026-12-31",
+   "sort": "best",
+   "total_count": 127059,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:20"
   },
   {
    "job": 35,
@@ -6416,6 +6452,15 @@
    "fetched_at": "2026-12-09 01:30"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2025-01-01..2025-06-30",
+   "sort": "best",
+   "total_count": 22837,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:21"
+  },
+  {
    "job": 31,
    "cat": "cheat",
    "q": "ring 0 cheat",
@@ -7298,23 +7343,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 45371,
-   "bytes": 25359284
+   "repos": 46178,
+   "bytes": 25293913
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 51961,
-   "bytes": 25460665
+   "repos": 51325,
+   "bytes": 25427477
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 51909,
-   "bytes": 25433268
+   "repos": 51810,
+   "bytes": 25519808
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 6218,
-   "bytes": 2834698
+   "repos": 9807,
+   "bytes": 4416435
   }
  ]
 }
