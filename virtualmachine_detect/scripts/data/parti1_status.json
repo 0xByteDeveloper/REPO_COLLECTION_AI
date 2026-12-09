@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 10000, "processed_new": 1729, "errors": 8, "repos_with_findings": 745, "done_total": 9729, "kept_bytes": 9114144, "keep_budget": 3673492684, "last_repo": "CognifyDev/CognifyAntiCheat", "ts": 1796852503.0473316}
+{"parti": 1, "selected": 10000, "processed_new": 1989, "errors": 9, "repos_with_findings": 855, "done_total": 9989, "kept_bytes": 11750585, "keep_budget": 3673492684, "last_repo": "kaiiyer/awesome-vulnerable", "ts": 1796853106.0431654}
