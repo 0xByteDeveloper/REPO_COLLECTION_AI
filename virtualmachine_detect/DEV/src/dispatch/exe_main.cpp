@@ -11,15 +11,18 @@
 #include <cstdio>
 #include <cstring>
 #include <string>
+#include <map>
+#include <utility>
 
 int main(int argc, char** argv) {
     vmd::SelfCheck::get().establish();
 
-    bool json = false, wall_on = false, wall2_on = false;
+    bool json = false, wall_on = false, wall2_on = false, audit = false;
     for (int i = 1; i < argc; ++i) {
         if (!std::strcmp(argv[i], "--json")) json = true;
         if (!std::strcmp(argv[i], "--wall")) wall_on = true;
         if (!std::strcmp(argv[i], "--wall2")) wall2_on = true;
+        if (!std::strcmp(argv[i], "--audit")) audit = true;
     }
 
     vmd::Engine eng;
@@ -30,6 +33,36 @@ int main(int argc, char** argv) {
         std::fputs(vmd::format_json(rep).c_str(), stdout);
     else
         std::fputs(vmd::format_console(rep).c_str(), stdout);
+
+    // D3: yanlış-pozitif matrisi — aile bazlı risk denetimi (FP kalibrasyon modu).
+    if (audit && !json) {
+        std::printf("\n-- FP MATRISI (yanlis-pozitif risk denetimi) --\n");
+        std::printf("%-14s %5s %8s  %s\n", "aile", "kanit", "katki", "risk-notu");
+        std::map<std::string, std::pair<int, float>> fam;
+        for (const auto& m : rep.results)
+            if (m.status == vmd::ObsStatus::Hit) {
+                fam[m.family].first += 1;
+                fam[m.family].second += m.contribution();
+            }
+        static const char* kGeneric[] = {"mac", "disk", "thermal", "net", "brand"};
+        for (const auto& f : fam) {
+            bool generic = false;
+            for (const char* g : kGeneric) if (f.first == g) generic = true;
+            const char* note = generic ? "genel-gecer (tek basina yetmez — motor kurali)"
+                          : f.first == "cpuid" ? "güçlü (imza/leaf/reprom)"
+                          : "güçlü (VM-özel kanıt)";
+            std::printf("%-14s %5d %8.3f  %s\n", f.first.c_str(), f.second.first,
+                        f.second.second, note);
+        }
+        const int fam_count = (int)fam.size();
+        const char* overall = fam_count >= 3 ? "çok-aile kanıtı — FP riski DÜŞÜK"
+                          : fam_count == 1 ? "TEK aile — FP riski YÜKSEK (karar güvenilmez)"
+                          : "az aile — FP riski orta";
+        std::printf("karar=%s (%d aile) — %s\n", vmd::verdict_name(rep.verdict),
+                    fam_count, overall);
+        if (!rep.fp_note.empty())
+            std::printf("FP istisnası: %s\n", rep.fp_note.c_str());
+    }
 
     // Kendini-doğrulama: tarama kanalları bozulmadıysa karar güvenilir.
     if (!vmd::SelfCheck::get().verify())
