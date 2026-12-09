@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 10000, "processed_new": 1164, "errors": 7, "repos_with_findings": 496, "done_total": 9164, "kept_bytes": 7044150, "keep_budget": 3673492684, "last_repo": "LPR00t/DAA-2020", "ts": 1796851291.4229507}
+{"parti": 1, "selected": 10000, "processed_new": 1450, "errors": 8, "repos_with_findings": 611, "done_total": 9450, "kept_bytes": 7521841, "keep_budget": 3673492684, "last_repo": "incidentfox/incidentfox", "ts": 1796851891.2452343}

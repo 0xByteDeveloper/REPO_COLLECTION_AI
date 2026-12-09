@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 21:21:30)
+## Şu anki durum  (güncelleme: 2026-12-09 21:31:36)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 9162 / 60.676 |
+| İşlenen repo | 9450 / 60.676 |
 | Seçim penceresi | 10000 (bu zincir koşusu) |
-| Bulgulu repo | 2872 |
-| Hata (boş/silinmiş) | 7 |
-| Korunan kaynak | 42.3 MB (%80 disk kuralı) |
+| Bulgulu repo | 2988 |
+| Hata (boş/silinmiş) | 8 |
+| Korunan kaynak | 42.7 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | noambavli/KernelAntiCheat |
-| Son koşu zamanı | 2026-12-09 21:21:28 |
+| Son repo | incidentfox/incidentfox |
+| Son koşu zamanı | 2026-12-09 21:31:31 |
 
 ## Zincir
 
