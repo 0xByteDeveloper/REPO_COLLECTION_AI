@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 23:32:45)
+## Şu anki durum  (güncelleme: 2026-12-09 23:42:51)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 12966 / 60.676 |
+| İşlenen repo | 13255 / 60.676 |
 | Seçim penceresi | 14000 (bu zincir koşusu) |
-| Bulgulu repo | 4428 |
-| Hata (boş/silinmiş) | 5 |
-| Korunan kaynak | 62.2 MB (%80 disk kuralı) |
+| Bulgulu repo | 4578 |
+| Hata (boş/silinmiş) | 6 |
+| Korunan kaynak | 65.9 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | wzkres/pve-ddns-client |
-| Son koşu zamanı | 2026-12-09 23:32:42 |
+| Son repo | Heinzeen/QMSan |
+| Son koşu zamanı | 2026-12-09 23:42:49 |
 
 ## Zincir
 
