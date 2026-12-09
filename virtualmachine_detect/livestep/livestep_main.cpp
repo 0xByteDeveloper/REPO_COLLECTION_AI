@@ -182,7 +182,8 @@ int main(int argc, char** argv) {
 "  edit <addr> <hexbaytlar>   goruntuyu yamala (or: a1 b2 90)\n"
 "  undo                  son yamayi geri al\n"
 "  dump <cikti.exe>      yamanmis goruntuyu diske yaz\n"
-"  run [addr]            Unicorn emulasyonu (EP ya da addr; shim'li)\n"
+"  run [addr] [maxIns]   Unicorn emulasyonu (EP ya da addr; shim'li)\n"
+"  cont [maxIns]          kaldigi yerden devam (registleri BOZMADAN)\n"
 "  step [n]              son run noktasindan n adim\n"
 "  regs                  GPR gorunumu\n"
 "  mem2 <addr> [len]     KOŞU SONRASI bellek (emülatör görüntüsünden)\n"
@@ -317,13 +318,23 @@ int main(int argc, char** argv) {
                 }
                 LogLine(LogColor::Green, "emulator kuruldu (Unicorn — stack/TEB/PEB/shadow-IAT)\n");
             }
-            Log("  koş: EP=0x%llx (API shim'li — IsDebuggerPresent=0, GetTickCount deterministik)\n",
-                (unsigned long long)start);
-            const bool ok = g_s.emu->Run(start, 0, 0, 2'000'000);
+            size_t maxIns = t.size() > 2 ? (size_t)strtoull(t[2].c_str(), nullptr, 0) : 2'000'000;
+            Log("  koş: EP=0x%llx maxIns=%zu (API shim'li — IsDebuggerPresent=0, GetTickCount deterministik)\n",
+                (unsigned long long)start, maxIns);
+            const bool ok = g_s.emu->Run(start, 0, 0, maxIns);
             Log("  sonuc: %s | PC=0x%llx\n", ok ? "bitti" : "kesildi",
                 (unsigned long long)g_s.emu->CurrentPc());
             // livestep'in özü: koşu SONRASI belleği gör — emülatör görüntüsü
             Log("  (koşu sonrasi bellek: mem2 <addr>)\n");
+        }
+
+        else if (cmd == "cont") {
+            if (!g_s.emu) { LogErr("once run"); continue; }
+            if (g_s.emu->Finished()) { Log("  emulasyon zaten bitmis — yeni koşu: run [addr]"); continue; }
+            size_t maxIns = t.size() > 1 ? (size_t)strtoull(t[1].c_str(), nullptr, 0) : 100'000;
+            const bool ok = g_s.emu->RunCont(g_s.emu->CurrentPc(), 0, maxIns);
+            Log("  devam: %s | PC=0x%llx (bu pencerede edit yapilabilir: edit <addr> ...)\n",
+                ok ? "bitti" : "kesildi", (unsigned long long)g_s.emu->CurrentPc());
         }
 
         else if (cmd == "step") {

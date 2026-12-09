@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 10000, "processed_new": 557, "errors": 2, "repos_with_findings": 253, "done_total": 8557, "kept_bytes": 3366645, "keep_budget": 3673492684, "last_repo": "RodrigoDornelles/3bc-lang", "ts": 1796850078.9021459}
+{"parti": 1, "selected": 10000, "processed_new": 737, "errors": 2, "repos_with_findings": 320, "done_total": 8737, "kept_bytes": 5122609, "keep_budget": 3673492684, "last_repo": "tandasat/barevisor", "ts": 1796850469.0887048}
