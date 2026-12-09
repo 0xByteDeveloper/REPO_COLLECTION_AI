@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 20:20:39)
+## Şu anki durum  (güncelleme: 2026-12-09 20:30:49)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 7201 / 60.676 |
+| İşlenen repo | 7628 / 60.676 |
 | Seçim penceresi | 8000 (bu zincir koşusu) |
-| Bulgulu repo | 2324 |
-| Hata (boş/silinmiş) | 145 |
+| Bulgulu repo | 2359 |
+| Hata (boş/silinmiş) | 151 |
 | Korunan kaynak | 35.2 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | hwid-reset-ek93/.github |
-| Son koşu zamanı | 2026-12-09 20:20:37 |
+| Son repo | jamiegolden77/antidetect-cloud-proxy |
+| Son koşu zamanı | 2026-12-09 20:30:48 |
 
 ## Zincir
 
