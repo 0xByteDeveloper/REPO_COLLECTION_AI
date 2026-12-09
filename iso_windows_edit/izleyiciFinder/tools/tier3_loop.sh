@@ -18,23 +18,14 @@ IZ=$TREE/iso_windows_edit/izleyiciFinder
 SCRIPTS=$MY/scripts
 LOG=$SCRIPTS/deep/tier3_loop.log
 TOKF=$SCRIPTS/.ghtoken
+mkdir -p "$SCRIPTS/deep/findings"
 
 log() { echo "[$(date '+%F %H:%M:%S')] $*" >> "$LOG"; }
 
-# --- 0) ağaç var mı? yoksa onar ------------------------------------------------
-if [ ! -d "$IZ/src" ]; then
-  log "AĞAÇ YOK — sparse re-clone başlatılıyor"
-  mkdir -p $MY/iz
-  cd $MY/iz || exit 1
-  TOK=$(cat "$TOKF" 2>/dev/null)
-  git clone --filter=blob:none --sparse --depth 100 \
-    "https://x-access-token:${TOK}@github.com/0xByteDeveloper/REPO_COLLECTION_AI.git" rcai2 2>>"$LOG" \
-    && rm -rf rcai && mv rcai2 rcai \
-    && cd rcai && git sparse-checkout set iso_windows_edit/izleyiciFinder 2>>"$LOG" \
-    && git remote set-url origin "https://x-access-token:${TOK}@github.com/0xByteDeveloper/REPO_COLLECTION_AI.git" \
-    && git config user.email "izleyici@finder.local" && git config user.name "izleyiciFinder Bot" \
-    && ln -sfn $TREE $MY/work/rcai 2>/dev/null
-  log "re-clone tamam"
+# --- 0) kendini onar (ağaç yok / scripts boş / token kayıp — hepsi kapsanır) ----
+if [ ! -d "$IZ/src" ] || [ ! -f "$SCRIPTS/iz_deep.py" ]; then
+  log "kurtarma: iz_recover.sh çalışıyor"
+  bash "$SCRIPTS/iz_recover.sh" >> "$LOG" 2>&1 || { log "iz_recover BAŞARISIZ — tık durdu"; exit 1; }
 fi
 
 # --- 1) tarama sürüyor mu? ------------------------------------------------------

@@ -30,7 +30,7 @@
   "counts": {
    "services": 4994,
    "tasks": 4999,
-   "registry": 6309,
+   "registry": 6310,
    "etw": 224,
    "drivers": 9005,
    "appx": 4801,
@@ -41,7 +41,7 @@
    "startup": 26,
    "svchost_groups": 32,
    "firewall": 18,
-   "hosts_derived": 1113435
+   "hosts_derived": 1113436
   }
  },
  "services": [
@@ -144336,6 +144336,17 @@
    "risk": "derin analiz: 1 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 1
+  },
+  {
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Nls\\CodePage",
+   "value": "MACCP",
+   "type": "sz",
+   "good": "65001",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
   }
  ],
  "etw_autologgers": [
@@ -1322343,7 +1322354,8 @@
    "paperlesspost.com",
    "oup.com",
    "geocities.com",
-   "biglobe.ne.jp"
+   "biglobe.ne.jp",
+   "login.nvgs.nvidia.com"
   ]
  },
  "net_classification": [
@@ -1353992,8 +1354004,7 @@
    "cls": "TÜNEL",
    "verdict": "kapatılabilir",
    "close": "sc config RemoteAccess start= disabled",
-   "why": "Kırılmış VPN protokolü — RAS servisi açıksa kapat",
-   "repos": 1
+   "why": "Kırılmış VPN protokolü — RAS servisi açıksa kapat"
   },
   {
    "port": "5229",
@@ -1354029,8 +1354040,7 @@
    "cls": "UZAK-YÖNETİM",
    "verdict": "kapat",
    "close": "sc config WinRM start= disabled & winrm delete winrm/config/listener?Address=*+Transport=*",
-   "why": "PowerShell UZAKTAN KOMUT kanalı — ev PC'sinde gereksiz",
-   "repos": 16
+   "why": "PowerShell UZAKTAN KOMUT kanalı — ev PC'sinde gereksiz"
   },
   {
    "port": "5986",
@@ -1354039,8 +1354049,7 @@
    "cls": "UZAK-YÖNETİM",
    "verdict": "kapat",
    "close": "sc config WinRM start= disabled",
-   "why": "WinRM TLS dinleyicisi — aynı uzak komut riski",
-   "repos": 7
+   "why": "WinRM TLS dinleyicisi — aynı uzak komut riski"
   },
   {
    "port": "7680",
@@ -1354049,8 +1354058,7 @@
    "cls": "P2P-İNDİRME",
    "verdict": "kapat",
    "close": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization\" /v DODownloadMode /t REG_DWORD /d 1 /f  (1=sadece LAN, 0=tamamen — bazı güncellemeler gecikir)",
-   "why": "Güncelleme parçalarını yabancı PC'lere ve İnternet'e upload eder — bant + IP sızıntısı",
-   "repos": 1
+   "why": "Güncelleme parçalarını yabancı PC'lere ve İnternet'e upload eder — bant + IP sızıntısı"
   },
   {
    "port": "3544",
@@ -1354059,8 +1354067,7 @@
    "cls": "TÜNEL",
    "verdict": "kapat",
    "close": "netsh interface teredo set state disabled",
-   "why": "IPv6 over IPv4 tüneli — NAT'ı delip Microsoft'a gizli kanal açar",
-   "repos": 2
+   "why": "IPv6 over IPv4 tüneli — NAT'ı delip Microsoft'a gizli kanal açar"
   },
   {
    "port": "5355",
@@ -1354069,8 +1354076,7 @@
    "cls": "AD-ÇÖZÜMLEME",
    "verdict": "kapat",
    "close": "reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient\" /v EnableMulticast /t REG_DWORD /d 0 /f",
-   "why": "Yerel ad çok noktaya yayını — ağdaki saldırgan isim çalar (poison)",
-   "repos": 5
+   "why": "Yerel ad çok noktaya yayını — ağdaki saldırgan isim çalar (poison)"
   },
   {
    "port": "5353",
@@ -1354079,8 +1354085,7 @@
    "cls": "AD-ÇÖZÜMLEME",
    "verdict": "bilgi",
    "close": "",
-   "why": "Bonjour tarzı yerel keşif — IoT cihazlarınla konuşuyorsan gerekli",
-   "repos": 7
+   "why": "Bonjour tarzı yerel keşif — IoT cihazlarınla konuşuyorsan gerekli"
   },
   {
    "port": "1900",
@@ -1354089,8 +1354094,7 @@
    "cls": "KEŞİF",
    "verdict": "kapatılabilir",
    "close": "sc config SSDPSRV start= disabled & sc config upnphost start= disabled",
-   "why": "Ağ keşfi çok noktaya yayını — DLNA/medya akışı kullanmıyorsa kapat",
-   "repos": 4
+   "why": "Ağ keşfi çok noktaya yayını — DLNA/medya akışı kullanmıyorsa kapat"
   },
   {
    "port": "5357",
@@ -1354108,8 +1354112,7 @@
    "cls": "ESKİ-PROTOKOL",
    "verdict": "kapat (bağdaştırıcıdan)",
    "close": "PowerShell: Get-NetAdapterBinding -ComponentID ms_netbt | Disable-NetAdapterBinding",
-   "why": "SMB1 çağı kalıntısı — ağda ad/adres sızıntısı",
-   "repos": 15
+   "why": "SMB1 çağı kalıntısı — ağda ad/adres sızıntısı"
   },
   {
    "port": "5228",
@@ -1354127,8 +1354130,7 @@
    "cls": "TELEMETRİ",
    "verdict": "hosts ile engelle",
    "close": "izleyici kapat planındaki hosts bloğu (0.0.0.0 vortex.data.microsoft.com ...)",
-   "why": "TLS içinde tanılama verisi gider — süreç bazlı atıf: DiagTrack/svchost (izle modülü)",
-   "repos": 25
+   "why": "TLS içinde tanılama verisi gider — süreç bazlı atıf: DiagTrack/svchost (izle modülü)"
   },
   {
    "port": "123",
@@ -1354137,8 +1354139,7 @@
    "cls": "DURUM",
    "verdict": "temiz",
    "close": "",
-   "why": "Saat senkronu — telemetri değil (kapatma: Kerberos bozulur)",
-   "repos": 6
+   "why": "Saat senkronu — telemetri değil (kapatma: Kerberos bozulur)"
   },
   {
    "port": "49152-65535",

@@ -273,12 +273,18 @@ def main():
     # 5) _meta + kayıt
     # =====================================================================
     st = D.load_state() if hasattr(D, "load_state") else {}
+    old_da = db["_meta"].get("deep_analysis", {}) or {}
     db["_meta"]["version"] = "2.4.0"
+    # recycle koruması: sayılar ASLA geri gitmez (taze taramalar geçmişin ÜZERİNE eklenir)
     db["_meta"]["deep_analysis"] = {
-        "repos_scanned": st.get("done", 0),
-        "lines_scanned": st.get("lines", 0),
-        "findings": st.get("finds", 0),
-        "tier2_maraton": "153.255 repo %100 · 1.14B satır · 5.95M bulgu (x5-x7)",
+        "repos_scanned": max(int(old_da.get("repos_scanned", 0) or 0),
+                            int(st.get("done", 0) or 0)),
+        "lines_scanned": max(int(old_da.get("lines_scanned", 0) or 0),
+                             int(st.get("lines", 0) or 0)),
+        "findings": max(int(old_da.get("findings", 0) or 0),
+                        int(st.get("finds", 0) or 0)),
+        "tier2_maraton": old_da.get(
+            "tier2_maraton", "153.255 repo %100 · 1.14B satır · 5.95M bulgu (x5-x7)"),
         "x8": "KEEP_TOP kısıtları kaldırıldı + domain hasadı prov>=2 + firewall + svchost tam set",
     }
     counts = {

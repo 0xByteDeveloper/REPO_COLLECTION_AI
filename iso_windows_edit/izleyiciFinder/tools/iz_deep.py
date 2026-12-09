@@ -1544,8 +1544,20 @@ def merge(min_n=None, dry=False):
     stats["ports"] = len(ports_out)
 
     # --- x5: WMI BİLGİ BANKASI + derin hasat (gizli abonelik kanalı) ---
-    db["wmi"] = list(WMI_KNOWLEDGE)
-    wmi_known = {w["cls"].lower() for w in db["wmi"]}
+    # x9.1: küratör kanon EKLER, asla EZMEZ — paralel oturumun n>=3 derin girişleri
+    # (__EventConsumer, NTEventLogEventConsumer) eski 'db["wmi"] = list(WMI_KNOWLEDGE)'
+    # satırıyla merge başına SİLİNİYORDU (identifiers/ports/startup kalıbına çekildi)
+    _wm_existing = [w for w in db.get("wmi", []) if isinstance(w, dict)]
+    _wm_ids = {w.get("id", "").lower() for w in _wm_existing}
+    _wm_cls = {w.get("cls", "").lower() for w in _wm_existing}
+    _wm_out = list(_wm_existing)
+    for w in WMI_KNOWLEDGE:
+        if w["id"].lower() not in _wm_ids and w["cls"].lower() not in _wm_cls:
+            _wm_out.append(dict(w))
+            _wm_ids.add(w["id"].lower())
+            _wm_cls.add(w["cls"].lower())
+    db["wmi"] = _wm_out
+    wmi_known = {w.get("cls", "").lower() for w in db["wmi"]}
     for v, info in items_sorted("wmi"):
         if v.lower() in wmi_known or info["n"] < 3:
             continue

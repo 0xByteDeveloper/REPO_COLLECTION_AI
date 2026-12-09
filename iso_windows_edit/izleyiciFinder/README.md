@@ -143,3 +143,35 @@ data/izleyici_db.json  bilgi bankası v2.1.0 (928 servis · 1.540 görev ·
 > + Küratör Brave Omaha ailesi (updates.brave.com — brave-browser #23047 doğrulamalı).
 > Kanon: 1.057.045 alan adı · 4.811 servis · 4.568 görev · 6.877 sürücü ·
 > DB 37.7MB — GOD döngüsü 1.076.964/0-100 -> 0/100-100 (dogrula exit 0).
+
+**x9.1 MD EVRENİ TAM KAPANMA + PARALEL OTURUM BİRLEŞİMİ + RECYCLE DAYANIKLILIĞI (1.076.964 -> 1.144.255 bilgi)**:
+> Kullanıcı denetimi: "md'mizdeki BÜTÜN repoları indirip analiz ettin mi? kaynak kodlarını?"
+> Cevap: araştırma MD evreni (Arastirma · DEV_Arastirma · Cantsee · yöntemler · guided)
+> 223 referans + free-lunch kataloğu 732 + doküman grafiği = **943 repo TAZE tarandı**
+> (sandbox recycle done.txt'i götürdü — evren sıfırdan yeniden tarandı: 692 ok · 250 fail:
+> 123×20MB RAM kalkanı, 6×404, 1×429). Adlı gösterilen 4 reponun birebir kanıtı:
+> **ChrisTitusTech/winutil** 342 bulgu (246 dosya · 45.525 satır) · **Hellzerg/Optimizer**
+> 199 bulgu (164 dosya · 62.401 satır — DiagTrack + 128 görev) · **memstechtips/Winhance**
+> 213 bulgu (878 dosya · 211.288 satır) · **auctors/free-lunch** 0 bulgu (katalog repo —
+> değeri 732 yazılım reposunu kuyruğa taşıması).
+> **PARALEL OTURUM BİRLEŞİMİ**: aynı anda başka bir sandbox'taki izleyiciFinder turu
+> 8253-repoluk tier3 kuyruğunu bitirmiş (done toplam 211.351 repo) ve DB'sini push'lamıştı —
+> rebase çakışması çözüldü: onların DB'si TABAN, bizim 943-repoluk taze tarama ÜZERİNE
+> merge (union): +1 reg · +1 uç; taze bulguların %99,9'u zaten onların setindeydi
+> (çifte bağımsız kapsam kanıtı). Katmanlar: servis 4.994 · görev 4.999 · reg 6.310 ·
+> ETW 224 · sürücü 9.005 · appx 4.801 · süreç 335 · WMI 7 · başlangıç 26 · port 51 ·
+> svchost 32 · güvenlik duvarı 18 · **uç 1.113.436** · kimlik 17 (GDID sınıfı).
+> **BU OTURUMUN ONARIMLARI**:
+> 1) **wmi merge kayıp hatası**: `db["wmi"] = list(WMI_KNOWLEDGE)` küratör listesi
+>    derin n>=3 girişleri EZİYORDU (paralel oturumun __EventConsumer +
+>    NTEventLogEventConsumer'i merge'de siliniyordu) — identifiers/ports/startup
+>    koruma kalıbına çekildi (asla ezme);
+> 2) **tier3_loop.sh dogrula hatası**: bayraksız `dogrula` vanilla demo'ya düşüp
+>    Linux'ta hep exit 1 veriyordu → kilit işaretçisi hiç yazılmıyordu (doğrusu
+>    `dogrula --temiz`);
+> 3) **RECYCLE DAYANIKLILIĞI**: tarama durumu artık repoda (`izleyiciFinder/state/`:
+>    done.txt · kuyruk · md_gap · free-lunch kataloğu — iz_push.sh her tıkta senkron);
+>    `iz_recover.sh` ağaç yok / scripts boş / token kayıp: tam onarım (token ağacın
+>    remote URL'sinden kurtarılır); `iz_queue_build.py` idempotent kuyruk (md-gap +
+>    free-lunch + doküman grafiği + harf-duyarsız dedup: Winhance/winhance dersi).
+> GOD döngüsü: **1.134.802/0-100 -> 0/100-100 (dogrula --temiz exit 0)**.

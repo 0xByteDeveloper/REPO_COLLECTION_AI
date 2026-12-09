@@ -1,0 +1,522 @@
+[
+ {
+  "repo": "KDE/krita",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "martpie/museeks",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "bkaankose/Wino-Mail",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "nomic-ai/gpt4all",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "penpot/penpot",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "languagetool-org/languagetool",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "videolan/vlc",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "upscayl/upscayl",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "hovancik/stretchly",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "lich426/FanCtrl",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "fxsound2/fxsound-app",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "KDE/digikam",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Stellarium/stellarium",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "stream-labs/streamlabs-obs",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "shadps4-emu/shadPS4",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "geogebra/geogebra",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "matthiasn/lotti",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "xianfei/SysMocap",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "streetwriters/notesnook",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Materialious/Materialious",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "PixiEditor/PixiEditor",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "TheGoddessInari/hamsket",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "wicklets/wick-editor",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "actualbudget/actual",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "monkeytypegame/monkeytype",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "veler/DevToys",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "containers/podman",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "texstudio-org/texstudio",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "restic/restic",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "BespokeSynth/BespokeSynth",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "darktable-org/darktable",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "nadermx/backgroundremover",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "rocksdanister/lively",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "gristlabs/grist-core",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Stirling-Tools/Stirling-PDF",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "BornToBeRoot/NETworkManager",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "kando-menu/kando",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "toeverything/AFFiNE",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "umlx5h/LLPlayer",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "hjohnson12/Kanban-Tasker",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "ente-io/ente",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "barry-ran/QtScrcpy",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "ubuntu-flutter-community/musicpod",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "pbek/QOwnNotes",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Foundry376/Mailspring",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "NyaomiDEV/Sunamu",
+  "err": "http_404"
+ },
+ {
+  "repo": "mattermost/focalboard",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "QL-Win/QuickLook",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "emacs-mirror/emacs",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "foambubble/foam",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "kimlimjustin/xplorer",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "jimmejardine/qiqqa-open-source",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "nukeop/nuclear",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "CleverRaven/Cataclysm-DDA",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Automattic/harper",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "logseq/logseq",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "philippe44/AirConnect",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "rocksdanister/weather",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Franiac/TwitchLeecher",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "jasp-stats/jasp-desktop",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "gyroflow/gyroflow",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "cyanfish/naps2",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "librespeed/speedtest",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "XtremeDevX/turbo-delete",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Macro-Deck-org/Macro-Deck",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Zettlr/Zettlr",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "gaphor/gaphor",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "duplicati/duplicati",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "rstudio/rstudio",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "projectM-visualizer/projectm",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "wesnoth/wesnoth",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Aleksoid1978/MPC-BE",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "chocolatey/ChocolateyGUI",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "opentoonz/opentoonz",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "janhq/jan",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "hainguyents13/mechvibes",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "goldendict/goldendict",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "marktext/marktext",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "ShareX/ShareX",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "marticliment/UniGetUI",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "widelands/widelands",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "eythaann/Seelen-UI",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "prof18/feed-flow",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Chocobozzz/PeerTube",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "meowtec/Imagine",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "alyssaxuu/motionity",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "LimeSurvey/LimeSurvey",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "shinyflvre/Mate-Engine",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "manga-download/hakuneko",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "JakubMelka/PDF4QT",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "tannerhelland/PhotoDemon",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "sumatrapdfreader/sumatrapdf",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "xournalpp/xournalpp",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "mastodon/mastodon",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Cuperino/QPrompt",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "chromium/chromium",
+  "err": "http_429"
+ },
+ {
+  "repo": "badboysm890/ClaraVerse",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "wonderunit/storyboarder",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "RandomEngy/VidCoder",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "rotki/rotki",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "oliverschwendener/ueli",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "onetimesecret/onetimesecret",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "FashionFreedom/Seamly2D",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "mixxxdj/mixxx",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Far-Se/tabame",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "simplex-chat/simplex-chat",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "ProtonVPN/win-app",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "dynobo/normcap",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "OpenBoard-org/OpenBoard",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "andreafeccomandi/bibisco",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "lacymorrow/crossover",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "AppFlowy-IO/appflowy",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "rcaelers/workrave",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "KurtBestor/Hitomi-Downloader",
+  "err": "http_404"
+ },
+ {
+  "repo": "KRTirtho/spotube",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "xwiki-labs/cryptpad",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "saber-notes/saber",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "anyproto/anytype-ts",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Slackadays/Clipboard",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "TriliumNext/Notes",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "Adrianotiger/desktopPet",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "GoogleChromeLabs/squoosh",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "openmpt/openmpt",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "flxzt/rnote",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "dimkanovikov/KITScenarist",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "meetrevision/playbooks",
+  "err": "http_404"
+ },
+ {
+  "repo": "standardnotes/app",
+  "err": "empty_or_too_big"
+ },
+ {
+  "repo": "msuhanov/regipy",
+  "err": "http_404"
+ },
+ {
+  "repo": "nik73667/winlove",
+  "err": "http_404"
+ },
+ {
+  "repo": "ntdog/sysdelta",
+  "err": "http_404"
+ }
+]
