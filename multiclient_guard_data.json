@@ -1,5 +1,5 @@
 {
- "total": 167628,
+ "total": 170532,
  "queries": [
   {
    "job": 34,
@@ -220,6 +220,15 @@
    "total_count": 757,
    "n": 200,
    "fetched_at": "2026-12-09 02:19"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 132,
+   "n": 132,
+   "fetched_at": "2026-12-09 16:38"
   },
   {
    "job": 26,
@@ -802,6 +811,15 @@
    "total_count": 38602,
    "n": 1000,
    "fetched_at": "2026-12-09 15:58"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 1447,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:39"
   },
   {
    "job": 34,
@@ -2340,6 +2358,15 @@
    "fetched_at": "2026-12-09 00:02"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 1893,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:40"
+  },
+  {
    "job": 24,
    "cat": "cheat",
    "q": "external esp",
@@ -3380,6 +3407,15 @@
    "fetched_at": "2026-12-08 21:09"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 22,
+   "n": 22,
+   "fetched_at": "2026-12-09 16:38"
+  },
+  {
    "job": 1,
    "cat": "multiclient",
    "q": "multiclient",
@@ -3470,6 +3506,15 @@
    "total_count": 122,
    "n": 122,
    "fetched_at": "2026-12-09 01:14"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 1529,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:38"
   },
   {
    "job": 16,
@@ -3571,6 +3616,15 @@
    "total_count": 1061,
    "n": 300,
    "fetched_at": "2026-12-09 01:27"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 25,
+   "n": 25,
+   "fetched_at": "2026-12-09 16:38"
   },
   {
    "job": 20,
@@ -5365,6 +5419,15 @@
    "fetched_at": "2026-12-08 20:47"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 90,
+   "n": 90,
+   "fetched_at": "2026-12-09 16:38"
+  },
+  {
    "job": 36,
    "cat": "cheat",
    "q": "mod menu stars:0 pushed:>=2026-01-01",
@@ -5868,6 +5931,15 @@
    "total_count": 84,
    "n": 84,
    "fetched_at": "2026-12-08 21:06"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 100,
+   "n": 100,
+   "fetched_at": "2026-12-09 16:38"
   },
   {
    "job": 30,
@@ -6632,6 +6704,15 @@
    "detail": 0,
    "basic": 256,
    "fetched_at": "2026-12-09 11:13"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 1467,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:37"
   },
   {
    "job": 36,
@@ -7433,23 +7514,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 46943,
-   "bytes": 25359989
+   "repos": 47008,
+   "bytes": 25359453
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 50555,
-   "bytes": 25218429
+   "repos": 50802,
+   "bytes": 25427108
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 51104,
-   "bytes": 25511815
+   "repos": 51192,
+   "bytes": 25509689
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 19026,
-   "bytes": 8712679
+   "repos": 21530,
+   "bytes": 9914837
   }
  ]
 }
