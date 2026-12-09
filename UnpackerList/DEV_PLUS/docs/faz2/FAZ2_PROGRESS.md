@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 18:38:31 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 18:48:35 (otomatik — her 10 dk)
 
-- **Taranan repo:** 8,748 / 70,864 (%12.3)
-- **Bekleyen:** 61,971
+- **Taranan repo:** 8,830 / 70,864 (%12.5)
+- **Bekleyen:** 61,889
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2339 | 2916 | 61 | — | 🔄 koşuyor |
+| P03 | D4-A | 2421 | 2834 | 61 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -39,13 +39,13 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] toplam=5316 önceceden-bitti=2400 bu-koşu=2916`
 - `[dalga-boyut] disk free=6.0G inode=647547 — dalga 150->82`
+- `[P03] dalga 1: inen=82/82 (dl:8s ex:86s tara:1548s) | part-toplam: done=82 empty=0 fail=0 | 1652s`
 
 ## Push döngüsü
 
-- `   43e49e1..c959568  HEAD -> main`
-- `2026-12-09 18:28:19 PUSH OK: c959568 faz-2 otomatik durum: 8748/70864 repo — 2026-12-09 18:28`
+- `   c959568..b8c4fcd  HEAD -> main`
+- `2026-12-09 18:38:30 PUSH OK: b8c4fcd faz-2 otomatik durum: 8748/70864 repo — 2026-12-09 18:38`
 - `From https://github.com/0xByteDeveloper/REPO_COLLECTION_AI`
 - ` * branch            main       -> FETCH_HEAD`
 - `Already up to date.`
