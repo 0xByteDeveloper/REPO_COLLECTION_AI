@@ -1,5 +1,5 @@
 {
- "total": 151635,
+ "total": 155459,
  "queries": [
   {
    "job": 34,
@@ -1526,6 +1526,15 @@
    "fetched_at": "2026-12-09 15:48"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 21493,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:16"
+  },
+  {
    "job": 20,
    "cat": "cheat",
    "q": "game hack stars:101..1000",
@@ -2522,6 +2531,15 @@
    "fetched_at": "2026-12-09 01:58"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 30926,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:18"
+  },
+  {
    "job": 19,
    "cat": "cheat",
    "q": "roblox executor pushed:2024-01-01..2024-12-31",
@@ -3057,6 +3075,15 @@
    "total_count": 524,
    "n": 300,
    "fetched_at": "2026-12-09 12:40"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2025-01-01..2025-12-31",
+   "sort": "best",
+   "total_count": 54807,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:19"
   },
   {
    "job": 29,
@@ -5980,6 +6007,15 @@
    "fetched_at": "2026-12-09 02:27"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 23339,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:17"
+  },
+  {
    "job": 3,
    "cat": "bypass",
    "q": "bypass anticheat",
@@ -7262,23 +7298,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 45372,
-   "bytes": 25359317
+   "repos": 45371,
+   "bytes": 25359284
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 51529,
-   "bytes": 25590965
+   "repos": 51961,
+   "bytes": 25460665
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 52030,
-   "bytes": 25359241
+   "repos": 51909,
+   "bytes": 25433268
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 2704,
-   "bytes": 1235077
+   "repos": 6218,
+   "bytes": 2834698
   }
  ]
 }
