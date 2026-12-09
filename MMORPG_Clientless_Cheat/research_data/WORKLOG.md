@@ -367,3 +367,24 @@
 - K6 Faz A matrisi hâlâ ~480 slot bekliyor (auto farm, coklu istemci band'larda kesilmisti)
 - K8: W/X/M/P bloklari bitti; yeni bloklar eklenebilir: habbo retro derinlemesine, packet editor tool'lari, gitee (CN mirror) aramasi
 - catalog.json 158.503; github_raw rev22 (16 parca, 1.4GB) pushlandi
+
+## Oturum 23 (2026-12-09) — Vn+Vn+1 ÇIFT-YOGUNLUK: 3 PARALEL CRAWLER + FAZ A BITTI
+
+**Katalog: 158.503 → 159.137 (+634 net)** — ham veri 82.871 → 108.232 (+25.361 kart)
+
+### Bu oturumda olanlar (kullanici talimati: "bu turda Vn ve Vn+1'in isini yap — 2 job yuku")
+1. Sandbox 4. kez reset: kurtarma 6 dk (token + klon + ham r22 parçalarından 82.871 + offset + state'ler birebir)
+2. **kombi9_cn_retro_deep.py** (G+R bloklari, 122 sorgu): CN-derin (梦幻西游 修改器, 天龙八部 封包, 传奇 透视, 游戏透视 +53, 封包拦截 +36, CN SF 服务端 terimleri) + retro-derin (habbo arcturus/nitro/plus, cpps, wpe pro, opcode sniffer, amf3, swf decompile, t4game, tigrou) → **+2.817 depo**
+3. **kombi9a_cn_ext.py** (GA/GP/GW bloklari, 90 sorgu): 36 yeni CN oyunu (天涯明月刀, 逆水寒, 古剑奇谭ol, 千年, 红月...), pinyin (waigua, guaji, tuoji), packet/MITM (sendpacket, packet forge, raw socket, ssl strip), browser tools (tampermonkey, userscript, greasyfork, phaser, pixi, cocos) → **+1.840 depo**
+4. **K6b (kombi6)**: Faz D CODE imzalari (aimbot yolo +160, dupe exploit +180, packet editor cpp +180, injector dll +60) + Faz A BAND MATRISI BITTI (222 slotun tamami: game hack/cheat 1000'ler, mmo bot/hack/exploit/dupe, CN/KR/JP/RU terim bantlari, auto farm, çoklu istemci) → **+20.470 kart**, done=804
+5. **Gitee anonim API bos** — access_token parametresi kombi9'da GITEE_TOKEN env ile hazir
+6. **klavuz.md v3** pushlandi (3175d52): 2D bölümü (oturum-23 bloklari) + gitee notu + Vn+Vn+1 stratejisi
+7. **KRITIK klon hatasi duzeltildi**: REPO_COLLECTION_AI tek repo, MMORPG_Clientless_Cheat alt dizin; .git root'ta. Klon tasirken "mv repo_tmp/MMORPG_Clientless_Cheat + rm -rf repo_tmp" YANLIS — butun alt projeler (CAPTCHA_COZ, ImGUI_Collections...) siliniyordu. Duzeltildi: tam klon kullan.
+8. analyze_stream: 25.361 yeni kart → 16.731 yeni repo → +634 katalog (16.097 gurultu, 20 kod-kanitli)
+
+### Sıradaki oturum için notlar
+- Faz A matrisi TAMAMLANDI (222/222) — artik band genisletmesi gerekmiyor
+- K6 state: done=804; G: 197, P: 245, CODE: 23, FazA: 175+45
+- Gitee: token bulunursa CN ekosistemi ikinci kaynak olacak
+- 1M hedefinde %15.9 (159.137/1.000.000)
+- github_raw rev23: 26 parça × 60MB, token-mask kontrolü temiz (0/108.232)
