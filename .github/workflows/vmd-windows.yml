@@ -1,6 +1,6 @@
 name: vmd-windows-build
 # DEV (virtualmachine_detect/DEV) Windows derleme doğrulaması — D2 madde 3.
-# MSVC x64 + MASM backdoor; her push'ta DEV değiştiyse koşar.
+# msvc-dev-cmd + Ninja: cl.exe/ml64 ortamı hazır gelir; her DEV değişikliğinde koşar.
 on:
   push:
     paths:
@@ -14,18 +14,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Configure (MSVC x64)
-        run: cmake -S virtualmachine_detect/DEV -B build -G "Visual Studio 17 2022" -A x64
+      - name: MSVC ortamı (cl.exe + ml64)
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - name: Configure (Ninja + MSVC x64)
+        run: cmake -S virtualmachine_detect/DEV -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 
       - name: Build (Release)
-        run: cmake --build build --config Release
+        run: cmake --build build
 
       - name: Test (engine smoke — Windows kanalları canlı)
         run: |
           cd build
-          ctest -C Release --output-on-failure
+          ctest --output-on-failure
 
       - name: vmd_scan çıktısı (kanıt)
         if: always()
         run: |
-          .\build\Release\vmd_scan.exe
+          .\build\vmd_scan.exe

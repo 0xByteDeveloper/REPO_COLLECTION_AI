@@ -1,10 +1,10 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 825
+//Kaynak: data/parti1_findings.jsonl | repo: 985
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
-    "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
     "HARDWARE\\DESCRIPTION\\System\\BIOS",
+    "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
     "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
     "HKLM\\HARDWARE\\Description\\System \\",
     "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
@@ -46,17 +46,19 @@ static const char* gParti1RegistryKeys[] = {
     "ControlSet001\\Services\\VBoxSF",
     "ControlSet001\\Services\\VBoxGuest",
     "ControlSet001\\Services\\VBoxMouse",
-    "SYSTEM\\CurrentControlSet\\Services\\vmmouse"
+    "SYSTEM\\CurrentControlSet\\Services\\vmmouse",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\",
+    "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\"
 };
 
 static const char* gParti1ArtifactFiles[] = {
     "vmtoolsd.exe",
-    "vboxservice.exe",
     "VBoxMouse.sys",
+    "vboxservice.exe",
     "VBoxGuest.sys",
-    "vboxtray.exe",
-    "VBoxSF.sys",
     "vmmouse.sys",
+    "VBoxSF.sys",
+    "vboxtray.exe",
     "vmci.sys",
     "vmwaretray.exe",
     "VBoxVideo.sys",
@@ -65,6 +67,7 @@ static const char* gParti1ArtifactFiles[] = {
     "vboxsup.sys",
     "vboxmrxnp.dll",
     "vmsrvc.exe",
+    "vmware.exe",
     "prl_cc.exe",
     "vboxogl.dll",
     "vmhgfs.sys",
@@ -79,7 +82,7 @@ static const char* gParti1ArtifactFiles[] = {
     "vmmemctl.sys",
     "vmmouse_bak.sys",
     "VBoxOGLrenderspu.dll",
-    "vmware.exe"
+    "VMwareHostOpen.exe"
 };
 
 static const char* gParti1ProcessNames[] = {
@@ -95,17 +98,20 @@ static const char* gParti1ProcessNames[] = {
 
 static const char* gParti1MacPrefixes[] = {
     "52:54:00",
+    "00:15:5D",
     "E0:61:28",
     "59:5E:96",
-    "00:15:5D",
     "00:0C:29"
 };
 
 static const char* gParti1DiskModels[] = {
     "QEMU HARDDISK",
     "VBOX HARDDISK",
+    "VMwareVirtualPlatform",
     "virtio-scsi disk",
     "virtio disk",
+    "QEMU HARDDISK inside of",
+    "QEMU DVD-ROM  inside of",
     "VBOX",
     "virtiofs VirtualBuddyShared",
     "VirtIO root disk controller",
@@ -125,7 +131,8 @@ static const char* gParti1DiskModels[] = {
     "VirtIO disks",
     "QEMU Virtual CPU",
     "VMware Virtual disk",
-    "VMware Horizon is a VDI"
+    "VMware Horizon is a VDI",
+    "QEMU CD-ROM   inside of"
 };
 
 static const char* gParti1VendorStrings[] = {
@@ -142,8 +149,8 @@ static const char* gParti1VendorStrings[] = {
 
 static const char* gParti1WmiClasses[] = {
     "Win32_ComputerSystem",
-    "Win32_DiskDrive",
     "Win32_BIOS",
+    "Win32_DiskDrive",
     "Win32_BaseBoard",
     "Win32_Processor",
     "Win32_ComputerSystemProduct",
@@ -160,7 +167,8 @@ static const char* gParti1WmiClasses[] = {
     "Win32_Process",
     "Win32_PnPEnti",
     "Win32_DesktopMonitor",
-    "Win32_NetworkAd"
+    "Win32_NetworkAd",
+    "Win32_LogicalDisk"
 };
 
-static constexpr int gParti1Counts[7] = {44,30,8,5,24,9,20};
+static constexpr int gParti1Counts[7] = {46,31,8,5,28,9,21};
