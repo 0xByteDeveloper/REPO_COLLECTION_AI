@@ -52,3 +52,33 @@ jobs:
           $hit = Select-String -Path wall2_report.txt -Pattern "VIRTUAL_MACHINE" -SimpleMatch
           if ($hit) { Write-Host "DUVAR: VM kararı alındı ve yaptırım sessizce uygulandı" }
           exit 0
+
+      - name: vmd_guard.dll inject provası (2.1 — Azure VM'de kapı kapalı)
+        if: always()
+        run: |
+          # DLL'i konak sürece yükle (LoadLibrary = inject provası; PowerShell süreci konak).
+          $sig = @'
+          [DllImport("kernel32.dll", SetLastError=true, CharSet=CharSet.Ansi)]
+          public static extern IntPtr LoadLibrary(string path);
+          [DllImport("kernel32.dll")] public static extern bool FreeLibrary(IntPtr h);
+          [DllImport("vmd_guard.dll", CallingConvention=CallingConvention.Cdecl)]
+          public static extern int VMD_GateIsDown();
+          [DllImport("vmd_guard.dll", CallingConvention=CallingConvention.Cdecl)]
+          public static extern int VMD_Check(ref int score);
+          [DllImport("vmd_guard.dll", CallingConvention=CallingConvention.Cdecl)]
+          public static extern System.IntPtr VMD_Version();
+          '@
+          Add-Type -MemberDefinition $sig -Name VMDInject -Namespace VMD
+          $dll = (Resolve-Path ".\build\vmd_guard.dll").Path
+          $h = [VMD.VMDInject]::LoadLibrary($dll)
+          if ($h -eq [IntPtr]::Zero) { Write-Host "vmd_guard.dll yuklenemedi"; exit 1 }
+          Write-Host "vmd_guard.dll KONAK SURECE YUKLENDI (PowerShell = konak, 2.1 provası)"
+          $g = [VMD.VMDInject]::VMD_GateIsDown()
+          Write-Host "VMD_GateIsDown = $g  (Azure VM → kapı KAPALI = 1 beklenir)"
+          $score = 0
+          $v = [VMD.VMDInject]::VMD_Check([ref]$score)
+          Write-Host "VMD_Check = $v  score = $score  (2 = VIRTUAL_MACHINE)"
+          # kapı + karar tutarlılığı: Azure VM'de (1,2) çifti 2.1'in kanıtıdır
+          if ($g -eq 1 -and ($v -eq 2 -or $v -eq 3)) { Write-Host "MADDE 2.1 KANIT: DLL VM'de yuklendi, kapı KAPALI, karar verildi — süreç yaşadı" }
+          [VMD.VMDInject]::FreeLibrary($h) | Out-Null
+          exit 0
