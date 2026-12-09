@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 12000, "processed_new": 212, "errors": 1, "repos_with_findings": 71, "done_total": 10557, "kept_bytes": 734165, "keep_budget": 3636356710, "last_repo": "f3rb123/kill_flutter", "ts": 1796854321.6612382}
+{"parti": 1, "selected": 12000, "processed_new": 500, "errors": 1, "repos_with_findings": 193, "done_total": 10845, "kept_bytes": 2426455, "keep_budget": 3636356710, "last_repo": "qemu/u-boot", "ts": 1796854926.587427}
