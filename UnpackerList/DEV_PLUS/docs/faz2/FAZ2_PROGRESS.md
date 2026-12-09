@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 16:31:25 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 16:42:07 (otomatik — her 10 dk)
 
-- **Taranan repo:** 8,350 / 70,864 (%11.8)
-- **Bekleyen:** 62,421
+- **Taranan repo:** 8,499 / 70,864 (%12.0)
+- **Bekleyen:** 62,271
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 1941 | 3366 | 9 | — | 🔄 koşuyor |
+| P03 | D4-A | 2090 | 3216 | 10 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -39,16 +39,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 6: inen=150/150 (dl:10s ex:11s tara:405s) | part-toplam: done=899 empty=0 fail=1 | 2202s`
 - `[P03] dalga 7: inen=150/150 (dl:9s ex:9s tara:391s) | part-toplam: done=1049 empty=0 fail=1 | 2612s`
+- `[P03] dalga 8: inen=149/150 (dl:13s ex:40s tara:1621s) | part-toplam: done=1198 empty=0 fail=2 | 4293s`
 
 ## Push döngüsü
 
-- ` create mode 100644 virtualmachine_detect/DEV/src/metrics/family_d2wmi.cpp`
-- ` create mode 100644 virtualmachine_detect/DEV/src/metrics/vmd_backdoor_x64.asm`
-- ` create mode 100644 virtualmachine_detect/PROGRESS.md`
-- ` create mode 100755 virtualmachine_detect/scripts/parti_loop.sh`
-- ` create mode 100755 virtualmachine_detect/scripts/push_loop.sh`
+- ` virtualmachine_detect/scripts/push_loop.sh         |      4 +-`
+- ` 38 files changed, 120056 insertions(+), 110389 deletions(-)`
+- ` create mode 100644 virtualmachine_detect/parti2_report.md`
+- ` create mode 100644 virtualmachine_detect/scripts/build_parti2_report.py`
+- ` create mode 100644 virtualmachine_detect/scripts/msvc_macro_fix.py`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
