@@ -42,6 +42,12 @@ add_library(vmd_guard SHARED src/dispatch/dll_main.cpp)
 target_link_libraries(vmd_guard PRIVATE vmd_core)
 set_target_properties(vmd_guard PROPERTIES PREFIX "")
 
+# 2.1 inject provası: native konak (vmd_guard.dll'i LoadLibrary ile yükler).
+if (WIN32)
+    add_executable(vmd_host tests/host_inject.cpp)
+    target_link_libraries(vmd_host PRIVATE vmd_core)
+endif()
+
 # Test (motor duman testi — Linux'ta canlı kanallarla koşar).
 enable_testing()
 add_executable(vmd_test tests/test_engine.cpp)

@@ -53,8 +53,17 @@ jobs:
           if ($hit) { Write-Host "DUVAR: VM kararı alındı ve yaptırım sessizce uygulandı" }
           exit 0
 
-      - name: vmd_guard.dll inject provası (2.1 — Azure VM'de kapı kapalı)
+      - name: vmd_guard.dll inject provası (2.1 — NATİF konak, Azure VM)
         if: always()
+        run: |
+          .\build\vmd_host.exe .\build\vmd_guard.dll
+          $code = $LASTEXITCODE
+          if ($code -eq 0) { Write-Host "2.1 provası: native konak OK"; exit 0 }
+          exit 1
+
+      - name: vmd_guard.dll inject provası (2.1 — PowerShell/.NET konak, yardımcı)
+        if: always()
+        continue-on-error: true
         run: |
           # DLL'i konak sürece yükle (LoadLibrary = inject provası; PowerShell süreci konak).
           $sig = @'
