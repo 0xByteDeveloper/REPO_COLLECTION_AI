@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 21:11:24)
+## Şu anki durum  (güncelleme: 2026-12-09 21:21:30)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 8833 / 60.676 |
+| İşlenen repo | 9162 / 60.676 |
 | Seçim penceresi | 10000 (bu zincir koşusu) |
-| Bulgulu repo | 2739 |
-| Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 40.5 MB (%80 disk kuralı) |
+| Bulgulu repo | 2872 |
+| Hata (boş/silinmiş) | 7 |
+| Korunan kaynak | 42.3 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | ethereumjs/ethereumjs-monorepo |
-| Son koşu zamanı | 2026-12-09 21:11:22 |
+| Son repo | noambavli/KernelAntiCheat |
+| Son koşu zamanı | 2026-12-09 21:21:28 |
 
 ## Zincir
 

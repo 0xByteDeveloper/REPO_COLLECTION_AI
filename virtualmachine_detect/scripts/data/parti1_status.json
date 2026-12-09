@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 10000, "processed_new": 834, "errors": 2, "repos_with_findings": 362, "done_total": 8834, "kept_bytes": 5320535, "keep_budget": 3673492684, "last_repo": "itayinbarr/little-coder", "ts": 1796850684.8396971}
+{"parti": 1, "selected": 10000, "processed_new": 1164, "errors": 7, "repos_with_findings": 496, "done_total": 9164, "kept_bytes": 7044150, "keep_budget": 3673492684, "last_repo": "LPR00t/DAA-2020", "ts": 1796851291.4229507}
