@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 12000, "processed_new": 1655, "errors": 3, "repos_with_findings": 637, "done_total": 12000, "kept_bytes": 8197578, "keep_budget": 3636356710, "last_repo": "YiLuProxy/YiLu-Proxy-Integration", "ts": 1796857127.6256597}
+{"parti": 1, "selected": 14000, "processed_new": 56, "errors": 0, "repos_with_findings": 24, "done_total": 12056, "kept_bytes": 0, "keep_budget": 3622250086, "last_repo": "KVM-VMI/kvm", "ts": 1796857315.9645295}
