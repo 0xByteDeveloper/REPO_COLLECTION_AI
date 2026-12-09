@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 19:29:06 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 19:39:16 (otomatik — her 10 dk)
 
-- **Taranan repo:** 8,912 / 70,864 (%12.6)
-- **Bekleyen:** 61,807
+- **Taranan repo:** 8,994 / 70,864 (%12.7)
+- **Bekleyen:** 61,725
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2503 | 2752 | 61 | — | 🔄 koşuyor |
+| P03 | D4-A | 2585 | 2670 | 61 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -39,16 +39,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 1: inen=82/82 (dl:8s ex:86s tara:1548s) | part-toplam: done=82 empty=0 fail=0 | 1652s`
 - `[P03] dalga 2: inen=82/82 (dl:10s ex:84s tara:1561s) | part-toplam: done=164 empty=0 fail=0 | 3313s`
+- `[P03] dalga 3: inen=82/82 (dl:21s ex:92s tara:1670s) | part-toplam: done=246 empty=0 fail=0 | 5106s`
 
 ## Push döngüsü
 
+- ` virtualmachine_detect/PROGRESS.md                  |  12 +-`
+- ` virtualmachine_detect/ProjectGuided.md             |  11 +-`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt | 279 +++++++++++++++++++++`
 - ` .../scripts/data/parti1_status.json                |   2 +-`
-- ` 14 files changed, 798 insertions(+), 205 deletions(-)`
-- ` create mode 100644 virtualmachine_detect/DEV/tests/host_inject.cpp`
-- ` create mode 100644 virtualmachine_detect/parti3_report.md`
-- ` create mode 100644 virtualmachine_detect/scripts/build_parti3_report.py`
+- ` 12 files changed, 456 insertions(+), 123 deletions(-)`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
