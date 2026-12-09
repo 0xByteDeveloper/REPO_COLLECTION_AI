@@ -107,6 +107,21 @@ SCAN_EXT = {".ps1", ".psm1", ".psd1", ".bat", ".cmd", ".reg", ".py", ".cpp",
             ".c", ".h", ".hpp", ".cs", ".sh", ".nsi", ".ahk", ".lua", ".rb",
             ".js", ".ts", ".json", ".yml", ".yaml", ".toml", ".inf", ".cfg"}
 HOSTS_NAMES = {"hosts", "hosts.txt", "host", "hostlist.txt"}
+# x9: blocklist-benzeri dosya belirteçleri — .txt/.list uzantılı dosyalardan
+# hangileri taranacak (ad VEYA yol segmenti bu token'lardan birini içeriyorsa)
+LIST_TOKENS = {"hosts", "host", "hostnames", "hostfile", "blocklist", "blocklists",
+               "domain", "domains", "spy", "extra", "extras", "update", "updates",
+               "tracker", "trackers", "deny", "blacklist", "blacklists", "adblock",
+               "adserver", "adservers", "telemetry", "malware", "adaway", "dns"}
+
+
+def _is_list_file(rel):
+    """rel yolu blocklist-benzeri mi? (ad/yol segmenti LIST_TOKENS içerir)"""
+    rl = rel.lower()
+    segs = [s for s in re.split(r"[/_.\-]+", rl) if s]
+    return any(s in LIST_TOKENS for s in segs)
+
+
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".github/workflows/testsuite",
              "test", "tests", "testdata", "examples/media"}
 MAX_FILE = 1_500_000        # 1.5 MB / dosya (RAM güvenliği)
@@ -485,17 +500,32 @@ FAKE_DRIVERS = {"pagefile.sys", "hiberfil.sys", "swapfile.sys", "dump_dumpfve.sy
 SECURITY_SVCS = {  # güvenlik servisleri — kapatma listesine GİRMEZ
     "windefend", "wdnisdrv", "wdnissvc", "msmpsvc", "wdfilter", "wdboot",
     "securityhealthservice", "mpssvc", "bfe", "ksdefender", "sgrmbroker"}
+# x9 DÜZELTME: bu liste ikiye ayrıldı. Eski hali microsoft.com/google.com/adobe.com
+# gibi GERÇEK telemetri ailelerinin TÜM alt alan adlarını reddediyordu — yani
+# vortex-win.data.microsoft.com gibi çekirdek uçlar tarayıcıda sessizce düşüyordu!
+# DOC_DOMAINS: kod/doc barındırıcıları — bunların alt alan adları da reddedilir
 DOC_DOMAINS = {"github.com", "github.io", "githubusercontent.com", "githubassets.com",
-               "microsoft.com", "google.com", "apple.com", "mozilla.org", "w3.org",
-               "example.com", "schema.org", "openssl.org", "python.org", "gnu.org",
-               "apache.org", "sourceforge.net", "stackoverflow.com", "reddit.com",
-               "youtube.com", "twitter.com", "x.com", "facebook.com", "wikipedia.org",
-               "gravatar.com", "shields.io", "badge.svg", "npmjs.org", "pypi.org",
-               "visualstudio.com", "azure.com", "office.com", "live.com", "bing.com",
-               "linkedin.com", "medium.com", "wordpress.org", "jquery.com",
-               "bootstrapcdn.com", "cloudflare.com", "amazonaws.com", "discord.com",
-               "telegram.org", "whatsapp.com", "adobe.com", "oracle.com", "intel.com",
-               "amd.com", "nvidia.com", "readthedocs.io", "gitlab.com", "gitter.im"}
+               "example.com", "schema.org", "w3.org", "shields.io", "badge.svg",
+               "readthedocs.io", "gitlab.com", "gitter.im", "pypi.org", "npmjs.org",
+               "gravatar.com", "wikipedia.org", "stackoverflow.com"}
+# BARE_ONLY: sağlayıcı ana alanları — yalnız ÇIPLAK form reddedilir (repo linki
+# amaçlı); ALT ALANLARI GEÇER (gerçek telemetri uçları: settings-win.data.,
+# vortex-win.data., update.googleapis.com, adobe-dns.com...)
+BARE_ONLY_DOMAINS = {"microsoft.com", "google.com", "apple.com", "mozilla.org",
+                     "openssl.org", "python.org", "gnu.org", "apache.org",
+                     "sourceforge.net", "reddit.com", "youtube.com", "twitter.com",
+                     "x.com", "facebook.com", "linkedin.com", "medium.com",
+                     "wordpress.org", "jquery.com", "bootstrapcdn.com",
+                     "cloudflare.com", "amazonaws.com", "discord.com",
+                     "telegram.org", "whatsapp.com", "adobe.com", "oracle.com",
+                     "intel.com", "amd.com", "nvidia.com", "visualstudio.com",
+                     "azure.com", "office.com", "live.com", "bing.com"}
+# işlevsel alt alan etiketleri — telemetri ucu DEĞİL, engellenmemeli; yalnızca
+# SAĞLAYICI ana alanlarında uygulanır (www.microsoft.com reddedilir ama
+# www.reklam-sitesi.com gibi gerçek engel hedefleri DOKUNULMAZ kalır)
+FUNC_LABELS = {"www", "support", "docs", "account", "accounts", "login", "signin",
+               "store", "help", "learn", "devblogs", "techcommunity",
+               "answers", "channel9", "partner", "blog"}
 TLD_OK = re.compile(r"^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,24}$", re.I)
 
 def valid_name(s, kind):
@@ -531,6 +561,12 @@ def valid_name(s, kind):
         for dd in DOC_DOMAINS:
             if h == dd or h.endswith("." + dd):
                 return False
+        # sağlayıcı ana alanları: yalnız çıplak form reddedilir; alt alanlar geçer
+        if h in BARE_ONLY_DOMAINS:
+            return False
+        first, rest = (h.split(".", 1) + [""])[:2]
+        if first in FUNC_LABELS and (rest in BARE_ONLY_DOMAINS or rest in DOC_DOMAINS):
+            return False
         return True
     if kind == "appx":
         return bool(re.match(r"^[A-Za-z][A-Za-z0-9]*(\.[A-Za-z][A-Za-z0-9]*){1,6}$", s)) and len(s) <= 70
@@ -756,6 +792,41 @@ def scan_text(text, rel, repo):
         if valid_name(v, "domain"):
             add("domain", v, "hosts")
     # hosts dosyası değilse de 0.0.0.0 satırları zaten yukarıda yakalanır
+    # 14b) x9: dnsmasq / adblock / unbound formatlı blocklist'ler
+    #      (WSB spy.txt, hagezi adblock, pihole listeleri... tarayıcı kaçırmıyordu)
+    for m in re.finditer(r'^(?:address|server)=/([A-Za-z0-9._-]+)/', text, re.M):
+        v = m.group(1).strip().lower()
+        if valid_name(v, "domain"):
+            add("domain", v, "dnsmasq")
+    for m in re.finditer(r'^\|\|([A-Za-z0-9._-]+)\^', text, re.M):
+        v = m.group(1).strip().lower()
+        if valid_name(v, "domain"):
+            add("domain", v, "adblock")
+    for m in re.finditer(r'^local-zone:\s*"([A-Za-z0-9._-]+)"', text, re.M):
+        v = m.group(1).strip().lower()
+        if valid_name(v, "domain"):
+            add("domain", v, "unbound")
+    # 14c) x9: düz-domain satırlı listeler — yalnızca dosya liste-benzeriyse VE
+    #      gövde ağırlıklı domain ise (≥60%) — rastgele metinde yanlış pozitif yok
+    if _is_list_file(rel):
+        body = [l for l in text.splitlines()
+                if l.strip() and not re.match(r'^\s*(#|!|//|;)', l)]
+        if len(body) >= 20:
+            plain = [l.strip().rstrip(".").lower() for l in body
+                     if re.match(r'^([A-Za-z0-9]([A-Za-z0-9_-]*[A-Za-z0-9])?\.)+[A-Za-z]{2,24}$', l.strip())]
+            if len(plain) * 100 >= 60 * len(body):
+                for v in plain:
+                    if valid_name(v, "domain"):
+                        add("domain", v, "plain-list")
+    # 14d) x9: proxifier/joker satırları: "*.ads*.msads.net;" -> msads.net
+    #      (WSB proxifier listeleri bu formatta — updater/telemetry uçları burada)
+    if _is_list_file(rel):
+        for m in re.finditer(r'^\*\.([A-Za-z0-9._*.-]+);?\s*$', text, re.M):
+            v = m.group(1).lower()
+            if "*" in v:
+                v = v.rsplit("*.", 1)[-1]
+            if valid_name(v, "domain"):
+                add("domain", v, "proxifier")
 
     # 15) firewall RemoteAddress
     for m in R["fw_addr"].finditer(text):
@@ -929,7 +1000,13 @@ def process_repo(full_name, stars=0):
                 base = rl.rsplit("/", 1)[-1]
                 ext = "." + base.rsplit(".", 1)[-1] if "." in base else ""
                 is_hosts = base in HOSTS_NAMES or "hosts" in base[:12]
-                if not (ext in SCAN_EXT or is_hosts):
+                # x9: blocklist-benzeri .txt/.list/.conf/.domains dosyaları da taranır
+                # (WSB data/hosts/spy.txt, pihole listeleri, hagezi adblock... eskiden
+                #  atlanıyordu — yalnızca liste-token'lı ad/yol + hosts-format satırlar
+                #  üretir, rastgele .txt'lerde çıkarım 14c'nin %60 kuralıyla sınırlı)
+                is_list = (ext in (".txt", ".list", ".conf", ".domains", ".adblock")
+                           and _is_list_file(rel))
+                if not (ext in SCAN_EXT or is_hosts or is_list):
                     continue
                 total += m.size
                 if total > MAX_REPO_BYTES:
@@ -1123,6 +1200,10 @@ TRUSTED_BLOCKLISTS = {
     "d3ward/toolz", "elliotwutingfeng/in-orez-tracker-blocklist",
     "nextdns/native-tracking-domains", "AdroitAdorKhan/antipopads",
     "anudeepND/blacklist", "notracking/hosts-blocklists", "oisd/large",
+    # x9: hosts_to_findings hattının gerçek liste kaynakları
+    "privacyfilters/mozilla-blocker", "cbuijs/hagezi",
+    "iam-py-test/ublock-combo", "hosts-dns/stevenblack",
+    "hagezi/dns-blocklists",
 }
 
 def agg():

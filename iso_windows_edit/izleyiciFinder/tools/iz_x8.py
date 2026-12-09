@@ -226,6 +226,35 @@ def main():
     print(f"   firewall: {len(fw) - fw_added} -> {len(fw)} (+{fw_added})")
 
     # =====================================================================
+    # 3.5) AŞAMA — KÜRATÖR AİLE TAMAMLAMA (web-doğrulamalı uçlar)
+    # Brave updater ailesi: brave-browser #23047 (updates.brave.com/service/update2)
+    # + topluluk kaynakları (go-updater, laptop-updates, laptop-updates-pre).
+    # hosts_derived'da laptop-updates varyantı vardı ama çekirdek Omaha ucu yoktu.
+    # =====================================================================
+    CURATED_FAMILY = {
+        "brave": [
+            "updates.brave.com",        # Omaha update2 ucu (BraveUpdate.exe)
+            "go-updater.brave.com",
+            "laptop-updates.brave.com",
+            "laptop-updates-pre.brave.com",
+        ],
+    }
+    tp3 = db["domains"].setdefault("thirdparty", {})
+    added_cur = 0
+    hd_seen3 = {str(x).lower() for x in db["domains"].get("hosts_derived", [])}
+    for fam, doms in CURATED_FAMILY.items():
+        lst3 = tp3.setdefault(fam, [])
+        seen_tp = {str(x).lower() for x in lst3}
+        for d in doms:
+            dl = d.lower()
+            if dl in seen_tp or dl in hd_seen3:
+                continue
+            lst3.append(d)
+            seen_tp.add(dl)
+            added_cur += 1
+    print(f"   küratör aile: +{added_cur} (Brave updater Omaha ailesi)")
+
+    # =====================================================================
     # 4) AŞAMA — svchost grup bankası tam set
     # =====================================================================
     print("\n=== AŞAMA 4: svchost grup bankası ===")
@@ -280,10 +309,6 @@ def main():
     print(f"  TOPLAM bilgi     {tot:,}")
 
 
-if __name__ == "__main__":
-    main()
-
-
 # ---------------------------------------------------------------------------
 # x8 SONRAKI AŞAMA (iz_x8 çalıştırıldığında biter): registry temizliği
 # ---------------------------------------------------------------------------
@@ -293,3 +318,7 @@ def reg_cleanup(db):
     before = len(db["registry"])
     db["registry"] = [r for r in db["registry"] if not rf.reg_deny(r)]
     return before - len(db["registry"])
+
+
+if __name__ == "__main__":
+    main()

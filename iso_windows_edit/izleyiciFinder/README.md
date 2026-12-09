@@ -123,3 +123,23 @@ data/izleyici_db.json  bilgi bankası v2.1.0 (928 servis · 1.540 görev ·
 > nordvpn/expressvpn/hp/vnc/openvpn/whatsapp/slack/telegram/netflix/surfshark/qualcomm/
 > gigabyte — her aile servis/görev girişleri + repo sayılarıyla; güvenlik bileşenleri
 > (SecurityHealth Run girişi gibi) 'dokunma' korumasıyla asla ezilmez.
+
+**x9 MD-GAP + HİJYEN ONARIMI (486.173 -> 1.076.964 kan emici)**:
+> Kullanıcı denetimi: "md'mizdeki BÜTÜN repolar indirilip analiz edildi mi?" —
+> cevap: 73 repo HİÇ taranmamıştı (Sycnex/Windows10Debloater, W4RH4WK, win10script,
+> tron, Optimize-Offline, Winhance-unutmamıştı..., MicroWin, nano11, WinToolbox...).
+> x9 bunları taradı (+18.652 bulgu) VE üç sistemik kusuru onardı:
+> 1) **DOC_DOMAINS hijyen hatası**: eski filtre microsoft.com/google.com/adobe.com/
+>    nvidia.com/... TÜM alt alanlarını reddediyordu → vortex-win.data.microsoft.com
+>    gibi çekirdek uçlar 153k-repo maratonunda SİLSİLEŞİP düşmüştü. Aileler
+>    BARE_ONLY'ye taşındı (çıplak form reddi, alt alan serbest) → *.microsoft.com
+>    1.368 uç kanona girdi. 480 liste-taşıyıcı repo yeniden tarandı (+3.95M bulgu).
+> 2) **Yetim hosts listeleri**: iz_hosts.py'nin indirdiği 14 gerçek liste (WSB
+>    spy/extra/update, 1Hosts, notracking, hagezi...) bulgu hattına hiç
+>    dönüştürülmemişti → hosts_to_findings.py (hosts/dnsmasq/adblock/unbound/
+>    proxifier-joker/düz-liste formatları) — notracking 250k + 1Hosts 202k domain.
+> 3) **Dosya filtresi**: .txt/.list uzantılı liste dosyaları (WSB data/hosts/spy.txt
+>    gibi) hiç taranmıyordu → ad/yol token filtresi eklendi.
+> + Küratör Brave Omaha ailesi (updates.brave.com — brave-browser #23047 doğrulamalı).
+> Kanon: 1.057.045 alan adı · 4.811 servis · 4.568 görev · 6.877 sürücü ·
+> DB 37.7MB — GOD döngüsü 1.076.964/0-100 -> 0/100-100 (dogrula exit 0).
