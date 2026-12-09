@@ -78,6 +78,37 @@ def evidence_ranked_markers() -> List[tuple]:
 
 
 # ---------------------------------------------------------------------------
+# v2.2 evidence-calibrated weights
+# ---------------------------------------------------------------------------
+import math as _math
+
+
+def family_weight(family: str) -> float:
+    """Corpus-calibrated prior for a family: log-scaled evidence.
+
+    weight = 0.30 + 0.12 * log10(1 + evidence_repos), clamped to [0.30, 0.92].
+    A family seen in 5,000 repos (rsa_blob-class) lands ~0.75; a family
+    seen in 50 repos lands ~0.50; unseen families floor at 0.30.
+    Reflects how reliably a marker implies the family in the wild —
+    the rarer the signal, the weaker the prior.
+    """
+    ev = family_evidence(family)
+    if ev <= 0:
+        return 0.30
+    w = 0.30 + 0.12 * _math.log10(1 + ev)
+    return min(0.92, max(0.30, w))
+
+
+def family_confidence(family: str, marker: str = "") -> float:
+    """Final calibrated confidence for a KB marker hit: the family
+    prior, boosted by the marker's specificity (longer, rarer markers
+    are stronger evidence)."""
+    prior = family_weight(family)
+    spec = min(0.20, max(0.0, (len(marker) - 6) / 60.0))  # 6..18+ chars
+    return min(0.97, prior + spec)
+
+
+# ---------------------------------------------------------------------------
 # techniques
 # ---------------------------------------------------------------------------
 def technique_info(signal: str) -> Optional[dict]:
