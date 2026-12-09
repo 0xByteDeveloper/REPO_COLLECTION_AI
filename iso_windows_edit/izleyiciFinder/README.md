@@ -104,3 +104,11 @@ data/izleyici_db.json  bilgi bankası v2.1.0 (928 servis · 1.540 görev ·
   hosts/domain çekimi → IOC çıkarımı) + FAZ-5 derin kod analizi.
 - Domain listeleri: WindowsSpyBlocker tabanlı (spy/extra/update setleri) +
   derin analiz hosts-türetilmiş set.
+
+**x7 ÜÇÜNCÜ-PARTİ AİLE KATMANI (22 -> 52 aile)**:
+> Tier-2 maraton agregatından (153.255 repo · 1.14B satır · 5.95M bulgu) GERÇEK
+> provenance ile madencilik: asus/skype/amazon/ccleaner/lenovo/dell/samsung/razer/
+> logitech/steelseries/rustdesk/tailscale/msi/realtek/avast/avg/malwarebytes/norton/
+> nordvpn/expressvpn/hp/vnc/openvpn/whatsapp/slack/telegram/netflix/surfshark/qualcomm/
+> gigabyte — her aile servis/görev girişleri + repo sayılarıyla; güvenlik bileşenleri
+> (SecurityHealth Run girişi gibi) 'dokunma' korumasıyla asla ezilmez.

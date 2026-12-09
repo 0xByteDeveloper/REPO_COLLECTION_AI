@@ -24,7 +24,7 @@ static void print_help() {
         "  kernel minifilterler + DB-dışı alarm, MDM/Azure AD kaydı, DLL enjeksiyon\n"
         "  kanalları (AppInit/LSA/yazdırma), DNS (NRPT/DoH/WPAD), olay yönlendirme\n"
         "  (WEC/Sysmon), MITM kök sertifikaları + GDID sınıfı 17 kimlik + 43 port +\n"
-        "  22 üçüncü-parti telemetri ailesi.\n"
+        "  52 üçüncü-parti telemetri ailesi.\n"
         "\nKOMUTLAR\n"
         "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
         "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
