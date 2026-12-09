@@ -50,10 +50,7 @@ std::string to_lower(std::string s) {
 
 } // namespace
 
-void register_family_generated() {
-#if VMD_HAS_PARTI1_SIGS
-
-    VMD_METRIC("generated.registry_keys", "generated", 1.2f, {
+    static void mb_generated_registry_keys(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         int n = 0;
         for (const char* k : gParti1RegistryKeys) {
@@ -71,9 +68,9 @@ void register_family_generated() {
         Evidence e; e.detail = "Windows kanalı (parti beslemesi)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("generated.artifact_files", "generated", 1.0f, {
+    static void mb_generated_artifact_files(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         int n = 0;
         for (const char* f : gParti1ArtifactFiles) {
@@ -96,9 +93,9 @@ void register_family_generated() {
         Evidence e; e.detail = "Windows kanalı (parti beslemesi)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("generated.process_names", "generated", 1.0f, {
+    static void mb_generated_process_names(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         std::vector<std::string> comms;
         if (DIR* d = opendir("/proc")) {
@@ -126,9 +123,9 @@ void register_family_generated() {
         Evidence e; e.detail = "Windows: snapshot D2 (parti beslemesi)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("generated.mac_prefixes", "generated", 0.9f, {
+    static void mb_generated_mac_prefixes(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         std::vector<std::string> ifs = {"eth0", "ens3", "enp0s3", "enp0s2", "ens2", "wlan0", "ens18"};
         for (const std::string& i : ifs) {
@@ -149,9 +146,9 @@ void register_family_generated() {
         Evidence e; e.detail = "Windows: GetAdaptersInfo D2 (parti beslemesi)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("generated.disk_models", "generated", 0.8f, {
+    static void mb_generated_disk_models(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         std::vector<std::string> devs = {"sda", "sdb", "vda", "vdb", "nvme0n1", "xvda"};
         for (const std::string& d : devs) {
@@ -172,9 +169,9 @@ void register_family_generated() {
         Evidence e; e.detail = "Windows: STORAGE_QUERY D2 (parti beslemesi)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("generated.vendor_strings", "generated", 1.3f, {
+    static void mb_generated_vendor_strings(MetricResult& r, const MetricContext& ctx) {
         // CPUID hipervizör imzasını parti bulgusu tablosuyla karşılaştır (veri-eşlikli cpuid).
 #if defined(VMD_ARCH_X86)
         int c[4] = {0, 0, 0, 0};
@@ -204,7 +201,22 @@ void register_family_generated() {
 #else
         r.status = ObsStatus::Unavailable;
 #endif
-    });
+    }
+
+void register_family_generated() {
+#if VMD_HAS_PARTI1_SIGS
+
+    VMD_METRIC_FN("generated.registry_keys", "generated", 1.2f, mb_generated_registry_keys);
+
+    VMD_METRIC_FN("generated.artifact_files", "generated", 1.0f, mb_generated_artifact_files);
+
+    VMD_METRIC_FN("generated.process_names", "generated", 1.0f, mb_generated_process_names);
+
+    VMD_METRIC_FN("generated.mac_prefixes", "generated", 0.9f, mb_generated_mac_prefixes);
+
+    VMD_METRIC_FN("generated.disk_models", "generated", 0.8f, mb_generated_disk_models);
+
+    VMD_METRIC_FN("generated.vendor_strings", "generated", 1.3f, mb_generated_vendor_strings);
 
 #endif // VMD_HAS_PARTI1_SIGS
 }

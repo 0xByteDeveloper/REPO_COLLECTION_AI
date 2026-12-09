@@ -26,8 +26,7 @@ std::string read_file_str(const char* path, size_t cap = 65536) {
 
 } // namespace
 
-void register_family_kernel() {
-    VMD_METRIC("kernel.cpuinfo_hypervisor_flag", "kernel", 1.4f, {
+    static void mb_kernel_cpuinfo_hypervisor_flag(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         const std::string ci = read_file_str("/proc/cpuinfo");
         const bool has = ci.find("hypervisor") != std::string::npos;  // bayrak sütununda
@@ -42,9 +41,9 @@ void register_family_kernel() {
         Evidence e; e.detail = "Linux kanalı (Windows: CPUID ailesi karşılığı)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("kernel.debugger_enabled", "kernel", 1.0f, {
+    static void mb_kernel_debugger_enabled(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         // VMP deseni: KdDebuggerEnabled/KdDebuggerNotPresent (SharedUserData + NtQSI).
         // D2: NtQuerySystemInformation(SystemKernelDebuggerInformation) tam gerçekleme.
@@ -54,9 +53,9 @@ void register_family_kernel() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("kernel.hyperv_driver_objects", "kernel", 1.1f, {
+    static void mb_kernel_hyperv_driver_objects(MetricResult& r, const MetricContext& ctx) {
         // parti1 kanıtı: al-khaser AntiVM/HyperV.cpp — \Driver dizininde VMBusHID/vmbus/vmgid/
         // IndirectKmd/HyperVideo/hyperkbd; \GLOBAL?? içinde VMBUS#/VDRVROOT/VmGenerationCounter/VmGid.
 #if defined(VMD_OS_WINDOWS)
@@ -71,9 +70,9 @@ void register_family_kernel() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("kernel.dmesg_firmware", "kernel", 0.8f, {
+    static void mb_kernel_dmesg_firmware(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         // dmesg'de hypervisor/qemu/vmware başlangıç izleri (DMESG kısıtını gerektirir).
         const std::string d = read_file_str("/dev/kmsg");
@@ -94,7 +93,16 @@ void register_family_kernel() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Linux kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
+
+void register_family_kernel() {
+    VMD_METRIC_FN("kernel.cpuinfo_hypervisor_flag", "kernel", 1.4f, mb_kernel_cpuinfo_hypervisor_flag);
+
+    VMD_METRIC_FN("kernel.debugger_enabled", "kernel", 1.0f, mb_kernel_debugger_enabled);
+
+    VMD_METRIC_FN("kernel.hyperv_driver_objects", "kernel", 1.1f, mb_kernel_hyperv_driver_objects);
+
+    VMD_METRIC_FN("kernel.dmesg_firmware", "kernel", 0.8f, mb_kernel_dmesg_firmware);
 }
 
 } // namespace vmd

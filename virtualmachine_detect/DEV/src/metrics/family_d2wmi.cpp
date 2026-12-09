@@ -228,10 +228,7 @@ std::string current_username() {
 
 } // namespace
 
-void register_family_d2wmi() {
-
-    // ---- WMI: Win32_ComputerSystem ------------------------------------------
-    VMD_METRIC("wmi2.cs.manufacturer", "wmi", 1.5f, {
+    static void mb_wmi2_cs_manufacturer(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         auto v = w.query_col(L"SELECT Manufacturer FROM Win32_ComputerSystem",
@@ -263,9 +260,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "WMI ComputerSystem üreticisi";
-    });
+    }
 
-    VMD_METRIC("wmi2.cs.model", "wmi", 1.4f, {
+    static void mb_wmi2_cs_model(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         auto v = w.query_col(L"SELECT Model FROM Win32_ComputerSystem", L"Model");
@@ -295,10 +292,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "WMI ComputerSystem modeli";
-    });
+    }
 
-    // ---- WMI: Win32_BIOS -----------------------------------------------------
-    VMD_METRIC("wmi2.bios.manufacturer", "wmi", 1.4f, {
+    static void mb_wmi2_bios_manufacturer(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         auto v = w.query_col(L"SELECT Manufacturer FROM Win32_BIOS", L"Manufacturer");
@@ -328,10 +324,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "WMI BIOS üreticisi";
-    });
+    }
 
-    // ---- WMI: Win32_BaseBoard ------------------------------------------------
-    VMD_METRIC("wmi2.baseboard.manufacturer", "wmi", 1.3f, {
+    static void mb_wmi2_baseboard_manufacturer(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         auto v = w.query_col(L"SELECT Manufacturer FROM Win32_BaseBoard", L"Manufacturer");
@@ -361,10 +356,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "WMI BaseBoard üreticisi";
-    });
+    }
 
-    // ---- WMI: Win32_DiskDrive -------------------------------------------------
-    VMD_METRIC("wmi2.diskdrive.model", "wmi", 1.4f, {
+    static void mb_wmi2_diskdrive_model(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         auto v = w.query_col(L"SELECT Model FROM Win32_DiskDrive", L"Model");
@@ -414,10 +408,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "WMI/kanal disk modeli";
-    });
+    }
 
-    // ---- WMI: Win32_NetworkAdapter açıklaması + sürücü ------------------------
-    VMD_METRIC("wmi2.netadapter.description", "wmi", 1.3f, {
+    static void mb_wmi2_netadapter_description(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         auto v = w.query_col(L"SELECT Description FROM Win32_NetworkAdapter", L"Description");
@@ -472,10 +465,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "Ağ bağdaştırıcı tanımı/sürücüsü";
-    });
+    }
 
-    // ---- WMI: Win32_NetworkAdapter MAC OUI ------------------------------------
-    VMD_METRIC("wmi2.netadapter.mac", "wmi", 1.3f, {
+    static void mb_wmi2_netadapter_mac(MetricResult& r, const MetricContext& ctx) {
         const char* vm_ouis[] = {
             "00:0C:29", "00:50:56", "00:05:69",           // VMware OUI'leri
             "00:15:5D",                                       // Hyper-V
@@ -539,10 +531,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "Bağdaştırıcı MAC OUI'leri";
-    });
+    }
 
-    // ---- WMI: Win32_PnPEntity ACPI HID ----------------------------------------
-    VMD_METRIC("wmi2.pnp.acpi_hid", "wmi", 1.4f, {
+    static void mb_wmi2_pnp_acpi_hid(MetricResult& r, const MetricContext& ctx) {
         // VM ACPI HID'leri: QEMU0002 (QEMU fallback RTC), VMW0001 (VMware VMCI),
         // VBOX0001, XEN0001... (PNP öneki gerçek donanımda da geçer — sayılmaz)
 #if defined(VMD_OS_WINDOWS)
@@ -601,10 +592,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "ACPI cihaz HID'leri";
-    });
+    }
 
-    // ---- WMI: PCI satıcı kimlikleri -------------------------------------------
-    VMD_METRIC("wmi2.pnp.pci_ven", "wmi", 1.4f, {
+    static void mb_wmi2_pnp_pci_ven(MetricResult& r, const MetricContext& ctx) {
         // 0x15ad VMware, 0x80EE VBox, 0x1B36 QEMU q35, 0x1AF4 virtio, 0x1237 i440fx QEMU
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
@@ -660,10 +650,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "PCI satıcı kimlikleri";
-    });
+    }
 
-    // ---- WMI: Win32_Service VM hizmetleri -------------------------------------
-    VMD_METRIC("wmi2.service.vm", "wmi", 1.3f, {
+    static void mb_wmi2_service_vm(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         auto v = w.query_col(L"SELECT Name FROM Win32_Service", L"Name");
@@ -716,10 +705,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "VM hizmet/modülleri";
-    });
+    }
 
-    // ---- WMI: Win32_VideoController --------------------------------------------
-    VMD_METRIC("wmi2.video.name", "wmi", 1.3f, {
+    static void mb_wmi2_video_name(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         auto v = w.query_col(L"SELECT Name FROM Win32_VideoController", L"Name");
@@ -766,10 +754,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "Video denetleyici adı";
-    });
+    }
 
-    // ---- Kanal 9: GetUserNameA --------------------------------------------------
-    VMD_METRIC("wmi2.username.vm", "wmi", 1.1f, {
+    static void mb_wmi2_username_vm(MetricResult& r, const MetricContext& ctx) {
         const char* vm_users[] = {"vagrant", "sandbox", "malware", "user", "malware-analysis",
                                   "virus", "john", "currentuser", "pc", "test"};
 #if defined(VMD_OS_WINDOWS)
@@ -815,11 +802,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "Bilinen VM kullanıcı adları";
-    });
+    }
 
-    // ---- Kanal 8: süreç anlık görüntüsü + parti beslemesi ----------------------
-#if VMD_HAS_SIGS_WMI
-    VMD_METRIC("wmi2.process.vm", "wmi", 1.4f, {
+    static void mb_wmi2_process_vm(MetricResult& r, const MetricContext& ctx) {
         auto procs = snapshot_process_names();
         int hits = 0;
         std::string first;
@@ -845,11 +830,9 @@ void register_family_d2wmi() {
             r.status = ObsStatus::Miss;
         }
         r.title = "Süreç anlık görüntüsü (parti beslemeli)";
-    });
-#endif
+    }
 
-    // ---- süreç sayısı (sandbox zayıf sinyali) ------------------------------------
-    VMD_METRIC("wmi2.process.count", "wmi", 0.8f, {
+    static void mb_wmi2_process_count(MetricResult& r, const MetricContext& ctx) {
         auto procs = snapshot_process_names();
         if (procs.empty()) {
             r.status = ObsStatus::Unavailable;
@@ -863,10 +846,9 @@ void register_family_d2wmi() {
             r.status = ObsStatus::Miss;
         }
         r.title = "Süreç sayısı eşiği";
-    });
+    }
 
-    // ---- bilinen VM makine adları -------------------------------------------------
-    VMD_METRIC("wmi2.computername.vm", "wmi", 0.8f, {
+    static void mb_wmi2_computername_vm(MetricResult& r, const MetricContext& ctx) {
         const char* vm_names[] = {"sandbox", "malware", "analysis", "virus", "test",
                                   "cuckoo", "vbox", "vmware", "qemu", "sample", "malwarebox"};
 #if defined(VMD_OS_WINDOWS)
@@ -913,10 +895,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "Bilinen VM makine adları";
-    });
+    }
 
-    // ---- thermal bölge yokluğu (VM'lerde çoğunlukla 0) -----------------------------
-    VMD_METRIC("wmi2.thermal.count", "thermal", 0.8f, {
+    static void mb_wmi2_thermal_count(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         size_t cnt = w.query_count(L"SELECT * FROM Win32_TemperatureProbe");
@@ -944,10 +925,9 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "Thermal bölge sayısı";
-    });
+    }
 
-    // ---- batarya yokluğu (masaüstü VM'lerde tipik) ---------------------------------
-    VMD_METRIC("wmi2.battery.absent", "thermal", 0.8f, {
+    static void mb_wmi2_battery_absent(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         WmiSession w;
         size_t cnt = w.query_count(L"SELECT * FROM Win32_Battery");
@@ -974,7 +954,61 @@ void register_family_d2wmi() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "Batarya/pil varlığı";
-    });
+    }
+
+void register_family_d2wmi() {
+
+    // ---- WMI: Win32_ComputerSystem ------------------------------------------
+    VMD_METRIC_FN("wmi2.cs.manufacturer", "wmi", 1.5f, mb_wmi2_cs_manufacturer);
+
+    VMD_METRIC_FN("wmi2.cs.model", "wmi", 1.4f, mb_wmi2_cs_model);
+
+    // ---- WMI: Win32_BIOS -----------------------------------------------------
+    VMD_METRIC_FN("wmi2.bios.manufacturer", "wmi", 1.4f, mb_wmi2_bios_manufacturer);
+
+    // ---- WMI: Win32_BaseBoard ------------------------------------------------
+    VMD_METRIC_FN("wmi2.baseboard.manufacturer", "wmi", 1.3f, mb_wmi2_baseboard_manufacturer);
+
+    // ---- WMI: Win32_DiskDrive -------------------------------------------------
+    VMD_METRIC_FN("wmi2.diskdrive.model", "wmi", 1.4f, mb_wmi2_diskdrive_model);
+
+    // ---- WMI: Win32_NetworkAdapter açıklaması + sürücü ------------------------
+    VMD_METRIC_FN("wmi2.netadapter.description", "wmi", 1.3f, mb_wmi2_netadapter_description);
+
+    // ---- WMI: Win32_NetworkAdapter MAC OUI ------------------------------------
+    VMD_METRIC_FN("wmi2.netadapter.mac", "wmi", 1.3f, mb_wmi2_netadapter_mac);
+
+    // ---- WMI: Win32_PnPEntity ACPI HID ----------------------------------------
+    VMD_METRIC_FN("wmi2.pnp.acpi_hid", "wmi", 1.4f, mb_wmi2_pnp_acpi_hid);
+
+    // ---- WMI: PCI satıcı kimlikleri -------------------------------------------
+    VMD_METRIC_FN("wmi2.pnp.pci_ven", "wmi", 1.4f, mb_wmi2_pnp_pci_ven);
+
+    // ---- WMI: Win32_Service VM hizmetleri -------------------------------------
+    VMD_METRIC_FN("wmi2.service.vm", "wmi", 1.3f, mb_wmi2_service_vm);
+
+    // ---- WMI: Win32_VideoController --------------------------------------------
+    VMD_METRIC_FN("wmi2.video.name", "wmi", 1.3f, mb_wmi2_video_name);
+
+    // ---- Kanal 9: GetUserNameA --------------------------------------------------
+    VMD_METRIC_FN("wmi2.username.vm", "wmi", 1.1f, mb_wmi2_username_vm);
+
+    // ---- Kanal 8: süreç anlık görüntüsü + parti beslemesi ----------------------
+#if VMD_HAS_SIGS_WMI
+    VMD_METRIC_FN("wmi2.process.vm", "wmi", 1.4f, mb_wmi2_process_vm);
+#endif
+
+    // ---- süreç sayısı (sandbox zayıf sinyali) ------------------------------------
+    VMD_METRIC_FN("wmi2.process.count", "wmi", 0.8f, mb_wmi2_process_count);
+
+    // ---- bilinen VM makine adları -------------------------------------------------
+    VMD_METRIC_FN("wmi2.computername.vm", "wmi", 0.8f, mb_wmi2_computername_vm);
+
+    // ---- thermal bölge yokluğu (VM'lerde çoğunlukla 0) -----------------------------
+    VMD_METRIC_FN("wmi2.thermal.count", "thermal", 0.8f, mb_wmi2_thermal_count);
+
+    // ---- batarya yokluğu (masaüstü VM'lerde tipik) ---------------------------------
+    VMD_METRIC_FN("wmi2.battery.absent", "thermal", 0.8f, mb_wmi2_battery_absent);
 
 } // register_family_d2wmi
 

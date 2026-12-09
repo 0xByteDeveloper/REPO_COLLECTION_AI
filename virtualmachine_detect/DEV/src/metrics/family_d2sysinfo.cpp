@@ -133,10 +133,7 @@ std::vector<std::string> list_dir(const char* dir) {
 
 } // namespace
 
-void register_family_d2sysinfo() {
-
-    // ---- Kanal 4: NtQuerySystemInformation — çekirdek hata ayıklayıcı ----------
-    VMD_METRIC("sys2.ntqsi.debugger", "kernel", 1.2f, {
+    static void mb_sys2_ntqsi_debugger(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         typedef LONG (WINAPI *PFN_NtQuerySystemInformation)(int, PVOID, ULONG, PULONG);
         HMODULE nt = GetModuleHandleA("ntdll.dll");
@@ -169,10 +166,9 @@ void register_family_d2sysinfo() {
         Evidence e; e.detail = "Windows NT kanalı (NtQSI)"; e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "NtQSI çekirdek hata ayıklayıcısı";
-    });
+    }
 
-    // ---- Kanal 5: VMware VMXh backdoor (SEH) ------------------------------------
-    VMD_METRIC("sys2.vmxh.backdoor", "hypercall", 1.8f, {
+    static void mb_sys2_vmxh_backdoor(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS) && (defined(VMD_ARCH_X86) || defined(VMD_HAVE_MASM))
         if (vmxh_backdoor_probe()) {
             r.status = ObsStatus::Hit;
@@ -187,10 +183,9 @@ void register_family_d2sysinfo() {
         e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "VMware VMXh backdoor (SEH)";
-    });
+    }
 
-    // ---- Kanal 10: nesne dizinleri — Hyper-V / vmci / vbox ----------------------
-    VMD_METRIC("sys2.objectdir.hyperv", "kernel", 1.3f, {
+    static void mb_sys2_objectdir_hyperv(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         // NtQueryDirectoryObject ile "\" kökünde / \KernelObjects içinde Hyper-V adları
         typedef struct _UNI { USHORT Length; USHORT MaxLen; PWCHAR Buffer; } UNI;
@@ -266,10 +261,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "Nesne dizini Hyper-V/vmci/vbox";
-    });
+    }
 
-    // ---- VM sürücü kapısı (Windows cihaz yolu) -----------------------------------
-    VMD_METRIC("sys2.driver.open", "kernel", 1.4f, {
+    static void mb_sys2_driver_open(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         const char* kDev[] = {"\\\\.\\VBoxDrv", "\\\\.\\VBoxGuest", "\\\\.\\VMCI",
                               "\\\\.\\vmci", "\\\\.\\VBoxMouse", "\\\\.\\HGFS"};
@@ -296,10 +290,9 @@ void register_family_d2sysinfo() {
         Evidence e; e.detail = "Windows cihaz yolu kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "VM sürücü cihaz kapısı";
-    });
+    }
 
-    // ---- Kanal 7: IOCTL_STORAGE_QUERY_PROPERTY (bus tipi + seri) -----------------
-    VMD_METRIC("sys2.storage.query", "disk", 1.5f, {
+    static void mb_sys2_storage_query(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         HANDLE h = CreateFileA("\\\\.\\PhysicalDrive0", 0,
                                FILE_SHARE_READ | FILE_SHARE_WRITE, nullptr,
@@ -366,10 +359,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "Depolama sorgu özelliği (bus/seri)";
-    });
+    }
 
-    // ---- Depolama seri numarası ----------------------------------------------------
-    VMD_METRIC("sys2.storage.serial", "disk", 1.2f, {
+    static void mb_sys2_storage_serial(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         // VBox seri kalıbı "VB" + hex; VMware "VMware-"; bazı QEMU'lar boş.
         HANDLE h = CreateFileA("\\\\.\\PhysicalDrive0", 0,
@@ -430,10 +422,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "Depolama seri numarası kalıbı";
-    });
+    }
 
-    // ---- Kanal 6: GetAdaptersInfo — DHCP/bağdaştırıcı öznitelikleri --------------
-    VMD_METRIC("sys2.adapters.info", "mac", 1.2f, {
+    static void mb_sys2_adapters_info(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         // GetAdaptersInfo: VM NIC açıklamaları + DHCP sunucu adı (NAT ağları).
         ULONG sz = 0;
@@ -493,10 +484,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "GetAdaptersInfo bağdaştırıcılar";
-    });
+    }
 
-    // ---- uptime eşiği (sandbox yeni açılmış) ----------------------------------------
-    VMD_METRIC("sys2.uptime.low", "sandbox", 0.9f, {
+    static void mb_sys2_uptime_low(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         ULONGLONG ms = GetTickCount64();
         if (ms < 30ULL * 60ULL * 1000ULL) {
@@ -523,10 +513,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "Sistem açılış süresi eşiği";
-    });
+    }
 
-    // ---- bellek eşiği ---------------------------------------------------------------
-    VMD_METRIC("sys2.mem.small", "sandbox", 0.7f, {
+    static void mb_sys2_mem_small(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         MEMORYSTATUSEX ms{};
         ms.dwLength = sizeof ms;
@@ -559,10 +548,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "Bellek boyutu eşiği";
-    });
+    }
 
-    // ---- çekirdek sayısı eşiği ---------------------------------------------------------
-    VMD_METRIC("sys2.cpu.cores_low", "sandbox", 0.7f, {
+    static void mb_sys2_cpu_cores_low(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         SYSTEM_INFO si{};
         GetSystemInfo(&si);
@@ -587,10 +575,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "Çekirdek sayısı eşiği";
-    });
+    }
 
-    // ---- KVM/hipervizör ana makine modülleri (Linux) -----------------------------------
-    VMD_METRIC("sys2.hypervisor_host_modules", "kernel", 1.4f, {
+    static void mb_sys2_hypervisor_host_modules(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         const std::string md = read_file_str("/proc/modules");
         const char* kHv[] = {"kvm_intel", "kvm_amd", "kvm", "vmw_vmci", "vboxdrv"};
@@ -614,10 +601,9 @@ void register_family_d2sysinfo() {
         Evidence e; e.detail = "Linux modül kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "Hipervizör ana makine modülleri";
-    });
+    }
 
-    // ---- /proc/cpuinfo hypervisor bayrağı (çapraz doğrulama) -----------------------------
-    VMD_METRIC("sys2.cpuinfo_hypervisor_flag", "kernel", 1.4f, {
+    static void mb_sys2_cpuinfo_hypervisor_flag(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         const std::string ci = read_file_str("/proc/cpuinfo");
         if (ci.empty()) {
@@ -635,10 +621,9 @@ void register_family_d2sysinfo() {
         Evidence e; e.detail = "Linux kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "cpuinfo hypervisor bayrağı (çapraz doğrulama)";
-    });
+    }
 
-    // ---- paylaşılan klasör bağlantıları --------------------------------------------------
-    VMD_METRIC("sys2.shared_folders", "artifacts", 1.4f, {
+    static void mb_sys2_shared_folders(MetricResult& r, const MetricContext& ctx) {
         // VBox: vboxsf; VMware: vmhgfs/HGFS; Parallels: prl_fs; QEMU: virtiofs/9p
 #if defined(VMD_OS_WINDOWS)
         const char* kDrives[] = {"Z:", "Y:", "X:"};
@@ -682,10 +667,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "Paylaşılan klasör bağlantıları";
-    });
+    }
 
-    // ---- konteyner/docker (analiz kabuğu) --------------------------------------------------
-    VMD_METRIC("sys2.container", "sandbox", 1.1f, {
+    static void mb_sys2_container(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         bool hit = false;
         std::string why;
@@ -721,10 +705,9 @@ void register_family_d2sysinfo() {
         Evidence e; e.detail = "Linux konteyner kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "Konteyner/docker ortamı";
-    });
+    }
 
-    // ---- virtio aygıtları (kanal 10 devamı) --------------------------------------------------
-    VMD_METRIC("sys2.dev.virtio", "kernel", 1.3f, {
+    static void mb_sys2_dev_virtio(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         int hits = 0;
         std::string first;
@@ -749,10 +732,9 @@ void register_family_d2sysinfo() {
         Evidence e; e.detail = "Linux virtio kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "virtio aygıtları";
-    });
+    }
 
-    // ---- süreç cmdline'ında VM sunucu süreçleri (host bakışı) ----------------------------------
-    VMD_METRIC("sys2.process.qemu_host", "processes", 1.3f, {
+    static void mb_sys2_process_qemu_host(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         // Bu süreç bir VM WORKSTATION/konuk ise: qemu-system/vmrun/vmware-vmx süreçleri
         // görülmez; HOST ise görülür — iki durum da "sanallaştırma ortamı" kanıtıdır.
@@ -792,10 +774,9 @@ void register_family_d2sysinfo() {
         Evidence e; e.detail = "Linux /proc kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "Sanallaştırıcı sunucu süreçleri";
-    });
+    }
 
-    // ---- Gölge tablo: madt/fadt çokluğu? (ACPI dengesi) ---------------------------------------
-    VMD_METRIC("sys2.io_delay_skew", "timing", 0.8f, {
+    static void mb_sys2_io_delay_skew(MetricResult& r, const MetricContext& ctx) {
         // Basit gecikme farkı: /proc/self/stat'ın utime+stime ölçümü yerine
         // çekirdek sayısı × uptime normalize — zayıf, timing ailesi çapraz kanalı.
 #if defined(VMD_OS_LINUX)
@@ -821,10 +802,9 @@ void register_family_d2sysinfo() {
         r.status = ObsStatus::Unavailable;
 #endif
         r.title = "Ölü VM kalıbı (yük/açılış dengesi)";
-    });
+    }
 
-    // ---- guest agent dosyaları (artifacts kanalı, VM araçları) ------------------------
-    VMD_METRIC("sys2.dev.guest_agents", "artifacts", 1.3f, {
+    static void mb_sys2_dev_guest_agents(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         const char* kFiles[] = {
             "C:\\Program Files\\VMware\\VMware Tools\\VMtoolsd.exe",
@@ -876,10 +856,9 @@ void register_family_d2sysinfo() {
         }
 #endif
         r.title = "Konuk aracı dosyaları";
-    });
+    }
 
-    // ---- CPU steal time (hipervizör çevrim hırsızlığı — bulut VM kanıtı) ----------------
-    VMD_METRIC("sys2.cpu_steal_time", "timing", 1.2f, {
+    static void mb_sys2_cpu_steal_time(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         // /proc/stat: cpu satırının 9. alanı (guest nice sonrası) steal'dir;
         // steal > 0 → başka VM'in çevrimi bu sanal CPU'dan çalınıyor.
@@ -905,7 +884,66 @@ void register_family_d2sysinfo() {
         Evidence e; e.detail = "Linux /proc/stat kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
         r.title = "CPU steal time";
-    });
+    }
+
+void register_family_d2sysinfo() {
+
+    // ---- Kanal 4: NtQuerySystemInformation — çekirdek hata ayıklayıcı ----------
+    VMD_METRIC_FN("sys2.ntqsi.debugger", "kernel", 1.2f, mb_sys2_ntqsi_debugger);
+
+    // ---- Kanal 5: VMware VMXh backdoor (SEH) ------------------------------------
+    VMD_METRIC_FN("sys2.vmxh.backdoor", "hypercall", 1.8f, mb_sys2_vmxh_backdoor);
+
+    // ---- Kanal 10: nesne dizinleri — Hyper-V / vmci / vbox ----------------------
+    VMD_METRIC_FN("sys2.objectdir.hyperv", "kernel", 1.3f, mb_sys2_objectdir_hyperv);
+
+    // ---- VM sürücü kapısı (Windows cihaz yolu) -----------------------------------
+    VMD_METRIC_FN("sys2.driver.open", "kernel", 1.4f, mb_sys2_driver_open);
+
+    // ---- Kanal 7: IOCTL_STORAGE_QUERY_PROPERTY (bus tipi + seri) -----------------
+    VMD_METRIC_FN("sys2.storage.query", "disk", 1.5f, mb_sys2_storage_query);
+
+    // ---- Depolama seri numarası ----------------------------------------------------
+    VMD_METRIC_FN("sys2.storage.serial", "disk", 1.2f, mb_sys2_storage_serial);
+
+    // ---- Kanal 6: GetAdaptersInfo — DHCP/bağdaştırıcı öznitelikleri --------------
+    VMD_METRIC_FN("sys2.adapters.info", "mac", 1.2f, mb_sys2_adapters_info);
+
+    // ---- uptime eşiği (sandbox yeni açılmış) ----------------------------------------
+    VMD_METRIC_FN("sys2.uptime.low", "sandbox", 0.9f, mb_sys2_uptime_low);
+
+    // ---- bellek eşiği ---------------------------------------------------------------
+    VMD_METRIC_FN("sys2.mem.small", "sandbox", 0.7f, mb_sys2_mem_small);
+
+    // ---- çekirdek sayısı eşiği ---------------------------------------------------------
+    VMD_METRIC_FN("sys2.cpu.cores_low", "sandbox", 0.7f, mb_sys2_cpu_cores_low);
+
+    // ---- KVM/hipervizör ana makine modülleri (Linux) -----------------------------------
+    VMD_METRIC_FN("sys2.hypervisor_host_modules", "kernel", 1.4f, mb_sys2_hypervisor_host_modules);
+
+    // ---- /proc/cpuinfo hypervisor bayrağı (çapraz doğrulama) -----------------------------
+    VMD_METRIC_FN("sys2.cpuinfo_hypervisor_flag", "kernel", 1.4f, mb_sys2_cpuinfo_hypervisor_flag);
+
+    // ---- paylaşılan klasör bağlantıları --------------------------------------------------
+    VMD_METRIC_FN("sys2.shared_folders", "artifacts", 1.4f, mb_sys2_shared_folders);
+
+    // ---- konteyner/docker (analiz kabuğu) --------------------------------------------------
+    VMD_METRIC_FN("sys2.container", "sandbox", 1.1f, mb_sys2_container);
+
+    // ---- virtio aygıtları (kanal 10 devamı) --------------------------------------------------
+    VMD_METRIC_FN("sys2.dev.virtio", "kernel", 1.3f, mb_sys2_dev_virtio);
+
+    // ---- süreç cmdline'ında VM sunucu süreçleri (host bakışı) ----------------------------------
+    VMD_METRIC_FN("sys2.process.qemu_host", "processes", 1.3f, mb_sys2_process_qemu_host);
+
+    // ---- Gölge tablo: madt/fadt çokluğu? (ACPI dengesi) ---------------------------------------
+    VMD_METRIC_FN("sys2.io_delay_skew", "timing", 0.8f, mb_sys2_io_delay_skew);
+
+    // ---- guest agent dosyaları (artifacts kanalı, VM araçları) ------------------------
+    VMD_METRIC_FN("sys2.dev.guest_agents", "artifacts", 1.3f, mb_sys2_dev_guest_agents);
+
+    // ---- CPU steal time (hipervizör çevrim hırsızlığı — bulut VM kanıtı) ----------------
+    VMD_METRIC_FN("sys2.cpu_steal_time", "timing", 1.2f, mb_sys2_cpu_steal_time);
 
 } // register_family_d2sysinfo
 

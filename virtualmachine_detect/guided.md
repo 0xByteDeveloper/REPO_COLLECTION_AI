@@ -294,3 +294,33 @@ AŞAMA 3 — koruma motoru taslağı ('en koruyucu' projeye geçiş hazırlığ�
    zaten 2000 kayıtlı — 2001..4000 işlenir) + feed_dev.py + elle kazıma + defter satırı.
 3. D2'de Windows derleme doğrulaması (MSVC/clang-cl yoksa MinGW çapraz derleyici) + vmd_guard.dll
    inject provası (Madde 2.1).
+
+## 21. D2 Tur Raporu (2026-12-10 — emir yerine getirildi + zincir sürücüler)
+
+**Madde 1 (§20-1) — 12 Windows kanalı GERÇEKLENDİ → 101 metrik:**
+`family_d2firmware.cpp` (17: RSMB ham SMBIOS çözümleyici tip0/1/2/3 + RSDT/FIRM ACPI OEM),
+`family_d2wmi.cpp` (17: WMI COM oturumu ComputerSystem/BIOS/BaseBoard/DiskDrive/NIC/PnP-PCI/
+Service/Video + GetUserNameA + Toolhelp32 süreçler + thermal/batarya + parti beslemeli süreç listesi),
+`family_d2sysinfo.cpp` (19: NtQSI KernelDebugger, VMXh backdoor 0x5658 SEH [x86 satıriçi + x64
+MASM `vmd_backdoor_x64.asm`], NtQueryDirectoryObject Hyper-V, GetAdaptersInfo, IOCTL_STORAGE bus/
+seri, sürücü kapısı \\.\VBoxDrv|VMCI, uptime/bellek/çekirdek eşikleri, paylaşılan klasörler,
+konteyner/docker, virtio, KVM host modülleri, cpuinfo hypervisor çapraz doğrulaması, guest-agent
+dosyaları, CPU steal time, ölü-VM yük dengesi). Test 8/8 (eşik >=100 metrik); canlı koşum:
+karar VIRTUAL_MACHINE, skor 0.780, 9 aile kanıtı (bu kutu KVM konteyneri: vda+virtio_net+
+kataShared/virtiofs/.dockerenv+cpuinfo bayrağı...). Kanıt disiplini korundu: her metrik
+Evidence::source taşıyor (pafish/al-khaser/VMAware/ZanderChang:712 VMXh, Leksa667:991 DSDT...).
+
+**Madde 2 (§20-2) — Parti 2 + zincir sürücüler (kullanıcı emri: oturum kapanmaz):**
+`parti_loop.sh` partileri zincirler (parti bitince feed_dev.py → derleme → test → GitHub push →
+sonraki 2000'lik otomatik); `push_loop.sh` ~10 dakikada bir PROGRESS.md + push (fetch+rebase
+uyumlu). Parti-2 koşusu sürerken D2 kodlaması paralel yürüdü (aynı oturum).
+
+**Madde 3 (§20-3) — Windows derleme doğrulaması:** yerel MinGW kurulamadı (root yok) →
+GitHub Actions iş akışı `vmd-windows-build` (ilammy/msvc-dev-cmd + Ninja + MSVC x64 + MASM;
+WMI/iphlpapi otomatik bağlı). İlk iki koşu jeneratör sorunuyla düştü, üçüncü koşu izleniyor.
+vmd_guard.dll inject provası Windows CI'e D3 kuyruğuna bırakıldı (MSVC ortamında
+rundll32 provası iş akışına eklenecek).
+
+**Sonraki emir (D3):** (1) parti_loop zincirini izle (hedef 60.676), her partide feed + defter
+satırı otomatik; (2) yanlış-pozitif matrisi (Aşama 3-2) — gerçek donanım Miss oranları;
+(3) DUVAR derinleştirme (xiangu sanallaştırılmış gövde) + inject provası CI'da.

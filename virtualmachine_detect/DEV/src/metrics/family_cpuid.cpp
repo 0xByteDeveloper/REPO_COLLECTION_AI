@@ -79,8 +79,7 @@ void append_hit(MetricResult& r, const std::string& detail, const char* repo, in
 
 } // namespace
 
-void register_family_cpuid() {
-    VMD_METRIC("cpuid.hv_leaf", "cpuid", 1.5f, {
+    static void mb_cpuid_hv_leaf(MetricResult& r, const MetricContext& ctx) {
         int c[4] = {0, 0, 0, 0};
         if (!raw_cpuid(0x40000000u, 0, c)) { r.status = ObsStatus::Unavailable; }
         else {
@@ -101,9 +100,9 @@ void register_family_cpuid() {
                 e.weight = 1; r.evidence.push_back(e);
             }
         }
-    });
+    }
 
-    VMD_METRIC("cpuid.ecx31_hypervisor_bit", "cpuid", 1.2f, {
+    static void mb_cpuid_ecx31_hypervisor_bit(MetricResult& r, const MetricContext& ctx) {
         int c[4] = {0, 0, 0, 0};
         if (!raw_cpuid(1u, 0, c)) { r.status = ObsStatus::Unavailable; }
         else if (c[2] & (1 << 31)) {
@@ -117,9 +116,9 @@ void register_family_cpuid() {
             r.status = ObsStatus::Miss;
             Evidence e; e.detail = "ECX bit31=0"; e.weight = 1; r.evidence.push_back(e);
         }
-    });
+    }
 
-    VMD_METRIC("cpuid.brand_string", "cpuid", 1.0f, {
+    static void mb_cpuid_brand_string(MetricResult& r, const MetricContext& ctx) {
         int c[4] = {0, 0, 0, 0};
         char brand[49];
         std::memset(brand, 0, sizeof brand);
@@ -143,9 +142,9 @@ void register_family_cpuid() {
                 r.evidence.push_back(e);
             }
         }
-    });
+    }
 
-    VMD_METRIC("cpuid.hv_leaf_size", "cpuid", 0.6f, {
+    static void mb_cpuid_hv_leaf_size(MetricResult& r, const MetricContext& ctx) {
         int c[4] = {0, 0, 0, 0};
         if (!raw_cpuid(0x40000000u, 0, c)) { r.status = ObsStatus::Unavailable; }
         else {
@@ -155,7 +154,16 @@ void register_family_cpuid() {
                            "manual:IgorKorkin/HypervisorsDetection", 5);
             } else { r.status = ObsStatus::Miss; }
         }
-    });
+    }
+
+void register_family_cpuid() {
+    VMD_METRIC_FN("cpuid.hv_leaf", "cpuid", 1.5f, mb_cpuid_hv_leaf);
+
+    VMD_METRIC_FN("cpuid.ecx31_hypervisor_bit", "cpuid", 1.2f, mb_cpuid_ecx31_hypervisor_bit);
+
+    VMD_METRIC_FN("cpuid.brand_string", "cpuid", 1.0f, mb_cpuid_brand_string);
+
+    VMD_METRIC_FN("cpuid.hv_leaf_size", "cpuid", 0.6f, mb_cpuid_hv_leaf_size);
 }
 
 } // namespace vmd

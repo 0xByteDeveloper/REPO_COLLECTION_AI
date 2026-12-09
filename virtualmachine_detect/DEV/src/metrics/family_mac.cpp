@@ -36,8 +36,7 @@ const Oui kOuis[] = {
 
 } // namespace
 
-void register_family_mac() {
-    VMD_METRIC("mac.oui_prefix", "mac", 1.2f, {
+    static void mb_mac_oui_prefix(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         // /sys/class/net/*/address — konuk Linux'ta canlı kanal.
         const std::vector<std::string> ifs = {"eth0", "ens3", "enp0s3", "enp0s2", "ens2",
@@ -65,7 +64,10 @@ void register_family_mac() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows: GetAdaptersInfo D2"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
+
+void register_family_mac() {
+    VMD_METRIC_FN("mac.oui_prefix", "mac", 1.2f, mb_mac_oui_prefix);
 }
 
 } // namespace vmd

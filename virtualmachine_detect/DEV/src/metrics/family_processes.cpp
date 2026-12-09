@@ -39,8 +39,7 @@ std::string to_lower(std::string s) {
 
 } // namespace
 
-void register_family_processes() {
-    VMD_METRIC("processes.vm_helpers", "processes", 1.3f, {
+    static void mb_processes_vm_helpers(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         std::vector<std::string> comms;
         if (DIR* d = opendir("/proc")) {
@@ -69,9 +68,9 @@ void register_family_processes() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı D2"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("processes.count_anomaly", "processes", 0.8f, {
+    static void mb_processes_count_anomaly(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         int n = 0;
         if (DIR* d = opendir("/proc")) {
@@ -91,9 +90,9 @@ void register_family_processes() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı D2"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("processes.sandbox_users", "processes", 0.9f, {
+    static void mb_processes_sandbox_users(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         const std::string user = to_lower(read_file_str("/proc/self/status"));
         // Uid satırından kullanıcı adını çekemeyiz; kullanıcıyı /etc/passwd üzerinden yoklarız.
@@ -111,7 +110,14 @@ void register_family_processes() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows: GetUserNameA D2"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
+
+void register_family_processes() {
+    VMD_METRIC_FN("processes.vm_helpers", "processes", 1.3f, mb_processes_vm_helpers);
+
+    VMD_METRIC_FN("processes.count_anomaly", "processes", 0.8f, mb_processes_count_anomaly);
+
+    VMD_METRIC_FN("processes.sandbox_users", "processes", 0.9f, mb_processes_sandbox_users);
 }
 
 } // namespace vmd

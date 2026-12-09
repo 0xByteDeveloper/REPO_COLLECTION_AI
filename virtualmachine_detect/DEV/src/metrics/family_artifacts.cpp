@@ -67,8 +67,7 @@ bool pci_vendor_present(std::string& found) {
 
 } // namespace
 
-void register_family_artifacts() {
-    VMD_METRIC("artifacts.files", "artifacts", 1.2f, {
+    static void mb_artifacts_files(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         int n = 0;
         for (const char* p : kArtifactFiles) {
@@ -83,9 +82,9 @@ void register_family_artifacts() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("artifacts.pci_vendor", "artifacts", 1.1f, {
+    static void mb_artifacts_pci_vendor(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         std::string found;
         if (pci_vendor_present(found)) {
@@ -99,9 +98,9 @@ void register_family_artifacts() {
         Evidence e; e.detail = "Linux kanalı (Windows: setupapi cihaz numaralandırma D2)";
         e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("artifacts.device_handles", "artifacts", 1.1f, {
+    static void mb_artifacts_device_handles(MetricResult& r, const MetricContext& ctx) {
         // parti1 kanıtı: pafish vmware.c vmware_devices() — CreateFile("\\\\.\\HGFS"/"\\\\.\\vmci") başarılı
         // olur. Cihaz adı kanalı: sürücü varlığından bağımsız, doğrudan VM cihazına dokunur.
 #if defined(VMD_OS_WINDOWS)
@@ -123,9 +122,9 @@ void register_family_artifacts() {
         Evidence e; e.detail = "Windows kanalı (pafish cihaz kanalı)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("artifacts.acpi_hardware_ids", "artifacts", 1.2f, {
+    static void mb_artifacts_acpi_hardware_ids(MetricResult& r, const MetricContext& ctx) {
         // parti1 kanıtı: splintersfury/kernel-vm-detection-techniques-by-drivers README vektör 5:
         // ACPI\QEMU0002 (GED — QEMU'ya özgü), ACPI\VMW0001 (VMware/Hyper-V Nesil Sayacı) — gerçek
         // donanımın ACPI ID'inde bu imzalar bulunmaz.
@@ -161,9 +160,9 @@ void register_family_artifacts() {
 #else
         r.status = ObsStatus::Unavailable;
 #endif
-    });
+    }
 
-    VMD_METRIC("artifacts.dmi_files", "artifacts", 0.8f, {
+    static void mb_artifacts_dmi_files(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         const char* paths[] = {"/proc/xen", "/dev/vmmon", "/dev/vboxguest",
                                "/dev/vmblock", "/dev/kvm", "/dev/virtio-ports"};
@@ -181,7 +180,18 @@ void register_family_artifacts() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Linux kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
+
+void register_family_artifacts() {
+    VMD_METRIC_FN("artifacts.files", "artifacts", 1.2f, mb_artifacts_files);
+
+    VMD_METRIC_FN("artifacts.pci_vendor", "artifacts", 1.1f, mb_artifacts_pci_vendor);
+
+    VMD_METRIC_FN("artifacts.device_handles", "artifacts", 1.1f, mb_artifacts_device_handles);
+
+    VMD_METRIC_FN("artifacts.acpi_hardware_ids", "artifacts", 1.2f, mb_artifacts_acpi_hardware_ids);
+
+    VMD_METRIC_FN("artifacts.dmi_files", "artifacts", 0.8f, mb_artifacts_dmi_files);
 }
 
 } // namespace vmd

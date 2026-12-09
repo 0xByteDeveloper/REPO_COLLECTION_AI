@@ -287,10 +287,7 @@ void scan_acpi_windows(AcpiScan& s) {
 
 } // namespace
 
-void register_family_d2firmware() {
-
-    // ---- SMBIOS (RSMB) ailesi: DMI alan başına metrik ------------------------
-    VMD_METRIC("fw2.rsmb.sys_vendor", "firmware", 1.6f, {
+    static void mb_fw2_rsmb_sys_vendor(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -311,9 +308,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS sistem üreticisi";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.product_name", "firmware", 1.6f, {
+    static void mb_fw2_rsmb_product_name(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -333,9 +330,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS ürün adı";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.product_version", "firmware", 0.9f, {
+    static void mb_fw2_rsmb_product_version(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -355,9 +352,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS ürün sürümü";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.product_serial", "firmware", 1.2f, {
+    static void mb_fw2_rsmb_product_serial(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -384,9 +381,9 @@ void register_family_d2firmware() {
             }
         }
         r.title = "RSMB/SMBIOS seri numarası kalıbı";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.uuid", "firmware", 1.1f, {
+    static void mb_fw2_rsmb_uuid(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -406,9 +403,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS UUID öneki";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.product_sku", "firmware", 0.8f, {
+    static void mb_fw2_rsmb_product_sku(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -428,9 +425,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS ürün SKU'su";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.bios_vendor", "firmware", 1.5f, {
+    static void mb_fw2_rsmb_bios_vendor(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -450,9 +447,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS BIOS üreticisi";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.bios_version", "firmware", 1.0f, {
+    static void mb_fw2_rsmb_bios_version(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -472,9 +469,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS BIOS sürümü";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.bios_date", "firmware", 1.2f, {
+    static void mb_fw2_rsmb_bios_date(MetricResult& r, const MetricContext& ctx) {
         // Bilinen VM BIOS tarihleri: VBox 12/01/2006, QEMU/SeaBIOS 04/01/2014,
         // Hyper-V 01/01/2007?, VMware sanal BIOS eski sabit tarihler.
 #if defined(VMD_OS_LINUX)
@@ -504,9 +501,9 @@ void register_family_d2firmware() {
             }
         }
         r.title = "BIOS yayın tarihi (VM sabitleri)";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.board_vendor", "firmware", 1.3f, {
+    static void mb_fw2_rsmb_board_vendor(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -526,9 +523,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS anakart üreticisi";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.board_name", "firmware", 1.2f, {
+    static void mb_fw2_rsmb_board_name(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -548,9 +545,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS anakart adı";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.board_asset", "firmware", 1.0f, {
+    static void mb_fw2_rsmb_board_asset(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -570,9 +567,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS varlık etiketi";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.chassis_vendor", "firmware", 1.2f, {
+    static void mb_fw2_rsmb_chassis_vendor(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         DmiInfo d = load_dmi_windows();
 #elif defined(VMD_OS_LINUX)
@@ -592,9 +589,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS kasa üreticisi";
-    });
+    }
 
-    VMD_METRIC("fw2.rsmb.chassis_type", "firmware", 0.7f, {
+    static void mb_fw2_rsmb_chassis_type(MetricResult& r, const MetricContext& ctx) {
         // Tip-3 kasa tipi baytı: VBox/QEMU "Other"(1) / "Virtual"(?) — gerçek
         // donanım genelde Desktop(3)/Notebook(9)/Tower(4) der; 1 zayıf sinyal.
 #if defined(VMD_OS_WINDOWS)
@@ -616,10 +613,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "RSMB/SMBIOS kasa tipi baytı";
-    });
+    }
 
-    // ---- ACPI kanalları: RSDT/DSDT OEM + FIRM -------------------------------
-    VMD_METRIC("fw2.rsdt.oem_id", "firmware", 1.4f, {
+    static void mb_fw2_rsdt_oem_id(MetricResult& r, const MetricContext& ctx) {
         AcpiScan s;
 #if defined(VMD_OS_LINUX)
         scan_acpi_linux(s);
@@ -639,9 +635,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "ACPI RSDT OEM kimliği";
-    });
+    }
 
-    VMD_METRIC("fw2.dsdt.oem_markers", "firmware", 1.3f, {
+    static void mb_fw2_dsdt_oem_markers(MetricResult& r, const MetricContext& ctx) {
         AcpiScan s;
 #if defined(VMD_OS_LINUX)
         scan_acpi_linux(s);
@@ -665,9 +661,9 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "ACPI DSDT OEM/markaları";
-    });
+    }
 
-    VMD_METRIC("fw2.firm_table", "firmware", 1.1f, {
+    static void mb_fw2_firm_table(MetricResult& r, const MetricContext& ctx) {
         // FIRM sağlayıcısı: VirtualBox/Bochs eski BIOS bloklarında bulunur ve
         // gövdede "VirtualBox"/"Bochs" dizilerini taşır (Windows专 kanal).
         AcpiScan s;
@@ -693,7 +689,45 @@ void register_family_d2firmware() {
             r.status = ObsStatus::Miss;
         }
         r.title = "FIRM tablosu imzaları";
-    });
+    }
+
+void register_family_d2firmware() {
+
+    // ---- SMBIOS (RSMB) ailesi: DMI alan başına metrik ------------------------
+    VMD_METRIC_FN("fw2.rsmb.sys_vendor", "firmware", 1.6f, mb_fw2_rsmb_sys_vendor);
+
+    VMD_METRIC_FN("fw2.rsmb.product_name", "firmware", 1.6f, mb_fw2_rsmb_product_name);
+
+    VMD_METRIC_FN("fw2.rsmb.product_version", "firmware", 0.9f, mb_fw2_rsmb_product_version);
+
+    VMD_METRIC_FN("fw2.rsmb.product_serial", "firmware", 1.2f, mb_fw2_rsmb_product_serial);
+
+    VMD_METRIC_FN("fw2.rsmb.uuid", "firmware", 1.1f, mb_fw2_rsmb_uuid);
+
+    VMD_METRIC_FN("fw2.rsmb.product_sku", "firmware", 0.8f, mb_fw2_rsmb_product_sku);
+
+    VMD_METRIC_FN("fw2.rsmb.bios_vendor", "firmware", 1.5f, mb_fw2_rsmb_bios_vendor);
+
+    VMD_METRIC_FN("fw2.rsmb.bios_version", "firmware", 1.0f, mb_fw2_rsmb_bios_version);
+
+    VMD_METRIC_FN("fw2.rsmb.bios_date", "firmware", 1.2f, mb_fw2_rsmb_bios_date);
+
+    VMD_METRIC_FN("fw2.rsmb.board_vendor", "firmware", 1.3f, mb_fw2_rsmb_board_vendor);
+
+    VMD_METRIC_FN("fw2.rsmb.board_name", "firmware", 1.2f, mb_fw2_rsmb_board_name);
+
+    VMD_METRIC_FN("fw2.rsmb.board_asset", "firmware", 1.0f, mb_fw2_rsmb_board_asset);
+
+    VMD_METRIC_FN("fw2.rsmb.chassis_vendor", "firmware", 1.2f, mb_fw2_rsmb_chassis_vendor);
+
+    VMD_METRIC_FN("fw2.rsmb.chassis_type", "firmware", 0.7f, mb_fw2_rsmb_chassis_type);
+
+    // ---- ACPI kanalları: RSDT/DSDT OEM + FIRM -------------------------------
+    VMD_METRIC_FN("fw2.rsdt.oem_id", "firmware", 1.4f, mb_fw2_rsdt_oem_id);
+
+    VMD_METRIC_FN("fw2.dsdt.oem_markers", "firmware", 1.3f, mb_fw2_dsdt_oem_markers);
+
+    VMD_METRIC_FN("fw2.firm_table", "firmware", 1.1f, mb_fw2_firm_table);
 
 } // register_family_d2firmware
 

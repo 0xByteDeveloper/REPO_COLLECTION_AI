@@ -38,8 +38,7 @@ std::string hex(unsigned long long v) {
 
 } // namespace
 
-void register_family_descriptor() {
-    VMD_METRIC("descriptor.sidt_base", "descriptor", 1.0f, {
+    static void mb_descriptor_sidt_base(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_ARCH_X86)
         const Dtr d = read_idtr();
         // Kural (red pill): gerçek donanımda IDT tabanı üst bellek bölgesinde; VM'lerde ötelenmiş.
@@ -54,9 +53,9 @@ void register_family_descriptor() {
 #else
         r.status = ObsStatus::Unavailable;
 #endif
-    });
+    }
 
-    VMD_METRIC("descriptor.sgdt_base", "descriptor", 0.8f, {
+    static void mb_descriptor_sgdt_base(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_ARCH_X86)
         const Dtr d = read_gdtr();
         const unsigned long long base = d.base;
@@ -70,9 +69,9 @@ void register_family_descriptor() {
 #else
         r.status = ObsStatus::Unavailable;
 #endif
-    });
+    }
 
-    VMD_METRIC("descriptor.ldt", "descriptor", 0.9f, {
+    static void mb_descriptor_ldt(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_ARCH_X86)
         const Sel s = read_ldt();
         if (s.val != 0) {  // gerçek Windows/Linux'ta LDT seçici = 0 (TebWindows kullanmıyor)
@@ -85,9 +84,9 @@ void register_family_descriptor() {
 #else
         r.status = ObsStatus::Unavailable;
 #endif
-    });
+    }
 
-    VMD_METRIC("descriptor.tr", "descriptor", 0.7f, {
+    static void mb_descriptor_tr(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_ARCH_X86)
         const Sel s = read_tr();
         const int v = s.val;
@@ -102,7 +101,16 @@ void register_family_descriptor() {
 #else
         r.status = ObsStatus::Unavailable;
 #endif
-    });
+    }
+
+void register_family_descriptor() {
+    VMD_METRIC_FN("descriptor.sidt_base", "descriptor", 1.0f, mb_descriptor_sidt_base);
+
+    VMD_METRIC_FN("descriptor.sgdt_base", "descriptor", 0.8f, mb_descriptor_sgdt_base);
+
+    VMD_METRIC_FN("descriptor.ldt", "descriptor", 0.9f, mb_descriptor_ldt);
+
+    VMD_METRIC_FN("descriptor.tr", "descriptor", 0.7f, mb_descriptor_tr);
 }
 
 } // namespace vmd

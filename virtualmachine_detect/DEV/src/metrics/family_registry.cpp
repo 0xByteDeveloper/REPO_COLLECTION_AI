@@ -77,8 +77,7 @@ bool reg_key_exists(const char* subkey) {
 
 } // namespace
 
-void register_family_registry() {
-    VMD_METRIC("registry.services", "registry", 1.3f, {
+    static void mb_registry_services(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         int n = 0;
         for (const char* k : kServiceKeys) {
@@ -93,9 +92,9 @@ void register_family_registry() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("registry.bios_fields", "registry", 1.1f, {
+    static void mb_registry_bios_fields(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         const char* marks[] = {"VMware", "VMW", "VBox", "VirtualBox", "innotek",
                                "QEMU", "Xen", "Parallels", "Bochs", "Hyper-V"};
@@ -117,9 +116,9 @@ void register_family_registry() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("registry.scsi_identifier", "registry", 0.9f, {
+    static void mb_registry_scsi_identifier(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         // pafish: HARDWARE\DEVICEMAP\Scsi\...\Identifier → "VBOX"/"VMWARE"/"QEMU" disk modeli
         const char* marks[] = {"VBOX", "VMWARE", "QEMU", "VIRTIO"};
@@ -144,9 +143,9 @@ void register_family_registry() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("registry.default_ttl", "registry", 0.9f, {
+    static void mb_registry_default_ttl(MetricResult& r, const MetricContext& ctx) {
         // parti1 kanıtı: SherbekjonDev/vmdetect check_ttl — DefaultTTL=64 Windows'ta Linux izi.
 #if defined(VMD_OS_WINDOWS)
         std::string v;
@@ -170,7 +169,16 @@ void register_family_registry() {
         Evidence e; e.detail = "Windows kanalı (vmdetect TTL)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
+
+void register_family_registry() {
+    VMD_METRIC_FN("registry.services", "registry", 1.3f, mb_registry_services);
+
+    VMD_METRIC_FN("registry.bios_fields", "registry", 1.1f, mb_registry_bios_fields);
+
+    VMD_METRIC_FN("registry.scsi_identifier", "registry", 0.9f, mb_registry_scsi_identifier);
+
+    VMD_METRIC_FN("registry.default_ttl", "registry", 0.9f, mb_registry_default_ttl);
 }
 
 } // namespace vmd

@@ -36,8 +36,7 @@ std::string trim(const std::string& s) {
 
 } // namespace
 
-void register_family_disk() {
-    VMD_METRIC("disk.model", "disk", 1.2f, {
+    static void mb_disk_model(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         std::vector<std::string> devs = {"sda", "sdb", "vda", "vdb", "nvme0n1", "xvda", "hd0"};
         for (const std::string& d : devs) {
@@ -59,9 +58,9 @@ void register_family_disk() {
         Evidence e; e.detail = "Windows: STORAGE_PROPERTY_QUERY D2"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("disk.virtio_driver", "disk", 1.0f, {
+    static void mb_disk_virtio_driver(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         // virtio_blk sürücüsü modül listesindeyse disk virtio kanalındandır (KVM/QEMU imzası).
         const std::string md = read_file_str("/proc/modules");
@@ -81,9 +80,9 @@ void register_family_disk() {
         Evidence e; e.detail = "Windows: cihaz sürücü adları D2"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("disk.scsi_hosts", "disk", 0.7f, {
+    static void mb_disk_scsi_hosts(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         // /sys/class/scsi_host/host*/proc_name: "vmw_pvscsi"/"ata_piix"/"virtio"
         for (int h = 0; h < 8; ++h) {
@@ -101,7 +100,14 @@ void register_family_disk() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
+
+void register_family_disk() {
+    VMD_METRIC_FN("disk.model", "disk", 1.2f, mb_disk_model);
+
+    VMD_METRIC_FN("disk.virtio_driver", "disk", 1.0f, mb_disk_virtio_driver);
+
+    VMD_METRIC_FN("disk.scsi_hosts", "disk", 0.7f, mb_disk_scsi_hosts);
 }
 
 } // namespace vmd

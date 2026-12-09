@@ -46,6 +46,9 @@ private:
 
 // VMD_METRIC("cpuid.vendor", "cpuid", 1.4f, { ...gövde... });
 // Gövdede MetricResult r hazır kurulur; kanıt source'ları Evidence::source'ta verilir.
+// DİKKAT (MSVC): önişlemci yönergesi (#if/#endif) makro ARGÜMANI içinde GEÇERSİZDİR —
+// GCC bunu uzantı olarak yutar, MSVC reddeder. Platform koşullu gövdeler için
+// VMD_METRIC_FN biçimini kullan: gövde adı verilen statik fonksiyona taşınır.
 #define VMD_METRIC(id_str, family_str, w, ...)                                           \
     [[maybe_unused]] static const bool VMD_CAT(vmd_reg_, __LINE__) = MetricRegistry::get().add(           \
         id_str, family_str, (w), [](const vmd::MetricContext& ctx) -> MetricResult {     \
@@ -53,6 +56,19 @@ private:
             MetricResult r;                                                             \
             r.id = id_str; r.family = family_str; r.weight = (w);                        \
             __VA_ARGS__;                                                                \
+            return r;                                                                   \
+        })
+
+// MSVC-güvenli biçim: gövde, statik bir yardımcı fonksiyonda yaşar (yönergeler
+// normal fonksiyon gövdesinde serbest); kayıt tek satırlık çağrıdır:
+//   static void mb_<ad>(MetricResult& r, const MetricContext& ctx) { ...#if... }
+//   VMD_METRIC_FN("id", "aile", ağırlıkf, mb_<ad>);
+#define VMD_METRIC_FN(id_str, family_str, w, fn)                                         \
+    [[maybe_unused]] static const bool VMD_CAT(vmd_reg2_, __LINE__) = MetricRegistry::get().add(           \
+        id_str, family_str, (w), [](const vmd::MetricContext& ctx) -> MetricResult {     \
+            MetricResult r;                                                             \
+            r.id = id_str; r.family = family_str; r.weight = (w);                        \
+            fn(r, ctx);                                                                 \
             return r;                                                                   \
         })
 

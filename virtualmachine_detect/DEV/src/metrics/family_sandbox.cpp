@@ -25,8 +25,7 @@ std::string read_file_str(const char* path) {
 
 } // namespace
 
-void register_family_sandbox() {
-    VMD_METRIC("sandbox.uptime", "sandbox", 1.0f, {
+    static void mb_sandbox_uptime(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         const std::string up = read_file_str("/proc/uptime");
         const double s = up.empty() ? -1.0 : std::atof(up.c_str());
@@ -42,9 +41,9 @@ void register_family_sandbox() {
         Evidence e; e.detail = "Windows: GetTickCount64 < 0xAFE64 (pafish) D2"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("sandbox.ram_size", "sandbox", 0.8f, {
+    static void mb_sandbox_ram_size(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         const std::string mi = read_file_str("/proc/meminfo");
         const size_t p = mi.find("MemTotal:");
@@ -61,9 +60,9 @@ void register_family_sandbox() {
         Evidence e; e.detail = "Windows: GlobalMemoryStatusEx D2"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("sandbox.module_path", "sandbox", 0.9f, {
+    static void mb_sandbox_module_path(MetricResult& r, const MetricContext& ctx) {
         // parti1 kanıtı: pafish gensandbox.c gensandbox_path() — yolda SAMPLE/VIRUS/SANDBOX geçiyor.
 #if defined(VMD_OS_LINUX)
         char path[512] = {};
@@ -85,9 +84,9 @@ void register_family_sandbox() {
         Evidence e; e.detail = "Windows: GetModuleFileNameA (pafish) D2"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("sandbox.headless_mouse", "sandbox", 0.7f, {
+    static void mb_sandbox_headless_mouse(MetricResult& r, const MetricContext& ctx) {
         // 300 ms içinde hiç fare/kbd kesmesi gelmiyorsa (Linux: /proc/interrupts karşılaştır)
         // çok kısa süreli istasyon — bilgisayar odaklı sezgi; gürültülü → düşük ağırlık.
 #if defined(VMD_OS_LINUX)
@@ -105,7 +104,16 @@ void register_family_sandbox() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows: GetCursorPos D2"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
+
+void register_family_sandbox() {
+    VMD_METRIC_FN("sandbox.uptime", "sandbox", 1.0f, mb_sandbox_uptime);
+
+    VMD_METRIC_FN("sandbox.ram_size", "sandbox", 0.8f, mb_sandbox_ram_size);
+
+    VMD_METRIC_FN("sandbox.module_path", "sandbox", 0.9f, mb_sandbox_module_path);
+
+    VMD_METRIC_FN("sandbox.headless_mouse", "sandbox", 0.7f, mb_sandbox_headless_mouse);
 }
 
 } // namespace vmd
