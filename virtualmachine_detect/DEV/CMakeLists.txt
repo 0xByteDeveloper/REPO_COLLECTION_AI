@@ -23,6 +23,9 @@ add_library(vmd_core STATIC
     src/metrics/family_kernel.cpp
     src/metrics/family_sandbox.cpp
     src/metrics/family_generated.cpp
+    src/metrics/family_d2firmware.cpp
+    src/metrics/family_d2wmi.cpp
+    src/metrics/family_d2sysinfo.cpp
     src/wall/wall.cpp
     src/harden/obfuscate.cpp
     src/harden/crc.cpp
@@ -47,4 +50,14 @@ add_test(NAME engine-smoke COMMAND vmd_test)
 # Windows özel: /DYNAMICBASE /NXCOMPAT; sürüm kaynağı (D2).
 if (MSVC)
     target_compile_options(vmd_core PUBLIC /W4)
+    target_compile_definitions(vmd_core PUBLIC _WIN32_WINNT=0x0A00 WINVER=0x0A00)
+    # VMXh backdoor (MSVC x64): MASM çevirisi + VMD_HAVE_MASM
+    enable_language(ASM_MASM)
+    target_sources(vmd_core PRIVATE src/metrics/vmd_backdoor_x64.asm)
+    target_compile_definitions(vmd_core PRIVATE VMD_HAVE_MASM=1)
+    target_link_libraries(vmd_core PUBLIC ole32 oleaut32 wbemuuid iphlpapi advapi32)
+elseif (WIN32)
+    # MinGW: COM/WMI + iphlpapi; _WIN32_WINNT gereksinimi
+    target_compile_definitions(vmd_core PUBLIC _WIN32_WINNT=0x0A00 WINVER=0x0A00)
+    target_link_libraries(vmd_core PUBLIC ole32 oleaut32 wbemuuid iphlpapi ws2_32)
 endif()

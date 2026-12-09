@@ -1,0 +1,31 @@
+name: vmd-windows-build
+# DEV (virtualmachine_detect/DEV) Windows derleme doğrulaması — D2 madde 3.
+# MSVC x64 + MASM backdoor; her push'ta DEV değiştiyse koşar.
+on:
+  push:
+    paths:
+      - "virtualmachine_detect/DEV/**"
+      - ".github/workflows/vmd-windows.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure (MSVC x64)
+        run: cmake -S virtualmachine_detect/DEV -B build -G "Visual Studio 17 2022" -A x64
+
+      - name: Build (Release)
+        run: cmake --build build --config Release
+
+      - name: Test (engine smoke — Windows kanalları canlı)
+        run: |
+          cd build
+          ctest -C Release --output-on-failure
+
+      - name: vmd_scan çıktısı (kanıt)
+        if: always()
+        run: |
+          .\build\Release\vmd_scan.exe

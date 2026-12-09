@@ -61,9 +61,15 @@ if git diff --cached --quiet 2>/dev/null; then
     exit 0
 fi
 git commit -q -m "$MSG"
-if GIT_TERMINAL_PROMPT=0 git -c credential.helper=/home/z/my-project/scripts/git_cred.sh push origin main 2>/dev/null; then
-    echo "[sync_push] OK: $MSG"
-else
-    echo "[sync_push] PUSH BAŞARISIZ (rebase retry gerekir)"
-    exit 2
-fi
+# uzak başka otomasyonla sürekli ilerliyor → fetch+rebase+push döngüsü
+for i in 1 2 3 4 5 6; do
+    git -c credential.helper=/home/z/my-project/scripts/git_cred.sh fetch --filter=blob:none origin main 2>/dev/null
+    git rebase origin/main >/dev/null 2>&1
+    if GIT_TERMINAL_PROMPT=0 git -c credential.helper=/home/z/my-project/scripts/git_cred.sh push origin main 2>/dev/null; then
+        echo "[sync_push] OK (deneme $i): $MSG"
+        exit 0
+    fi
+    sleep 10
+done
+echo "[sync_push] PUSH BAŞARISIZ (6 deneme)"
+exit 2

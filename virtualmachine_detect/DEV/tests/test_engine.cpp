@@ -17,7 +17,7 @@ int main() {
     vmd::Engine eng;
     const vmd::ScanReport rep = eng.run();
 
-    CHECK(rep.results.size() >= 40, "motor >= 40 metrik koştu (aileler kayıtlı)");
+    CHECK(rep.results.size() >= 100, "motor >= 100 metrik koştu (D2 hedefi)");
     CHECK(rep.score >= 0.0f && rep.score <= 1.0f, "skor [0,1] aralığında");
     CHECK(rep.elapsed_ms >= 0.0, "süre ölçüldü");
     CHECK(!vmd::format_console(rep).empty(), "konsol raporu üretildi");
