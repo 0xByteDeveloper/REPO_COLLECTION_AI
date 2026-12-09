@@ -4,7 +4,7 @@
    "ddddocr",
    "DdddOcr"
   ],
-  "evidence_repos": 103,
+  "evidence_repos": 104,
   "example_repos": [
    "NaiboWang/EasySpider",
    "sml2h3/ddddocr",
@@ -81,7 +81,7 @@
    "visid_incap",
    "incap_ses"
   ],
-  "evidence_repos": 175,
+  "evidence_repos": 178,
   "example_repos": [
    "D4Vinci/Scrapling",
    "soxoj/maigret",
@@ -96,7 +96,7 @@
    "kpsdk",
    "x-kpsdk-ct"
   ],
-  "evidence_repos": 76,
+  "evidence_repos": 77,
   "example_repos": [
    "D4Vinci/Scrapling",
    "seleniumbase/SeleniumBase",
@@ -111,7 +111,7 @@
    "aws-waf",
    "challenge.js"
   ],
-  "evidence_repos": 99,
+  "evidence_repos": 101,
   "example_repos": [
    "EnableSecurity/wafw00f",
    "remorses/playwriter",
@@ -126,7 +126,7 @@
    "cf-turnstile",
    "turnstile.js"
   ],
-  "evidence_repos": 607,
+  "evidence_repos": 612,
   "example_repos": [
    "D4Vinci/Scrapling",
    "Yuan1z0825/nature-skills",
@@ -141,7 +141,7 @@
    "h-captcha",
    "hcaptcha"
   ],
-  "evidence_repos": 587,
+  "evidence_repos": 594,
   "example_repos": [
    "browser-use/browser-use",
    "browser-use/browser-harness",
@@ -156,7 +156,7 @@
    "g-recaptcha",
    "grecaptcha"
   ],
-  "evidence_repos": 1043,
+  "evidence_repos": 1058,
   "example_repos": [
    "browser-use/browser-use",
    "Yuan1z0825/nature-skills",
@@ -211,7 +211,7 @@
   "markers": [
    "altcha"
   ],
-  "evidence_repos": 120,
+  "evidence_repos": 122,
   "example_repos": [
    "dromara/Sa-Token",
    "HIllya51/LunaTranslator",
@@ -226,7 +226,7 @@
    "dxsecurity",
    "r3f"
   ],
-  "evidence_repos": 651,
+  "evidence_repos": 668,
   "example_repos": [
    "WallBreaker2/op",
    "itwanger/PaiAgent",
@@ -241,7 +241,7 @@
    "bmak",
    "akamai"
   ],
-  "evidence_repos": 438,
+  "evidence_repos": 444,
   "example_repos": [
    "TencentCloud/tencentcloud-sdk-go",
    "dr-dumpling/PaperSearch",
@@ -269,7 +269,7 @@
    "yundun",
    "\u4e91\u76fe"
   ],
-  "evidence_repos": 66,
+  "evidence_repos": 68,
   "example_repos": [
    "owl234/ARL-Next",
    "INotGreen/SharpScan",
@@ -283,7 +283,7 @@
    "yidun",
    "\u6613\u76fe"
   ],
-  "evidence_repos": 73,
+  "evidence_repos": 74,
   "example_repos": [
    "WalnutBai/lx-lxwalnut-music-mobile",
    "dromara/ujcms",
@@ -338,7 +338,7 @@
    "grecaptcha.execute",
    "recaptcha/enterprise"
   ],
-  "evidence_repos": 124,
+  "evidence_repos": 126,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "NoahCardoza/CaptchaHarvester",
@@ -352,7 +352,7 @@
    "geetest-v4",
    "gt4"
   ],
-  "evidence_repos": 683,
+  "evidence_repos": 702,
   "example_repos": [
    "78778443/xssplatform",
    "yeximm/Access_wechat_article",
@@ -367,7 +367,7 @@
    "__cf_chl",
    "challenge-platform"
   ],
-  "evidence_repos": 149,
+  "evidence_repos": 150,
   "example_repos": [
    "deanxv/genspark2api",
    "xiaolajiaoyyds/regplatformm",
@@ -435,7 +435,7 @@
   "markers": [
    "rapidocr"
   ],
-  "evidence_repos": 50,
+  "evidence_repos": 52,
   "example_repos": [
    "yujian0815/fnmedia-ext",
    "toolsdk-ai/toolsdk-mcp-registry",
@@ -449,7 +449,7 @@
    "trocr",
    "TrOCR"
   ],
-  "evidence_repos": 17,
+  "evidence_repos": 18,
   "example_repos": [
    "HSSkyBoy/BBZQ",
    "zstar1003/FreeTex",
@@ -503,7 +503,7 @@
    "jigsaw",
    "\u6ed1\u5757"
   ],
-  "evidence_repos": 1740,
+  "evidence_repos": 1757,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -518,7 +518,7 @@
    "\u6587\u5b57\u70b9\u9009",
    "click-captcha"
   ],
-  "evidence_repos": 1080,
+  "evidence_repos": 1096,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -533,7 +533,7 @@
    "\u65cb\u8f6c\u9a8c\u8bc1\u7801",
    "rotcaptcha"
   ],
-  "evidence_repos": 43,
+  "evidence_repos": 44,
   "example_repos": [
    "wenlng/go-captcha",
    "raodv/captcha",
@@ -561,7 +561,7 @@
    "math-captcha",
    "\u8ba1\u7b97\u9a8c\u8bc1\u7801"
   ],
-  "evidence_repos": 49,
+  "evidence_repos": 50,
   "example_repos": [
    "chinabugotech/hutool",
    "mojocn/base64Captcha",
@@ -604,7 +604,7 @@
    "refresh_captcha",
    "captcha_required"
   ],
-  "evidence_repos": 46,
+  "evidence_repos": 48,
   "example_repos": [],
   "source": "func-name mining (Vn+1)"
  },
@@ -673,7 +673,7 @@
    "run_inference",
    "model_predict"
   ],
-  "evidence_repos": 32,
+  "evidence_repos": 33,
   "example_repos": [],
   "source": "func-name mining (Vn+1)"
  }
