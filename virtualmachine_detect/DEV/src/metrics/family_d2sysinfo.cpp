@@ -76,7 +76,7 @@ std::vector<std::string> list_dir(const char* dir) {
 #endif
 
 // ------------------------------------------------------------- VMXh backdoor
-#if defined(VMD_OS_WINDOWS) && defined(VMD_ARCH_X86)
+#if defined(VMD_OS_WINDOWS) && (defined(__i386__) || defined(_M_IX86))
 
   #if defined(_MSC_VER)
   static bool vmxh_backdoor_probe() {

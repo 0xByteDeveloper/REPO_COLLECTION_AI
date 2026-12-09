@@ -6,6 +6,8 @@
 
 #if defined(VMD_ARCH_X86) && !defined(VMD_OS_WINDOWS)
   #include <cpuid.h>   // __get_cpuid_count (GCC)
+#elif defined(VMD_ARCH_X86) && defined(VMD_OS_WINDOWS)
+  #include <intrin.h>  // __cpuidex (MSVC)
 #endif
 
 #if __has_include("generated_signatures.h")
@@ -19,7 +21,9 @@
 #include <cstring>
 #include <string>
 #include <vector>
-#include <dirent.h>
+#if defined(VMD_OS_LINUX)
+  #include <dirent.h>   // POSIX dizin tarama (yalnız Linux eşlenikleri)
+#endif
 
 #if defined(VMD_OS_WINDOWS)
   #include <winreg.h>
