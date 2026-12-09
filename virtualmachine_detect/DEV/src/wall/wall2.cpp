@@ -15,6 +15,7 @@
 #include "vmd/wall2.h"
 #include "vmd/wall.h"
 #include "vmd/harden.h"
+#include "vmd/metric.h"
 
 #include <chrono>
 #include <cstdio>
@@ -282,6 +283,38 @@ bool WallV2::gate(Verdict engine_verdict) {
     if (sample_integrity() != ArmorStatus::Ok) return false;
     if ((probe_count_.load() % 3) == 0) {     // her 3. kapıda debugger sondaleti
         if (probe_debugger() != ArmorStatus::Ok) return false;
+    }
+
+    // D katmanı — kararı zamana yay: sınırda (Suspicious) kararlarda her kapıda
+    // RASTGELE BİR güçlü-aile metriği yeniden koşulur; VM kanıtı görürse kapı iner.
+    // Güçlü aile = VM'e özgü kanıt (cpuid/io_port/firmware/descriptor/...); genel-geçer
+    // aileler (mac/disk/thermal/net/brand) motor kuralı gereği tek başına yetmez —
+    // onlar örnekleme dışı: gerçek konakta tek başına yanılma riski sıfıra iner.
+    if (engine_verdict == Verdict::Suspicious) {
+        auto& all = MetricRegistry::get().all();
+        if (!all.empty()) {
+            static const char* kWeakFam[] = {"mac", "disk", "thermal", "net", "brand"};
+            // kayıt defteri dolana dek birkaç örnekleme dene (kayıt ilk motor koşusunda)
+            for (int tries = 0; tries < 4 && all.size() > 1; ++tries) {
+                const auto& m = all[(wall_rand() + tries * 7) % all.size()];
+                bool weak = false;
+                for (const char* wf : kWeakFam)
+                    if (m.family == wf) weak = true;
+                if (weak) continue;
+                MetricContext ctx;
+                try {
+                    const MetricResult mr = m.fn(ctx);
+                    if (mr.status == ObsStatus::Hit) {
+                        // bağımsız VM kanıtı: motor sınırdaydı, örnek onayladı → kapı iner
+                        return false;
+                    }
+                } catch (...) {
+                    // kanal istisnası: zaten tuzak sinyali — sessiz kapı
+                    return false;
+                }
+                break;   // bir örnek yeter (rastgelelik kapıdan kapıya değişir)
+            }
+        }
     }
 
     // Motor kararı son söz değil: zırh katmanları da oy verir (çok-noktalı karar).
