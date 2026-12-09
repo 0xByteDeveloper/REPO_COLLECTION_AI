@@ -4,7 +4,7 @@
    "ddddocr",
    "DdddOcr"
   ],
-  "evidence_repos": 88,
+  "evidence_repos": 92,
   "example_repos": [
    "NaiboWang/EasySpider",
    "sml2h3/ddddocr",
@@ -20,7 +20,7 @@
    "gt.js",
    "\u6781\u9a8c"
   ],
-  "evidence_repos": 295,
+  "evidence_repos": 302,
   "example_repos": [
    "Yuan1z0825/nature-skills",
    "Jack-Cherish/python-spider",
@@ -35,7 +35,7 @@
    "funcaptcha",
    "arkoselabs"
   ],
-  "evidence_repos": 167,
+  "evidence_repos": 172,
   "example_repos": [
    "sml2h3/ddddocr",
    "3441293738/creatorhub",
@@ -50,7 +50,7 @@
    "__ddg",
    "ddg9"
   ],
-  "evidence_repos": 206,
+  "evidence_repos": 212,
   "example_repos": [
    "D4Vinci/Scrapling",
    "CloakHQ/CloakBrowser",
@@ -66,7 +66,7 @@
    "human-security",
    "px-cdn"
   ],
-  "evidence_repos": 129,
+  "evidence_repos": 138,
   "example_repos": [
    "projectdiscovery/katana",
    "seleniumbase/SeleniumBase",
@@ -81,7 +81,7 @@
    "visid_incap",
    "incap_ses"
   ],
-  "evidence_repos": 164,
+  "evidence_repos": 171,
   "example_repos": [
    "D4Vinci/Scrapling",
    "soxoj/maigret",
@@ -96,7 +96,7 @@
    "kpsdk",
    "x-kpsdk-ct"
   ],
-  "evidence_repos": 72,
+  "evidence_repos": 73,
   "example_repos": [
    "D4Vinci/Scrapling",
    "seleniumbase/SeleniumBase",
@@ -111,7 +111,7 @@
    "aws-waf",
    "challenge.js"
   ],
-  "evidence_repos": 94,
+  "evidence_repos": 97,
   "example_repos": [
    "EnableSecurity/wafw00f",
    "remorses/playwriter",
@@ -126,7 +126,7 @@
    "cf-turnstile",
    "turnstile.js"
   ],
-  "evidence_repos": 571,
+  "evidence_repos": 589,
   "example_repos": [
    "D4Vinci/Scrapling",
    "Yuan1z0825/nature-skills",
@@ -141,7 +141,7 @@
    "h-captcha",
    "hcaptcha"
   ],
-  "evidence_repos": 550,
+  "evidence_repos": 569,
   "example_repos": [
    "browser-use/browser-use",
    "browser-use/browser-harness",
@@ -156,7 +156,7 @@
    "g-recaptcha",
    "grecaptcha"
   ],
-  "evidence_repos": 980,
+  "evidence_repos": 1017,
   "example_repos": [
    "browser-use/browser-use",
    "Yuan1z0825/nature-skills",
@@ -185,7 +185,7 @@
    "friendly-challenge",
    "frc-captcha"
   ],
-  "evidence_repos": 55,
+  "evidence_repos": 58,
   "example_repos": [
    "seleniumbase/SeleniumBase",
    "pk910/PoWFaucet",
@@ -211,7 +211,7 @@
   "markers": [
    "altcha"
   ],
-  "evidence_repos": 111,
+  "evidence_repos": 117,
   "example_repos": [
    "dromara/Sa-Token",
    "HIllya51/LunaTranslator",
@@ -226,7 +226,7 @@
    "dxsecurity",
    "r3f"
   ],
-  "evidence_repos": 585,
+  "evidence_repos": 625,
   "example_repos": [
    "WallBreaker2/op",
    "itwanger/PaiAgent",
@@ -241,7 +241,7 @@
    "bmak",
    "akamai"
   ],
-  "evidence_repos": 391,
+  "evidence_repos": 416,
   "example_repos": [
    "TencentCloud/tencentcloud-sdk-go",
    "dr-dumpling/PaperSearch",
@@ -269,7 +269,7 @@
    "yundun",
    "\u4e91\u76fe"
   ],
-  "evidence_repos": 55,
+  "evidence_repos": 62,
   "example_repos": [
    "owl234/ARL-Next",
    "INotGreen/SharpScan",
@@ -283,7 +283,7 @@
    "yidun",
    "\u6613\u76fe"
   ],
-  "evidence_repos": 63,
+  "evidence_repos": 69,
   "example_repos": [
    "WalnutBai/lx-lxwalnut-music-mobile",
    "dromara/ujcms",
@@ -310,7 +310,7 @@
    "dingxiang",
    "\u9876\u8c61"
   ],
-  "evidence_repos": 32,
+  "evidence_repos": 33,
   "example_repos": [
    "GouGouGit/OpenClaw-Wechat",
    "AaronJny/DeepLearningExamples",
@@ -338,7 +338,7 @@
    "grecaptcha.execute",
    "recaptcha/enterprise"
   ],
-  "evidence_repos": 114,
+  "evidence_repos": 118,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "NoahCardoza/CaptchaHarvester",
@@ -352,7 +352,7 @@
    "geetest-v4",
    "gt4"
   ],
-  "evidence_repos": 593,
+  "evidence_repos": 635,
   "example_repos": [
    "78778443/xssplatform",
    "yeximm/Access_wechat_article",
@@ -367,7 +367,7 @@
    "__cf_chl",
    "challenge-platform"
   ],
-  "evidence_repos": 138,
+  "evidence_repos": 142,
   "example_repos": [
    "deanxv/genspark2api",
    "xiaolajiaoyyds/regplatformm",
@@ -422,7 +422,7 @@
    "captcha-generator",
    "captcha/gen"
   ],
-  "evidence_repos": 69,
+  "evidence_repos": 74,
   "example_repos": [
    "J-Rios/TLG_JoinCaptchaBot",
    "jineshfrancs/CaptchaImageView",
@@ -435,7 +435,7 @@
   "markers": [
    "rapidocr"
   ],
-  "evidence_repos": 45,
+  "evidence_repos": 47,
   "example_repos": [
    "yujian0815/fnmedia-ext",
    "toolsdk-ai/toolsdk-mcp-registry",
@@ -449,7 +449,7 @@
    "trocr",
    "TrOCR"
   ],
-  "evidence_repos": 15,
+  "evidence_repos": 16,
   "example_repos": [
    "HSSkyBoy/BBZQ",
    "zstar1003/FreeTex",
@@ -462,7 +462,7 @@
   "markers": [
    "captcha-trainer"
   ],
-  "evidence_repos": 20,
+  "evidence_repos": 22,
   "example_repos": [
    "kerlomz/captcha_trainer",
    "kerlomz/captcha_platform",
@@ -503,7 +503,7 @@
    "jigsaw",
    "\u6ed1\u5757"
   ],
-  "evidence_repos": 1613,
+  "evidence_repos": 1666,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -518,7 +518,7 @@
    "\u6587\u5b57\u70b9\u9009",
    "click-captcha"
   ],
-  "evidence_repos": 1016,
+  "evidence_repos": 1047,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -547,7 +547,7 @@
    "audio-captcha",
    "\u8bed\u97f3\u9a8c\u8bc1\u7801"
   ],
-  "evidence_repos": 102,
+  "evidence_repos": 106,
   "example_repos": [
    "bailicangdu/vue2-elm",
    "pjialin/py12306",
@@ -561,7 +561,7 @@
    "math-captcha",
    "\u8ba1\u7b97\u9a8c\u8bc1\u7801"
   ],
-  "evidence_repos": 45,
+  "evidence_repos": 46,
   "example_repos": [
    "chinabugotech/hutool",
    "mojocn/base64Captcha",
@@ -575,7 +575,7 @@
    "\u4e2d\u6587\u9a8c\u8bc1\u7801",
    "\u6c49\u5b57\u9a8c\u8bc1\u7801"
   ],
-  "evidence_repos": 51,
+  "evidence_repos": 56,
   "example_repos": [
    "build-admin/buildadmin",
    "DDDMUC/dsh-free-search",
@@ -592,7 +592,7 @@
    "async def solve",
    "solve_captcha"
   ],
-  "evidence_repos": 49,
+  "evidence_repos": 52,
   "example_repos": [],
   "source": "func-name mining (Vn+1)"
  },
@@ -627,7 +627,7 @@
    "get_encrypted_password",
    "getEncryptedPassword"
   ],
-  "evidence_repos": 68,
+  "evidence_repos": 69,
   "example_repos": [],
   "source": "func-name mining (Vn+1)"
  },
@@ -673,7 +673,7 @@
    "run_inference",
    "model_predict"
   ],
-  "evidence_repos": 28,
+  "evidence_repos": 30,
   "example_repos": [],
   "source": "func-name mining (Vn+1)"
  }
