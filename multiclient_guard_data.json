@@ -1,5 +1,5 @@
 {
- "total": 163387,
+ "total": 167628,
  "queries": [
   {
    "job": 34,
@@ -81,6 +81,15 @@
    "total_count": 3617,
    "n": 500,
    "fetched_at": "2026-12-09 11:21"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 920,
+   "n": 920,
+   "fetched_at": "2026-12-09 16:33"
   },
   {
    "job": 31,
@@ -1970,6 +1979,15 @@
    "total_count": 101,
    "n": 101,
    "fetched_at": "2026-12-08 21:09"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 5657,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:31"
   },
   {
    "job": 13,
@@ -3914,6 +3932,15 @@
    "fetched_at": "2026-12-08 21:04"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 1086,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:34"
+  },
+  {
    "job": 12,
    "cat": "cheat",
    "q": "topic:cheating",
@@ -3921,6 +3948,15 @@
    "total_count": 216,
    "n": 216,
    "fetched_at": "2026-12-09 00:06"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 6737,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:32"
   },
   {
    "job": 36,
@@ -4629,6 +4665,15 @@
    "total_count": 1986,
    "n": 300,
    "fetched_at": "2026-12-09 12:46"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 1271,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:36"
   },
   {
    "job": 29,
@@ -7388,23 +7433,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 47099,
-   "bytes": 25360094
+   "repos": 46943,
+   "bytes": 25359989
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 50581,
-   "bytes": 25426263
+   "repos": 50555,
+   "bytes": 25218429
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 51505,
-   "bytes": 25516343
+   "repos": 51104,
+   "bytes": 25511815
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 14202,
-   "bytes": 6407039
+   "repos": 19026,
+   "bytes": 8712679
   }
  ]
 }
