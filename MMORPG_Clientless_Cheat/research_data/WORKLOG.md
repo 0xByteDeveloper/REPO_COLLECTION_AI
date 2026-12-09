@@ -534,3 +534,27 @@ Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-sourc
 - Disk: 2.6G bos (tmp temizligi + zig mingw krizi mingw-g++-posix ile cozuldu, kalici tools_bin/mingwcc)
 - Siradaki oturum: loop devam eder (watchdog + auto_push_loop.sh /tmp'de — sandbox sonu restart gerekir:
   `setsid nohup bash scripts/auto_push_loop.sh &` — script'ler repo'da kayitli)
+
+## Oturum 27c (2026-12-09 19:20) — KALITE DERINLIK + VEKTOR ANALIZI
+
+**Kullanici talimati:** 696 oyun az — daha fazla oyun var; tum partlar bitene kadar kesintisiz; her 10dk push.
+
+### Yapilanlar
+1. **Junk temizligi (kalici)**: uim icindeki substring sizinti coplari (Discord 1179, Rust 1020, data 590, Ultimate 262, Information 246...) JUNK_GAME filtresiyle temizlendi — 2795 kart
+2. **BIRLESIK OYUN ADLARI AYRISTIRILDI**: 'Ragnarok Mobile Minecraft' (32), 'Ragnarok Mobile Fortnite' (21) gibi yapismis etiketler → 512 kart duzeltildi, 432+80+2 ayristirma → sahte oyun sayilari eridi
+3. **VEKTOR-1 (README ters eslestirme, KATI)**: 638 oyun regex'i (kelime-siniri + cift-sinyal: README basligi + repo adi) → 315 baglanti, +1.764 etiket (Roblox +693, OSRS +248, Rust Game +236)
+4. **VEKTOR-2 (repo-adi sinyali)**: 'fivem-cheat', 'ro3emu-server', 'delta-force-cheat' kaliplari → 5.484 kart etiketlendi; yeni oyunlar: Ragnarok Online 3, Deadlock, Schedule I, Fisch, AssaultCube
+5. **VEKTOR-4 (MD bolum basliklari)**: 61 eksik baslik → alias +13 (HIT, Asgard, Legend of Mir 2/3, Ragnarok M Eternal Love...)
+6. **VEKTOR-5 (oyun-bulunamadi 33k README)**: L2J(54), SWG(10), d3b-emu, mir3-zircon sinyalleri → +219 kart
+7. **Yeni oyunlar toplam**: Ragnarok Online 3, Deadlock, Schedule I, Fisch, AssaultCube, HIT, Asgard, Legend of Mir 2, Legend of Mir 3, Dofus Arena
+8. **Sandbox 2. kez repo sildi** → remote klon (protokol isledi)
+
+### Durum
+- Dongu: analyzed 108692/183.024 (ok 78746) | kalan 74332
+- uim: **565 oyun / 130.274 eslesme** — junk'siz GERCEK oyun listesi (onceki 696 sayisi 130+ sahte/junk oyun iceriyordu; temiz sayi 565, eslesme 121.6k→130.3k BUYUDU)
+- Onemli icgoru: oyun SAYISI degil ESLESME KALITESI onemli — junk temizligi sonrasi eslesme sayisi %7 buyudu (121.6k→130.3k), yani ayni repolar artik dogru oyunlara baglaniyor
+
+### Siradaki
+- Loop 74.6k kalana dek surer; her tur merge + build + katman + derle + push otomatik
+- Kalan buyuk vektor: 35k 'oyun-bulunamadi' README'nin gameSummary/bolum bazli derin analizi
+- Part mantigi: her part sonunda WORKLOG + paket
