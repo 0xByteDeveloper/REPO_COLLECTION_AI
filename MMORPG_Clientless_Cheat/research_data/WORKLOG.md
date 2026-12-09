@@ -574,3 +574,42 @@ Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-sourc
 - Kaynaklar tukendi: README baslik/govde, repo-adi, MD bolum, desc, topics, keywords — 7 vektor
 - v1.7 paketler download/'ta (565 oyun, 133.3k eslesme)
 - Siradaki oturum: loop bitir (57k kalan) + yeni dongu bulgularini ayni 7 vektorle isle + part mantigi kesintisiz
+
+## Oturum 27d (2026-12-09 21:05) — UI v1.8 GELISMIS ARAMA + KATEGORI + MD SINIFLANDIRMA
+
+**Kullanici talimati:** (1) 696→565 neden dustu? (2) UIManager gelismis arama + kategori
+secici + modal kategori filtresi, (3) MD'leri kategori bazli dosyalara ayir.
+
+### 1) 696→565 muhasebesi (kanitli)
+- Eski 698'lik listede 55 adet 'CODE:*' arama-artigi oyun sayilmisti (CODE:私服, CODE:挂机,
+  CODE:外挂... her biri ~180 sanal depo) — bunlar GitHub arama sorgu kalintilari, OYUN DEGIL
+- 16 jenerik substring sizintisi: 'Discord'(1179), 'Rust'(1020), 'data'(590), 'Ultimate'(262)...
+  bunlar oyun degil, README icinde gecen jenerik kelimeler
+- 68 birlesik etiket: 'Ragnarok Mobile Minecraft'(32) gibi iki oyunun yapismasi → 512 kart
+  duzeltildi, ayristi; 'Minecraft New World'(22), 'Minecraft Point Blank'(7)...
+- Tera→TERA Online, DNF→Dungeon Fighter Online alias ilelesenler ayri oyun sayilmaktan cikti
+- Karsilik: +84 yeni GERCEK oyun eklendi (OSRS 631, Ragnarok Online 3 192, Deadlock 136,
+  Schedule I 89, Fisch 61, HIT, Asgard, LoM2/3, AssaultCube 193...)
+- NET: 696 gorunum = ~611 gercek + ~85 sahte; bugunki 565 = temiz taban + yeni eklenenler.
+  ESLESME sayisi 121.5k→133.4k BUYUDU — oyun-adedi degil, eslesme kalitesi onemli.
+
+### 2) UI v1.8 (ucltan uca tarayici testi: agent-browser)
+- Canli grid filtre: textbox'a yazdikca 50'lik sayfalar aninda yenilenir (q + cat birlesik)
+- Kategori secici: /api/catcount (16 kategori, oyun/depo sayili) — orn. 'RCE — 299 oyun / 8327 depo'
+- Modal kategori filtresi: Metin2 → Clientless tik → 1167 depodan 4 clientless; '✕ kaldir' butonu
+- Test: metin2+clientless birlikte calisti; DOM testleriyle dogrulandi (50 kart, 4/1167, clear OK)
+
+### 3) embed.py buyuk bug fix
+- cxx_str_literal 180 kolon kesmede ara parcalara sahte \n koyuyordu → gomulu veride
+  'me\nmoryedit', 'dupe\n' gibi bozuk kategori adlari (v1.0'dan beri!). Duzeltildi:
+  sadece son parca satir-sonu tasir. Sayimlar degisti: clientless 76→81 oyun, digerleri duzeldi.
+
+### 4) MD kategori siniflandirmasi (categories/)
+- classify_md_catalog.py: ana katalog MD'sini 16 kategori dosyasina + diger.md'ye ayirdi
+- clientless.md (1030 satir), rce.md (7758), farmbot.md, cheat.md(26k), privateserver.md(12k)...
+  + categories_Readme.md dizini; oyun bolum basliklari korundu
+- 49.535 repo satiri cats'ine gore dagitildi; 186k kategorisiz satir diger.md'de (etiketsiz kartlar)
+
+### Durum
+- Dongu: analyzed 130432/183.024 | kalan 52592 — loop + auto-push canli
+- v1.8 paketler download/'ta

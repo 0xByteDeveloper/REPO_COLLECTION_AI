@@ -325,9 +325,10 @@ HttpResponse apiStats() {
     return HttpResponse::json(o);
 }
 
-// /api/games?q=met&p=1&n=50  → arama + sayfalama (sonsuz kaydirma 50'ser)
+// /api/games?q=met&p=1&n=50&cat=clientless → arama + sayfalama + kategori filtresi (v1.8)
 HttpResponse apiGames(const HttpRequest& req) {
     std::string q = req.get("q");
+    std::string cat = req.get("cat");   // bos = tumu
     int page = req.getInt("p", 1);
     int per = req.getInt("n", 50);
     if (per < 1) per = 50;
@@ -337,6 +338,12 @@ HttpResponse apiGames(const HttpRequest& req) {
     // secim: once prefix-match (M → Metin2 gibi), sonra contains
     std::vector<const Game*> prefix, contains;
     for (const Game& g : g_cat.games) {
+        // kategori filtresi: oyunun cats listesinde bu kategori olmali
+        if (!cat.empty()) {
+            bool has = false;
+            for (const GameCat& c : g.cats) if (c.name == cat) { has = true; break; }
+            if (!has) continue;
+        }
         if (!q.empty()) {
             if (startsWithFold(g.name, q)) prefix.push_back(&g);
             else if (containsFold(g.name, q)) contains.push_back(&g);
@@ -356,7 +363,8 @@ HttpResponse apiGames(const HttpRequest& req) {
     size_t from = (size_t)(page - 1) * per;
     size_t to = from + per < sel.size() ? from + per : sel.size();
 
-    std::string o = "{\"q\":" + jstr(q) + ",\"page\":" + jnum(page) + ",\"pages\":" + jnum((long long)pages);
+    std::string o = "{\"q\":" + jstr(q) + ",\"cat\":" + jstr(cat);
+    o += ",\"page\":" + jnum(page) + ",\"pages\":" + jnum((long long)pages);
     o += ",\"matched\":" + jnum((long long)sel.size()) + ",\"games\":[";
     for (size_t k = from; k < to; ++k) {
         const Game& g = *sel[k];
@@ -369,6 +377,29 @@ HttpResponse apiGames(const HttpRequest& req) {
             o += "{\"n\":" + jstr(g.cats[c].name) + ",\"c\":" + jnum(g.cats[c].count) + "}";
         }
         o += "]}";
+    }
+    o += "]}";
+    return HttpResponse::json(o);
+}
+
+// /api/catcount → kategori listesi + kac oyunda o kategoriden depo var (v1.8)
+HttpResponse apiCatCount() {
+    // oyun sayisina gore azalan; her kategorinin oyun ve depo toplami
+    std::map<std::string, std::pair<int,int>> agg;  // cat → (oyun sayisi, depo toplami)
+    for (const Game& g : g_cat.games)
+        for (const GameCat& c : g.cats) {
+            auto& a = agg[c.name];
+            a.first += 1;
+            a.second += c.count;
+        }
+    std::vector<std::pair<std::string, std::pair<int,int>>> v(agg.begin(), agg.end());
+    std::sort(v.begin(), v.end(), [](const auto& a, const auto& b){
+        return a.second.first != b.second.first ? a.second.first > b.second.first : a.second.second > b.second.second;
+    });
+    std::string o = "{\"cats\":[";
+    for (size_t i = 0; i < v.size(); ++i) {
+        if (i) o += ",";
+        o += "{\"n\":" + jstr(v[i].first) + ",\"games\":" + jnum(v[i].second.first) + ",\"repos\":" + jnum(v[i].second.second) + "}";
     }
     o += "]}";
     return HttpResponse::json(o);
@@ -442,6 +473,7 @@ HttpResponse route(const HttpRequest& req) {
     if (p == "/api/games") return apiGames(req);
     if (p == "/api/game") return apiGame(req);
     if (p == "/api/search") return apiSearch(req);
+    if (p == "/api/catcount") return apiCatCount();
     if (p.rfind("/logo/", 0) == 0) {
         std::string rel = "web/logos/" + p.substr(6);
         return serveFile(base, rel);

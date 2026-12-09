@@ -32,6 +32,19 @@ h1 .v{color:var(--tx2);font-weight:400;font-size:.75em}
 .sug-item:hover,.sug-item.on{background:#26304a}
 .sug-item small{color:var(--tx2)}
 .hint{color:var(--tx2);font-size:12.5px;margin:4px 0 0 2px}
+/* kategori secici */
+.catbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 0;max-width:560px}
+.catlab{color:var(--tx2);font-size:13px}
+#catsel{padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--tx);font-size:14px;outline:none;max-width:230px}
+#catsel:focus{border-color:var(--acc)}
+.catcount{color:var(--acc);font-size:13px}
+/* modal: kategori satirlari tiklanabilir */
+.bar-row{cursor:pointer}
+.bar-row:hover .bl{color:var(--acc)}
+.bar-row.sel .bl{color:var(--acc);font-weight:600}
+.m-fnote{color:var(--tx2);font-size:12px;margin:2px 0 8px}
+.m-clear{display:none;margin:0 0 10px}
+.m-clear.show{display:block}
 /* grid */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:14px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;transition:border-color .15s,transform .15s;display:flex;flex-direction:column;gap:10px}
@@ -100,7 +113,12 @@ footer{border-top:1px solid var(--line);margin-top:26px;padding:14px 0;color:var
       <input id="q" type="search" placeholder="Oyun ara… (örn: M → Metin2)" autocomplete="off" spellcheck="false">
       <div class="sug" id="sug"></div>
     </div>
-    <p class="hint">Baş harf ile arama (M → Metin2, MapleStory…). Kaydırdıkça 50'şer oyun yüklenir. Karta tıkla → farmbot / clientless / cheat dağılımı.</p>
+    <div class="catbar">
+      <span class="catlab">Kategori:</span>
+      <select id="catsel"><option value="">Tümü</option></select>
+      <span class="catcount" id="catcount"></span>
+    </div>
+    <p class="hint">Aramayı yazınca grid anında filtrelenir. Kategori seçince sadece o kategoride depo olan oyunlar listelenir. Karta tıkla → dağılım; dağılımdaki bir kategoriye tıkla → sadece o kategorideki depolar.</p>
   </div>
 </header>
 
@@ -123,6 +141,7 @@ footer{border-top:1px solid var(--line);margin-top:26px;padding:14px 0;color:var
     </div>
     <div class="m-body">
       <div class="bars" id="m-bars"></div>
+      <button class="m-clear" id="m-clear"></button>
       <div class="rlist">
         <h3 id="m-rl-title">Depolar</h3>
         <div id="m-rl"></div>
@@ -139,7 +158,7 @@ footer{border-top:1px solid var(--line);margin-top:26px;padding:14px 0;color:var
 (function(){
 "use strict";
 var $=function(s){return document.querySelector(s)};
-var state={q:"",page:0,pages:1,loading:false,done:false};
+var state={q:"",cat:"",page:0,pages:1,loading:false,done:false};
 var grid=$("#grid"),loader=$("#loader"),sent=$("#sentinel"),empty=$("#empty");
 
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
@@ -152,6 +171,25 @@ fetch("/api/stats").then(function(r){return r.json()}).then(function(d){
   if(d.detailEntries>0)parts.push('<span class="stat"><b>'+d.detailEntries+'</b> detay</span>');
   $("#stats").innerHTML=parts.join("");
 }).catch(function(){});
+
+/* ---- kategori sozlugu (C++ CAT_RULES ile ayni 16) ---- */
+var CATL={clientless:"Clientless",farmbot:"Farmbot",cheat:"Cheat",dupe:"Dupe",exploit:"Exploit",bug:"Bug",rce:"RCE",privateserver:"Private Server",anticheat:"Anti-cheat bypass",injector:"Injector",packet:"Packet",memoryedit:"Memory edit",multibox:"Multibox/Macro",web:"Web/Browser",account:"Account",speed:"Speed/ESP"};
+function catLabel(k){return CATL[k]||k}
+
+/* ---- kategori secici: /api/catcount ---- */
+var catSel=$("#catsel"),catCount=$("#catcount");
+fetch("/api/catcount").then(function(r){return r.json()}).then(function(d){
+  (d.cats||[]).forEach(function(c){
+    var o=document.createElement("option");
+    o.value=c.n;o.textContent=catLabel(c.n)+" — "+c.games+" oyun / "+c.repos+" depo";
+    catSel.appendChild(o);
+  });
+}).catch(function(){});
+catSel.addEventListener("change",function(){
+  state.cat=catSel.value;
+  catCount.textContent=state.cat?catLabel(state.cat):"";
+  reset();loadMore();
+});
 
 /* ---- arama ---- */
 var qEl=$("#q"),sug=$("#sug"),sugTimer=null,sugIdx=-1,sugItems=[];
@@ -199,7 +237,9 @@ function loadMore(){
   if(state.loading||state.done)return;
   state.loading=true;loader.style.display="flex";
   var p=state.page+1;
-  fetch("/api/games?q="+encodeURIComponent(state.q)+"&p="+p+"&n=50")
+  var url="/api/games?q="+encodeURIComponent(state.q)+"&p="+p+"&n=50";
+  if(state.cat)url+="&cat="+encodeURIComponent(state.cat);
+  fetch(url)
     .then(function(r){return r.json()})
     .then(function(d){
       state.page=d.page;state.pages=d.pages;
@@ -222,7 +262,7 @@ function card(g){
   el.className="card";el.dataset.name=g.name;
   var ini=esc(g.name.slice(0,2).toUpperCase());
   var logoHtml='<div class="logo" style="background-image:url(\'/logo/'+encodeURIComponent(g.slug)+'.png\')" onerror="this.style.backgroundImage=\'none\';this.textContent=\''+ini+'\'">'+ini+'</div>';
-  var chips=g.cats.slice(0,4).map(function(c){
+  var chips=(g.cats||[]).slice(0,4).map(function(c){
     return '<span class="chip">'+esc(catLabel(c.n))+' <b>'+c.c+'</b></span>';
   }).join("");
   el.innerHTML='<div class="card-top">'+logoHtml+
@@ -233,9 +273,6 @@ function card(g){
   return el;
 }
 function fmt(n){n=+n||0;if(n>=1e6)return(n/1e6).toFixed(1)+"M";if(n>=1e3)return(n/1e3).toFixed(1)+"k";return n}
-
-var CATL={clientless:"Clientless",farmbot:"Farmbot",cheat:"Cheat",dupe:"Dupe",exploit:"Exploit",bug:"Bug",rce:"RCE",privateserver:"Private Server",anticheat:"Anti-cheat bypass",injector:"Injector",packet:"Packet",memoryedit:"Memory edit",multibox:"Multibox/Macro",web:"Web/Browser",account:"Account",speed:"Speed/ESP"};
-function catLabel(k){return CATL[k]||k}
 
 /* ---- oyun detay modal ---- */
 var ov=$("#ov");
@@ -248,27 +285,44 @@ function openGame(g){
   $("#m-bars").innerHTML='<div class="loader" style="padding:8px"><div class="spin"></div> yükleniyor…</div>';
   $("#m-rl").innerHTML="";
   $("#m-rl-title").textContent="Depolar";
+  var clearBtn=$("#m-clear");
+  clearBtn.classList.remove("show");
+  clearBtn.textContent="";
   ov.classList.add("open");
   fetch("/api/game?name="+encodeURIComponent(g.name))
     .then(function(r){return r.json()})
     .then(function(d){
+      var allRepos=d.repos_list||[];
+      var curCat=null;
       if(!d.cats||!d.cats.length){
         $("#m-bars").innerHTML='<div class="empty" style="padding:10px">Kategori verisi yok.</div>';
       }else{
         var max=d.cats[0].c||1;
         $("#m-bars").innerHTML=d.cats.map(function(c){
           var w=Math.max(2,Math.round((c.c/max)*100));
-          return '<div class="bar-row"><span class="bl">'+esc(catLabel(c.n))+'</span>'+
+          return '<div class="bar-row" data-cat="'+esc(c.n)+'" title="Sadece '+esc(catLabel(c.n))+' depolarını göster"><span class="bl">'+esc(catLabel(c.n))+'</span>'+
                  '<div class="bar"><div style="width:'+w+'%"></div></div>'+
                  '<span class="bn">'+c.c+'</span></div>';
         }).join("");
       }
-      var list=d.repos_list||[];
-      if(!list.length){
-        $("#m-rl").innerHTML='<div class="empty" style="padding:10px">Depo listesi yok (detail dosyası eksik?).</div>';
-      }else{
-        $("#m-rl-title").textContent="Depolar ("+Math.min(list.length,300)+"/"+list.length+")";
-        $("#m-rl").innerHTML=list.slice(0,300).map(function(r){
+      renderRepoList(allRepos,null);
+      // kategori satirina tikla → o kategorideki depolar
+      $("#m-bars").addEventListener("click",function(ev){
+        var row=ev.target.closest(".bar-row");if(!row)return;
+        curCat=(curCat===row.dataset.cat)?null:row.dataset.cat;
+        document.querySelectorAll(".bar-row").forEach(function(r2){
+          r2.classList.toggle("sel",r2.dataset.cat===curCat);
+        });
+        renderRepoList(allRepos,curCat);
+      });
+      function renderRepoList(list,cat){
+        var fl=cat?list.filter(function(r){return (r.cats||[]).indexOf(cat)>=0}):list;
+        $("#m-rl-title").textContent="Depolar"+(cat?" · "+catLabel(cat)+" ("+fl.length+"/"+list.length+")":" ("+Math.min(fl.length,300)+"/"+list.length+")");
+        if(!fl.length){
+          $("#m-rl").innerHTML='<div class="empty" style="padding:10px">Bu kategoride depo yok.</div>';
+          return;
+        }
+        $("#m-rl").innerHTML=fl.slice(0,300).map(function(r){
           var cats=(r.cats||[]).slice(0,6).map(function(c){return '<span class="rc">'+esc(catLabel(c))+'</span>'}).join("");
           var st=r.stars>0?"⭐ "+r.stars+" · ":"";
           return '<div class="rrow"><div class="rn">'+
@@ -276,7 +330,14 @@ function openGame(g){
             '<small>'+(r.desc?esc(r.desc):"—")+'</small></div>'+
             '<div class="meta">'+st+esc(r.lang||"")+'</div><div class="cats">'+cats+'</div></div>';
         }).join("");
+        clearBtn.classList.toggle("show",!!cat);
+        clearBtn.textContent=cat?"✕ "+catLabel(cat)+" filtresini kaldır":"";
       }
+      clearBtn.onclick=function(){
+        curCat=null;
+        document.querySelectorAll(".bar-row").forEach(function(r2){r2.classList.remove("sel")});
+        renderRepoList(allRepos,null);
+      };
     })
     .catch(function(e){
       $("#m-bars").innerHTML='<div class="empty" style="padding:10px">Detay alınamadı.</div>';

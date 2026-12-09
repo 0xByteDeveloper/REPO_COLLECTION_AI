@@ -20,7 +20,13 @@ HTML = os.path.join(ROOT, "web", "Controller.html")
 
 
 def cxx_str_literal(s):
-    """Bir satiri C++ string literali parcasina cevir (kacis + 200 kolon kesme)."""
+    """Bir satiri C++ string literali parcasina cevir (kacis + 180 kolon kesme).
+
+    Dikkat (oturum-27d duzeltmesi): 180 kolonu asan satirlarda parcalara
+    bolunurken ara parcalarin sonuna \\n KOYULMAMALI — koysak gomulu veriye
+    sahte yeni-satir karakteleri girer ve C++ tarafinda kategori adi ortadan
+    bozulur ('me\\nmoryedit' gibi). Sadece SON parca gercek satir-sonu \\n tasir.
+    """
     out = []
     line = ''
     for ch in s:
@@ -36,8 +42,12 @@ def cxx_str_literal(s):
             line = ''
         line += esc
     out.append(line)
-    # parcalar: her biri kendi "..." literalinde, C++ yan yana birlestirir
-    return ' '.join('"%s\\n"' % p for p in out[:-1]) + (' "%s\\n"' % out[-1] if out else '""')
+    # ara parcalar "...", sadece son parca "...\\n" — birlesince orijinal satir
+    if not out:
+        return '"\\n"'
+    lits = ['"%s"' % p for p in out[:-1]]
+    lits.append('"%s\\n"' % out[-1])
+    return ' '.join(lits)
 
 
 def make_data_hpp():
