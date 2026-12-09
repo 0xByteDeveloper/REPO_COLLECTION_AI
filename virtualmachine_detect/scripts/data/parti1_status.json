@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 10000, "processed_new": 2000, "errors": 9, "repos_with_findings": 861, "done_total": 10000, "kept_bytes": 11750585, "keep_budget": 3673492684, "last_repo": "notque/vexjoy-agent", "ts": 1796853138.0593486}
+{"parti": 1, "selected": 12000, "processed_new": 44, "errors": 0, "repos_with_findings": 14, "done_total": 10044, "kept_bytes": 42543, "keep_budget": 3640220057, "last_repo": "Yuan-ManX/ai-game-devtools", "ts": 1796853264.1768425}
