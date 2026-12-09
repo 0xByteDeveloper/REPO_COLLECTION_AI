@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 21:51:48)
+## Şu anki durum  (güncelleme: 2026-12-09 22:01:54)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 9989 / 60.676 |
-| Seçim penceresi | 10000 (bu zincir koşusu) |
-| Bulgulu repo | 3232 |
-| Hata (boş/silinmiş) | 9 |
-| Korunan kaynak | 47.0 MB (%80 disk kuralı) |
+| İşlenen repo | 10254 / 60.676 |
+| Seçim penceresi | 12000 (bu zincir koşusu) |
+| Bulgulu repo | 3315 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 47.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | kaiiyer/awesome-vulnerable |
-| Son koşu zamanı | 2026-12-09 21:51:46 |
+| Son repo | vvswift/RedTeam-Arsenal |
+| Son koşu zamanı | 2026-12-09 22:01:49 |
 
 ## Zincir
 
