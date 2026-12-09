@@ -1,5 +1,5 @@
 {
- "total": 177570,
+ "total": 180103,
  "queries": [
   {
    "job": 34,
@@ -99,6 +99,15 @@
    "total_count": 52,
    "n": 52,
    "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 624,
+   "n": 624,
+   "fetched_at": "2026-12-09 16:55"
   },
   {
    "job": 34,
@@ -1409,6 +1418,15 @@
    "fetched_at": "2026-12-09 12:40"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 665,
+   "n": 665,
+   "fetched_at": "2026-12-09 16:52"
+  },
+  {
    "job": 13,
    "cat": "cheat",
    "q": "minecraft hack client",
@@ -2522,6 +2540,15 @@
    "fetched_at": "2026-12-09 12:44"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox executor pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 84,
+   "n": 84,
+   "fetched_at": "2026-12-09 16:57"
+  },
+  {
    "job": 23,
    "cat": "cheat",
    "q": "aimbot stars:>1000",
@@ -2722,6 +2749,15 @@
    "fetched_at": "2026-12-09 01:30"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 559,
+   "n": 559,
+   "fetched_at": "2026-12-09 16:53"
+  },
+  {
    "job": 20,
    "cat": "cheat",
    "q": "mod menu pushed:2024-01-01..2024-12-31",
@@ -2756,6 +2792,15 @@
    "total_count": 1224,
    "n": 1000,
    "fetched_at": "2026-12-09 16:50"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 166,
+   "n": 166,
+   "fetched_at": "2026-12-09 16:53"
   },
   {
    "job": 34,
@@ -3405,6 +3450,15 @@
    "total_count": 6091,
    "n": 500,
    "fetched_at": "2026-12-09 11:31"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 354,
+   "n": 354,
+   "fetched_at": "2026-12-09 16:54"
   },
   {
    "job": 1,
@@ -5134,6 +5188,15 @@
    "fetched_at": "2026-12-09 01:08"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 463,
+   "n": 463,
+   "fetched_at": "2026-12-09 16:57"
+  },
+  {
    "job": 22,
    "cat": "cheat",
    "q": "undetected filename:README.md",
@@ -5408,6 +5471,15 @@
    "fetched_at": "2026-12-09 00:05"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 132,
+   "n": 132,
+   "fetched_at": "2026-12-09 16:56"
+  },
+  {
    "job": 26,
    "cat": "game",
    "q": "topic:rust-cheat",
@@ -5545,6 +5617,15 @@
    "fetched_at": "2026-12-09 16:38"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox executor pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 1117,
+   "n": 98,
+   "fetched_at": "2026-12-09 16:57"
+  },
+  {
    "job": 36,
    "cat": "cheat",
    "q": "mod menu stars:0 pushed:>=2026-01-01",
@@ -5642,6 +5723,15 @@
    "total_count": 1594,
    "n": 98,
    "fetched_at": "2026-12-08 21:08"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 835,
+   "n": 835,
+   "fetched_at": "2026-12-09 16:56"
   },
   {
    "job": 26,
@@ -7640,23 +7730,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 46643,
-   "bytes": 25359585
+   "repos": 46480,
+   "bytes": 25359178
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 49552,
-   "bytes": 25419591
+   "repos": 49458,
+   "bytes": 25418155
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 53058,
-   "bytes": 25501625
+   "repos": 52869,
+   "bytes": 25500301
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 28317,
-   "bytes": 13976106
+   "repos": 31296,
+   "bytes": 15365060
   }
  ]
 }
