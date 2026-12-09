@@ -27,6 +27,7 @@ add_library(vmd_core STATIC
     src/metrics/family_d2wmi.cpp
     src/metrics/family_d2sysinfo.cpp
     src/wall/wall.cpp
+    src/wall/wall2.cpp
     src/harden/obfuscate.cpp
     src/harden/crc.cpp
 )

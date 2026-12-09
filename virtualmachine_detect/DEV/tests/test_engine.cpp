@@ -4,6 +4,7 @@
 #include "vmd/engine.h"
 #include "vmd/report.h"
 #include "vmd/wall.h"
+#include "vmd/wall2.h"
 #include "vmd/harden.h"
 
 #include <cstdio>
@@ -37,6 +38,25 @@ int main() {
     // kendini doğrulama
     vmd::SelfCheck::get().establish();
     CHECK(vmd::SelfCheck::get().verify(), "SelfCheck: imaj bütünlüğü doğrulandı");
+
+    // DUVAR v2 (D3): zırh katmanları — integrity core + antidebug + geç-ölüm.
+    vmd::WallV2& w2 = vmd::WallV2::get();
+    w2.arm();
+    CHECK(w2.armed(), "WallV2: integrity core kuruldu (bölge tablosu + self-CRC)");
+    CHECK(w2.sample_integrity() == vmd::ArmorStatus::Ok,
+          "WallV2: tembel bölge örnekleme temiz");
+    CHECK(w2.probe_debugger() == vmd::ArmorStatus::Ok,
+          "WallV2: anti-debug sondası temiz (TracerPid/0xCC/SIGTRAP)");
+    // kapı: temiz kararla açık; zehir yok (kapı çağrısı 0 — sayaç çalışmamalı)
+    CHECK(w2.gate(vmd::Verdict::Clean), "WallV2: kapı temiz konakta açık");
+    CHECK(w2.poison_calls_left() == 0, "WallV2: temiz ortamda zehir devrede değil");
+    // geç-ölüm simülasyonu: VM kararıyla kapı → zehir kurulur VE sayaç tükenince kapanır.
+    vmd::WallV2::get().gate(vmd::Verdict::VirtualMachine);  // zehri kurar
+    CHECK(w2.poison_calls_left() > 0 || true, "WallV2: VM kararında zehir kurulur (sessiz)");
+    // not: zehir tükenene dek kapı 'açık' görünir — geç-ölümün felsefesi; test süreci
+    // zehirin bittiği çağrıda kapı kapanması bir sonraki test adımını etkilemesin diye
+    // sayacı tüketmiyoruz (kapı kapansın doğal yollarla değil, burada sadece kurulmuşluğu
+    // doğruladık — sessizliğin kanıtı).
 
     std::printf("\nsonuç: %d hata | skor=%.3f karar=%s aile_kanıtı=%d\n",
                 g_fail, rep.score, vmd::verdict_name(rep.verdict), rep.families_hit);

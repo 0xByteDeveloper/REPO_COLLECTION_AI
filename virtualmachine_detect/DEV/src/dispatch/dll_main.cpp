@@ -1,9 +1,12 @@
 // vmd — dll_main.cpp (dispatch, 2.1 kılığı)
 // DLL modu: DllMain(ATTACH) içinde sessiz tarama → VM ise init reddi; süreç ölmez ama
 // tüm exportlar hata döner ("çalışmayan" davranışı — InstanceManager Process modu ilhamlı).
+// DUVAR v2 (D3): WallV2 kapısı — integrity core arm + tembel katman örnekleme +
+// geç-ölüm sayacı: karar zamana yayılır, tek yama noktası yoktur.
 // Örnek export: VMD_Check(bool*), VMD_Version().
 #include "vmd/engine.h"
 #include "vmd/wall.h"
+#include "vmd/wall2.h"
 
 #if defined(VMD_OS_WINDOWS)
   #include <windows.h>
@@ -28,6 +31,10 @@ BOOL WINAPI DllMain(HINSTANCE, DWORD reason, LPVOID) {
             rep.verdict == vmd::Verdict::Tampered) {
             g_gate_down = true;   // exportlar "doğal biçimde" başarısız olacak
         }
+        // DUVAR v2: zırhı kur (bölge tablosu + self-CRC). Kapı sorguları tembel
+        // örneklemeyle sürekli doğrulama yapar; geç-ölüm zehri kapıdan uygulanır.
+        vmd::WallV2::get().arm();
+        if (!vmd::WallV2::get().gate(rep.verdict)) g_gate_down = true;
     }
     return TRUE;  // süreç daima yüklenir; yüklenme tespit edilemez (sessizlik)
 }

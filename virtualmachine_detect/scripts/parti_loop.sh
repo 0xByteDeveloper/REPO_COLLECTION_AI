@@ -39,7 +39,7 @@ while true; do
     ( cd "$DEV" && mkdir -p build && \
       g++ -std=c++17 -O2 -Iinclude -o build/vmd_test tests/test_engine.cpp \
           src/engine/engine.cpp src/engine/report.cpp src/metrics/metrics.cpp \
-          src/metrics/family_*.cpp src/wall/wall.cpp src/harden/obfuscate.cpp \
+          src/metrics/family_*.cpp src/wall/wall.cpp src/wall/wall2.cpp src/harden/obfuscate.cpp \
           src/harden/crc.cpp && ./build/vmd_test ) >> "$LOG" 2>&1
 
     # GitHub'a: kod + parti verisi
