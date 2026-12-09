@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 22:42:17)
+## Şu anki durum  (güncelleme: 2026-12-09 22:52:23)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 11430 / 60.676 |
+| İşlenen repo | 11765 / 60.676 |
 | Seçim penceresi | 12000 (bu zincir koşusu) |
-| Bulgulu repo | 3819 |
-| Hata (boş/silinmiş) | 1 |
-| Korunan kaynak | 54.0 MB (%80 disk kuralı) |
+| Bulgulu repo | 3941 |
+| Hata (boş/silinmiş) | 3 |
+| Korunan kaynak | 54.9 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | javapathfinder/jpf-core |
-| Son koşu zamanı | 2026-12-09 22:42:15 |
+| Son repo | R3f7iXD/HWID_Spoofer |
+| Son koşu zamanı | 2026-12-09 22:52:21 |
 
 ## Zincir
 
