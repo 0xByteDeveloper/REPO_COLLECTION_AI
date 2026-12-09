@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 19:49:27 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 19:59:39 (otomatik — her 10 dk)
 
 - **Taranan repo:** 8,994 / 70,864 (%12.7)
 - **Bekleyen:** 61,725
@@ -44,11 +44,11 @@
 
 ## Push döngüsü
 
-- ` MMORPG_Clientless_Cheat/research_data/loop.db      | Bin 33275904 -> 34603008 bytes`
-- ` virtualmachine_detect/PROGRESS.md                  |  14 +-`
-- ` virtualmachine_detect/scripts/data/parti1_done.txt | 199 ++++++++++++++`
-- ` .../scripts/data/parti1_status.json                |   2 +-`
-- ` 8 files changed, 359 insertions(+), 160 deletions(-)`
+- ` rename firstscan.md => multiclient_guard/firstscan.md (100%)`
+- ` rename guided.md => multiclient_guard/guided.md (100%)`
+- ` rename multiclient_guard.md => multiclient_guard/multiclient_guard.md (100%)`
+- ` create mode 100644 multiclient_guard/multiclient_guard_data.json`
+- ` delete mode 100644 multiclient_guard_data.json`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
