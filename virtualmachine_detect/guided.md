@@ -1,0 +1,296 @@
+# GUIDED — REPO_COLLECTION_AI / VM Tespit & Koruma Projesi Yol Haritası
+
+> Bu dosya, koleksiyonun hangi aşamada olduğunu ve ileride ne yapılacağını kaydeder.
+> Oluşturma: 2026-12-09 | Güncelleme: 2026-12-09 (Vn + Vn+2 + Vn+3 turları) | Durum: AŞAMA 1 TAMAMLANDI + AŞAMA 2 (KAYNAK KODU TEKNİK ÇIKARIMI) TAMAMLANDI
+
+## 1. Misyon (Büyük Hedef)
+
+Windows 7 / 10 / 11 misafir sistemlerde VMware, VirtualBox, Hyper-V, QEMU/KVM, Xen ve
+Parallels sanal makine katmanlarını tespit eden; birden çok sinyali skorlayıp
+"sanal makine tespit edildi — çalışma engellendi" kararı verebilen (anticheat ve
+VMProtect tarzı) EN KORUYUCU tespit/koruma projesini inşa etmek.
+
+Öncelikli ilham kaynakları:
+- Kullanıcı referansı: https://github.com/ayoubfaouzi/al-khaser (7.2k yıldız; orijinal
+  LordNoteworthy/al-khaser bu adrese taşındı) — anti-VM, anti-debug, anti-dump teknik kataloğu
+- https://github.com/a0rtega/pafish (3.9k yıldız) — "Paranoid Fish", klasik VM tespit demosu
+- https://github.com/NotRequiem/VMAware (1.5k yıldız) — modern C++ VM tespit kütüphanesi
+- https://github.com/hzqst/VmwareHardenedLoader ve hfiref0x/VBoxHardenedLoader — karşı taraf
+  (tespiti atlatma) örnekleri: koruma tasarlanırken bypass tarafı da bilinmeli
+
+## 2. Şu Anki Aşama: Bilgi Kaynak Toplama (Tamamlandı)
+
+Üretildi: `virtualmachine_detect.md` — 500 proje, 9 kategoride, satır formatı:
+"İsim — repo — Yıldız | Son güncelleme | Dil | Özellik etiketi — kısa açıklama".
+
+Veri: GitHub Search API (isim/açıklama/konu taraması), 2026-12-09 itibarıyla.
+
+| Kategori | Adet |
+| --- | --- |
+| Efsaneler (kullanıcı referansı + 1500+ yıldız) | 17 |
+| En çok yıldızlılar (ilk 50) | 50 |
+| Yıldızsız/az yıldızlı ama işe yarayan | 78 |
+| En son güncellenenler (yıldız önemsiz) | 32 |
+| Anticheat / VM engelleme | 123 |
+| VM bypass / VM escape | 94 |
+| AI/ML tabanlı yaklaşımlar | 29 |
+| Kaynak listeleri (awesome) | 5 |
+| Diğer ilgili projeler | 72 |
+| **TOPLAM** | **500** |
+
+Gerçeklik notu: bu nişte GitHub'da taranabilir durumda ~4.5k benzersiz repo bulundu; 730'u
+ilgisizlik nedeniyle elendi, en yüksek skorlu 500 proje listeye alındı. "500 bin" ölçeğinde
+proje bu alanda mevcut değil; ~4-5 bin ilgili repo tüm nişin tamamıdır.
+
+## 3. Öğreneceğimiz VM Tespit Yöntem Aileleri (Aşama 2'nin çıkarım şablonu)
+
+Bu başlıklar repolardan kod çıkarımı yapılırken kullanılacak ana taxonomi (her repodan:
+"hangi teknikleri uyguluyor → hangi API/register/artefakt → kod parçası" notu alınacak):
+
+1. CPUID imzaları: hypervisor bit, "VMwareVMware", "VBoxVBoxVBox", "KVMKVMKVM", "Microsoft Hv" imzaları
+2. Zamanlama (timing): RDTSC/RDTSCP halka farkı, QueryPerformanceCounter sapması, TSC tutarsızlığı
+3. Sanal CPU tabloları: SIDT/SGDT/SLDT, STR — VMware/VBox'in kritik adres aralıkları
+4. MAC adresi OUI ön ekleri: VMware 00:0C:29/00:50:56, VirtualBox 08:00:27, Hyper-V 00:15:5D, KVM 52:54:00
+5. Kayıt defteri artefaktları: HKLM ... VMware/VirtualBox/Hyper-V anahtarları, BIOS bilgileri, portu (kmci/vmci/vbox) servisleri
+6. Dosya/sürücü artefaktları: vmtoolsd.exe, VBoxService.exe, vmci.sys, VBoxGuestAdditions, prl_tools, qemu-ga
+7. SMBIOS/DMI/ACPI imzaları: BIOS dizeleri, üretici/model ("VMware, Inc.", "VirtualBox", "QEMU"), RSDT/FADT tablo adresleri
+8. Paravirtualizasyon ipuçları: Hyper-V enlightenments (CPUID leaf 40000003), virtio cihaz kimlikleri, KVP değişimi
+9. Donanım parmak izi: disk modeli/seri nosu ("VMware Virtual disk"), GPU adı, bataryanın olmaması, sıcaklık sensörü olmaması, düşük RAM/çekirdek sayısı
+10. WMI sorguları: Win32_ComputerSystem Manufacturer/Model, Win32_BIOS, Win32_Processor
+11. Ağ kontrolleri: VMware NAT rezerve blokları (192.168.x), DNS/gateway imzaları, dış IP kontrolü
+12. Kullanıcı/etileşim sinyalleri: imleç hareket etmiyor, tıklama sayısı, son boot süresi, kayıt defteri boyutu
+13. Debugger tespiti (komşu alan): IsDebuggerPresent, PEB BeingDebugged, hardware breakpoint kayıtları (DR7), NtQueryInformationProcess
+14. Sandbox tespiti: sleep() süre atlama hilesi, sahte kullanıcı verisi üretimi, süreklilik kontrolü
+15. Anticheat yaklaşımı: çok sinyalli skorlama → eşik aşılırsa "VM'desin, açamam" politikası (VMProtect/Themida davranışı)
+16. Bypass/escape tarafı (savunmayı güçlendirmek için): hardened loader'lar, anti-anti-vm, hipervizör bazlı saklanma, firmware değiştirme (anti-detection OVMF paketleri)
+
+## 4. Aşama Planı
+
+- Aşama 1 — Kaynak toplama (bitti): virtualmachine_detect.md (500 proje)
+- Aşama 2 — Yöntem madenciliği: repoları tek tek incele; her repodan tekniği çıkar,
+  "teknik-özet tablosu" (repo × yöntem kapsamı) üret. Öncelik sırası: Efsaneler → en
+  yıldızlılar → en son güncellenenler → yıldızsız değerliler.
+- Aşama 3 — Kapsam matrisi ve boşluk analizi: hangi yöntemler hiç kapsanmıyor? (öğrendiğimiz
+  yöntem ailelerinin tamamına kapsama oranına bak)
+- Aşama 4 — Mimari tasarım: modüler çekirdek (C/C++ veya Rust), teknik eklenti paketleri
+  (her yöntem bir modül), imza/yapılandırma dosyaları (JSON), politika motoru (skorlama +
+  eşik + eylem: uyar/blokla/kapat), rapor modu (al-khaser gibi detaylı çıktı).
+- Aşama 5 — Test matrisi: VMware/VirtualBox/Hyper-V/QEMU-KVM/Virtual PC × Windows 7/10/11
+  misafir × fiziksel makine (yanlış pozitif kontrolü) × hardened loader'larla bypass denemesi.
+- Aşama 6 — Ürünleşme: VMProtect/Themida tarzı entegrasyon — koruma açıkken uygulama VM
+  altında "VM'desin, açamam" diyerek çalışmayı reddeder; tespit sonucu loglanır.
+- Aşama 7 — Sürdürülebilirlik: yeni imzaların kolay eklenebildiği veri odaklı yapı;
+  gerektiğinde AI destekli imza üretimi (koleksiyondaki AI/ML projelerinden esinlenerek).
+
+## 5. Bu Oturumda Kullanılan 10 Job İş Yükü
+
+- job1: Ortam kurulumu; token güvenli iç dosyada (çıktılara asla yazılmadı), API erişim testi
+- job2: Efsanelerin doğrulanması: al-khaser 7.2k yıldız, pafish 3.9k; LordNoteworthy→ayoubfaouzi taşınması tespit edildi
+- job3: core aramaları (anti-vm, vm detection, vmdetect, al-khaser, pafish...) — 1729 kayıt
+- job4: vendor aramaları (vmware/virtualbox/qemu/kvm/hyper-v/xen) — 995 kayıt
+- job5: sandbox/anti-debug/evasion aramaları — 1693 kayıt
+- job6: anticheat aramaları — 1091 kayıt
+- job7: bypass/escape + AI/ML + güncellik + awesome aramaları — 1835 kayıt
+- job8: Birleştirme (4545 benzersiz), skorlama, ilgililik filtresi (730 elendi), ~500 seçim
+- job9: virtualmachine_detect.md üretimi + doğrulama (format, bölüm dengesi, sızıntı taraması)
+- job10: guided.md (bu dosya) + son kontroller ve teslim
+
+## 6. Etik ve Hukuk Notu
+
+- Koleksiyon yalnızca kamuya açık GitHub kaynaklarından derlenmiştir; her proje kendi
+  lisansına tabidir. Anticheat/VM bypass repoları arasında lisans ve kullanım koşulları
+  değişkendir; ticari kullanım öncesi lisans kontrolü şarttır.
+- Tespit teknikleri, yazılım koruma (anti-tamper/lisans koruması) ve malware analizi
+  (sandbox kalitesi) alanında meşru ve yaygın araştırma konusudur; öğrenme amacı dışındaki
+  kullanımlar (ör. başkalarının sistemlerinde koşan yazılımı bozmak) kapsam dışıdır.
+- Kötü niyetli kullanım (bypass yöntemlerini canlı sistemlerde izinsiz denemek vb.)
+  hukuki sorumluluk doğurur; plan içindeki tüm testler kendi laboratuvar ortamında yapılır.
+
+## 7. Dosyalar ve Yerleşim
+
+- `virtualmachine_detect.md` — ana kaynak listesi (500 proje) → REPO_COLLECTION_AI deposunda
+  virtualmachine_detect bölümüne yerleştirilecek
+- `guided.md` — bu yol haritası → aynı depoda saklanacak, her aşamada güncellenecek
+- Tohum sorgular: virtualmachine_detect.md Ek A'da tam listesi vardır (tekrarlanabilirlik);
+  yenilemek için aynı sorgular GitHub Search API'de koşulabilir
+
+## 8. Sonraki Oturum İçin İlk Emir (hazır)
+
+Aşama 2'yi başlat: Efsaneler bölümündeki 17 repodan başlayarak (al-khaser → pafish →
+VMAware → GoDefender → HypervisorsDetection...) her repo için "uygulanan teknikler listesi"
+çıkar ve teknik-özet tablosunu kur. Tablo olgunlaşınca boşluk analizi (Aşama 3) otomatik
+ortaya çıkar.
+
+## 9. Vn Turu Raporu (2. Oturum — Vn + Vn+1 Birleşik)
+
+Kullanıcı talimatı gereği bu oturumda Vn (derin tarama) VE Vn+1 (konsolidasyon + üretim) işi birlikte yapıldı.
+
+- Derin tarama: 157 yeni sorgu (fill + giants yıl-dilimleri + 2025+ alt-dilimler + 28 topic + 36 ifade + vendor dilimleri)
+- Sonuç: **31585 benzersiz repo** (tur-1: ~4.545 → Vn: ~31585), ~42.700 ham kayıt
+- İlgili/filtre: **19125 ilgili**, 12450 ilişkisiz elendi (sıkı VM/anticheat/bypass anahtar filtresi)
+- Üretilen dosyalar: firstscan.md (tam envanter, 31575 satır), favorite.md (en iyi 500),
+  virtualmachine_detect.md v2 (v1'in 500 satırı birebir korundu + 663 yeni araştırma girdisi = 1163 toplam)
+
+## 10. Aşama 2 Tohum Tablosu (efsane README taraması)
+
+8 efsane reponun README'sinde 14 teknik ailesi anahtar kelime taraması (✓ = README'de geçiyor):
+
+| Teknik ailesi | al-khaser | pafish | VMAware | GoDefender | HypervisorsDetection | VBoxHardenedLoader | VmwareHardenedLoader | qemu-anti-detection |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CPUID imza/yapraklari | ✓ | — | — | — | — | — | — | ✓ |
+| Debugger tespiti | ✓ | — | ✓ | ✓ | — | — | ✓ | — |
+| Disk/GPU parmak izi | ✓ | — | — | — | — | — | — | ✓ |
+| Dosya/surucu artefaktlari | ✓ | — | — | — | — | — | — | — |
+| Hyper-V enlightenments | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Introspection (disaridan bakis) | — | — | — | — | — | — | — | — |
+| Kayit defteri | ✓ | — | — | — | — | — | ✓ | — |
+| MAC OUI | ✓ | — | — | — | — | — | — | — |
+| Paravirtual cihazlar | ✓ | — | — | — | — | — | — | — |
+| SIDT/SGDT/SLDT/STR | ✓ | — | — | — | — | — | — | — |
+| SMBIOS/BIOS/DMI | ✓ | — | ✓ | — | — | ✓ | — | ✓ |
+| Sandbox/uyku hilesi | ✓ | — | ✓ | ✓ | — | — | — | — |
+| WMI sorgulari | ✓ | — | — | ✓ | — | — | — | ✓ |
+| Zamanlama / RDTSC | ✓ | — | — | — | — | — | — | ✓ |
+
+README boyutları — al-khaser: 13821 karakter, pafish: 1183 karakter, VMAware: 17025 karakter, GoDefender: 3256 karakter, HypervisorsDetection: 561 karakter, VBoxHardenedLoader: 3618 karakter, VmwareHardenedLoader: 1971 karakter, qemu-anti-detection: 6830 karakter
+
+Not: pafish gibi repolarda teknikler README'de değil kaynak kodtadır; tablo Aşama 2'nin başlangıç haritasıdır,
+niçin al-khaser referans alındığını da gösterir (en geniş teknik kataloğu).
+
+## 11. Vn Turu İş Yükü Dökümü (J1–J10)
+
+- J1 fill: tur-1 terimlerinin eksik kuyrukları (vm detection 716→716, sandbox detection 828→828, anti-debug 882→882...)
+- J2 giants + J2b g5: anticheat/anti-cheat/anti-analysis/cheat-detection yıl pencereleri ve 2025+ alt-dilimleri
+- J3 topics: 28 GitHub konu etiketi (virtualization 3561, qemu 3283, virtual-machine 4825, sandbox 8674 toplam...)
+- J4 phrases: vmprotect/themida/devirtualize/hwid/antidetect/anti-anti-vm/Çince (虚拟机检测 74, 过检测 3543 toplam)
+- J5 vendors: 7 vendor × 5 yıl penceresi + parallels
+- J6 README teknik taraması → tohum tablosu (yukarıda)
+- J7 firstscan.md, J8 favorite.md, J9 virtualmachine_detect.md v2, J10 guided.md güncellemesi + doğrulama
+
+## 12. Sonraki Oturum İçin İlk Emir (güncel)
+
+Aşama 2'yi SÜRDÜR: firstscan.md + virtualmachine_detect.md v2'deki repoların KAYNAK KODUNDAN teknik
+çıkarımı (README değil kod): al-khaser → pafish → VMAware → GoDefender → HypervisorsDetection →
+VBoxHardenedLoader/VmwareHardenedLoader → qemu-anti-detection. Her repodan "teknik → API/register/artefakt →
+kod parçası" notu; teknik-özet matrisi (repo × 16 yöntem ailesi) büyütülür. Hedef: 50 reponun kod düzeyinde
+işlenmesi ve koruma mimarisinin (Aşama 4) taslak şeması.
+
+## 13. Vn+2 Turu Raporu (3. Oturum — 2. Sıçrama)
+
+Kullanıcı talimatı: "31 bin repo iyi — aynı böyle bir sıçrama daha yap." Bu oturum tamamen o sıçramadır.
+
+- Yeni sorgu: **249** (toplam 485 sorgu, ~122257 ham kayıt)
+- Sonuç: **59210 benzersiz repo** (Vn: 31.585 → Vn+2: 59210, +%87)
+- İlgili/filtre: **25517 ilgili**, 33683 ilişkisiz (sıkı VM/anticheat/bypass anahtar filtresi)
+- Sıçramayı açan yeni yüzeyler:
+  - `in:readme` — isim/açıklama/konu DIŞINDA kalan README yüzeyi ("vm detection in:readme" tek başına 246.093 sonuç)
+  - `stars:0` / `stars:1..10` — büyük topluların (topic:sandbox 8.674, topic:virtual-machine 4.825, 过检测 3.543) API'nin 1000-sonuç perdesinin arkasındaki kuyruğu
+  - `language:` dil dilimleri (C/C++/C#/Python/Rust/Go/Assembly/PowerShell), 26 yeni topic, anticheat-vendor ifadeleri (easy anti cheat, battleye, eac/vanguard/faceit bypass, kmbox, pcileech), spoofer/stealth-hypervisor aileleri, 8 dilde uluslararası sorgular
+- Üretilen/güncellenen dosyalar: firstscan.md (59200 satır), favorite.md (en iyi 500, yeni havuzdan),
+  virtualmachine_detect.md **v3** (önceki 1.163 satır birebir korundu + 478 yeni = 1641), guided.md
+
+## 14. Sonraki Oturum İçin İlk Emir (yerine getirildi — Vn+3 turunda Aşama 2 tamamlandı)
+
+Aşama 2'yi SÜRDÜR: virtualmachine_detect.md v3 + firstscan.md'deki repoların KAYNAK KODUNDAN teknik
+çıkarımı (README değil kod): al-khaser → pafish → VMAware → GoDefender → HypervisorsDetection →
+VBoxHardenedLoader/VmwareHardenedLoader → qemu-anti-detection → Vn+2 sıçramasında bulunan sıfır-yıldızlı
+niş hazineleri (firstscan.md 1. bölüm sıralamasında üstte gelen yeni adaylar). Her repodan
+"teknik → API/register/artefakt → kod parçası" notu; teknik-özet matrisi (repo × 16 yöntem ailesi)
+büyütülür. Hedef: 50 reponun kod düzeyinde işlenmesi ve koruma mimarisinin (Aşama 4) taslak şeması.
+Tarama tarafında API yüzeyi doyuma ulaşmıştır; yeni repo keşfi bundan sonra Aşama 2 sırasında
+kod-içi atıflarla (README'de geçen bağlı repolar) organik olarak yapılacaktır.
+
+## 15. Vn+3 Turu Raporu (4. Oturum — Kod-İçi Arama + Aşama 2 Teknik Çıkarımı)
+
+Kullanıcı talimatı: "arama yaparken GithubEater'i de kullanabilirsin (tokenli tokensız); bilgi kaynak toplama aşamasındayız."
++ Aşama 2 emri (görev 14): kaynak kod seviyesinde teknik çıkarımı, 50 repo hedefi. Bu oturumda 10 iş yükü (J1–J10) kullanıldı.
+
+- **Yeni yüzey — kod-içi arama:** GithubEater `gh_code_search` (0xByteDeveloper/AI_TOOLS) ile 35 imza sorgusu
+  (VMXh, KVMKVMKVM, VBoxMouse.sys, 00:0C:29, anti-vm ...) → **+1.466 yeni repo** (metadata aramasının göremediği yüzey)
+- Sonuç: **60676 benzersiz repo** (Vn+2: 59.210 → Vn+3: 60676), 520 sorgu toplam
+- **Aşama 2 teknik çıkarımı:** 62 reponun kaynak kodu indirildi (ağaç + kota-dışı raw CDN, ~60 dosya/repo tavan) ve
+  17 yöntem ailesi imza motoruyla tarandı → **48 repoda en az bir aile kanıtlandı**;
+  matris ve katalog virtualmachine_detect.md bölüm 29/30'da
+- Öne çıkan: al-khaser (14 aile), arxhr007/Sandbox-Detection-Techniques (15), VMAware, pafish, GoDefender,
+  HypervisorsDetection, VBoxHardenedLoader, qemu-anti-detection, nodirumurkulov/sandbox-artifact-detector (11 — kod-arama keşfi),
+  kernelstub/Chimera (8), 9176324/Daat (7), sandboxie (6), HyperDbg (5)
+- Zincir hedefi (50 repo) aşıldı: 50 planlı + 12 kod-arama keşfi eklendi = 62 repo işlendi
+- Üretilen/güncellenen dosyalar: firstscan.md (tam envanter), favorite.md (en iyi 500, yeni havuzdan),
+  virtualmachine_detect.md **v4** (1.641 girdi birebir korundu + 20 kod-arama girdisi + bölüm 29 matrisi + bölüm 30 kataloğu), guided.md
+
+## 16. Vn+3 İş Yükü Dökümü (J1–J10)
+
+- J1 durum denetimi + GithubEater kurulumu (AI_TOOLS klonu; SKILL.md + GITHUB_LIMITS dersleri)
+- J2 kod-içi arama keşfi: 35 imza sorgusu (+1.423 kayıt, code_search havuzu 10/dk pacing)
+- J3 yeni repoların gerçek metadata doldurulması (1.466 /repos çağrısı — kod-arama yanıtında yıldız yok)
+- J4 Aşama 2 seçim (efsane zinciri + skor) ve kaynak kod indirme (ağaç + kota-dışı raw CDN, 62 dosya/sn)
+- J5 imza motoru taraması — tur 1 (50 repo, 17 aile)
+- J6 tarayıcı iyileştirmesi (FirmwareTable/driver-loader anahtarları, marka ailesi) + verimsiz repoların yeniden taranması
+- J7 kod-arama keşfinden 12 alan-uyumlu adayın ek işlenmesi (62 repo toplam)
+- J8 firstscan.md + favorite.md yeniden üretimi (60676 havuz)
+- J9 virtualmachine_detect.md v4 (1.641 korunur + bölümler 28/29/30)
+- J10 guided.md güncellemesi + son doğrulama (token sızıntısı, sayı tutarlılığı, önek bütünlüğü)
+
+## 17. Sonraki Oturum İçin İlk Emir (en güncel)
+
+AŞAMA 3 — koruma motoru taslağı ('en koruyucu' projeye geçiş hazırlığı):
+1. Bölüm 30 kataloğundaki 17 aileden **çoklu sinyal skorlama motoru** şeması: her aile → kanıt kanalı + ağırlık;
+   toplam skor eşiği → "sanal makine tespit edildi — çalışma engellendi" kararı (al-khaser'in kataloğu + VMAware'in
+   C++ kütüphane mimarisi birleşimi).
+2. Yanlış-pozitif analizi: hangi aileler tek başına kesin (CPUID vendor, MAC öneki) hangileri skor katkısı verir
+   (zamanlama, süreç listesi); fiziksel ana makinede yatay test matrisi taslağı.
+3. Bypass tarafının saldırı yüzeyi haritası: HardenedLoader / qemu-anti-detection / spoofer'lar hangi sinyalleri
+   nasıl atlatıyor (bölüm 29'daki F3/F5/F6/F15 sütunları) → savunmada birincil kanalların seçimi.
+4. Hedef çıktı: Aşama 4 'en koruyucu' tespit/koruma projesinin modüler mimari şeması (guided.md'e kaydet).
+
+
+---
+
+# D1 OTURUM RAPORU — DEV Projesi Başladı + Parti 1 Tamamlandı (2026-12-09)
+
+> ProjectGuided.md (4 maddelik kılavuz) yazıldı → bu oturum D1 planını uyguladı: DEV C++ iskeleti +
+> Parti-1 (2000 repo) indirme/analiz/besleme döngüsü uçtan uca çalışır durumda.
+
+## 18. D1 İş Yükü Dökümü (J1–J10)
+
+- J1 ortam denetimi: g++ 14.2 (Linux doğrulama derleyicisi), tek token (5.000/saat core havuzu), 7,5 GB boş disk
+- J2 **DEV iskeleti** (`download/DEV/`): `include/vmd/{platform,types,metric,engine,wall,report,harden}.h` +
+  `src/{engine,metrics,wall,harden,dispatch,breaker}` + CMakeLists (MSVC/MinGW hedefi, Linux geliştirme kanalı) + README;
+  13 aile/48 metrik kayıtlı; vmd_scan CLI + vmd_guard.dll kabuğu (2.1) + exe kabuğu (2.2)
+- J3 **parti1_batch.py**: seçim (favorite-500 → LEGENDS → kw-skoru) + indirme (ağaç 2 API çağrısı/repo +
+  kota-dışı raw CDN) + 17-aile imza motoru + kesintiye dayanıklılık (parti1_done.txt) + %80 disk bekçisi
+- J4 **Parti 1 koşusu**: 2000/2000 seçim işlendi → 1.972 analiz (28 hata: 404/boş), 823 bulgulu repo,
+  17.879 dosya tarandı, 107,8 MB indirildi, 1.421 dosya kaynağı korundu (13 MB / 6,4 GB bütçe)
+- J5 (J2 içinde) DUVAR: wall.cpp (Refuse/SilentExit/Delayed/Trap — rastgeleleştirilmiş) + harden
+  (VMD_OBF derleme-anı xor+rot şifreleme + SelfCheck imaj bütünlüğü) + dispatch (exe_main + dll_main)
+- J6 derleme doğrulaması: g++ -std=c++17 temiz derleme; duman testi 8/8; canlı koşum: motor 48 metriği
+  gerçek kanallardan okudu, sandbox'ın kendi hipervizörünü tespit etti (CPUID ECX.31 + /proc/cpuinfo
+  hypervisor bayrağı), karar: SUSPICIOUS skor 0,380
+- J7 **parti1_report.md**: aile dağılımı (17/17), en zengin repolar, her aileden kanıt örnekleri,
+  elle kazınmış 13 yeni teknik tablosu, vgk.sys 13 vektör dökümü, D2 kodlama kuyruğu
+- J8 **besleme mekanizması KANITLANDI**: feed_dev.py (bulgu → generated_signatures.h: 44 kayıt anahtarı,
+  30 dosya, 8 süreç, 5 MAC OUI, 24 disk modeli, 9 vendor, 20 WMI sınıfı) + family_generated.cpp
+  (6 veri-eşlikli metrik) + elle kazıma: 24 yeni CPUID imzası (VMAware brand_table), pafish MAC/uyku/
+  yol/cihaz teknikleri, vmdetect TTL/jitter/CPU-kısıtı, al-khaser SystemInformation + HyperV nesneleri,
+  vgk ACPI QEMU0002/VMW0001 kanalı → toplam 48 çalışan metrik
+- J9 ProjectGuided.md Parti Defteri'ne Parti 1 satırı + bu rapor
+- J10 son doğrulama: derleme + test + rapor + defter tutarlılığı
+
+## 19. Parti 1 Öne Çıkanları
+
+- En zengin bulgu repoları: arxhr007/Sandbox-Detection-Techniques (16 aile), x3ucher/hooxbox (15),
+  ohtox/PafishX (15), al-khaser (15), HalfTimeOfLife/GhidraMAT (14), SherbekjonDev/vmdetect (13)
+- Aile kapsamı 17/17; en yaygın: marka dizeleri (529 repo), HWID/spoof (359), zamanlama (249)
+- Ayrıntı: `parti1_report.md` + `data/parti1_findings.jsonl` (2.000 satır) + korunan kaynaklar
+  `data/parti1_files/` (45 repo tam kaynak kümesi)
+
+## 20. Sonraki Oturum İçin İlk Emir (D2)
+
+1. **D2 — Mod 1 derinleştirme**: parti bulgularından D2 kodlama kuyruğundaki 12 kanal gerçeklensin
+   (WMI, Win32_PnPEntity ACPI, GetSystemFirmwareTable RSMB/RSDT, NtQSI KernelDebugger, SEH'li VMXh
+   backdoor, GetAdaptersInfo, IOCTL_STORAGE_QUERY_PROPERTY, snapshot süreçler, GetUserNameA,
+   NtQueryDirectoryObject HyperV) → hedef ≥ 100 çalışan metrik; her metrik Evidence::source'lu.
+2. Parti 2 (sonraki ~2000) aynı döngüyle: `python3 scripts/parti1_batch.py --target 4000` (done.txt
+   zaten 2000 kayıtlı — 2001..4000 işlenir) + feed_dev.py + elle kazıma + defter satırı.
+3. D2'de Windows derleme doğrulaması (MSVC/clang-cl yoksa MinGW çapraz derleyici) + vmd_guard.dll
+   inject provası (Madde 2.1).

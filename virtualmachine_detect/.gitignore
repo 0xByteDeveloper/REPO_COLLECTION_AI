@@ -1,0 +1,4 @@
+scripts/.gh_token
+__pycache__/
+*.pyc
+DEV/build/

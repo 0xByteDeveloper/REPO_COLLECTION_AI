@@ -1,0 +1,393 @@
+# ProjectGuided — DEV C++ Projesi Kılavuzu (ProjectGuided.md)
+
+> **REPO_COLLECTION_AI — "en gelişmiş VMware algılayıcısı + koruma duvarı + koruma kırıcı + VM-REALPC" DEV projesinin birincil kılavuzu.**
+> Bu dosya, 4 maddelik kullanıcı talebinin madde madde analizini, referans araçların
+> derin analizini ve yürütme planını içerir. Bir sonraki oturumlarda proje bu dosyaya
+> bakarak kodlanır — kılavuz kendini yeterli (self-contained) olacak şekilde yazıldı.
+> Oluşturma: 2026-12-09 | Kaynak: kullanıcı talimatı + kaynak md'ler + yüklenen arşivlerin analizi
+
+## 0. Misyon ve Kaynaklar
+
+**Büyük hedef:** Kaynak md'lerde toplanan ~60 bin repo bilgi havuzunu, C++ DEV projesini
+besleyen sürekli bir öğrenme döngüsüne çevirmek; ortaya 4 yetenekli tek bir süit çıkmak:
+
+1. **ALGILAYICI** — sanal makinede çalıştığını algılayan tüm metrikler (al-khaser'in en az 5 katı)
+2. **DUVAR** — sanal makinede çalışmayı engelleme (VMP VM korumasından daha güçlü; DLL + EXE kılığı)
+3. **KIRICI** — VM-korumalı (VMProtect'lu) exe/dll korumasını etkisizleştirme (MVP_GOD + i4MConsoleLoader ile)
+4. **GERÇEK-PC** — VMware/VirtualBox sanal Windows'un tüm metriklerden gerçek PC gibi geçmesi (CMx → VM_REALPC_controlmanager)
+
+**Kodlama yeri:** `https://github.com/0xByteDeveloper/REPO_COLLECTION_AI/virtualmachine_detect/DEV`
+(C++ projesi; yerel geliştirme + REPONYA push). Yerel ayna önerisi: `~/dev_vmprotect/` altında modül başına klasör.
+
+**Kaynak md'ler (bilgi havuzu):**
+
+| Dosya | İçerik | Büyüklük |
+| --- | --- | --- |
+| `firstscan.md` | tam envanter: 60.666 kayıt (havuz 60.676 benzersiz repo, 520 sorgu) | 17,3 MB |
+| `virtualmachine_detect.md` v4 | kuratörlük: 1.661 girdi + bölüm 29 matrisi (62 repo × 17 yöntem ailesi) + bölüm 30 teknik kataloğu (yöntem → sinyal → kod kanıtı) | 505 KB |
+| `favorite.md` | en iyi 500 seçki (skor: yıldız+fork+anahtar yoğunluğu+aktivite) | 142 KB |
+| `guided.md` | yol haritası: Aşama 1–2 tamam; Aşama 3 (skorlama motoru) emri hazır | 18 KB |
+
+**Yüklenen/kullanılan referans arşivleri** (analiz çıkarımları aşağıda):
+
+| Arşiv | Ne çıktı | Analiz yeri |
+| --- | --- | --- |
+| `i4MConsoleLoader.zip` (45 KB) | Windows PE loader emülatörü (konsol, C++/x64, capstone) | `scripts/analysis/i4m/` |
+| `CMx1x2_v3.25_PRO.zip` (849 KB) | ControlManager x1/x2/x3 — VMware kontrol + konuk bellek müdahale suiti | `scripts/analysis/cmx/` |
+| `CMx1x2_v3.25_PRO_.zip` (298 KB) | aynı kaynak kod (binary'siz) — PRO ile birebir aynı | `scripts/analysis/cmx2/` |
+| `xiangu/universalObfusPublicSrc.zip` (21 MB, indirildi) | VMProtect açık kaynak klonu (vmp/, 1.598 dosya) | `scripts/analysis/vmp_core/` |
+| MVP_GOD_SSS_TIER_SIMULATOR_UI (repo) | IDA tarzı WebGUI + %100 process benzetim motoru | GitHub üzerinden analiz |
+
+---
+
+## 1. MADDE 1 — Kaynak md'lerden beslenen C++ Tespit Motoru (ALGILAYICI)
+
+### 1.1 Ne yapılmak isteniyor?
+
+Kullanıcı talimatı: *"Kaynak mdleri kullanarak en gelişmiş vmware algılayıcısını kodlayacağız.
+Kaynak mdlerde yaklaşık toplam 60 bin repo var. Yaklaşık 2000 tanesini indir (depolama alanının
+%80'i kadar), 2000 projenin hepsini tek tek analiz et, yöntemleri algoritmaları kodları öğren,
+C++ projemizi besle → yine yaklaşık 2000 tanesini indir... bu böyle ta ki 60 bin reponun
+tamamını projeye aktarana kadar."*
+
+Açılımı — **sürekli besleme döngüsü (batch learning loop):**
+
+```
+[60.676 repo havuzu (firstscan.md sıralı)]
+   │
+   ├─► PARTİ 1: ilk ~2000 repo (depolama alanının ~%80'ine kadar) indir
+   │     └─ tek tek analiz: yöntem + algoritma + kod öğrenimi
+   │     └─ çıkarım → teknik kataloğu büyüt → C++ DEV motoruna metrik kodu yaz
+   │
+   ├─► PARTİ 2: sonraki ~2000 repo → aynı döngü
+   ├─► ...
+   └─► PARTİ N (~30): 60 bin reponun TAMAMI projeye aktarılmış olur → döngü biter
+```
+
+Somut mekaniği (önceki oturumların kanıtlanmış boru hattı aynen kullanılır):
+
+1. **Seçim:** `favorite.md` (en iyi 500) önce → ardından `firstscan.md`'in ilgili
+   envanteri (25.583 repo) yıldız sırasıyla → kalanı (ilgisiz/filtre adayları en son,
+   yalnız metrik imzası taşıyanlar). Böylece kalite önce girer.
+2. **İndirme:** GithubEater `gh_raw_fetch.py` — **kota-dışı raw CDN kanalı**
+   (ağaç listesi için repo başına 2 API çağrısı; dosya indirmeleri ana kota harcamaz).
+   Depolama tavanı: parti başına diskte kalan alanın ~%80'i; dolduğunda analiz edilip
+   **çıkarım kalıcılaştırılır** (kaynak kod silinebilir, çıkarım md'ye yazılır) → yer açılır.
+3. **Tek tek analiz:** `phase2_extract.py` tarayıcısı (17 aile imza motoru, kanıt
+   kaydı `dosya:satır` + kod parçası) + her repoda benzersiz *yeni* tekniklerin elle
+   okunması. Her repodan öğrenilen: yöntem (ne), sinyal (hangi API/register/artefakt),
+   kod (nasıl), yanlış-pozitif riski (kimde patlar).
+4. **Besleme:** çıkarım `bölüm 30` kataloğuna aile olarak eklenir → DEV C++'ta
+   `metrics/` modülüne metrik fonksiyonu olarak yazılır (aile → sınıf → metrik → kanıt → ağırlık).
+
+### 1.2 Mod 1 — metrik sayısı hedefi: al-khaser'in 5 katı
+
+- al-khaser kataloğu (Aşama 2 çıkarımı): 17 aileye yayılan ~40 ayrı kontrol
+  (CPUID vendor/yaprağı, VMXh portu, RDTSC, SIDT/SGDT, kayıt defteri, MAC, SMBIOS/DMI,
+  süreç/dosya artefaktları, zamanlama...).
+- **Hedef: >= 200 ayrı metrik** (5×). Zaten elimizde:
+  - bölüm 30 kataloğu: 17 aile, her birinde 5-15 somut sinyal = ~150 metrik tohumu
+  - bölüm 29 matrisi: 62 repo × 17 aile kanıtlı gerçek kod örnekleri
+  - 60.676 repoluk havuz: her parti yeni aile/varyant bulgusu ekler
+- Çıktı mimarisi: her metrik = `{id, aile, sinyal tipi, uygulanabilirlik (Win 7/10/11 ×
+  VMware/VBox/Hyper-V/QEMU-KVM/Xen/Parallels), ağırlık, kanıt(repo), kod}` kaydı; motor
+  bunları skorlar (Aşama 3 çoklu sinyal tasarımının gerçekleme katmanı).
+
+### 1.3 Döngünün ilerleme kaydı (Parti Defteri)
+
+| Parti | Repo aralığı | Durum | Öğrenilen yeni aile/metrik | Tarih |
+| --- | --- | --- | --- | --- |
+| — | (Aşama 2 pilotu: 62 repo) | bitti | 17 aile / 48 kanıtlı repo | 2026-12-09 |
+| 1 | ilk 2000 (favorite-500 + LEGENDS + kw-skoru) | **BİTTİ** | 1972 analiz (28 hata: 404/boş-depo); 823 bulgulu; 17/17 aile; **48 metrik koşar durumda** (13 elle kazınmış yeni teknik + 6 veri-eşlikli generated metriği; ayrıntı: parti1_report.md); DEV iskeleti kuruldu: metrics/engine/wall/harden/dispatch + CMake + test 8/8; kaynak korunan: 1421 dosya (13 MB / 6,4 GB bütçe) | 2026-12-09 |
+| 2..N | sonraki ~2000'lik partiler | bekliyor (parti1_batch.py --target yeniden çalıştırılır; done.txt kesintisiz sürdürür) | — | — |
+
+*(Bu tablo döngü ilerledikçe doldurulur — ProjectGuided.md aynı zamanda ilerleme defteridir.
+Her partiden sonra buraya bir satır + "öğrenilenler" özeti yazılır.)*
+
+---
+
+## 2. MADDE 2 — Sanal Makinede Çalışmayı Engelleme: Erişilemez Duvar (DUVAR)
+
+### 2.1 Ne yapılmak isteniyor?
+
+*"Sanal makinede çalışmayı engellemek, en gelişmişi olacak — bu kadar ~60k proje + kaynak
+bilgiler + algoritmalar sayesinde erişilemez duvar; VMP'deki sanal makine korumasından bile
+daha güçlü olacak. VMP'ninkinin aynısı `universalObfusPublicSrc.zip`'de var (vm koruması)."*
+
+İki dağıtım kılığı (aynı karar çekirdeği, farklı kabuk):
+
+- **2.1 — DLL kılığı:** bir işleme (process'e) inject edilir; açıldığında sanal makineyse
+  VM olduğunu anlar, çalışmaz (görev: detect → refuse).
+- **2.2 — EXE kılığı:** doğrudan açılan program; sanal makinedeyse VM olduğunu anlar, çalışmaz.
+
+Kavramsal olarak: al-khaser tarafı *ölçer*, VMP tarafı *sonucu yaptırıma çevirir*;
+bizim duvar ikisini + bypass zekasını birleştirir:
+
+```
+[Metrik istasyonları (Madde 1: >=200 metrik)]  →  her biri kendi kanıt kanalından okur
+   → [Skor motoru: ağırlıklı + eşikli + aile-farkındalıklı]  →  skor > eşik ⇒ VM
+   → [Yaptırım katmanı: çalışmayı engelle]  (gürültü yaratmadan, karar gizli kalacak şekilde)
+   → [Korunan kod katmanı: kendi kendini savunan gövde]  (Madde 2.3: VMP tarzı sertleştirme)
+```
+
+### 2.2 xiangu `universalObfusPublicSrc.zip` analizi (VMP'nin VM koruması)
+
+Arşiv = **VMProtect açık kaynak klonu** (`vmp/` ağacı, 1.598 dosya, ~104 MB açılmış):
+`core/` (koruma üretim çekirdeği) + `runtime/` (korumalı programın içine gömülen çalışma
+zamanı) + `VMProtect/` (Qt GUI) + `VMProtectCon/` (konsol) + `.NET runtime` + testler.
+Windows/macOS/Linux; `vmprotect.sln` + mingw/mak dosyaları.
+
+Bize.Model alınacak parçalar:
+
+- **`core/core.h` — ProjectOption bayrakları:** `cpCheckVirtualMachine = 0x00000800`,
+  `cpCheckDebugger`, `cpCheckKernelDebugger`, `cpCryptValues`, `cpEncryptRegs`,
+  `cpEncryptBytecode`, `cpMemoryProtection`, `cpImportProtection`, `cpPack`,
+  `cpRunnerCRC`, `cpMaximumProtection`... → duvarın **yapılandırma bayrağı seti** bu
+  şablonla tasarlanır (hangileri açık/kapalı).
+- **`runtime/core.cc` — `ExportedIsVirtualMachinePresent()`:** VMP'nin gerçek VM tespiti:
+  1. `CPUID.1 ECX bit31` (hipervizör var) → **Hyper-V kök-partisyon istisnası**
+     (`0x40000000` = "Microsoft Hv" + `0x40000003` EAX öneri biti = kökse geç),
+  2. T-flag tuzağı: `__writeeflags(TF)` + `__rdtsc()`/`__cpuid` + `__nop` — adım adayında
+     `#DB` yakalanırsa NOP(0x90) adresi dışına düşen yürütme = debugger/hypervisor kesmesi,
+  3. firmware vendor: `EnumSystemFirmwareTables`/`GetSystemFirmwareTable` (Windows),
+     `/sys/devices/virtual/dmi/id/sys_vendor` (Linux).
+  **Bu kadar.** Yani VMP ≈ 3 kanal; bizim Madde 1 motoru 200+ metrik = duvar VMP'den
+  yapısal olarak geniş. Kopyalanacak *yaklaşım*: kararı yaptırıma bağlamak, tespit
+  kodunu gizlemek, Hyper-V kök-partisyon gibi meşru istisnaları doğru ele almak.
+- **`core/il.h` + il.cc (252 KB) — sanallaştırma motoru:** `ILVirtualMachineProcessor` /
+  `ILVirtualMachine` / `ILVirtualMachineList` — x86/x64 talimatları IL komut ağacına
+  çevirip **her derlemede değişen, şifreli baytkodlu yorumlayıcı VM**'e paketleme
+  (`cpEncryptBytecode` + register şifreleme). Duvarın karar çekirdeği de VMP gibi
+  sanallaştırılmış gövdede yaşarsa, bypass tarafının (Madde 3) statik bulması zayıflar.
+- **`runtime/loader.cc` (104 KB) — açılış yükleyicisi:** pack/şifre çözümü, import
+  koruma, bellek koruma, CRC kendini-doğrulama (`ExportedIsValidImageCRC`), HWID/licensing.
+  DUVAR'ın kendini-doğrulama + entegrite katmanı için hazır şablon.
+- **`runtime/hwid.cc` + licensing_manager.cc** — HWID parmak izi (duvar + Madde 4 için
+  ortak: fiziksel makine kimliği). `hook_manager.cc`, `crypto.cc` (kendi kendine şifreleme
+  primitifleri) destek katmanları.
+
+**"VMP'den daha güçlü" ölçütü (dürüst tanım):** tek tek kanallarda değil, üç eksende:
+(i) tespit genişliği (VMP 3 kanal / biz ~17 aile × çoklu metrik), (ii) tuzak çeşitliliği
+(VMP 1 anti-debug deseni / biz tespit + anti-debug + anti-tamper + CRC + çoklu oylama),
+(iii) karar mimarisi (skor + eşik + istisna bilgel + aile çapraz doğrulama; bkz. guided.md Aşama 3).
+
+### 2.3 DUVAR modül tasarımı (DEV altında)
+
+```
+DEV/
+├── metrics/            # Madde 1 beslemesi: her aile bir kaynak dosya (cpu_id.cpp, io_port.cpp, ...)
+├── engine/             # skor + karar + istisna (hyper-v kök-partisyon gibi meşru durumlar)
+├── wall/               # yaptırım: sessiz-red, gecikmeli-red, tuzak-yürütme (fail-safe)
+├── harden/             # VMP tarzı: kendini-doğrulama CRC, şifreli sabitlar, anti-tamper, sanallaştırılmış gövde
+└── dispatch/           # DLL (DllMain/ATTACH+inject akışı) ve EXE (main/WinMain) kabukları
+```
+
+---
+
+## 3. MADDE 3 — Korunan exe/dll Korumasını Etkisizleştirme (KIRICI)
+
+### 3.1 Ne yapılmak isteniyor?
+
+*"Koruması bypass olan exe ve dll'leri `MVP_GOD_SSS_TIER_SIMULATOR_UI` — html ve UI'sız
+hale çevirip livestep; dosyayı açmadan process olarak açılsaydı belleği nasıl gözükecekti
+halini görüp editleyebileceğin — hatta mini hali `i4MConsoleLoader.zip` olan — aracı
+kullanarak sanal korumalı bir exe veya dll'in sanal korumasını etkisiz hale getirebileceksin."*
+
+Yani: VMProtect'lu (veya benzeri sanal-korumalı) bir binary'yi **hiç çalıştırmadan**,
+"process belleği açılmış gibi" eşlem (map) edip bellek görüntüsünü inceleme, düzenleme
+ve korumayı çözme (devirt/unpack) yeteneği — MVP_GOD motoru + i4MConsoleLoader mini
+çekirdeğiyle.
+
+### 3.2 `MVP_GOD_SSS_TIER_SIMULATOR_UI` analizi (tam sürüm)
+
+Repo (0xByteDeveloper, 5 commit, C++ %85.6): **GOD SSS TIER Benzetim Arayüzü** —
+`MVP_GOD_SSS_TIER_SIMULATION` motorunu (Windows process %100 benzetimi, K0–K10 aşamaları,
+ULTRA gerçek-etki modu) **IDA Pro tarzı WebGUI** ile birleştiren analiz aracı.
+Win32 GUI yerine C++'a bağlı HTML WebGUI (PDBX v3 yaklaşımı). Çalışma: `./scripts/run.sh`
+→ `http://127.0.0.1:27043` (gömülü HTTP sunucu + JSON API). Derleme: `build_gcc.sh`
+(g++/cmake gerektirmez). 117 birim testi; kanıt koşuları `kanit/`.
+
+Yetenek envanteri (KIRICI için kullanılacaklar):
+
+- **exe'yi AÇMADAN process gibi belleğe map** (i4MConsoleLoader yaklaşımı) →
+  disassembly/strings/sections bu görüntüden okunur — *korumalı dosyanın statik analizi*.
+- **Fonksiyon listesi füzyonu:** PDB (PDBX v3: MSF 7.00 + TPI + S_GPROC32 + S_PUB32) →
+  COFF sembolleri → PDBless tespit (PDBScope: .pdata/RTTI/call hedefleri/prolog katmanları,
+  güven skoru) — korumalı modülde isimli fonksiyon kalıntılarını yakalar.
+- **Simülasyon modları:**
+  - *Tam*: K0→K10 — handle/thread/TEB/PEB kur → loader → TLS callback'ler (EP'den ÖNCE) →
+    EP → kooperatif thread zamanlayıcı → TLS DETACH → rapor
+  - *ULTRA*: açılmadan GERÇEK dünya etkileri (ağ ws2_32, dosya ultra_root; yıkıcı işlemler
+    dry-run → onay → uygula)
+  - *Sadece Fonksiyon*: RIP seçili fonksiyona, RCX/RDX/R8/R9 argümanlarla giriş
+  - *Explore*: JCC flag çevirimi + girdi alfabesi (WASD) + yol bütçesi
+  - *GOD MOD — SSS TIER*: durum latisi (her adreste tüm yollardan görülen register/flag/yığın),
+    **dolaysız dal kaydı = VM dispatcher key→handler tablosu (devirt verisi!)**, yakınsama eğrisi
+  - *MEGA — xHARDCOREMEGA*: fixpoint bilgi-geribeslemeli devirt — tur tur koş-yöntem-uygula-öğren;
+    **devirt pseudo-C üretir** ("call rax" → `switch (rax) { case: H_DamageGoblin(vm_ctx); }`)
+  - *API MONITOR V2*: açmadan sıralı API tespiti (IAT öngörüsü + koşu sıralı zaman çizelgesi)
+  - *DLL koşu düzenleri*: standalone (DllMain ATTACH, inject'siz) veya inject (export fazı,
+    CreateRemoteThread(LoadLibraryA) sonrası akış) — **Madde 2.1'in DLL kılığı için de hazır model**
+- **Tam iz (JSONL):** her komutta tüm GPR + EFLAGS bit bit + XMM + yığın penceresi;
+  Trace-Analyst (API çağrı grafı, sıcak yığın yolu). API shim kataloğu: 158 giriş.
+- Dürüst sınırlar (kendi README'si): decompiler deneyseldir; %100 ölçütü kendi test seti +
+  diferansiyel iz karşılaştırmasıdır (native WinDbg/x64dbg izi ↔ benzetim izi).
+
+### 3.3 `i4MConsoleLoader.zip` analizi (mini çekirdek)
+
+VS2019/2022 çözümü, **x64, SubSystem: Console** (/utf-8), dış bağımlılık: capstone
+(`capstone/BURAYA_CAPSTONE_KOYUN.txt` — lib+include elle konur). ~2.701 satır, 5 dosya:
+
+| Dosya | İş |
+| --- | --- |
+| `main.cpp` (648) | 22 seçenekli konsol menü (dosya → bellek → process üç bölge) |
+| `PEManualMapper.h` (544) | **Windows loader emülasyonu**: 8/8 adım — DOS/NT doğrulama, VirtualAlloc (tercih edilen ImageBase yoksa yeni yer+reloc), header kopya, section raw→virtual map, base relocation (HIGHLOW/ADJ/DIR64), IAT çözümü (LoadLibraryA+GetProcAddress), ImageBase güncelleme, PAGE_* korumaları + **TLS callback RAPORU (çalıştırılmaz)** |
+| `globals.h` (682) | çekirdek motor: `PEFile` (PE parse), `MemImage`, `Disasm` (capstone), `Assembler`, `RefEngine` (call/jmp refs), `SymTable`, `UndoSys`, `StringStorage`, `ByteInjector` |
+| `InstanceManager.h` (811) | çoklu örnek (File + Process): her örnek kendi PE/MemImage/Disasm/undo'una sahip |
+| `stdafx.h` | temiz include (ImGui/D3D11 tamamen kaldırılmış — eski i4MGUILoader'dan) |
+
+Menü haritası: PE Yükle/Bilgi/String/Disasm/Hexdump/Adres Düzenle/Undo-Redo/Kod Enjeksiyonu
+(ByteInjector hook)/Section Ekle/Dosyaya Kaydet → **Bellege Map Et / Loader Log / Dump
+(mapped) / İncele (mapped hexdump+disasm) / Korumayı Değiştir / Unmap** → Process'e
+Bağlan (PID) / Process Bilgisi / Belleği Oku / Belleğe Yaz.
+
+**KIRICI'deki rolü:** MVP_GOD'un "mini" API'si bu dosyada izole: PEManualMapper'ı
+DEV projesine olduğu gibi taşınır (kod çalıştırmadan loader görüntüsü üretir);
+InstanceManager'in File/Process ikili modu Madde 2.1/2.2 kabuklarının da omurgasıdır
+(DLL inject = Process modunda DllMain ATTACH benzetimi; EXE = File modunda EP benzetimi).
+Güvenlik ilkesi aynen korunur: entry point/DllMain/TLS callback'ler **çalıştırılmaz**
+(benzetim/rapor). Kırıcı eylemi MVP_GOD'un GOD/MEGA modlarında *benzetim* düzeyinde
+kalır — bu, korumayı anlamaya/çözmeye (devirt) yönelik analitik süreçtir.
+
+### 3.4 KIRICI modül tasarımı (DEV altında)
+
+```
+DEV/
+├── breaker/            # MVP_GOD motor entegrasyonu (map → latis/devirt → pseudo-C)
+│   ├── mapper/         # i4M PEManualMapper (birebir taşınır) + dump/düzenle
+│   ├── symbols/        # PDB/COFF/PDBless füzyonu (fonksiyon isimleri)
+│   ├── lattice/        # GOD MOD durum latisi + dispatcher kaydı (handler tablosu)
+│   └── devirt/         # MEGA fixpoint → pseudo-C + API Monitor V2 çıktısı
+```
+
+---
+
+## 4. MADDE 4 — Sanal Makineyi Gerçek PC'ye Çevirme (VM_REALPC_controlmanager)
+
+### 4.1 Ne yapılmak isteniyor?
+
+*"VMware'de, VirtualBox'ta kurulan Windows'lar gibi sanal makineleri tüm metriklerden
+başarıyla geçecek gerçek PC gibi algılatacak seviyeye dönüştürmek. `CMx1x2_v3.25_PRO.zip`'de
+vmwareyi otomatikleştiren cihaz var; vmwareyi otomatik şekilde kontrol edip yönetecek
+şekle sokabiliriz; x1 panelde [VM envanter + güç kontrolü] var — onu istediğin şekle sokup
+`VM_REALPC_controlmanager`'e çevirebiliriz."*
+
+Yani: Madde 1'in 200+ metriğine **karşı taraf** inşası — CMx kontrol yeteneğinin üzerine
+"metrik maskeleme" operasyonları eklenip, VMware/VirtualBox sanal Windows'un tespit
+sinyallerini (CPUID yanıtını, MAC'i, DMI/SMBIOS'u, kayıt anahtarlarını, artefaktları)
+konuk-destekli/desteksiz yamalayıp makineyi fiziksel PC gibi gösteren yönetim paneli:
+**VM_REALPC_controlmanager**.
+
+### 4.2 `CMx1x2_v3.25_PRO.zip` analizi
+
+**ControlManager x1/x2/x3 v3.25 FINAL** — VMware konuğuna sürücüsüz erişim ve canlı
+müdahale suiti (Windows host üzerinde çalışır):
+
+**Çekirdek: `vmxgate3.dll`** (~6.222 satır amalgam; modüler ağaç `vmxgate/src/{core,common}`,
+derleme: `build_mingw.sh` → x86_64-w64-mingw32-g++ veya zig, `-lpsapi`):
+- **Ajan'sız konuk bellek erişimi (host kullanıcı modu, sürücüsüz):** LeechCore
+  `device_vmware.c` zinciri — SeDebugPrivilege → vmware-vmx.exe'i bul → OpenProcess
+  (VM_READ|WRITE|OPERATION) → .vmem destekli konuk RAM'i bul (VirtualQueryEx +
+  GetMappedFileNameW) → GPA→host-VA doğrusal eşleme (3-4 GB PCI deliği atlanır) →
+  ReadProcessMemory/WriteProcessMemory = konuğun TÜM fiziksel RAM'i.
+- **Üst katman:** DTB + 4-düzey sayfa yürüyüşü, EPROCESS taraması (psscan/pslist),
+  bölge haritası (VAD × PTE), modül listesi (Ldr64+Ldr32+VAD+MZ birleşimi), export
+  tablosu okuma (E1–E8 kalite katmanları).
+- **Yöntem motoru:** süreç listesi çekme yöntemleri kayıt defteri (`Yontem_1`,
+  `Basyapit_1` — hibrit keşif+doğrulamalı pslist, `Basyapit_2` — çekirdeğin kendisine
+  sormak; canlı işçi 100–150 ms).
+- **Canlı müdahale (VM asla durmaz):** C0/C1/C2 — PTE'den koruma değiştirme (~2 ms) veya
+  konukta `ntdll!Nt*` çağrısı yaptırma (code cave + thread uyandırma + 208 baytlık kabuk
+  imzası; 0x600DCAFE koştu-mu kanıtı). mprotect/mcreate/mfree NTSTATUS doğrulamalı.
+
+**Kabuklar:**
+- `ControlManagerUI.exe` — gömülü HTTP sunucu (`127.0.0.1:8767`) + JSON API, tarayıcıda
+  `ui.html` (998 satır) açılır; `ControlManagerCMD.exe` — CLI aynı yetenekler.
+- **x1 paneli** (kullanıcının alıntıladığı): VM envanteri + güç kontrolü — vmrun ile
+  start/suspend/resume/shutdown(guest)/stop(hard)/reset/pause/unpause + VMware UI kapatma;
+  `.vmx` yolunu gösterir; "vmrun güç fiillerinden önce motor .vmem tutamayı bırakır".
+- **x2:** konuk süreç listesi RAM'den (canlı işçi) + süreç dosya yolu (PEB→ImagePathName)
+  + SONLANDIR (canlı trap-frame hijack → ntdll!NtTerminateProcess).
+- **x3:** modüller/bölgeler/exports — gizli modül yakalama (VAD'da olup Ldr'da olmayan =
+  GİZLİ kırmızı), R1(VAD×PTE)↔R2(sadece PTE) farkı = VAD'dan gizlenmiş bölge kanıtı;
+  canlı koruma değiştirme/silme/bölge oluşturma.
+- **v3.25 çöküş düzeltmeleri** (BENIOKU'dan): gerçek PTE denetleyicileri (`.mrdata`
+  tuzağı — başlıkta RW ama PTE'de RO), stack-cave kapalı (yığında kod asla), kalıntı
+  imzası güncel, mfree taban düzeltmesi. **Ön koşullar:** yönetici +
+  `mainMem.useNamedFile="TRUE"` + Hyper-V/VBS kapalı.
+- İki zip'in kaynak kodu **birebir aynı** (cmp doğrulandı); PRO olanı derlenmiş
+  `ControlManagerUI.exe`/`CMD.exe`/`vmxgate3.dll` + `PROdanAktifKlasoreKopyala.bat` içerir.
+
+**Bize değer veren özellikler:** (i) tespit sinyallerine **dışarıdan, ajan kurmadan**
+dokunma gücü (kayıt defteri servis anahtarları, MAC, DMI tabloları konuk RAM'inde),
+(ii) x1'in güç/yönetim omurgası, (iii) canlı müdahale motoru (C1/C2) = maskeleme
+operasyonlarının icra kolonu, (iv) ön koşul otomasyonu (vmx yapılandırması zaten
+VM-REALPC işinin yarısı: `.vmx` parametreleri).
+
+### 4.3 VM_REALPC_controlmanager dönüşüm planı
+
+```
+CMx x1/x2/x3  ──dönüşüm──►  VM_REALPC_controlmanager
+x1: VM envanter + güç        → kalır (vmrun) + "METRİK DURUM" sütunu (her VM için
+                                 200+ metrikten kaçını geçiyor/kaldırıldı)
+x2: süreç listesi             → kalır + maske hedef süreç seçimi (vmtoolsd gizleme vs.)
+x3: modüller/bölge/export     → kalır + maske operasyon paneli:
+   [CPUID maske]  [MAC değiştir]  [DMI/SMBIOS yama]  [kayıt anahtarı temizle]
+   [artefakt sil: VBox*.sys/vmtoolsd]  [WMI yanıtı yama]  [.vmx parametre seti]
+yeni: METRIK-TEST butonu → DEV motorun (Madde 1) taramasını VM'de koştur →
+      skor raporu → kalan metrikler → maske önerisi → uygula → yeniden test → "GERÇEK PC" onayı
+```
+
+Teknik not: Madde 4 = Madde 1'in ayna test alanı — her maske operasyonu DEV motorun
+200 metriğiyle ölçülür (kaç metrik geçiliyor / kaçı düzeltildi). vmxgate'in canlı
+müdahale motoru maske icrasını yapar; `.vmx` düzenlemeleri (monitor.control,
+SMBIOS.reflectHost, ethernet adresi...) x1'in dosya yönetimiyle.
+
+---
+
+## 5. Yürütme Planı (oturumlar ve iş yükleri)
+
+Sabit kural: **oturum başına 10 iş yükü (J1–J10)**. Önerilen oturum dizisi:
+
+| Oturum | İş | Çıktı |
+| --- | --- | --- |
+| D1 | DEV repo iskeleti: `DEV/` klasör yapısı (metrics/engine/wall/harden/dispatch/breaker), CMake/VS çözümü, README, Parti-1 indirme+analiz boru hattının kurulumu | iskelet + ilk parti analiz raporu |
+| D2 | Mod 1 (ALGILAYICI) çekirdeği: 17 ailenin her biri → metrics/ modülü (bölüm 30 kataloğundaki sinyaller + 62 repo kanıt kodu), skor motoru v1 | >= 60 çalışan metrik |
+| D3 | Parti 2-3 analizi (2000×2) + metrik büyütme + yanlış-pozitif matrisi (guided.md Aşama 3 madde 2) | >= 100 metrik |
+| D4 | Mod 2 (DUVAR) EXE kılığı: dispatch/ + wall/ + harden/ (CRC + şifreli sabit + tuzak), DLL kılığı v1 (InstanceManager Process modu) | çalışma-engelleme demo |
+| D5 | Mod 2 sertleştirme: VMP ilhamı (xiangu): şifreli baytkod/sanallaştırılmış karar gövdesi + kendini-doğrulama; bypass tarafının saldırı yüzeyi haritası (bölüm 29 F-sütunları) | "erişilemez duvar" v1 |
+| D6 | Mod 3 (KIRICI): i4M PEManualMapper taşınması + MVP_GOD motor entegrasyonu (GOD/MEGA devirt, API Monitor) | korumalı binary analiz hattı |
+| D7 | Mod 4 (VM_REALPC): CMx kaynaklarının DEV'e uyarlanması + x1/x2/x3 panel + maske operasyonları | VM_REALPC_controlmanager v1 |
+| D8+ | Parti döngüsü devam (2000'lik) + her modülün metrik/duvar/maske beslenmesi + parti defteri güncelleme | 60.676/60.676 tamamlanana dek |
+
+Öncelik sırası gerekçe: 1 → 2 → 3 → 4 (tespit olmadan duvar karar veremez; duvar olmadan
+kırıcının hedefi netleşmez; hepsi olmadan gerçek-PC testi ölçmez). Her oturum sonunda
+ProjectGuided.md parti defterine satır eklenir + guided.md'e tur raporu.
+
+## 6. Dosya ve Konum Kaydı
+
+- Yüklenenler: `/home/z/my-project/upload/i4MConsoleLoader.zip`, `CMx1x2_v3.25_PRO.zip`, `CMx1x2_v3.25_PRO_.zip`
+- Analiz çıkarımları: `/home/z/my-project/scripts/analysis/{i4m,cmx,cmx2,vmp_core}/`
+  (xiangu zip: `scripts/analysis/xiangu.zip`, 21 MB — disk ~%80 kuralına girer, çıkarım
+  tamamlandıktan sonra arşiv istenirse silinebilir)
+- Kaynak md'ler: `/home/z/my-project/download/{firstscan.md, virtualmachine_detect.md, favorite.md, guided.md}`
+- Bu kılavuz: `/home/z/my-project/download/ProjectGuided.md`
+- Token: `scripts/.gh_token` (GithubEater çağrılarında; çıktıya asla yazılmaz)
+
+## 7. Etik/Hukuk Notu (guided.md §6 ile uyumlu)
+
+Tüm bileşenler araştırma/savunma amaçlı: metrik kataloğu bilinen açık literatür
+(al-khaser/pafish/VMAware + 60k repo) yöntemlerinin derlemesidir; KIRICI analitik
+benzetimle sınırlıdır; VM_REALPC kendi laboratuvarındaki VM'ler içindir. Her proje
+kendi lisansına tabidir; xiangu VMProtect açık kaynak klonu telif/klon durumu için
+`vmp/` içindeki lisans dosyalarına bakılmalıdır.
