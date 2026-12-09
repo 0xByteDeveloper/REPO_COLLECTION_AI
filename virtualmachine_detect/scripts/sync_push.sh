@@ -19,8 +19,11 @@ git rebase origin/main >/dev/null 2>&1 || git rebase --abort >/dev/null 2>&1
 
 mkdir -p "$VMD"/{scripts/data,scripts/ai_tools/GithubEater} "$REPO/.github/workflows"
 
-# 1) DEV C++ projesi
+# 1) DEV C++ projesi + Mod-3 livestep aracı
 rsync -a --delete --exclude build "$DL/DEV/" "$VMD/DEV/"
+if [ -d "$DL/livestep" ]; then
+    rsync -a --delete --exclude build "$DL/livestep/" "$VMD/livestep/"
+fi
 
 # 2) belgeler + raporlar
 for f in ProjectGuided.md guided.md virtualmachine_detect.md favorite.md firstscan.md README.md; do
