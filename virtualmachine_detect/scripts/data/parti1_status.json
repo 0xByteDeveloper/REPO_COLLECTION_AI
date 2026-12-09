@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 12000, "processed_new": 500, "errors": 1, "repos_with_findings": 193, "done_total": 10845, "kept_bytes": 2426455, "keep_budget": 3636356710, "last_repo": "qemu/u-boot", "ts": 1796854926.587427}
+{"parti": 1, "selected": 12000, "processed_new": 789, "errors": 1, "repos_with_findings": 331, "done_total": 11134, "kept_bytes": 4613506, "keep_budget": 3636356710, "last_repo": "z4yx/bashu-onlinejudge", "ts": 1796855530.528853}

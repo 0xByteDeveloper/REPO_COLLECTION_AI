@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 22:22:06)
+## Şu anki durum  (güncelleme: 2026-12-09 22:32:12)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 10844 / 60.676 |
+| İşlenen repo | 11134 / 60.676 |
 | Seçim penceresi | 12000 (bu zincir koşusu) |
-| Bulgulu repo | 3551 |
+| Bulgulu repo | 3689 |
 | Hata (boş/silinmiş) | 1 |
-| Korunan kaynak | 50.1 MB (%80 disk kuralı) |
+| Korunan kaynak | 52.3 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | outscale/butterfly |
-| Son koşu zamanı | 2026-12-09 22:22:00 |
+| Son repo | z4yx/bashu-onlinejudge |
+| Son koşu zamanı | 2026-12-09 22:32:10 |
 
 ## Zincir
 
