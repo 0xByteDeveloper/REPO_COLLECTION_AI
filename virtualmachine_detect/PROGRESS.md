@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 23:02:29)
+## Şu anki durum  (güncelleme: 2026-12-09 23:12:34)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 12067 / 60.676 |
+| İşlenen repo | 12355 / 60.676 |
 | Seçim penceresi | 14000 (bu zincir koşusu) |
-| Bulgulu repo | 4023 |
+| Bulgulu repo | 4176 |
 | Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 55.9 MB (%80 disk kuralı) |
+| Korunan kaynak | 59.4 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | thanhdo1110/Locket-Gold |
-| Son koşu zamanı | 2026-12-09 23:02:27 |
+| Son repo | bhdresh/Dejavu |
+| Son koşu zamanı | 2026-12-09 23:12:31 |
 
 ## Zincir
 
