@@ -1,5 +1,5 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 2269
+//Kaynak: data/parti1_findings.jsonl | repo: 2377
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
@@ -35,6 +35,7 @@ static const char* gParti1RegistryKeys[] = {
     "HKLM\\HARDWARE\\DEVICEMAP\\Scsi",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxService",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxSF",
+    "HARDWARE\\DESCRIPTION\\System\\MultifunctionAdapter\\0\\DiskController\\0",
     "SYSTEM\\ControlSet001\\Services\\VirtIO-FS Service",
     "SYSTEM\\ControlSet001\\Services\\VirtioSerial",
     "SYSTEM\\ControlSet001\\Services\\vmci",
@@ -192,7 +193,8 @@ static const char* gParti1DiskModels[] = {
     "VMware and VirtualBox",
     "VMware and VirtualBox need th",
     "VMware or VirtualBox",
-    "VBOX_HARDDISK"
+    "VBOX_HARDDISK",
+    "Virtualisation software"
 };
 
 static const char* gParti1VendorStrings[] = {
@@ -238,7 +240,8 @@ static const char* gParti1WmiClasses[] = {
     "Win32_BaseBoa",
     "Win32_Motherboard",
     "Win32_PnPSigned",
-    "Win32_BaseBoar"
+    "Win32_BaseBoar",
+    "Win32_Tpm"
 };
 
-static constexpr int gParti1Counts[7] = {66,52,10,10,40,9,31};
+static constexpr int gParti1Counts[7] = {67,52,10,10,41,9,32};
