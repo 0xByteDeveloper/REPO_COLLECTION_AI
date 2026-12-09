@@ -1,5 +1,5 @@
 {
- "total": 170532,
+ "total": 174114,
  "queries": [
   {
    "job": 34,
@@ -391,6 +391,15 @@
    "total_count": 185,
    "n": 185,
    "fetched_at": "2026-12-08 20:52"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "game cheat stars:0 pushed:2025-07-01..2025-09-30",
+   "sort": "best",
+   "total_count": 345,
+   "n": 345,
+   "fetched_at": "2026-12-09 16:44"
   },
   {
    "job": 27,
@@ -919,6 +928,15 @@
    "total_count": 5086,
    "n": 1000,
    "fetched_at": "2026-12-09 13:41"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 817,
+   "n": 817,
+   "fetched_at": "2026-12-09 16:46"
   },
   {
    "job": 3,
@@ -1795,6 +1813,15 @@
    "fetched_at": "2026-12-09 12:36"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "game cheat stars:0 pushed:2025-01-01..2025-03-31",
+   "sort": "best",
+   "total_count": 94,
+   "n": 94,
+   "fetched_at": "2026-12-09 16:43"
+  },
+  {
    "job": 30,
    "cat": "cheat",
    "q": "division cheat stars:0",
@@ -1876,6 +1903,15 @@
    "total_count": 984,
    "n": 200,
    "fetched_at": "2026-12-08 20:44"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "game cheat stars:0 pushed:2025-04-01..2025-06-30",
+   "sort": "best",
+   "total_count": 1268,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:44"
   },
   {
    "job": 19,
@@ -4539,6 +4575,15 @@
    "fetched_at": "2026-12-09 12:33"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 2140,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:41"
+  },
+  {
    "job": 23,
    "cat": "cheat",
    "q": "undetected cheat pushed:>=2026-01-01",
@@ -4914,6 +4959,15 @@
    "fetched_at": "2026-12-09 15:37"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 2293,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:42"
+  },
+  {
    "job": 35,
    "cat": "bypass",
    "q": "bypass stars:0 language:JavaScript",
@@ -5071,6 +5125,15 @@
    "total_count": 9217,
    "n": 300,
    "fetched_at": "2026-12-09 01:27"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "game cheat stars:0 pushed:2025-10-01..2025-12-31",
+   "sort": "best",
+   "total_count": 351,
+   "n": 351,
+   "fetched_at": "2026-12-09 16:45"
   },
   {
    "job": 21,
@@ -7472,6 +7535,15 @@
    "fetched_at": "2026-12-09 11:04"
   },
   {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 565,
+   "n": 565,
+   "fetched_at": "2026-12-09 16:45"
+  },
+  {
    "job": 20,
    "cat": "cheat",
    "q": "mod menu pushed:2023-01-01..2023-12-31",
@@ -7514,23 +7586,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 47008,
-   "bytes": 25359453
+   "repos": 46690,
+   "bytes": 25359761
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 50802,
-   "bytes": 25427108
+   "repos": 49729,
+   "bytes": 25417484
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 51192,
-   "bytes": 25509689
+   "repos": 51906,
+   "bytes": 25501914
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 21530,
-   "bytes": 9914837
+   "repos": 25789,
+   "bytes": 12280991
   }
  ]
 }
