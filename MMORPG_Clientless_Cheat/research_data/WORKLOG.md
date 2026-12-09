@@ -388,3 +388,32 @@
 - Gitee: token bulunursa CN ekosistemi ikinci kaynak olacak
 - 1M hedefinde %15.9 (159.137/1.000.000)
 - github_raw rev23: 26 parça × 60MB, token-mask kontrolü temiz (0/108.232)
+
+## Oturum 24 (2026-12-09) — UIManager: MMORPG OYUN KATALOGU WEBGUI (C++)
+
+**Yeni deliverable: MMORPG_Clientless_Cheat/UIManager/** — 539 oyun / 159.137 repo gezilebilir WebGUI
+
+### Bu oturumda olanlar (kullanici talimati: katalogdaki tum oyunlar + logolar + arama + 50'ser yukleme + oyun detaylari; DEEP v1.0 UI deseni; UIManager/ altina kaydet)
+1. **DEEP_v1.0_win64.zip** incelendi (upload/): http_server.hpp + data.hpp + controller_html.hpp + tools/embed.py mimarisi cozuldu ve ayni desen UIManager'a tasinidi (namespace uim).
+2. **Veri uretimi** (scripts/build_uim_data.py): catalog.json 159.137 repodan 539 oyun cikarildi (game alani ';'-parcala, ML:/TERIM/Genel at); oyun basina 16 kategori sayimi (clientless/farmbot/cheat/dupe/rce...) → uim_catalog.txt (41KB, gomulebilir) + uim_detail.json (21MB, dosya)
+3. **UIManager C++** (src/main.cpp, ~550 satir): /api/stats, /api/games (q+p+n=50), /api/game (name), /api/search, /logo/<slug>.png, /detail.json; port 8800+ otomatik bos-port; exeDir/../ kok tespiti (bin/ icinden)
+   - Bug'lar giderildi: loadDetails ':'-sonrasi-bosluk parse (539 detay index'i 0→539), exeDir bin/ cocuk-dizin sorunu (base kok alma)
+4. **Controller.html** (15KB): arama cubugu (M → Minecraft/MapleStory/Metin2 prefix-oncelikli + canli oneri + klavye navigasyonu), 50'ser sonsuz kaydirma (IntersectionObserver, rootMargin 600px), oyun kartlari (logo+repo+yildiz+top-4 kategori), detay modal (kategori dagilim barlari + 300'e kadar repo listesi GitHub linkli), mobil 375px duyarli
+5. **Logolar**: z-ai image-search ile 120 oyun denendi → 103 + 2. tur 16 (spesifik sorgular) = **106 logo** (96×96 PNG, beyaz zemin, aspect koru, 6px pad; scripts/fetch_game_logos.py); Eve Online FAIL → bas-harf kutusu fallback
+6. **Playwright testleri gecti** (scripts/test_uim_gui.py): ilk yukleme 50 kart → 3 kaydirma 200; M aramasi prefix-oncelikli oneriler; Metin2 modal 15 kategori bar + 300 repo satir; mobil 375px yatay tasma yok; ekran goruntuleri docs/ (5 adet, PIL ile dogrulandi)
+7. **README.md + build_linux.sh + build_windows.bat** yazildi; docs/ ekran goruntuleri
+
+### UIManager API ozeti
+| Uc | Islev |
+|---|---|
+| /api/stats | oyun/repo/detay sayilari |
+| /api/games?q=&p=&n= | prefix-sonra-contains arama + 50'ser sayfalama |
+| /api/game?name= | kategori sayilari + repo listesi (<=300) |
+| /api/search?q= | oneri listesi (10) |
+| /logo/<slug>.png | 96x96 logo |
+
+### Sıradaki oturum icin notlar
+- Kategori sozlugu 16 (clientless..speed); Controller.html CATL sozlugu ile senkron
+- uim_data yenileme: scripts/build_uim_data.py → tools/embed.py → g++ (build_linux.sh hepsini yapar)
+- 539 oyun; 120 logo hedefinde 106 tamam (Eve Online fail; 14 oyun 120 listesinde degildi — aslinda listeye gore 103+17 denendi, 106 dosya)
+- Istege bagli: logo sayisini 539'un tamamina cikarma (kucuk oyunlar icin farkli sorgu stratejisi gerekir)
