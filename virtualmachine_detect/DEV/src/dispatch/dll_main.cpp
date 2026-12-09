@@ -55,12 +55,19 @@ BOOL WINAPI DllMain(HINSTANCE, DWORD reason, LPVOID) {
 #endif
 
 // ------------------------------------------------------------------- dışa açılan API
-extern "C" {
+// Windows'ta semboller varsayılan DIŞA KAPALIDIR (MSVC): __declspec(dllexport)
+// şart — Linux'ta -fPIC her şeyi açar. CI inject provasında öğrenildi
+// ("Unable to find an entry point named 'VMD_GateIsDown'").
+#if defined(VMD_OS_WINDOWS)
+  #define VMD_DLL_EXPORT extern "C" __declspec(dllexport)
+#else
+  #define VMD_DLL_EXPORT extern "C"
+#endif
 
 // Kısa özet: 0 = temiz, 1 = şüpheli, 2 = VM, 3 = imaj bozulmuş, -1 = henüz bakılmadı.
 // İlk çağrı ertelenmiş taramayı tetikler (DllMain'in yükü) ve kararı döndürür;
 // sonraki çağrılar taze tarama + DUVAR v2 kapı örnekleme yapar.
-int VMD_Check(int* out_score) {
+VMD_DLL_EXPORT int VMD_Check(int* out_score) {
     static std::once_flag once;
     std::call_once(once, lazy_decision);
     if (g_first_scan) {
@@ -81,14 +88,12 @@ int VMD_Check(int* out_score) {
 
 // Duvar kapısı: DLL işlevleri bunu baştan sorgular → kapıdaysa "desteklenmiyor" döner.
 // İlk çağrı ertelenmiş kararı tetikler (DLL yüklendiğinde değil — kullanıldığında).
-int VMD_GateIsDown() {
+VMD_DLL_EXPORT int VMD_GateIsDown() {
     static std::once_flag once;
     std::call_once(once, lazy_decision);
     return g_gate_down.load() ? 1 : 0;
 }
 
-const char* VMD_Version() {
+VMD_DLL_EXPORT const char* VMD_Version() {
     return "vmd D1+D2+D3 (REPO_COLLECTION_AI/virtualmachine_detect/DEV)";
 }
-
-} // extern "C"
