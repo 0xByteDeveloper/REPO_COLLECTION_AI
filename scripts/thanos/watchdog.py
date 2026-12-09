@@ -53,7 +53,7 @@ def loop_alive() -> bool:
 def restart_loop():
     # remaining budget = target end - now
     remaining = max(60, int(END_TS - time.time()))
-    env = ("STORE_MAX_MB=500 CYCLE_REPOS=30 WORKERS=6 "
+    env = ("STORE_MAX_MB=3000 CYCLE_REPOS=2000 WORKERS=6 "
            f"RUN_SECONDS={remaining}")
     subprocess.Popen(
         f"cd {ROOT} && rm -f {HARVEST}/deep_loop.lock && "
