@@ -376,3 +376,24 @@ otomatik başladı** (hedef 8000). PROGRESS.md otomatik; push_loop ~10 dk'da bir
 i4MConsoleLoader (PEManualMapper konsol kılığı — mini), CMx1x2_v3.25_PRO (vmxgate3.cpp =
 agentless konuk RAM okuma/yazma .vmem üzerinden + ControlManagerUI/CMD x1/x2/x3 panel +
 BENIOKU v318-325 — Mod 4 VM_REALPC_controlmanager'ın ham maddesi).
+
+---
+
+## D5 TURU — 4-PART TEK OTURUM TAMAMLANDI (2026-12-10 gece)
+
+**Emir:** "4 partın işini yap tek oturumda, oturum süren sınırsız, minimum 5 saat; her 10
+dakikada bir GitHub'a push" — **KARŞILANDI: Parti 3+4+5+6 = 8.000 repo bu tek oturumda**
+(6000→12000; toplam 12000/60.676; %19,8). Zincir Parti 7'yi kendiliğinden başlattı.
+
+**Parti tablosu (bu oturum):** P3: 607 bulgulu → P4: 137 → P5: 874 → P6: 780. İmza
+tablosu büyümesi: registry 66→69, files 52→61, disk 40→61, mac 10→15, wmi 31→36
+(kümülatif bulgulu repo 2269→3995). Zincir derleme+test 0 hata (wall2 dahil).
+
+**MOD 3 LIVESTEP ÇALIŞAN ARAÇ (D5 mili taşı):** `livestep/` — load/mem/disasm/edit/undo/
+run/cont/regs/mem2/proc; 01_hello + 03_packer koşuları kanıtlı; koşu-sonrası bellek
+görünümü (packer'ın çözülmüş görüntüsü) = Mod 3'ün "korumayı etkisizleştirme" çekirdeği.
+
+**Sürdürülebilirlik:** parti_loop.sh + push_loop.sh arka planda; sandbox geri dönüşümünde
+sürücüler yeniden başlatılır (done.txt'ten kaldığı yerden). Bash-script-dersi: çalışan
+sürücünün scriptini düzenlemek hafızadaki eski sürümü değiştirmez → düzenlemeden sonra
+yeniden başlat (bu oturumda 3 parti boyunca sessiz derleme-hatası böyle oluştu — düzeltildi).

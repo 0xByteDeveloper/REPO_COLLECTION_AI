@@ -12054,3 +12054,10 @@ DARMA-tasking/vt
 Ashnar2602/X-OG_Mobile
 AetheriumSimulator/qemu-hmos
 KVM-VMI/kvm
+intel-staging/pKVM-IA
+oleg-st/InvertMouse
+cmu-sei/welled
+86Box/bios-tools
+bestxiangest/Intelligent-Guide-Cane
+MxIris-Reverse-Engineering/RuntimeViewer
+babarot/oksskolten
