@@ -58,11 +58,13 @@ def cmd_solve(args) -> int:
 
 
 def cmd_slider(args) -> int:
-    from thanos_fix.solve import slide_match, human_trajectory
+    from thanos_fix.solve import slide_match, bezier_drag, timing_profile
     dist, conf = slide_match(_read(args.bg), _read(args.piece))
     out = {"distance": dist, "confidence": round(conf, 4)}
     if args.trajectory:
-        out["trajectory"] = human_trajectory(dist)
+        # corpus-mined strategies (v2.2)
+        out["trajectory"] = bezier_drag(dist)
+        out["timing"] = timing_profile(1000, max(14, int(dist / 9)) if dist > 0 else 0)
     print(json.dumps(out))
     return 0
 
