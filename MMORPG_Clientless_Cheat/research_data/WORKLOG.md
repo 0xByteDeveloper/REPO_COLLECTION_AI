@@ -525,3 +525,12 @@ Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-sourc
 - Loop katalog bitene dek surer (kalan 90612); her tur bulgu isleniyor
 - Aday havuzu buyudukce candidates asamasi yeni oyunlar ekler
 - Part sonlarinda paket tazele + WORKLOG
+
+### Oturum 27b kapanis (17:55)
+- Dongu: analyzed 104812/183.024 | ok 75084 | err 26353 (buyuk kismi HTTP404 olu link) | kalan 78212
+- uim FINAL: **696 oyun / 124.598 eslesme** — junk filtreleri kalici (Ultimate/data tek-kelime, kirik-son etiketler)
+- v1.5 paketler: UIManager_v1.5_win64.zip (8.3MB, statik mingw EXE) + linux64 (7.7MB)
+- 10dk otomatik push: calisiyor (tur 4+) — oturum part mantigi kesintisiz
+- Disk: 2.6G bos (tmp temizligi + zig mingw krizi mingw-g++-posix ile cozuldu, kalici tools_bin/mingwcc)
+- Siradaki oturum: loop devam eder (watchdog + auto_push_loop.sh /tmp'de — sandbox sonu restart gerekir:
+  `setsid nohup bash scripts/auto_push_loop.sh &` — script'ler repo'da kayitli)
