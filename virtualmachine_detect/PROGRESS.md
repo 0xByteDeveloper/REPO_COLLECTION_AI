@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 17:31:01)
+## Şu anki durum  (güncelleme: 2026-12-09 17:41:07)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 4378 / 60.676 |
+| İşlenen repo | 4653 / 60.676 |
 | Seçim penceresi | 6000 (bu zincir koşusu) |
-| Bulgulu repo | 85 |
-| Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 0.6 MB (%80 disk kuralı) |
+| Bulgulu repo | 182 |
+| Hata (boş/silinmiş) | 2 |
+| Korunan kaynak | 1.0 MB (%80 disk kuralı) |
 | DEV metrik motoru | Linux x64 |
-| Son repo | Y45hK1r0l4/Face-Anti-Spoofing-System |
-| Son koşu zamanı | 2026-12-09 17:30:59 |
+| Son repo | AndrzejRPiotrowski/HWID-shifter |
+| Son koşu zamanı | 2026-12-09 17:41:04 |
 
 ## Zincir
 
