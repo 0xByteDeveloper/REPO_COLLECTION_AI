@@ -786,8 +786,14 @@ void find_thirdparty(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
     auto& db = data::db();
     if (!db.thirdparty) return;
     const Json* tp = db.thirdparty.get();
-    static const char* fams[] = {"nvidia", "visualstudio", "edge", "google", "office"};
-    for (const char* fam : fams) {
+    // x6: aileler sabit liste DEĞIL — bilgi bankasındaki her aile dinamik taranır
+    //     (nvidia/visualstudio/edge/google/office/amd_intel + x6 madencilik: spotify/
+    //      mozilla/brave/opera/adobe/ea/ubisoft/blizzard/epic/steam/zoom/dropbox/...)
+    std::vector<std::string> fams;
+    for (auto& kv : tp->obj)
+        if (kv.second && kv.second->is_obj())
+            fams.push_back(kv.first);
+    for (auto& fam : fams) {
         const Json* f = tp->get(fam);
         if (!f) continue;
         // aile bulgularını topla: servis+görev+reg'lerde family == fam olan kaç açık?
@@ -803,7 +809,16 @@ void find_thirdparty(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
         g.module = "üçüncü parti"; g.id = "tp:" + std::string(fam);
         g.title = std::string(fam) + " telemetri ailesi";
         g.detail = std::to_string(open) + "/" + std::to_string(total) + " bileşen açık";
-        g.why = f->get_str("sources");
+        // x6: sources dizge VEYA dizi olabilir — birleştir
+        if (const Json* srcs = f->get("sources")) {
+            if (srcs->is_str()) g.why = srcs->str;
+            else if (srcs->is_arr())
+                for (auto& e : srcs->arr) {
+                    if (!e->is_str()) continue;
+                    if (!g.why.empty()) g.why += " · ";
+                    g.why += e->str;
+                }
+        }
         if (open > 0) {
             g.verdict = Verdict::KAN_EMICI;
             g.severity = 7;

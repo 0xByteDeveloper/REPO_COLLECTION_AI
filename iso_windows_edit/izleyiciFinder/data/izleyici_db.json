@@ -21,7 +21,9 @@
    "findings": 4009445
   },
   "x6": "altyapı katmanı: capture (paket yakalama — wireshark sınıfı) · minifilter (kernel dosya/ağ filtreleri) · mdm (kurumsal kayıt/izleme) · lsp (DLL enjeksiyon kanalları) · dns (NRPT/DoH/WPAD) · olay (WEC/Sysmon) · sertifika (MITM kökleri) — +SusClientId/PlayerID/Edge/Chrome/Firefox/OneDrive kimlikleri (GDID sınıfı) +5 port (FCM 5229/5230, WinRM 5985/5986, WSD 3702) +UserinitMprLogonScript/BootExecute başlangıç kanalları",
-  "infra_count": 35
+  "infra_count": 35,
+  "svchost_groups_count": 11,
+  "thirdparty_families": 22
  },
  "services": [
   {
@@ -7524,6 +7526,41 @@
     "RemoteRegistry"
    ],
    "note": "Uzaktan registry"
+  },
+  {
+   "group": "-k LocalServiceAndNoImpersonation",
+   "members": [
+    "CDPUserSvc_* (cihaz platformu/aygıt keşfi)",
+    "OneSyncSvc_* (kişi/takvim eşitleme)",
+    "WpnUserService_* (anlık bildirim)",
+    "UserDataSvc_*",
+    "PimIndexMaintenanceSvc_* (kişi dizini)"
+   ],
+   "note": "Kimliğe bürünmeyen yerel servisler — cihaz-ağ eşitleme ailesi burada"
+  },
+  {
+   "group": "-k NetworkServiceNetworkRestricted",
+   "members": [
+    "DoSvc (bazı yapılar)",
+    "WdiSystemHost (bazı yapılar)"
+   ],
+   "note": "Ağ hesabıyla kısıtlı çalışanlar — P2P teslimat buradan da çıkabilir"
+  },
+  {
+   "group": "-k WerSvcGroup",
+   "members": [
+    "WerSvc (hata raporlama)",
+    "wercplsupport (hata raporu arayüzü)"
+   ],
+   "note": "Windows Error Reporting — kaza raporları MS'e içerik yollar"
+  },
+  {
+   "group": "-k appmodel",
+   "members": [
+    "AppXSvc (mağaza paket dağıtımı)",
+    "ClipSVC (lisans/mağaza köprüsü)"
+   ],
+   "note": "Mağaza uygulama modeli — lisans telemetrisi"
   }
  ],
  "tasks": [
@@ -41084,6 +41121,105 @@
     "officeclient.microsoft.com",
     "self.events.data.microsoft.com.officeclient.microsoft.com",
     "browser.pipe.aria.microsoft.com"
+   ],
+   "spotify": [
+    "adeventtracker.spotify.com",
+    "pixel.spotify.com",
+    "pixel-static.spotify.com",
+    "analytics.spotify.com",
+    "logging.spotify.com",
+    "ads-fa.spotify.com",
+    "ads.pubmatic.spotify.com",
+    "eventlogger.spotify.com",
+    "ap.logger.spotify.com"
+   ],
+   "mozilla": [
+    "telemetry.mozilla.org",
+    "ostats.mozilla.com",
+    "sostats.mozilla.com",
+    "incoming.telemetry.mozilla.org",
+    "telemetry.firefox.com"
+   ],
+   "brave": [
+    "p3a.brave.com",
+    "p2a.brave.com",
+    "p2a-json.brave.com",
+    "cr.brave.com",
+    "p3a-config.brave.com"
+   ],
+   "opera": [
+    "opr.adx.opera.com",
+    "t.adx.opera.com",
+    "t-odx.op-mobile.opera.com",
+    "textads.opera.com",
+    "ads.opera.com",
+    "api.ads.opera.com"
+   ],
+   "adobe": [
+    "cc-api-data.adobe.io",
+    "assets.adobedtm.com",
+    "adobedc.demdex.net",
+    "dpm.demdex.net",
+    "omtrrs.net"
+   ],
+   "ea": [
+    "origin.chron.com",
+    "mangler3.generals.ea.com",
+    "mangler4.generals.ea.com",
+    "telemetry.ea.com",
+    "eac-telemetry.sgp.origin.com",
+    "adorigin.com"
+   ],
+   "ubisoft": [
+    "smetrics.ubi.com",
+    "ehg-ubisoft.hitbox.com",
+    "telemetry.ubisoft.com"
+   ],
+   "blizzard": [
+    "telemetry-in.battle.net",
+    "ads.blizzard.com",
+    "ads.battle.net",
+    "blizzard.blueoxtech.com"
+   ],
+   "epic": [
+    "tracking.epicgames.com",
+    "datarouter.ol.epicgames.com",
+    "metrics.ol.epicgames.com"
+   ],
+   "steam": [
+    "crash.steampowered.com",
+    "telemetry.steampowered.com",
+    "api.steampowered.com"
+   ],
+   "zoom": [
+    "logfiles.zoom.us",
+    "us04logfiles.zoom.us",
+    "zoomgov.com"
+   ],
+   "dropbox": [
+    "telemetry.dropbox.com",
+    "telemetry.v.dropbox.com",
+    "log.getdropbox.com"
+   ],
+   "discord": [
+    "crash.discordapp.com",
+    "discord.gg",
+    "science.discord.com"
+   ],
+   "teamviewer": [
+    "analytics.teamviewer.com",
+    "udp.ping.teamviewer.com",
+    "client.teamviewer.com",
+    "master.teamviewer.com"
+   ],
+   "anydesk": [
+    "analytics.anydesk.com",
+    "telemetry.anydesk.com"
+   ],
+   "webex": [
+    "smetrics.webex.com",
+    "ciscowebex.112.2o7.net",
+    "cisco.112.2o7.net"
    ]
   },
   "hosts_rules": {
@@ -53216,6 +53352,166 @@
     "AMD: telemetri sürücüsü yok — AMD User Experience Program kuruluysa kaldır"
    ],
    "close": "Intel: BIOS/MEBx 'AMT/ME' kapalı; MEBx şifresi değiştirilmiş olmalı"
+  },
+  "spotify": {
+   "sources": [
+    "306k-repo derin analiz: 78 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: adeventtracker.spotify.com, pixel.spotify.com, pixel-static.spotify.com, analytics.spotify.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Spotify → Ayarlar; hosts: adeventtracker/pixel/analytics.spotify.com",
+   "deep": true,
+   "repo_hits": 78
+  },
+  "mozilla": {
+   "sources": [
+    "306k-repo derin analiz: 66 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: ostats.mozilla.com, sostats.mozilla.com, firefox-updater.com, location.services.mozilla.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "about:config → toolkit.telemetry.enabled=false; datareporting.policy.dataSubmissionEnabled=false; hosts: ostats/sstats/telemetry.mozilla.org",
+   "deep": true,
+   "repo_hits": 66
+  },
+  "brave": {
+   "sources": [
+    "306k-repo derin analiz: 63 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: p3a.brave.com, cr.brave.com, p2a-json.brave.com, p2a.brave.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "brave://settings/privacy → P3A kapalı; hosts: p3a/p2a/cr.brave.com",
+   "deep": true,
+   "repo_hits": 63
+  },
+  "opera": {
+   "sources": [
+    "306k-repo derin analiz: 44 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: t-odx.op-mobile.opera.com, opr.adx.opera.com, textads.opera.com, t.adx.opera.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Opera → Ayarlar → Gizlilik; hosts: adx/op-mobile reklam uçları",
+   "deep": true,
+   "repo_hits": 44
+  },
+  "adobe": {
+   "sources": [
+    "306k-repo derin analiz: 47 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: cc-api-data.adobe.io, assets.adobedtm.com, cc-api-data-stage.adobe.io, adobedc.demdex.net",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Creative Cloud → tercihler; hosts: cc-api-data/adobedtm/demdex",
+   "deep": true,
+   "repo_hits": 47
+  },
+  "ea": {
+   "sources": [
+    "306k-repo derin analiz: 130 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: origin.chron.com, mangler3.generals.ea.com, mangler4.generals.ea.com, adorigin.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Origin/EA App ayarları; hosts: origin/mangler/telemetry uçları",
+   "deep": true,
+   "repo_hits": 130
+  },
+  "ubisoft": {
+   "sources": [
+    "306k-repo derin analiz: 33 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: ehg-ubisoft.hitbox.com, smetrics.ubi.com, sc.ggdoubi.com, a.52wubi.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Ubisoft Connect ayarları; hosts: smetrics/ehg-ubisoft",
+   "deep": true,
+   "repo_hits": 33
+  },
+  "blizzard": {
+   "sources": [
+    "306k-repo derin analiz: 54 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: ads.blizzard.com, ads.battle.net, blizzard.blueoxtech.com, telemetry-in.battle.net",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Battle.net ayarları; hosts: ads/telemetry.battle.net",
+   "deep": true,
+   "repo_hits": 54
+  },
+  "epic": {
+   "sources": [
+    "306k-repo derin analiz: 15 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: tracking.epicgames.com, datarouter.ol.epicgames.com, www.tracking.epicgames.com, metrics.ol.epicgames.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Epic ayarları; hosts: tracking/datarouter.epicgames.com",
+   "deep": true,
+   "repo_hits": 15
+  },
+  "steam": {
+   "sources": [
+    "306k-repo derin analiz: 15 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: steamcommunity.com, store.steampowered.com, crash.steampowered.com, help.steampowered.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Steam → Ayarlar; hosts: crash/telemetry.steampowered.com",
+   "deep": true,
+   "repo_hits": 15
+  },
+  "zoom": {
+   "sources": [
+    "306k-repo derin analiz: 11 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: click.e.zoom.us, logfiles.zoom.us, us04logfiles.zoom.us, www.logfiles.zoom.us",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Zoom → Ayarlar → telemetri kapalı; hosts: logfiles.zoom.us",
+   "deep": true,
+   "repo_hits": 11
+  },
+  "dropbox": {
+   "sources": [
+    "306k-repo derin analiz: 27 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: log.getdropbox.com, telemetry.dropbox.com, telemetry.v.dropbox.com, marketing.dropbox.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Dropbox ayarları; hosts: telemetry.dropbox.com",
+   "deep": true,
+   "repo_hits": 27
+  },
+  "discord": {
+   "sources": [
+    "306k-repo derin analiz: 10 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: cdn.discordapp.com, discordapp.com, www.dailydiscord.com, crash.discordapp.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "Discord → Ayarlar → kullanım verisi kapalı; hosts: crash.discordapp.com",
+   "deep": true,
+   "repo_hits": 10
+  },
+  "teamviewer": {
+   "sources": [
+    "306k-repo derin analiz: 6 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: client.teamviewer.com, client-teamviewer-com.trafficmanager.com, us-chi-anx-r001.teamviewer.com, udp.ping.teamviewer.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "TeamViewer → tercihler; hosts: ping/analytics.teamviewer.com",
+   "deep": true,
+   "repo_hits": 6
+  },
+  "anydesk": {
+   "sources": [
+    "306k-repo derin analiz: 6 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: analytics.anydesk.com, telemetry.anydesk.com, license.anydesk.com, my.anydesk.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "AnyDesk → ayarlar → etkileşim kapalı; hosts: analytics/telemetry.anydesk.com",
+   "deep": true,
+   "repo_hits": 6
+  },
+  "webex": {
+   "sources": [
+    "306k-repo derin analiz: 0 alan-adı bulgusu (provenance: maraton agregatı)",
+    "en sık: smetrics.webex.com",
+    "hosts engeli + uygulama içi gizlilik ayarları"
+   ],
+   "close": "WebEx ayarları; hosts: smetrics.webex.com (site analitikleri)",
+   "deep": true,
+   "repo_hits": 0
   }
  },
  "appx": [
