@@ -478,3 +478,27 @@ Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-sourc
 - Adaylardan gercek yeni oyun taramasi: 'Age of Camelot' DAoC varyanti zaten listede; Lineage II C4→Lineage 2 alias
 - 429 limiti sonrasi: logos_t3.py ile ~130 eksik logo
 - loop.db SQLite checkpoint — surec olurse `setsid nohup python3 scripts/gh_loop_sqlite.py --deadline-saniye 28000 --paralel 20` ile devam
+
+## Oturum 27 (2026-12-09) — MD KATALOG TAM KAPSAMA + BOLUM DOGRULAMASI
+
+**Kullanici talimati:** MD'deki TUM repolari tara; batch ~2000/disk %80 esik; hepsini analiz et, hangi oyun oldugunu ogren, C++ projesini besle — MD tamamen bitene kadar.
+
+### Yapilanlar
+1. **MD katalog analizi**: 253k satir, 155.436 tekil repo linki; loop.db 37.4k analyzed ile diff → 125.398 eksik
+2. **Baslik diff**: 1.731 ## bolumu uim 472'yle karsilastirildi → 86 gercek aday; 23 yeni ALIAS (Chrono Odyssey, DNF→DFO, JX3→JX Online 3, HIT→HIT 2, DDO, CS:GO, Tera, V4, Rust (Facepunch)...)
+3. **MD BOLUM DOGRULAMASI** (build_uim_data.py yeni asama): MD'de '## <oyun>' bolumu olan her oyun listede OLMAK ZORUNDA — bolum linklerinden kart kur → +45 yeni oyun (Chrono Odyssey 3 repo dahil)
+4. **catalog_merged 102.556 → 183.024**: MD'den 80.468 eksik repo katildi (24.956 oyun-bolumlu + 55.512 TERİM-bolumlu minimal kartlar)
+5. **Disk esigi %80**: DISK_MIN_MB 1500 (bos < 1.5G → indirme durur)
+6. **Dongu**: 183k katalog, paralel 20, checkpoint SQLite — analiz 76352 / ok 48697 / err 24280 (buyuk kismi HTTP404: MD linklerinin olmus repolari) / skip 3375
+7. **Bulgu isleme**: 3 dalga +1.149 guvenilir etiket (PSO2+159, EVE+42, Valorant+41, RuneLite+69, Minecraft+140, Hytale+21, Valheim+18, Fortnite+31, Albion+7...) → eslesme 87k→**121.523**
+8. **uim 472 oyun**, cift derleme (linux + zig PE32+ win64), v1.3 paketleri
+
+### Durum (yazim aninda)
+- Dongu suruyor: analyzed 76352/183.024 (%41) — kalan ~110k (buyuk kismi 404-olum kontrolu hizli gecer)
+- Aday havuzu: Age of Camelot(106), Lineage II C4(23) — degerlendirme sirada
+
+### Siradaki oturum notlari
+- Dongu otomatik surer (watchdog restart); bitince: merge_loop_findings → build_uim_data → embed → derle → paket
+- Kalan ~110k kart buyuk olcude MD-olum-link (404) — hizli akar, gercek ok orani %56
+- retry_errors.py hala yararli (kesik-akis 1.568 kayit)
+- Logo turlari 429'da bekliyor (~174 eksik logo)

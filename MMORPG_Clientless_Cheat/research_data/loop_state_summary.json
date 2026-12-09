@@ -1,8 +1,7 @@
 {
- "analyzed": 32732,
- "ok": 26005,
- "err": 3352,
+ "analyzed": 76352,
+ "ok": 48697,
+ "err": 24280,
  "skip": 3375,
- "kalan": 69824,
- "adaylar_toplam": 61
+ "kalan": 106672
 }
