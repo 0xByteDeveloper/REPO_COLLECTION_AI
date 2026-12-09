@@ -314,17 +314,20 @@ def main():
         log(f"ANALYZE: {ok}/{len(events)} ok")
         # every 10 cycles: rebuild the KB JSONs the detector/solver load —
         # this is the "kaynak koda işle" step, folding corpus knowledge
-        # back into THANOS_FIX source tree
+        # back into THANOS_FIX source tree — plus the C++ GOD MOD feed
         if cycle % 10 == 0:
             import subprocess
-            try:
-                r = subprocess.run(
-                    [sys.executable, f"{ROOT}/scripts/thanos/build_kb.py"],
-                    capture_output=True, text=True, timeout=300)
-                log(f"PROCESS: build_kb cycle {cycle} -> "
-                    f"{'ok' if r.returncode == 0 else 'fail'}")
-            except Exception as e:  # noqa: BLE001
-                log(f"PROCESS: build_kb error {e.__class__.__name__}")
+            for name, script in (
+                    ("build_kb", "build_kb.py"),
+                    ("cpp_feed", "build_cpp_feed.py")):
+                try:
+                    r = subprocess.run(
+                        [sys.executable, f"{ROOT}/scripts/thanos/{script}"],
+                        capture_output=True, text=True, timeout=300)
+                    log(f"PROCESS: {name} cycle {cycle} -> "
+                        f"{'ok' if r.returncode == 0 else 'fail'}")
+                except Exception as e:  # noqa: BLE001
+                    log(f"PROCESS: {name} error {e.__class__.__name__}")
 
         # ---- CLEAN ----
         clean(analyzed)
