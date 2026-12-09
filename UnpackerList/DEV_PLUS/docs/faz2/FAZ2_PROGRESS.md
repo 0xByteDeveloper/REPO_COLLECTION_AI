@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 15:50:23 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 16:00:39 (otomatik — her 10 dk)
 
-- **Taranan repo:** 7,750 / 70,864 (%10.9)
-- **Bekleyen:** 63,021
+- **Taranan repo:** 8,050 / 70,864 (%11.4)
+- **Bekleyen:** 62,721
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 1341 | 3966 | 9 | — | 🔄 koşuyor |
+| P03 | D4-A | 1641 | 3666 | 9 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -39,16 +39,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 2: inen=149/150 (dl:20s ex:18s tara:289s) | part-toplam: done=299 empty=0 fail=1 | 685s`
-- `[P03] dalga 3: inen=150/150 (dl:8s ex:7s tara:344s) | part-toplam: done=449 empty=0 fail=1 | 1046s`
+- `[P03] dalga 4: inen=150/150 (dl:19s ex:13s tara:323s) | part-toplam: done=599 empty=0 fail=1 | 1402s`
+- `[P03] dalga 5: inen=150/150 (dl:9s ex:8s tara:354s) | part-toplam: done=749 empty=0 fail=1 | 1774s`
 
 ## Push döngüsü
 
-- ` MMORPG_Clientless_Cheat/UIManager/src/data.hpp     |   344 +-`
-- ` MMORPG_Clientless_Cheat/research_data/WORKLOG.md   |    24 +`
-- ` MMORPG_Clientless_Cheat/research_data/loop.db      |   Bin 10858496 -> 21409792 bytes`
-- ` .../research_data/loop_state_summary.json          |     9 +-`
-- ` 12 files changed, 65689 insertions(+), 11231 deletions(-)`
+- ` 9 files changed, 139332 insertions(+), 81618 deletions(-)`
+- ` create mode 100644 data_shards/multiclient_guard_data_part03.json`
+- ` create mode 100755 iso_windows_edit/izleyiciFinder/tools/iz_push.sh`
+- ` create mode 100755 iso_windows_edit/izleyiciFinder/tools/tier3_daemon.sh`
+- ` create mode 100755 iso_windows_edit/izleyiciFinder/tools/tier3_loop.sh`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
