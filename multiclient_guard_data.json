@@ -1,5 +1,5 @@
 {
- "total": 174114,
+ "total": 177570,
  "queries": [
   {
    "job": 34,
@@ -2432,6 +2432,15 @@
    "fetched_at": "2026-12-09 12:42"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 391,
+   "n": 391,
+   "fetched_at": "2026-12-09 16:51"
+  },
+  {
    "job": 6,
    "cat": "game",
    "q": "csgo anticheat",
@@ -2738,6 +2747,15 @@
    "total_count": 2628,
    "n": 500,
    "fetched_at": "2026-12-09 01:46"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 1224,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:50"
   },
   {
    "job": 34,
@@ -3167,6 +3185,15 @@
    "fetched_at": "2026-12-09 00:07"
   },
   {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:1..10 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 8144,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:49"
+  },
+  {
    "job": 34,
    "cat": "cheat",
    "q": "hack stars:101..1000",
@@ -3423,6 +3450,15 @@
    "total_count": 4341,
    "n": 200,
    "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 1514,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:47"
   },
   {
    "job": 30,
@@ -4849,6 +4885,15 @@
    "fetched_at": "2026-12-09 02:36"
   },
   {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 1966,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:48"
+  },
+  {
    "job": 11,
    "cat": "cheat",
    "q": "cheat language:Go",
@@ -5325,6 +5370,15 @@
    "total_count": 190,
    "n": 188,
    "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 477,
+   "n": 477,
+   "fetched_at": "2026-12-09 16:51"
   },
   {
    "job": 25,
@@ -7586,23 +7640,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 46690,
-   "bytes": 25359761
+   "repos": 46643,
+   "bytes": 25359585
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 49729,
-   "bytes": 25417484
+   "repos": 49552,
+   "bytes": 25419591
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 51906,
-   "bytes": 25501914
+   "repos": 53058,
+   "bytes": 25501625
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 25789,
-   "bytes": 12280991
+   "repos": 28317,
+   "bytes": 13976106
   }
  ]
 }
