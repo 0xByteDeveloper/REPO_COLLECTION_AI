@@ -1,0 +1,154 @@
+# P01 Sinyal Raporu
+
+- taranan repo: **3568** (boş: 1)
+- taranan dosya: **539,012** | satır: **111,157,766**
+
+## En sık sinyaller
+
+- `NAME:vmprotect` — 2308 repo
+- `NAME:wise` — 2067 repo
+- `NEWMAGIC` — 1890 repo
+- `NAME:nsis` — 1497 repo
+- `NAME:mew` — 1414 repo
+- `NAME:mpress` — 1168 repo
+- `CONST:UINT32_MAX` — 1140 repo
+- `NAME:themida` — 1111 repo
+- `FNAME_PACKER:vmprotect` — 883 repo
+- `NAME:nprotect` — 719 repo
+- `NAME:epack` — 612 repo
+- `NAME:semaphore` — 544 repo
+- `NAME:winlicense` — 540 repo
+- `VER:themida` — 533 repo
+- `CONST:INT32_MAX` — 507 repo
+- `VER:vmprotect` — 474 repo
+- `NAME:telock` — 460 repo
+- `CONST:CRC32` — 445 repo
+- `NAME:taz` — 403 repo
+- `FNAME_PACKER:unpac` — 339 repo
+- `FNAME_PACKER:themida` — 322 repo
+- `NAME:fsg` — 321 repo
+- `NAME:oreans` — 313 repo
+- `ALGOIMPL:crc32` — 284 repo
+- `NAME:diet` — 281 repo
+- `NAME:lzma` — 263 repo
+- `NAME:vmp0` — 241 repo
+- `VER:winlicense` — 240 repo
+- `NAME:phantom` — 233 repo
+- `ALGOIMPL:md5` — 231 repo
+- `NAME:upack` — 222 repo
+- `ALGOIMPL:hmac` — 203 repo
+- `ALGOIMPL:rc4` — 196 repo
+- `NAME:de4dot` — 196 repo
+- `NAME:vmp1` — 179 repo
+- `FILENAME:crc32` — 174 repo
+- `ALGOIMPL:lzma` — 162 repo
+- `NAME:upx` — 146 repo
+- `FNAME_PACKER:deobfusc` — 146 repo
+- `FNAME_PACKER:devirt` — 145 repo
+
+## Sürüm merdivenleri
+
+- **vmprotect**: 3.5.1(118), 3.0(106), 3.6.0(101), 3.5.0(76), 3.6(73), 3.9.4(39), 3.3.1(38), 3.3(38), 3.8.0(37), 3.10.1(37), 3.4.0(37), 3.9.5(35)
+- **themida**: 2.4(316), 3.1.4.0(214), 3.0(74), 3.1.3(48), 3.1.7(36), 3.0.8.0(17), 2.3.5.10(17), 3.1(13), 1.1.1.0(13), 1.9.1.0(13), 1.0(12), 1.2.0.1(12)
+- **winlicense**: 3.1.4.0(215), 2.0.6.5(13), 2.0.8.0(13), 1.1.1.0(13), 2.0.1.0(12), 2.0.8(12), 1.1.1(12), 1.8(8), 1.4.0.2(1)
+- **aspack**: 2.12(14), 1.08(12), 1.08.01(12), 1.07b(12), 1.08.03(12), 1.02b(12), 2.11d(11), 1.06b(9), 1.08.02(4), 1.061b(1), 1.01b(1), 2.42(1)
+- **nspack**: 3.0(12), 3.1(12), 3.4(12), 1.3(11), 1.4(11), 2.9(8), 2.3(4), 3.7(3), 3.6(1)
+- **upx**: 5.2.1(13), 0.89.6(12), 2.00(12), 2.90(11), 0.62(3), 0.70(3), 0.6(2), 3.91(2), 0.51(1), 0.71(1), 0.81(1), 5.1.0(1)
+- **asprotect**: 1.23(13), 1.1(12), 1.0(10), 1.2x(10), 1.2(9), 1.40(1), 1.35(1), 1.33(1)
+- **telock**: 0.99(12), 0.98(12), 0.96(8), 0.51(3)
+- **pecompact**: 2.53(8), 0.978(8), 2.0(7), 1.4x(4), 2.5(2), 1.10(1), 0.977(1), 2.79(1), 1.84(1), 2.98.4(1), 2.00(1)
+- **mpress**: 2.05(2), 1.05(1), 2.19(1), 1.27(1), 2.01(1), 2.12(1), 0.77(1), 0.71(1), 0.75(1)
+- **reactor**: 2.1.5.3(1), 2.5.0.0(1), 2.0.0.1(1)
+- **enigma**: 1.12(1), 1.55(1)
+- **starforce**: 4.7(1)
+
+## Yeni magic adayları (≥3 repo)
+
+- `ffffffffffffffff` — 520 repo (000o0/NoVmp, 07bug/NoVmp, 0a777h/TicklingVMProtect)
+- `00000001400e381e` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400e381f` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400fd732` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400fd740` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400fd750` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400fd75f` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400fd769` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400fd76d` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400fd778` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400fd779` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400364b4` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `000000014000a8f1` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400dc64c` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400ec46d` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `0000000140095243` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `0000000140095245` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `000000014009524c` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `000000014009fcec` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `000000014000a8ee` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `000000014000a93b` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `0000000140028c61` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400e37dd` — 363 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `00000001400e37e7` — 361 repo (000o0/NoVmp, 07bug/NoVmp, 0llyDbg/NoVmp)
+- `0000000000000000` — 287 repo (0a777h/TicklingVMProtect, 0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization)
+- `9223372036854775807` — 272 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `ffffffff00000000` — 254 repo (0Next0/titan, 0a777h/TicklingVMProtect, 0netdbg/Detect-It-Easy)
+- `2000000000000000` — 241 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `8000000000000000` — 222 repo (0xBEEBAD/unthemidator, 1067561191/VMProtect3.5.1, 123456789zws/CodeCleaner)
+- `1000000000000000` — 213 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `00000000ffffffff` — 213 repo (0Next0/titan, 0a777h/TicklingVMProtect, 123456789zws/themida-doebf)
+- `ffffffffffff0000` — 212 repo (0Next0/titan, 0a777h/TicklingVMProtect, 123456789zws/themida-doebf)
+- `7182818284590452354` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `4426950408889634074` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `43429448190325182765` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `69314718055994530942` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `30258509299404568402` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `14159265358979323846` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `57079632679489661923` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `78539816339744830962` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `31830988618379067154` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `63661977236758134308` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `12837916709551257390` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `41421356237309504880` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `70710678118654752440` — 201 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `0000ffffffffffff` — 200 repo (0Next0/titan, 0a777h/TicklingVMProtect, 123456789zws/titan)
+- `ffffffff0000ffff` — 200 repo (0Next0/titan, 0a777h/TicklingVMProtect, 123456789zws/titan)
+- `ffff0000ffffffff` — 200 repo (0Next0/titan, 0a777h/TicklingVMProtect, 123456789zws/titan)
+- `18446744073709551615` — 192 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `488bb42490000000` — 191 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `0040000000000000` — 191 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `0001000000000000` — 191 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `ffffffff0000fc00` — 191 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `00000000fee00000` — 191 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `3000000000000000` — 191 repo (0llyDbg/VMProtect-devirtualization, 0x00B4/vmprotect-devirtualization, 0xFF1E071F/VMProtect-devirtualization)
+- `7a1c8bb4a0f34b67` — 171 repo (0x738A/XAntiDebug, 2217936322/XAntiDebug, 2274254/XAntiDebug)
+- `e9000002872404c7` — 133 repo (0xFF1E071F/Magicmida, 365DRM/Magicmida, 66hh/Magicmida)
+- `90000002462404c7` — 133 repo (0xFF1E071F/Magicmida, 365DRM/Magicmida, 66hh/Magicmida)
+- `10000000200000004000000060000000` — 133 repo (0xFF1E071F/Magicmida, 365DRM/Magicmida, 66hh/Magicmida)
+- `2e3f41565f636f6d5f6572726f724040` — 133 repo (0xFF1E071F/Magicmida, 365DRM/Magicmida, 66hh/Magicmida)
+- `0123456789abcdef` — 120 repo (1067561191/VMProtect3.5.1, 123456789zws/CodeCleaner, 123456789zws/VMPHide)
+- `fffff78000000000` — 119 repo (0x02u/Themidie, 0x02u/Themidie2, 123456789zws/Themidie)
+- `5555555555555555` — 78 repo (1067561191/VMProtect3.5.1, 123456789zws/CodeCleaner, Anskya/VMProtect3.5.1)
+- `3333333333333333` — 78 repo (1067561191/VMProtect3.5.1, 123456789zws/CodeCleaner, Anskya/VMProtect3.5.1)
+- `efbfbd` — 76 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `0f0f0f0f0f0f0f0f` — 76 repo (1067561191/VMProtect3.5.1, 123456789zws/CodeCleaner, Anskya/VMProtect3.5.1)
+- `ab70fe17c79ac6ca` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `ff77b1fcbebcdc4f` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `be5691ef416bd60c` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `8dd01fad907ffc3c` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `d3515c2831559a83` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `9d71ac8fada6c9b5` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `ea9c227723ee8bcb` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `aecc49914078536d` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `823c12795db6ce57` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `c21094364dfb5637` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `9096ea6f3848984f` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `d77485cb25823ac7` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `a086cfcd97bf97f4` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+- `ef340a98172aace5` — 75 repo (0xBEEBAD/unthemidator, 123456789zws/antithemida, 260930968/unthemidator)
+
+## Kategori bazlı algoritma uygulamaları
+
+- **VMP**: crc32(266), md5(229), hmac(201), rc4(194), lzma(161), base64(109), sha1(75), rc5(65), aes(65), sha256(13), lzss(1)
+- **THM**: sha256(20), crc32(14), adler32(12), base64(2), hmac(2), lzma(1), aplib(1)
+- **A3X**: ranrot(2), huffman(2), lzss(2), rc4(2), crc32(1), adler32(1), base64(1)
+- **ENG**: aplib(22), crc32(3), md5(1), chacha(1), lzss(1), base64(1)
+- **DET**: base64(3), adler32(1), sha256(1), md5(1)

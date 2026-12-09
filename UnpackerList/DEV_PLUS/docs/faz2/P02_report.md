@@ -1,0 +1,151 @@
+# P02 Sinyal Raporu
+
+- taranan repo: **2842** (boş: 0)
+- taranan dosya: **781,595** | satır: **95,742,203**
+
+## En sık sinyaller
+
+- `NAME:mew` — 2773 repo
+- `NAME:mpress` — 2578 repo
+- `NAME:nsis` — 2514 repo
+- `NAME:de4dot` — 2504 repo
+- `NAME:confuserex` — 2403 repo
+- `NAME:wise` — 2310 repo
+- `FNAME_PACKER:confuserex` — 2309 repo
+- `NAME:lzma` — 2134 repo
+- `FILENAME:lzma` — 2040 repo
+- `ALGOIMPL:lzma` — 2038 repo
+- `NAME:epack` — 1941 repo
+- `CONST:UINT32_MAX` — 1938 repo
+- `NAME:ilspy` — 1913 repo
+- `CONST:INT32_MAX` — 1890 repo
+- `NAME:aspack` — 1836 repo
+- `CONST:CRC32` — 1832 repo
+- `NAME:reflector` — 1759 repo
+- `NAME:dnspy` — 775 repo
+- `NEWMAGIC` — 747 repo
+- `FNAME_PACKER:deobfusc` — 709 repo
+- `NAME:postbuild` — 691 repo
+- `NAME:taz` — 405 repo
+- `NAME:xenocode` — 296 repo
+- `FNAME_PACKER:decrypt` — 289 repo
+- `NAME:net reactor` — 282 repo
+- `FNAME_PACKER:unpac` — 268 repo
+- `NAME:netreactor` — 264 repo
+- `NAME:eziriz` — 256 repo
+- `FNAME_PACKER:devirt` — 249 repo
+- `VER:reactor` — 238 repo
+- `NAME:dotfuscator` — 190 repo
+- `NAME:netguard` — 165 repo
+- `NAME:lzx` — 150 repo
+- `NAME:nprotect` — 148 repo
+- `VER:confuserex` — 129 repo
+- `NAME:vmprotect` — 118 repo
+- `ALGOIMPL:base64` — 111 repo
+- `NAME:goliath` — 106 repo
+- `ALGOIMPL:md5` — 100 repo
+- `NAME:telock` — 97 repo
+
+## Sürüm merdivenleri
+
+- **reactor**: 6.8.0.0(223), 6.9(220), 6.9.0.0(12), 7.5(6), 7.3(6), 7.5.0.0(6), 6.7.0.0(3), 6.3.0.0(2), 7.7.0.0(1), 6.3(1), 4.2(1), 6.7.1.7(1)
+- **confuserex**: 0.5.0(83), 1.6.0(36), 5.0(10), 1.0.0(9), 1.7.0(1), 0.1(1)
+- **obfuscar**: 2.2.50(12)
+- **mpress**: 2.19(11)
+- **nspack**: 3.7(11)
+- **pyarmor**: 8.5.12(11)
+- **allatori**: 9.8(11)
+- **nsis**: 3.11(8)
+- **upx**: 5.1.1(4)
+- **smartassembly**: 5.0(2)
+- **eazfuscator**: 2025.3(1), 2022.2(1)
+
+## Yeni magic adayları (≥3 repo)
+
+- `79a18af4cea8a9bd` — 445 repo (0d0a0c0e/ConfuserEx, 0x420z/ConfuserEx, 276793422/mkaring_ConfuserEx)
+- `0000000140000000` — 69 repo (834398475/neo-ConfuserEx, 929496959/ConfuserEx-Plus, AltmanMusk/ConfuserEx-Plus)
+- `0000000000400000` — 69 repo (834398475/neo-ConfuserEx, 929496959/ConfuserEx-Plus, AltmanMusk/ConfuserEx-Plus)
+- `0000000000004000` — 69 repo (834398475/neo-ConfuserEx, 929496959/ConfuserEx-Plus, AltmanMusk/ConfuserEx-Plus)
+- `0000000000100000` — 69 repo (834398475/neo-ConfuserEx, 929496959/ConfuserEx-Plus, AltmanMusk/ConfuserEx-Plus)
+- `0000000000002000` — 69 repo (834398475/neo-ConfuserEx, 929496959/ConfuserEx-Plus, AltmanMusk/ConfuserEx-Plus)
+- `636f6e736f6c65` — 67 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, 9540611855/js-confuser)
+- `10000000000000000000000000000` — 66 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, 9540611855/js-confuser)
+- `ffffffffffffffff` — 65 repo (834398475/neo-ConfuserEx, 929496959/ConfuserEx-Plus, AltmanMusk/ConfuserEx-Plus)
+- `00ff00001817ff000000210000000000` — 63 repo (A32AN/ConfuserEx, BobH233/ConfuserEx, CallumCarmicheal/ConfuserEx)
+- `8000000000000000` — 57 repo (1-3-7/disrobe, AlirezaChegini/ConfuserEx-Mod-By-Bed, AzgarDev/ConfuserEx-Mod-By-Bed)
+- `72d4893d43e665fe61e26d335f54fa38` — 51 repo (0xverplix/ConfuserEx-Mod-By-Bed, AlirezaChegini/ConfuserEx-Mod-By-Bed, AzgarDev/ConfuserEx-Mod-By-Bed)
+- `0123456789abcdef` — 42 repo (9540611855/js-confuser, AirdropScriptFA/js-confuser, An-uking/js-confuser)
+- `39516eb7839c66f9bfcd9f9ad73464e3` — 38 repo (0xverplix/ConfuserEx-Unpacker-Mod-by-Bed, Abraham313/ConfuserEx-Unpacker-Mod-by-Bed, BlackCatEye1337/ConfuserEx-Unpacker-Mod-by-Bed)
+- `676574` — 29 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `636f6e666967757261626c65` — 29 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `2223832627281838` — 29 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `00000000` — 29 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `6b5866314a` — 29 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7065727479` — 29 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `424867` — 29 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b307837453646353733382c30783638` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `2e2a36373f3d3c2727322431` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b30783745353834312c30783430392c` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `2b3139372b392c3a2e3d` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b307837453646364336372c30783638` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b30783745363635462c30783434302c` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `2e3a31373b3a29` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `2f223138253d3c262a25` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b307837453646364336312c30783631` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b30783745364634322c30783434382c` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b307837453643363536332c30783635` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b307837453639363536342c30783638` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b30783745364436352c30783430392c` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `7b307837453735373136352c30783631` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `3c7e432f532f333d235829583c5e4244` — 28 repo (0SharkPepper0/js-confuser, 1NF1N17Y16/js-confuser, A-small-programmer/js-confuser)
+- `40a010180200480b` — 17 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `0004000000283024` — 17 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `5060101812000810` — 17 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `0080006000038004` — 17 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `00128048488389907` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `0524625293056615` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `0531036610555682` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `0535679983835939` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `0547784058004697` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `0558606342971218` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `00134240009466231` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `00257484711254305` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `0762721800615359` — 16 repo (Loksie/ConfuserEx-Static-String-Decryptor, Lucia361/ConfuserEx-Static-String-Decryptor-1, Techlord-RCE/ConfuserEx-Static-String-Decryptor-1)
+- `76616c7565` — 11 repo (1-3-7/disrobe, CrackerCat/disrobe, YahyaBJ/disrobe)
+- `6e657874` — 11 repo (1-3-7/disrobe, CrackerCat/disrobe, YahyaBJ/disrobe)
+- `1779706933166246` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `4385108890383850` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `1766857850869893` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `1719478447500063` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `2729051565988742` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `4344284361752507` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `2411482540589068` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `1201864997981688` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `4322748207018276` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `1701743975620072` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `1193694690967153` — 10 repo (Ever4engel/js-confuser, LoveDoLove-Forked-Projects/js-confuser, MichaelXF/js-confuser)
+- `01000000` — 10 repo (0301091405/autoreaktor, CrackerCat/disrobe, FZKiritsugu/autoreaktor)
+- `9223372036854775808` — 9 repo (XenocodeRCE/neo-ConfuserEx, chainski/neo-ConfuserEx, irene-siete/neo-ConfuserEx)
+- `9223372036854775807` — 9 repo (XenocodeRCE/neo-ConfuserEx, chainski/neo-ConfuserEx, irene-siete/neo-ConfuserEx)
+- `0000000000008400` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4059000000000000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `9007199254740993` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `0009000b000200104` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4010000000000000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4014000000000000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4024000000000000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4889942448010000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4889842450010000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4889942458010000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4889842460010000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4889942468010000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4889842470010000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4889942478010000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+- `4889842480010000` — 7 repo (1-3-7/disrobe, YahyaBJ/disrobe, ZSKYC/disrobe)
+
+## Kategori bazlı algoritma uygulamaları
+
+- **CFX**: lzma(2038), base64(110), md5(98), sha256(81), rc4(47), hmac(41), deflate(41), crc32(13), blowfish(2), xtea(2), adler32(2), huffman(2), aes(2), xorshift(1), brotli(1)
+- **NTR**: sha256(6), base64(1)
+- **SMA**: md5(2)
+- **EAZ**: lzw(1)
