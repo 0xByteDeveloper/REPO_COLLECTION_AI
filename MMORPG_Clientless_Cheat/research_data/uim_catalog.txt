@@ -1,0 +1,540 @@
+UIM1	539	159137
+GAME	Roblox	7291	136505	cheat:1338,privateserver:580,rce:558,exploit:546,speed:440,multibox:387,dupe:263,injector:189,farmbot:165,anticheat:162,bug:91,account:72,packet:51,web:22,memoryedit:4,clientless:1
+GAME	RuneScape	6693	47820	privateserver:901,rce:495,cheat:209,multibox:81,speed:60,account:35,bug:25,web:23,packet:20,exploit:16,injector:13,farmbot:7,anticheat:5,dupe:4,clientless:2,memoryedit:2
+GAME	Ragnarok Mobile	4637	322432	cheat:1183,privateserver:437,rce:367,injector:335,anticheat:289,exploit:279,multibox:274,speed:244,packet:183,clientless:98,bug:76,web:63,dupe:51,account:48,memoryedit:44,farmbot:37
+GAME	World of Warcraft	4057	61902	privateserver:375,rce:220,cheat:218,speed:57,multibox:52,farmbot:26,packet:25,bug:21,injector:16,exploit:13,anticheat:12,dupe:11,account:11,web:5,memoryedit:4,clientless:2
+GAME	Space Cowboy Online	3592	119638	cheat:610,anticheat:509,privateserver:221,exploit:220,rce:194,speed:125,multibox:124,injector:101,packet:88,web:82,bug:61,farmbot:44,account:37,dupe:33,clientless:28,memoryedit:13
+GAME	Minecraft	2515	40338	cheat:835,anticheat:306,packet:230,privateserver:220,rce:200,dupe:182,exploit:94,injector:89,speed:88,multibox:62,bug:53,farmbot:46,account:30,web:20,memoryedit:4,clientless:2
+GAME	Final Fantasy XIV	2168	16825	privateserver:73,cheat:64,multibox:51,rce:44,packet:43,speed:29,clientless:22,account:12,web:11,farmbot:8,bug:7,exploit:7,injector:4,memoryedit:2,dupe:2,anticheat:2
+GAME	Elder Scrolls Online	2140	340349	privateserver:773,rce:757,cheat:552,speed:135,exploit:99,injector:96,anticheat:82,multibox:54,bug:42,memoryedit:42,farmbot:30,dupe:28,packet:20,account:18,web:16,clientless:12
+GAME	CrossFire	1926	7516	privateserver:1920,cheat:158,rce:74,speed:56,exploit:20,web:18,bug:16,injector:12,multibox:11,anticheat:9,packet:9,account:6,memoryedit:6,farmbot:5,dupe:4
+GAME	Throne and Liberty	1869	122520	cheat:298,privateserver:182,rce:147,speed:77,anticheat:75,multibox:52,exploit:46,farmbot:45,packet:40,bug:26,injector:23,web:21,account:17,dupe:17,clientless:12,memoryedit:5
+GAME	MapleStory	1843	14501	privateserver:164,rce:89,cheat:47,packet:29,multibox:17,speed:12,anticheat:11,account:10,injector:8,web:7,farmbot:5,clientless:5,exploit:3,bug:2,dupe:1
+GAME	FiveM / GTA Online RP	1672	11100	cheat:554,speed:192,anticheat:184,privateserver:182,rce:177,exploit:79,account:42,bug:33,injector:25,multibox:23,packet:11,dupe:8,farmbot:3,memoryedit:1
+GAME	Ragnarok Online	1654	13103	privateserver:465,rce:421,cheat:85,speed:25,multibox:18,packet:15,exploit:9,web:8,anticheat:5,bug:5,account:4,farmbot:3,memoryedit:1,injector:1,clientless:1
+GAME	Tibia	1640	8077	privateserver:140,rce:63,cheat:28,multibox:26,packet:22,speed:19,web:10,account:7,bug:4,injector:3,dupe:1,farmbot:1,memoryedit:1
+GAME	Legend of Mir	1621	6172	privateserver:1562,farmbot:50,rce:14,bug:13,cheat:4,web:1
+GAME	Final Fantasy XI	1618	9738	privateserver:281,multibox:60,cheat:58,packet:56,rce:46,speed:27,clientless:21,farmbot:8,account:7,injector:6,exploit:6,bug:4,web:4,anticheat:3,memoryedit:3,dupe:2
+GAME	Albion Online	1439	3698	cheat:122,speed:97,privateserver:48,rce:43,farmbot:27,packet:24,account:12,multibox:7,exploit:7,anticheat:4,bug:4,injector:3,dupe:2,web:2,memoryedit:1
+GAME	Dofus	1415	3324	web:1408,privateserver:294,rce:50,packet:25,cheat:18,multibox:13,speed:10,account:9,exploit:7,injector:7,clientless:5,anticheat:4,farmbot:3,dupe:2,bug:1
+GAME	Tera	1397	85643	privateserver:149,cheat:139,rce:107,speed:52,packet:47,exploit:43,injector:34,multibox:30,anticheat:23,web:23,bug:21,account:15,farmbot:13,dupe:5,clientless:5,memoryedit:3
+GAME	Habbo Hotel	1339	1903	web:1336,privateserver:234,rce:44,packet:39,cheat:16,speed:12,multibox:5,bug:4,clientless:2,injector:2,exploit:2,account:2,dupe:1
+GAME	HIT	1303	39113	cheat:515,speed:149,privateserver:125,rce:104,injector:87,anticheat:75,exploit:57,packet:57,multibox:53,clientless:42,memoryedit:25,bug:21,web:18,account:18,dupe:18,farmbot:12
+GAME	Silkroad Online	1151	2713	privateserver:64,cheat:48,rce:37,packet:16,clientless:12,exploit:10,anticheat:8,multibox:8,injector:5,account:4,web:4,dupe:3,speed:2,bug:2,farmbot:1
+GAME	Metin2	1137	1776	privateserver:86,rce:55,cheat:52,farmbot:27,speed:10,bug:10,anticheat:7,multibox:6,web:6,packet:6,clientless:3,injector:2,dupe:1,exploit:1,account:1
+GAME	Lineage 2	1136	2527	privateserver:134,rce:48,cheat:25,exploit:15,speed:14,packet:7,farmbot:6,multibox:5,anticheat:4,injector:2,bug:2,dupe:2,account:1,web:1
+GAME	Genshin Impact	1117	5468	cheat:196,speed:59,privateserver:34,rce:22,anticheat:18,multibox:12,packet:8,account:7,injector:4,bug:4,memoryedit:3,farmbot:3,exploit:2,web:2
+GAME	Fortnite	1107	8371	cheat:529,speed:157,privateserver:95,rce:84,anticheat:58,account:57,multibox:46,exploit:22,bug:17,injector:16,packet:9,dupe:7,farmbot:1,web:1
+GAME	Cabal Online	1076	15173	cheat:40,privateserver:31,rce:19,bug:14,speed:11,multibox:4,account:3,packet:2,web:1,injector:1,memoryedit:1,exploit:1
+GAME	Path of Exile	1008	33303	cheat:77,privateserver:53,rce:48,multibox:42,speed:31,account:21,exploit:6,injector:5,packet:3,dupe:2,farmbot:2,anticheat:2,bug:2,memoryedit:1,clientless:1,web:1
+GAME	Trove	1000	13820	privateserver:55,rce:35,cheat:34,speed:11,bug:8,dupe:2,anticheat:1,packet:1,exploit:1,farmbot:1,multibox:1,web:1
+GAME	Dungeons and Dragons Online	996	46003	packet:201,cheat:153,anticheat:89,multibox:58,exploit:57,rce:57,privateserver:51,speed:36,injector:26,dupe:18,bug:12,farmbot:8,account:7,web:4,clientless:1,memoryedit:1
+GAME	Ultima Online	956	5927	privateserver:308,rce:73,multibox:37,cheat:22,injector:9,speed:9,packet:8,web:6,exploit:3,bug:2,farmbot:2,dupe:1,account:1
+GAME	Growtopia	938	4311	privateserver:245,cheat:120,rce:86,packet:24,account:13,multibox:10,bug:8,speed:7,farmbot:6,anticheat:4,injector:4,dupe:4,exploit:3,web:2,memoryedit:1,clientless:1
+GAME	Guild Wars 2	919	7288	cheat:31,privateserver:29,rce:22,multibox:18,speed:15,farmbot:3,account:3,bug:3,exploit:2,web:2,packet:1,injector:1,anticheat:1,clientless:1,dupe:1
+GAME	Toontown	876	10474	privateserver:181,rce:149,cheat:52,packet:20,speed:17,account:9,web:8,injector:5,bug:5,multibox:3,anticheat:3,exploit:3,dupe:3,memoryedit:2,farmbot:1
+GAME	MU Online	862	4932	privateserver:93,rce:49,cheat:28,speed:14,packet:9,anticheat:7,bug:5,account:5,web:4,farmbot:2,multibox:2,exploit:2,memoryedit:1,injector:1
+GAME	EverQuest	850	5872	privateserver:76,multibox:64,rce:36,cheat:11,bug:7,speed:7,packet:5,web:4,account:4,exploit:3,injector:1,clientless:1,anticheat:1,dupe:1
+GAME	GunZ	823	2504	privateserver:101,rce:98,cheat:20,speed:11,injector:6,anticheat:5,bug:4,multibox:4,exploit:3,account:3,packet:2,web:1
+GAME	Diablo 2	815	11375	privateserver:210,rce:209,cheat:32,speed:14,multibox:13,packet:8,bug:7,dupe:7,clientless:6,injector:3,exploit:2,account:1
+GAME	Rohan	809	1145	cheat:179,privateserver:63,rce:61,exploit:8,web:4,packet:2,speed:1,multibox:1,farmbot:1,bug:1,injector:1
+GAME	Valheim	708	509	cheat:90,privateserver:81,rce:60,speed:18,anticheat:4,bug:3,exploit:2,multibox:2,packet:1,web:1,dupe:1,account:1
+GAME	Warframe	656	375	cheat:78,privateserver:21,speed:20,rce:18,account:14,multibox:13,exploit:4,injector:2,farmbot:2,web:2,memoryedit:1,bug:1
+GAME	Rise of Kingdoms	608	11586	cheat:105,privateserver:51,exploit:38,multibox:37,rce:32,speed:28,anticheat:23,injector:18,bug:16,packet:10,farmbot:9,web:6,account:6,memoryedit:4,clientless:4,dupe:2
+GAME	Black Desert Online	579	7798	cheat:43,rce:20,privateserver:18,exploit:9,speed:9,injector:9,farmbot:6,account:6,multibox:5,bug:4,dupe:3,anticheat:3,packet:3,memoryedit:1,clientless:1,web:1
+GAME	Rust	577	12891	privateserver:201,rce:178,cheat:161,speed:65,packet:25,anticheat:19,web:15,exploit:13,multibox:13,bug:6,dupe:4,injector:2,account:2,memoryedit:1
+GAME	Guild Wars	565	7038	privateserver:25,cheat:23,rce:20,multibox:14,speed:11,bug:3,web:2,farmbot:1,packet:1,injector:1,anticheat:1,exploit:1,dupe:1,account:1
+GAME	Club Penguin	559	6729	web:499,privateserver:81,rce:41,cheat:24,speed:8,dupe:4,account:2,multibox:2,packet:1,exploit:1,bug:1
+GAME	Mabinogi	541	1806	rce:17,privateserver:12,account:6,cheat:6,multibox:6,bug:4,packet:3,web:1,exploit:1,speed:1
+GAME	Flyff	457	1046	privateserver:69,rce:27,multibox:10,cheat:9,web:4,bug:2,packet:2,injector:1,anticheat:1,speed:1
+GAME	Wakfu	438	234	privateserver:24,web:10,rce:9,packet:7,bug:5,cheat:4,speed:3,account:2,exploit:2,injector:2,dupe:2,multibox:1
+GAME	Closers	426	1706	cheat:103,packet:40,rce:26,privateserver:26,dupe:14,speed:9,multibox:9,bug:6,account:4,web:2,anticheat:1,exploit:1
+GAME	Black Desert	402	663	cheat:35,rce:16,privateserver:15,speed:8,farmbot:6,account:6,injector:4,anticheat:3,multibox:3,packet:3,exploit:2,memoryedit:1,clientless:1,web:1
+GAME	Star Wars Galaxies	388	1116	privateserver:42,rce:33,cheat:7,injector:4,multibox:3,web:3,bug:2,speed:2,anticheat:2,packet:1,dupe:1,account:1
+GAME	Digimon Masters	373	23789	cheat:125,speed:69,privateserver:31,rce:30,injector:25,anticheat:19,bug:14,exploit:10,multibox:10,memoryedit:9,web:8,account:6,dupe:6,packet:4,clientless:3,farmbot:1
+GAME	Genshin Impact genel	371	22720	cheat:109,speed:59,anticheat:18,multibox:14,privateserver:13,rce:11,packet:9,injector:7,farmbot:5,exploit:2,account:2,memoryedit:1,dupe:1
+GAME	Wizard101	368	607	privateserver:11,rce:10,cheat:9,packet:6,multibox:5,speed:5,farmbot:2,exploit:2,anticheat:2,dupe:2,account:2,memoryedit:1,injector:1,web:1
+GAME	ArcheAge	363	508	privateserver:28,cheat:14,speed:8,rce:7,multibox:4,exploit:3,packet:3,clientless:2,memoryedit:1,injector:1,bug:1,account:1,anticheat:1,web:1
+GAME	Dungeon Fighter Online	353	9186	privateserver:39,rce:23,farmbot:4,web:2,speed:1,cheat:1,packet:1,multibox:1,account:1
+GAME	Valorant	348	826	cheat:102,speed:28,account:27,privateserver:17,rce:13,multibox:12,anticheat:10,packet:7,injector:3,bug:2,exploit:2,farmbot:1,memoryedit:1
+GAME	Phantasy Star Online 2	337	476	privateserver:10,rce:3,account:3,cheat:2,injector:2,multibox:2,speed:1,anticheat:1,packet:1
+GAME	Dark Age of Camelot	331	20568	privateserver:121,rce:15,cheat:6,multibox:3,packet:2,speed:2
+GAME	RuneScape Classic	323	14416	cheat:87,privateserver:34,anticheat:28,speed:23,rce:21,exploit:19,injector:16,farmbot:8,packet:7,web:7,memoryedit:5,multibox:5,bug:4,clientless:3,account:3,dupe:2
+GAME	New World	321	6733	cheat:20,privateserver:17,rce:14,speed:7,farmbot:6,packet:4,dupe:3,clientless:1,multibox:1,exploit:1,injector:1,account:1
+GAME	Asheron's Call	321	2512	privateserver:66,rce:16,speed:4,multibox:3,bug:2,cheat:2,anticheat:1,injector:1,packet:1,web:1
+GAME	Tree of Savior	320	4485	rce:14,cheat:10,privateserver:9,speed:6,exploit:3,packet:2,bug:1
+GAME	Lord of the Rings Online	319	110	cheat:6,privateserver:5,rce:4,packet:2,speed:1,multibox:1,farmbot:1
+GAME	Escape from Tarkov	318	10354	cheat:156,speed:57,rce:30,privateserver:29,multibox:22,injector:20,anticheat:16,exploit:16,account:6,bug:4,dupe:3,memoryedit:3,packet:3,web:2
+GAME	LOTRO	318	110	privateserver:5,cheat:5,rce:4,packet:2,speed:1,multibox:1,farmbot:1
+GAME	Online Soccer Manager	311	2687	cheat:86,speed:30,privateserver:22,rce:18,exploit:12,injector:11,multibox:9,anticheat:8,packet:5,account:4,bug:3,clientless:3,web:3,farmbot:2,memoryedit:1,dupe:1
+GAME	Overwatch	295	2308	cheat:160,speed:61,rce:13,privateserver:13,anticheat:7,multibox:7,injector:5,memoryedit:4,packet:3,exploit:2,account:1,farmbot:1,web:1
+GAME	Age of Conan	286	14422	privateserver:18,rce:12,cheat:9,exploit:3,injector:3,speed:2,web:2,multibox:2,dupe:1,account:1,bug:1
+GAME	Point Blank	283	574	cheat:70,privateserver:34,speed:32,rce:14,account:9,anticheat:6,packet:3,bug:2,multibox:2,clientless:1,injector:1,dupe:1,web:1
+GAME	C9 Online	260	16010	privateserver:37,rce:23,cheat:14,web:6,speed:3,packet:2,bug:2,exploit:1,account:1
+GAME	Aion	255	965	privateserver:22,rce:16,cheat:13,speed:12,packet:12,anticheat:4,injector:4,farmbot:4,exploit:2,clientless:2,multibox:2,web:1
+GAME	Horizons Empire of Istaria	255	953	packet:23,cheat:12,privateserver:8,web:6,rce:5,speed:4,multibox:4,dupe:3,exploit:2,bug:1,injector:1
+GAME	TERA Online	254	774	privateserver:11,anticheat:6,rce:6,cheat:5,exploit:5,packet:2,bug:2,speed:2,clientless:1
+GAME	Lost Ark	247	497	cheat:15,farmbot:12,speed:7,multibox:7,privateserver:4,rce:2,exploit:2,injector:1,packet:1,account:1,bug:1
+GAME	Eve Online	242	2521	privateserver:7,exploit:6,cheat:6,speed:4,multibox:4,injector:3,packet:1,account:1,rce:1
+GAME	Shaiya	237	157	privateserver:4,cheat:3,rce:2,multibox:2,injector:2,exploit:1,speed:1,packet:1
+GAME	Order and Chaos	236	6567	cheat:41,privateserver:25,rce:21,exploit:18,anticheat:15,multibox:11,injector:7,bug:6,speed:6,farmbot:5,packet:4,web:2,memoryedit:1,clientless:1,dupe:1,account:1
+GAME	TR Sahnesi	235	5963	privateserver:4,bug:3,rce:2,packet:2,clientless:2,anticheat:2,web:2,cheat:1
+GAME	Ark Survival	234	3014	cheat:105,privateserver:50,rce:50,speed:30,multibox:3,dupe:2,web:1,exploit:1,anticheat:1,account:1,bug:1
+GAME	OGame	232	8077	cheat:73,privateserver:28,multibox:18,rce:16,web:14,exploit:11,speed:9,anticheat:7,injector:5,farmbot:5,bug:3,packet:2,dupe:2,account:1
+GAME	Fantasy Westward Journey	232	5058	privateserver:14,rce:5,web:2,multibox:2,cheat:1,farmbot:1
+GAME	Warhammer Online	229	1213	cheat:18,privateserver:17,rce:8,speed:3,bug:2,packet:1,account:1
+GAME	Aika	227	43	privateserver:15,rce:9,cheat:8,speed:1,bug:1,farmbot:1,multibox:1,packet:1,clientless:1,account:1,anticheat:1
+GAME	Free Realms	226	96015	privateserver:48,rce:39,cheat:21,speed:4,exploit:3,account:2,bug:2,injector:1,anticheat:1,packet:1,web:1
+GAME	Knight Online	223	2118	privateserver:38,rce:19,cheat:12,multibox:12,packet:7,speed:5,anticheat:3,account:2,injector:1,bug:1,web:1
+GAME	DOMO Dream of Mirror	221	411	cheat:9,packet:7,speed:6,privateserver:4,injector:2,dupe:2,rce:1,memoryedit:1,exploit:1,bug:1,web:1,account:1,multibox:1
+GAME	Toontown Rewritten	220	3859	cheat:45,privateserver:26,rce:19,speed:17,packet:12,multibox:6,web:6,injector:5,bug:4,anticheat:4,exploit:2,dupe:2,memoryedit:2,account:2,clientless:1
+GAME	Lineage 1	219	13240	privateserver:20,rce:7,cheat:4,multibox:2,anticheat:1,packet:1,speed:1,exploit:1
+GAME	Fantasy Tennis	207	6184	privateserver:30,rce:21,cheat:5,speed:3,web:1
+GAME	Elsword	204	1761	cheat:10,privateserver:6,injector:5,rce:3,packet:2,exploit:2,account:2,anticheat:1,speed:1,memoryedit:1,multibox:1
+GAME	The Matrix Online	203	16127	privateserver:23,rce:18,cheat:8,speed:3,packet:2,bug:1,injector:1
+GAME	Pokemon GO	203	6377	cheat:14,speed:7,privateserver:5,rce:3,exploit:2,packet:1,multibox:1,bug:1,dupe:1,web:1
+GAME	Talon Online	190	5610	privateserver:18,rce:15,cheat:7,speed:1,exploit:1,account:1
+GAME	Allods Online	189	80	rce:11,privateserver:10,cheat:4,anticheat:2,speed:1
+GAME	CODE:私服	180	50986	privateserver:10,rce:4,cheat:3,web:3,speed:3,bug:2,anticheat:2,exploit:1,account:1
+GAME	CODE:挂机	180	40190	farmbot:15,privateserver:2,multibox:2,cheat:2,speed:2,rce:1,anticheat:1,packet:1,dupe:1,web:1
+GAME	CODE:外挂	180	87219	cheat:10,privateserver:7,speed:4,exploit:2,web:2,farmbot:1,rce:1,bug:1
+GAME	CODE:封包	180	66601	rce:5,privateserver:5,web:4,packet:4,cheat:4,speed:2,bug:1
+GAME	CODE:破解	180	103380	privateserver:8,rce:5,cheat:4,account:4,speed:4,exploit:3,bug:2,web:1
+GAME	CODE:游戏脚本	180	28384	privateserver:12,rce:10,cheat:5,web:3,bug:1
+GAME	CODE:脱机	180	37344	rce:5,privateserver:4,clientless:3,speed:3,bug:3,cheat:2,web:1
+GAME	CODE:自瞄	180	6521	cheat:12,rce:8,privateserver:8,speed:5,bug:2,injector:1,account:1,web:1
+GAME	Apex Legends	178	2514	cheat:97,speed:38,rce:12,privateserver:12,multibox:8,account:7,anticheat:7,injector:4,exploit:2,memoryedit:2,bug:1
+GAME	CODE:打金	178	14957	rce:5,privateserver:5,speed:4,exploit:2,farmbot:1,anticheat:1,cheat:1,account:1,dupe:1
+GAME	CODE:秒杀	176	95146	rce:6,web:4,cheat:2,bug:2,speed:1,dupe:1,privateserver:1
+GAME	CODE:刷金	174	13421	farmbot:6,cheat:5,privateserver:3,rce:3,web:1,speed:1,multibox:1
+GAME	Kingdom of Loathing	171	2281	cheat:54,speed:16,privateserver:9,anticheat:8,rce:8,packet:8,clientless:6,injector:6,multibox:5,exploit:3,farmbot:2,dupe:2,web:1
+GAME	CODE:修改器	165	74328	memoryedit:14,injector:14,cheat:13,privateserver:8,rce:6,speed:3,exploit:2,packet:1,bug:1
+GAME	Second Life	162	574	privateserver:11,rce:9,speed:4,cheat:2,account:1,packet:1,bug:1
+GAME	Delta Force Game	161	3445	rce:155,cheat:126,speed:48,injector:7,memoryedit:7,anticheat:4,privateserver:4,multibox:4,exploit:3,account:1,web:1
+GAME	Agar.io	158	1622	cheat:18,rce:9,speed:8,privateserver:7,web:5,account:1,bug:1
+GAME	EVE Online	155	392	privateserver:3,exploit:2,cheat:1,account:1,multibox:1,injector:1,speed:1
+GAME	Squad	153	1786	cheat:54,speed:24,privateserver:14,rce:11,multibox:3,exploit:2,anticheat:2,farmbot:2,web:2,injector:2,clientless:1,packet:1,dupe:1
+GAME	CODE:多开	152	129489	privateserver:11,multibox:8,rce:7,bug:3,dupe:2,cheat:2,anticheat:1,exploit:1,web:1,account:1
+GAME	CODE:搬砖	152	5971	rce:7,privateserver:7,speed:1,web:1
+GAME	Planetside 2	147	39059	cheat:40,privateserver:37,rce:10,packet:5,multibox:5,bug:3,speed:3,exploit:3,clientless:2,injector:1
+GAME	Destiny 2	147	1066	cheat:59,speed:22,multibox:13,privateserver:7,exploit:4,rce:4,anticheat:3,injector:3,memoryedit:2,bug:2,packet:1,account:1
+GAME	Wildstar	147	729	privateserver:9,rce:2,cheat:2,multibox:2,exploit:1,packet:1,speed:1,bug:1
+GAME	CODE:透视	143	33854	rce:6,privateserver:3,speed:3,cheat:2,memoryedit:1,injector:1,bug:1
+GAME	CODE:无敌	142	33111	cheat:6,memoryedit:5,injector:5,speed:3,rce:3,web:2,privateserver:2
+GAME	Among Us	140	3296	cheat:73,speed:17,packet:15,anticheat:10,privateserver:9,rce:8,exploit:6,injector:3,bug:3,account:1,memoryedit:1
+GAME	Arknights	133	2726	privateserver:14,cheat:10,rce:8,farmbot:7,speed:5,multibox:4,web:3,anticheat:2,injector:1,exploit:1
+GAME	DNF	132	7123	cheat:17,rce:14,privateserver:10,exploit:6,farmbot:6,injector:6,dupe:6,speed:4,packet:4,multibox:3,web:3,anticheat:2,memoryedit:2,account:2,clientless:1
+GAME	Perfect World	131	473	privateserver:14,cheat:6,rce:5,exploit:3,speed:2,multibox:2,web:1
+GAME	MapleStory M	130	1295	privateserver:24,packet:9,rce:9,cheat:3,account:3,speed:1,injector:1,clientless:1,multibox:1,anticheat:1
+GAME	CODE:辅助	129	49529	privateserver:7,rce:4,cheat:3,multibox:2,speed:1
+GAME	Sphere	125	2220	privateserver:29,cheat:29,rce:14,speed:9,exploit:5,injector:4,web:2
+GAME	NetEase genel	123	7294	farmbot:24,cheat:14,privateserver:8,multibox:6,anticheat:5,rce:4,injector:3,speed:2,account:2,exploit:2,packet:1
+GAME	Ryzom	123	544	rce:1,privateserver:1,bug:1
+GAME	CODE:梦幻西游 外挂	119	28767	privateserver:6,speed:3,rce:2,cheat:2,account:1
+GAME	Rakion	119	353	speed:6,cheat:6,exploit:4,rce:4,privateserver:4,injector:1,bug:1
+GAME	JX Online 3	118	682	privateserver:2,multibox:1
+GAME	Slither.io	117	622	cheat:5,web:4,rce:3,bug:3,multibox:1
+GAME	The Finals	116	85	cheat:116,speed:28,privateserver:3,memoryedit:2,injector:2,rce:2,bug:2,anticheat:2,multibox:1
+GAME	Holy Beast	113	2791	privateserver:8,rce:6,account:3,cheat:2,web:2,speed:1
+GAME	CODE:자동사냥	112	1835	cheat:3,dupe:2,privateserver:2,rce:2,bug:1
+GAME	CODE:征途 外挂	112	1912	privateserver:8,cheat:3,rce:3,anticheat:1,packet:1,speed:1
+GAME	Dragon Nest	111	1417	privateserver:8,rce:7,cheat:4,exploit:1,web:1
+GAME	Vanguard	103	1191	cheat:23,anticheat:21,privateserver:10,speed:6,rce:6,exploit:4,multibox:3,injector:1,web:1
+GAME	Rappelz	101	140	privateserver:11,rce:4,multibox:2,clientless:1,speed:1,cheat:1,packet:1
+GAME	JX3 / JX Online 3	100	962	multibox:3,rce:1,privateserver:1,speed:1
+GAME	TLBB	99	399	privateserver:11,farmbot:3,rce:2,cheat:2,packet:1
+GAME	RIFT	98	1380	cheat:24,privateserver:10,rce:9,multibox:8,injector:6,anticheat:5,speed:4,exploit:4,farmbot:2,dupe:2,memoryedit:1,packet:1,clientless:1,account:1
+GAME	MHXY	98	1264	privateserver:1,web:1
+GAME	CODE:mmo bot language:go	96	131665	privateserver:5,cheat:4,rce:4,injector:2,anticheat:1,speed:1
+GAME	Risk Your Life	94	771	cheat:30,rce:6,injector:6,anticheat:5,privateserver:5,speed:4,multibox:3,exploit:2,web:1,farmbot:1,memoryedit:1,packet:1,clientless:1,account:1,bug:1
+GAME	CODE:传奇 挂机	93	41725	privateserver:5,farmbot:3,web:2,rce:2,exploit:1
+GAME	Phantasy Star Online	92	2770	cheat:15,injector:7,rce:5,anticheat:5,packet:5,multibox:5,speed:4,privateserver:4,exploit:3,clientless:3,bug:1,farmbot:1
+GAME	Blooket	89	354	cheat:74,privateserver:3,anticheat:3,rce:2,dupe:2,injector:1
+GAME	Blade & Soul	88	6578	privateserver:32,rce:5,farmbot:1,anticheat:1,account:1
+GAME	Aion Classic	87	1116	privateserver:8,rce:5,injector:1
+GAME	Vindictus	87	68	cheat:9,privateserver:3,packet:1,rce:1,memoryedit:1
+GAME	CODE:天龙八部 辅助	86	17243	rce:2,privateserver:2,speed:2,cheat:1,web:1
+GAME	CODE:packet bot language:cpp	84	40586	privateserver:7,rce:6,packet:5,cheat:3,bug:2,speed:2,anticheat:1,clientless:1,account:1
+GAME	DayZ	83	756	cheat:57,speed:35,rce:10,privateserver:10,injector:5,anticheat:5,exploit:2,packet:2,bug:1,memoryedit:1,clientless:1,multibox:1,dupe:1
+GAME	Asktao	83	264	privateserver:4,farmbot:3,web:1,rce:1,packet:1
+GAME	Aion 2	78	141	cheat:12,speed:11,packet:11,rce:6,privateserver:6,anticheat:3,injector:3,farmbot:3,multibox:2,exploit:1,clientless:1
+GAME	War Thunder	78	44	cheat:74,speed:20,rce:2,privateserver:2,memoryedit:2,injector:2,farmbot:1
+GAME	Justice Online	77	195	
+GAME	Lineage M	75	234	privateserver:4,packet:2,multibox:1,rce:1
+GAME	Aura Kingdom	73	1985	privateserver:13,rce:7,cheat:6,multibox:2,exploit:1,injector:1,bug:1,speed:1,account:1
+GAME	CODE: чит для	73	24113	rce:4,privateserver:3,speed:2,cheat:2,anticheat:1,web:1
+GAME	Dark Souls	72	1514	cheat:41,speed:18,injector:13,rce:10,privateserver:9,memoryedit:7,farmbot:3,exploit:2,anticheat:2,multibox:1,web:1,dupe:1
+GAME	CODE:问道 外挂	72	2488	speed:3,privateserver:3,rce:2
+GAME	CODE:封包分析	70	28503	cheat:7,privateserver:3,bug:1,anticheat:1,speed:1,exploit:1,account:1,packet:1,web:1,rce:1
+GAME	Nostale	69	447	privateserver:10,clientless:7,packet:7,cheat:4,rce:4,injector:4,multibox:3,exploit:2,anticheat:2,speed:1,web:1
+GAME	RuneLite	69	311	privateserver:4,rce:3,cheat:2,multibox:1,account:1,speed:1
+GAME	Honkai Star Rail	68	13403	cheat:37,privateserver:6,speed:5,anticheat:5,rce:4,farmbot:3,injector:2,memoryedit:1
+GAME	Overwatch 2	67	22	cheat:67,speed:30,memoryedit:3,injector:3,rce:3,privateserver:3
+GAME	Grand Chase	67	124	privateserver:5,cheat:2,multibox:2,account:1,packet:1,speed:1,rce:1
+GAME	Clash of Clans	64	412	privateserver:13,rce:9,farmbot:8,multibox:3,web:2,packet:1,exploit:1,cheat:1
+GAME	Runes of Magic	63	333	privateserver:6,multibox:3,rce:2,packet:2,speed:2,cheat:2,exploit:1,account:1,bug:1
+GAME	Ngọc Rồng Online	63	118	rce:5,privateserver:4,web:3
+GAME	Onmyoji Arena	62	2823	farmbot:26,privateserver:4,multibox:3,rce:2
+GAME	Dead by Daylight	61	420	cheat:27,speed:13,anticheat:6,exploit:3,privateserver:3,multibox:3,rce:2,injector:1,farmbot:1,web:1,bug:1
+GAME	Marginal	61	46	privateserver:3,rce:2,cheat:1,exploit:1
+GAME	Elden Ring	60	1152	cheat:28,injector:11,memoryedit:9,rce:8,privateserver:7,multibox:4,anticheat:3,speed:2,dupe:2,farmbot:1,exploit:1,account:1
+GAME	CODE:매크로	60	28576	multibox:13,cheat:3,rce:3,privateserver:1
+GAME	Naraka Bladepoint	57	397	cheat:49,speed:19,rce:4,privateserver:4,account:3,anticheat:2,exploit:1,dupe:1,multibox:1,farmbot:1
+GAME	CODE:koxp language:cpp	57	15297	privateserver:6,rce:4,anticheat:2,speed:1,cheat:1,packet:1,clientless:1,exploit:1,bug:1
+GAME	CODE:梦幻 挂机	57	7137	farmbot:1,clientless:1,rce:1,privateserver:1
+GAME	CODE:チートツール	56	2581	cheat:4,privateserver:4,rce:3,speed:2,anticheat:1,exploit:1
+GAME	Võ Lâm Truyền Kỳ	56	53	rce:2,privateserver:2
+GAME	Hytale	55	833	cheat:6,privateserver:5,rce:4,anticheat:3,speed:2,packet:2,exploit:1,web:1,injector:1
+GAME	CODE:게임핵	55	1238	cheat:5,rce:2,privateserver:2,anticheat:2,bug:2,exploit:1,memoryedit:1,injector:1
+GAME	Tibia BR	55	91	account:2,multibox:1,web:1,speed:1,cheat:1
+GAME	CODE:石器时代 外挂	54	16230	privateserver:3,rce:2,bug:1,account:1
+GAME	CODE:热血传奇 外挂	53	35271	privateserver:3,farmbot:1,cheat:1,rce:1
+GAME	CODE:剑网3 辅助	53	2603	privateserver:3,rce:1,speed:1
+GAME	CODE:hackshield bypass	52	5192	privateserver:11,anticheat:9,cheat:9,rce:6,multibox:4,bug:1,exploit:1
+GAME	DDO	51	3414	privateserver:13,rce:9,cheat:1
+GAME	Anarchy Online	51	773	rce:4,privateserver:4,cheat:3,web:1
+GAME	QQ Speed	51	515	privateserver:2,cheat:1,rce:1,bug:1,web:1,speed:1
+GAME	Terraria	50	594	packet:4,dupe:4,cheat:3,web:1,farmbot:1,exploit:1,multibox:1,account:1,speed:1,bug:1
+GAME	CODE:仙境传说 外挂	50	379	privateserver:1
+GAME	MapleStory 2	49	696	privateserver:7,cheat:1,bug:1
+GAME	CODE:诛仙 外挂	49	84355	rce:1,privateserver:1
+GAME	TERİ	48	1628	cheat:41,rce:12,speed:11,privateserver:11,account:8,anticheat:5,injector:5,exploit:4,memoryedit:2,clientless:2,multibox:1,farmbot:1,bug:1
+GAME	CODE:farmbot language:python	48	8316	farmbot:16,cheat:3,privateserver:3,rce:1,speed:1
+GAME	Conquer Online	48	11862	privateserver:14,rce:9,web:1,packet:1
+GAME	Neverwinter	48	1288	cheat:6,privateserver:5,rce:5,speed:4,multibox:2
+GAME	CODE:themida bypass game	46	40356	cheat:6,rce:5,privateserver:5,anticheat:5,exploit:3,bug:2,web:1,injector:1,speed:1,account:1
+GAME	The Sims Online	46	2188	privateserver:21,rce:16,cheat:10,web:2,speed:2,packet:1,bug:1,injector:1,dupe:1
+GAME	4Story	46	86	privateserver:5,rce:4
+GAME	CODE:问道 挂机	46	2465	privateserver:4,farmbot:2,rce:2,web:1,account:1
+GAME	CODE:冒险岛 外挂	45	1114	privateserver:9,rce:5
+GAME	PSO2 NGS	44	46	privateserver:1
+GAME	Special Force	43	100	rce:42,privateserver:13,cheat:5,speed:2,account:1,web:1
+GAME	RaiderZ	43	59	privateserver:3,rce:2,bug:1
+GAME	Westward Journey Online 2	43	344	privateserver:8
+GAME	Rocket League	42	233	cheat:24,speed:5,injector:4,rce:2,packet:2,privateserver:2,bug:1,anticheat:1,exploit:1,account:1,multibox:1,dupe:1
+GAME	Lost Saga	42	81	privateserver:10,rce:2,account:1,cheat:1,anticheat:1,multibox:1
+GAME	Dekaron	41	10	speed:1,cheat:1
+GAME	CODE:魔域 外挂	41	1054	privateserver:4,rce:3,anticheat:1,speed:1
+GAME	TER	40	1756	cheat:34,speed:12,privateserver:6,anticheat:6,injector:6,rce:5,exploit:3,bug:2,memoryedit:2,packet:1,web:1
+GAME	Axie Infinity	40	464	cheat:7,privateserver:6,exploit:2,speed:2,bug:1,web:1,multibox:1,account:1,dupe:1,rce:1,injector:1
+GAME	Star Wars The Old Republic	40	1913	privateserver:3,multibox:3,cheat:2,rce:2,speed:1
+GAME	Twin Saga	40	327	cheat:10,rce:4,speed:2,privateserver:1
+GAME	CODE:xigncode bypass	39	25390	anticheat:13,privateserver:6,cheat:2,exploit:1,speed:1,packet:1,bug:1,account:1
+GAME	Forsaken World	39	59	privateserver:6,rce:5,cheat:2,exploit:1
+GAME	Mo Yu	39	2863	privateserver:10,rce:7,cheat:5,farmbot:3,web:2,exploit:1,injector:1
+GAME	CODE:clientless language:cpp	38	4859	privateserver:8,clientless:8,speed:6,cheat:6,rce:3,packet:1,bug:1,web:1,account:1
+GAME	World of Tanks	38	155	cheat:8,speed:4,multibox:3,privateserver:3,injector:2,memoryedit:1,account:1,rce:1,anticheat:1,web:1
+GAME	EverQuest 2	38	132	privateserver:2,rce:1
+GAME	Zhu Xian / Jade Dynasty	37	5098	privateserver:23,rce:3,cheat:3,speed:2,bug:1
+GAME	Star Wars Galaxy of Heroes	37	26	privateserver:2,rce:1,multibox:1
+GAME	City of Heroes	36	17408	privateserver:14,rce:12,cheat:3,multibox:2,web:1
+GAME	Battle of the Immortals	36	3050	rce:3,privateserver:3,cheat:2,web:1,exploit:1
+GAME	Asktao / Wen Dao	36	47	privateserver:4,speed:4,web:1,cheat:1,rce:1
+GAME	CODE:龙之谷 外挂	36	283	privateserver:2,rce:1,bug:1
+GAME	Last Chaos	35	1358	privateserver:12,rce:9,clientless:2,bug:1
+GAME	The Secret World	34	148	rce:5,cheat:4,privateserver:4,speed:1,packet:1,multibox:1,farmbot:1,exploit:1,web:1
+GAME	Phantasy Star Online BB	33	127	privateserver:6,rce:1,speed:1
+GAME	CODE:天龙 挂机	33	1408	privateserver:4,rce:3,speed:1
+GAME	KartRider	33	233	privateserver:3,speed:2,packet:1,rce:1,multibox:1,cheat:1
+GAME	Zenless Zone Zero	32	9334	privateserver:7,rce:3,cheat:2,packet:2,speed:1,multibox:1,farmbot:1,injector:1
+GAME	Phasmophobia	31	767	cheat:25,speed:6,rce:3,memoryedit:2,injector:2,privateserver:1
+GAME	Brawl Stars	31	442	privateserver:13,rce:12,cheat:6,speed:3,bug:1,farmbot:1,packet:1,web:1
+GAME	Dragon Quest X	31	44	cheat:6,speed:1,packet:1,bug:1,rce:1,multibox:1
+GAME	CODE:地下城 外挂	31	6098	cheat:2,rce:2,privateserver:2,speed:1
+GAME	CODE:koxp language:csharp	31	9810	cheat:4,dupe:1,rce:1,privateserver:1,packet:1
+GAME	Wuthering Waves	30	11217	cheat:4,privateserver:4,speed:3,rce:3,dupe:2,packet:1,farmbot:1,anticheat:1,account:1
+GAME	Matrix Online	29	153	privateserver:5,packet:2,rce:1
+GAME	Kahoot	29	303	cheat:19,anticheat:1,web:1
+GAME	Neverwinter Nights	29	81	cheat:2,rce:2,multibox:2,anticheat:1,privateserver:1
+GAME	KartRider genel	29	251	privateserver:2,speed:2,packet:1,rce:1,multibox:1,cheat:1
+GAME	Azur Lane	28	1360	farmbot:5,rce:1,privateserver:1
+GAME	Tantra	28	5	cheat:2,speed:1,packet:1
+GAME	Fate/Grand Order	28	2369	cheat:5,privateserver:2,farmbot:2,clientless:1,packet:1,account:1,injector:1,rce:1
+GAME	Dofus Touch	27	38	web:27,privateserver:4,rce:2,clientless:1
+GAME	CODE:자동사냥 language:python	27	12	
+GAME	Monster Hunter Frontier	26	442	privateserver:8,cheat:2,rce:1,speed:1
+GAME	PSO Blue Burst	26	108	privateserver:5,speed:1
+GAME	Blue Protocol	26	157	packet:9,multibox:4,speed:3,cheat:3,rce:3,privateserver:3,bug:1,exploit:1,farmbot:1
+GAME	Ragnarok M Eternal Love	26	75	cheat:5,speed:4,rce:2,privateserver:2
+GAME	Camelot Unchained	26	2	
+GAME	RF Online	25	1248	rce:2,privateserver:1,cheat:1,bug:1,packet:1,multibox:1,web:1
+GAME	CODE:大话西游 外挂	25	208	privateserver:3,multibox:1,account:1,rce:1,speed:1
+GAME	SCUM	24	231	cheat:15,speed:11,privateserver:2,anticheat:1,multibox:1,rce:1,injector:1
+GAME	Black Desert Mobile	24	78	cheat:5,privateserver:5,bug:2,rce:2,memoryedit:1,injector:1,dupe:1,multibox:1
+GAME	Bless Online	23	3576	rce:3,privateserver:2,exploit:1,web:1
+GAME	Master X Master	23	292	cheat:7,memoryedit:2,injector:2,bug:2,anticheat:2,privateserver:2,speed:1,web:1,packet:1
+GAME	Pirate101	23	45	
+GAME	CODE:完美世界 外挂	23	18937	rce:1,privateserver:1,speed:1,cheat:1
+GAME	Travian	23	420	privateserver:3,farmbot:3,web:3,rce:2,bug:2
+GAME	Throne and	22	166	privateserver:3,cheat:2,rce:2,anticheat:1,exploit:1,clientless:1,multibox:1
+GAME	Champions Online	22	5117	privateserver:8,rce:5,cheat:3,web:2,speed:2,bug:1
+GAME	Hollow Knight Silksong	21	243	cheat:9,speed:2,memoryedit:2,injector:2,privateserver:2,web:2,rce:1,bug:1
+GAME	DC Universe Online	21	2337	cheat:4,rce:2,bug:1,speed:1,privateserver:1
+GAME	Eden Eternal	21	173	cheat:2,privateserver:2,speed:1,anticheat:1,packet:1,injector:1,rce:1,account:1,exploit:1
+GAME	Tian Long Ba Bu	21	189	privateserver:3,packet:1,rce:1
+GAME	Priston Tale	21	61	rce:4,privateserver:4,cheat:1
+GAME	HIT 2	21	78	cheat:5,anticheat:4,packet:2,rce:2,exploit:2,bug:1,privateserver:1,clientless:1,web:1
+GAME	Call of Duty	20	9	cheat:20,speed:7,privateserver:4,rce:3,injector:1,anticheat:1
+GAME	Diablo 3	20	33	multibox:3,speed:1,cheat:1
+GAME	Starbound	20	208	packet:2,web:1,cheat:1,bug:1
+GAME	Rose Online	19	319	privateserver:8,rce:7,farmbot:1,cheat:1,web:1,multibox:1
+GAME	Yulgang	19	63	privateserver:10,rce:1,cheat:1
+GAME	Face of Mankind	19	166	multibox:6,anticheat:2,cheat:2,farmbot:2,privateserver:2,injector:2,exploit:1,rce:1,speed:1
+GAME	Ingress	19	305	farmbot:2,cheat:2,injector:1,speed:1,privateserver:1
+GAME	Transformice	19	66	web:19,privateserver:19,rce:1
+GAME	Honkai Impact 3	19	72	cheat:3,farmbot:3,privateserver:1,rce:1,speed:1,memoryedit:1,anticheat:1,injector:1,multibox:1,bug:1
+GAME	JX Online	19	316	privateserver:1
+GAME	Zhu Xian / 诛仙	19	15	web:1,farmbot:1
+GAME	7 Days to Die	18	295	cheat:9,speed:3,multibox:2,anticheat:1,privateserver:1,exploit:1
+GAME	Kiếm Thế	18	3	speed:1,cheat:1
+GAME	Haxball	17	157	cheat:1
+GAME	DarkOrbit	17	116	web:6,packet:5,privateserver:2,account:2,clientless:1,multibox:1,cheat:1,rce:1
+GAME	Puzzle Pirates	17	48	privateserver:4,cheat:3,rce:3,exploit:1,web:1
+GAME	Sons of the Forest	16	314	cheat:10,rce:3,privateserver:3,speed:2
+GAME	La Tale	16	100	privateserver:3
+GAME	Elyon	16	5	rce:3,privateserver:3,speed:2,cheat:2,injector:1,web:1
+GAME	Tower of Fantasy	16	124	cheat:6,speed:2,farmbot:2,packet:1
+GAME	Karos Online	16	11	rce:1,privateserver:1,farmbot:1,packet:1,multibox:1
+GAME	CODE:诛仙 挂机	16	381	privateserver:1
+GAME	Justice Mobile	16	142	
+GAME	Sekiro	15	420	cheat:9,speed:5,rce:2,account:2,anticheat:1,clientless:1,privateserver:1
+GAME	MIR4	15	66	cheat:4,farmbot:3,privateserver:2,speed:2,packet:1
+GAME	RuneScape Private Servers genel	15	42	privateserver:8,packet:4,rce:3,cheat:1
+GAME	Spiral Knights	15	134	privateserver:5,cheat:1,rce:1,packet:1
+GAME	Jade Dynasty	15	13	privateserver:2,cheat:1
+GAME	PangYa	15	199	privateserver:4,rce:2,packet:2,anticheat:1
+GAME	Hunt Showdown	14	329	cheat:14,speed:9,rce:2,privateserver:2,account:1,memoryedit:1,injector:1
+GAME	LaTale	14	92	privateserver:2
+GAME	Umamusume	14	781	rce:2,privateserver:2
+GAME	Hell Let Loose	13	373	cheat:10,speed:7
+GAME	Clash Royale	13	361	privateserver:3,rce:3,cheat:1,web:1
+GAME	Zhengtu	13	62	privateserver:3,cheat:1
+GAME	Toram Online	12	337	rce:1,privateserver:1,bug:1,packet:1,cheat:1,web:1
+GAME	Cronous	12	62	cheat:1,rce:1,privateserver:1,injector:1
+GAME	EVE Echoes	12	95	cheat:2,speed:1,packet:1
+GAME	Defiance	12	18	multibox:5,cheat:1
+GAME	Solo Leveling Arise	11	417	cheat:11,speed:1,anticheat:1
+GAME	Rumble Fighter	11	47	cheat:4,privateserver:2,farmbot:1,packet:1,rce:1
+GAME	Fiesta Online	11	25	cheat:2,speed:1,multibox:1
+GAME	Arknights Endfield	11	38	cheat:3,injector:1,speed:1,rce:1,privateserver:1,web:1,multibox:1
+GAME	Throne and Libert	11	41	cheat:2,multibox:1
+GAME	Grepolis	11	29	web:3,rce:2,privateserver:2,farmbot:1
+GAME	Tribal Wars	11	67	farmbot:3,web:3,multibox:1
+GAME	Fall Guys	10	102	cheat:9,speed:2
+GAME	Grand Fantasia	10	28	privateserver:3,multibox:1
+GAME	Odin: Valhalla Rising	10	0	
+GAME	MIR M	10	1107	speed:1,cheat:1,rce:1,privateserver:1,packet:1
+GAME	Kal Online	10	30	privateserver:2,clientless:1,cheat:1
+GAME	9Dragons	10	0	
+GAME	Summoners War	10	193	farmbot:3,anticheat:1,dupe:1
+GAME	Gartic	10	95	cheat:2
+GAME	Wulin II	10	18	
+GAME	Revelation Online	9	471	privateserver:2,account:1,anticheat:1,rce:1
+GAME	Entropia Universe	9	528	rce:2,privateserver:2
+GAME	Throne and Liber	9	96	cheat:4,speed:1,privateserver:1
+GAME	Throne and Lib	9	24	cheat:4,speed:3,rce:3,privateserver:2
+GAME	Priconne	9	311	
+GAME	Star Trek Online	9	25	cheat:2,rce:2,privateserver:2,speed:1
+GAME	Swordsman Online	9	12	cheat:1
+GAME	JX3	9	3	speed:1
+GAME	Da Hua Xi You	9	17	
+GAME	Eternal Return	8	11	cheat:5,speed:3,multibox:1
+GAME	Arma Reforger	8	45	cheat:7,speed:5,multibox:2
+GAME	APB Reloaded	8	201	privateserver:3,speed:1,cheat:1,rce:1
+GAME	Drakensang Online	8	39	cheat:3,multibox:2,injector:1,rce:1,privateserver:1
+GAME	Zula TR genel	8	60	cheat:3,packet:1,privateserver:1,clientless:1,account:1
+GAME	WolfTeam	8	21	cheat:3,rce:1,privateserver:1,multibox:1,account:1
+GAME	Mortal Online	8	6	cheat:3,speed:2,rce:2,privateserver:2,multibox:2
+GAME	Eudemons Online	8	3	privateserver:2,packet:1
+GAME	Vampire Survivors	8	49	cheat:2,rce:1,dupe:1,privateserver:1,multibox:1
+GAME	Darkfall	8	3	multibox:3,rce:2,privateserver:2,cheat:1
+GAME	Dofus Arena	8	36	web:8,privateserver:4,rce:2,exploit:2
+GAME	Lineage W	8	0	cheat:2,rce:1,privateserver:1
+GAME	A Chinese Odyssey	8	17	privateserver:4
+GAME	Icarus M	7	256	cheat:3,speed:2
+GAME	Pokemon MMO	7	126	
+GAME	Ace Online	7	987	privateserver:1,cheat:1
+GAME	Gimkit	7	11	cheat:3,anticheat:1
+GAME	Ni no Kuni Cross Worlds	7	421	speed:2,cheat:2,farmbot:1
+GAME	Echo of Soul	7	205	
+GAME	Throne and Libe	7	14	cheat:4,clientless:2,multibox:1,anticheat:1
+GAME	Throne and Li	7	324	cheat:3,speed:2,rce:1,privateserver:1,exploit:1
+GAME	Legend of Mir 3	7	29	memoryedit:1,anticheat:1,cheat:1,injector:1,rce:1,privateserver:1
+GAME	RAN Online	7	27	multibox:2,cheat:1
+GAME	Throne and L	7	32	clientless:3,cheat:2,web:2,rce:1,privateserver:1
+GAME	Tian Ya Yue Dao	7	16	
+GAME	Diablo 4	6	1	cheat:6,speed:5,rce:3,privateserver:3
+GAME	8 Ball Pool	6	54	cheat:5,injector:1
+GAME	Dream of Red Chamber	6	203	
+GAME	Hay Day	6	63	cheat:1,multibox:1
+GAME	Meridian 59	6	1	privateserver:1
+GAME	Tabula Rasa	6	4	privateserver:5,rce:4
+GAME	IMVU	6	10	rce:2,privateserver:2
+GAME	Brown Dust	6	53	cheat:1,multibox:1
+GAME	Runes of Magi	6	1	multibox:1
+GAME	World of Fantasy	6	19	privateserver:1
+GAME	Legend of Mir 2	5	673	privateserver:2,rce:1
+GAME	Epic Seven	5	308	bug:1,privateserver:1
+GAME	Traha	5	32	speed:1,rce:1,privateserver:1,cheat:1
+GAME	Ikariam	5	37	cheat:1,web:1
+GAME	World of Warcraf	5	13	speed:3,cheat:3
+GAME	Quizizz	5	74	cheat:4,anticheat:1
+GAME	Mankind	5	294	cheat:1,privateserver:1
+GAME	Genshin Bot Tools	5	12	multibox:1,cheat:1,rce:1,privateserver:1
+GAME	Seven Knights	5	63	bug:1
+GAME	Audition	5	33	cheat:1
+GAME	Special Force 2	5	27	rce:5,privateserver:3,cheat:2
+GAME	PSO2	5	65	
+GAME	Etoile	5	1	
+GAME	Throne an	4	84	cheat:3,anticheat:1
+GAME	Warface RU	4	16	cheat:1
+GAME	Snowbreak	4	3	speed:1,cheat:1,dupe:1,multibox:1,farmbot:1
+GAME	Auto Assault	4	7	cheat:4,speed:3,rce:1,privateserver:1
+GAME	Crossout	4	2	speed:4,cheat:4,exploit:2,dupe:1,farmbot:1,injector:1
+GAME	Ether Saga	4	1	privateserver:1,packet:1,clientless:1
+GAME	Lineage 2 Classic RU	4	16	privateserver:2,rce:1
+GAME	Zhu Xian	4	0	
+GAME	Insurgency Sandstorm	4	0	cheat:3,speed:1
+GAME	CODE:脱机游戏	4	49	cheat:1,rce:1,privateserver:1
+GAME	Valo	4	4	cheat:2,speed:1
+GAME	Ragnarok Origin	4	4	cheat:1
+GAME	Tanki Online	4	1	cheat:2,web:1,privateserver:1
+GAME	Dance/Ballon MMO	4	13	
+GAME	World of War	4	0	multibox:4
+GAME	Onigiri	4	24	cheat:1
+GAME	Luna Online	4	178	
+GAME	Oblivion Multiplayer	4	2	multibox:1
+GAME	Zula	4	5	account:1
+GAME	Wurm Online	4	10	
+GAME	Toontown Rewritte	4	0	
+GAME	Throne	3	1	cheat:2,privateserver:2,clientless:1,rce:1,speed:1,web:1,anticheat:1
+GAME	Warspear Online	3	10	cheat:1,packet:1
+GAME	Valoran	3	100	cheat:2,speed:1
+GAME	Thro	3	19	cheat:2,rce:2,privateserver:2,anticheat:1,injector:1
+GAME	Fate Grand Order	3	64	
+GAME	Chrono Odyssey	3	0	speed:3,rce:3,privateserver:3,cheat:3
+GAME	Ragnarok M Classic	3	2289	
+GAME	Plant vs Undead	3	14	speed:1,cheat:1
+GAME	Red Stone	3	60	
+GAME	Valor	3	1	cheat:2,rce:1,privateserver:1,account:1,anticheat:1
+GAME	Red Dead Online	3	0	cheat:2,speed:1
+GAME	Lineage 2M	3	1	
+GAME	World of W	3	7	cheat:1,multibox:1
+GAME	Sunflower Land	3	5	rce:2,privateserver:2
+GAME	Seven Knights Idle	3	1	
+GAME	Forge of Empires	3	32	
+GAME	CS:GO	3	2	rce:3,privateserver:3,cheat:3
+GAME	Master of Epic	3	13	rce:1,privateserver:1
+GAME	Spa	3	0	
+GAME	Douluo Dalu	3	2	privateserver:1
+GAME	Toontow	3	7	
+GAME	Perpetuum	3	78	web:1
+GAME	Thetan Arena	3	1	multibox:1
+GAME	Ragnarok Mobil	2	227	bug:1,memoryedit:1,cheat:1,injector:1
+GAME	ММОРУС	2	0	
+GAME	Space Cowboy	2	21	rce:1,privateserver:1
+GAME	Skyforge	2	1	anticheat:1,cheat:1
+GAME	Crimson Stone	2	0	cheat:1
+GAME	Stalker Online	2	9	speed:1,multibox:1,cheat:1
+GAME	Scarlet Blade	2	13	anticheat:1
+GAME	Lineage 2 Revolution	2	34	packet:1
+GAME	PUBG	2	4	rce:2,privateserver:2,cheat:2
+GAME	Firefall	2	3	privateserver:1,packet:1
+GAME	Moonlight Sculptor	2	0	cheat:1
+GAME	World of Warcr	2	7	speed:1,cheat:1
+GAME	Valora	2	4	
+GAME	Fantasy Westward Journey Mobile	2	2	
+GAME	World of Warcra	2	0	farmbot:1,multibox:1
+GAME	QQ Fantasy / NX	2	1	rce:2,privateserver:2,cheat:1
+GAME	Yi Xian	2	11	privateserver:1
+GAME	Punishing Gray Raven	2	11	
+GAME	Fire Emblem Heroes	2	36	privateserver:1,multibox:1
+GAME	Bitefight	2	0	
+GAME	Star Legends	2	0	cheat:1
+GAME	Diguo / Hong Ying	2	8	packet:1
+GAME	Arcane Legends	2	0	
+GAME	Ragnarok Mobi	2	25	rce:2,privateserver:2
+GAME	Gala Games genel	2	4	
+GAME	Ragnarok	2	6	
+GAME	Furcadia	2	2	
+GAME	Rise of	2	5	
+GAME	CODE:사냥봇	2	1	farmbot:1
+GAME	Wuthering	2	0	
+GAME	Vangu	1	184	cheat:1
+GAME	Monster Super League	1	43	rce:1,privateserver:1,multibox:1
+GAME	Phantasy Star	1	288	
+GAME	RuneScape Private Servers gen	1	15	privateserver:1
+GAME	Realm of Firmament	1	745	privateserver:1,anticheat:1
+GAME	KurtzPel	1	3	privateserver:1
+GAME	World	1	74	multibox:1
+GAME	Dragon's Dogma Online	1	243	
+GAME	World of Warc	1	2	clientless:1
+GAME	Qq Dance	1	270	
+GAME	Battlefield	1	0	speed:1,rce:1,privateserver:1,cheat:1
+GAME	Thr	1	0	packet:1,clientless:1
+GAME	Night Crows	1	23	packet:1,cheat:1
+GAME	The Se	1	5	anticheat:1,cheat:1
+GAME	Counter-Strike 2	1	0	rce:1,privateserver:1,cheat:1
+GAME	Maestia	1	10	privateserver:1
+GAME	Vanguard Saga of Heroes	1	0	
+GAME	Ter	1	8	
+GAME	Toontown Rewri	1	0	cheat:1
+GAME	Supersonic	1	16	exploit:1
+GAME	World of Ta	1	2	clientless:1
+GAME	Space Cowboy O	1	135	
+GAME	Space Cowboy On	1	13	rce:1,privateserver:1
+GAME	Dungeon Runners	1	1	multibox:1,cheat:1
+GAME	Raid Shadow Legends	1	3	cheat:1
+GAME	Old School BOT	1	0	
+GAME	Throne a	1	6	multibox:1
+GAME	Val	1	0	speed:1,anticheat:1,cheat:1
+GAME	Warf	1	0	speed:1,cheat:1
+GAME	Toontown Rew	1	2	
+GAME	Toont	1	0	cheat:1
+GAME	Space Cowbo	1	0	
+GAME	Fiesta TR	1	1	
+GAME	Dofus/Wakfu	1	0	web:1
+GAME	Thron	1	0	multibox:1
+GAME	JX Online 2	1	505	
+GAME	Helbreath	1	85	
+GAME	Space Co	1	0	
+GAME	Pirate Galaxy	1	0	
+GAME	Sil	1	58	
+GAME	Florensia	1	14	
+GAME	BlackShot	1	1	multibox:1
+GAME	Digimon RPG	1	0	speed:1,cheat:1
+GAME	Fusion Fall	1	2	packet:1,exploit:1
+GAME	Ragnarok Online Lighthouse	1	2	privateserver:1
+GAME	Continent of Ninth	1	0	
+GAME	Eternal Lands	1	0	rce:1,privateserver:1
+GAME	Toontown R	1	0	packet:1
+GAME	World of Tan	1	0	multibox:1
+GAME	AFK Arena	1	47	
+GAME	Space Cowboy Onl	1	37	rce:1,privateserver:1
+GAME	Marvel Future Fight	1	24	
+GAME	Nier Reincarnation	1	149	rce:1,privateserver:1
+GAME	ZingSpeed Mobile	1	1	
+GAME	Toontown Re	1	1	speed:1,cheat:1
+GAME	Zentia	1	36	
+GAME	Evertale	1	4	
+GAME	Binemon	1	0	privateserver:1
+GAME	NetEase Tang Dynasty	1	0	
+GAME	Space Cowb	1	1	
+GAME	Jian Wang	1	3	
+GAME	Zen	1	3	
+GAME	FreeStyle Football	1	0	
+GAME	Naruto Online	1	2	web:1
+GAME	Dragon Quest Monsters Super Light	1	0	
+GAME	Order & Chaos	1	2	
+GAME	Icarus Online	1	0	
+GAME	GetAmped	1	0	
+GAME	Lunia	1	2	
+GAME	Sword and Fairy	1	1	
+GAME	Asgard	1	2	
+GAME	The Realm Online	1	0	
+GAME	Age of Wushu	1	1	
+GAME	NCSOFT genel	1	0	
+GAME	SuddenAttack	1	0	
+GAME	Gulong	1	0	
+GAME	Silkroad	1	0	
+GAME	State of Survival	1	1	

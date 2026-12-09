@@ -367,3 +367,84 @@
 - K6 Faz A matrisi hâlâ ~480 slot bekliyor (auto farm, coklu istemci band'larda kesilmisti)
 - K8: W/X/M/P bloklari bitti; yeni bloklar eklenebilir: habbo retro derinlemesine, packet editor tool'lari, gitee (CN mirror) aramasi
 - catalog.json 158.503; github_raw rev22 (16 parca, 1.4GB) pushlandi
+
+## Oturum 23 (2026-12-09) — Vn+Vn+1 ÇIFT-YOGUNLUK: 3 PARALEL CRAWLER + FAZ A BITTI
+
+**Katalog: 158.503 → 159.137 (+634 net)** — ham veri 82.871 → 108.232 (+25.361 kart)
+
+### Bu oturumda olanlar (kullanici talimati: "bu turda Vn ve Vn+1'in isini yap — 2 job yuku")
+1. Sandbox 4. kez reset: kurtarma 6 dk (token + klon + ham r22 parçalarından 82.871 + offset + state'ler birebir)
+2. **kombi9_cn_retro_deep.py** (G+R bloklari, 122 sorgu): CN-derin (梦幻西游 修改器, 天龙八部 封包, 传奇 透视, 游戏透视 +53, 封包拦截 +36, CN SF 服务端 terimleri) + retro-derin (habbo arcturus/nitro/plus, cpps, wpe pro, opcode sniffer, amf3, swf decompile, t4game, tigrou) → **+2.817 depo**
+3. **kombi9a_cn_ext.py** (GA/GP/GW bloklari, 90 sorgu): 36 yeni CN oyunu (天涯明月刀, 逆水寒, 古剑奇谭ol, 千年, 红月...), pinyin (waigua, guaji, tuoji), packet/MITM (sendpacket, packet forge, raw socket, ssl strip), browser tools (tampermonkey, userscript, greasyfork, phaser, pixi, cocos) → **+1.840 depo**
+4. **K6b (kombi6)**: Faz D CODE imzalari (aimbot yolo +160, dupe exploit +180, packet editor cpp +180, injector dll +60) + Faz A BAND MATRISI BITTI (222 slotun tamami: game hack/cheat 1000'ler, mmo bot/hack/exploit/dupe, CN/KR/JP/RU terim bantlari, auto farm, çoklu istemci) → **+20.470 kart**, done=804
+5. **Gitee anonim API bos** — access_token parametresi kombi9'da GITEE_TOKEN env ile hazir
+6. **klavuz.md v3** pushlandi (3175d52): 2D bölümü (oturum-23 bloklari) + gitee notu + Vn+Vn+1 stratejisi
+7. **KRITIK klon hatasi duzeltildi**: REPO_COLLECTION_AI tek repo, MMORPG_Clientless_Cheat alt dizin; .git root'ta. Klon tasirken "mv repo_tmp/MMORPG_Clientless_Cheat + rm -rf repo_tmp" YANLIS — butun alt projeler (CAPTCHA_COZ, ImGUI_Collections...) siliniyordu. Duzeltildi: tam klon kullan.
+8. analyze_stream: 25.361 yeni kart → 16.731 yeni repo → +634 katalog (16.097 gurultu, 20 kod-kanitli)
+
+### Sıradaki oturum için notlar
+- Faz A matrisi TAMAMLANDI (222/222) — artik band genisletmesi gerekmiyor
+- K6 state: done=804; G: 197, P: 245, CODE: 23, FazA: 175+45
+- Gitee: token bulunursa CN ekosistemi ikinci kaynak olacak
+- 1M hedefinde %15.9 (159.137/1.000.000)
+- github_raw rev23: 26 parça × 60MB, token-mask kontrolü temiz (0/108.232)
+
+## Oturum 24 (2026-12-09) — UIManager: MMORPG OYUN KATALOGU WEBGUI (C++)
+
+**Yeni deliverable: MMORPG_Clientless_Cheat/UIManager/** — 539 oyun / 159.137 repo gezilebilir WebGUI
+
+### Bu oturumda olanlar (kullanici talimati: katalogdaki tum oyunlar + logolar + arama + 50'ser yukleme + oyun detaylari; DEEP v1.0 UI deseni; UIManager/ altina kaydet)
+1. **DEEP_v1.0_win64.zip** incelendi (upload/): http_server.hpp + data.hpp + controller_html.hpp + tools/embed.py mimarisi cozuldu ve ayni desen UIManager'a tasinidi (namespace uim).
+2. **Veri uretimi** (scripts/build_uim_data.py): catalog.json 159.137 repodan 539 oyun cikarildi (game alani ';'-parcala, ML:/TERIM/Genel at); oyun basina 16 kategori sayimi (clientless/farmbot/cheat/dupe/rce...) → uim_catalog.txt (41KB, gomulebilir) + uim_detail.json (21MB, dosya)
+3. **UIManager C++** (src/main.cpp, ~550 satir): /api/stats, /api/games (q+p+n=50), /api/game (name), /api/search, /logo/<slug>.png, /detail.json; port 8800+ otomatik bos-port; exeDir/../ kok tespiti (bin/ icinden)
+   - Bug'lar giderildi: loadDetails ':'-sonrasi-bosluk parse (539 detay index'i 0→539), exeDir bin/ cocuk-dizin sorunu (base kok alma)
+4. **Controller.html** (15KB): arama cubugu (M → Minecraft/MapleStory/Metin2 prefix-oncelikli + canli oneri + klavye navigasyonu), 50'ser sonsuz kaydirma (IntersectionObserver, rootMargin 600px), oyun kartlari (logo+repo+yildiz+top-4 kategori), detay modal (kategori dagilim barlari + 300'e kadar repo listesi GitHub linkli), mobil 375px duyarli
+5. **Logolar**: z-ai image-search ile 120 oyun denendi → 103 + 2. tur 16 (spesifik sorgular) = **106 logo** (96×96 PNG, beyaz zemin, aspect koru, 6px pad; scripts/fetch_game_logos.py); Eve Online FAIL → bas-harf kutusu fallback
+6. **Playwright testleri gecti** (scripts/test_uim_gui.py): ilk yukleme 50 kart → 3 kaydirma 200; M aramasi prefix-oncelikli oneriler; Metin2 modal 15 kategori bar + 300 repo satir; mobil 375px yatay tasma yok; ekran goruntuleri docs/ (5 adet, PIL ile dogrulandi)
+7. **README.md + build_linux.sh + build_windows.bat** yazildi; docs/ ekran goruntuleri
+
+### UIManager API ozeti
+| Uc | Islev |
+|---|---|
+| /api/stats | oyun/repo/detay sayilari |
+| /api/games?q=&p=&n= | prefix-sonra-contains arama + 50'ser sayfalama |
+| /api/game?name= | kategori sayilari + repo listesi (<=300) |
+| /api/search?q= | oneri listesi (10) |
+| /logo/<slug>.png | 96x96 logo |
+
+### Sıradaki oturum icin notlar
+- Kategori sozlugu 16 (clientless..speed); Controller.html CATL sozlugu ile senkron
+- uim_data yenileme: scripts/build_uim_data.py → tools/embed.py → g++ (build_linux.sh hepsini yapar)
+- 539 oyun; 120 logo hedefinde 106 tamam (Eve Online fail; 14 oyun 120 listesinde degildi — aslinda listeye gore 103+17 denendi, 106 dosya)
+- Istege bagli: logo sayisini 539'un tamamina cikarma (kucuk oyunlar icin farkli sorgu stratejisi gerekir)
+
+## Oturum 25 (2026-12-09) — EKSIK OYUN ARAYISI + INDIR->ANALIZ->SIL DONGUSU
+
+**Kullanici talimati:** "hala eksik var, daha çok oyun var" + `indir(depo dolacak kadar)->analiz et->kontrol edilenleri sil, kalanları indir` döngüsünü ~8 saat eksiksiz kur.
+
+### Bu oturumda olanlar
+1. **Oyun listesi temizlendi ve genisletildi** (scripts/build_uim_data.py):
+   - 539→531→**472 GERCHEK oyun** — yanlis sayimlar ayiklandi: `CODE:*` etiketleri (15 adet oyun sandigi cop), `TERİM` kirik parcalari, jenerik tek-kelime copler (World/Sun/Moon...)
+   - KIRIK ETIKET BAGLAMA: 'The Se'→The Secret World, 'Thr'→Throne and Liberty, 'Spa'→Space Cowboy Online, 'Ter'→TERA Online, 'Sphere'→Ultima Online (SphereServer!), 'Tera'→TERA Online
+   - Yeni eklenen gercek oyunlar: V4, The Cycle, C9 Online, Rust (oyun+Facepunch birlesik), CS:GO, Odin: Valhalla Rising
+2. **gh_loop.py** (scripts/gh_loop.py) — indir→analiz→sil döngüsü:
+   - Secim: oyun-etiketli (TERİM/CODE/Genel haric) repolar once, power DESC
+   - codeload.github.com tar.gz/HEAD (API limiti yemez), 10MB arsiv siniri, path-traversal suzgeci, 250MB zip-bomb limiti
+   - analiz: README(8KB)+dosya adlarindan OYUN tespiti (472 sozluk + cakisma-duzeltmeleri), 16 kategori terimi, CAND_RE yeni oyun adaylari
+   - checkpoint: loop_state.json (batch sonrasi atomic yazim) — olurse kaldigi yerden devam
+   - **Yurutulen durum: 3384 analyzed / 2236 ok / 412 err(HTTP404) / 736 skip(>10MB)** — oyun-etiketli oncelik kademeli isleniyor
+   - watchdog (loop_watch.sh): 60sn kontrol, olurse yeniden baslatir + disk <300MB tmp temizler
+3. **logos_v2.py** (ikinci tur): 369 hedef → 297 ok; toplam logo **298** (106+192)
+   - t3 (3. tur, 169 hedef): z-ai image-search 429 limitine takildi — 20dk gecikmeli t3_watch ile zamanlandi, limit sonrasi devam edecek
+4. **uim katmanlari 472** + UIManager binary derlendi + push (5f5f35b → 17b73bb)
+5. `loop_state.json` + `loop_state_summary.json` research_data'ya senkronlandi (1266 oyun-buluntu kayitli)
+
+### Aday havuzu (yeni oyun adaylari — sonraki oturum degerlendirme)
+Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-source MMORPG(4 — cop), Xiah(1 — zarut/ClientlessBot, GERCEK MMORPG!)
+
+### Sıradaki oturum notlari
+- loop_state.json checkpoint'inden devam: `setsid nohup python3 scripts/gh_loop.py --deadline-saniye 24000 --paralel 16` (kalan ~155k repo)
+- t3 logosu: 429 limiti sonrasi tekrar; toplam hedef 169
+- aday havuzu: Xiah (zarut/ClientlessBot) oyun listesine eklenebilir — ALIAS'a 'Xiah' girisi
+- 'Age of Camelot' = 'Dark Age of Camelot' zaten listede — aday-filtresine DAoT varyantlari ekle
+- loop_watch + t3_watch PID'leri: turn sonunda surecler durur; yeni turn'de yeniden baslatilmali

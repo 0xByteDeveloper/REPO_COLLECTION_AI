@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 199,
+  "evidence_repos": 236,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -18,7 +18,7 @@
    "https://api.anti-captcha.com/createTask",
    "https://api.anti-captcha.com/getTaskResult"
   ],
-  "evidence_repos": 62,
+  "evidence_repos": 69,
   "example_repos": [
    "Fosowl/agenticSeek",
    "VeNoMouS/cloudscraper",
@@ -32,7 +32,7 @@
    "https://api.capmonster.cloud/createTask",
    "https://api.capmonster.cloud/getTaskResult"
   ],
-  "evidence_repos": 35,
+  "evidence_repos": 44,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "TheSmallHanCat/flow2api",
@@ -46,7 +46,7 @@
    "https://api.capsolver.com/createTask",
    "https://api.capsolver.com/getTaskResult"
   ],
-  "evidence_repos": 100,
+  "evidence_repos": 114,
   "example_repos": [
    "projectdiscovery/katana",
    "VeNoMouS/cloudscraper",
@@ -60,7 +60,7 @@
    "https://api.yescaptcha.com/createTask",
    "https://api.yescaptcha.com/getTaskResult"
   ],
-  "evidence_repos": 50,
+  "evidence_repos": 53,
   "example_repos": [
    "sml2h3/ddddocr",
    "lexiforest/curl_cffi",
@@ -74,7 +74,7 @@
    "https://api.nopecha.com/token/",
    "https://api.nopecha.com/ocr/"
   ],
-  "evidence_repos": 41,
+  "evidence_repos": 49,
   "example_repos": [
    "Fosowl/agenticSeek",
    "omkarcloud/botasaurus",
@@ -88,7 +88,7 @@
    "https://api.ez-captcha.com/createTask",
    "https://api.ez-captcha.com/getTaskResult"
   ],
-  "evidence_repos": 11,
+  "evidence_repos": 14,
   "example_repos": [
    "TheSmallHanCat/flow2api",
    "tiantianGPU/reg-factory",
@@ -101,7 +101,7 @@
   "urls": [
    "http://api.dbcapi.me/api/captcha"
   ],
-  "evidence_repos": 21,
+  "evidence_repos": 23,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "pyload/pyload",
@@ -110,9 +110,24 @@
    "gabrielgreco1/skills"
   ]
  },
+ "nocaptchaai": {
+  "urls": [
+   "https://token.nocaptchaai.com/token",
+   "https://manage.nocaptchaai.com/api/"
+  ],
+  "evidence_repos": 0,
+  "example_repos": []
+ },
+ "solvecaptcha": {
+  "urls": [
+   "https://api.solvecaptcha.com/"
+  ],
+  "evidence_repos": 0,
+  "example_repos": []
+ },
  "endpoints": {
   "urls": [],
-  "evidence_repos": 477,
+  "evidence_repos": 538,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
