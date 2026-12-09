@@ -1,33 +1,33 @@
 {
- "built_at": 1796825260.302034,
- "evidence_rows": 397929,
- "repos_with_signals": 12442,
- "distinct_signals": 98198,
+ "built_at": 1796831356.309344,
+ "evidence_rows": 452607,
+ "repos_with_signals": 13045,
+ "distinct_signals": 104856,
  "top_signals": {
-  "rsa_blob": 7600,
-  "redis_cache": 3993,
-  "har_replay": 3902,
-  "trajectory": 3823,
-  "char_rnn": 3332,
-  "freq_domain": 2531,
-  "headless_detect": 2508,
-  "ws_transport": 2327,
-  "bpe_tokenize": 2299,
-  "lsb_extract": 2228,
-  "attention": 2136,
-  "mouse_biometrics": 2132,
-  "cdp_protocol": 1959,
-  "bezier": 1858,
-  "aes_payload": 1817,
-  "automation_check": 1767,
-  "slider_captcha": 1765,
-  "opencv": 1673,
-  "pow_sha256": 1601,
-  "touch_biometrics": 1510
+  "rsa_blob": 7957,
+  "redis_cache": 4231,
+  "har_replay": 4135,
+  "trajectory": 4004,
+  "char_rnn": 3544,
+  "freq_domain": 2716,
+  "headless_detect": 2683,
+  "ws_transport": 2461,
+  "bpe_tokenize": 2451,
+  "lsb_extract": 2383,
+  "mouse_biometrics": 2292,
+  "attention": 2272,
+  "cdp_protocol": 2096,
+  "bezier": 1982,
+  "aes_payload": 1937,
+  "automation_check": 1892,
+  "slider_captcha": 1861,
+  "opencv": 1778,
+  "pow_sha256": 1692,
+  "touch_biometrics": 1633
  },
  "sweep": {
-  "processed_total": 17447,
-  "done_repos": 16047,
+  "processed_total": 18136,
+  "done_repos": 16711,
   "stat": {
    "ok": 190,
    "dup": 0,
@@ -37,6 +37,6 @@
    "other_fail": 0,
    "signals": 1534
   },
-  "events_total": 17023
+  "events_total": 17712
  }
 }
