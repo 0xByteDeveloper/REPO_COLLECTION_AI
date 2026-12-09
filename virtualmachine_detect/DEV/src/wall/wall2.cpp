@@ -166,6 +166,12 @@ bool WallV2::debugger_present() const {
     if (peb) {
         const uint8_t bdbg = *((const uint8_t*)peb + 2);  // offset 2: BeingDebugged
         if (bdbg) return true;
+        // NtGlobalFlag (x64 PEB+0xBC): debugger altında başlayan süreçte heap
+        // izleme bayrakları (0x70 = FLG_HEAP_* takımı) otomatik kurulur — VMP
+        // runtime/core.cc deseni; parti-3 bulgusu Enfuir/unified-realtime-analytics
+        // aurora/core/antidebug.py (check_peb_nt_global_flag) ile çapraz kanıtlı.
+        const uint32_t ntgf = *(const uint32_t*)((const uint8_t*)peb + 0xBC);
+        if ((ntgf & 0x70) != 0) return true;
     }
 
     // (2) NtQueryInformationProcess: ProcessDebugPort(0x7) + DebugObjectHandle(0x1e)

@@ -56,9 +56,13 @@ jobs:
       - name: vmd_guard.dll inject provası (2.1 — NATİF konak, Azure VM)
         if: always()
         run: |
-          .\build\vmd_host.exe .\build\vmd_guard.dll
+          .\build\vmd_host.exe .\build\vmd_guard.dll > host_out.txt
           $code = $LASTEXITCODE
-          if ($code -eq 0) { Write-Host "2.1 provası: native konak OK"; exit 0 }
+          Get-Content host_out.txt | ForEach-Object { Write-Host $_ }
+          # Kanıt satırı şart (Windows-only fallback = yanlış-geçiş koruması):
+          $ok = Select-String -Path host_out.txt -Pattern "NATIF KONAK SURECE YUKLENDI" -SimpleMatch
+          if ($code -eq 0 -and $ok) { Write-Host "2.1 provası: native konak KANIT tamam"; exit 0 }
+          Write-Host "2.1 provası beklenen kanıt üretemedi"
           exit 1
 
       - name: vmd_guard.dll inject provası (2.1 — PowerShell/.NET konak, yardımcı)

@@ -3,6 +3,8 @@
 // LoadLibrary ile DLL'i yükler (= inject) ve exportları çağırır. PowerShell/.NET
 // P/Invoke native fail-fast (0xC0000409) verebildiğinden CI kanıtı bu yoldan alınır
 // — oyun/uygulama konakları da native'dir. Linux'ta derlenirse "Windows-only" notu.
+#include "vmd/platform.h"   // VMD_OS_WINDOWS tanımı (unutulursa Linux dalı derlenir!)
+
 #include <cstdio>
 
 #if defined(VMD_OS_WINDOWS)
