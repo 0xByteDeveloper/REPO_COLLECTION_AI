@@ -330,3 +330,49 @@ vmd_guard.dll inject provası D3 kuyruğunda (CI'da rundll32 provası eklenecek)
 **Sonraki emir (D3):** (1) parti_loop zincirini izle (hedef 60.676), her partide feed + defter
 satırı otomatik; (2) yanlış-pozitif matrisi (Aşama 3-2) — gerçek donanım Miss oranları;
 (3) DUVAR derinleştirme (xiangu sanallaştırılmış gövde) + inject provası CI'da.
+
+---
+
+## D3 TURU — DUVAR v2 + FP katmanı + Parti 3-4 zinciri (tek oturum; 2026-12-10)
+
+**Emir:** "PartN, PartN+1, PartN+2, PartN+3 — 4 partın işini yap tek oturumda; oturum süresi
+sınırsız, minimum 5 saat; her 10 dakikada bir GitHub'a push + nerde kaldığın."
+
+**Madde 2 derinleştirme (DUVAR v2 — erişilemez duvar):** xiangu/universalObfusPublicSrc.zip
+(VMP 3.x TAM kaynak, 21 MB) indirildi + kazındı (görev D3-WALL-ANALYZE, dosya:satır kanıtlı)
+→ `src/wall/wall2.cpp` katmanlı zırh: Integrity Core (CRC bölge tablosu + self-CRC + rastgele
+pencere + tembel örnekleme — intel.cc:21444/9366), Anti-Debug Core (PEB GS/FS + NtGlobalFlag,
+NtQIP DebugPort/DebugObjectHandle, CloseHandle(0xDEADC0DE) izole SEH, 0xCC taraması, Linux
+TracerPid harf-harf + SIGTRAP yutma), Geç-ölüm zehri (mesajsız kapıya yayılır), D katmanı:
+sınırda (Suspicious) kapıda rastgele güçlü-aile metrik rehberi — karar zamana yayılır.
+Test 15/15; üç kılık derlenir (vmd_scan/vmd_guard/vmd_test/vmd_host).
+
+**MSVC dersleri (CI'da kanıtlandı):** (1) C2712 — __try unwinding'li fonksiyonda olamaz →
+SEH izole yardımcı; (2) DllMain loader-lock yasağı — ağır tarama orada 0xC0000409 fail-fast
+verir → karar std::call_once ile ilk dış sorguya ertelendi (VMP loader deseni); (3) MSVC
+semboller dışa kapalı → __declspec(dllexport) (vmd_guard exports).
+
+**FP katmanı (Aşama 3-2):** Hyper-V kök-partisyon istisnası (VMP core.cc:271-281 —
+0x40000003.**EBX** bit0; EAX değil) → `cpuid.hyperv_root_partition` + motor istisnası
+(hipervizör-bit tek aile kanıtıysa VM kararı düşürülür + fp_note raporlanır) + `--audit`
+FP matrisi (aile bazlı risk tablosu) + JSON katı-geçerli kaçışlar → **103 metrik**.
+Yeni Parti-3 teknikleri: `wmi2.sensor_classes_empty` (zhaodice/qemu-anti-detection yamanın
+kapatamadığı delik — 4 sensör sınıfı toplu boş) + NtGlobalFlag (Enfuir kanıtı).
+
+**Madde 2.1 KANIT (CI, gerçek Azure VM):** `tests/host_inject.cpp` = vmd_host.exe NATİF konak:
+LoadLibrary(vmd_guard.dll) → VMD_Check=2 (score=560), VMD_GateIsDown=1 → "DLL VM'de yüklendi,
+kapı KAPALI, karar verildi, süreç YAŞAR" — kanıt satırı CI'da şart koşuldu (Windows-only
+fallback = yanlış-geçiş koruması; ilk varyant platform.h include'suz sahte-geçiş veriyordu —
+düzeltildi). PowerShell/.NET konak varyantı da (erteleme+dllexport sonrası) YEŞİL.
+
+**Parti 3 FINAL:** 2009 işlenen (6000/60.676), 607 bulgulu, 17/17 aile, 62 zengin repo
+(Enfuir/unified-realtime-analytics 13, FalseProphetVM 11, manuaishika/vm-detector 10,
+Anonify 9). Zincir otomatik yürüdü: feed (registry=66, files=52, procs=10, mac=10, disk=40,
+vendor=9, wmi=31 — 2269 bulgulu repo kaynağından) + derleme + test + push. **Parti 4
+otomatik başladı** (hedef 8000). PROGRESS.md otomatik; push_loop ~10 dk'da bir itiyor.
+
+**D4 hazırlığı (kaynaklar yerelde çözümlü):** MVP_GOD_SSS_TIER_SIMULATOR_UI (98 MB; engine/
+{mapper, sim K0-K10, emulate Unicorn} + PDBX/PDBless — Mod 3 livestep'ın çekirdeği),
+i4MConsoleLoader (PEManualMapper konsol kılığı — mini), CMx1x2_v3.25_PRO (vmxgate3.cpp =
+agentless konuk RAM okuma/yazma .vmem üzerinden + ControlManagerUI/CMD x1/x2/x3 panel +
+BENIOKU v318-325 — Mod 4 VM_REALPC_controlmanager'ın ham maddesi).
