@@ -87,6 +87,8 @@ public:
     std::vector<StartupSnapshot> startup_entries() const override { return startup_; }
     // x5: WMI abonelikleri — vanilla ve temiz: yaln sistem aboneliği (dürüst model)
     std::vector<WmiSnapshot> wmi_subscriptions() const override { return wmi_; }
+    // x6: altyapı katmanı — 7 ailenin dürüst vanilla/temiz modeli
+    std::vector<InfraSnapshot> infra_scan() const override { return infra_; }
 
     bool is_admin() const override { return true; }  // demo: admin varsay
 
@@ -102,6 +104,7 @@ private:
     WuState wu_;
     std::vector<StartupSnapshot> startup_;   // x5
     std::vector<WmiSnapshot> wmi_;           // x5
+    std::vector<InfraSnapshot> infra_;       // x6
 
     // probe'un DB karşılığı
     std::unordered_map<const RegSnapshot*, JsonPtr> probe_map_;
@@ -199,6 +202,7 @@ private:
         //   GOD modda sökülmüş; dokunma girişleri (SecurityHealth) her iki modda kurulu;
         //   winlogon kancaları her iki modda DOĞRU değerde (vanilla hijack'li değildir).
         for (auto& j : db.startup) {
+            if (j->get_bool("demo_absent", false)) continue;   // x6: dürüst modelde yok (st_mprlogon)
             StartupSnapshot s;
             s.hive = j->get_str("hive");
             s.path = j->get_str("path");
@@ -224,6 +228,36 @@ private:
         w.cls = "SCM Event Log Filter";
         w.name = "SCM Event Log Filter";
         wmi_.push_back(w);
+        // x6: ALTYAPI — dürüst vanilla modeli:
+        //   kernel minifilterleri kurulu (sistem bileşeni) · MSA kaynaklı MDM kaydı kurulu
+        //   AppInit kanalı AÇIK ama boş · WPAD keşfi AÇIK (vanilla varsayılanı)
+        //   paket yakalama/WEC/MITM sertifika/NRPT yok (kurcalanmamış makinede olmaz)
+        //   LSA/ağ sağlayıcı/yazdırma izleyicisi varsayılan listede (iyi)
+        auto add = [&](const char* kind, const char* id, const char* st, const char* extra) {
+            InfraSnapshot i; i.kind = kind; i.id = id; i.state = st; i.extra = extra ? extra : "";
+            infra_.push_back(i);
+        };
+        // minifilter: DB'deki BILGI girdileri vanilla'da kurulu
+        for (auto& j : db.infra)
+            if (j->get_str("kind") == "minifilter" && j->get_str("verdict") == "BILGI")
+                add("minifilter", j->get_str("id").c_str(), "kurulu", j->get_str("name").c_str());
+        if (dirty_) {
+            // MSA kaynaklı cihaz kaydı (Ayarlar eşitleme kanalı) — kurulu
+            add("mdm", "mdm_enroll", "kurulu", "MSA kaynaklı kayıt (Ayarlar → Hesaplar)");
+            // AppInit kanalı: yükleme ANCAK açık (vanilla: Load=1, DLL boş) — ŞÜPHELİ
+            add("lsp", "lsp_appinit", "açık", "LoadAppInit_DLLs=1, AppInit_DLLs boş");
+            // WPAD: vanilla'da AÇIK gelir — ŞÜPHELİ
+            add("dns", "dns_wpad", "açık", "AutoDetect=1 (varsayılan)");
+        } else {
+            // GOD sonrası: kanallar kilitli
+            add("lsp", "lsp_appinit", "kapalı", "LoadAppInit_DLLs=0");
+            add("dns", "dns_wpad", "kapalı", "AutoDetect=0");
+        }
+        // her iki modda doğru durumda olanlar
+        add("lsp", "lsp_lsa", "iyi", "varsayılan paket listesi");
+        add("lsp", "lsp_netprov", "iyi", "varsayılan sağlayıcı listesi");
+        add("lsp", "lsp_printmon", "iyi", "varsayılan izleyiciler");
+        add("dns", "dns_doh", "kapalı", "netsh dns show global → doh=no");
     }
 
     static ConnSnapshot conn(long pid, const char* proc, const char* svcs,
@@ -327,18 +361,39 @@ public:
             std::string q = run_capture("reg query \"" + key + "\" /v \"" + p.value + "\"");
             if (util::contains(q, "0x")) {
                 r.exists = true;
-                // REG_DWORD: 0x... ; REG_SZ: değer
+                // REG_DWORD: 0x... ; REG_SZ/MULTI/EXPAND: dizge değeri
                 size_t pos = q.find("0x");
                 if (util::contains(q, "REG_SZ")) {
                     size_t vpos = q.find("REG_SZ");
                     r.sdata = util::trim(q.substr(vpos + 6));
+                } else if (util::contains(q, "REG_MULTI_SZ") || util::contains(q, "REG_EXPAND_SZ")) {
+                    // x6: çoklu-dizge desteği (BootExecute/LSA gibi korunan değerler için)
+                    size_t vpos = q.find("REG_MULTI_SZ");
+                    if (vpos == std::string::npos) vpos = q.find("REG_EXPAND_SZ");
+                    std::string val = q.substr(vpos);
+                    size_t sp = val.find("  ");   // tip ile değer arasındaki boşluk
+                    if (sp != std::string::npos)
+                        r.sdata = util::trim(val.substr(sp));   // "autocheck autochk *" gibi
                 } else if (pos != std::string::npos) {
                     r.data = strtol(q.c_str() + pos, nullptr, 16);
                 }
             } else if (util::contains(util::lower(q), "error") || q.empty()) {
                 r.exists = false;
             } else {
-                r.exists = false;
+                // x6: değer var ama 0x yok → tip satırıyla dizge çıkar (ör. REG_MULTI_SZ)
+                if (util::contains(q, "REG_MULTI_SZ") || util::contains(q, "REG_EXPAND_SZ") ||
+                    util::contains(q, "REG_SZ")) {
+                    r.exists = true;
+                    size_t vpos = q.find("REG_MULTI_SZ");
+                    if (vpos == std::string::npos) vpos = q.find("REG_EXPAND_SZ");
+                    if (vpos == std::string::npos) vpos = q.find("REG_SZ");
+                    std::string val = q.substr(vpos);
+                    size_t sp = val.find("  ");
+                    if (sp != std::string::npos)
+                        r.sdata = util::trim(val.substr(sp));
+                } else {
+                    r.exists = false;
+                }
             }
             out.push_back(r);
         }
@@ -583,6 +638,50 @@ public:
                 out.push_back(s);
             }
         }
+        // 3) x6: GİZLİ logon betiği — UserInitMprLogonScript (HKCU\Environment)
+        {
+            std::string q = run_capture(
+                "reg query \"HKCU\\Environment\" /v UserInitMprLogonScript");
+            size_t tp = q.find("REG_SZ");
+            if (tp != std::string::npos) {
+                StartupSnapshot s;
+                s.hive = "HKCU";
+                s.path = "Environment";
+                s.value = "UserInitMprLogonScript";
+                s.data = util::trim(q.substr(tp + 6));
+                if (!s.data.empty()) out.push_back(s);
+            }
+        }
+        // 4) x6: Active Setup — sistem dizini DIŞINDA StubPath = gizli kurulum kanalı
+        //    (sadece şüpheli olanları gönder; C:\Windows içi sistem bileşenlerini süz)
+        {
+            std::string q = run_capture(
+                "reg query \"HKLM\\SOFTWARE\\Microsoft\\Active Setup\\Installed Components\" /s /v StubPath");
+            std::istringstream iss(q);
+            std::string line, guid;
+            while (std::getline(iss, line)) {
+                line = util::trim(line);
+                if (util::starts_with(line, "HKEY_")) {
+                    size_t s = line.rfind('\\');
+                    guid = s == std::string::npos ? line : line.substr(s + 1);
+                } else if (util::starts_with(line, "StubPath")) {
+                    std::string val = util::trim(line.substr(line.find(' ') == std::string::npos
+                                                    ? 8 : line.find(' ')));
+                    std::string lv = util::lower(val);
+                    bool system = util::contains(lv, "c:\\windows") ||
+                                  util::contains(lv, "%systemroot%") ||
+                                  util::contains(lv, "c:\\program files");
+                    if (!system && !guid.empty()) {
+                        StartupSnapshot s;
+                        s.hive = "ACTIVEX";
+                        s.path = guid;
+                        s.value = "Active Setup: " + guid;
+                        s.data = val;
+                        out.push_back(s);
+                    }
+                }
+            }
+        }
         return out;
     }
 
@@ -607,6 +706,258 @@ public:
                 w.cls = c;
                 w.name = line;
                 out.push_back(w);
+            }
+        }
+        return out;
+    }
+
+    // -----------------------------------------------------------------------
+    // x6: ALTYAPI — 7 ailenin canlı toplaması (yakalama/minifilter/mdm/lsp/dns/olay/sertifika)
+    // -----------------------------------------------------------------------
+    std::vector<InfraSnapshot> infra_scan() const override {
+        std::vector<InfraSnapshot> out;
+        auto push = [&](const char* kind, const std::string& id, const std::string& st,
+                        const std::string& extra) {
+            InfraSnapshot i; i.kind = kind; i.id = id; i.state = st; i.extra = extra;
+            out.push_back(i);
+        };
+        auto regq = [](const std::string& k, const std::string& v) {
+            return run_capture("reg query \"" + k + "\" /v \"" + v + "\"");
+        };
+
+        // === 1) YAKALAMA (wireshark sınıfı) ===
+        std::string drv = util::lower(run_capture("driverquery /fo csv"));
+        for (const char* n : {"npcap", "npcap2", "npf", "nrd"}) {
+            if (util::contains(drv, std::string(",\"") + n + "\"")) {
+                push("capture", "cap_npcap", "kurulu", std::string(n) + ".sys kurulu");
+                break;
+            }
+        }
+        std::string nt = run_capture("netsh trace show status");
+        if (util::contains(nt, "Etkin") || util::contains(nt, "Enabled") ||
+            util::contains(util::lower(nt), "running"))
+            push("capture", "cap_netsh_trace", "aktif", "kalıcı paket kaydı sürüyor");
+        std::string pk = util::lower(run_capture("pktmon status"));
+        if (util::contains(pk, "running") || util::contains(pk, "etkin") ||
+            util::contains(pk, "aktif") || util::contains(pk, "logged"))
+            push("capture", "cap_pktmon", "aktif", "pktmon oturumu sürüyor");
+        std::string lm = run_capture("logman query -ets");
+        if (util::contains(lm, "NDIS-PacketCapture") || util::contains(lm, "PacketCap"))
+            push("capture", "cap_ndis_etw", "aktif", "NDIS paket yakalama oturumu");
+
+        // === 2) MİNİFİLTRE (kernel) — fltmc (admin) → yoksa DB-bilinen kayıt kontrolü ===
+        std::string flt = run_capture("fltmc filters");
+        if (!flt.empty() && util::contains(flt, "Filter Name")) {
+            // "Filter Name  Num Instances  Altitude  Frame" satırlarını tara
+            std::istringstream iss(flt);
+            std::string line;
+            while (std::getline(iss, line)) {
+                std::string t = util::trim(line);
+                if (t.empty() || util::contains(t, "Filter Name") ||
+                    util::contains(t, "-----")) continue;
+                std::istringstream ls(t);
+                std::string name;
+                ls >> name;   // ilk sütun: filtre adı
+                if (!name.empty() && name != "HATA" && name != "ERROR")
+                    push("minifilter", "mini:" + name, "kurulu", t);
+            }
+        } else {
+            // admin yok: DB'deki filtre adlarını tek-tek dene
+            for (auto& j : data::db().infra) {
+                std::string p = j->get_str("probe");
+                if (!util::starts_with(p, "minifilter:")) continue;
+                std::string n = p.substr(strlen("minifilter:"));
+                std::string q = run_capture("reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\" +
+                                            n + "\\Instances\" /v DefaultInstance");
+                if (util::contains(q, "DefaultInstance"))
+                    push("minifilter", "mini:" + n, "kurulu", j->get_str("name"));
+            }
+        }
+
+        // === 3) MDM / KURUMSAL KAYIT ===
+        {
+            std::string q = run_capture("reg query \"HKLM\\SOFTWARE\\Microsoft\\Enrollments\"");
+            int subs = 0;
+            for (auto& l : util::split(q, '\n'))
+                if (util::contains(l, "HKEY_") && !util::contains(l, "/v")) ++subs;
+            if (subs > 0)
+                push("mdm", "mdm_enroll", "kurulu",
+                     std::to_string(subs) + " kayıt girdisi (reg query ...\\Enrollments /s ile gör)");
+        }
+        {
+            std::string q = run_capture("reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\CloudDomainJoin\" /v TenantId");
+            if (util::contains(q, "TenantId") && !util::contains(util::lower(q), "error"))
+                push("mdm", "mdm_aadj", "kurulu", "Azure AD kiracısına bağlı");
+        }
+        {
+            std::string q = run_capture("reg query \"HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\"");
+            int subs = 0;
+            for (auto& l : util::split(q, '\n'))
+                if (util::contains(l, "HKEY_")) ++subs;
+            if (subs > 0)
+                push("mdm", "mdm_policy", "kurulu", "dışarıdan ilke yazılıyor");
+        }
+
+        // === 4) LSP / DLL ENJEKSİYON KANALLARI ===
+        {
+            std::string ai = regq("HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Windows", "AppInit_DLLs");
+            std::string ld = regq("HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Windows", "LoadAppInit_DLLs");
+            size_t pos = ai.find("REG_SZ");
+            std::string dll = pos == std::string::npos ? "" : util::trim(ai.substr(pos + 6));
+            long load = 0;
+            size_t p2 = ld.find("0x");
+            if (p2 != std::string::npos) load = strtol(ld.c_str() + p2, nullptr, 16);
+            if (!dll.empty())
+                push("lsp", "lsp_appinit", "enjekte", "DLL: " + dll);
+            else if (load == 1)
+                push("lsp", "lsp_appinit", "açık", "LoadAppInit_DLLs=1, DLL boş");
+            else
+                push("lsp", "lsp_appinit", "kapalı", "");
+        }
+        {
+            // LSA paketleri: varsayılan set dışı giriş ara (mimikatz kanalı)
+            std::string q = regq("HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa", "Security Packages");
+            size_t pos = q.find("REG_MULTI_SZ");
+            std::string val = pos == std::string::npos ? "" : q.substr(pos + 13);
+            std::string extra;
+            static const char* known_lsa[] = {"kerberos", "msv1_0", "schannel", "wdigest",
+                                              "tspkg", "pku2u", "cloudap", "negotiate"};
+            for (auto& raw : util::split(val, ' ')) {
+                std::string t = util::lower(util::trim(raw));
+                // satır sonu / \0 ayracı artıklarını temizle
+                while (!t.empty() && (t.back() == '\r' || t.back() == '\\' || t.back() == '"'))
+                    t.pop_back();
+                if (!t.empty() && t == "0") continue;   // "\0" ayracı artığı
+                bool known = false;
+                for (const char* k2 : known_lsa)
+                    if (util::contains(t, k2)) { known = true; break; }
+                if (t.size() > 3 && !known && !util::starts_with(t, "hkey_") &&
+                    t.find('\\') == std::string::npos && !util::contains(t, "reg_multi") &&
+                    !util::contains(t, "packages")) {
+                    extra = t;
+                    break;
+                }
+            }
+            if (util::contains(q, "Security Packages")) {
+                if (extra.empty())
+                    push("lsp", "lsp_lsa", "iyi", "varsayılan paket listesi");
+                else
+                    push("lsp", "lsp_lsa", "fazlası", "LSA paketi: " + extra);
+            }
+        }
+        {
+            std::string q = regq("HKLM\\SYSTEM\\CurrentControlSet\\Control\\NetworkProvider\\Order", "ProviderOrder");
+            size_t pos = q.find("REG_SZ");
+            std::string val = pos == std::string::npos ? "" : util::trim(q.substr(pos + 6));
+            if (!val.empty()) {
+                // varsayılan: LanmanWorkstation, RDPNP, Web Client — başka sağlayıcı?
+                bool ok = util::contains(val, "LanmanWorkstation") &&
+                          (util::contains(val, "RDPNP") || util::contains(val, "Web Client") ||
+                           val.find(',') == std::string::npos);
+                if (ok) push("lsp", "lsp_netprov", "iyi", val);
+                else    push("lsp", "lsp_netprov", "fazlası", "sağlayıcı listesi: " + val);
+            }
+        }
+        {
+            std::string q = run_capture("reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\Print\\Monitors\"");
+            std::string extra;
+            int n = 0;
+            for (auto& l : util::split(q, '\n')) {
+                if (!util::contains(l, "HKEY_")) continue;
+                ++n;
+                if (!util::contains(l, "Local Port") && !util::contains(l, "USB Monitor") &&
+                    !util::contains(l, "WSD Port") && !util::contains(l, "Microsoft Shared Fax") &&
+                    !util::contains(l, "Microsoft IPP") && !util::contains(l, "BJ Language") &&
+                    !util::contains(l, "LocalWebservices")) {
+                    size_t s = l.rfind('\\');
+                    extra = s == std::string::npos ? l : util::trim(l.substr(s + 1));
+                }
+            }
+            if (n > 0) {
+                if (extra.empty()) push("lsp", "lsp_printmon", "iyi", "varsayılan izleyiciler");
+                else push("lsp", "lsp_printmon", "fazlası", "izleyici: " + extra);
+            }
+        }
+        {
+            std::string q = run_capture("reg query \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\Notify\"");
+            int subs = 0;
+            std::string first;
+            for (auto& l : util::split(q, '\n')) {
+                if (!util::contains(l, "HKEY_")) continue;
+                ++subs;
+                if (first.empty()) {
+                    size_t s = l.rfind('\\');
+                    first = s == std::string::npos ? l : util::trim(l.substr(s + 1));
+                }
+            }
+            if (subs > 0)
+                push("lsp", "lsp_wl_notify", "kurulu", "Notify\\: " + first);
+        }
+
+        // === 5) DNS SEVİYESİ ===
+        {
+            std::string q = run_capture(
+                "reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\Dnscache\\Parameters\\DnsPolicyConfig\"");
+            int subs = 0;
+            for (auto& l : util::split(q, '\n'))
+                if (util::contains(l, "HKEY_")) ++subs;
+            if (subs > 0)
+                push("dns", "dns_nrpt", "kurulu",
+                     std::to_string(subs) + " NRPT kuralı (Get-DnsClientNrptRule ile gör)");
+        }
+        {
+            std::string q = run_capture("netsh dns show global");
+            if (!q.empty()) {
+                bool on = util::contains(q, "Etkin") || util::contains(q, "Enabled");
+                push("dns", "dns_doh", on ? "açık" : "kapalı",
+                     on ? "DoH etkin — DNS üçüncü partiye" : "doh=no");
+            }
+        }
+        {
+            std::string q = regq("HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings", "AutoDetect");
+            size_t p2 = q.find("0x");
+            long ad = -1;
+            if (p2 != std::string::npos) ad = strtol(q.c_str() + p2, nullptr, 16);
+            if (ad == 1)
+                push("dns", "dns_wpad", "açık", "AutoDetect=1 (varsayılan)");
+            else if (ad == 0)
+                push("dns", "dns_wpad", "kapalı", "AutoDetect=0");
+        }
+
+        // === 6) OLAY YÖNLENDİRME ===
+        {
+            std::string q = run_capture("wecutil es");
+            int subs = 0;
+            for (auto& l : util::split(q, '\n')) {
+                std::string t = util::trim(l);
+                if (!t.empty() && !util::contains(util::lower(t), "error") &&
+                    !util::contains(util::lower(t), "hata")) ++subs;
+            }
+            if (subs > 0)
+                push("olay", "evt_wec", "kurulu",
+                     std::to_string(subs) + " abonelik — loglar dışarı akıyor");
+        }
+        {
+            std::string q = run_capture("sc queryex Sysmon64");
+            std::string q2 = run_capture("sc queryex Sysmon");
+            if (util::contains(q, "RUNNING") || util::contains(q2, "RUNNING"))
+                push("olay", "evt_sysmon", "kurulu", "Sysmon ÇALIŞIYOR");
+            else if (util::contains(q, "SERVICE_NAME") || util::contains(q2, "SERVICE_NAME"))
+                push("olay", "evt_sysmon", "kurulu", "Sysmon kurulu (duraklatılmış)");
+        }
+
+        // === 7) SERTİFİKA / MITM ===
+        {
+            std::string q = util::lower(run_capture("certutil -store AuthRoot"));
+            for (const char* pat : {"zscaler", "fortinet", "fortigate", "palo alto",
+                                    "sophos", "forcepoint", "blue coat", "bluecoat",
+                                    "ssl inspection", "mitm", "contentkeeper", "iboss",
+                                    "lightspeed", "securly", "netreflector"}) {
+                if (util::contains(q, pat)) {
+                    push("sertifika", "cert_mitm", "kurulu",
+                         std::string("eşleşme: ") + pat + " — kurumsal dinleme kökü");
+                    break;
+                }
             }
         }
         return out;

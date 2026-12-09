@@ -1,4 +1,4 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER x5)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER x6)
 
 > **ISO'suz. Çalışan Windows'un üzerinde.** Tüm telemetri/kan emicileri BULUR ve KAPATIR:
 > svchost atfı, servisler, zamanlayıcı, regedit, kernel/ETW, sürücüler, ağ (Wireshark
@@ -7,6 +7,16 @@
 > **x5 katmanlar**: başlangıç girişleri (Run/RunOnce + klasörler + Winlogon hijack),
 > WMI kalıcı olay abonelikleri (gizli kanal), GDID/reklam kimliği + adli depolar
 > (Amcache/ShimCache/Prefetch/ActivitiesCache/SRUM), MS/Google port bankası + IP aileleri.
+> **x6 ALTYAPI katmanı (7 yeni gizli gözetim ailesi)**:
+> **yakalama** (paket yakalama altyapısı — wireshark sınıfı: npcap/netsh trace/pktmon/NDIS ETW),
+> **minifilter** (kernel dosya/ağ filtreleri + DB-dışı filtre alarmı + AV/EDR izleme ayakları),
+> **mdm** (kurumsal cihaz kaydı: Enrollments/Azure AD Join/PolicyManager — uzaktan silme kanalı),
+> **lsp** (DLL enjeksiyon kanalları: AppInit_DLLs/LSA paketleri/ağ sağlayıcı/yazdırma izleyici/Winlogon Notify),
+> **dns** (NRPT gizli yönlendirme + DoH + WPAD),
+> **olay** (WEC abonelikleri — logların dışa akışı + Sysmon),
+> **sertifika** (MITM kökleri: Zscaler/Fortinet/Sophos ailesi — HTTPS kırma tespiti).
+> x6 kimlik avı: SusClientId (WU) · MediaPlayer PlayerID · Edge/Chrome ölçüm client_id ·
+> Firefox datareporting · OneDrive cid (GDID sınıfı — 17 kimlik).
 
 Aynı projenin **ISO hattı** için: üst dizin `isowx/` + `cpp/` (IWX).
 **Tüm yöntemlerin bilgi bankası**: `../yöntemler.md`.
@@ -48,13 +58,14 @@ src/collect.cpp   kolektörler: canlı Windows (sc/schtasks/reg/driverquery/logm
                   netstat/tasklist) + demo mock (Linux test)
                   (x5: Run/RunOnce/Winlogon/Startup-klasör numaralandırma +
                    WMI root\subscription abonelik denetimi)
-src/find.cpp      bulucular: 11 aile × DB × anlık görüntü → Finding + GOD skoru
+src/find.cpp      bulucular: 18 aile × DB × anlık görüntü → Finding + GOD skoru
                   (x4: kimlik-avı ailesi — GDID/ADID/SQM/UserAssist bankası;
-                   x5: başlangıç katmanı + WMI gizli abonelik kanalı)
+                   x5: başlangıç katmanı + WMI gizli abonelik kanalı;
+                   x6: ALTYAPI katmanı — yakalama/minifilter/mdm/lsp/dns/olay/sertifika)
 src/netmon.cpp    ağ sınıflandırıcı (TELEMETRI/NCSI/LLMNR/CRL/BILINMEYEN +
                   x4 port bankası: 7680 DoSvc P2P · 3544 Teredo · 5355 LLMNR ...;
                   x5 MS/Google IP aileleri: 13.107.* vortex · 52.114.* Teams ·
-                  142.250.*/172.217.* Google) + canlı döngü
+                  142.250.*/172.217.* Google; x6 DoH sağlayıcıları + FCM uçları) + canlı döngü
 src/closer.cpp    GOD SSS TIER kapatma motoru: plan üret + uygula + ACL kilidi + bekçi
 src/report.cpp    konsol (renkli) + rapor.json + rapor.html + plan.cmd
 src/web.cpp       mini HTTP sunucu (127.0.0.1, boş port) + /api JSON

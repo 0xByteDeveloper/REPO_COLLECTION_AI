@@ -128,6 +128,21 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
     for (auto& f : result.findings)
         if (f.module == "wmi" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
             add_item(p, "wmi", f.fix, f.title + " — gizli WMI aboneliğini kaldır");
+    // 5f) ALTYAPI katmanı (x6: yakalama/minifilter/mdm/lsp/dns/olay/sertifika)
+    //     kan emici + düzeltme önerili şüpheli girişler plana girer
+    for (auto& f : result.findings) {
+        if (f.module != "yakalama" && f.module != "minifilter" && f.module != "mdm" &&
+            f.module != "lsp" && f.module != "dns" && f.module != "olay" &&
+            f.module != "sertifika" && f.module != "altyapı")
+            continue;
+        if (!util::starts_with(f.id, "infra:")) continue;
+        bool bad = f.verdict == Verdict::KAN_EMICI ||
+                   (f.verdict == Verdict::SUPHELI && !f.fix.empty());
+        if (bad && !f.fix.empty())
+            add_item(p, "altyapı", f.fix, f.title + " — " +
+                     (f.verdict == Verdict::KAN_EMICI ? "gözetim kanalını kapat" : "kanalı kilitle"),
+                     f.module == "sertifika");   // sertifika silme kullanıcı onayı ister
+    }
     // 5c) PORT kapatma (x4: kan emici izleyici portları — db.ports kanonu)
     {
         auto& dbp = db.ports;

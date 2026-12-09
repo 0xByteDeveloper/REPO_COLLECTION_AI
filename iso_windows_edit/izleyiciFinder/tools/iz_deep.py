@@ -323,6 +323,32 @@ IDENTIFIERS_KNOWLEDGE = [
 
 # ---- PORT BİLGİ BANKASI (db["ports"]) — kan emici izleyici portları ----
 PORTS_KNOWLEDGE = [
+    {"port": "4500", "proto": "UDP", "service": "IPsec NAT-T (IKE tüneli)",
+     "cls": "TÜNEL", "verdict": "bilgi", "close": "",
+     "why": "VPN/IPsec tünelleri — kurumsal VPN varsa gerekli"},
+    {"port": "1723", "proto": "TCP", "service": "PPTP VPN (eski, kırılmış)",
+     "cls": "TÜNEL", "verdict": "kapatılabilir",
+     "close": "sc config RemoteAccess start= disabled",
+     "why": "Kırılmış VPN protokolü — RAS servisi açıksa kapat"},
+    {"port": "5229", "proto": "TCP", "service": "Google FCM alternatif (5228-5230)",
+     "cls": "ÜÇÜNCÜ-PARTİ", "verdict": "bilgi", "close": "",
+     "why": "FCM yedek portu — 5228 bloklanınca buna düşer"},
+    {"port": "5230", "proto": "TCP", "service": "Google FCM alternatif (5228-5230)",
+     "cls": "ÜÇÜNCÜ-PARTİ", "verdict": "bilgi", "close": "",
+     "why": "FCM üçüncü yedek portu"},
+    {"port": "3702", "proto": "UDP", "service": "WSDAPI/FDResPub — WS-Discovery",
+     "cls": "KEŞİF", "verdict": "kapatılabilir",
+     "close": "sc config fdPHost start= disabled & sc config FDResPub start= disabled",
+     "why": "Ağda cihaz keşfi — evde gereksiz yayın"},
+    {"port": "5985", "proto": "TCP", "service": "WinRM uzaktan yönetim (HTTP)",
+     "cls": "UZAK-YÖNETİM", "verdict": "kapat",
+     "close": "sc config WinRM start= disabled & winrm delete winrm/config/listener?Address=*+Transport=*",
+     "why": "PowerShell UZAKTAN KOMUT kanalı — ev PC'sinde gereksiz"},
+    {"port": "5986", "proto": "TCP", "service": "WinRM uzaktan yönetim (HTTPS)",
+     "cls": "UZAK-YÖNETİM", "verdict": "kapat",
+     "close": "sc config WinRM start= disabled",
+     "why": "WinRM TLS dinleyicisi — aynı uzak komut riski"},
+
     {"port": "7680", "proto": "TCP+UDP", "service": "DoSvc — Teslim İyileştirme P2P",
      "cls": "P2P-İNDİRME", "verdict": "kapat",
      "close": r'reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows\DeliveryOptimization" /v DODownloadMode /t REG_DWORD /d 1 /f'
@@ -1404,8 +1430,17 @@ def merge(min_n=None, dry=False):
             stats["x4deep+"] += 1
 
     # --- KİMLİK BİLGİ BANKASI (GDID sınıfı) + PORT BİLGİ BANKASI ---
-    db["identifiers"] = IDENTIFIERS_KNOWLEDGE
+    # x6: el ile/genişletilmiş kimlik girişlerini KORU (merge asla ezbere ezmesin)
+    _known_ids = {e["id"] for e in IDENTIFIERS_KNOWLEDGE}
+    _extra_ids = [e for e in db.get("identifiers", []) if isinstance(e, dict) and e.get("id") not in _known_ids]
+    db["identifiers"] = IDENTIFIERS_KNOWLEDGE + _extra_ids
     ports_out = list(PORTS_KNOWLEDGE)          # curated kanon her zaman temel
+    # x6: dosyada halihazırda bulunan (elle/genişletilmiş) portları koru
+    _known_pn = {p_["port"] for p_ in ports_out}
+    for _pe in db.get("ports", []):
+        if isinstance(_pe, dict) and _pe.get("port") not in _known_pn:
+            ports_out.append(_pe)
+            _known_pn.add(_pe["port"])
     port_cons = {v: info["n"] for v, info in ag.get("port", {}).items()}
     known_portnums = {p["port"] for p in ports_out}
     # derin: güvenlik duvarıyla kapatılan portlar (n>=3 bağımsız repo) — yeni satır
@@ -1446,7 +1481,9 @@ def merge(min_n=None, dry=False):
         stats["wmi+"] += 1
 
     # --- x5: BAŞLANGIÇ BİLGİ BANKASI (Run/RunOnce + Winlogon) + derin hasat ---
-    db["startup"] = list(STARTUP_KNOWLEDGE)
+    _known_st = {s_["id"] for s_ in STARTUP_KNOWLEDGE}
+    _extra_st = [s_ for s_ in db.get("startup", []) if isinstance(s_, dict) and s_.get("id") not in _known_st]
+    db["startup"] = STARTUP_KNOWLEDGE + _extra_st
     st_known = set()
     for s in db["startup"]:
         stem = s["value"].split("*")[0].lower() if s.get("prefix") else s["value"].lower()

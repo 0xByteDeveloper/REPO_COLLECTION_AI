@@ -420,7 +420,10 @@ void find_identities(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
                 present = true;   // anahtar-düzeyi kimlik (UserAssist gibi) — var kabul
             }
         } else {
-            present = util::contains(util::lower(snap->label()), "vanilla");
+            // demo: vanilla = kurulumda üretilmiş kabul — x6: demo_absent işaretliyse
+            // (Chrome/Firefox gibi "kurulursa olur" kimlikler) dürüst modelde YOK say
+            present = util::contains(util::lower(snap->label()), "vanilla") &&
+                      !j->get_bool("demo_absent", false);
         }
         if (kind == "rapor") {
             f.verdict = Verdict::BILGI;
@@ -461,6 +464,14 @@ void find_startups(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
             p.hive = j->get_str("hive"); p.path = j->get_str("path"); p.value = value;
             auto res = snap->registry_scan({p});
             std::string good = j->get_str("good");
+            auto tok_count = [](const std::string& s) {
+                int n = 0; bool in = false;
+                for (char c : s) {
+                    if (c == ' ' || c == '\t' || c == ',' || c == '\0') { in = false; }
+                    else if (!in) { in = true; ++n; }
+                }
+                return n;
+            };
             Finding f;
             f.module = "başlangıç"; f.id = "st:" + j->get_str("id");
             f.title = value + " @ " + j->get_str("hive") + "\\" + j->get_str("path");
@@ -469,7 +480,8 @@ void find_startups(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
             if (res.empty() || !res[0].exists) {
                 f.verdict = Verdict::BILGI;
                 f.detail = "değer yok — varsayılan bozulmamış";
-            } else if (util::contains(util::lower(res[0].sdata), util::lower(good))) {
+            } else if (util::contains(util::lower(res[0].sdata), util::lower(good)) &&
+                       tok_count(res[0].sdata) <= tok_count(good)) {
                 f.verdict = Verdict::TEMIZ;
                 f.detail = "doğru değerde: " + res[0].sdata;
             } else {
@@ -570,6 +582,108 @@ void find_wmi(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
             f.fix = j->get_str("close");
         }
         tally(r, f);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 5i) ALTYAPI KATMANI (x6) — 7 gizli gözetim ailesi:
+//   yakalama: paket yakalama altyapısı (wireshark sınıfı: npcap/netsh trace/pktmon/NDIS ETW)
+//   minifilter: kernel dosya/ağ filtreleri + DB-dışı filtre tespiti
+//   mdm: kurumsal cihaz kaydı/izleme (Enrollments/AAD/PolicyManager)
+//   lsp: DLL enjeksiyon kanalları (AppInit/LSA/ağ sağlayıcı/yazdırma/Winlogon Notify)
+//   dns: NRPT gizli yönlendirme + DoH + WPAD
+//   olay: WEC abonelikleri (log dışa akışı) + Sysmon
+//   sertifika: MITM kök sertifikaları (Zscaler/Fortinet ailesi)
+// ---------------------------------------------------------------------------
+const char* infra_module(const std::string& kind) {
+    if (kind == "capture")    return "yakalama";
+    if (kind == "minifilter")  return "minifilter";
+    if (kind == "mdm")         return "mdm";
+    if (kind == "lsp")         return "lsp";
+    if (kind == "dns")         return "dns";
+    if (kind == "olay")        return "olay";
+    if (kind == "sertifika")   return "sertifika";
+    return "altyapı";
+}
+
+void find_infra(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    const auto infra = snap->infra_scan();
+    for (auto& j : db.infra) {
+        std::string kind = j->get_str("kind");
+        std::string id = j->get_str("id");
+        std::string good = j->get_str("good");
+        // anlık görüntüde ara
+        const InfraSnapshot* hit = nullptr;
+        for (auto& i : infra)
+            if (i.kind == kind && i.id == id) { hit = &i; break; }
+        Finding f;
+        f.module = infra_module(kind);
+        f.id = "infra:" + id;
+        f.title = j->get_str("name");
+        f.source = "altyapı katmanı (x6)";
+        f.why = j->get_str("why");
+        if (!hit || hit->state == "yok") {
+            // sistemde görülmedi — kanal kapalı / meşru durum
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "iz yok";
+            tally(r, f);
+            continue;
+        }
+        // durum: good ile eşleşiyorsa güvenli
+        std::string st = hit->state;
+        if (st == good || st == "iyi") {
+            f.verdict = Verdict::BILGI;
+            f.detail = st + (hit->extra.empty() ? "" : " — " + hit->extra);
+            tally(r, f);
+            continue;
+        }
+        // kanal açık/kurulu/aktif — DB kararı uygulanır
+        std::string verdict = j->get_str("verdict");
+        f.severity = (int)j->get_long("sev", 5);
+        f.verdict = verdict == "KAN_EMICI" ? Verdict::KAN_EMICI : Verdict::SUPHELI;
+        f.detail = "DURUM: " + st + (hit->extra.empty() ? "" : " · " + hit->extra);
+        // özel eşikleme: aktif oturumlar/enjeksiyon/fazla giriş en ağır cezayı alır
+        if (st == "aktif" || st == "enjekte" || st == "fazlası") {
+            f.verdict = Verdict::KAN_EMICI;
+            f.severity = std::max(f.severity, 9);
+            if (st == "aktif")   f.detail = "ŞU AN ÇALIŞIYOR — " + f.detail;
+            if (st == "enjekte") f.detail = "ENJEKSİYON TESPİT EDİLDİ — " + f.detail;
+            if (st == "fazlası") f.detail = "BEKLENEN DIŞI GİRİŞ: " + hit->extra + " — " + f.detail;
+        }
+        f.fix = j->get_str("fix");
+        tally(r, f);
+    }
+    // DB-DIŞI minifilter (canlı): bilinmeyen çekirdek filtre = her dosya/ağ işlemini görebilir
+    bool live = util::contains(snap->label(), "canlı");
+    if (live) {
+        std::set<std::string> known;
+        for (auto& j : db.infra) {
+            std::string p = j->get_str("probe");
+            if (util::starts_with(p, "minifilter:"))
+                known.insert(util::lower(p.substr(strlen("minifilter:"))));
+        }
+        for (auto& i : infra) {
+            if (i.kind != "minifilter" || i.state != "kurulu") continue;
+            // canlı toplama formatı: id = "mini:<sürücü-adı>"
+            if (util::starts_with(i.id, "mini:")) {
+                std::string drv = util::lower(i.id.substr(5));
+                if (known.count(drv) || known.count(drv + ".sys")) continue;
+                Finding f;
+                f.module = "minifilter"; f.id = "infra?:" + i.id;
+                f.title = i.id.substr(5) + " — DB DIŞI çekirdek filtresi";
+                f.source = "altyapı katmanı (x6) — DB-dışı tarama";
+                f.verdict = Verdict::SUPHELI;
+                f.severity = 6;
+                f.detail = "bilgi bankamda olmayan minifilter: " + i.extra;
+                f.why = "Her dosya/ağ işlemi bu filtreden geçiyor — ne yaptığını kimse doğrulayamıyor "
+                        "(fltmc instances → geliştiricisini gör)";
+                f.fix = "fltmc instances | findstr /i " + i.id.substr(5) +
+                        " · doğrulayamıyorsan: sc stop " + i.id.substr(5) +
+                        " & sc config " + i.id.substr(5) + " start= disabled";
+                tally(r, f);
+            }
+        }
     }
 }
 
@@ -715,6 +829,7 @@ Result run(const std::shared_ptr<SystemSnapshot>& snap) {
     find_appx(snap, r);
     find_startups(snap, r);     // x5: başlangıç katmanı (Run/klasör/Winlogon)
     find_wmi(snap, r);          // x5: gizli WMI abonelik kanalı
+    find_infra(snap, r);        // x6: 7 altyapı ailesi (yakalama/kernel/mdm/lsp/dns/olay/sertifika)
     find_net(snap, r);
     find_wu(snap, r);
     find_thirdparty(snap, r);

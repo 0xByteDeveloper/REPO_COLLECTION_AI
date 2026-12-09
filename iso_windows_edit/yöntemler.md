@@ -608,6 +608,101 @@ Sysprep (`/generalize`) istenirse: `C:\Windows\System32\Sysprep\sysprep.exe /gen
 
 ---
 
+## 12E. x6 ALTYAPI KATMANI — 7 GİZLİ GÖZETİM AİLESİ (DB v2.2.0)
+
+> Kullanıcı sorusu: *"kernel wireshark, telemetri, driver, görev zamanlayıcı, başlatıcı,
+> services, svchost ve Microsoft'un/Google'ın kan emici izleyici portları + reklam için
+> kan emme yolları + GDID ve benzeri HER ŞEYİ tespit edecek yöntemler?"*
+> Cevap: x6'ya kadar 11 aile vardı; x6 ile 18 aileye çıktık — eksik kalan 7 gizli
+> gözetim ailesi tek katmanda (`db.infra` + `find_infra` + `infra_scan`).
+
+### 12E.1 Paket yakalama altyapısı (kind: capture — "wireshark sınıfı")
+- **npcap/npcap2/npf sürücüleri** (driverquery): Wireshark/nmap çekirdek ayağı — kuruluysa
+  HER arayüz dinlenebilir; kendin kurmadıysan İZLENİYORSUN → ŞÜPHELİ 7
+- **netsh trace aktif oturumu**: TÜM trafik ETL'ye yazılıyor (kurumsal gözetim klasiği) → KAN EMİCİ 10
+- **pktmon oturumu**: Windows'un gömülü paket izleyicisi çalışıyor → KAN EMİCİ 10
+- **NDIS-PacketCapture ETW oturumu** (logman -ets): sürücü-düzeyi yakalama → KAN EMİCİ 9
+- Dürüst model: kurcalanmamış vanilla'da DÖRDÜ de yok (TEMİZ raporu) — canlı makinede
+  belirdiğinde alarm. Wireshark KENDİN kurduysan BİLGİ olarak değerlendir.
+
+### 12E.2 Kernel minifilter katmanı (kind: minifilter — "kernel")
+- `fltmc filters` (admin) → tüm çekirdek filtreleri; admin yoksa DB-bilinen adların
+  `Services\<ad>\Instances` kayıt kontrolü
+- Sistem filtreleri (WdFilter/MsSecFlt/bindflt/luafv/wcifs/storqosflt/wfplwfs/vwififlt/
+  mrxsmb/mup/cldflt/rdyboost/FileCrypt) → BİLGİ (her dosya/ağ işlemini görürler ama sistem)
+- **DB-DIŞI filtre** → ŞÜPHELİ 6: "bu filtreden geçmeyen hiçbir dosya/ağ işlemi yok;
+  ne yaptığını kimse doğrulayamıyor"
+- AV/EDR izleme ayakları (klif/edr8w10/SymEFA/mfewfpk) → ŞÜPHELİ 6: izleme yazılımının
+  çekirdek ayağı — sen kurmadıysan araştır
+
+### 12E.3 MDM / kurumsal cihaz kaydı (kind: mdm)
+- **Enrollments** alt anahtarları: cihaz bir yönetim sunucusuna KAYITLI — Intune/okul:
+  uygulama listesi + konum + tarayıcı geçmişi + UZAKTAN SİLME → KAN EMİCİ 8
+  (MSA kaynaklı kayıt = Ayarlar eşitleme kanalı — demo vanilla'da dürüstçe VAR)
+- **CloudDomainJoin\TenantId** (Azure AD Join) → ŞÜPHELİ 7
+- **PolicyManager\current** (MDM ilke otoritesi) → ŞÜPHELİ 6
+
+### 12E.4 DLL enjeksiyon kanalları (kind: lsp)
+- **AppInit_DLLs**: doluysa DLL her sürece enjekte (casus yazılım klasiği) → KAN EMİCİ 10
+  ("enjekte" durumu); boş ama LoadAppInit_DLLs=1 → kanal açık → ŞÜPHELİ 5 (vanilla böyle gelir)
+- **LSA Security Packages**: varsayılan dışı paket = MİMİKATZ sınıfı → KAN EMİCİ 10
+- **Network Provider Order** / **Print Monitors** / **Winlogon Notify**: varsayılan dışı
+  giriş = izleme/enjeksiyon noktası → ŞÜPHELİ/KAN EMİCİ
+
+### 12E.5 DNS seviyesi izleme (kind: dns)
+- **NRPT (DnsPolicyConfig) kuralları**: belirli alan adları FARKLI DNS'e yönleniyor —
+  tarayıcıda görünmez, wireshark'ta sadece sunucu farkıyla belli olur → KAN EMİCİ 9
+- **DoH** (netsh dns show global): tüm DNS Cloudflare/Google'a → ŞÜPHELİ 6
+- **WPAD** (AutoDetect=1): her ağda proxy yayın — URL sızıntı kanalı → ŞÜPHELİ 5
+
+### 12E.6 Olay yönlendirme (kind: olay)
+- **WEC abonelikleri** (wecutil es): logların DIŞ sunucuya akışı → KAN EMİCİ 9
+- **Sysmon** (Sysmon64 servisi): derin süreç/ağ izleyici — kendin kurmadıysan biri
+  seni adli-düzeyde izliyor → ŞÜPHELİ 7
+
+### 12E.7 MITM sertifika altyapısı (kind: sertifika)
+- `certutil -store AuthRoot` içinde Zscaler/Fortinet/Palo Alto/Sophos/Forcepoint/
+  Blue Coat/SSL Inspection/MITM eşleşmesi → KAN EMİCİ 10: HTTPS trafiğin aradaki
+  proxy'de KIRILIYOR (ev PC'sinde asla olmamalı; okul/iş imzası)
+
+### 12E.8 x6 kimlik avı — GDID sınıfı 11 → 17
+- **SusClientId/SusClientIdValidation** (WU cihaz kimliği — her rapor paketinde gider) → rotate
+- **MediaPlayer PlayerID** (eski ama KALICI medya kimliği) → clear
+- **Edge/Chrome Local State** user_experience_metrics.client_id (tarayıcı parmak izi) → rotate
+- **Firefox datareporting client_id** → clear (kuruluysa)
+- **OneDrive Accounts\Personal\cid** (hesap/portal kimliği) → rotate
+- demo_absent bayrağı: Chrome/Firefox gibi "kurulursa olur" kimlikler dürüst vanilla
+  modelinde YOK sayılır (sahte kan emici sayısı üretmez)
+
+### 12E.9 x6 port bankası + ağ sınıflandırma
+- +FCM 5229/5230 (5228 bloklanınca buna düşer) · +WSD 3702 · +WinRM 5985/5986
+  (uzaktan komut kanalı — kapat) · +IPsec NAT-T 4500 · +PPTP 1723 → 43 port
+- netmon: **DoH sağlayıcıları** (dns.google/cloudflare-dns.com/1.1.1.1/8.8.8.8) ayrı
+  sınıf; **mtalk.google.com/fcm.googleapis** = FCM itme kanalı sınıfı
+
+### 12E.10 x6 başlangıç kanalları + motor düzeltmeleri
+- **UserInitMprLogonScript** (HKCU\Environment): Görev Yöneticisi'nde az aracın gördüğü
+  GİZLİ logon betiği → KAN EMİCİ (herhangi bir değer = kurcalama işareti)
+- **BootExecute** (Session Manager): guard = "autocheck autochk *" — token-sayı
+  karşılaştırması: fazla token = hijack (disk-check kılığındaki kalıcılık)
+- **Active Setup** StubPath: sistem dizini DIŞINDA olanlar DB-dışı ŞÜPHELİ
+- registry_scan: REG_MULTI_SZ/REG_EXPAND_SZ desteği (BootExecute/LSA probe'ları için);
+  0x içermeyen REG_SZ değerleri artık var sayılıyor (SusClientId gibi GUID değerleri
+  eskiden sessizce "yok" oluyordu)
+- demo_absent: DB girişi dürüst modelde yok sayılır (kimlik + başlangıç katmanları)
+- MARATON KORUMA YAMASI: iz_deep.py merge'i identifiers/ports/startup tablolarını
+  bilgi bankasıyla EZİYORDU (part 3, x6 girişleri 11 kimliğe geri döndü) → merge artık
+  bilinmeyen ekstraları KORUR + x6_apply.py idempotent yeniden uygular (çift güvenlik)
+
+### 12E.11 GOD döngüsü (x6)
+```
+bul --demo : 5.341 kan emici · 0/100   (vanilla: 18 aile açık)
+bul --temiz:     0 kan emici · 100/100  (GOD SSS TIER — TÜM KAN EMİCİLER KAPALI)
+kapat --dry : 5.349 adım (altyapı maddeleri: [altyapı] Enrollments/AppInit/WPAD/DoH...)
+```
+
+---
+
 ## 14. SÖZLÜK (kısa)
 
 - **KAN EMİCİ**: veri toplayıp dışarı gönderen bileşen (telemetri ailesi).
@@ -615,6 +710,13 @@ Sysprep (`/generalize`) istenirse: `C:\Windows\System32\Sysprep\sysprep.exe /gen
 - **ACL kilidi**: servisin `Start` değerini değiştirenlere izin reddi (WaaSMedicSvc panzehiri).
 - **Autologger**: boot'ta otomatik başlayan ETW oturumu kaydı (kernel toplayıcı).
 - **DODownloadMode=100**: Delivery Optimization'ı tamamen bypass eden değer.
+- **NRPT**: Ad Çözümleme Politikası Tablosu — belirli alan adlarını farklı DNS sunucusuna
+  yönlendiren gizli kural tablosu (DnsPolicyConfig).
+- **WEC**: Windows Olay Toplama — olay günlüklerini dış sunucuya aktaran abonelik sistemi.
+- **MITM kökü**: güvenilen kök sertifikalarına eklenmiş kurumsal dinleme sertifikası —
+  HTTPS trafiği aradaki proxy'de çözer (Zscaler/Fortinet ailesi).
+- **MDM kaydı**: cihazın bir yönetim sunucusuna (Intune/okul) kayıtlı olması — uygulama,
+  konum, tarayıcı geçmişi görme + uzaktan silme yetkisi kanalı.
 
 ---
 

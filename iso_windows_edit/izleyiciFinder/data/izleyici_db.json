@@ -1,7 +1,7 @@
 {
  "_meta": {
   "name": "IZLEYICI DB — kan emici bilgi bankası",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "izleyiciFinder: Windows'taki (ISO'suz, CANLI sistem) tum telemetri/kan emici ailelerinin tespit+kapatma bilgisi. Kaynak: 306.872 repo koleksiyonu (REPO_COLLECTION_AI/iso_windows_edit/repo_collection) + elle kureleme.",
   "categories": [
    "services",
@@ -16,10 +16,12 @@
    "net_classification"
   ],
   "deep_analysis": {
-   "repos_scanned": 15719,
-   "lines_scanned": 704943771,
-   "findings": 4004115
-  }
+   "repos_scanned": 25689,
+   "lines_scanned": 727433162,
+   "findings": 4009445
+  },
+  "x6": "altyapı katmanı: capture (paket yakalama — wireshark sınıfı) · minifilter (kernel dosya/ağ filtreleri) · mdm (kurumsal kayıt/izleme) · lsp (DLL enjeksiyon kanalları) · dns (NRPT/DoH/WPAD) · olay (WEC/Sysmon) · sertifika (MITM kökleri) — +SusClientId/PlayerID/Edge/Chrome/Firefox/OneDrive kimlikleri (GDID sınıfı) +5 port (FCM 5229/5230, WinRM 5985/5986, WSD 3702) +UserinitMprLogonScript/BootExecute başlangıç kanalları",
+  "infra_count": 35
  },
  "services": [
   {
@@ -7421,6 +7423,38 @@
    "display": "[derin] Outbound — topluluk tespiti (2 repo)",
    "family": "topluluk",
    "risk": "306k-repo derin analiz: 2 bağımsız projede kapatılıyor (ps-array)",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "name": "Computers",
+   "display": "[derin] Computers — topluluk tespiti (2 repo)",
+   "family": "topluluk",
+   "risk": "306k-repo derin analiz: 2 bağımsız projede kapatılıyor (ps-array)",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "name": "Groups",
+   "display": "[derin] Groups — topluluk tespiti (2 repo)",
+   "family": "topluluk",
+   "risk": "306k-repo derin analiz: 2 bağımsız projede kapatılıyor (ps-array)",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "name": "Resources",
+   "display": "[derin] Resources — topluluk tespiti (2 repo)",
+   "family": "topluluk",
+   "risk": "306k-repo derin analiz: 2 bağımsız projede kapatılıyor (ps-array)",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "name": "Set-StrictMode",
+   "display": "[derin] Set-StrictMode — topluluk tespiti (2 repo)",
+   "family": "topluluk",
+   "risk": "306k-repo derin analiz: 2 bağımsız projede kapatılıyor (ps-set)",
    "deep": true,
    "repos": 2
   }
@@ -18244,7 +18278,7 @@
    "good": "2",
    "cat": "gizlilik",
    "why": "Uygulamalara konum erişimi: 2=tamamen reddet (0=kullanıcı seçer)",
-   "repos": 115
+   "repos": 117
   },
   {
    "hive": "HKLM",
@@ -18282,7 +18316,7 @@
    "good": "1",
    "why": "Tüketici özellikleri (mağaza önerileri/bildirim reklamları) — grup ilkesi ana şalteri",
    "cat": "reklam",
-   "repos": 1041
+   "repos": 1048
   },
   {
    "hive": "HKLM",
@@ -18299,7 +18333,7 @@
    "good": "1",
    "cat": "reklam",
    "why": "Bulut kaynaklı 'içerik' enjeksiyonu (reklam)",
-   "repos": 289
+   "repos": 290
   },
   {
    "hive": "HKLM",
@@ -18330,7 +18364,7 @@
    "good": "0",
    "cat": "reklam",
    "why": "İzinsiz kurulan 'önerilen' uygulamalar (Candy Crush sınıfı) — sessiz kurulum reklamı",
-   "repos": 1021
+   "repos": 1027
   },
   {
    "hive": "HKCU",
@@ -18340,7 +18374,7 @@
    "good": "0",
    "why": "Reklam Kimliği (ADID/GDID kaynağı): uygulamalar bu kimlikle seni izler — Microsoft'un gizli takip mekanizması",
    "cat": "kimlik",
-   "repos": 1425
+   "repos": 1431
   },
   {
    "hive": "HKCU",
@@ -18357,7 +18391,7 @@
    "good": "1",
    "cat": "kimlik",
    "why": "Reklam Kimliği'ni politika düzeyinde öldürür (HKCU'yu ezer, geri dönmez)",
-   "repos": 1425
+   "repos": 1431
   },
   {
    "hive": "HKCU",
@@ -18367,7 +18401,7 @@
    "good": "0",
    "cat": "kimlik",
    "why": "Tanılama verisiyle 'kişiselleştirilmiş deneyim' = reklam hedefleme — kimliğe bağlanır",
-   "repos": 971
+   "repos": 976
   },
   {
    "hive": "HKCU",
@@ -18384,7 +18418,7 @@
    "good": "1",
    "why": "Mürekkep (el yazısı) örtük toplama — 1=kısıtla (dikkat: iyi değer 1)",
    "cat": "gizlilik",
-   "repos": 768
+   "repos": 771
   },
   {
    "hive": "HKCU",
@@ -18401,7 +18435,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Kişiselleştirme gizlilik ilkesi kabulü — geri çevir",
-   "repos": 582
+   "repos": 584
   },
   {
    "hive": "HKCU",
@@ -18411,7 +18445,7 @@
    "good": "0",
    "why": "Başlat menüsü araması Bing'e gider — her arama 'izleme' sinyali",
    "cat": "gizlilik",
-   "repos": 882
+   "repos": 884
   },
   {
    "hive": "HKCU",
@@ -18431,7 +18465,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Cortana ana şalteri — politika düzeyi",
-   "repos": 867
+   "repos": 869
   },
   {
    "hive": "HKLM",
@@ -18537,7 +18571,7 @@
    "good": "0",
    "why": "Zaman Çizelgesi/Etkinlik akışı — hangi dosyayı ne zaman açtığın Microsoft hesabına",
    "cat": "gizlilik",
-   "repos": 841
+   "repos": 845
   },
   {
    "hive": "HKLM",
@@ -18586,7 +18620,7 @@
    "good": "1",
    "cat": "gizlilik",
    "why": "Geri bildirim bildirimleri kapat",
-   "repos": 656
+   "repos": 657
   },
   {
    "hive": "HKCU",
@@ -18596,7 +18630,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Geri bildirim ('Bunu beğendin mi?') sıklığı — pop-up tacizi",
-   "repos": 746
+   "repos": 748
   },
   {
    "hive": "HKCU",
@@ -18606,7 +18640,7 @@
    "good": "0",
    "cat": "gizlilik",
    "why": "Geri bildirim pencere süresi",
-   "repos": 392
+   "repos": 393
   },
   {
    "hive": "HKLM",
@@ -18859,7 +18893,7 @@
    "family": "copilot",
    "risk": "derin analiz: 5 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 805,
+   "repos": 809,
    "cat": "gizlilik",
    "why": "Copilot şalteri — Bing'e bağlam gönderir"
   },
@@ -18883,7 +18917,7 @@
    "family": "cbm",
    "risk": "derin analiz: 4 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 893,
+   "repos": 897,
    "cat": "reklam",
    "why": "'İpucu' ve Windows deneyim önerileri — beyaz alan reklamı"
   },
@@ -18995,7 +19029,7 @@
    "family": "cbm",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 747,
+   "repos": 753,
    "cat": "reklam",
    "why": "Önceden kurulmuş mağaza önerileri (reklam anlaşmaları)"
   },
@@ -19162,7 +19196,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 3 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 462,
+   "repos": 463,
    "cat": "gizlilik",
    "why": "Konum sensörü — politika ana şalteri"
   },
@@ -19353,7 +19387,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 721,
+   "repos": 726,
    "cat": "reklam",
    "why": "OEM anlaşmalı çöp uygulamaları"
   },
@@ -19388,7 +19422,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 759,
+   "repos": 762,
    "cat": "gizlilik",
    "why": "Yazma örtük toplama — 1=kısıtla (dikkat: iyi değer 1)"
   },
@@ -19401,7 +19435,7 @@
    "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 324,
+   "repos": 325,
    "cat": "gizlilik",
    "why": "WiFi Sense — bilinen ağları kontaklarına/paylaşır (isim+sızıntı)"
   },
@@ -19722,7 +19756,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 1087,
+   "repos": 1092,
    "cat": "reklam",
    "why": "Bildirim/ sistem bölmesi 'önerileri' — Microsoft'un reklam alanı"
   },
@@ -19889,7 +19923,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 586,
+   "repos": 587,
    "cat": "gizlilik",
    "why": "Başlat menüsünde web aramasını öldürür — Bing'e giden sorgu kalmaz"
   },
@@ -20056,7 +20090,7 @@
    "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 307,
+   "repos": 308,
    "cat": "gizlilik",
    "why": "Hotspot raporlama — çevredeki ağları Microsoft'a bildirir"
   },
@@ -20311,7 +20345,7 @@
    "family": "copilot",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 669,
+   "repos": 672,
    "cat": "gizlilik",
    "why": "Copilot+ Recall: ekran görüntüsü + OCR analizini kapatır (yeni nesil kan emici)"
   },
@@ -21215,7 +21249,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 620,
+   "repos": 621,
    "cat": "reklam",
    "why": "Kilit ekranı reklam katmanı ('Windows'u deneyin' sınıfı)"
   },
@@ -22790,7 +22824,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 667,
+   "repos": 668,
    "cat": "reklam",
    "why": "Spotlight kilit ekranı — Microsoft'un günlük reklam panosu"
   },
@@ -24409,7 +24443,7 @@
    "family": "topluluk",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 308,
+   "repos": 311,
    "cat": "gizlilik",
    "why": "Dinamik arama kutusu (web önerileri — Bing sızıntısı)"
   },
@@ -34124,7 +34158,7 @@
    "family": "cbm",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
-   "repos": 241,
+   "repos": 242,
    "cat": "reklam",
    "why": "Hesap durumuna göre hedeflenen içerik/reklam"
   },
@@ -35932,7 +35966,7 @@
    "risk": "Bulut konuşma tanıma — mikrofon kaydı Microsoft'a gider",
    "why": "Bulut konuşma tanıma — mikrofon kaydı Microsoft'a gider",
    "deep": false,
-   "repos": 414
+   "repos": 415
   },
   {
    "hive": "HKCU",
@@ -35971,7 +36005,7 @@
    "risk": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
    "why": "Cihazımı Bul konum takibi (Microsoft hesabına rapor)",
    "deep": false,
-   "repos": 269
+   "repos": 270
   },
   {
    "hive": "HKLM",
@@ -38777,6 +38811,28 @@
    "type": "dword",
    "good": "1",
    "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKCU",
+   "path": "Software\\Sysinternals\\RamMap",
+   "value": "EulaAccepted",
+   "type": "dword",
+   "good": "1",
+   "family": "topluluk",
+   "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
+   "deep": true,
+   "repos": 2
+  },
+  {
+   "hive": "HKLM",
+   "path": "SOFTWARE\\Microsoft\\WcmSvc\\wifinetworkmanager\\config",
+   "value": "WiFISenseAllowed",
+   "type": "dword",
+   "good": "0",
+   "family": "telemetri",
    "risk": "derin analiz: 2 repo bu anahtarı düzenliyor",
    "deep": true,
    "repos": 2
@@ -58870,6 +58926,11 @@
    "name": "baslangic_temizle",
    "repos": 1,
    "hits": 1
+  },
+  {
+   "name": "wmi_abonelik_denetle",
+   "repos": 1,
+   "hits": 1
   }
  ],
  "identifiers": [
@@ -58964,6 +59025,59 @@
    "kind": "clear",
    "why": "Çalışan programların yükme desenlerini .pf dosyalarında tutar — hangi programın ne sıklıkla çalıştığının kanıtı; EnablePrefetcher=0 ile devre dışı kalır (önyükleme biraz yavaşlar).",
    "reset": "reg add \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters\" /v EnablePrefetcher /t REG_DWORD /d 0 /f & del /f /q C:\\Windows\\Prefetch\\*.pf"
+  },
+  {
+   "id": "susclientid",
+   "kind": "rotate",
+   "name": "SusClientId — Windows Update cihaz kimliği",
+   "key": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WindowsUpdate\\SusClientId",
+   "why": "WU'nun sana atadığı kalıcı kimlik — her güncelleme/yükleme raporunda gider; IP + donanım profiliyle eşleştirilir (GDID sınıfı)",
+   "reset": "net stop wuauserv & reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WindowsUpdate\" /v SusClientId /t REG_SZ /d \"\" /f & reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WindowsUpdate\" /v SusClientIdValidation /t REG_SZ /d \"\" /f & net start wuauserv  (yenisi üretilir)"
+  },
+  {
+   "id": "wmp_playerid",
+   "kind": "clear",
+   "name": "MediaPlayer PlayerID — medya oynatıcı kimliği",
+   "key": "HKCU\\Software\\Microsoft\\MediaPlayer\\PlayerID",
+   "why": "Eski WMP'nin anonim-iddialı ama KALICI kullanıcı kimliği — oynatma geçmişi CD/Microsoft'a bağlanır; klasik gizli iz (GDID sınıfı)",
+   "reset": "reg delete \"HKCU\\Software\\Microsoft\\MediaPlayer\" /v PlayerID /f  (yenisi üretilir)"
+  },
+  {
+   "id": "edge_metrics",
+   "kind": "rotate",
+   "where": "file",
+   "name": "Edge ölçüm client_id — tarayıcı telemetri kimliği",
+   "key": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Local State",
+   "why": "Edge'in user_experience_metrics.client_id'si — her açılışta/aramada Microsoft'a rapor gider; tarayıcı parmak izi (GDID sınıfı)",
+   "reset": "Edge kapat → %LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Local State içinde user_experience_metrics bloğunu sil (yenisi üretilir) veya edge://settings/privacy → Ölçümleri sıfırla"
+  },
+  {
+   "id": "chrome_metrics",
+   "kind": "rotate",
+   "where": "file",
+   "demo_absent": true,
+   "name": "Chrome ölçüm client_id — tarayıcı telemetri kimliği",
+   "key": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\Local State",
+   "why": "Chrome kuruluysa aynı mekanizma — client_id + variation seed'leri Google'a gider (GDID sınıfı; Chrome yoksa iz yok)",
+   "reset": "Chrome kapat → Local State içinden client_id alanlarını sil veya chrome://settings → Verileri sıfırla"
+  },
+  {
+   "id": "firefox_telemetry",
+   "kind": "clear",
+   "where": "file",
+   "demo_absent": true,
+   "name": "Firefox datareporting client_id — telemetri kimliği",
+   "key": "%APPDATA%\\Mozilla\\Firefox\\profiles.ini",
+   "why": "Firefox kuruluysa datareporting/state.json içindeki client_id — Mozilla telemetrisi (GDID sınıfı; Firefox yoksa iz yok)",
+   "reset": "about:telemetry → verileri temizle · about:preferences#privacy → Telemetri'yi kapat"
+  },
+  {
+   "id": "onedrive_cid",
+   "kind": "rotate",
+   "name": "OneDrive cid — hesap/portal kimliği",
+   "key": "HKCU\\Software\\Microsoft\\OneDrive\\Accounts\\Personal\\cid",
+   "why": "OneDrive hesap kimliği — dosya erişim/durum telemetrisiyle bağlanır; oturum açınca yeniden üretilir ama iz sürmeye yarar (GDID sınıfı)",
+   "reset": "OneDrive oturumu kapatıp açınca cid değişmez — kalıcı; hesabı kaldır (Ayarlar → Uygulamalar) izleri siler"
   }
  ],
  "ports": [
@@ -59053,7 +59167,7 @@
    "verdict": "hosts ile engelle",
    "close": "izleyici kapat planındaki hosts bloğu (0.0.0.0 vortex.data.microsoft.com ...)",
    "why": "TLS içinde tanılama verisi gider — süreç bazlı atıf: DiagTrack/svchost (izle modülü)",
-   "repos": 17
+   "repos": 18
   },
   {
    "port": "123",
@@ -59141,18 +59255,18 @@
    "repos": 11
   },
   {
-   "port": "5985",
+   "port": "80",
    "proto": "TCP/UDP",
    "service": "derin analiz",
    "cls": "DERİN-BLOK",
    "verdict": "izle",
    "close": "",
-   "why": "8 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
+   "why": "9 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
    "deep": true,
-   "repos": 8
+   "repos": 9
   },
   {
-   "port": "80",
+   "port": "5985",
    "proto": "TCP/UDP",
    "service": "derin analiz",
    "cls": "DERİN-BLOK",
@@ -59370,6 +59484,51 @@
    "why": "3 bağımsız repo bu portu güvenlik duvarıyla kapatıyor",
    "deep": true,
    "repos": 3
+  },
+  {
+   "port": "5229",
+   "proto": "TCP",
+   "service": "Google FCM alternatif (5228-5230 aralığı)",
+   "cls": "ÜÇÜNCÜ-PARTİ",
+   "verdict": "bilgi",
+   "close": "",
+   "why": "FCM için yedek port — 5228 bloklanınca buna düşer; Android/Phone Link köprüsü"
+  },
+  {
+   "port": "5230",
+   "proto": "TCP",
+   "service": "Google FCM alternatif (5228-5230 aralığı)",
+   "cls": "ÜÇÜNCÜ-PARTİ",
+   "verdict": "bilgi",
+   "close": "",
+   "why": "FCM üçüncü yedek portu — Google itme kanalının tamamı"
+  },
+  {
+   "port": "3702",
+   "proto": "UDP",
+   "service": "WSDAPI/FDResPub — WS-Discovery",
+   "cls": "KEŞİF",
+   "verdict": "kapatılabilir",
+   "close": "sc config fdPHost start= disabled & sc config FDResPub start= disabled",
+   "why": "Ağda cihaz/PC keşfi — 'Ağdaki cihazlar' özelliği; evde gereksiz yayın"
+  },
+  {
+   "port": "4500",
+   "proto": "UDP",
+   "service": "IPsec NAT-T (IKE ile tünel kurma)",
+   "cls": "TÜNEL",
+   "verdict": "bilgi",
+   "close": "",
+   "why": "VPN/IPsec tünelleri buradan geçer — kurumsal VPN varsa gerekli; değilse sessiz durur"
+  },
+  {
+   "port": "1723",
+   "proto": "TCP",
+   "service": "PPTP VPN (eski, kırılmış)",
+   "cls": "TÜNEL",
+   "verdict": "kapatılabilir",
+   "close": "sc config RemoteAccess start= disabled",
+   "why": "Kırılmış VPN protokolü — RAS servisi açıksa kapalı tut; modern VPN değil"
   }
  ],
  "wmi": [
@@ -59498,6 +59657,415 @@
    "verdict": "denetle",
    "why": "Kullanıcı başlatıcısı — userinit.exe'den sonra virgülle eklenen HER yol gizli başlangıç enjeksiyonudur",
    "close": "reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\" /v Userinit /t REG_SZ /d \"C:\\Windows\\system32\\userinit.exe,\" /f"
+  },
+  {
+   "id": "st_mprlogon",
+   "loc": "value",
+   "hive": "HKCU",
+   "demo_absent": true,
+   "path": "Environment",
+   "value": "UserInitMprLogonScript",
+   "verdict": "kapat",
+   "why": "GİZLİ logon betiği kanalı — Görev Yöneticisi'nde ÇOK AZ araç görür; herhangi bir değeri virüs/kurcalama işaretidir",
+   "close": "reg delete \"HKCU\\Environment\" /v UserInitMprLogonScript /f"
+  },
+  {
+   "id": "st_bootexecute",
+   "loc": "winlogon",
+   "hive": "HKLM",
+   "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager",
+   "value": "BootExecute",
+   "good": "autocheck autochk *",
+   "verdict": "izle",
+   "why": "Önyükleme komutu — varsayılanı 'autocheck autochk *'; fazlası disk-kontrol kılığına giren kalıcılık/shredder işaretidir",
+   "close": "reg add \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\" /v BootExecute /t REG_MULTI_SZ /d autocheck\\0autochk\\0* /f"
+  }
+ ],
+ "infra": [
+  {
+   "kind": "capture",
+   "id": "cap_npcap",
+   "name": "Npcap/Npcap2 çekirdek sürücüsü (Wireshark/nmap yakalama)",
+   "good": "yok",
+   "verdict": "ŞÜPHELİ",
+   "sev": 7,
+   "probe": "driver:npcap,npcap2,npf,nrd",
+   "why": "Wireshark'ın paket yakalama sürücüsü — kuruluysa HER arayüz trafiği yakalanabilir. Kendin kurmadıysan birileri senin ağını DİNLİYOR demektir",
+   "fix": "sc config npcap start= disabled (Wireshark kullanmıyorsan kaldır: 'Kaldırılan uygulamalar' → Npcap)"
+  },
+  {
+   "kind": "capture",
+   "id": "cap_netsh_trace",
+   "name": "netsh trace — kalıcı paket kayıt oturumu",
+   "good": "yok",
+   "verdict": "KAN_EMICI",
+   "sev": 10,
+   "probe": "cmd:netsh trace show status→Etkin|Enabled",
+   "why": "AKTİF izleme: TÜM ağ trafiğin ETL dosyasına yazılıyor — kurumsal gözetim/ajan klasiği; wireshark'ta görünmeyen sistem-düzeyi kayıt",
+   "fix": "netsh trace stop  (kayıt dosyasını bul: %windir%\\traces)"
+  },
+  {
+   "kind": "capture",
+   "id": "cap_pktmon",
+   "name": "pktmon — Windows paket izleyici oturumu",
+   "good": "yok",
+   "verdict": "KAN_EMICI",
+   "sev": 10,
+   "probe": "cmd:pktmon status→running|etkin",
+   "why": "Windows'un gömülü paket izleyicisi ÇALIŞIYOR — sen açmadıysan trafik biriktiriliyor (ETL→pcapng'e dökülebilir)",
+   "fix": "pktmon stop & pktmon filter remove"
+  },
+  {
+   "kind": "capture",
+   "id": "cap_ndis_etw",
+   "name": "NDIS-PacketCapture ETW oturumu (gömülü sniffing)",
+   "good": "yok",
+   "verdict": "KAN_EMICI",
+   "sev": 9,
+   "probe": "cmd:logman query -ets→NDIS-PacketCapture",
+   "why": "Microsoft-Windows-NDIS-PacketCapture sağlayıcısı AKTİF — sürücü-düzeyi paket yakalama; dışarıdan anlaşılması en zor yöntem",
+   "fix": "logman stop \"NDIS-PacketCapture\" -ets (oturum adını 'logman query -ets' ile gör)"
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_wdfilter",
+   "name": "WdFilter — Defender dosya filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:WdFilter",
+   "why": "Defender'ın çekirdek dosya filtresi — her dosya erişimini görür (sistem bileşeni; kapatmak korumayı düşürür)",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_mssecflt",
+   "name": "MsSecFlt — Defender ikinci filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:MsSecFlt",
+   "why": "Defender ailesinin ikinci filtresi — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_bindflt",
+   "name": "bindflt — bağlı dosya sistemi filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:bindflt",
+   "why": "Containers/Loose File Mount desteği — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_luafv",
+   "name": "luafv — UAC sanallaştırma filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:luafv",
+   "why": "UAC dosya sanallaştırma filtresi — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_wcifs",
+   "name": "wcifs — Windows container yalıtımı",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:wcifs",
+   "why": "Container görüntü dosya sistemi — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_storqosflt",
+   "name": "storqosflt — depolama QoS filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:storqosflt",
+   "why": "Depolama servis kalitesi filtresi — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "mdm",
+   "id": "mdm_enroll",
+   "name": "MDM/MSA cihaz kaydı (Enrollments)",
+   "good": "yok",
+   "verdict": "KAN_EMICI",
+   "sev": 8,
+   "probe": "key:HKLM\\SOFTWARE\\Microsoft\\Enrollments",
+   "why": "Cihaz bir yönetim sunucusuna KAYITLI — Intune/okul/şirket: kurulu uygulama listesi, konum, tarayıcı geçmişi görebilir, UZAKTAN SİLEBİLİR. MSA kaynaklıysa ayar eşitleme kanalıdır; kendin kaydetmediysen ARAŞTIR",
+   "fix": "Ayarlar → Hesaplar → İş ya da okul hesabı → Bağlantıyı kes · sonra: reg delete \"HKLM\\SOFTWARE\\Microsoft\\Enrollments\" /f (yedekle!)"
+  },
+  {
+   "kind": "mdm",
+   "id": "mdm_aadj",
+   "name": "Azure AD Join (CloudDomainJoin) — kurumsal dizine bağlı cihaz",
+   "good": "yok",
+   "verdict": "ŞÜPHELİ",
+   "sev": 7,
+   "probe": "key:HKLM\\SYSTEM\\CurrentControlSet\\Control\\CloudDomainJoin\\TenantId",
+   "why": "Cihaz bir Azure kiracısına BAĞLI — cihaz kimliği + uyumluluk durumu raporlanır; kurumsal izleme kanalı",
+   "fix": "Ayarlar → Hesaplar → İş ya da okul → cihaz kaydını kaldır (dsregcmd /leave)"
+  },
+  {
+   "kind": "mdm",
+   "id": "mdm_policy",
+   "name": "PolicyManager — MDM ilke otoritesi etkin",
+   "good": "yok",
+   "verdict": "ŞÜPHELİ",
+   "sev": 6,
+   "probe": "key:HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current",
+   "why": "Cihaza DIŞARIDAN ilke yazılıyor — hangi ilkelerin (telemetri/kamera/konum) kim tarafından belirlendiğini gösterir",
+   "fix": "dsregcmd /leave + Ayarlar → Hesaplar → kaydı kaldır"
+  },
+  {
+   "kind": "lsp",
+   "id": "lsp_appinit",
+   "name": "AppInit_DLLs — global DLL enjeksiyon kanalı",
+   "good": "kapalı",
+   "verdict": "ŞÜPHELİ",
+   "sev": 5,
+   "probe": "reg:HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Windows|AppInit_DLLs,LoadAppInit_DLLs",
+   "why": "AppInit_DLLs doluysa DLL'İN HER sürece enjekte edilir (klasik casus yazılım yöntemi). Boş ama kanal açıksa (LoadAppInit_DLLs=1) sıfır-gün kapısı demektir",
+   "fix": "reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Windows\" /v LoadAppInit_DLLs /t REG_DWORD /d 0 /f & reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Windows\" /v AppInit_DLLs /t REG_SZ /d \"\" /f & reg add \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Windows\" /v RequireSignedAppInit_DLLs /t REG_DWORD /d 1 /f"
+  },
+  {
+   "kind": "lsp",
+   "id": "lsp_lsa",
+   "name": "LSA Güvenlik Paketleri — kimlik kanalcıkları",
+   "good": "iyi",
+   "verdict": "KAN_EMICI",
+   "sev": 10,
+   "probe": "reg:HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa|Security Packages",
+   "why": "Her süreçte yülenen LSA eklentileri — fazlaysa (msv1_0, kerberos, wdigest, schannel, tspkg, pku2u, cloudap DIŞINDA) MİMİKATZ sınıfı kimlik avı işaretidir",
+   "fix": "reg add \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa\" /v \"Security Packages\" /t REG_MULTI_SZ /d kerberos\\0msv1_0\\0schannel\\0wdigest\\0tspkg\\0pku2u\\0cloudap /f (önce yedekle!)"
+  },
+  {
+   "kind": "lsp",
+   "id": "lsp_netprov",
+   "name": "Ağ Sağlayıcıları — kimlik doğrulama DLL'leri",
+   "good": "iyi",
+   "verdict": "ŞÜPHELİ",
+   "sev": 6,
+   "probe": "reg:HKLM\\SYSTEM\\CurrentControlSet\\Control\\NetworkProvider\\Order|ProviderOrder",
+   "why": "Her ağ oturum açılışında yülenen sağlayıcı DLL'leri — varsayılan dışı giriş (RDPNP, LanmanWorkstation, Web Client dışı) izleme/enjeksiyon noktasıdır",
+   "fix": "reg add \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\NetworkProvider\\Order\" /v ProviderOrder /t REG_SZ /d \"Microsoft Windows Network Provider,RDPNP,LanmanWorkstation,Web Client Network Provider\" /f (önce yedekle!)"
+  },
+  {
+   "kind": "lsp",
+   "id": "lsp_printmon",
+   "name": "Yazdırma İzleyicileri — çıktı kopyalama kanalı",
+   "good": "iyi",
+   "verdict": "ŞÜPHELİ",
+   "sev": 6,
+   "probe": "key:HKLM\\SYSTEM\\CurrentControlSet\\Control\\Print\\Monitors",
+   "why": "Yazdırma izleyicisi DLL'i YAZDIRDIĞIN HER BELGEYİ görebilir — varsayılan (Local Port, USB Monitor, WSD Port, Microsoft Shared Fax Monitor) dışı giriş kurumsal çıktı-kopyalama ya da casus yazılım işaretidir",
+   "fix": "yabancı izleyiciyi sil: reg delete \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\Print\\Monitors\\<ad>\" /f (önce printmanagement.msc'ten doğrula)"
+  },
+  {
+   "kind": "lsp",
+   "id": "lsp_wl_notify",
+   "name": "Winlogon Notify — oturum kancaları",
+   "good": "yok",
+   "verdict": "KAN_EMICI",
+   "sev": 8,
+   "probe": "key:HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\Notify",
+   "why": "Her oturum açılışında DLL yükleme kanca noktası — vanilla Windows'ta BOŞTUR; herhangi bir giriş klasik kalıcılık işaretidir",
+   "fix": "reg query ...\\Notify /s → yabancı DLL'i sil: reg delete \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\Notify\\<ad>\" /f"
+  },
+  {
+   "kind": "dns",
+   "id": "dns_nrpt",
+   "name": "NRPT kuralları — GİZLİ DNS yönlendirme",
+   "good": "yok",
+   "verdict": "KAN_EMICI",
+   "sev": 9,
+   "probe": "key:HKLM\\SYSTEM\\CurrentControlSet\\Services\\Dnscache\\Parameters\\DnsPolicyConfig",
+   "why": "Ad Çözümleme Politikası Tablosu kuralı: belirli alan adları FARKLI bir DNS sunucusuna yönleniyor (DirectAccess/kurumsal filtre) — tarayıcıda görünmez, wireshark'ta sadece DNS sunucusu farkıyla belli olur",
+   "fix": "PowerShell: Get-DnsClientNrptRule → her kural: Remove-DnsClientNrptRule -Force"
+  },
+  {
+   "kind": "dns",
+   "id": "dns_doh",
+   "name": "DoH — tüm DNS Cloudflare/Google'a",
+   "good": "kapalı",
+   "verdict": "ŞÜPHELİ",
+   "sev": 6,
+   "probe": "cmd:netsh dns show global→Etkin|Enabled",
+   "why": "DNS-over-HTTPS açıksa tüm ad çözümlemen üçüncü parti sağlayıcıya (Cloudflare/Google) gider — ISS yerine onlar gezinti haritanı görür",
+   "fix": "netsh dns set global doh=no"
+  },
+  {
+   "kind": "dns",
+   "id": "dns_wpad",
+   "name": "WPAD — otomatik proxy keşfi",
+   "good": "kapalı",
+   "verdict": "ŞÜPHELİ",
+   "sev": 5,
+   "probe": "reg:HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings|AutoDetect",
+   "why": "Her ağda 'proxy var mı?' diye yayın yapar — URL'lerin yabancı WPAD sunucusuna sızma kanalı (sahte WPAD = trafik yönetimi). Vanilla'da AÇIK gelir",
+   "fix": "reg add \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\" /v AutoDetect /t REG_DWORD /d 0 /f"
+  },
+  {
+   "kind": "olay",
+   "id": "evt_wec",
+   "name": "Windows Olay Yönlendirme (WEC) abonelikleri",
+   "good": "yok",
+   "verdict": "KAN_EMICI",
+   "sev": 9,
+   "probe": "cmd:wecutil es→(boş değilse)",
+   "why": "Olay günlüklerin DIŞ sunucuya AKTARILIYOR — SIEM/kurumsal gözetim imzası; kendi kurmadıysan birileri her log kaydını topluyor",
+   "fix": "wecutil es → her abonelik: wecutil ds <ad> (kendi kurulumun değilse)"
+  },
+  {
+   "kind": "olay",
+   "id": "evt_sysmon",
+   "name": "Sysmon — derin süreç/ağ olay izleyici",
+   "good": "yok",
+   "verdict": "ŞÜPHELİ",
+   "sev": 7,
+   "probe": "service:Sysmon64,Sysmon",
+   "why": "Her süreç/ağ/DLL olayını kaydeder (mavi-ekip aracı) — KENDİN kurmadıysan birileri seni adli-düzeyde İZLİYOR demektir",
+   "fix": "sysmon -u  (kendin kurmadıysan; yapılandırma: sysmon -c)"
+  },
+  {
+   "kind": "sertifika",
+   "id": "cert_mitm",
+   "name": "MITM kök sertifikaları (Zscaler/Fortinet/Sophos ailesi)",
+   "good": "yok",
+   "verdict": "KAN_EMICI",
+   "sev": 10,
+   "probe": "cmd:certutil -store AuthRoot→Zscaler|Fortinet|Palo Alto|Sophos|Forcepoint|Blue Coat|MITM",
+   "why": "Güvenilen köklerde KURUMSAL DİNLEME sertifikası varsa HTTPS trafiğin ARADAKİ PROXY'de kırılıyor — banka/parola 'şifreli' gitmez, kopyalanır. Okul/iş PC'si imidzası; ev PC'sinde ASLA olmamalı",
+   "fix": "certlm.msc → Güvenilen Kök Sertifika Yetkilileri → yabancı kökü kaldır (gerçekten kurumsal makineyse yöneticinle konuş)"
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_wfp",
+   "name": "wfplwfs — WFP hafif filtre katmanı",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:wfplwfs",
+   "why": "Windows Filtering Platform katmanı — Defender Firewall'un çekirdek ayağı; trafik politika noktası (sistem bileşeni)",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_vwififlt",
+   "name": "vwififlt — sanal Wi-Fi filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:vwififlt",
+   "why": "Sanal Wi-Fi (Mobile Hotspot) filtresi — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_mrxsmb",
+   "name": "mrxsmb — SMB redirector (ağ dosyası)",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:mrxsmb",
+   "why": "SMB ağ dosya erişimi redirector'u — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_mup",
+   "name": "mup — Çoklu sağlayıcı redirector",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:mup",
+   "why": "Çoklu sağlayıcı redirector — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_cldflt",
+   "name": "cldflt — Cloud Files — OneDrive placeholder filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:cldflt",
+   "why": "OneDrive bulut dosya placeholder'ları — sistem bileşeni (bulut eşitleme bağlı)",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_rdyboost",
+   "name": "rdyboost — ReadyBoost ön-yükleme filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:rdyboost",
+   "why": "ReadyBoost ön-yükleme filtresi — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_filecrypt",
+   "name": "FileCrypt — EFS şifreleme filtresi",
+   "good": "kurulu",
+   "verdict": "BILGI",
+   "sev": 0,
+   "probe": "minifilter:FileCrypt",
+   "why": "EFS dosya şifreleme filtresi — sistem bileşeni",
+   "fix": ""
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_klif",
+   "name": "klif — Kaspersky filtresi (izleme yazılımı çekirdek ayağı)",
+   "good": "yok",
+   "verdict": "ŞÜPHELİ",
+   "sev": 6,
+   "probe": "minifilter:klif",
+   "why": "Kaspersky dosya filtresi kurulu — tüm dosya/ağ işlemlerini İZLEYEN üçüncü parti çekirdek sürücüsü; sen kurmadıysan araştır",
+   "fix": "Kaldırılan uygulamalardan doğrula → sc config klif start= disabled"
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_eset",
+   "name": "edr8w10 — ESET filtresi (izleme yazılımı çekirdek ayağı)",
+   "good": "yok",
+   "verdict": "ŞÜPHELİ",
+   "sev": 6,
+   "probe": "minifilter:edr8w10",
+   "why": "ESET filtresi kurulu — tüm dosya/ağ işlemlerini İZLEYEN üçüncü parti çekirdek sürücüsü; sen kurmadıysan araştır",
+   "fix": "Kaldırılan uygulamalardan doğrula → sc config edr8w10 start= disabled"
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_symefa",
+   "name": "SymEFA — Symantec/Norton filtresi (izleme çekirdek ayağı)",
+   "good": "yok",
+   "verdict": "ŞÜPHELİ",
+   "sev": 6,
+   "probe": "minifilter:SymEFA",
+   "why": "Symantec/Norton filtresi kurulu — tüm dosya/ağ işlemlerini İZLEYEN üçüncü parti çekirdek sürücüsü",
+   "fix": "Kaldırılan uygulamalardan doğrula → sc config SymEFA start= disabled"
+  },
+  {
+   "kind": "minifilter",
+   "id": "mini_mfe",
+   "name": "mfewfpk — McAfee WFP filtresi (izleme çekirdek ayağı)",
+   "good": "yok",
+   "verdict": "ŞÜPHELİ",
+   "sev": 6,
+   "probe": "minifilter:mfewfpk",
+   "why": "McAfee WFP filtresi kurulu — ağ trafiğini İZLEYEN üçüncü parti çekirdek sürücüsü",
+   "fix": "Kaldırılan uygulamalardan doğrula → sc config mfewfpk start= disabled"
   }
  ]
 }

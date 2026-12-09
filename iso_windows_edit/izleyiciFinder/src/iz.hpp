@@ -277,6 +277,18 @@ struct WmiSnapshot {
     std::string cls, name;   // cls = sınıf adı, name = abonelik adı
 };
 
+// x6: ALTYAPI katmanı — 7 ailenin tek anlık görüntüsü:
+//   yakalama (paket yakalama altyapısı — wireshark sınıfı)
+//   minifilter (kernel dosya/ağ filtreleri) · mdm (kurumsal kayıt)
+//   lsp (DLL enjeksiyon kanalları) · dns (NRPT/DoH/WPAD)
+//   olay (WEC/Sysmon) · sertifika (MITM kökleri)
+struct InfraSnapshot {
+    std::string kind;    // yakalama | minifilter | mdm | lsp | dns | olay | sertifika
+    std::string id;      // db girişiyle eşleşir (cap_npcap, mini_wdfilter, mdm_enroll...)
+    std::string state;   // kurulu | aktif | açık | kapalı | yok | iyi | fazlası | enjekte
+    std::string extra;   // ek bilgi (kural sayısı, CA adı, fazla paket adı...)
+};
+
 struct WuState {
     bool wuauserv_disabled = false, wuauserv_running = false;
     bool waasmedic_disabled = false, waasmedic_running = false;
@@ -302,6 +314,7 @@ public:
     virtual WuState wu_state() const = 0;
     virtual std::vector<StartupSnapshot> startup_entries() const = 0;   // x5: başlangıç katmanı
     virtual std::vector<WmiSnapshot> wmi_subscriptions() const = 0;     // x5: gizli abonelik kanalı
+    virtual std::vector<InfraSnapshot> infra_scan() const = 0;          // x6: 7 altyapı ailesi
     virtual bool is_admin() const = 0;
 };
 
@@ -315,6 +328,7 @@ struct Db {
     std::vector<JsonPtr> appx_pkgs, processes;   // derin analiz girişleri
     std::vector<JsonPtr> identifiers, ports;     // x4: GDID/kimlik bankası + port bankası
     std::vector<JsonPtr> startup, wmi;           // x5: başlangıç + WMI abonelik katmanı
+    std::vector<JsonPtr> infra;                  // x6: altyapı katmanı (7 aile)
     JsonPtr domains, wu_res, thirdparty, svchost_groups;
     std::string error;
     bool load(const fs::path& json_path);   // gömülü dizge veya dosya

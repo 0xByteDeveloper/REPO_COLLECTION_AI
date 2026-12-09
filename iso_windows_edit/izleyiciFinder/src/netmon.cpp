@@ -123,6 +123,14 @@ std::string classify_remote(const std::string& host_or_ip) {
     if (util::contains(host, "github") || util::contains(host, "gitlab") ||
         util::contains(host, "steam") || util::contains(host, "cloudflare"))
         return "temiz";
+    // 3c) x6: DoH sağlayıcıları — tüm DNS üçüncü partiye akıyor
+    if (util::contains(host, "dns.google") || util::contains(host, "cloudflare-dns.com") ||
+        host == "1.1.1.1" || host == "1.0.0.1" || host == "8.8.8.8" || host == "8.8.4.4" ||
+        util::contains(host, "dns.quad9.net") || util::contains(host, "doh."))
+        return "DoH — DNS sağlayıcısı tüm gezintini görüyor (netsh dns set global doh=no)";
+    // 3d) x6: FCM itme kanalı uçları (5228-5230 ailesi)
+    if (util::contains(host, "mtalk.google.com") || util::contains(host, "fcm.googleapis"))
+        return "Google FCM — itme kanalı (Phone Link/Android köprüsü)";
     // 4) bilinmeyen
     return "BİLİNMİYEN";
 }
