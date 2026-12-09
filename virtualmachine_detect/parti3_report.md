@@ -1,30 +1,30 @@
 # Parti 3 Raporu (repo 4001-6000) + D3 Turu
 
-> Durum: ARA — işlenen toplam 5106/60.676, Parti-3 dilim bulgulu repo 346 (ara okuma)
+> Durum: FINAL — işlenen toplam 6009/60.676, Parti-3 dilim bulgulu repo 607 (ara okuma)
 
 ## Segment istatistikleri
 
 | Ölçüm | Değer |
 | --- | --- |
-| İşlenen toplam (havuz) | 5106 / 60.676 |
-| Parti-3 dilim işlenen | 1106 |
-| Parti-3 bulgulu repo | 346 |
+| İşlenen toplam (havuz) | 6009 / 60.676 |
+| Parti-3 dilim işlenen | 2009 |
+| Parti-3 bulgulu repo | 607 |
 | Aile kapsamı (bulgulu) | 17 |
-| Korunan kaynak | 3.0 MB (%80 disk kuralı) |
-| Son repo | vrtbl/passerine |
+| Korunan kaynak | 0.0 MB (%80 disk kuralı) |
+| Son repo | Bleachh/Test |
 
 ### Aile dağılımı (aile → bulgulu repo sayısı)
 
 | Aile | Bulgulu repo |
 | --- | --- |
-| HWID/parmak izi değiştirme (spoof tarafı) | 167 |
-| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 152 |
-| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 88 |
-| Sanal disk/BIOS model dizileri | 56 |
-| Süreç/pencere sayımı | 54 |
-| VM/korumalı bölge karakter dizileri | 44 |
-| CPUID hypervisor yaprağı (0x40000000-03) | 33 |
-| RDTSC zamanlama taraması | 26 |
+| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 301 |
+| HWID/parmak izi değiştirme (spoof tarafı) | 279 |
+| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 142 |
+| VM/korumalı bölge karakter dizileri | 96 |
+| Sanal disk/BIOS model dizileri | 92 |
+| Süreç/pencere sayımı | 82 |
+| CPUID hypervisor yaprağı (0x40000000-03) | 65 |
+| Anti-debug yoldaşları (IsDebuggerPresent/NtQIP) | 51 |
 
 ### En zengin repolar (≥5 aile)
 

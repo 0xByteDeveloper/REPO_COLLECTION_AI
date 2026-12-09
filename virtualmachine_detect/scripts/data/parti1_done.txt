@@ -6007,3 +6007,10 @@ syd3h/anticheat
 Blocknova123/AntiCheat
 Anyelo120/CatAC-core
 Bleachh/Test
+alpersenturk42-afk/Minecraft-AntiCheat
+AstralStalyer/LonAntiCheat
+coolkidddddd/Anticheat-finder
+vextrawx/license
+123111123/anticheat
+GAMERcoder006/QW50aUNoZWF0X0FSQ19YX0dpdEh1Yl9SZXBvc2l0b3J5
+Jeromebro06/Anvil-Anticheat
