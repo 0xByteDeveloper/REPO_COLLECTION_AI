@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 20:40:29 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 20:50:44 (otomatik — her 10 dk)
 
 - **Taranan repo:** 9,158 / 70,864 (%12.9)
 - **Bekleyen:** 61,561
@@ -44,11 +44,11 @@
 
 ## Push döngüsü
 
-- ` MMORPG_Clientless_Cheat/research_data/loop.db      | Bin 38948864 -> 39903232 bytes`
-- ` virtualmachine_detect/PROGRESS.md                  |  12 +-`
-- ` virtualmachine_detect/scripts/data/parti1_done.txt | 428 +++++++++++++++++++++`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt |  77 ++++++++`
+- ` .../scripts/data/parti1_findings.jsonl             |  70 ++++++++`
 - ` .../scripts/data/parti1_status.json                |   2 +-`
-- ` 9 files changed, 530 insertions(+), 94 deletions(-)`
+- ` 12 files changed, 316 insertions(+), 108 deletions(-)`
+- ` create mode 100644 virtualmachine_detect/parti4_report.md`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
