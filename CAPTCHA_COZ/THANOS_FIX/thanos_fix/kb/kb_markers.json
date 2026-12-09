@@ -4,7 +4,7 @@
    "ddddocr",
    "DdddOcr"
   ],
-  "evidence_repos": 104,
+  "evidence_repos": 105,
   "example_repos": [
    "NaiboWang/EasySpider",
    "sml2h3/ddddocr",
@@ -20,7 +20,7 @@
    "gt.js",
    "\u6781\u9a8c"
   ],
-  "evidence_repos": 324,
+  "evidence_repos": 325,
   "example_repos": [
    "Yuan1z0825/nature-skills",
    "Jack-Cherish/python-spider",
@@ -35,7 +35,7 @@
    "funcaptcha",
    "arkoselabs"
   ],
-  "evidence_repos": 178,
+  "evidence_repos": 179,
   "example_repos": [
    "sml2h3/ddddocr",
    "3441293738/creatorhub",
@@ -81,7 +81,7 @@
    "visid_incap",
    "incap_ses"
   ],
-  "evidence_repos": 178,
+  "evidence_repos": 179,
   "example_repos": [
    "D4Vinci/Scrapling",
    "soxoj/maigret",
@@ -126,7 +126,7 @@
    "cf-turnstile",
    "turnstile.js"
   ],
-  "evidence_repos": 612,
+  "evidence_repos": 613,
   "example_repos": [
    "D4Vinci/Scrapling",
    "Yuan1z0825/nature-skills",
@@ -211,7 +211,7 @@
   "markers": [
    "altcha"
   ],
-  "evidence_repos": 122,
+  "evidence_repos": 123,
   "example_repos": [
    "dromara/Sa-Token",
    "HIllya51/LunaTranslator",
@@ -226,7 +226,7 @@
    "dxsecurity",
    "r3f"
   ],
-  "evidence_repos": 668,
+  "evidence_repos": 674,
   "example_repos": [
    "WallBreaker2/op",
    "itwanger/PaiAgent",
@@ -241,7 +241,7 @@
    "bmak",
    "akamai"
   ],
-  "evidence_repos": 444,
+  "evidence_repos": 446,
   "example_repos": [
    "TencentCloud/tencentcloud-sdk-go",
    "dr-dumpling/PaperSearch",
@@ -269,7 +269,7 @@
    "yundun",
    "\u4e91\u76fe"
   ],
-  "evidence_repos": 68,
+  "evidence_repos": 70,
   "example_repos": [
    "owl234/ARL-Next",
    "INotGreen/SharpScan",
@@ -352,7 +352,7 @@
    "geetest-v4",
    "gt4"
   ],
-  "evidence_repos": 702,
+  "evidence_repos": 709,
   "example_repos": [
    "78778443/xssplatform",
    "yeximm/Access_wechat_article",
@@ -503,7 +503,7 @@
    "jigsaw",
    "\u6ed1\u5757"
   ],
-  "evidence_repos": 1757,
+  "evidence_repos": 1765,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -518,7 +518,7 @@
    "\u6587\u5b57\u70b9\u9009",
    "click-captcha"
   ],
-  "evidence_repos": 1096,
+  "evidence_repos": 1101,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -627,7 +627,7 @@
    "get_encrypted_password",
    "getEncryptedPassword"
   ],
-  "evidence_repos": 73,
+  "evidence_repos": 75,
   "example_repos": [],
   "source": "func-name mining (Vn+1)"
  },
