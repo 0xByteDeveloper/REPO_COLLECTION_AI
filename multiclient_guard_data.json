@@ -1,5 +1,5 @@
 {
- "total": 182573,
+ "total": 187066,
  "queries": [
   {
    "job": 34,
@@ -1002,6 +1002,15 @@
    "fetched_at": "2026-12-09 01:14"
   },
   {
+   "job": 40,
+   "cat": "cheat",
+   "q": "hack stars:0 language:C#",
+   "sort": "best",
+   "total_count": 12994,
+   "n": 1000,
+   "fetched_at": "2026-12-09 17:03"
+  },
+  {
    "job": 38,
    "cat": "cheat",
    "q": "trainer stars:0 pushed:2021-01-01..2021-12-31",
@@ -1382,6 +1391,15 @@
    "fetched_at": "2026-12-09 01:15"
   },
   {
+   "job": 40,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:C++",
+   "sort": "best",
+   "total_count": 4527,
+   "n": 1000,
+   "fetched_at": "2026-12-09 17:08"
+  },
+  {
    "job": 37,
    "cat": "cheat",
    "q": "hack stars:0 pushed:2025-01-01..2025-03-31",
@@ -1488,6 +1506,15 @@
    "total_count": 6686,
    "n": 500,
    "fetched_at": "2026-12-09 11:29"
+  },
+  {
+   "job": 40,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Ruby",
+   "sort": "best",
+   "total_count": 324,
+   "n": 324,
+   "fetched_at": "2026-12-09 17:06"
   },
   {
    "job": 23,
@@ -1717,6 +1744,15 @@
    "detail": 174,
    "basic": 0,
    "fetched_at": "2026-12-09 10:30"
+  },
+  {
+   "job": 40,
+   "cat": "cheat",
+   "q": "hack stars:0 language:Go",
+   "sort": "best",
+   "total_count": 4543,
+   "n": 500,
+   "fetched_at": "2026-12-09 17:06"
   },
   {
    "job": 14,
@@ -3129,6 +3165,15 @@
    "total_count": 10101,
    "n": 1000,
    "fetched_at": "2026-12-09 16:23"
+  },
+  {
+   "job": 40,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Swift",
+   "sort": "best",
+   "total_count": 190,
+   "n": 190,
+   "fetched_at": "2026-12-09 17:06"
   },
   {
    "job": 13,
@@ -4629,6 +4674,15 @@
    "fetched_at": "2026-12-09 12:35"
   },
   {
+   "job": 40,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Kotlin",
+   "sort": "best",
+   "total_count": 259,
+   "n": 259,
+   "fetched_at": "2026-12-09 17:06"
+  },
+  {
    "job": 24,
    "cat": "cheat",
    "q": "triggerbot pushed:>=2025-01-01",
@@ -5036,6 +5090,15 @@
    "total_count": 123,
    "n": 123,
    "fetched_at": "2026-12-09 01:58"
+  },
+  {
+   "job": 40,
+   "cat": "cheat",
+   "q": "hack stars:0 language:Java",
+   "sort": "best",
+   "total_count": 40233,
+   "n": 1000,
+   "fetched_at": "2026-12-09 17:04"
   },
   {
    "job": 36,
@@ -6549,6 +6612,15 @@
    "fetched_at": "2026-12-08 20:53"
   },
   {
+   "job": 40,
+   "cat": "cheat",
+   "q": "hack stars:0 language:Rust",
+   "sort": "best",
+   "total_count": 1999,
+   "n": 500,
+   "fetched_at": "2026-12-09 17:05"
+  },
+  {
    "job": 26,
    "cat": "cheat",
    "q": "cs2 external",
@@ -7046,6 +7118,15 @@
    "total_count": 32,
    "n": 32,
    "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 40,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:C#",
+   "sort": "best",
+   "total_count": 4486,
+   "n": 1000,
+   "fetched_at": "2026-12-09 17:09"
   },
   {
    "job": 15,
@@ -7784,23 +7865,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 46400,
-   "bytes": 25359198
+   "repos": 46578,
+   "bytes": 25359300
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 49479,
-   "bytes": 25416286
+   "repos": 49752,
+   "bytes": 25415447
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 52360,
-   "bytes": 25321524
+   "repos": 52751,
+   "bytes": 25503797
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 34334,
-   "bytes": 16863119
+   "repos": 37985,
+   "bytes": 18556430
   }
  ]
 }
