@@ -1,6 +1,6 @@
 # guided - multiclient_guard Gorev Dosyasi (REPO_COLLECTION_AI)
 
-> Bu dosya "ne yaptik / ne yapacagiz" kaydidir. Koleksiyonun kendisi: `multiclient_guard.md` (139.209 repo). Ilk taramanin dondurulmus hali: `firstscan.md`.
+> Bu dosya "ne yaptik / ne yapacagiz" kaydidir. Koleksiyonun kendisi: `multiclient_guard.md` (187.532 repo). Ilk taramanin dondurulmus hali: `firstscan.md`.
 > Hedef repo: https://github.com/0xByteDeveloper/REPO_COLLECTION_AI (main branch)
 
 ## 1) Gorevin tanimi
@@ -160,11 +160,13 @@ Talimat: dongu devam ("indir -> analiz et -> isle") + "her 10 dakikada bir githu
 | is25/26/29/30/31/36 kalani | 13 buyuk sorgu (trainer stars:0 ceyrek/yil bantlari 23-29 bin eslesme, bypass stars:0 pushed:>=2025 21.148, roblox script stars:0 pushed:>=2026 9.165, mod menu/script hub/spoofer/cheat menu pushed:>=2026...) -> PLAN is1-36 TAMAMEN bitti (780 state kaydi) | tamam |
 | katalog derlemesi | oturum 5 sonunda cekilmis ama DERLENMEMIS is29-36 dosyalari (153 sorgu) + oturum 6'nin 13 sorgusu islendi -> build_md | tamam |
 
-**Sonuc: katalog 85.036 -> 139.209 benzersiz repo (+54.173)** (alan-ilgili kuratasyon: 38.132 -> 56.675; AI isaretli: 6.645 -> 8.898; sorgu: 611 -> 777; multiclient_guard.md 147.519 satir / 25,2MB). Dongu toplami: 6 oturum / 777 sorgu / 139.209 tekil repo; firstscan.md (17.246) dokunulmadan korundu; kalan hedef ~361k.
+**Sonuc: katalog 85.036 -> 187.532 benzersiz repo (+102.496)** (alan-ilgili kuratasyon: 38.132 -> 68.403; AI isaretli: 6.645 -> 10.625; sorgu: 611 -> 862; multiclient_guard.md 196.193 satir / 32,9MB). Dongu toplami: 6 oturum / 862 sorgu / 187.532 tekil repo; firstscan.md (17.246) dokunulmadan korundu; kalan hedef ~313k.
+
+**is37-40 hacim turlari (oturum 6'un ikinci yarisi):** arka plan fetch (checkpoint'li) + her ~10 dakikada bir derle/parcala/push cadence'i ile calisti. hack evreni ceyrekleri (2025-2026): her dilim 31-71k eslesme; esp stars:0 yillik dilimler 9-127k; dil caprazlari (hack stars:0 language:Java = 40.233). 68+29 sorgu is37-40 icin islendi; oturum 6 toplaminda 251 sorgu dosyasi islendi ve 102.496 repo ilk kez kesfedildi.
 
 **Oturum 6 evren olcumleri (500k yolu):** hack stars:0 = 875.125 eslesme, esp stars:0 = 305.509, trainer stars:0 = 266.245, trainer pushed:>=2025 = 199.087, hack pushed:>=2024 = 548.045, alt account README code-search = 1,9M, mod menu README = 1,55M. Bu dev evrenlerin ceyrek/yil/dil dilimleri is37-40'in yakitidir.
 
-**Push durumu:** tum teslimatlar GitHub'ta (multiclient_guard.md, guided.md, manifest + 3 veri parcasi). Bundan sonraki her dongu turu sonunda `push_all.py` calisir (10 dk ritmi).
+**Push durumu:** tum teslimatlar GitHub'ta (multiclient_guard.md 32,9MB, guided.md, manifest + 4 veri parcasi). Bundan sonraki her dongu turu sonunda `push_all.py` calisir (10 dk ritmi).
 
 ## 3) Yontem haritasi (hangi repodan ne ogreniyoruz)
 
@@ -249,7 +251,7 @@ On derece: once M1+M2+M3 (sunucu tarafinda multiclient engelleme cekirdegi), son
 
 ## 5) 500k olcekleme plani (matematik ve yol)
 
-**Gozlem:** oturum 1: 95 sorgu -> 17.246 repo; oturum 2: +62 -> 28.588; oturum 3: +109 -> 46.774; oturum 4: +126 -> 61.937; oturum 5: +219 -> 85.036; oturum 6: +166 -> 139.209 (oturum basina ort. ~15-23k yeni repo). Kalan ~361k icin dev evrenlerin (hack/esp/trainer/cheat stars:0...) yil x ceyrek x dil dilimleri acilir (is37-40).
+**Gozlem:** oturum 1: 95 sorgu -> 17.246 repo; oturum 2: +62 -> 28.588; oturum 3: +109 -> 46.774; oturum 4: +126 -> 61.937; oturum 5: +219 -> 85.036; oturum 6: +251 -> 187.532. Kalan ~313k icin dev evrenlerin (hack stars:0 pushed:>=2020 = 737k, esp stars:0 2026 = 127k...) ceyrek x dil x yildiz caprazlari acilir (is41-44).
 
 **API gercekleri:**
 - Oturumlu: 30 istek/dk -> 43.200 istek/gun; sayfa basina 100 repo -> teorik ~4.3M kayit/gun tarama (dedupe sonrasi ~1-2M tekil).
@@ -265,11 +267,11 @@ On derece: once M1+M2+M3 (sunucu tarafinda multiclient engelleme cekirdegi), son
 - is19-21 + is23: TAMAMLANDI (oturum 4: 126 sorgu / 15.163 yeni repo)
 - is22 + is24-28: TAMAMLANDI (oturum 5: 219 sorgu / 23.099 yeni repo; code search oturumsuz calisti)
 - is29-31 + is34-36: TAMAMLANDI (oturum 6: 13 kalan sorgu + oturum 5'in derlenmemis dosyalari -> katalog 139.209)
-- is37: hack evreni tam dilimleme (hack stars:0/stars:1..10 x 2020-2026 yil bantlari x ceyrekler)
-- is38: cheat/esp/trainer/injector/undetected evrenlerinin yil-ceyrek pencereleri (stars:0/1..10 bantlari)
-- is39: bypass/mod menu/script hub/roblox script/executor kalan ceyrek-yil caprazlari
-- is40: hack/cheat/trainer x dil caprazlari 2. dalga (C++/C#/Python/Lua/JS/Java/Rust/Go/C/HTML)
-- is41+: md katalog 40MB'i asarsa md parcalama (md_shards/), code search 2. dalga, users 3. dalga - dongu protokolu her turda: fetch -> analiz -> katalog/guided yenile -> push_all (10 dk ritmi)
+- is37-40: TAMAMLANDI (oturum 6: hack/esp/trainer/cheat/injector/undetected/bypass/mod menu/script hub/roblox/game hack yil-ceyrek-dil dilimleri + dil caprazlari 2. dalga -> katalog 187.532)
+- is41: md katalog parcalama hazirligi (md 33MB; 500k'da ~90MB olacak -> Contents API siniri asilmadan md_shards/ tasarimi) + aimbot/wallhack/triggerbot/esp yildiz-yil kalan dilimleri
+- is42: yeni evren anahtarları 3. dalga (script executor, gameguard, anti recoil, macro/logitech, byfron, hvh, offset, sig scan...)
+- is43: code search 2. dalga (yeni anahtar bankasi filename:README.md) + users 3. dalga
+- is44+: dev evrenlerin ceyrek x dil caprazlari (hack/esp/trainer stars:0 language:X x yil bantlari) - dongu protokolu her turda: fetch -> analiz -> katalog/guided yenile -> push_all (10 dk ritmi)
 
 **Devat komutu (dongu, her tur):**
 ```
@@ -288,7 +290,7 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 - Oturum 3 (sinirsiz dongu, is13-18): 109 sorgu / 18.186 yeni repo; toplam 266 sorgu / 46.774 repo. Ayni 4 dosya tekrar push edildi.
 - Oturum 4 (kendi-kendini-donguye-alma, is19-23): 126 sorgu / 15.163 yeni repo; toplam 392 sorgu / 61.937 repo. Cekim oturumsuz API ile (token sandbox yenilenince kayboldu) -> PUSH BEKLIYOR.
 - Oturum 5 (dongu devam turu, is22+is24-28): 219 sorgu / 23.099 yeni repo; toplam 611 sorgu / 85.036 repo (alan-ilgili 38.132; AI isaretli 6.645). Kullanicinin yeni gonderdigi token 401 dondurdu -> PUSH YINE BEKLIYOR: 3 dosya lokal hazir.
-- Oturum 6 (10 dakikalik push dongusu, PLAN 1-36 tamamlama): token yeniden gecerli geldi -> tum bekleyen push'lar gonderildi; buyuk JSON (53-83MB) Contents+Blobs API sinirlarini asti -> veri seti data_shards/ parcalari + manifest olarak push edilir (push_all.py; degismeyen dosya blob-sha ile atlanir). Katalog 85.036 -> 139.209 repo (777 sorgu; alan-ilgili 56.675; AI isaretli 8.898).
+- Oturum 6 (10 dakikalik push dongusu, PLAN 1-40 tamamlama): token yeniden gecerli geldi -> tum bekleyen push'lar gonderildi; buyuk JSON (53-110MB) Contents+Blobs API sinirlarini asti -> veri seti data_shards/ parcalari + manifest olarak push edilir (push_all.py; degismeyen dosya blob-sha ile atlanir). Katalog 85.036 -> 187.532 repo (862 sorgu; alan-ilgili 68.403; AI isaretli 10.625). Dongu boyunca ~12 cadence push'u yapildi (~10 dk'da bir).
 - Etik cerceve: koleksiyon **savunma amacli** arastirmadir; bypass repolari saldiri yuzeyini anlamak icin kataloglanir, kullanilmaz.
 - Hicbir dosyada token/anahtar bulunmaz; sızıntı kontrolu yapildi (`github_pat` aramasi = 0 sonuc).
 
@@ -296,10 +298,10 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 
 | Dosya | Icerik |
 |---|---|
-| `multiclient_guard.md` | Ana katalog (139.209 repo; kuratasyon + ham liste + istatistik; 6 oturum birlesik) |
+| `multiclient_guard.md` | Ana katalog (187.532 repo; kuratasyon + ham liste + istatistik; 6 oturum birlesik) |
 | `firstscan.md` | Ilk taramanin dondurulmus snapshot'u (17.246 repo; is11; guncellenmez) |
-| `multiclient_guard_data.json` | Ham veri seti (777 sorgu; lokal tam kopya 83MB; GitHub'da kucuk MANIFEST olarak durur) |
-| `data_shards/multiclient_guard_data_part01-03.json` | Veri seti parcalari (her ~25MB; GitHub dosya boyut siniri nedeniyle parcali push) |
+| `multiclient_guard_data.json` | Ham veri seti (862 sorgu; lokal tam kopya 110MB; GitHub'da kucuk MANIFEST olarak durur) |
+| `data_shards/multiclient_guard_data_part01-04.json` | Veri seti parcalari (her ~25MB; GitHub dosya boyut siniri nedeniyle parcali push) |
 | `guided.md` | Bu dosya: gorev, yontem haritasi, mimari, olcekleme plani |
 | `scripts/fetch_repos.py` | Fetch pipeline (job 1-28 plani, checkpoint; 5xx yeniden-denetim oturum 4'te eklendi) |
 | `scripts/build_md.py` | Katalog uretici (11 kategori; cheat kategorisi oturum 2'de eklendi) |
@@ -313,6 +315,6 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 | `scripts/update_guided.py` / `update_guided3.py` / `update_guided4.py` | guided.md kontrollu guncelleyicileri |
 | `scripts/push_all.py` | 10 dk'lik push dongusu (md+guided+manifest+parcalar; degismeyen dosya blob-sha ile atlanir) |
 | `scripts/shard_data.py` | Veri setini ~25MB parcalara bolen betik |
-| `scripts/analyze_v6.py` | Oturum 6 ilk-kez-kesilen analizi |
-| `scripts/data/raw/*.json` | Sorgu-basina ham sonuclar (777 dosya) |
-| `scripts/data/state.json` | Checkpoint (780 sorgu kaydi) |
+| `scripts/analyze_v6.py` / `analyze_v6_final.py` | Oturum 6 ilk-kez-kesilen analizi (final: jobs 29-40) |
+| `scripts/data/raw/*.json` | Sorgu-basina ham sonuclar (862 dosya) |
+| `scripts/data/state.json` | Checkpoint (865 sorgu kaydi) |
