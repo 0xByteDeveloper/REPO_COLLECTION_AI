@@ -210,7 +210,7 @@ bool write_all(const find::Result& r, const closer::Plan& plan, const fs::path& 
             f << "<li><code>" << it.cmd << "</code><br><span class=\"muted\">"
               << it.explain << "</span></li>";
         f << "</ol><p class=\"muted\">izleyiciFinder — REPO_COLLECTION_AI/iso_windows_edit/izleyiciFinder · "
-          << "bilgi bankası: 306.872 repo koleksiyonu</p></body></html>";
+          << "bilgi bankası: 211.351 repo taraması (x9.1 birleşik) · 1.144.442 giriş · demo 1.134.802 kan emici</p></body></html>";
     }
     return true;
 }

@@ -1,8 +1,9 @@
-// canli.cpp — 3. MOD: CANLI İZLEME olay motoru (x10 UI)
-// Senin iznin dışındaki TCP bağlantılarını, izinsiz güncelleme denemelerini,
+// canli.cpp — 3. MOD: CANLI İZLEME olay motoru (x10 UI · VETERAN)
+// Senin iznin dışındaki TCP bağlantılarını, İZİNSİZ GÜNCELLEME denemelerini
+// (süreç BAŞLARKEN yakalar: wuauclt/TrustedInstaller/BraveUpdate/GoogleUpdate/...),
 // tetiklenen gizli görevleri (CEIP: offline topla → internet gelince gönder),
 // başlayan servisleri ve süreçleri gerçek zamanlı yakalar.
-// Windows: gerçek toplama (netstat/svc diff) · Linux: demo senaryo akışı
+// Windows: gerçek toplama (netstat/svc/tasklist diff) · Linux: demo senaryo akışı
 #include "iz.hpp"
 #include <atomic>
 #include <cstdlib>
@@ -82,7 +83,30 @@ bool gunceci_mi(const std::string& proc) {   // izinsiz güncelleme ailesi
     std::string p = util::lower(proc);
     return util::contains(p, "uso") || util::contains(p, "wuau") ||
            util::contains(p, "waas") || util::contains(p, "update") ||
-           util::contains(p, "trustedinstaller");
+           util::contains(p, "trustedinstaller") || util::contains(p, "setup") ||
+           util::contains(p, "upgrade") || util::contains(p, "installer");
+}
+
+// VETERAN: güncelleme/telemetri SÜREÇ ailesi — süreç adı + telemetri toplayıcılar
+// (bağlantı kurmadan ÖNCE yakalanır: en erken izinsiz güncelleme sinyali)
+bool kan_emici_surec_mi(const std::string& proc) {
+    std::string p = util::lower(proc);
+    static const char* AILE[] = {
+        // güncelleme deneyicileri (sana sorulmadan kendini güncelleyenler)
+        "wuauclt", "trustedinstaller", "usoclient", "waasmedic", "setup",  // MS/WU
+        "braveupdate", "googleupdate", "edgeupdate", "opupdateupdate",       // tarayıcı
+        "update.exe", "updater", "upgrade",                                     // genel
+        "jusched", "adobearm", "acrobat",                                        // Java/Adobe
+        "nvtelemetry", "nvsmiter", "nvcontainer",                               // NVIDIA
+        // telemetri toplayıcıları (VS/Office/SQM)
+        "vsceip", "msoia", "wsqmcons", "compattelrunner", "diagtrack",
+        "svchost.exe (diagtrack)",
+        "celpprov", "devicecensus", "percossession",                            // CEIP
+        "officeclicktorun", "integrator",                                        // Office
+    };
+    for (auto* a : AILE)
+        if (util::contains(p, a)) return true;
+    return gunceci_mi(proc);
 }
 
 // ---------------------------------------------------------------------------
@@ -167,6 +191,27 @@ void tur_windows() {
             break;
         }
     }
+
+    // 4) VETERAN: SÜREÇ BAŞLANGIÇLARI — izinsiz güncelleme/telemetri süreci
+    //    BAŞLADIĞI anda yakala (bağlantı kurmadan önce — en erken sinyal)
+    static std::set<std::string> onceki_surec;
+    for (auto& pr : snap->processes()) {
+        std::string key = util::lower(pr);   // ProcessSnapshot: süreç adı listesi
+        if (onceki_surec.count(key)) continue;
+        onceki_surec.insert(key);
+        if (!kan_emici_surec_mi(pr)) continue;
+        std::string aksiyon;
+        if (g_otomatik) {
+            std::string cmd = "taskkill /F /IM \"" + pr + "\" >nul 2>&1";
+            aksiyon = (std::system(cmd.c_str()) == 0)
+                ? "ENGELLENDİ: süreç başlar başlamaz kesildi (taskkill /IM " + pr + ")"
+                : "engelleme BAŞARISIZ — yönetici olarak çalıştır";
+        }
+        std::string tur = gunceci_mi(pr) ? "GÜNCELLEME DENEMESİ" : "TELEMETRİ SÜRECİ";
+        olay_ekle(tur, pr, "süreç başladı", "izinsiz süreç ailesi", "KAN EMİCİ",
+                  "senin iznin dışında güncelleme/telemetri süreci ayağa kalktı "
+                  "(bağlantı kurmadan yakalandı)", aksiyon);
+    }
 }
 #endif  // _WIN32
 
@@ -216,6 +261,18 @@ const Sahne SAHNELER[] = {
      "mağaza uygulaması güncellemesi", "Store uygulamaları arka planda kendi kendine güncellenir", "KAN EMİCİ"},
     {"TCP", "jusched.exe (Java)", "java.com:443", "ÜÇÜNCÜ PARTİ (java)",
      "Java güncelleme denetimi — klasik arka plan kan emicisi", "KAN EMİCİ"},
+    {"GÜNCELLEME DENEMESİ", "wuauclt.exe (Windows Update)", "süreç başladı",
+     "izinsiz süreç ailesi",
+     "izinsiz güncelleme denemesi: süreç BAŞLARKEN yakalandı (bağlantı kurmadan) — otomatik engelle açıkken anında kesilir", "KAN EMİCİ"},
+    {"GÜNCELLEME DENEMESİ", "TrustedInstaller.exe (Moduler Windows Installer)", "süreç başladı",
+     "izinsiz süreç ailesi",
+     "WU kurulum motoru ayağa kalktı — wuauserv/UsoSvc tetiklemesiyle bir güncelleme paketi kuruluyor", "KAN EMİCİ"},
+    {"GÜNCELLEME DENEMESİ", "BraveUpdate.exe (Brave Tarayıcı)", "süreç başladı",
+     "izinsiz süreç ailesi",
+     "tarayıcı kendi güncelleyicisini başlattı — BraveUpdate görev+servis ikilisi kapatılmalı", "KAN EMİCİ"},
+    {"TELEMETRİ SÜRECİ", "VSCEIP.exe (Visual Studio 2019)", "süreç başladı",
+     "izinsiz süreç ailesi",
+     "VS 2019'da program derlerken 'telemetri' adı altında bağlantı kuran CEIP süreci — derleme sırasında dahi izlemede", "KAN EMİCİ"},
 };
 
 void tur_demo() {
@@ -309,11 +366,25 @@ int kaydet(const fs::path& yol, const std::string& bicim) {
         std::lock_guard<std::mutex> lk(g_mtx);
         for (auto& e : g_buf) kopya.push_back(e);
     }
-    bool csv = util::contains(util::lower(bicim), "csv") ||
-               util::ends_with(util::lower(yol.string()), ".csv");
+    std::string b = util::lower(bicim);
+    std::string uz = util::lower(yol.string());
+    bool csv = util::contains(b, "csv") || util::ends_with(uz, ".csv");
+    bool json = util::contains(b, "json") || util::ends_with(uz, ".json");
     std::ofstream f(yol, std::ios::binary);
     if (!f) return -1;
-    if (csv) {
+    if (json) {   // VETERAN: makine okur JSON (makine okur entegrasyon)
+        f << "{\"olaylar\":[\n";
+        for (size_t i = 0; i < kopya.size(); ++i) {
+            auto& e = kopya[i];
+            f << "  {\"id\":" << e.id << ",\"saat\":\"" << Json::escape(e.saat)
+              << "\",\"tur\":\"" << Json::escape(e.tur) << "\",\"surec\":\"" << Json::escape(e.surec)
+              << "\",\"hedef\":\"" << Json::escape(e.hedef) << "\",\"sinif\":\"" << Json::escape(e.sinif)
+              << "\",\"hukum\":\"" << Json::escape(e.hukum) << "\",\"neden\":\"" << Json::escape(e.neden)
+              << "\",\"aksiyon\":\"" << Json::escape(e.aksiyon) << "\"}"
+              << (i + 1 < kopya.size() ? ",\n" : "\n");
+        }
+        f << "]}\n";
+    } else if (csv) {
         f << "saat;tur;surec;hedef;sinif;hukum;neden;aksiyon\n";
         for (auto& e : kopya) {
             auto q = [](std::string s) {

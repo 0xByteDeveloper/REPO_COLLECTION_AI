@@ -7,7 +7,9 @@ using namespace iz;
 
 static void print_version() {
     std::cout << "izleyiciFinder — CANLI Windows kan emici tarayıcısı v" << VERSION
-              << "\nGOD SSS TIER x5 · tek ikili · gömülü bilgi bankası (306.872+ repo)\n";
+              << "\n" << CODENAME << " · tek ikili · gömülü bilgi bankası\n"
+              << "211.351 repo tarandı (x9.1: tier-2 153.255 %100 + tier-3 8.253 + taze 943)\n"
+              << "1.144.442 bilgi bankası girişi · demo 1.134.802 kan emici tanımı\n";
 }
 
 static void print_help() {
@@ -28,8 +30,10 @@ static void print_help() {
         "  x8 KATMANLAR: UÇ katmanı — 466k izlenecek uç (hosts blok listesi; prov>=2\n"
         "  veya güvenilir hosts kaynağı) + GÜVENLİK DUVARI — giden ikili engelleri\n"
         "  (kernel/WFP: CompatTelRunner/EdgeUpdate/BraveUpdate/NvTelemetry...).\n"
-        "  Bilgi evreni: 4782 servis · 4565 görev · 5944 reg · 6862 sürücü —\n"
-        "  toplam ~486 bin kan emici tanımı (demo: 486.173).\n"
+        "  x9.1 BİLGİ EVRENİ (211.351 repo): uç 1.113.436 · sürücü 9.005 ·\n"
+        "  servis 4.994 · görev 4.999 · reg 6.310 · ETW 224 · appx 4.801 ·\n"
+        "  WMI 7 · güvenlik duvarı 18 · GDID/kimlik 17 — toplam 1.144.442\n"
+        "  bilgi bankası girişi (demo: 1.134.802 kan emici).\n"
         "\nKOMUTLAR — 3 MOD\n"
         "  1·tarayici [--demo|--temiz] [--log YOL]\n"
         "                        KAN EMİCİLERİ TARAYICI: tara + katman kırılımı.\n"
@@ -45,6 +49,7 @@ static void print_help() {
         "                         WEB PANELİ — 127.0.0.1:BOŞ PORT: 3 mod birden\n"
         "                         (tarayıcı+log, seçerek kapat, canlı izleme +\n"
         "                         otomatik engelleme) — panel ikilinin içinde\n"
+        "                         (argümansız çalıştırılınca da otomatik açılır)\n"
         "\nKOMUTLAR — diğer\n"
         "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
         "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
@@ -205,7 +210,15 @@ static int cmd_db(const std::string& what) {
 }
 
 int main(int argc, char* argv[]) {
-    if (argc < 2) { print_help(); return 0; }
+    if (argc < 2) {
+#ifdef _WIN32
+        // çift tıklama → doğrudan 3 MODLU panel (boş port + tarayıcıda aç)
+        std::cout << "izleyiciFinder — panel açılıyor (komut satırı için: izleyiciFinder.exe help)\n";
+        return web::serve(0, "canli");
+#else
+        print_help(); return 0;
+#endif
+    }
     std::string cmd = argv[1];
     if (cmd == "help" || cmd == "--help" || cmd == "-h") { print_help(); return 0; }
     if (cmd == "version" || cmd == "--version") { print_version(); return 0; }

@@ -226,7 +226,9 @@
 <!-- ============================ 3 · CANLI İZLEME ============================ -->
 <section id="s-canli" class="modul">
   <div class="bilgi-not"><b>Canlı izleme modu:</b> senin iznin dışındaki TCP bağlantılarını, izinsiz
-  güncelleme denemelerini, tetiklenen gizli görevleri ve başlayan servisleri gerçek zamanlı yakalar.
+  güncelleme denemelerini (süreç BAŞLARKEN yakalar: wuauclt/TrustedInstaller/BraveUpdate…),
+  tetiklenen gizli görevleri (CEIP: internet yokken topla → gelince gönder), başlayan servisleri
+  ve telemetri süreçlerini gerçek zamanlı yakalar.
   Wireshark'ta gördüğün o bağlantılar burada sınıflandırılarak akar.</div>
 
   <div class="satir">
@@ -253,7 +255,7 @@
     <h2>Olay logunu kaydet</h2>
     <div class="satir">
       <input type="text" id="canliLogYol" placeholder="dosya yolu (örn. C:\rapor\izleyici_akis.tsv)">
-      <select id="canliLogBicim"><option value="tsv">TSV</option><option value="csv">CSV</option></select>
+      <select id="canliLogBicim"><option value="tsv">TSV</option><option value="csv">CSV</option><option value="json">JSON</option></select>
       <button class="ikincil" id="btnCanliKaydet">OLAYLARI KAYDET</button>
     </div>
     <div class="durumsatiri" id="canliLogDurum"></div>

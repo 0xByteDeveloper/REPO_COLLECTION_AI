@@ -95,6 +95,17 @@ public:
 
     bool is_admin() const override { return true; }  // demo: admin varsay
 
+    // x10.1 VETERAN: çalışan süreçler — demo vanilla listesi (canlı izleyici için)
+    std::vector<std::string> processes() const override {
+        if (!dirty_) return {"svchost.exe", "explorer.exe"};   // temiz: güncelleme/telemetri süreci yok
+        return {
+            "svchost.exe", "explorer.exe", "wuauclt.exe", "TrustedInstaller.exe",
+            "MoUsoCoreWorker.exe", "CompatTelRunner.exe", "VSCEIP.exe",
+            "msoia.exe", "wsqmcons.exe", "BraveUpdate.exe", "GoogleUpdate.exe",
+            "EdgeUpdate.exe", "jusched.exe", "NvTelemetryContainer.exe",
+        };
+    }
+
 private:
     bool dirty_;
     std::string label_;
@@ -578,6 +589,26 @@ public:
     bool is_admin() const override {
         // basit yöntem: yazma denemesi — sc sddl veya %windir% yazma
         return util::contains(run_capture("net session"), "\\\\") || true;  // genişletilecek
+    }
+
+    // x10.1 VETERAN: çalışan süreçler — tasklist CSV'den benzersiz adlar
+    // (canlı izleyici: izinsiz güncelleme süreci BAŞLARKEN yakalanır)
+    std::vector<std::string> processes() const override {
+        std::vector<std::string> out;
+        std::set<std::string> seen;
+        std::string q = run_capture("tasklist /fo csv /nh");
+        std::istringstream iss(q);
+        std::string line;
+        while (std::getline(iss, line)) {
+            // "görüntüadı.exe","PID",...
+            if (line.size() < 3 || line[0] != '"') continue;
+            size_t e = line.find('"', 1);
+            if (e == std::string::npos) continue;
+            std::string name = line.substr(1, e - 1);
+            if (!name.empty() && seen.insert(util::lower(name)).second)
+                out.push_back(name);
+        }
+        return out;
     }
 
     // x5: BAŞLANGIÇ — Run/RunOnce anahtarları + Winlogon + başlangıç klasörleri

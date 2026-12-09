@@ -1,7 +1,7 @@
 // iz.hpp — izleyiciFinder ortak başlığı
 // CANLI Windows'taki (ISO'suz) tüm telemetri/kan emicileri BUL + KAPAT motoru
-// GOD SSS TIER MVP — v1.0.0
-// Kaynak bilgi bankası: 306.872 repo koleksiyonu + elle küreleme (izleyici_db.json)
+// GOD SSS TIER · VETERAN — v1.1.0 (3 MODLU UI: tarayıcı · kapatan · canlı izleme)
+// Kaynak bilgi bankası: 211.351 repo taraması (x9.1 birleşik) + elle küreleme (izleyici_db.json)
 #pragma once
 
 #include <algorithm>
@@ -26,8 +26,8 @@ namespace fs = std::filesystem;
 
 namespace iz {
 
-inline const char* VERSION = "1.0.0";
-inline const char* CODENAME = "GOD SSS TIER MVP";
+inline const char* VERSION = "1.1.0";
+inline const char* CODENAME = "GOD SSS TIER · VETERAN";
 
 // ---------------------------------------------------------------------------
 // Minik JSON (IWX motoruyla aynı yaklaşım — tek ikili, bağımlılıksız)
@@ -317,6 +317,7 @@ public:
     virtual std::vector<StartupSnapshot> startup_entries() const = 0;   // x5: başlangıç katmanı
     virtual std::vector<WmiSnapshot> wmi_subscriptions() const = 0;     // x5: gizli abonelik kanalı
     virtual std::vector<InfraSnapshot> infra_scan() const = 0;          // x6: 7 altyapı ailesi
+    virtual std::vector<std::string> processes() const = 0;   // x10.1 VETERAN: çalışan süreç adları
     virtual bool is_admin() const = 0;
 };
 

@@ -1,0 +1,99 @@
+════════════════════════════════════════════════════════════════════
+ izleyiciFinder v1.1.0 — VETERAN · 3 MODLU UI
+ ① KAN EMİCİLERİ TARAYICI  ② KAN EMİCİLERİ KAPATAN  ③ CANLI İZLEME
+ bilgi bankası gömülü: 1.144.442 giriş (211.351 repo taraması — x9.1
+ birleşik: tier-2 153.255 %100 + tier-3 8.253 + taze 943)
+ demo: 1.134.802 kan emici tanımı · GOD zinciri kilitli
+ katmanlar: uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 ·
+ reg 6.310 · ETW 224 · appx 4.801 · WMI 7 · güvenlik duvarı 18 ·
+ GDID/kimlik 17
+════════════════════════════════════════════════════════════════════
+
+ÇALIŞTIRMA (Windows 10/11 x64)
+─────────────────────────────
+KOLAY YOL:  izleyiciFinder.exe ÇİFT TIKLA
+            → panel otomatik açılır (boş port) + tarayıcıda kendini açar
+            (komut satırı gerekmez)
+
+KOMUT SATIRI:
+1) cmd'i YÖNETİCİ olarak aç
+2) izleyiciFinder.exe gui
+   → http://127.0.0.1:<boş port>/ yazdırılır → tarayıcıda açılır
+   → 3 modlu panel: ① TARAYICI  ② KAPATAN  ③ CANLI İZLEME
+
+PANELDE YAPILABİLENLER
+──────────────────────
+1 · KAN EMİCİLERİ TARAYICI
+    - TAM TARAMA: tüm katmanları tara (servis, görev, registry, ETW,
+      sürücü, appx, süreç, kimlik/GDID, başlangıç, WMI, altyapı,
+      ağ, WU, 3. parti, uç [1.113.436 hosts], güvenlik duvarı)
+    - Kategori kartına tıkla → o katmanın bulgu listesi (sayfalı + arama)
+    - LOG: raporu İSTEDİĞİN DOSYAYA kaydet (TXT/CSV/JSON —
+      tarayıcıya indirme de var; 1,14M bulgu akıtma ile yazılır)
+
+2 · KAN EMİCİLERİ KAPATAN  (Optimizer / winutil tarzı)
+    - Katman kutularını işaretle (tüm kan emiciler) VEYA tek tek madde seç
+    - PLAN ÖNİZLEME (--dry) → komut listesi
+    - UYGULA → yönetici komutları çalışır: sc stop/config, schtasks,
+      reg add, hosts bloğu, WFP güvenlik duvarı kuralları, ACL kilidi
+      + 60 sn bekçi (WaaSMedicSvc geri açma vektörüne karşı)
+
+3 · CANLI İZLEME  (senin iznin DIŞINDA her şeyi gerçek zamanlı yakalar)
+    - İZLEMEYİ BAŞLAT: her 3-10 sn'de bir sistem taranır:
+      · senin iznin dışında kurulan TCP bağlantıları (Wireshark gözlemi)
+      · İZİNSİZ GÜNCELLEME DENEMESİ — sürecin BAŞLADIĞI anda yakalanır
+        (bağlantı kurmadan ÖNCE): wuauclt, TrustedInstaller, UsoClient,
+        WaaSMedic, BraveUpdate, GoogleUpdate, EdgeUpdate, jusched,
+        AdobeARM, NvTelemetry, VSCEIP, msoia, wsqmcons, CompatTelRunner
+      · tetiklenen gizli görevler (CEIP üçlemesi: internet yokken
+        topla, internet gelince gönder)
+      · başlayan kan emici servisleri
+    - OTOMATİK ENGELLE açıksa: kan emici olay anında kesilir
+      (taskkill + sc stop + schtasks disable)
+    - Olayları TSV/CSV/JSON olarak istediğin yola kaydet
+
+KOMUT SATIRI (GUI'siz)
+─────────────────────
+  izleyiciFinder.exe tarayici --log C:\rapor\kan_emici.txt
+      tam tarama + raporu dosyaya yaz (.txt/.csv/.json — uzantıdan)
+  izleyiciFinder.exe kapatan --dry
+      GOD planını komut listesi olarak göster
+  izleyiciFinder.exe kapatan --uygula
+      tüm GOD planını uygula (yönetici)
+  izleyiciFinder.exe kapat --sec secim.txt --uygula
+      SEÇMELİ kapatma: secim.txt satır satır bulgu ID'si içerir
+      ("hosts" ve "port" anahtar kelimeleri de desteklenir)
+  izleyiciFinder.exe canli --sn 5
+      canlı ağ izleme (bağlantıları sınıflandır, svchost atfıyla)
+  izleyiciFinder.exe dogrula
+      kapatma sonrası denetim: kan emici kaldı mı? (exit 0 = GOD)
+  izleyiciFinder.exe bul / help / version / selfcheck / atama /
+      bekci kur / db services|tasks|registry|domains|firewall|...
+
+KAYNAKTAN DERLE
+───────────────
+  Linux :  make && ./izleyici gui --port 18080
+  Windows: MSVC   cl /std:c++17 /EHsc src\*.cpp /Fe:izleyiciFinder.exe ws2_32.lib
+           MSYS2  make CXX=x86_64-w64-mingw32-g++ TARGET=izleyiciFinder.exe
+                   LDFLAGS="-static -lws2_32"
+           llvm-mingw (üretim): tools yok — src/*.cpp tek komut:
+                   x86_64-w64-mingw32-clang++ -std=c++17 -O2 src/*.cpp \
+                     -o izleyiciFinder.exe -static -lws2_32
+                   (db_data.cpp 1,3M satır: clang -O2 OOM → -O1 ayrı derle)
+  make embed  → src/db_data.cpp (gömülü DB) + src/web_data.cpp (gömülü
+                panel) yeniden üretilir — taze klon için gerekmez,
+                zaten src/ içinde gelir (zip derlenebilir tam kaynak).
+
+DOSYALAR
+────────
+  izleyiciFinder.exe   üretim ikilisi (PE32+ x64, -static, panel+DB gömülü)
+  src/                 DERLENEBİLİR tam kaynak (db_data.cpp + web_data.cpp dahil)
+  web/panel.html       panel kaynağı (ikiliye gömülü kopyası web_data.cpp)
+  data/izleyici_db.json  bilgi bankası kaynağı (1.144.442 giriş)
+  docs/ss/             UI ekran görüntüleri (3 mod)
+  state/               tarama durumu (done.txt, toplam_repo.txt)
+  tools/               veri hattı (iz_deep.py, embed_db.py, iz_push.sh, ...)
+  README.md           teknik tam doküman (x5→x10.1 yöntem geçmişi)
+
+GOD ZİNCİRİ (kilitli): demo 1.134.802 kan emici · temiz 0 (skor 100/100)
+                        · dogrula --temiz exit 0 · selfcheck OK

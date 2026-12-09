@@ -48,7 +48,7 @@ std::shared_ptr<Taranan> g_tara;
 std::atomic<bool> g_tara_calisiyor{false};
 std::string g_mod = "demo";
 bool g_admin = false;
-std::string g_repo_scanned = "306.872+";
+std::string g_repo_scanned = "211.351 repo (x9.1: tier-2 153.255 %100 + tier-3 8.253 + taze 943)";
 bool g_cikis = false;
 
 // --------------------------------------------------------------------------
@@ -609,6 +609,13 @@ int serve(int port, const std::string& mod) {
         auto snap = g_mod == "canli" ? make_live_snapshot() : make_demo_snapshot(g_mod != "temiz");
         if (!snap) snap = make_demo_snapshot(true);
         g_admin = snap->is_admin();
+        // VETERAN: önce gömülü DB _meta (ikili self-contained), sonra state dosyası
+        if (auto& root = data::db().root) {
+            if (const Json* meta = root->get("_meta")) {
+                std::string t = meta->get_str("scanned_text");
+                if (!t.empty()) g_repo_scanned = t;
+            }
+        }
         std::ifstream tf(fs::path("state") / "toplam_repo.txt");
         std::string tSatir;
         if (tf && std::getline(tf, tSatir)) {
@@ -649,17 +656,24 @@ int serve(int port, const std::string& mod) {
     getsockname(srv, reinterpret_cast<sockaddr*>(&got), &glen);
     int gercek_port = ntohs(got.sin_port);
 
-    std::cout << "\nizleyiciFinder — 3 MODLU WEB PANELİ\n"
-              << "┌────────────────────────────────────────────────────────────┐\n"
+    std::cout << "\nizleyiciFinder — 3 MODLU WEB PANELİ (v" << VERSION << " · " << CODENAME << ")\n"
+              << "┌────────────────────────────────────────────────────────────────┐\n"
               << "│  http://127.0.0.1:" << gercek_port << "/" << (gercek_port < 10000 ? " " : "") << "                                  │\n"
-              << "├────────────────────────────────────────────────────────────┤\n"
-              << "│  1 · KAN EMİCİLERİ TARAYICI   — tam tarama + log kaydetme   │\n"
-              << "│  2 · KAN EMİCİLERİ KAPATAN    — seçerek kapat (Optimizer)   │\n"
-              << "│  3 · CANLI İZLEME             — TCP/görev/güncelleme yakala  │\n"
-              << "└────────────────────────────────────────────────────────────┘\n"
+              << "├────────────────────────────────────────────────────────────────┤\n"
+              << "│  1 · KAN EMİCİLERİ TARAYICI   — tam tarama + log kaydetme (TXT/ │\n"
+              << "│      CSV/JSON — istediğin yola) + tarayıcıya indir            │\n"
+              << "│  2 · KAN EMİCİLERİ KAPATAN    — seçerek kapat (Optimizer/winutil)│\n"
+              << "│  3 · CANLI İZLEME             — TCP/görev/güncelleme/süreç     │\n"
+              << "│      yakala + otomatik engelle (iznin dışında her şey)         │\n"
+              << "└────────────────────────────────────────────────────────────────┘\n"
               << "mod: " << g_mod << " · " << db_toplam_giris() << " bilgi bankası · "
               << g_repo_scanned << "\n"
               << "(Ctrl+C ile durdur)\n" << std::flush;
+
+#ifdef _WIN32
+    // VETERAN: panel açılır açılmaz varsayılan tarayıcıda aç (çift tıklama UX'i)
+    std::system(("start \"\" http://127.0.0.1:" + std::to_string(gercek_port) + "/").c_str());
+#endif
 
     while (!g_cikis) {
         SOCKET c = accept(srv, nullptr, nullptr);

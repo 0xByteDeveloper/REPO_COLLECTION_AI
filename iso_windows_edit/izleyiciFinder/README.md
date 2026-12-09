@@ -1,5 +1,10 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER x8)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.1.0)
 
+> **3 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME.**
+> Bilgi bankası: **211.351 repo taraması** (x9.1 birleşik) → **1.144.442 giriş** ·
+> uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 · reg 6.310 · ETW 224 ·
+> appx 4.801 · WMI 7 · güvenlik duvarı 18 · GDID/kimlik 17 — demo **1.134.802 kan emici**.
+>
 > **ISO'suz. Çalışan Windows'un üzerinde.** Tüm telemetri/kan emicileri BULUR ve KAPATIR:
 > svchost atfı, servisler, zamanlayıcı, regedit, kernel/ETW, sürücüler, ağ (Wireshark
 > gözlemi), NVIDIA / Visual Studio / Edge / Google / Office telemetrisi, WU geri açma
@@ -217,3 +222,40 @@ ayrı `-O1` nesnesi: 40 MB raw literal clang'ta -O2 OOM yiyordu; g++ -O2 sorunsu
 Üretim ikilisi: `izleyiciFinder.exe` (PE32+ x86-64, 14 bölüm).
 
 GOD zinciri x10 sonrası değişmedi: **demo 1.134.802 / temiz 0 / dogrula --temiz exit 0.**
+
+---
+
+## x10.1 — VETERAN: hiçbir eksik boş unutulan kalmayacak (v1.1.0)
+
+Kullanıcı denetimi: "tüm yöntemleri ekle, hiçbir eksik boş unutulan şey kalmasın" —
+bulunan ve kapatılan eksikler:
+
+1. **SÜREÇ BAŞLANGICI izleyici (3·CANLI İZLEME'nin 4. gözü)**: izinsiz güncelleme
+   artık sürecin BAŞLADIĞI anda yakalanır — bağlantı kurmadan ÖNCE (en erken sinyal):
+   wuauclt/TrustedInstaller/MoUsoCoreWorker/UsoClient/WaaSMedic · Brave/Google/Edge
+   updater · jusched/AdobeARM · NvTelemetry · VSCEIP/msoia/wsqmcons/CompatTelRunner/
+   DeviceCensus (kan emici süreç ailesi listesi `canli.cpp`). Otomatik engelle açıkken
+   `taskkill /F /IM` anında keser. `SystemSnapshot::processes()` soyutlaması eklendi
+   (Windows: `tasklist /fo csv /nh` benzersiz adlar; demo: vanilla liste).
+2. **Canlı olay loguna JSON**: TSV/CSV'ye JSON eklendi (`canli::kaydet` —
+   `/api/canli/kaydet` `bicim:json`; panel seçeneği). Tarama logu zaten TXT/CSV/JSON'du.
+3. **Çift tıklama = UI**: argümansız `izleyiciFinder.exe` → panel doğrudan açılır
+   (boş port) + `gui` komutu Windows'ta varsayılan tarayıcıyı otomatik açar
+   (`start http://127.0.0.1:port/`).
+4. **Self-contained repo damgası**: tarama sayacı ikilinin İÇİNE gömüldü
+   (`_meta.scanned_text`: "211.351 repo (x9.1: tier-2 153.255 %100 + tier-3 8.253 +
+   taze 943)") — `state/` klasörü olmadan da panel/CLI doğru sayıyı gösterir
+   (`web.cpp` önce `_meta`, sonra `state/toplam_repo.txt`).
+5. **Yardım/versiyon metinleri x9.1'e bağlandı**: `version`/`help` artık 211.351 repo ·
+   1.144.442 giriş · demo 1.134.802 + katman dökümünü basar (eski 306.872/486.173
+   metinleri silindi; `report.cpp` HTML dipnotu da güncellendi).
+6. **ZIP/src eksikliği kapatıldı**: dağıtım paketi artık DERLENEBİLİR tam kaynak
+   içeriyor — `src/db_data.cpp` (gömülü DB) + `src/web_data.cpp` (gömülü panel)
+   + `docs/ss` + `state` + `README.md` + `KULLANIM.txt`.
+
+Windows üretim ikilisi: **llvm-mingw 20261202 · -static PE32+ · 36,5 MB**
+(db_data.cpp `-O1`, kalan `-O2`; JSON DB minify → 39,9→34,3 MB).
+
+GOD zinciri VETERAN sonrası da aynı: **demo 1.134.802 / temiz 0 (100/100) /
+dogrula --temiz exit 0** · selfcheck OK (4.994 servis · 4.999 görev · 6.310 reg ·
+224 ETW · 9.005 sürücü).
