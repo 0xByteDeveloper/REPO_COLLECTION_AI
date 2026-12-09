@@ -2,30 +2,30 @@
 
 > REPO_COLLECTION_AI — virtualmachine_detect — Aşama D2. Kullanıcı emri: partiler aynı oturumda zincirlenir (oturum kapanmaz), ~10 dakikada bir GitHub push. Bu oturumda D2 kodlama + Parti-2 koşusu aynı anda yürüdü.
 
-- **Parti-2 durumu:** devam ediyor (parti_loop sürücüsü ile) | işlenen: 1399/2000 (toplam 3399/60.676) | hata: 21 | bulgulu repo: 602
-- **İndirilen:** ~128.2 MB (kota-dışı raw CDN) | analiz: 1378 repo
+- **Parti-2 durumu:** TAMAMLANDI | işlenen: 2000/2000 (toplam 4037/60.676) | hata: 21 | bulgulu repo: 837
+- **İndirilen:** ~183.8 MB (kota-dışı raw CDN) | analiz: 1979 repo
 
 ### Parti-2 segment istatistikleri
 
 | Aile | Bulgu repo sayısı |
 | --- | --- |
-| HWID/parmak izi değiştirme (spoof tarafı) | 320 |
-| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 251 |
-| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 241 |
-| Süreç/pencere sayımı | 203 |
-| VM/korumalı bölge karakter dizileri | 118 |
-| SMBIOS/DMI/WMI donanım sorguları | 111 |
-| Anti-debug yoldaşları (IsDebuggerPresent/NtQIP) | 107 |
-| Sanal disk/BIOS model dizileri | 92 |
-| RDTSC zamanlama taraması | 64 |
-| CPUID hypervisor yaprağı (0x40000000-03) | 57 |
-| Tanımlayıcı tablolar (SIDT/SGDT/SLDT/SMSW/STR) | 44 |
-| Kayıt defteri anahtarları (VBoxDrv/vmtoolsd/BIOS) | 34 |
-| Hypervisor/konuk-ana iletişim (vmcall/vmport/hypercall) | 31 |
-| CPUID vendor imzaları (VMwareVMware/KVMKVMKVM/XenVMM/VBox/Microsoft Hv/prl hyperv) | 28 |
-| Sanal sürücü/dosya artefaktları | 18 |
-| MAC adresi önekleri (sanal kart imzaları) | 17 |
-| I/O port kapısı (VMXh / 0x5658 VMware backdoor) | 10 |
+| HWID/parmak izi değiştirme (spoof tarafı) | 429 |
+| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 350 |
+| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 316 |
+| Süreç/pencere sayımı | 238 |
+| VM/korumalı bölge karakter dizileri | 155 |
+| SMBIOS/DMI/WMI donanım sorguları | 131 |
+| Anti-debug yoldaşları (IsDebuggerPresent/NtQIP) | 129 |
+| Sanal disk/BIOS model dizileri | 121 |
+| RDTSC zamanlama taraması | 78 |
+| CPUID hypervisor yaprağı (0x40000000-03) | 76 |
+| Tanımlayıcı tablolar (SIDT/SGDT/SLDT/SMSW/STR) | 50 |
+| Kayıt defteri anahtarları (VBoxDrv/vmtoolsd/BIOS) | 50 |
+| Hypervisor/konuk-ana iletişim (vmcall/vmport/hypercall) | 36 |
+| CPUID vendor imzaları (VMwareVMware/KVMKVMKVM/XenVMM/VBox/Microsoft Hv/prl hyperv) | 35 |
+| MAC adresi önekleri (sanal kart imzaları) | 28 |
+| Sanal sürücü/dosya artefaktları | 23 |
+| I/O port kapısı (VMXh / 0x5658 VMware backdoor) | 12 |
 
 **En zengin parti-2 repoları:** `Doseuser/AntiVMd0se` (15), `ZanderChang/anti-sandbox` (13), `zhihuiyuze/OpenHuizeBox` (12), `samarpreetxd/Malware-Crypter` (12), `navahc09/IICPC-AntiCheat-System` (12), `Anhdeface/fdebug` (12), `The1975z/ANTICHEAT_FIVEM` (11), `GertzDenis/VM-Detection-` (11), `wexter5/Anti-Cheat` (10), `vipmaycom/AntiCheat-detection` (10)
 
@@ -75,6 +75,14 @@ Windows derleme doğrulaması (§20-3 madde 3) böylece kapandı: MSVC x64 + `vm
   fetch+rebase ile uyum).
 - Windows derleme doğrulaması: `.github/workflows/vmd-windows.yml`
   (ilammy/msvc-dev-cmd + Ninja; MSVC x64 + MASM backdoor + WMI/iphlpapi bağları).
+
+### D3 kuyruğu
+
+1. Parti 3+4 zinciri `parti_loop.sh` ile otomatik (hedef 60.676/60.676'ya dek).
+2. Yanlış-pozitif matrisi (guided.md Aşama 3 madde 2) — gerçek donanım kanıt
+   örneklerinden Miss oranları ölçülür, ağırlıklar ayarlanır.
+3. Mod 2 derinleştirme (DUVAR): VMP ilhamlı sanallaştırılmış karar gövdesi (xiangu),
+   vmd_guard.dll inject provası Windows CI üstünde.
 
 
 ### Besleme döngüsü (kanıtlanmış, parti başına)

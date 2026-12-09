@@ -310,10 +310,12 @@ karar VIRTUAL_MACHINE, skor 0.780, 9 aile kanıtı (bu kutu KVM konteyneri: vda+
 kataShared/virtiofs/.dockerenv+cpuinfo bayrağı...). Kanıt disiplini korundu: her metrik
 Evidence::source taşıyor (pafish/al-khaser/VMAware/ZanderChang:712 VMXh, Leksa667:991 DSDT...).
 
-**Madde 2 (§20-2) — Parti 2 + zincir sürücüler (kullanıcı emri: oturum kapanmaz):**
-`parti_loop.sh` partileri zincirler (parti bitince feed_dev.py → derleme → test → GitHub push →
-sonraki 2000'lik otomatik); `push_loop.sh` ~10 dakikada bir PROGRESS.md + push (fetch+rebase
-uyumlu). Parti-2 koşusu sürerken D2 kodlaması paralel yürüdü (aynı oturum).
+**Madde 2 (§20-2) — Parti 2 BİTTİ + zincir sürücüler (kullanıcı emri: oturum kapanmaz):**
+Parti-2: 2000 repo (toplam 4000/60.676), segmentte 837 bulgulu (Doseuser/AntiVMd0se 15 aile,
+ZanderChang/anti-sandbox 13, OpenHuizeBox 12...), toplam bulgulu 1662. `parti_loop.sh` zinciri
+OTOMATİK yürüttü: parti bitince feed_dev.py (imzalar: 50 registry + 47 dosya + 10 süreç + 8 MAC +
+34 disk + 9 vendor + 26 WMI) → derleme + 8/8 test → GitHub push → **Parti 3 otomatik başladı**
+(4030/6000'ye girildi). `push_loop.sh` ~10 dakikada bir PROGRESS.md + push (fetch+rebase uyumlu).
 
 **Madde 3 (§20-3) — Windows derleme doğrulaması: TAMAMLANDI (CI YEŞİL).** Yerel MinGW kurulamadı
 (root yok) → GitHub Actions `vmd-windows-build` (ilammy/msvc-dev-cmd + Ninja + MSVC x64 + MASM):
