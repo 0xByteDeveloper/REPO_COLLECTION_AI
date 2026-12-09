@@ -1,5 +1,5 @@
 {
- "total": 180103,
+ "total": 182573,
  "queries": [
   {
    "job": 34,
@@ -337,6 +337,15 @@
    "total_count": 69,
    "n": 69,
    "fetched_at": "2026-12-09 02:35"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "game hack stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 735,
+   "n": 735,
+   "fetched_at": "2026-12-09 16:59"
   },
   {
    "job": 16,
@@ -3942,6 +3951,15 @@
    "fetched_at": "2026-12-09 14:21"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox exploit stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 630,
+   "n": 630,
+   "fetched_at": "2026-12-09 16:58"
+  },
+  {
    "job": 9,
    "cat": "anticheat",
    "q": "heartbeat anticheat",
@@ -4883,6 +4901,15 @@
    "fetched_at": "2026-12-09 11:42"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "game hack stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 796,
+   "n": 796,
+   "fetched_at": "2026-12-09 17:01"
+  },
+  {
    "job": 10,
    "cat": "cheat",
    "q": "esp hack",
@@ -5190,6 +5217,15 @@
   {
    "job": 39,
    "cat": "cheat",
+   "q": "game hack stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 747,
+   "n": 747,
+   "fetched_at": "2026-12-09 17:00"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
    "q": "roblox script stars:0 pushed:2021-01-01..2021-12-31",
    "sort": "best",
    "total_count": 463,
@@ -5390,6 +5426,15 @@
    "fetched_at": "2026-12-09 01:34"
   },
   {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox exploit stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 105,
+   "n": 105,
+   "fetched_at": "2026-12-09 16:58"
+  },
+  {
    "job": 21,
    "cat": "cheat",
    "q": "growtopia",
@@ -5469,6 +5514,15 @@
    "total_count": 285,
    "n": 285,
    "fetched_at": "2026-12-09 00:05"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "game hack stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 896,
+   "n": 896,
+   "fetched_at": "2026-12-09 17:02"
   },
   {
    "job": 39,
@@ -7730,23 +7784,23 @@
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 46480,
-   "bytes": 25359178
+   "repos": 46400,
+   "bytes": 25359198
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 49458,
-   "bytes": 25418155
+   "repos": 49479,
+   "bytes": 25416286
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 52869,
-   "bytes": 25500301
+   "repos": 52360,
+   "bytes": 25321524
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 31296,
-   "bytes": 15365060
+   "repos": 34334,
+   "bytes": 16863119
   }
  ]
 }
