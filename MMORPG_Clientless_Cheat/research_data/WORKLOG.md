@@ -417,3 +417,34 @@
 - uim_data yenileme: scripts/build_uim_data.py → tools/embed.py → g++ (build_linux.sh hepsini yapar)
 - 539 oyun; 120 logo hedefinde 106 tamam (Eve Online fail; 14 oyun 120 listesinde degildi — aslinda listeye gore 103+17 denendi, 106 dosya)
 - Istege bagli: logo sayisini 539'un tamamina cikarma (kucuk oyunlar icin farkli sorgu stratejisi gerekir)
+
+## Oturum 25 (2026-12-09) — EKSIK OYUN ARAYISI + INDIR->ANALIZ->SIL DONGUSU
+
+**Kullanici talimati:** "hala eksik var, daha çok oyun var" + `indir(depo dolacak kadar)->analiz et->kontrol edilenleri sil, kalanları indir` döngüsünü ~8 saat eksiksiz kur.
+
+### Bu oturumda olanlar
+1. **Oyun listesi temizlendi ve genisletildi** (scripts/build_uim_data.py):
+   - 539→531→**472 GERCHEK oyun** — yanlis sayimlar ayiklandi: `CODE:*` etiketleri (15 adet oyun sandigi cop), `TERİM` kirik parcalari, jenerik tek-kelime copler (World/Sun/Moon...)
+   - KIRIK ETIKET BAGLAMA: 'The Se'→The Secret World, 'Thr'→Throne and Liberty, 'Spa'→Space Cowboy Online, 'Ter'→TERA Online, 'Sphere'→Ultima Online (SphereServer!), 'Tera'→TERA Online
+   - Yeni eklenen gercek oyunlar: V4, The Cycle, C9 Online, Rust (oyun+Facepunch birlesik), CS:GO, Odin: Valhalla Rising
+2. **gh_loop.py** (scripts/gh_loop.py) — indir→analiz→sil döngüsü:
+   - Secim: oyun-etiketli (TERİM/CODE/Genel haric) repolar once, power DESC
+   - codeload.github.com tar.gz/HEAD (API limiti yemez), 10MB arsiv siniri, path-traversal suzgeci, 250MB zip-bomb limiti
+   - analiz: README(8KB)+dosya adlarindan OYUN tespiti (472 sozluk + cakisma-duzeltmeleri), 16 kategori terimi, CAND_RE yeni oyun adaylari
+   - checkpoint: loop_state.json (batch sonrasi atomic yazim) — olurse kaldigi yerden devam
+   - **Yurutulen durum: 3384 analyzed / 2236 ok / 412 err(HTTP404) / 736 skip(>10MB)** — oyun-etiketli oncelik kademeli isleniyor
+   - watchdog (loop_watch.sh): 60sn kontrol, olurse yeniden baslatir + disk <300MB tmp temizler
+3. **logos_v2.py** (ikinci tur): 369 hedef → 297 ok; toplam logo **298** (106+192)
+   - t3 (3. tur, 169 hedef): z-ai image-search 429 limitine takildi — 20dk gecikmeli t3_watch ile zamanlandi, limit sonrasi devam edecek
+4. **uim katmanlari 472** + UIManager binary derlendi + push (5f5f35b → 17b73bb)
+5. `loop_state.json` + `loop_state_summary.json` research_data'ya senkronlandi (1266 oyun-buluntu kayitli)
+
+### Aday havuzu (yeni oyun adaylari — sonraki oturum degerlendirme)
+Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-source MMORPG(4 — cop), Xiah(1 — zarut/ClientlessBot, GERCEK MMORPG!)
+
+### Sıradaki oturum notlari
+- loop_state.json checkpoint'inden devam: `setsid nohup python3 scripts/gh_loop.py --deadline-saniye 24000 --paralel 16` (kalan ~155k repo)
+- t3 logosu: 429 limiti sonrasi tekrar; toplam hedef 169
+- aday havuzu: Xiah (zarut/ClientlessBot) oyun listesine eklenebilir — ALIAS'a 'Xiah' girisi
+- 'Age of Camelot' = 'Dark Age of Camelot' zaten listede — aday-filtresine DAoT varyantlari ekle
+- loop_watch + t3_watch PID'leri: turn sonunda surecler durur; yeni turn'de yeniden baslatilmali
