@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 23:12:34)
+## Şu anki durum  (güncelleme: 2026-12-09 23:22:39)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 12355 / 60.676 |
+| İşlenen repo | 12634 / 60.676 |
 | Seçim penceresi | 14000 (bu zincir koşusu) |
-| Bulgulu repo | 4176 |
-| Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 59.4 MB (%80 disk kuralı) |
+| Bulgulu repo | 4316 |
+| Hata (boş/silinmiş) | 2 |
+| Korunan kaynak | 60.7 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | bhdresh/Dejavu |
-| Son koşu zamanı | 2026-12-09 23:12:31 |
+| Son repo | linuxserver/docker-duckdns |
+| Son koşu zamanı | 2026-12-09 23:22:33 |
 
 ## Zincir
 

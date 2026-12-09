@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 14000, "processed_new": 356, "errors": 0, "repos_with_findings": 181, "done_total": 12356, "kept_bytes": 3478493, "keep_budget": 3622250086, "last_repo": "SaadAhla/FilelessPELoader", "ts": 1796857953.0915577}
+{"parti": 1, "selected": 14000, "processed_new": 634, "errors": 2, "repos_with_findings": 321, "done_total": 12634, "kept_bytes": 4844032, "keep_budget": 3622250086, "last_repo": "linuxserver/docker-duckdns", "ts": 1796858553.956486}
