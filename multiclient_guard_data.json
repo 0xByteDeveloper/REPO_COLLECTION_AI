@@ -1,5 +1,5 @@
 {
- "total": 139209,
+ "total": 151635,
  "queries": [
   {
    "job": 34,
@@ -777,6 +777,15 @@
    "fetched_at": "2026-12-09 13:16"
   },
   {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2025-07-01..2025-09-30",
+   "sort": "best",
+   "total_count": 38602,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:58"
+  },
+  {
    "job": 34,
    "cat": "cheat",
    "q": "hack stars:1..10",
@@ -1146,6 +1155,15 @@
    "fetched_at": "2026-12-09 14:25"
   },
   {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2026-04-01..2026-06-30",
+   "sort": "best",
+   "total_count": 50994,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:01"
+  },
+  {
    "job": 7,
    "cat": "ai",
    "q": "ai anticheat pushed:>=2024-06-01",
@@ -1272,6 +1290,15 @@
    "total_count": 3984,
    "n": 200,
    "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2025-01-01..2025-03-31",
+   "sort": "best",
+   "total_count": 31389,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:55"
   },
   {
    "job": 27,
@@ -2050,6 +2077,15 @@
    "fetched_at": "2026-12-09 01:19"
   },
   {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 9862,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:11"
+  },
+  {
    "job": 9,
    "cat": "multiclient",
    "q": "instance lock",
@@ -2322,6 +2358,15 @@
    "total_count": 806,
    "n": 300,
    "fetched_at": "2026-12-09 02:45"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2026-07-01..2026-09-30",
+   "sort": "best",
+   "total_count": 66738,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:02"
   },
   {
    "job": 14,
@@ -2722,6 +2767,15 @@
    "fetched_at": "2026-12-09 00:05"
   },
   {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 10443,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:04"
+  },
+  {
    "job": 28,
    "cat": "cheat",
    "q": "user:danielkrupinski",
@@ -2814,6 +2868,15 @@
    "fetched_at": "2026-12-09 12:52"
   },
   {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2025-04-01..2025-06-30",
+   "sort": "best",
+   "total_count": 33934,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:56"
+  },
+  {
    "job": 24,
    "cat": "cheat",
    "q": "wallhack pushed:2024-01-01..2024-12-31",
@@ -2877,6 +2940,15 @@
    "total_count": 39,
    "n": 39,
    "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:11..100 pushed:>=2024-01-01",
+   "sort": "best",
+   "total_count": 4030,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:09"
   },
   {
    "job": 11,
@@ -3144,6 +3216,15 @@
    "total_count": 16,
    "n": 16,
    "fetched_at": "2026-12-09 12:44"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 13299,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:12"
   },
   {
    "job": 25,
@@ -3472,6 +3553,15 @@
    "total_count": 72,
    "n": 72,
    "fetched_at": "2026-12-09 11:38"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2026-01-01..2026-03-31",
+   "sort": "best",
+   "total_count": 52297,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:00"
   },
   {
    "job": 16,
@@ -3959,6 +4049,15 @@
    "fetched_at": "2026-12-09 12:41"
   },
   {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack pushed:>=2020-01-01 stars:0",
+   "sort": "best",
+   "total_count": 737215,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:10"
+  },
+  {
    "job": 26,
    "cat": "cheat",
    "q": "topic:game-hack",
@@ -4040,6 +4139,15 @@
    "fetched_at": "2026-12-09 01:51"
   },
   {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 15004,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:08"
+  },
+  {
    "job": 20,
    "cat": "cheat",
    "q": "mod menu stars:101..1000",
@@ -4083,6 +4191,15 @@
    "total_count": 12925,
    "n": 1000,
    "fetched_at": "2026-12-09 02:23"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 14475,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:07"
   },
   {
    "job": 25,
@@ -4550,6 +4667,15 @@
    "total_count": 201,
    "n": 201,
    "fetched_at": "2026-12-09 00:00"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2025-10-01..2025-12-31",
+   "sort": "best",
+   "total_count": 42086,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:59"
   },
   {
    "job": 19,
@@ -5546,6 +5672,15 @@
    "fetched_at": "2026-12-09 11:10"
   },
   {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:101..1000 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 810,
+   "n": 299,
+   "fetched_at": "2026-12-09 16:09"
+  },
+  {
    "job": 35,
    "cat": "cheat",
    "q": "cheat stars:0 language:TypeScript",
@@ -5580,6 +5715,15 @@
    "total_count": 511,
    "n": 300,
    "fetched_at": "2026-12-09 01:27"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 12304,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:06"
   },
   {
    "job": 29,
@@ -6546,6 +6690,15 @@
    "fetched_at": "2026-12-09 02:33"
   },
   {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2026-10-01..2026-12-31",
+   "sort": "best",
+   "total_count": 71462,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:03"
+  },
+  {
    "job": 24,
    "cat": "cheat",
    "q": "box esp",
@@ -7104,23 +7257,28 @@
   }
  ],
  "generated": null,
- "note": "GitHub dosya boyut siniri nedeniyle tam veri seti parcalara bolunmustur: multiclient_guard_data_part01..03.json. Parcalarin birlesimi = tam veri seti. Lokal tam kopya: download/multiclient_guard_data.json",
+ "note": "GitHub dosya boyut siniri nedeniyle tam veri seti parcalara bolunmustur: multiclient_guard_data_part01..04.json. Parcalarin birlesimi = tam veri seti. Lokal tam kopya: download/multiclient_guard_data.json",
  "schema": "her repo kaydi: id, name, full_name, desc, stars, lang, pushed, topics, cats, qs, dom, ai",
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 45274,
-   "bytes": 25360445
+   "repos": 45372,
+   "bytes": 25359317
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 51246,
-   "bytes": 25602870
+   "repos": 51529,
+   "bytes": 25590965
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 42689,
-   "bytes": 21025277
+   "repos": 52030,
+   "bytes": 25359241
+  },
+  {
+   "file": "multiclient_guard_data_part04.json",
+   "repos": 2704,
+   "bytes": 1235077
   }
  ]
 }
