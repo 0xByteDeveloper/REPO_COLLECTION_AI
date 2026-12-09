@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 247,
+  "evidence_repos": 267,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -18,7 +18,7 @@
    "https://api.anti-captcha.com/createTask",
    "https://api.anti-captcha.com/getTaskResult"
   ],
-  "evidence_repos": 74,
+  "evidence_repos": 79,
   "example_repos": [
    "Fosowl/agenticSeek",
    "VeNoMouS/cloudscraper",
@@ -32,7 +32,7 @@
    "https://api.capmonster.cloud/createTask",
    "https://api.capmonster.cloud/getTaskResult"
   ],
-  "evidence_repos": 47,
+  "evidence_repos": 49,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "TheSmallHanCat/flow2api",
@@ -46,7 +46,7 @@
    "https://api.capsolver.com/createTask",
    "https://api.capsolver.com/getTaskResult"
   ],
-  "evidence_repos": 117,
+  "evidence_repos": 124,
   "example_repos": [
    "projectdiscovery/katana",
    "VeNoMouS/cloudscraper",
@@ -60,7 +60,7 @@
    "https://api.yescaptcha.com/createTask",
    "https://api.yescaptcha.com/getTaskResult"
   ],
-  "evidence_repos": 53,
+  "evidence_repos": 58,
   "example_repos": [
    "sml2h3/ddddocr",
    "lexiforest/curl_cffi",
@@ -74,7 +74,7 @@
    "https://api.nopecha.com/token/",
    "https://api.nopecha.com/ocr/"
   ],
-  "evidence_repos": 50,
+  "evidence_repos": 52,
   "example_repos": [
    "Fosowl/agenticSeek",
    "omkarcloud/botasaurus",
@@ -101,7 +101,7 @@
   "urls": [
    "http://api.dbcapi.me/api/captcha"
   ],
-  "evidence_repos": 23,
+  "evidence_repos": 24,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "pyload/pyload",
@@ -127,7 +127,7 @@
  },
  "endpoints": {
   "urls": [],
-  "evidence_repos": 555,
+  "evidence_repos": 585,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
