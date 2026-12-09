@@ -38,6 +38,15 @@ uint32_t wall_rand() {
     return (uint32_t)std::chrono::steady_clock::now().time_since_epoch().count();
 }
 
+#if defined(VMD_OS_WINDOWS)
+// CloseHandle hilesi (VMP loader.cc:2427-2440): SEH'li, nesnesiz izole yardımcı.
+static bool close_handle_trick() {
+    __try { CloseHandle((HANDLE)0xDEADC0DE); }
+    __except (EXCEPTION_EXECUTE_HANDLER) { return true; }   // dumper/hook yuttu
+    return false;
+}
+#endif
+
 // ------------------------------------------------------------------ 0xCC taraması
 // VMP loader.cc:2113-2127: kullanılacak kritik fonksiyon girişlerinde INT3 olup
 // olmadığına bakılır. Yamalanmış fonksiyon = debugger/patch (sessiz kanıt).
@@ -178,8 +187,9 @@ bool WallV2::debugger_present() const {
     }
 
     // (3) CloseHandle(geçersiz) hilesi (loader.cc:2427): bazı dumperlar/hook
-    //     araçları CloseHandle'ı yutar; hata mesajı dışarı sızmaz (__try).
-    __try { CloseHandle((HANDLE)0xDEADC0DE); } __except (EXCEPTION_EXECUTE_HANDLER) { return true; }
+    //     araçları CloseHandle'ı yutar. SEH ayrı nesnesiz yardımcıdadır (C2712: __try
+    //     unwinding gerektiren fonksiyonda olamaz — VMP deseniyle izole).
+    if (close_handle_trick()) return true;
 
     // (4) 0xCC giriş taraması (loader.cc:2113-2127).
     for (auto e : critical_entries) if (entry_has_int3(e)) return true;
