@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 10000, "processed_new": 1450, "errors": 8, "repos_with_findings": 611, "done_total": 9450, "kept_bytes": 7521841, "keep_budget": 3673492684, "last_repo": "incidentfox/incidentfox", "ts": 1796851891.2452343}
+{"parti": 1, "selected": 10000, "processed_new": 1729, "errors": 8, "repos_with_findings": 745, "done_total": 9729, "kept_bytes": 9114144, "keep_budget": 3673492684, "last_repo": "CognifyDev/CognifyAntiCheat", "ts": 1796852503.0473316}

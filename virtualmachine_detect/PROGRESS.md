@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 21:31:36)
+## Şu anki durum  (güncelleme: 2026-12-09 21:41:42)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 9450 / 60.676 |
+| İşlenen repo | 9728 / 60.676 |
 | Seçim penceresi | 10000 (bu zincir koşusu) |
-| Bulgulu repo | 2988 |
+| Bulgulu repo | 3122 |
 | Hata (boş/silinmiş) | 8 |
-| Korunan kaynak | 42.7 MB (%80 disk kuralı) |
+| Korunan kaynak | 44.3 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | incidentfox/incidentfox |
-| Son koşu zamanı | 2026-12-09 21:31:31 |
+| Son repo | frederik-hoeft/MemoryProtection |
+| Son koşu zamanı | 2026-12-09 21:41:40 |
 
 ## Zincir
 
