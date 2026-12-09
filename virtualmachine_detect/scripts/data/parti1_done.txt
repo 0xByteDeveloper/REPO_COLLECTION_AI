@@ -5998,3 +5998,12 @@ ZioWks/HayZAC
 AMURKA-PVE-SCUM/anticheat
 alehandroagno-arch/anticheat
 tasfik1974/Anticheat
+seb4-bo/anticheat
+Batysab1/ANTICHEAT
+LeoTheWild/anticheat
+mirkotarvis-gif/anticheat
+PrimeNo2026/AntiCheat
+syd3h/anticheat
+Blocknova123/AntiCheat
+Anyelo120/CatAC-core
+Bleachh/Test

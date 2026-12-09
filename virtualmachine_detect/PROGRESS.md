@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 19:43:00)
+## Şu anki durum  (güncelleme: 2026-12-09 19:53:10)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 5615 / 60.676 |
-| Seçim penceresi | 6000 (bu zincir koşusu) |
-| Bulgulu repo | 524 |
-| Hata (boş/silinmiş) | 16 |
-| Korunan kaynak | 9.8 MB (%80 disk kuralı) |
+| İşlenen repo | 6007 / 60.676 |
+| Seçim penceresi | 8000 (bu zincir koşusu) |
+| Bulgulu repo | 0 |
+| Hata (boş/silinmiş) | 1 |
+| Korunan kaynak | 0.0 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | NotYaLosted/anticheat-bypasses |
-| Son koşu zamanı | 2026-12-09 19:42:58 |
+| Son repo | Blocknova123/AntiCheat |
+| Son koşu zamanı | 2026-12-09 19:53:06 |
 
 ## Zincir
 
