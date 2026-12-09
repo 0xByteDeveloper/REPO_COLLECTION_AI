@@ -68,6 +68,9 @@ struct ScanReport {
     std::vector<MetricResult> results;
     std::string host_platform;        // "Windows x64" / "Linux x64"
     double elapsed_ms = 0.0;
+    // yanlış-pozitif istisna notu (D3): kök-partisyon/VBS gibi konak-rolü sinyalleri
+    // kararı düşürdüğünde nedeni burada taşınır (rapor "neden:" satırında görünür).
+    std::string fp_note;
 };
 
 // Ağırlandırma: aile başına üst sınır (tek aile tüm skoru sürüklemesin).

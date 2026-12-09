@@ -107,11 +107,6 @@ void append_hit(MetricResult& r, const std::string& detail, const char* repo, in
         if (!raw_cpuid(1u, 0, c)) { r.status = ObsStatus::Unavailable; }
         else if (c[2] & (1 << 31)) {
             append_hit(r, "CPUID.1 ECX bit31=1 — hipervizör mevcut", "manual:pafish", 8);
-            // alt gözlem: Hyper-V kök-partisyon istisnası (VMP deseni: 0x40000003 EAX öneri biti)
-            int h[4] = {0, 0, 0, 0};
-            if (raw_cpuid(0x40000003u, 0, h) && (h[0] & 1))
-                append_hit(r, "Hyper-V kök-partisyon olabilir (0x40000003 EAX bit0) — istisna adayı",
-                           "manual:vmp_core/runtime/core.cc", 4);
         } else {
             r.status = ObsStatus::Miss;
             Evidence e; e.detail = "ECX bit31=0"; e.weight = 1; r.evidence.push_back(e);
@@ -156,7 +151,41 @@ void append_hit(MetricResult& r, const std::string& detail, const char* repo, in
         }
     }
 
+    // Hyper-V kök-partisyon istisnası (VMP core.cc:271-281): imza "Microsoft Hv" VE
+    // 0x40000003.EBX bit0 → hipervizör mevcuttur ama konak KÖKTÜR (VBS/Hyper-V sunucu) —
+    // yanlış-pozitif bastırma sinyali (motor istisnası bunu okur).
+    static void mb_cpuid_hyperv_root_partition(MetricResult& r, const MetricContext& ctx) {
+        (void)ctx;
+        int c[4] = {0, 0, 0, 0};
+        if (!raw_cpuid(0x40000000u, 0, c)) { r.status = ObsStatus::Unavailable; return; }
+        // imza: EBX:ECX:EDX (üç yazmaç) — "Microsoft Hv"
+        std::string sig;
+        for (int i = 1; i <= 3; ++i) {
+            const char* bytes = reinterpret_cast<const char*>(&c[i]);
+            for (int b = 0; b < 4; ++b)
+                sig.push_back(bytes[b]);
+        }
+        if (sig.find("Microsoft Hv") == std::string::npos) {
+            r.status = ObsStatus::Miss;
+            Evidence e; e.detail = "hipervizör imzası Hyper-V değil (kök-partisyon testi uygulanamaz)";
+            e.weight = 1; r.evidence.push_back(e);
+            return;
+        }
+        int h[4] = {0, 0, 0, 0};
+        if (!raw_cpuid(0x40000003u, 0, h)) { r.status = ObsStatus::Unavailable; return; }
+        if (h[1] & 1) {
+            append_hit(r, "Hyper-V KÖK-PARTİSYON (0x40000003.EBX bit0=1) — konak-rolü, VM değil",
+                       "vmp:runtime/core.cc:271-281", 9);
+        } else {
+            r.status = ObsStatus::Miss;
+            Evidence e; e.detail = "Hyper-V konuk-partisyon (EBX bit0=0) — kök değil";
+            e.weight = 2; r.evidence.push_back(e);
+        }
+    }
+
 void register_family_cpuid() {
+    VMD_METRIC_FN("cpuid.hyperv_root_partition", "cpuid", 1.3f, mb_cpuid_hyperv_root_partition);
+
     VMD_METRIC_FN("cpuid.hv_leaf", "cpuid", 1.5f, mb_cpuid_hv_leaf);
 
     VMD_METRIC_FN("cpuid.ecx31_hypervisor_bit", "cpuid", 1.2f, mb_cpuid_ecx31_hypervisor_bit);

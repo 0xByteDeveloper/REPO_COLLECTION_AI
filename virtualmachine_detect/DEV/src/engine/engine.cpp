@@ -118,6 +118,27 @@ ScanReport Engine::run(const EnginePolicy& policy) const {
     else
         rep.verdict = Verdict::Clean;
 
+    // ---- D3 yanlış-pozitif istisnası: Hyper-V kök-partisyon (konak-rolü) ---------
+    // VMP core.cc:271-281 deseni: hipervizör biti + "Microsoft Hv" + 0x40000003.EBX
+    // bit0 → MAKİNE KÖKTÜR (fiziksel konak; VBS/HVCI ya da Hyper-V sunucusu). Böyle
+    // konaklarda hipervizör-bit YALNIZ başına aile kanıtıysa karar VM olamaz: kalan
+    // aileler (DMI/SMBIOS/MAC/disk/WMI...) hiç kanıt vermiyorsa → Suspicious'a düşür
+    // (FP matrisi — gerçek konak kalibrasyonu). Not rapora yazılır.
+    bool root_partition = false;
+    for (const auto& r : rep.results)
+        if (r.id == "cpuid.hyperv_root_partition" && r.status == ObsStatus::Hit)
+            root_partition = true;
+    if (root_partition && rep.verdict == Verdict::VirtualMachine) {
+        int non_cpuid_families = 0;
+        for (const auto& [fam, hits] : family_hits)
+            if (fam != "cpuid" && hits > 0) non_cpuid_families++;
+        if (non_cpuid_families == 0) {
+            rep.verdict = Verdict::Suspicious;
+            rep.fp_note = "Hyper-V KOK-partisyon (0x40000003.EBX bit0) + cpuid disi aile kaniti yok "
+                          "- fiziksel konak roludur (VBS/Hyper-V sunucusu): VM karari dusuruldu";
+        }
+    }
+
     // tarama kanalları bozuksa (Error): tamper şüphusu
     int errors = 0;
     for (const auto& r : rep.results)
