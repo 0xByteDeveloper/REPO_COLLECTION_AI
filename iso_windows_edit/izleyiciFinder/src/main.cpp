@@ -9,7 +9,8 @@ static void print_version() {
     std::cout << "izleyiciFinder — CANLI Windows kan emici tarayıcısı v" << VERSION
               << "\n" << CODENAME << " · tek ikili · gömülü bilgi bankası\n"
               << "211.351 repo tarandı (x9.1: tier-2 153.255 %100 + tier-3 8.253 + taze 943)\n"
-              << "1.144.442 bilgi bankası girişi · demo 1.134.802 kan emici tanımı\n";
+              << "1.144.765 bilgi bankası girişi (x11: +316 resmî MS IP aralığı + 7 hayati servis)"
+              << " · demo 1.134.802 kan emici tanımı\n";
 }
 
 static void print_help() {
@@ -32,8 +33,11 @@ static void print_help() {
         "  (kernel/WFP: CompatTelRunner/EdgeUpdate/BraveUpdate/NvTelemetry...).\n"
         "  x9.1 BİLGİ EVRENİ (211.351 repo): uç 1.113.436 · sürücü 9.005 ·\n"
         "  servis 4.994 · görev 4.999 · reg 6.310 · ETW 224 · appx 4.801 ·\n"
-        "  WMI 7 · güvenlik duvarı 18 · GDID/kimlik 17 — toplam 1.144.442\n"
+        "  WMI 7 · güvenlik duvarı 18 · GDID/kimlik 17 — toplam 1.144.765\n"
         "  bilgi bankası girişi (demo: 1.134.802 kan emici).\n"
+        "  x11 MS-IP AKILLI: Microsoft'in resmî (haftalık değişen) IP aralıkları\n"
+        "  (Azure Service Tags · 316 CIDR) + hayati svchost koruması (Dnscache/\n"
+        "  Dhcp/NlaSvc taşıyan svchost ASLA kesilmez — internet giderdi).\n"
         "\nKOMUTLAR — 3 MOD\n"
         "  1·tarayici [--demo|--temiz] [--log YOL]\n"
         "                        KAN EMİCİLERİ TARAYICI: tara + katman kırılımı.\n"
@@ -59,7 +63,10 @@ static void print_help() {
         "                         --perm: ACL kilidi + bekci (WaaSMedicSvc geri açma\n"
         "                         vektörüne karşı — x3.3)\n"
         "  izle [--sn N]          canlı ağ izleme: bağlantıları sınıflandır (TELEMETRİ/\n"
-        "                         NCSI/LLMNR/CRL/BİLİNMİYEN) — svchost atfıyla\n"
+        "                         NCSI/LLMNR/CRL/MS-ARALIK/BİLİNMİYEN) — svchost atfıyla\n"
+        "  msip [guncelle|dene IP] Microsoft resmî IP aralıkları (haftalık değişir!):\n"
+        "                         durum · guncelle: resmî ServiceTags JSON'u indir ·\n"
+        "                         dene IP: CIDR eşleştirme testi\n"
         "  dogrula [--demo|--temiz]  x6: GOD döngüsünü KİLİTLE — kapat --uygula sonrası\n"
         "                         kalıp kalmadığını denetler: kalan kan emiciler modül\n"
         "                         modül listelenir + hosts engel sayısı + geri açılma\n"
@@ -420,6 +427,34 @@ int main(int argc, char* argv[]) {
                 sn = atoi(v.c_str());
             }
         return netmon::live_loop(sn, "izleyici_akis.tsv");
+    }
+
+    if (cmd == "msip") {   // x11: resmî MS IP aralıkları motoru
+        std::string alt = argc > 2 ? argv[2] : "";
+        if (alt == "guncelle") {
+            std::string mesaj;
+            int rc = msip::guncelle(mesaj);
+            std::cout << (rc == 0 ? "GÜNCELLENDİ\n" : "GÜNCELLEME YAPILAMADI\n")
+                      << mesaj << "\n";
+            return rc == 0 ? 0 : (rc == -1 ? 0 : 1);
+        }
+        if (util::starts_with(alt, "dene")) {
+            std::string ip = argc > 3 ? argv[3] : "";
+            if (ip.empty()) { std::cerr << "kullanım: izleyiciFinder msip dene 13.104.144.16\n"; return 1; }
+            std::string e = msip::classify(ip);
+            std::cout << ip << " → " << (e.empty() ? "resmî MS aralığında DEĞİL" : e) << "\n";
+            return e.empty() ? 1 : 0;
+        }
+        std::cout << "=== Microsoft resmî IP aralıkları (MS-IP AKILLI) ===\n"
+                  << msip::durum_ozeti() << "\n\n"
+                  << "NEDEN ÖNEMLİ: Microsoft IP'leri HAFTALIK değişir (resmî Azure\n"
+                     "Service Tags JSON'u) — eski listemizdeki 13.107.x (vortex) ve\n"
+                     "20.190.x/20.191.x (WNS) blokları 2026-12-07 resmî dosyasında YOK.\n"
+                     "O yüzden asıl çözüm IP değil ALAN ADI (hosts 0.0.0.0) bloğu +\n"
+                     "servise özel güvenlik duvarı kuralıdır.\n\n"
+                  << "Komutlar: msip guncelle (Windows: haftalık resmî dosyayı indir)\n"
+                     "           msip dene 13.104.144.16 (IP testi)\n";
+        return 0;
     }
 
     if (cmd == "atama") {

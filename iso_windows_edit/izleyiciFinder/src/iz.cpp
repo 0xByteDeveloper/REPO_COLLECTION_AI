@@ -191,6 +191,8 @@ bool Db::load(const fs::path& json_path) {
         thirdparty = std::shared_ptr<Json>(root, const_cast<Json*>(t));
     if (const Json* g = root->get("svchost_groups"))
         svchost_groups = std::shared_ptr<Json>(root, const_cast<Json*>(g));
+    if (const Json* m = root->get("ms_ip_ranges"))   // x11: resmî MS aralıkları + hayati servisler
+        msip = std::shared_ptr<Json>(root, const_cast<Json*>(m));
     return true;
 }
 

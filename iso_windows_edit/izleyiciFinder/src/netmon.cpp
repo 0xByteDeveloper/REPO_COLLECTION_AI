@@ -66,9 +66,24 @@ std::string classify_remote(const std::string& host_or_ip) {
     if (util::starts_with(h, "10.") || util::starts_with(h, "192.168.") ||
         util::contains(h, "127.0.0.1") || util::starts_with(h, "169.254."))
         return "temiz";   // yerel ağ — raporlama dışı
-    // 2b) x5: MS/Google IP blokları — Wireshark'ta "kaynağı belirsiz" görünen
-    //     ham IP'lere sahiplik ata (yayımlanmış servis aralıkları; kesin değil:
-    //     etiket 'muhtemel' taşır, kesin atıf süreçten gelir)
+    // 2b) x11 MS-IP AKILLI: resmî Microsoft aralıkları (CIDR eşleştirme) —
+    //     Wireshark'ta "kaynağı belirsiz" görünen ham IP'lere sahiplik ata.
+    //     Kaynak: Azure IP Ranges and Service Tags (haftalık resmî JSON —
+    //     2026-12-07 · changeNumber 430 · `izleyiciFinder msip guncelle` ile taze).
+    //     KANIT: eski listemizdeki 13.107.x (vortex) / 20.190.x-20.191.x (WNS)
+    //     blokları güncel resmî dosyada YOK — Microsoft IP'leri sürekli değişiyor.
+    {
+        // ham IPv4 mü? (nokta alänadı değil)
+        bool ham_ip = !host.empty() && host.find_first_not_of("0123456789.") == std::string::npos
+                      && util::contains(host, ".");
+        if (ham_ip) {
+            std::string etiket = msip::classify(host);
+            if (!etiket.empty())
+                return "MS-ARALIK — " + etiket;
+        }
+    }
+    // 2c) eski önek sezgisi — DB ms_ip_ranges'i hiç yoksa yedek (bayan tarihli
+    //     olabilir; etiketi rotasyon uyarısı taşır)
     static const struct { const char* pfx; const char* label; } IP_FAM[] = {
         {"13.107.", "MS — telemetri/uç nokta (vortex ailesi)"},
         {"13.104.", "MS — Office 365"},
@@ -98,7 +113,7 @@ std::string classify_remote(const std::string& host_or_ip) {
         util::starts_with(host, "173.") || util::starts_with(host, "108."))
         for (auto& ifam : IP_FAM)
             if (util::starts_with(host, ifam.pfx))
-                return std::string(ifam.label) + " · kesin atıf: izleyici izle --atama";
+                return std::string(ifam.label) + " · SEZGİ (bayat olabilir — MS IP'leri haftalık değişir: msip guncelle)";
     // 3b) PORT sınıflandırması (x4: kan emici izleyici portları — db.ports)
     //     "13.107.4.50:443" biçiminde IP:port'ta port, sınıfı belirler
     //     (host'tan port daha önce koparıldı — ham h'den oku)

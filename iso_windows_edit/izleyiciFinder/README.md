@@ -1,7 +1,8 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.1.0)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.2.0)
 
 > **3 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME.**
-> Bilgi bankası: **211.351 repo taraması** (x9.1 birleşik) → **1.144.442 giriş** ·
+> Bilgi bankası: **211.351 repo taraması** (x9.1 birleşik) → **1.144.765 giriş**
+> (x11: +316 resmî MS IP aralığı + 7 hayati servis) ·
 > uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 · reg 6.310 · ETW 224 ·
 > appx 4.801 · WMI 7 · güvenlik duvarı 18 · GDID/kimlik 17 — demo **1.134.802 kan emici**.
 >
@@ -259,3 +260,52 @@ Windows üretim ikilisi: **llvm-mingw 20261202 · -static PE32+ · 36,5 MB**
 GOD zinciri VETERAN sonrası da aynı: **demo 1.134.802 / temiz 0 (100/100) /
 dogrula --temiz exit 0** · selfcheck OK (4.994 servis · 4.999 görev · 6.310 reg ·
 224 ETW · 9.005 sürücü).
+
+---
+
+## x11 — MS-IP AKILLI: svchost→Microsoft, haftalık IP rotasyonu, AKILLI KORUMA, GÜNCELLEME RADARI (v1.2.0)
+
+Kullanıcı sorusu (araştırma talebiyle):
+> “canlı izlemede herhangi bir browser/uygulama/servis/otomatik zamanlayıcı/windows update
+güncelleme yapıyor mu? svchost benden izinsiz Microsoft'a port veya bağlantı kuruyor mu?
+(Microsoft IP'lerine — bu IP'ler sürekli değişiyor) Bunu kapatabiliyor muyuz? Kapatınca sanki
+interneti kullanamıyoruz gibi — araştır.”
+
+Araştırmanın tam raporu + kaynaklar: **`docs/ARASTIRMA_svchost_ms_baglantilari.md`**.
+
+### Eklenenler
+
+1. **MS-IP AKILLI motoru (`src/msip.cpp`, yeni)**: Microsoft'in resmî IP aralıkları
+   (Azure IP Ranges and Service Tags — **haftalık yenilenir**; gömülü anlık görüntü:
+   `ServiceTags_Public_20261207.json` · changeNumber 430) artık **gerçek CIDR
+   eşleştirmeyle** sınıflandırılıyor: DB `ms_ip_ranges` → **316 resmî aralık**
+   (184'ü **AzureUpdateDelivery** = Windows Update teslim ağı + dokümante uç aileleri
+   13.104/52.114/157.55-56/65.55/64.4/40.90/23.103; 40 IPv6 kaydı ayrıca DB'de).
+   Canlı akışta ham IP'lere “bu Microsoft'a mı gidiyor?” cevabı: `MS-ARALIK — <etiket>`.
+   CLI: `msip` (durum) · `msip guncelle` (Windows: resmî sayfadan haftalık JSON'u indirir →
+   `state/ms_ip_ranges.json`) · `msip dene 13.104.144.16` (IP testi).
+2. **ROTASYON KANITI**: eski sabit listemizdeki **13.107.x (vortex)** ve **20.190.x/20.191.x
+   (WNS)** blokları 2026-12-07 resmî dosyasında **YOK** — Microsoft IP'leri gerçekten haftalık
+   değişiyor (Microsoft'un WNS sayfası IP'leri bilinçli yayınlamaz: *"IP address ranges will
+   change periodically"*). O yüzden asıl blok **IP değil ALAN ADI**: hosts 0.0.0.0 + servise
+   özel güvenlik duvarı kuralı.
+3. **AKILLI KORUMA (svchost'u kapatınca internet gitmesin)**: svchost'un TAMAMINI kesmek
+   **DNS İstemcisi (Dnscache) + DHCP + Ağ Konumu (NlaSvc)** servisini de öldürür → ad
+   çözümleme durur → “internet yok” görünür (forum kanıtlarıyla doğrulandı). izleyiciFinder
+   artık DB'deki **7 hayati servis listesini** kullanır: hayati servis taşıyan svchost
+   **asla taskkill edilmez** (otomatik engelle açıkken bile) — olayda
+   “AKILLI KORUMA: süreç KESİLMEDİ” yazar; telemetri servisleri (DiagTrack…) tek tek kapatılır.
+4. **SVCHOST→MS olay tipi (3·CANLI İZLEME)**: svchost Microsoft'a bağlanınca ayrı tür +
+   içindeki servise göre hüküm — DiagTrack = KAN EMİCİ · Dnscache/NlaSvc = BİLGİ (hayati) ·
+   WpnService/WNS = BİLGİ (bildirim; FQDN sabit: `*.notify.windows.com:443`).
+5. **GÜNCELLEME RADARI (3·MOD + `/api/canli/guncelleme`)**: “şu an kim güncelliyor?” panosu —
+   **Windows Update** (wuauserv/UsoSvc/WaaSMedicSvc/DoSvc/BITS) + **tarayıcı güncelleyicileri**
+   (edgeupdate/edgeupdatem/BraveUpdateService/gupdate/gupdatem) + **uygulama bakımı**
+   (MozillaMaintenance/NVIDIA) + **otomatik zamanlayıcı güncelleme görevleri** + **çalışan
+   güncelleme süreçleri** — hepsi canlı anlık görüntüden, durum-satırlı tablo.
+6. **GÜNCELLEME DENEMESİ sayacı**: izinsiz güncelleme denemeleri ayrı istatistik kutusunda.
+7. **Panel bilgi kutusu**: svchost→Microsoft araştırmasının kısa özeti (IP rotasyonu kanıtı +
+   internet gitme sebebi + AKILLI KORUMA) — 3·MOD üstünde.
+
+GOD zinciri x11 sonrası da aynı: **demo 1.134.802 / temiz 0 (100/100) /
+dogrula --temiz exit 0** · selfcheck OK.

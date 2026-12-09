@@ -1,12 +1,13 @@
 ════════════════════════════════════════════════════════════════════
- izleyiciFinder v1.1.0 — VETERAN · 3 MODLU UI
+ izleyiciFinder v1.2.0 — VETERAN · 3 MODLU UI · x11 MS-IP AKILLI
  ① KAN EMİCİLERİ TARAYICI  ② KAN EMİCİLERİ KAPATAN  ③ CANLI İZLEME
- bilgi bankası gömülü: 1.144.442 giriş (211.351 repo taraması — x9.1
- birleşik: tier-2 153.255 %100 + tier-3 8.253 + taze 943)
+ bilgi bankası gömülü: 1.144.765 giriş (211.351 repo taraması — x9.1
+ birleşik: tier-2 153.255 %100 + tier-3 8.253 + taze 943
+ + x11: 316 resmî Microsoft IP aralığı + 7 hayati servis)
  demo: 1.134.802 kan emici tanımı · GOD zinciri kilitli
  katmanlar: uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 ·
  reg 6.310 · ETW 224 · appx 4.801 · WMI 7 · güvenlik duvarı 18 ·
- GDID/kimlik 17
+ GDID/kimlik 17 · MS-IP aralığı 316 (184 WU/DO teslim ağı)
 ════════════════════════════════════════════════════════════════════
 
 ÇALIŞTIRMA (Windows 10/11 x64)
@@ -41,6 +42,11 @@ PANELDE YAPILABİLENLER
 3 · CANLI İZLEME  (senin iznin DIŞINDA her şeyi gerçek zamanlı yakalar)
     - İZLEMEYİ BAŞLAT: her 3-10 sn'de bir sistem taranır:
       · senin iznin dışında kurulan TCP bağlantıları (Wireshark gözlemi)
+      · SVCHOST→Microsoft bağlantıları: svchost'un içindeki servis adıyla
+        (DiagTrack=telemetri · wuauserv=WU · WpnService=bildirim ·
+        Dnscache=hayati-DNS) + resmî MS IP aralığı eşleşmesi
+        (MS-ARALIK etiketi — Microsoft IP'leri HAFTALIK değişir:
+        ServiceTags_Public_20261207 · changeNumber 430)
       · İZİNSİZ GÜNCELLEME DENEMESİ — sürecin BAŞLADIĞI anda yakalanır
         (bağlantı kurmadan ÖNCE): wuauclt, TrustedInstaller, UsoClient,
         WaaSMedic, BraveUpdate, GoogleUpdate, EdgeUpdate, jusched,
@@ -48,8 +54,15 @@ PANELDE YAPILABİLENLER
       · tetiklenen gizli görevler (CEIP üçlemesi: internet yokken
         topla, internet gelince gönder)
       · başlayan kan emici servisleri
-    - OTOMATİK ENGELLE açıksa: kan emici olay anında kesilir
-      (taskkill + sc stop + schtasks disable)
+    - GÜNCELLEME RADARI: "şu an kim güncelliyor?" tablosu — Windows
+      Update üçlüsü+BITS/Do, tarayıcı güncelleyicileri (Edge/Brave/Chrome),
+      uygulama bakımı (Firefox/NVIDIA), otomatik zamanlayıcı güncelleme
+      görevleri, çalışan güncelleme süreçleri
+    - OTOMATİK ENGELLE (AKILLI KORUMA ile): kan emici olay anında kesilir
+      (taskkill + sc stop + schtasks disable) — AMA hayati servis taşıyan
+      svchost ASLA kesilmez: DNS İstemcisi (Dnscache)/DHCP/Ağ Konumu
+      (NlaSvc) aynı svchost içinde çalışır, kesilirse İNTERNET GİDER;
+      bunun yerine telemetri servisi tek tek kapatılır + uçlar hosts'ta
     - Olayları TSV/CSV/JSON olarak istediğin yola kaydet
 
 KOMUT SATIRI (GUI'siz)
@@ -65,6 +78,14 @@ KOMUT SATIRI (GUI'siz)
       ("hosts" ve "port" anahtar kelimeleri de desteklenir)
   izleyiciFinder.exe canli --sn 5
       canlı ağ izleme (bağlantıları sınıflandır, svchost atfıyla)
+  izleyiciFinder.exe msip
+      Microsoft resmî IP aralığı motoru: durum (gömülü 316 CIDR +
+      taze dosya + hayati servis koruması)
+  izleyiciFinder.exe msip guncelle
+      Microsoft'un HAFTALIK resmî ServiceTags JSON'unu indir →
+      state/ms_ip_ranges.json (Microsoft IP'leri sürekli değişir!)
+  izleyiciFinder.exe msip dene 13.104.144.16
+      IP testi: hangi resmî MS aralığına düşüyor?
   izleyiciFinder.exe dogrula
       kapatma sonrası denetim: kan emici kaldı mı? (exit 0 = GOD)
   izleyiciFinder.exe bul / help / version / selfcheck / atama /
@@ -89,11 +110,14 @@ DOSYALAR
   izleyiciFinder.exe   üretim ikilisi (PE32+ x64, -static, panel+DB gömülü)
   src/                 DERLENEBİLİR tam kaynak (db_data.cpp + web_data.cpp dahil)
   web/panel.html       panel kaynağı (ikiliye gömülü kopyası web_data.cpp)
-  data/izleyici_db.json  bilgi bankası kaynağı (1.144.442 giriş)
+  data/izleyici_db.json  bilgi bankası kaynağı (1.144.765 giriş)
   docs/ss/             UI ekran görüntüleri (3 mod)
-  state/               tarama durumu (done.txt, toplam_repo.txt)
+  docs/ARASTIRMA_svchost_ms_baglantilari.md
+                       svchost→Microsoft araştırması + kaynaklar
+  state/               tarama durumu (done.txt, toplam_repo.txt,
+                       ms_ip_ranges.json [msip guncelle çıktısı])
   tools/               veri hattı (iz_deep.py, embed_db.py, iz_push.sh, ...)
-  README.md           teknik tam doküman (x5→x10.1 yöntem geçmişi)
+  README.md           teknik tam doküman (x5→x11 yöntem geçmişi)
 
 GOD ZİNCİRİ (kilitli): demo 1.134.802 kan emici · temiz 0 (skor 100/100)
                         · dogrula --temiz exit 0 · selfcheck OK

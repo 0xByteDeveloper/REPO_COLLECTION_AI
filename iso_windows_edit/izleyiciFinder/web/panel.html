@@ -231,10 +231,31 @@
   ve telemetri süreçlerini gerçek zamanlı yakalar.
   Wireshark'ta gördüğün o bağlantılar burada sınıflandırılarak akar.</div>
 
+  <div class="panelkutu">
+    <h2>svchost → Microsoft: kapatınca internet gider mi? (araştırma sonucu)</h2>
+    <div class="dus" style="line-height:1.7">
+      <b>1 · Evet, svchost benden izinsiz Microsoft'a bağlıyor.</b> Ama svchost tek süreç değil — bir <i>kabı</i>.
+      İçinde onlarca servis çalışır; Wireshark'ta gördüğün bağlantı kabın içindeki <b>hangi servisin</b>
+      kurduğu burada satır satır gösterilir (DiagTrack = telemetri, WpnService = bildirim,
+      wuauserv = Windows Update, Dnscache = DNS…).<br>
+      <b>2 · Microsoft IP'leri gerçekten sürekli değişiyor.</b> Microsoft resmî olarak IP aralıklarını
+      <b>haftalık</b> yeniliyor (Azure IP Ranges and Service Tags · 2026-12-07 · changeNumber 430).
+      Kanıt: eski listemizdeki 13.107.x (vortex) ve 20.190.x/20.191.x (WNS) blokları güncel resmî
+      dosyada <b>YOK</b>. O yüzden asıl çözüm IP bloğu değil <b>ALAN ADI (hosts 0.0.0.0)</b> + servise özel
+      güvenlik duvarı kuralı. Araç bunu <code>msip guncelle</code> ile haftalık tazeler.
+      <span id="msipOzet" class="kucuk"></span><br>
+      <b>3 · Kapatınca internet gitmesinin sebebi:</b> svchost'un <b>TAMAMINI</b> kapatırsan DNS İstemcisi
+      (Dnscache), DHCP ve Ağ Konumu (NlaSvc) servisi de ölür → ad çözümleme durur → "internet yok" gibi
+      görünür. <b>ÇÖZÜM — AKILLI KORUMA:</b> izleyiciFinder hayati servis taşıyan svchost'u <b>asla kesmez</b>;
+      yalnız telemetri servislerini (DiagTrack...) tek tek kapatır + uçları hosts'ta bloklar.
+      Ayrıntı: <code>docs/ARASTIRMA_svchost_ms_baglantilari.md</code>
+    </div>
+  </div>
+
   <div class="satir">
     <button class="ana" id="btnCanliBasla">İZLEMEYİ BAŞLAT</button>
     <button class="ikincil" id="btnCanliDurdur">DURDUR</button>
-    <label class="anahtar" id="otomatikAnahtar"><span class="top"></span> OTOMATİK ENGELLE</label>
+    <label class="anahtar" id="otomatikAnahtar"><span class="top"></span> OTOMATİK ENGELLE (AKILLI KORUMA ile)</label>
     <select id="canliSn"><option value="3">3 sn</option><option value="5" selected>5 sn</option><option value="10">10 sn</option></select>
     <span class="dus" id="canliDurum">izleme durduruldu</span>
   </div>
@@ -242,8 +263,17 @@
   <div class="grid">
     <div class="stat"><span>OLAY</span><b id="c-top">0</b></div>
     <div class="stat kan"><span>KAN EMİCİ OLAY</span><b id="c-kan">0</b></div>
+    <div class="stat sup"><span>GÜNCELLEME DENEMESİ</span><b id="c-gun">0</b></div>
     <div class="stat tem"><span>ENGELLENEN</span><b id="c-eng">0</b></div>
     <div class="stat bil"><span>BİLGİ</span><b id="c-bil">0</b></div>
+  </div>
+
+  <div class="panelkutu">
+    <h2>GÜNCELLEME RADARI — şu an kim güncelliyor?</h2>
+    <div class="dus">Tarayıcı / uygulama / servis / otomatik zamanlayıcı / Windows Update — canlı sistemden.
+    ÇALIŞIYOR = izinsiz güncelleme kanalı açık (KAN EMİCİ). <span id="radarKaynak"></span></div>
+    <div id="radarAlan" class="kucuk">— radar için İZLEMEYİ BAŞLAT veya YENİLE'ye bas —</div>
+    <div class="satir" style="margin-top:8px"><button class="ikincil" id="btnRadarYenile">RADARI YENİLE</button></div>
   </div>
 
   <div class="panelkutu">
@@ -302,6 +332,7 @@ function tabAc(ad){
 async function canliSekmeAc(){   // motor sunucuda çalışıyorsa akışı otomatik bağla
   const r=await api("/api/canli/olaylar?son=0");
   if(r.calisiyor){ $("canliDurum").textContent="izleme ÇALIŞIYOR"; canliTakip(); }
+  radarYenile();
 }
 $("tab-tarayici").onclick=()=>tabAc("tarayici");
 $("tab-kapatan").onclick=()=>tabAc("kapatan");
@@ -319,6 +350,7 @@ async function basligiYenile(){
     $("ftDb").textContent="bilgi bankası: "+fmt(d.db_toplam)+" giriş · "+d.repo_scanned+" repo taranmış";
     $("logYol").value=d.oneri_yol||"";
     $("canliLogYol").value=d.oneri_yol_canli||"";
+    if(d.msip) $("msipOzet").innerHTML="<br>MS-IP motoru: "+esc(d.msip.ozet);
     $("taraMod").value=d.uygun_modlar.includes(d.varsayilan_mod)?d.varsayilan_mod:"demo";
     for(const op of $("taraMod").options) if(!d.uygun_modlar.includes(op.value)) op.disabled=true;
   }catch(e){ console.warn(e); }
@@ -519,11 +551,29 @@ async function kapatGonder(uygula){
 $("btnPlan").onclick=()=>kapatGonder(false);
 $("btnUygula").onclick=()=>kapatGonder(true);
 
+/* ---------------- 3 · güncelleme radarı ---------------- */
+async function radarYenile(){
+  try{
+    const r=await api("/api/canli/guncelleme");
+    $("radarKaynak").textContent="(kaynak: "+r.kaynak+")";
+    const a=$("radarAlan");
+    if(!r.satirlar.length){ a.innerHTML='<div class="dus" style="padding:12px">— güncelleme kanalı bulunamadı (temiz sistem) —</div>'; return; }
+    let h='<table><tr><th>Kategori</th><th>Öğe</th><th>Durum</th><th>Hüküm</th></tr>';
+    for(const s of r.satirlar)
+      h+=`<tr><td class="dus">${esc(s.kategori)}</td>
+        <td><b>${esc(s.oge)}</b><br><span class="dus kucuk">${esc(s.neden)}</span></td>
+        <td class="kucuk">${esc(s.durum)}</td>
+        <td><span class="hukum ${hukumCls(s.hukum)}">${esc(s.hukum)}</span></td></tr>`;
+    a.innerHTML=h+"</table>";
+  }catch(e){ console.warn(e); }
+}
+$("btnRadarYenile").onclick=radarYenile;
+
 /* ---------------- 3 · canlı izleme ---------------- */
 let canliZam=0;
 $("btnCanliBasla").onclick=async()=>{
   await api("/api/canli/basla",{sn:Number($("canliSn").value)});
-  $("canliDurum").textContent="izleme ÇALIŞIYOR"; canliTakip();
+  $("canliDurum").textContent="izleme ÇALIŞIYOR"; canliTakip(); radarYenile();
 };
 $("btnCanliDurdur").onclick=async()=>{
   await api("/api/canli/durdur",{}); clearTimeout(canliZam);
@@ -547,6 +597,7 @@ function canliTakip(){
     const r=await api("/api/canli/olaylar?son=0");
     $("c-top").textContent=fmt(r.toplam); $("c-kan").textContent=fmt(r.kan);
     $("c-eng").textContent=fmt(r.engellenen); $("c-bil").textContent=fmt(r.bilgi||0);
+    $("c-gun").textContent=fmt(r.guncelleme||0);
     $("otomatikAnahtar").classList.toggle("on",r.otomatik);
     if(r.calisiyor){ $("canliDurum").textContent="izleme ÇALIŞIYOR"; }
     else{ $("canliDurum").textContent="izleme durduruldu"; return; }

@@ -27,7 +27,7 @@ std::mutex g_mtx;
 std::deque<Event> g_buf;                    // son 3000 olay
 std::atomic<bool> g_calisiyor{false};
 std::atomic<bool> g_otomatik{false};
-std::atomic<long> g_sayac{0}, g_kan{0}, g_engel{0}, g_bilgi{0};
+std::atomic<long> g_sayac{0}, g_kan{0}, g_engel{0}, g_bilgi{0}, g_guncelleme{0};
 std::atomic<int> g_sn{5};
 std::thread g_th;
 
@@ -65,6 +65,7 @@ void olay_ekle(std::string tur, std::string surec, std::string hedef, std::strin
     e.aksiyon = std::move(aksiyon);
     if (e.hukum == "KAN EMİCİ") ++g_kan;
     if (e.hukum == "BİLGİ") ++g_bilgi;
+    if (util::contains(e.tur, "GÜNCELLEME")) ++g_guncelleme;
     if (!e.aksiyon.empty()) ++g_engel;
     std::lock_guard<std::mutex> lk(g_mtx);
     g_buf.push_back(std::move(e));
@@ -73,10 +74,39 @@ void olay_ekle(std::string tur, std::string surec, std::string hedef, std::strin
 
 // sınıf → hüküm (netmon::classify_remote çıktısından)
 std::string hukum_of(const std::string& sinif) {
-    if (util::contains(sinif, "TELEMETRİ") || util::contains(sinif, "ÜÇÜNCÜ PARTİ"))
+    if (util::contains(sinif, "TELEMETRİ") || util::contains(sinif, "ÜÇÜNCÜ PARTİ") ||
+        util::contains(sinif, "MS-ARALIK"))
         return "KAN EMİCİ";
     if (sinif == "BİLİNMİYEN") return "ŞÜPHELİ";
     return "BİLGİ";   // NCSI / CRL / DoH / FCM / WU-DO → bilgi akışı
+}
+
+// x11: svchost'un içindeki servise göre hüküm + neden (AKILLI KORUMA mantığı)
+// hayati servis taşıyan svchost ASLA kesilmez: DNS İstemcisi (Dnscache), DHCP,
+// Ağ Konumu (NlaSvc)... kesilirse İNTERNET GİDER (senin gözlemin — araştırıldı:
+// forum kanıtları + docs/ARASTIRMA_svchost_ms_baglantilari.md)
+std::string svchost_hukum(const std::string& services, std::string& hukum,
+                           std::string& neden) {
+    std::string hayati = msip::hayati_servis(services);
+    std::string s = util::lower(services);
+    if (!hayati.empty()) {
+        hukum = "BİLGİ";
+        neden = "AKILLI KORUMA: bu svchost hayati servis taşıyor (" + hayati +
+                ") — kesilirse internet gider (ad çözümleme/ağ kurulumu ölür); "
+                "svchost'un TAMAMINI kapatmak YANLIŞ YÖNTEM, telemetri servisi "
+                "tek tek kapatılır (DiagTrack...) + uçlar hosts bloğunda";
+        return hayati;
+    }
+    if (util::contains(s, "diagtrack") || util::contains(s, "dmwappush") ||
+        util::contains(s, "wercs") || util::contains(s, "usosvc") ||
+        util::contains(s, "wuauserv") || util::contains(s, "dosvc")) {
+        hukum = "KAN EMİCİ";
+        neden = "svchost içindeki telemetri/güncelleme servisi Microsoft'a bağlıyor "
+                "(ad çözümle: izleyiciFinder atama) — kapatma: 2·KAPATAN (servis tek tek "
+                "+ hosts 0.0.0.0 uç bloğu + servise özel güvenlik duvarı kuralı)";
+        return "";
+    }
+    return "";
 }
 
 bool gunceci_mi(const std::string& proc) {   // izinsiz güncelleme ailesi
@@ -135,11 +165,25 @@ void tur_windows() {
             ? "senin iznin dışında giden bağlantı — hosts bloğu + güvenlik duvarı kapatır"
             : "sınıflandırılmış bağlantı (Wireshark gözlemi)";
         std::string aksiyon;
+        bool svchost = util::contains(util::lower(c.process), "svchost");
+        bool ms_aralik = util::contains(sinif, "MS-ARALIK");
+        // x11: SVCHOST→MS bağlantısı — "svchost benden izinsiz MS'e bağlanıyor mu?"
+        if (svchost && (ms_aralik || hukum == "KAN EMİCİ")) {
+            std::string hayati = svchost_hukum(c.svchost_services, hukum, neden);
+            (void)hayati;
+            tur = "SVCHOST→MS";
+        }
+        // x11 AKILLI KORUMA: hayati servis taşıyan svchost ASLA kesilmez
         if (hukum == "KAN EMİCİ" && g_otomatik && c.pid > 4) {
-            std::string cmd = "taskkill /F /PID " + std::to_string(c.pid) + " >nul 2>&1";
-            aksiyon = (std::system(cmd.c_str()) == 0)
-                ? "ENGELLENDİ: süreç kesildi (taskkill PID " + std::to_string(c.pid) + ")"
-                : "engelleme BAŞARISIZ — yönetici olarak çalıştır";
+            if (svchost && !msip::hayati_servis(c.svchost_services).empty()) {
+                aksiyon = "AKILLI KORUMA: süreç KESİLMEDİ — içinde DNS/DHCP/ağ servisi "
+                          "taşıyor (internet giderdi); yalnız uç/telemetri servisi bloğlanır";
+            } else {
+                std::string cmd = "taskkill /F /PID " + std::to_string(c.pid) + " >nul 2>&1";
+                aksiyon = (std::system(cmd.c_str()) == 0)
+                    ? "ENGELLENDİ: süreç kesildi (taskkill PID " + std::to_string(c.pid) + ")"
+                    : "engelleme BAŞARISIZ — yönetici olarak çalıştır";
+            }
         }
         olay_ekle(tur, who, c.remote, sinif, hukum, neden, aksiyon);
     }
@@ -202,10 +246,17 @@ void tur_windows() {
         if (!kan_emici_surec_mi(pr)) continue;
         std::string aksiyon;
         if (g_otomatik) {
-            std::string cmd = "taskkill /F /IM \"" + pr + "\" >nul 2>&1";
-            aksiyon = (std::system(cmd.c_str()) == 0)
-                ? "ENGELLENDİ: süreç başlar başlamaz kesildi (taskkill /IM " + pr + ")"
-                : "engelleme BAŞARISIZ — yönetici olarak çalıştır";
+            // x11 AKILLI KORUMA: svchost asla /IM ile kesilmez (DNS/DHCP ölür)
+            if (util::contains(key, "svchost")) {
+                aksiyon = "AKILLI KORUMA: svchost süreçleri TOPTAN kesilmez — "
+                          "DNS İstemcisi (Dnscache)/DHCP/Ağ Konumu (NlaSvc) aynı süreçte "
+                          "çalışır, kesilirse internet gider; telemetri servisi tek tek kapatılır";
+            } else {
+                std::string cmd = "taskkill /F /IM \"" + pr + "\" >nul 2>&1";
+                aksiyon = (std::system(cmd.c_str()) == 0)
+                    ? "ENGELLENDİ: süreç başlar başlamaz kesildi (taskkill /IM " + pr + ")"
+                    : "engelleme BAŞARISIZ — yönetici olarak çalıştır";
+            }
         }
         std::string tur = gunceci_mi(pr) ? "GÜNCELLEME DENEMESİ" : "TELEMETRİ SÜRECİ";
         olay_ekle(tur, pr, "süreç başladı", "izinsiz süreç ailesi", "KAN EMİCİ",
@@ -273,6 +324,19 @@ const Sahne SAHNELER[] = {
     {"TELEMETRİ SÜRECİ", "VSCEIP.exe (Visual Studio 2019)", "süreç başladı",
      "izinsiz süreç ailesi",
      "VS 2019'da program derlerken 'telemetri' adı altında bağlantı kuran CEIP süreci — derleme sırasında dahi izlemede", "KAN EMİCİ"},
+    // x11: MS-IP AKILLI sahneleri — kullanıcının svchost/Microsoft sorusundan
+    {"SVCHOST→MS", "svchost.exe (DiagTrack)", "13.104.144.16:443",
+     "MS-ARALIK — MS — uç ailesi (13.104 bloğu: settings/telemetri uçları) [resmî ServiceTags · gömülü anlık görüntü — `izleyiciFinder msip guncelle` ile tazele · IP'ler haftalık değişir]",
+     "senin iznin dışında svchost→Microsoft bağlantısı: DiagTrack servisi telemetri uçlarına bağlıyor — Microsoft IP'leri HAFTALIK değiştiği için IP değil ALAN ADI (hosts 0.0.0.0) + servise özel kural kapatır", "KAN EMİCİ"},
+    {"SVCHOST→MS", "svchost.exe (Dnscache, NlaSvc)", "23.103.64.12:443",
+     "MS-ARALIK — MS — Exchange/Office 365 [resmî ServiceTags · gömülü anlık görüntü]",
+     "bu svchost DNS İstemcisi + Ağ Konumu taşıyor — internetin yaşam damarı; MS uçlarına giden bağlantı servis içindeki başka bir kanaldan, YALNIZ uç bloğu kapatılır", "BİLGİ"},
+    {"SVCHOST→MS", "svchost.exe (WpnService — WNS)", "notify.windows.com:443",
+     "MS — WNS anlık bildirim (FQDN sabit, IP aralıkları Microsoft tarafından yayınlanmaz)",
+     "bildirim kanalı: IP'ler 'periodically değişir' (resmî sayfa) ama FQDN sabittir (*.notify.windows.com) — istenirse hosts bloğuna eklenir, svchost asla kesilmez", "BİLGİ"},
+    {"GÜNCELLEME", "svchost.exe (wuauserv)", "40.90.8.52:443",
+     "MS-ARALIK — MS — Windows Update teslim ağı (Delivery Optimization) [resmî ServiceTags]",
+     "Windows Update senin iznin dışında güncelleme çekiyor — wuauserv/UsoSvc/WaaSMedicSvc üçlüsü + DoSvc kapatılır, hosts bloğu update uçlarını 0.0.0.0 yapar", "KAN EMİCİ"},
 };
 
 void tur_demo() {
@@ -283,8 +347,12 @@ void tur_demo() {
         const Sahne& s = SAHNELER[i % N];
         ++i;
         std::string aksiyon;
-        if (g_otomatik && std::string(s.hukum) == "KAN EMİCİ")
-            aksiyon = "ENGELLENDİ (demo): süreç kesildi + uç hosts bloğunda (0.0.0.0)";
+        if (g_otomatik && std::string(s.hukum) == "KAN EMİCİ") {
+            aksiyon = util::contains(std::string(s.surec), "svchost")
+                ? "AKILLI KORUMA (demo): svchost KESİLMEDİ — telemetri servisi tek tek "
+                  "kapatılır + uç hosts bloğunda (0.0.0.0); hayati svchost asla kesilmez"
+                : "ENGELLENDİ (demo): süreç kesildi + uç hosts bloğunda (0.0.0.0)";
+        }
         olay_ekle(s.tur, std::string("[DEMO] ") + s.surec, s.hedef, s.sinif, s.hukum, s.neden, aksiyon);
     }
     if (i % 5 == 0)
@@ -359,6 +427,118 @@ long sayac() { return g_sayac; }
 long kan_sayisi() { return g_kan; }
 long engellenen_sayisi() { return g_engel; }
 long bilgi_sayisi() { return g_bilgi; }
+long guncelleme_sayisi() { return g_guncelleme; }   // x11: izinsiz güncelleme denemesi
+
+// ---------------------------------------------------------------------------
+// x11 GÜNCELLEME RADARI — "şu an kim güncelliyor?"
+// Windows Update / tarayıcı / uygulama / otomatik zamanlayıcı / süreç — canlı
+// anlık görüntüden tarar; Linux'ta demo satırları döner (UI için)
+// ---------------------------------------------------------------------------
+namespace {
+void radar_satir(std::vector<GuncellemeDurum>& out, const std::string& kategori,
+                 const std::string& oge, const std::string& durum,
+                 const std::string& hukum, const std::string& neden) {
+    GuncellemeDurum g;
+    g.kategori = kategori; g.oge = oge; g.durum = durum;
+    g.hukum = hukum; g.neden = neden;
+    out.push_back(std::move(g));
+}
+
+const char* servis_kapali_yazi(long start) {
+    if (start == 4) return "KAPATILMIŞ (GOD kilidi)";
+    if (start == 2) return "otomatik başlatmaya açık — çağrılabilir durumda";
+    if (start == 3) return "istek üzerine başlatılabilir — çağrılabilir durumda";
+    return "durum bilinmiyor";
+}
+}  // namespace
+
+std::vector<GuncellemeDurum> guncelleme_durumu() {
+    std::vector<GuncellemeDurum> out;
+#ifdef _WIN32
+    auto snap = make_live_snapshot();
+    if (snap) {
+        // a) servislere göre — Windows Update üçlüsü + BITS/DO + tarayıcı güncelleyicileri
+        struct RadarSvc { const char* kategori, *ad, *aciklama; };
+        static const RadarSvc SVCLAR[] = {
+            {"Windows Update", "wuauserv",    "Windows Update ana servisi"},
+            {"Windows Update", "UsoSvc",      "Update Session Orchestrator — güncelleme oturumu"},
+            {"Windows Update", "WaaSMedicSvc", "WU 'kendini onarma' servisi (geri açma vektörü)"},
+            {"Windows Update", "DoSvc",       "Delivery Optimization — eşler arası güncelleme dağıtımı"},
+            {"Windows Update", "BITS",        "Arka Plan Aktarım (güncelleme indirmelerinde kullanılır)"},
+            {"Tarayıcı",       "edgeupdate",   "Edge güncelleyici servisi"},
+            {"Tarayıcı",       "edgeupdatem", "Edge güncelleyici (eski kanal)"},
+            {"Tarayıcı",       "BraveUpdateService", "Brave güncelleyici servisi"},
+            {"Tarayıcı",       "gupdate",     "Google güncelleyici servisi (Chrome)"},
+            {"Tarayıcı",       "gupdatem",    "Google güncelleyici (eski kanal)"},
+            {"Uygulama",       "MozillaMaintenance", "Firefox bakım/güncelleme servisi"},
+            {"Uygulama",       "NVDisplay.ContainerLocalSystem", "NVIDIA sürücü/konteyner servisi (NvTelemetry)"},
+        };
+        for (auto& rs : SVCLAR) {
+            const ServiceSnapshot* bul = nullptr;
+            for (auto& s : snap->services())
+                if (util::iequals(s.name, rs.ad)) { bul = &s; break; }
+            if (!bul) continue;   // kurulu değil → rapor dışı (temiz)
+            if (bul->running)
+                radar_satir(out, rs.kategori, std::string(rs.ad) + " — " + rs.aciklama,
+                            "ÇALIŞIYOR", "KAN EMİCİ",
+                            "senin iznin dışında güncelleme kanalı AÇIK — kapatma: 2·KAPATAN");
+            else
+                radar_satir(out, rs.kategori, std::string(rs.ad) + " — " + rs.aciklama,
+                            servis_kapali_yazi(bul->start),
+                            bul->start == 4 ? "TEMİZ" : "ŞÜPHELİ",
+                            bul->start == 4 ? "izleyiciFinder kilidi yerinde"
+                                             : "duruyor ama geri açılabilir — kapat+perm önerilir");
+        }
+        // b) otomatik zamanlayıcı — güncelleme görevleri
+        for (auto& t : snap->tasks()) {
+            std::string p = util::lower(t.path);
+            if (!util::contains(p, "update") && !util::contains(p, "upgrade") &&
+                !util::contains(p, "appraiser") && !util::contains(p, "consolidator"))
+                continue;
+            std::string durum = t.enabled ?
+                (t.last_run.empty() || t.last_run.find("-") == 0 ?
+                    "etkin — henüz çalışmamış" : "etkin — son çalışma: " + t.last_run) :
+                "devre dışı";
+            radar_satir(out, "Zamanlayıcı", t.path, durum,
+                        t.enabled ? "KAN EMİCİ" : "TEMİZ",
+                        t.enabled ? "otomatik zamanlayıcı güncelleme denetimi yapıyor"
+                                  : "izleyiciFinder kapatmış");
+        }
+        // c) çalışan güncelleme/telemetri SÜREÇLERİ
+        for (auto& pr : snap->processes()) {
+            if (!kan_emici_surec_mi(pr)) continue;
+            radar_satir(out, "Süreç", pr, "ÇALIŞIYOR", "KAN EMİCİ",
+                        "güncelleme/telemetri süreci şimdi çalışıyor — otomatik engelle keser");
+        }
+        return out;
+    }
+#endif
+    // Demo satırları (Linux geliştirme + UI denemesi)
+    radar_satir(out, "Windows Update", "wuauserv — Windows Update ana servisi",
+                "ÇALIŞIYOR", "KAN EMİCİ",
+                "[DEMO] senin iznin dışında güncelleme kanalı açık — kapatma: 2·KAPATAN");
+    radar_satir(out, "Windows Update", "UsoSvc — Update Session Orchestrator",
+                "ÇALIŞIYOR", "KAN EMİCİ", "[DEMO] güncelleme oturumu sürüyor");
+    radar_satir(out, "Windows Update", "WaaSMedicSvc — WU kendini onarma",
+                "KAPATILMIŞ (GOD kilidi)", "TEMİZ", "[DEMO] izleyiciFinder kilidi yerinde");
+    radar_satir(out, "Windows Update", "DoSvc — Delivery Optimization",
+                "otomatik başlatmaya açık — çağrılabilir durumda", "ŞÜPHELİ",
+                "[DEMO] duruyor ama geri açılabilir — kapat+perm önerilir");
+    radar_satir(out, "Tarayıcı", "BraveUpdateService — Brave güncelleyici",
+                "ÇALIŞIYOR", "KAN EMİCİ", "[DEMO] tarayıcı kendini sormadan güncelliyor");
+    radar_satir(out, "Tarayıcı", "edgeupdate — Edge güncelleyici",
+                "KAPATILMIŞ (GOD kilidi)", "TEMİZ", "[DEMO] izleyiciFinder kapatmış");
+    radar_satir(out, "Zamanlayıcı",
+                "\\Microsoft\\Edge\\Update\\MicrosoftEdgeUpdateTaskMachineUA",
+                "etkin — son çalışma: bugün 04:12", "KAN EMİCİ",
+                "[DEMO] tarayıcı güncelleme görevi periyodik tetikleniyor");
+    radar_satir(out, "Zamanlayıcı",
+                "\\Microsoft\\Windows\\WindowsUpdate\\Automatic App Update",
+                "devre dışı", "TEMİZ", "[DEMO] izleyiciFinder kapatmış");
+    radar_satir(out, "Süreç", "MoUsoCoreWorker.exe", "ÇALIŞIYOR", "KAN EMİCİ",
+                "[DEMO] WU tarama işçisi şimdi çalışıyor — otomatik engelle keser");
+    return out;
+}
 
 int kaydet(const fs::path& yol, const std::string& bicim) {
     std::vector<Event> kopya;

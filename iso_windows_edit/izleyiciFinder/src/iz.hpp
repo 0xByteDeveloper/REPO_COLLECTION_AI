@@ -26,8 +26,8 @@ namespace fs = std::filesystem;
 
 namespace iz {
 
-inline const char* VERSION = "1.1.0";
-inline const char* CODENAME = "GOD SSS TIER · VETERAN";
+inline const char* VERSION = "1.2.0";
+inline const char* CODENAME = "GOD SSS TIER · VETERAN · x11 MS-IP AKILLI";
 
 // ---------------------------------------------------------------------------
 // Minik JSON (IWX motoruyla aynı yaklaşım — tek ikili, bağımlılıksız)
@@ -337,6 +337,7 @@ struct Db {
     std::vector<JsonPtr> infra;                  // x6: altyapı katmanı (7 aile)
     JsonPtr domains, wu_res, thirdparty, svchost_groups;
     std::vector<JsonPtr> firewall;              // x8: giden ikili engelleri (kernel/WFP)
+    JsonPtr msip;                              // x11: resmî MS IP aralıkları + hayati servisler
     std::string error;
     bool load(const fs::path& json_path);   // gömülü dizge veya dosya
 };
@@ -396,11 +397,47 @@ std::string classify_remote(const std::string& host_or_ip);
 std::string svchost_attribution(long pid);
 }
 
+// ---------------------------------------------------------------------------
+// x11 MS-IP AKILLI — Microsoft'in resmî (haftalık değişen) IP aralıkları:
+// Azure IP Ranges and Service Tags CIDR motoru + hayati svchost koruması
+// (db: ms_ip_ranges · taze dosya: state/ms_ip_ranges.json)
+// ---------------------------------------------------------------------------
+namespace msip {
+// IPv4'u 32bite çevir; geçersizse false
+bool ipv4_to_u32(const std::string& ip, uint32_t& out);
+// "13.104.128.0/23" CIDR'ini çözümle
+bool parse_cidr(const std::string& cidr, uint32_t& net, int& bits);
+// IP resmî MS aralığında mı? → etiket döndür (yoksa "")
+// (önce taze state/ms_ip_ranges.json, sonra gömülü DB aralıkları)
+std::string classify(const std::string& ip);
+// aralık sayıları: [gömülü, taze dosya]
+std::pair<int,int> aralik_sayilari();
+// taze dosyanın tariği (yoksa "")
+std::string dosya_tarihi();
+// svchost servis dizgesi hayati servis içeriyor mu? (Dnscache/Dhcp/NlaSvc...)
+// → içeriyorsa hangisi ("Dnscache"), yoksa ""
+std::string hayati_servis(const std::string& svchost_services);
+// Windows: resmî haftalık ServiceTags JSON'unu indir → state/ms_ip_ranges.json
+// Linux: yönerge döndürür. Dönen: 0=ok, diğer=smır başarısız
+int guncelle(std::string& mesaj);
+// durum özeti (CLI `msip` + panel): tek satır metin
+std::string durum_ozeti();
+}
+
 namespace canli {
 // 3. MOD — canlı izleme olay motoru (canli.cpp)
 struct Event {
     long id = 0;
     std::string saat, tur, surec, hedef, sinif, hukum, neden, aksiyon;
+};
+// x11: GÜNCELLEME RADARI satırı — "şu an kim güncelliyor?" (browser/uygulama/
+// servis/otomatik zamanlayıcı/windows update — canlı anlık görüntüden)
+struct GuncellemeDurum {
+    std::string kategori;   // WU | Tarayıcı | Uygulama | Zamanlayıcı | Süreç
+    std::string oge;         // wuauserv — Windows Update ...
+    std::string durum;       // ÇALIŞIYOR / kurulu-durdurulmuş / kapalı-yok ...
+    std::string hukum;      // KAN EMİCİ | ŞÜPHELİ | BİLGİ | TEMİZ
+    std::string neden;
 };
 void basla(int sn);            // izleme başlat (sn: tur aralığı saniye)
 void durdur();
@@ -412,6 +449,9 @@ long sayac();
 long kan_sayisi();
 long engellenen_sayisi();
 long bilgi_sayisi();
+long guncelleme_sayisi();   // x11: izinsiz güncelleme denemesi sayacı
+// x11: güncelleme radarı — canlı anlık görüntüden durum listesi
+std::vector<GuncellemeDurum> guncelleme_durumu();
 int kaydet(const fs::path& yol, const std::string& bicim);   // TSV/CSV
 void kapat();                 // süreç çıkışı: thread temizliği
 }

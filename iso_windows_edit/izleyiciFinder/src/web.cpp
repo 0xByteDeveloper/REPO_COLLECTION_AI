@@ -131,6 +131,10 @@ long db_toplam_giris() {
             for (auto& fam : tp->obj) t += say(fam.second.get());
     }
     if (db.svchost_groups) t += (long)db.svchost_groups->arr.size();
+    if (db.msip) {   // x11: resmî MS IP aralıkları (316 CIDR) + hayati servisler
+        if (const Json* a = db.msip->get("araliklar")) t += (long)a->arr.size();
+        if (const Json* h = db.msip->get("hayati_servisler")) t += (long)h->arr.size();
+    }
     if (db.wu_res) t += 4;   // vektörler
     return t;
 }
@@ -362,7 +366,13 @@ bool istek_isle(SOCKET c, const std::string& metod, const std::string& tam_yol,
                         ",\"otomatik\":" + (canli::otomatik_mi() ? "true" : "false") +
                         ",\"toplam\":" + jnum(canli::sayac()) +
                         ",\"kan\":" + jnum(canli::kan_sayisi()) +
-                        ",\"engellenen\":" + jnum(canli::engellenen_sayisi()) + "}}";
+                        ",\"engellenen\":" + jnum(canli::engellenen_sayisi()) + "}" +
+                        // x11 MS-IP AKILLI durumu — resmî MS aralıkları + hayati koruma
+                        std::string(",\"msip\":{") +
+                        "\"gomulu\":" + std::to_string(msip::aralik_sayilari().first) +
+                        ",\"taze\":" + std::to_string(msip::aralik_sayilari().second) +
+                        ",\"taze_tarih\":" + jstr(msip::dosya_tarihi()) +
+                        ",\"ozet\":" + jstr(msip::durum_ozeti()) + "}}";
         yanit_json(c, j);
         return true;
     }
@@ -518,12 +528,39 @@ bool istek_isle(SOCKET c, const std::string& metod, const std::string& tam_yol,
                         ",\"toplam\":" + jnum(canli::sayac()) +
                         ",\"kan\":" + jnum(canli::kan_sayisi()) +
                         ",\"engellenen\":" + jnum(canli::engellenen_sayisi()) +
-                        ",\"bilgi\":" + jnum(canli::bilgi_sayisi()) + ",\"olaylar\":[";
+                        ",\"bilgi\":" + jnum(canli::bilgi_sayisi()) +
+                        ",\"guncelleme\":" + jnum(canli::guncelleme_sayisi()) +   // x11 radar sayacı
+                        ",\"olaylar\":[";
         for (size_t i = 0; i < olaylar.size(); ++i) {
             if (i) j += ",";
             j += olay_json(olaylar[i]);
         }
         yanit_json(c, j + "]}");
+        return true;
+    }
+
+    // x11: GÜNCELLEME RADARI — "şu an browser/uygulama/servis/zamanlayıcı/
+    // windows update güncelleme yapıyor mu?" (canlı anlık görüntüden)
+    if (yol == "/api/canli/guncelleme") {
+        auto satirlar = canli::guncelleme_durumu();
+#ifdef _WIN32
+        std::string kaynak = "canlı (Windows)";
+#else
+        std::string kaynak = "demo";
+#endif
+        std::string j = "{\"kaynak\":" + jstr(kaynak) + ",\"satirlar\":[";
+        for (size_t i = 0; i < satirlar.size(); ++i) {
+            auto& g = satirlar[i];
+            if (i) j += ",";
+            j += "{\"kategori\":" + jstr(g.kategori) + ",\"oge\":" + jstr(g.oge) +
+                 ",\"durum\":" + jstr(g.durum) + ",\"hukum\":" + jstr(g.hukum) +
+                 ",\"neden\":" + jstr(g.neden) + "}";
+        }
+        j += "],\"aciklama\":" + jstr(
+            "Tarayıcı/uygulama/servis/otomatik zamanlayıcı/Windows Update güncelleme "
+            "durumu — canlı sistemden: ÇALIŞIYOR = izinsiz güncelleme kanalı açık "
+            "(KAN EMİCİ), KAPATILMIŞ = izleyiciFinder kilidi yerinde") + "}";
+        yanit_json(c, j);
         return true;
     }
     if (yol == "/api/canli/kaydet" && metod == "POST") {
