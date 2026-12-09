@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 20:30:49)
+## Şu anki durum  (güncelleme: 2026-12-09 20:41:01)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 7628 / 60.676 |
+| İşlenen repo | 8000 / 60.676 |
 | Seçim penceresi | 8000 (bu zincir koşusu) |
-| Bulgulu repo | 2359 |
-| Hata (boş/silinmiş) | 151 |
+| Bulgulu repo | 2377 |
+| Hata (boş/silinmiş) | 164 |
 | Korunan kaynak | 35.2 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | jamiegolden77/antidetect-cloud-proxy |
-| Son koşu zamanı | 2026-12-09 20:30:48 |
+| Son repo | Teeeeq/Perm-Spoofer-ImGui |
+| Son koşu zamanı | 2026-12-09 20:40:02 |
 
 ## Zincir
 
