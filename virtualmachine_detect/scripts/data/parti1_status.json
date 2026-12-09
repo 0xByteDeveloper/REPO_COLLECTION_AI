@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 6000, "processed_new": 1206, "errors": 2, "repos_with_findings": 392, "done_total": 5206, "kept_bytes": 5190707, "keep_budget": 3753118924, "last_repo": "autoscrape-labs/pydoll", "ts": 1796839288.0894809}
+{"parti": 1, "selected": 6000, "processed_new": 1440, "errors": 2, "repos_with_findings": 491, "done_total": 5440, "kept_bytes": 9096104, "keep_budget": 3753118924, "last_repo": "blackhades00/PareidoliaTriggerbot", "ts": 1796839898.3717258}

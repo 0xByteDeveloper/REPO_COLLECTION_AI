@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 18:01:28)
+## Şu anki durum  (güncelleme: 2026-12-09 18:11:38)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 5205 / 60.676 |
+| İşlenen repo | 5439 / 60.676 |
 | Seçim penceresi | 6000 (bu zincir koşusu) |
-| Bulgulu repo | 391 |
+| Bulgulu repo | 490 |
 | Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 5.2 MB (%80 disk kuralı) |
+| Korunan kaynak | 9.1 MB (%80 disk kuralı) |
 | DEV metrik motoru | Linux x64 |
-| Son repo | anrieff/libcpuid |
-| Son koşu zamanı | 2026-12-09 18:01:25 |
+| Son repo | r3xmax/PhantomCtx |
+| Son koşu zamanı | 2026-12-09 18:11:36 |
 
 ## Zincir
 
