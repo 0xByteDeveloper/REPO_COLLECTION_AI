@@ -1,6 +1,6 @@
 # guided - multiclient_guard Gorev Dosyasi (REPO_COLLECTION_AI)
 
-> Bu dosya "ne yaptik / ne yapacagiz" kaydidir. Koleksiyonun kendisi: `multiclient_guard.md` (46.774 repo). Ilk taramanin dondurulmus hali: `firstscan.md`.
+> Bu dosya "ne yaptik / ne yapacagiz" kaydidir. Koleksiyonun kendisi: `multiclient_guard.md` (61.937 repo). Ilk taramanin dondurulmus hali: `firstscan.md`.
 > Hedef repo: https://github.com/0xByteDeveloper/REPO_COLLECTION_AI (main branch)
 
 ## 1) Gorevin tanimi
@@ -8,7 +8,7 @@
 - **Kontrat:** Anticheat'lardan, multiclient engelleme projelerinden ve multiclient/anticheat bypass projelerinden (hepsi dahil) olabildigince fazla repoyu cekip tum yontemleri ogrenmek.
 - **Nihai hedef:** Ogrenilen tum yontemlerle dunyanin en koruyucu multiclient guard projesini insa etmek.
 - **Olcu:** ~500k'ya yakin proje cekimi (olcekleme plani bolum 5).
-- **Oturum is yuku:** oturum 1: 10 is; oturum 2: 2 is (is11 firstscan + is12 Vn+Vn+1); oturum 3: SINIRSIZ dongu talimati - "indir -> analiz et -> isle" mantigiyla is13-18 arasi kesintisiz calisma (bu dosya 2-c).
+- **Oturum is yuku:** oturum 1: 10 is; oturum 2: 2 is (is11 firstscan + is12 Vn+Vn+1); oturum 3: SINIRSIZ dongu talimati - "indir -> analiz et -> isle" mantigiyla is13-18 arasi kesintisiz calisma (bu dosya 2-c); oturum 4: kendi-kendini-donguye-alma talimati - "sonraki oturumun isini bu oturumda yap" (bu dosya 2-d).
 
 ## 2) Oturum 1 - yapilanlar (is1-is10)
 
@@ -95,6 +95,32 @@ Kullanici talimati: "Sinirsiz sure calisabilirsin, zaman limitin yok; indir -> a
 - Trend: GTA 6 mod menu'leri (M0 Mod Menu), Krunker script'leri (MODIE), MCP guvenlik gateway'leri (mcpx) - hile ekosistemi 2026'da hala genisliyor.
 - Gurultu dersi: "injection detection" (sqlmap/commix/tplmap - web guvenligi), "code virtualizer" (10.201) ve "vanguard" (7.839) gibi marka/isim sorgulari alan-disi kayit cekti; bunlar bolum 4 ham listede durur, kuratore bolumlerde DOMRE/NEG regex'i filtreler. Ileride boyle sorgulara ek anahtar kelime eslik ettirilir (orn. "injection detection game").
 
+## 2-d) Oturum 4 - KENDI-KENDINI DONGUYE ALMA (is19-is23)
+
+Kullanici talimati: "sonraki oturumdaki ve oturumlardaki isi bu oturumda yap, donguye al kendini" (gelecek oturumlarin isi onden alindi). Cekim oturumsuz API ile yapildi (10 istek/dk); GH_TOKEN ortam degiskeni sandbox yenilenince kayboldu (token hicbir dosyaya yazilmadigi icin yalnizca ortam degiskeninde yasiyordu) -> fetch/analiz/katalog TAM, push adimi token bekliyor.
+
+| Is | Kapsam | Sorgu | Durum |
+|---|---|---|---|
+| is19 | roblox script evreni TAM dilimleme: stars (0/1..10/11..100/101..1000/1000+), dil (Lua/JS/Python/C#/C++/HTML), ceyrek 2020-2026, Lua+tazelik, executor stars/ceyrek, exploit stars/ceyrek, roblox hack/cheat/scripts/bypass | 34 | tamam |
+| is20 | mod menu + script hub + game hack kalan dilimleri: stars dilimleri, 2018-2026 ceyrekler, dil caprazlari (C++/C#/Python/Java/JS/Lua/C), game hack stars:0 sort=updated | 32 | tamam |
+| is21 | oyun bazli ikinci dalga: league of legends/lol, dbd, sea of thieves, hypixel, minecraft anticheat stars dilimleri + language:Java, roblox anticheat dilimleri, krunker, growtopia, among us, csgo/cs2/pubg/apex/fortnite/valorant/rust/tarkov tazelik pencereleri, gta 5 mod menu | 30 | tamam |
+| is22 | code search API ile readme bazli keif | - | bekliyor (token gerektirir) |
+| is23 | uzun kuyruk 2. dalga: marka bypass pencereleri (battleye/eac/vanguard/faceit/valorant), hwid spoofer dilimleri, aimbot stars kuyrugu, triggerbot/wallhack/esp stars:0, dll injector stars:0, manual mapper, kernel cheat/driver, DMA (dma cheat/pcileech), arduino aimbot, overlay'ler, memory hack, kernel anticheat, cheat table, offset dumper, undetected tazelik | 30 | tamam |
+
+**Sonuc: 126 yeni sorgu -> 33.952 eslesme kaydi cekildi -> 15.163 repo ILK KEZ kesfedildi. Katalog 46.774 -> 61.937 benzersiz repo** (alan-ilgili kuratore: 28.686 -> 32.221; AI isaretli: 4.313 -> 4.856; sorgu: 266 -> 392). Dongu toplami: 4 oturum / 392 sorgu / 61.937 tekil repo; firstscan.md (17.246) dokunulmadan korundu; kalan hedef ~438k.
+
+**Oturum 4 kesifleri - DMA donanim hile saldiri ailesi (M6 icin kritik yeni katman):**
+- `ufrisk/pcileech` (8.029, C): DMA saldiri yazilimi - PCIe uzerinden **fiziksel bellek erisimi**; yazilim katmanindan goremeyen saldiri yuzeyi.
+- `ufrisk/pcileech-fpga` (1.876, Verilog): FPGA ile DMA taklit karti; `ekknod/pcileech-wifi` (794): kablosuz kart emulasyonu; `Silverr12/DMA-CFW-Guide` (1.063): ozellestirilmis DMA firmware rehberi -> donanim parmak izi sahteciligi burada ogrenilir.
+- `DarthTon/Blackbone` (5.530, C++): Windows memory hacking kutuphanesi; `btbd/smap` (835): DLL scatter manual mapper (injector tespit imzalarinin kaynagi).
+- `carmaa/inception` (1.604): fiziksel bellek manipulasyonu; `EquiFox/KsDumper` (1.061): kernel alaniyla process dumper; `n1nj4sec/memoropy` (781): ctypes ile Win/Linux/macOS bellek arama/duzenleme; `DFHack/dfhack` (2.071): oyun-ici bellek modifikasyon klasigi.
+- AI tarafi: Aimmy v2 + Nezur (YOLOv8 Roblox AI aimbot executor), roblox-ai-studio (LLM asset uretimi) - AI-agent hile ekosistemi buyuyor.
+- Ders: DMA ailesi = "harici donanim hilesi" kategorisi; guard'in M6 katmanina donanim kokenli sinyaller (PCIe cihaz kimligi, DMA kaynakli kernel davranis izleri) eklenmeli.
+
+**Evren buyuklukleri olculdu (500k yolu):** roblox script stars:0=18.896, roblox scripts=18.011, roblox script stars:0 pushed:>=2024=16.129, game hack stars:0=12.925, script hub stars:0=12.457, roblox script pushed:>=2026=10.695, mod menu stars:0=10.480, script hub pushed:>=2025=9.452, esp cheat=3.646, wallhack stars:0=2.204.
+
+**Push durumu:** oturum 4'un 4 ciktisi (multiclient_guard.md, guided.md, multiclient_guard_data.json) lokal olarak hazir; token yeniden saglaninca `GH_TOKEN=<token> python3 scripts/push_github.py` tek adimda push eder. firstscan.md dondurulmustur, push edilmez.
+
 ## 3) Yontem haritasi (hangi repodan ne ogreniyoruz)
 
 ### 3.1 Multiclient engelleme (savunma - bizim cekirdek alanimiz)
@@ -178,7 +204,7 @@ On derece: once M1+M2+M3 (sunucu tarafinda multiclient engelleme cekirdegi), son
 
 ## 5) 500k olcekleme plani (matematik ve yol)
 
-**Gozlem:** oturum 1: 95 sorgu -> 17.246 repo; oturum 2: +62 sorgu -> 28.588 repo; oturum 3 (sinirsiz dongu): +109 sorgu -> 46.774 repo. Buyuk evrenlerin (roblox script 21.746, mod menu 13.650, script hub 14.795, game hack stars:0 12.924, spoofer stars:0 12.236) tam dilimlenmesi 500k hedefinin ana yoludur.
+**Gozlem:** oturum 1: 95 sorgu -> 17.246 repo; oturum 2: +62 sorgu -> 28.588 repo; oturum 3: +109 sorgu -> 46.774 repo; oturum 4: +126 sorgu -> 61.937 repo. Buyuk evrenlerin kalan dilimleri (roblox script stars:0=18.896, script hub stars:0=12.457, game hack stars:0=12.925, mod menu stars:0=10.480) ve yeni evren anahtarlarinin (DMA, kernel, overlay, external...) acilmasi 500k hedefinin ana yoludur.
 
 **API gercekleri:**
 - Oturumlu: 30 istek/dk -> 43.200 istek/gun; sayfa basina 100 repo -> teorik ~4.3M kayit/gun tarama (dedupe sonrasi ~1-2M tekil).
@@ -191,11 +217,12 @@ On derece: once M1+M2+M3 (sunucu tarafinda multiclient engelleme cekirdegi), son
 
 **Sonraki oturum isleri (hazir tasarim):**
 - is11-18: TAMAMLANDI (oturum 2: is11 firstscan + is12 62 sorgu / 11.342 yeni repo; oturum 3: is13-18 109 sorgu / 18.186 yeni repo)
-- is19: roblox script evreninin tam dilimlenmesi (21.746 eslesme: stars x ceyrek x language, ~40 dilim)
-- is20: mod menu (13.650) + script hub (14.795) + game hack kuyrugunun kalan dilimleri (~30 sorgu)
-- is21: oyun bazli ikinci dalga (dbd, sea of thieves, roblox anticheat, hypixel, minecraft anticheat dilimleri...)
-- is22: code search API ile readme bazli keif (daha yavas, daha derin)
-- is23+: dilim turlari tekrari (state.json otomatik atlar) - dongu protokolu her oturumda: fetch -> analiz -> katalog/guided yenile -> push
+- is19-21 + is23: TAMAMLANDI (oturum 4: 126 sorgu / 15.163 yeni repo; oturumsuz API 10 istek/dk ile)
+- is22: code search API ile readme bazli keif (TOKEN GEREKTIRIR - token gelince ilk is; oturumsuz calismaz)
+- is24: esp/esp cheat evreni dilimleme (esp cheat=3.646, wallhack stars:0=2.204, esp hack stars:0) + external/overlay kuyrugu dilimleri
+- is25: roblox script + script hub kuyrugunun kalan ceyrek caprazlari (stars:0 x 2022/2023 bantlari; sort=updated varyantlari yeni kesif acar)
+- is26: topic tam taramalari (topic:roblox, topic:minecraft, topic:cheats, topic:rust...) + yuksek katkili guvenlik gelistiricilerinin (users API) repolari
+- is27+: dilim turlari tekrari (state.json otomatik atlar) - dongu protokolu her oturumda: fetch -> analiz -> katalog/guided yenile -> push
 
 **Devat komutu (oturum basina):**
 ```
@@ -210,6 +237,7 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 - Oturum 1 (10/10 is): 95 sorgu / 17.246 repo ile ilk tarama yapildi; katalog + veri seti + gorev kaydi uretildi ve push edildi.
 - Oturum 2 (2/2 is): is11 firstscan.md snapshot aktarimi + is12 dev arastirma (Vn+Vn+1: 62 sorgu / 11.342 yeni repo); toplam 157 sorgu / 28.588 repo. Dordu dosya REPO_COLLECTION_AI'ye push edildi: multiclient_guard.md, firstscan.md, guided.md, multiclient_guard_data.json.
 - Oturum 3 (sinirsiz dongu, is13-18): 109 sorgu / 18.186 yeni repo; toplam 266 sorgu / 46.774 repo. Ayni 4 dosya tekrar push edildi.
+- Oturum 4 (kendi-kendini-donguye-alma, is19-23): 126 sorgu / 15.163 yeni repo; toplam 392 sorgu / 61.937 repo. Cekim oturumsuz API ile (token sandbox yenilenince kayboldu) -> PUSH BEKLIYOR: 3 dosya lokal hazir, token gelince push_github.py calistirilir.
 - Etik cerceve: koleksiyon **savunma amacli** arastirmadir; bypass repolari saldiri yuzeyini anlamak icin kataloglanir, kullanilmaz.
 - Hicbir dosyada token/anahtar bulunmaz; sızıntı kontrolu yapildi (`github_pat` aramasi = 0 sonuc).
 
@@ -217,15 +245,16 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 
 | Dosya | Icerik |
 |---|---|
-| `multiclient_guard.md` | Ana katalog (46.774 repo; kuratasyon + ham liste + istatistik; 3 oturum birlesik) |
+| `multiclient_guard.md` | Ana katalog (61.937 repo; kuratasyon + ham liste + istatistik; 4 oturum birlesik) |
 | `firstscan.md` | Ilk taramanin dondurulmus snapshot'u (17.246 repo; is11; guncellenmez) |
-| `multiclient_guard_data.json` | Ham veri seti (266 sorgu; repolar, eslestikleri sorgular; makine okunur) |
+| `multiclient_guard_data.json` | Ham veri seti (392 sorgu; repolar, eslestikleri sorgular; makine okunur) |
 | `guided.md` | Bu dosya: gorev, yontem haritasi, mimari, olcekleme plani |
-| `scripts/fetch_repos.py` | Fetch pipeline (job 1-18 plani, checkpoint) |
+| `scripts/fetch_repos.py` | Fetch pipeline (job 1-23 plani, checkpoint; 5xx yeniden-denetim oturum 4'te eklendi) |
 | `scripts/build_md.py` | Katalog uretici (11 kategori; cheat kategorisi oturum 2'de eklendi) |
 | `scripts/make_firstscan.py` | firstscan.md snapshot uretici (is11; bir kez calistirilir) |
 | `scripts/analyze_new.py` | Oturum 2 ilk-kez-kesilen analizi (is12) |
 | `scripts/analyze_v3.py` | Oturum 3 ilk-kez-kesilen analizi (is13-18; meta.job tabanli) |
-| `scripts/update_guided.py` / `update_guided3.py` | guided.md kontrollu guncelleyicileri |
-| `scripts/data/raw/*.json` | Sorgu-basina ham sonuclar (266 dosya) |
+| `scripts/analyze_v4.py` | Oturum 4 ilk-kez-kesilen analizi (is19-23; meta.job tabanli) |
+| `scripts/update_guided.py` / `update_guided3.py` / `update_guided4.py` | guided.md kontrollu guncelleyicileri |
+| `scripts/data/raw/*.json` | Sorgu-basina ham sonuclar (392 dosya) |
 | `scripts/data/state.json` | Checkpoint (hangi sorgular bitti) |
