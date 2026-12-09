@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 21:51:36 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 22:01:41 (otomatik — her 10 dk)
 
-- **Taranan repo:** 9,321 / 70,864 (%13.2)
-- **Bekleyen:** 61,397
+- **Taranan repo:** 9,403 / 70,864 (%13.3)
+- **Bekleyen:** 61,315
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2912 | 2342 | 62 | — | 🔄 koşuyor |
+| P03 | D4-A | 2994 | 2260 | 62 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -39,16 +39,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 6: inen=81/82 (dl:9s ex:76s tara:1540s) | part-toplam: done=491 empty=0 fail=1 | 10158s`
 - `[P03] dalga 7: inen=82/82 (dl:28s ex:95s tara:1702s) | part-toplam: done=573 empty=0 fail=1 | 11994s`
+- `[P03] dalga 8: inen=82/82 (dl:11s ex:86s tara:1550s) | part-toplam: done=655 empty=0 fail=1 | 13650s`
 
 ## Push döngüsü
 
-- `Fast-forward`
-- ` virtualmachine_detect/PROGRESS.md                  |  12 +-`
-- ` virtualmachine_detect/scripts/data/parti1_done.txt | 279 +++++++++++++++++++++`
-- ` .../scripts/data/parti1_status.json                |   2 +-`
-- ` 3 files changed, 286 insertions(+), 7 deletions(-)`
+- ` .../scripts/data/parti1_findings.jsonl             | 1974 ++++++++++++++++++++`
+- ` .../scripts/data/parti1_status.json                |    2 +-`
+- ` 8 files changed, 2571 insertions(+), 38 deletions(-)`
+- ` create mode 100644 virtualmachine_detect/parti5_report.md`
+- ` create mode 100644 virtualmachine_detect/scripts/build_parti5_report.py`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
