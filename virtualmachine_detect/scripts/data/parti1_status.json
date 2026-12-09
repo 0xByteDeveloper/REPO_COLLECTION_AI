@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 6000, "processed_new": 1118, "errors": 1, "repos_with_findings": 375, "done_total": 5235, "kept_bytes": 5756012, "keep_budget": 6389933670, "last_repo": "vouy/Process-Injection-Source", "ts": 1796844620.5127592}
+{"parti": 1, "selected": 6000, "processed_new": 1167, "errors": 1, "repos_with_findings": 398, "done_total": 5284, "kept_bytes": 6901774, "keep_budget": 6389933670, "last_repo": "ixray-team/ixray-1.6-stcop", "ts": 1796844718.058378}

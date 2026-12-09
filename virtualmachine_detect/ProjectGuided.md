@@ -101,7 +101,7 @@ Somut mekaniği (önceki oturumların kanıtlanmış boru hattı aynen kullanıl
 | 1 | ilk 2000 (favorite-500 + LEGENDS + kw-skoru) | **BİTTİ** | 1972 analiz (28 hata: 404/boş-depo); 823 bulgulu; 17/17 aile; **48 metrik koşar durumda** (13 elle kazınmış yeni teknik + 6 veri-eşlikli generated metriği; ayrıntı: parti1_report.md); DEV iskeleti kuruldu: metrics/engine/wall/harden/dispatch + CMake + test 8/8; kaynak korunan: 1421 dosya (13 MB / 6,4 GB bütçe) | 2026-12-09 |
 | 2 | 2001-4000 (aynı seçim zinciri: favorite → kw-skoru) | **BİTTİ** (parti_loop.sh zinciri otomatik yürüttü: besleme+derleme+test+push) + **D2 EMRİ GERÇEKLENDİ**: 12 Windows kanalı (WMI COM, PnP-ACPI, RSMB/SMBIOS çözümleyici, RSDT/FIRM, NtQSI-KdDebugger, GetAdaptersInfo, IOCTL_STORAGE_QUERY_PROPERTY, Toolhelp32 süreçler, GetUserNameA, NtQueryDirectoryObject Hyper-V, VMXh backdoor SEH+MASM-x64, Win32_Service/thermal/batarya) → **101 metrik / 17 aile, test 8/8**; canlı koşum İKİ platformda: Linux VIRTUAL_MACHINE (9 aile) + **Windows CI YEŞİL: MSVC x64+MASM, Windows'ta 8/8 test, Azure koşucusu VIRTUAL_MACHINE yakalandı** (WMI "Virtual Machine", SMBIOS "Hyper-V UEFI", CPUID "Microsoft Hv"); segment: 2000 repo, 837 bulgulu (en zengin: Doseuser/AntiVMd0se 15, ZanderChang/anti-sandbox 13, OpenHuizeBox 12); toplam bulgulu 1662; imzalar: 50 registry + 47 dosya + 10 süreç + 8 MAC + 34 disk + 9 vendor + 26 WMI | 2026-12-10 |
 | 3 | 4001-6000 (zincir otomatik; kullanıcı yeni emriyle TEK OTURUMDA 4+ part: 3→4→5→6) | KOŞUYOR (bu oturum) | hedef: Parti 3-6 zinciri tek oturumda (→ 12000/60.676); her ~10 dk push | 2026-12-10 |
-| D3 | (paralel derin iş) | **DUVAR v2 KURULDU**: xiangu/universalObfusPublicSrc (VMP 3.x tam kaynak, 21 MB) indirildi + kazındı → `src/wall/wall2.cpp` katmanlı zırh: Integrity Core (CRC bölge tablosu + self-CRC + rastgele pencere + tembel örnekleme — intel.cc:21444/9366 desenleri), Anti-Debug Core (PEB doğrudan GS/FS, NtQIP DebugPort/DebugObjectHandle, CloseHandle(0xDEADC0DE), 0xCC giriş taraması, Linux TracerPid harf-harf + SIGTRAP yutma testi), Geç-ölüm zehri (mesajsız, kapı çağrılarına yayılır), kapı: karar zamana yayılır; test 15/15; EXE/DLL/TEST üç kılık derlenir; CI'da MSVC doğrulaması bekleniyor | 2026-12-10 |
+| D3 | (paralel derin iş — bu oturum) | **DUVAR v2 KURULDU + CI KANITLANDI**: xiangu/universalObfusPublicSrc (VMP 3.x tam kaynak, 21 MB) kazındı → `src/wall/wall2.cpp` katmanlı zırh: Integrity Core (CRC bölge tablosu + self-CRC + rastgele pencere + tembel örnekleme — intel.cc:21444/9366), Anti-Debug Core (PEB GS/FS + NtGlobalFlag, NtQIP DebugPort/DebugObjectHandle, CloseHandle(0xDEADC0DE) izole SEH, 0xCC giriş taraması, Linux TracerPid harf-harf + SIGTRAP yutma), Geç-ölüm zehri (mesajsız, kapıya yayılır), kapı: karar zamana yayılır; test 15/15. **MSVC dersleri**: C2712 (SEH izole), DllMain loader-lock (karar std::call_once ile ertelendi — 0xC0000409 kökten çözüm), __declspec(dllexport). **FP katmanı**: Hyper-V kök-partisyon istisnası (0x40000003.EBX bit0 — VMP core.cc:271) + motor istisnası + --audit matrisi + JSON katı-geçerli → **103 metrik**; yeni: wmi2.sensor_classes_empty (zhaodice QEMU yamasının kapatamadığı delik) + NtGlobalFlag (Enfuir kanıtı). **CI AZURE KANITLARI**: wall2 sessiz duvar (exit 0), vmd_host.exe NATİF konak inject provası (LoadLibrary → kapı=1, karar=VM, süreç yaşar). | 2026-12-10 |
 | 4 | 6001-8000 | zincir sırasında | — | — |
 | 5 | 8001-10000 | zincir sırasında | — | — |
 | 6 | 10001-12000 | zincir sırasında | — | — |
@@ -109,6 +109,15 @@ Somut mekaniği (önceki oturumların kanıtlanmış boru hattı aynen kullanıl
 
 *(Bu tablo döngü ilerledikçe doldurulur — ProjectGuided.md aynı zamanda ilerleme defteridir.
 Her partiden sonra buraya bir satır + "öğrenilenler" özeti yazılır.)*
+
+**D4/D5 kaynak envanteri (bu oturumda yerelde çözümlendi — analiz hazır):**
+
+| Mod | Kaynak | Konum | Boyut/İçerik |
+| --- | --- | --- | --- |
+| 2 (DUVAR) | xiangu/universalObfusPublicSrc.zip | downloads/xiangu_src/vmp | VMP 3.x tam kaynak (21 MB) — wall2'ye taşındı |
+| 3 (kırıcı) | MVP_GOD_SSS_TIER_SIMULATOR_UI | downloads/mvp_god_src | 98 MB; engine/{mapper,sim(K0-K10),emulate(Unicorn)} + PDBX/PDBless; UI'siz konsol kılığı = livestep |
+| 3 (mini) | i4MConsoleLoader.zip | downloads/i4m_src | PEManualMapper + InstanceManager + ByteInjector (konsol, capstone gerekli) |
+| 4 (VM_REALPC) | CMx1x2_v3.25_PRO.zip | downloads/cmx_src | vmxgate3.cpp (agentless konuk RAM okuma/yazma, .vmem) + ControlManagerUI/CMD (x1/x2/x3 panel, PTE denetimli mağaralar) + BENIOKU v318-325 dokümanları |
 
 ---
 
