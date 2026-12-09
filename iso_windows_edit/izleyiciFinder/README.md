@@ -1,4 +1,4 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER x6)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER x8)
 
 > **ISO'suz. Çalışan Windows'un üzerinde.** Tüm telemetri/kan emicileri BULUR ve KAPATIR:
 > svchost atfı, servisler, zamanlayıcı, regedit, kernel/ETW, sürücüler, ağ (Wireshark
@@ -17,6 +17,17 @@
 > **sertifika** (MITM kökleri: Zscaler/Fortinet/Sophos ailesi — HTTPS kırma tespiti).
 > x6 kimlik avı: SusClientId (WU) · MediaPlayer PlayerID · Edge/Chrome ölçüm client_id ·
 > Firefox datareporting · OneDrive cid (GDID sınıfı — 17 kimlik).
+>
+> **x8 SIRÇALAMASI (bu oturum)**: 6.294 → **486.173 kan emici** (77x). İki yeni katman:
+> **UÇ** — 466.179 izlenecek uç (hosts blok listesi; prov>=2 veya güvenilir hosts kaynağı;
+> canlı modda gerçek hosts dosyasına göre denetlenir, kapat --uygula 466.300 satır yazar) ve
+> **GÜVENLİK DUVARI** — giden ikili engelleri (kernel/WFP: CompatTelRunner, wsqmcons,
+> msoia, NvTelemetry, Google/Edge/Brave updater, Adobe ARM/GC, jusched...).
+> Ayrıca: KEEP_TOP kisitları kaldırıldı — prov>=1 uzun kuyruk hasadı
+> (servis 1.414→4.782 · görev 1.552→4.565 · reg 2.307→5.944 · sürücü 255→6.862 ·
+> appx 900→4.474 · ETW 82→189 · süreç 53→297) + svchost grup bankası 11→32
+> + Winlogon/PerfOptions sızıntı temizliği (probe_good çakışması giderildi).
+> GOD döngüsü: **486.173/0-100 → 0/100-100** (dogrula exit 0).
 
 Aynı projenin **ISO hattı** için: üst dizin `isowx/` + `cpp/` (IWX).
 **Tüm yöntemlerin bilgi bankası**: `../yöntemler.md`.
@@ -45,7 +56,7 @@ izleyici izle --sn 120           REM canlı ağ sınıflandırma: TELEMETRI/NCSI
 izleyici atama                   REM PID → svchost servisleri ("hangi svchost ne yapıyor")
 izleyici bekci kur               REM 60 sn'de bir WU geri açılma denetimi (SYSTEM görevi)
 izleyici gui                      REM web paneli — http://127.0.0.1:<boş port>/
-izleyici db services|tasks|registry|domains|net|...   REM bilgi bankası listeleri
+izleyici db services|tasks|registry|domains|firewall|net|...   REM bilgi bankası listeleri
 ```
 
 Linux geliştirme modu: `izleyici bul --demo` (vanilla Windows — kan emiciler AÇIK)

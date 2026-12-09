@@ -25,6 +25,11 @@ static void print_help() {
         "  kanalları (AppInit/LSA/yazdırma), DNS (NRPT/DoH/WPAD), olay yönlendirme\n"
         "  (WEC/Sysmon), MITM kök sertifikaları + GDID sınıfı 17 kimlik + 43 port +\n"
         "  52 üçüncü-parti telemetri ailesi.\n"
+        "  x8 KATMANLAR: UÇ katmanı — 466k izlenecek uç (hosts blok listesi; prov>=2\n"
+        "  veya güvenilir hosts kaynağı) + GÜVENLİK DUVARI — giden ikili engelleri\n"
+        "  (kernel/WFP: CompatTelRunner/EdgeUpdate/BraveUpdate/NvTelemetry...).\n"
+        "  Bilgi evreni: 4782 servis · 4565 görev · 5944 reg · 6862 sürücü —\n"
+        "  toplam ~486 bin kan emici tanımı (demo: 486.173).\n"
         "\nKOMUTLAR\n"
         "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
         "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
@@ -100,9 +105,14 @@ static int cmd_db(const std::string& what) {
             };
             dump("ms_telemetry"); dump("ncsi"); dump("crl_ocsp"); dump("update");
             if (const Json* hd = db.domains->get("hosts_derived")) {
-                std::cout << "  [hosts_derived — Faz-4 analizinden (marka-filtreli)]\n";
-                for (auto& e : hd->arr) if (e->is_str())
-                    std::cout << "    " << e->str << "\n";
+                // x8: 466k uç — ilk 60 + toplam sayısı
+                std::cout << "  [hosts_derived — derin analiz (306k-repo) — ilk 60/"
+                          << hd->arr.size() << "]\n";
+                size_t shown = 0;
+                for (auto& e : hd->arr) {
+                    if (e && e->is_str()) std::cout << "    " << e->str << "\n";
+                    if (++shown >= 60) { std::cout << "    … (tamamı hosts bloğunda — kapat --uygula)\n"; break; }
+                }
             }
             if (const Json* tp = db.domains->get("thirdparty"))
                 for (auto& fam : tp->obj) {
@@ -111,6 +121,11 @@ static int cmd_db(const std::string& what) {
                         std::cout << "    " << e->str << "\n";
                 }
         }
+    } else if (what == "firewall") {
+        // x8: giden ikili engelleri (kernel/WFP katmanı)
+        for (auto& j : db.firewall)
+            std::cout << "  " << j->get_str("id") << " [" << j->get_str("verdict")
+                      << "] " << j->get_str("prog") << "\n      " << j->get_str("why") << "\n";
     } else if (what == "thirdparty") {
         if (db.thirdparty)
             for (auto& fam : db.thirdparty->obj) {
@@ -120,9 +135,25 @@ static int cmd_db(const std::string& what) {
             }
     } else if (what == "svchost") {
         if (db.svchost_groups)
-            for (auto& g : db.svchost_groups->arr)
+            for (auto& g : db.svchost_groups->arr) {
+                // x8: members dizi VEYA dizge olabilir
+                std::string mem;
+                if (const Json* mm = g->get("members")) {
+                    if (mm->is_str()) mem = mm->str;
+                    else if (mm->is_arr()) {
+                        bool first = true;
+                        for (auto& x : mm->arr) {
+                            if (!x || !x->is_str()) continue;
+                            if (!first) mem += ", ";
+                            mem += x->str;
+                            first = false;
+                        }
+                    }
+                }
                 std::cout << "  " << g->get_str("group") << ": "
-                          << g->get_str("members") << "\n      " << g->get_str("note") << "\n";
+                          << (mem.empty() ? "(atama: izle --atama)" : mem)
+                          << "\n      " << g->get_str("note") << "\n";
+            }
     } else if (what == "net") {
         if (db.net_class.size() == 0) { std::cout << "  (yok)\n"; return 0; }
         for (auto& j : db.net_class) {
@@ -173,6 +204,7 @@ int main(int argc, char* argv[]) {
         if (!db.domains)         { std::cerr << "HATA: domains yok\n"; ++errs; }
         if (!db.wu_res)          { std::cerr << "HATA: wu_resilience yok\n"; ++errs; }
         if (!db.thirdparty)      { std::cerr << "HATA: thirdparty yok\n"; ++errs; }
+        if (db.firewall.empty()) { std::cerr << "UYARI: firewall boş (x8 katmanı)\n"; }
         std::cout << (errs == 0 ?
             "OK — bilgi bankası bütün: " + std::to_string(db.services.size()) + " servis, " +
             std::to_string(db.tasks.size()) + " görev, " + std::to_string(db.registry.size()) +

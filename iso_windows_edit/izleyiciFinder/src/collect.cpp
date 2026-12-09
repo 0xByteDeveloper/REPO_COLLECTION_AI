@@ -64,7 +64,10 @@ public:
                         r.data = 0;
                     if (util::contains(util::lower(p.path), "appprivacy") && p.value == "LetAppsAccessLocation")
                         r.data = 0;   // iyi=2 (tamamen reddet); vanilla=0 (kullanıcı seçer) — kötü
-                    r.sdata = (good->is_str()) ? "" : "";
+                    // x8 düzeltme: vanilla'da kötü = good'un tersi; SZ girişlerde
+                    // kötü dizge = boş/yanlış (ör. Winlogon Shell bozulmuş) — ama
+                    // temiz modda GOOD dizgesi dönmeli; burada vanilla: sdata boş.
+                    r.sdata = "";
                 } else {
                     r.data = good->get_long_any("good", 0);
                     r.sdata = good->get_str("good", "");

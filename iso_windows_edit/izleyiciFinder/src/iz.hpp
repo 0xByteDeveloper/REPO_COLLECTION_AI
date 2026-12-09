@@ -330,6 +330,7 @@ struct Db {
     std::vector<JsonPtr> startup, wmi;           // x5: başlangıç + WMI abonelik katmanı
     std::vector<JsonPtr> infra;                  // x6: altyapı katmanı (7 aile)
     JsonPtr domains, wu_res, thirdparty, svchost_groups;
+    std::vector<JsonPtr> firewall;              // x8: giden ikili engelleri (kernel/WFP)
     std::string error;
     bool load(const fs::path& json_path);   // gömülü dizge veya dosya
 };

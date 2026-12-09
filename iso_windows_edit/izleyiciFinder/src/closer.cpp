@@ -56,6 +56,23 @@ void add_item(Plan& p, const std::string& kind, const std::string& cmd,
     p.items.push_back(std::move(it));
 }
 
+// x8: hosts bloğunun TAM metni (ms_telemetry + hosts_derived + üçüncü parti)
+std::string hosts_block_text() {
+    auto& db = data::db();
+    if (!db.domains) return "";
+    std::string hosts;
+    auto push = [&](const Json* arr) {
+        if (!arr) return;
+        for (auto& e : arr->arr)
+            if (e && e->is_str()) hosts += "0.0.0.0 " + e->str + "\n";
+    };
+    push(db.domains->get("ms_telemetry"));
+    push(db.domains->get("hosts_derived"));   // x8: 466k ucu blok listesi birikimi
+    if (const Json* tp = db.domains->get("thirdparty"))
+        for (auto& fam : tp->obj) push(fam.second.get());
+    return hosts;
+}
+
 }  // namespace
 
 // ---------------------------------------------------------------------------
@@ -159,24 +176,33 @@ Plan build_god_plan(const find::Result& result, bool permanent) {
             }
         }
     }
-    // 6) hosts bloğu — tüm telemetri + üçüncü parti uçları
+    // 6) hosts bloğu — tüm telemetri + üçüncü parti uçları (x8: 466k birikim)
     if (db.domains) {
-        std::string hosts;
-        auto push = [&](const Json* arr) {
-            if (!arr) return;
-            for (auto& e : arr->arr)
-                if (e->is_str()) hosts += "0.0.0.0 " + e->str + "\n";
-        };
-        push(db.domains->get("ms_telemetry"));
-        push(db.domains->get("hosts_derived"));   // derin analiz: 306k repo blocklist birikimi
-        if (const Json* tp = db.domains->get("thirdparty"))
-            for (auto& fam : tp->obj) push(fam.second.get());
-        if (!hosts.empty()) {
+        std::string full = hosts_block_text();
+        if (!full.empty()) {
+            // gösterim: ilk 30 satır — tam blok kapat --uygula'da dosyaya yazılır
+            int shown = 0;
+            std::string disp;
+            size_t pos = 0;
+            while (pos != std::string::npos && shown < 30) {
+                size_t nl = full.find('\n', pos);
+                disp += full.substr(pos, nl == std::string::npos ? std::string::npos : nl - pos + 1);
+                pos = (nl == std::string::npos) ? std::string::npos : nl + 1;
+                ++shown;
+            }
+            size_t total_lines = (size_t)std::count(full.begin(), full.end(), '\n');
             add_item(p, "hosts",
-                     "hosts-dosyasına ekle (izleyici kapat --uygula otomatik yazar):\n" + hosts,
-                     "Telemetri uçlarına DNS düzeyinde engel (Wireshark'ta bile susarlar — 0.0.0.0 gecikme yaratmaz)");
+                     "hosts-dosyasına ekle (kapat --uygula otomatik yazar) — ilk 30/" +
+                     std::to_string(total_lines) + " satır:\n" + disp + "…",
+                     "Telemetri uçlarına DNS düzeyinde engel — Wireshark'ta bile susarlar (0.0.0.0 gecikme yaratmaz)");
         }
     }
+    // 6b) x8: GÜVENLİK DUVARI — giden ikili engelleri (kernel/WFP katmanı)
+    for (auto& f : result.findings)
+        if (f.module == "güvenlik duvarı" &&
+            (f.verdict == Verdict::KAN_EMICI || f.verdict == Verdict::SUPHELI) &&
+            !f.fix.empty())
+            add_item(p, "firewall", f.fix, f.title + " — giden bağlantıyı kilitle");
     // 7) WU kilidi (perm)
     for (auto& f : result.findings)
         if (f.module == "wu" && f.verdict == Verdict::KAN_EMICI && util::contains(f.fix, "perm"))
@@ -197,6 +223,39 @@ int apply(const Plan& plan, bool dry_run) {
     int ok = 0, fail = 0;
     for (auto& it : plan.items) {
         if (it.kind == "note") continue;
+        // x8: hosts bloğu — komut değil, DOĞRUDAN dosya yazımı (idempotent)
+        if (it.kind == "hosts") {
+#ifdef _WIN32
+            if (dry_run) {
+                std::cout << "[DRY] hosts: tam blok yazılacak (işarete kadar idempotent)\n";
+                ++ok;
+                continue;
+            }
+            const char* sysroot = std::getenv("SystemRoot");
+            fs::path hp = fs::path(sysroot ? sysroot : "C:\\Windows") /
+                          "System32" / "drivers" / "etc" / "hosts";
+            std::string existing;
+            { std::ifstream hf(hp); std::string l; while (hf && std::getline(hf, l)) existing += l + "\n"; }
+            if (util::contains(existing, "# izleyiciFinder hosts bloğu BAŞLANGIÇ")) {
+                std::cout << "[OK ] hosts: blok zaten yazılmış — atlandı\n";
+                ++ok;
+                continue;
+            }
+            std::string full = hosts_block_text();
+            size_t lines = (size_t)std::count(full.begin(), full.end(), '\n');
+            { std::ofstream hf(hp, std::ios::app);
+              hf << "\n# izleyiciFinder hosts bloğu BAŞLANGIÇ (" << lines << " uç)\n"
+                 << full
+                 << "# izleyiciFinder hosts bloğu SON\n"; }
+            std::cout << "[OK ] hosts: " << lines << " uç bloğa eklendi\n";
+            ++ok;
+            continue;
+#else
+            std::cout << (dry_run ? "[DRY] " : "[OK ] ") << "hosts: tam blok (Linux'ta yazım yok)\n";
+            ++ok;
+            continue;
+#endif
+        }
         std::cout << (dry_run ? "[DRY] " : "[OK ] ") << it.cmd << "\n";
         if (dry_run) { ++ok; continue; }
 #ifdef _WIN32

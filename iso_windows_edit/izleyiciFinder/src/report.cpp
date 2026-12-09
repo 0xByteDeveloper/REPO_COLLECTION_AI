@@ -123,7 +123,19 @@ bool write_all(const find::Result& r, const closer::Plan& plan, const fs::path& 
         ozet->obj.emplace_back("god_skoru", mk_n(r.score));
         put("ozet", ozet);
         auto arr = std::make_shared<Json>(); arr->type = Json::Type::Arr;
-        for (auto& f : r.findings) arr->arr.push_back(finding_json(f));
+        // x8: 500k+ bulgu — rapora ilk 3000 + özet notu (dosya boyutu guard'ı)
+        size_t kept = 0;
+        for (auto& f : r.findings) {
+            if (kept >= 3000) break;
+            arr->arr.push_back(finding_json(f));
+            ++kept;
+        }
+        if (kept < r.findings.size()) {
+            auto note = std::make_shared<Json>(); note->type = Json::Type::Str;
+            note->str = "özet: toplam " + std::to_string(r.findings.size()) +
+                        " bulgu — ilk " + std::to_string(kept) + " kayda alındı (uç katmanı 466k)";
+            arr->arr.push_back(note);
+        }
         put("bulgular", arr);
         auto pl = std::make_shared<Json>(); pl->type = Json::Type::Arr;
         for (auto& it : plan.items) {
@@ -177,7 +189,10 @@ bool write_all(const find::Result& r, const closer::Plan& plan, const fs::path& 
           << (r.score == 100 ? " — TÜM KAN EMİCİLER KAPALI" : "") << "</td></tr></table>"
           << "<h2>Bulgular</h2>";
         static const char* cls[] = {"kan", "kan", "sup", "bilgi", "temiz"};
+        // x8: HTML'e ilk 500 bulgu + kalan sayısı
+        size_t html_shown = 0;
         for (auto& fd : r.findings) {
+            if (++html_shown > 500) break;
             int ci = (int)fd.verdict;
             f << "<div class=\"card " << (ci >= 0 && ci <= 4 ? cls[ci] : "temiz") << "\"><b>"
               << fd.title << "</b> <span class=\"muted\">[" << verdict_str(fd.verdict)
@@ -187,6 +202,9 @@ bool write_all(const find::Result& r, const closer::Plan& plan, const fs::path& 
             if (!fd.fix.empty()) f << "<br><span class=\"muted\">kapat:</span> <code class=\"fix\">" << fd.fix << "</code>";
             f << "</div>";
         }
+        if (r.findings.size() > 500)
+            f << "<p class=\"muted\">… ve " << (r.findings.size() - 500) << " bulgu daha (özet: "
+              << r.kan_emici << " kan emici / " << r.temiz << " temiz)</p>";
         f << "<h2>GOD SSS TIER planı</h2><ol>";
         for (auto& it : plan.items)
             f << "<li><code>" << it.cmd << "</code><br><span class=\"muted\">"

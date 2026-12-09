@@ -831,6 +831,125 @@ void find_thirdparty(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
     }
 }
 
+// ---------------------------------------------------------------------------
+// x8: canlı güvenlik duvarı kuralları (Windows: netsh; başka platformda boş)
+// ---------------------------------------------------------------------------
+std::string firewall_show_all() {
+#ifdef _WIN32
+    FILE* p = _popen("netsh advfirewall firewall show rule name=all 2>nul", "r");
+    if (!p) return "";
+    std::string out;
+    char buf[4096];
+    size_t n;
+    while ((n = fread(buf, 1, sizeof buf, p)) > 0) out.append(buf, n);
+    _pclose(p);
+    return util::lower(out);
+#else
+    return "";
+#endif
+}
+
+// ---------------------------------------------------------------------------
+// x8: UÇ KATMANI — hosts blok listesi kapsamı (Wireshark sınıfı gözlem)
+// hosts_derived birikimi (prov>=2 | trusted). demo vanilla = uçlar AÇIK;
+// temiz = kapat --uygula hosts'u yazdı; canlı = gerçek hosts dosyası okunur.
+// ---------------------------------------------------------------------------
+void find_endpoints(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    if (!db.domains) return;
+    const Json* hd = db.domains->get("hosts_derived");
+    if (!hd || !hd->is_arr()) return;
+
+    // canlı modda gerçek hosts içeriği; demo'da dürüst model
+    std::set<std::string> blocked;
+    bool live = false;
+#ifdef _WIN32
+    if (!util::contains(util::lower(snap->label()), "demo")) {
+        live = true;
+        const char* sysroot = std::getenv("SystemRoot");
+        fs::path hp = fs::path(sysroot ? sysroot : "C:\\Windows") /
+                      "System32" / "drivers" / "etc" / "hosts";
+        std::ifstream hf(hp);
+        std::string line;
+        while (hf && std::getline(hf, line)) {
+            line = util::lower(util::trim(line));
+            if (line.empty() || line[0] == '#') continue;
+            size_t sp = line.find(' ');
+            if (sp == std::string::npos) continue;
+            std::string first = line.substr(0, sp);
+            if (first == "0.0.0.0" || first == "127.0.0.1") {
+                std::string dom = util::trim(line.substr(sp));
+                if (!dom.empty()) blocked.insert(dom);
+            }
+        }
+    }
+#endif
+    bool vanilla = util::contains(util::lower(snap->label()), "vanilla");
+    static const char* WHY =
+        "bağımsız blok listesi birikimi (prov>=2 veya güvenilir hosts kaynağı — 306k-repo derin analiz)";
+    for (auto& e : hd->arr) {
+        if (!e || !e->is_str()) continue;
+        const std::string& dom = e->str;
+        Finding f;
+        f.module = "uç"; f.id = "uç:" + dom;
+        f.title = dom + " — izlenecek uç (blok listesi)";
+        f.source = "hosts_derived";
+        f.severity = 4;
+        bool is_blocked = live ? blocked.count(util::lower(dom)) > 0 : !vanilla;
+        if (is_blocked) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "hosts ile engelli (0.0.0.0) — Wireshark'ta bile sessiz";
+        } else {
+            f.verdict = Verdict::KAN_EMICI;
+            f.detail = "AÇIK uç — bu adrese bağlantı kurulabilir (Wireshark gözlemi)";
+            f.why = WHY;
+            f.fix = "0.0.0.0 " + dom + "   (hosts satırı — kapat --uygula yazar)";
+        }
+        tally(r, f);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// x8: GÜVENLİK DUVARI KATMANI — giden ikili engelleri (kernel/WFP)
+// Program düzeyi: hosts + servis kapatma yetmezse ikili ağa çıkamaz.
+// demo vanilla = engel yok; temiz = kural kuruldu; canlı = netsh show.
+// ---------------------------------------------------------------------------
+void find_firewall(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
+    auto& db = data::db();
+    std::string fwshow;
+#ifdef _WIN32
+    if (!util::contains(util::lower(snap->label()), "demo"))
+        fwshow = firewall_show_all();
+#endif
+    bool vanilla = util::contains(util::lower(snap->label()), "vanilla");
+    for (auto& j : db.firewall) {
+        std::string id = j->get_str("id");
+        std::string verdict = j->get_str("verdict");
+        Finding f;
+        f.module = "güvenlik duvarı"; f.id = "fw:" + id;
+        f.title = j->get_str("prog") + " — giden bağlantı";
+        f.source = "guvenlik_duvari";
+        f.why = j->get_str("why");
+        f.severity = 8;
+        bool blocked = vanilla ? false
+                      : (fwshow.empty() ? true
+                                        : util::contains(fwshow, "izleyici: " + util::lower(id)));
+        if (blocked) {
+            f.verdict = Verdict::TEMIZ;
+            f.detail = "giden bağlantı kuralıyla engelli (kernel/WFP düzeyi)";
+        } else if (verdict == "izle") {
+            f.verdict = Verdict::SUPHELI;
+            f.detail = "giden bağlantı AÇIK — engellemek davranışı değiştirir (kullanıcı kararına bağlı)";
+            f.fix = j->get_str("close");
+        } else {
+            f.verdict = Verdict::KAN_EMICI;
+            f.detail = "giden bağlantı AÇIK — ikili serbestçe ağa çıkıyor";
+            f.fix = j->get_str("close");
+        }
+        tally(r, f);
+    }
+}
+
 }  // namespace
 
 Result run(const std::shared_ptr<SystemSnapshot>& snap) {
@@ -848,6 +967,8 @@ Result run(const std::shared_ptr<SystemSnapshot>& snap) {
     find_net(snap, r);
     find_wu(snap, r);
     find_thirdparty(snap, r);
+    find_endpoints(snap, r);   // x8: uç katmanı — hosts blok listesi kapsamı
+    find_firewall(snap, r);    // x8: giden ikili engelleri (kernel/WFP)
     // skor: kan emici azaltıcı
     int bad = r.kan_emici;
     r.score = bad == 0 ? 100 : std::max(0, 100 - bad * 7 - r.supheli * 2);

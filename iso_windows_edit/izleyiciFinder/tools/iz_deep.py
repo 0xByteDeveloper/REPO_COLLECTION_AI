@@ -1227,7 +1227,7 @@ def merge(min_n=None, dry=False):
             break
         if v.lower() in known_svc:
             continue
-        n = max(2, MERGE_MIN["service"] if min_n is None else min_n)
+        n = max(1, MERGE_MIN["service"] if min_n is None else min_n)
         if info["n"] < n:
             continue
         fam = guess_family(v)
@@ -1246,7 +1246,7 @@ def merge(min_n=None, dry=False):
         p = v.strip().rstrip("\\")
         if not p or p.lower() in known_task:
             continue
-        n = max(2, MERGE_MIN["task"] if min_n is None else min_n)
+        n = max(1, MERGE_MIN["task"] if min_n is None else min_n)
         if info["n"] < n:
             continue
         # kaynak ayrımı: schtasks /TN ile yakalanan = gerçek görev adı (birebir);
@@ -1294,7 +1294,7 @@ def merge(min_n=None, dry=False):
         key = (hive + "\\" + path + "|" + val).lower()
         if key in reg_seen:
             continue
-        n = max(2, MERGE_MIN["registry"] if min_n is None else min_n)
+        n = max(1, MERGE_MIN["registry"] if min_n is None else min_n)
         if info["n"] < n:
             continue
         # iyi-değer + tip: en yaygın ekstradan ("dword|0", "helper|1", "reg_sz|...")
@@ -1419,7 +1419,7 @@ def merge(min_n=None, dry=False):
                           pth_, flags=re.I)
             if not pth_ or len(pth_) > 200 or "$" in v or "%" in v:
                 continue
-            if info["n"] < max(2, MERGE_MIN["registry"] if min_n is None else min_n):
+            if info["n"] < max(1, MERGE_MIN["registry"] if min_n is None else min_n):
                 continue
             db["registry"].append({
                 "hive": hive_, "path": pth_, "value": val_,
@@ -1485,9 +1485,13 @@ def merge(min_n=None, dry=False):
     _extra_st = [s_ for s_ in db.get("startup", []) if isinstance(s_, dict) and s_.get("id") not in _known_st]
     db["startup"] = STARTUP_KNOWLEDGE + _extra_st
     st_known = set()
+    st_protect = set()   # dokunma (güvenlik bileşeni) — topluluk asla ezemez
     for s in db["startup"]:
         stem = s["value"].split("*")[0].lower() if s.get("prefix") else s["value"].lower()
-        st_known.add((s["hive"] + "\\" + s["path"] + "|" + stem))
+        key_ = (s["hive"] + "\\" + s["path"] + "|" + stem).lower()
+        st_known.add(key_)
+        if s.get("verdict") == "dokunma":
+            st_protect.add(key_)
     for v, info in items_sorted("startup"):
         if info["n"] < 2:
             continue
@@ -1502,10 +1506,15 @@ def merge(min_n=None, dry=False):
             continue
         pth_ = path_.split("\\", 1)[1] if "\\" in path_ else ""
         stem = val_.split("*")[0].lower()
-        if (hive_ + "\\" + pth_ + "|" + stem) in st_known:
+        _key_ = (hive_ + "\\" + pth_ + "|" + stem).lower()
+        if _key_ in st_known or _key_ in st_protect:
             continue
         # değer adı hijyeni: tek kelime/benzeri (komut satırı sızıntısı değil)
         if not re.match(r"^[A-Za-z0-9][\w .\-#()]{1,58}$", val_):
+            continue
+        # yer tutucu değerler (demo/test betiklerinden)
+        if stem in {"dummyentry", "testentry", "exampleentry", "newvalue", "value_name",
+                    "nameofvalue", "entryname", "myapp", "test", "sample"}:
             continue
         db["startup"].append({"id": "st_" + re.sub(r"\W+", "_", (hive_ + "_" + val_).lower())[:28],
                               "loc": "run", "hive": hive_, "path": pth_, "value": val_,
@@ -1513,7 +1522,7 @@ def merge(min_n=None, dry=False):
                               "why": f"derin analiz: {info['n']} repo bu başlangıç girişini söküyor",
                               "close": f'reg delete "{hive_}\\{pth_}" /v "{val_}" /f',
                               "deep": True, "repos": info["n"]})
-        st_known.add((hive_ + "\\" + pth_ + "|" + stem))
+        st_known.add(_key_)
         stats["startup+"] += 1
 
     # --- ETW ---
@@ -1522,7 +1531,7 @@ def merge(min_n=None, dry=False):
             break
         if v.lower() in known_etw:
             continue
-        if info["n"] < max(2, MERGE_MIN["etw"] if min_n is None else min_n):
+        if info["n"] < max(1, MERGE_MIN["etw"] if min_n is None else min_n):
             continue
         db["etw_autologgers"].append({
             "name": v, "risk": f"derin analiz: {info['n']} repo oturumu kapatıyor",
@@ -1536,7 +1545,7 @@ def merge(min_n=None, dry=False):
             break
         if v.lower() in known_drv:
             continue
-        if info["n"] < max(2, MERGE_MIN["driver"] if min_n is None else min_n):
+        if info["n"] < max(1, MERGE_MIN["driver"] if min_n is None else min_n):
             continue
         db["drivers"].append({
             "name": v, "family": guess_family(v),
@@ -1584,7 +1593,7 @@ def merge(min_n=None, dry=False):
             break
         if v.lower() in ax_set:
             continue
-        if info["n"] < max(2, MERGE_MIN["appx"] if min_n is None else min_n):
+        if info["n"] < max(1, MERGE_MIN["appx"] if min_n is None else min_n):
             continue
         appx_list.append({"name": v, "risk": f"derin analiz: {info['n']} repo kaldırıyor",
                           "deep": True, "repos": info["n"]})
@@ -1599,7 +1608,7 @@ def merge(min_n=None, dry=False):
             break
         if v.lower() in pr_set:
             continue
-        if info["n"] < max(2, MERGE_MIN["process"] if min_n is None else min_n):
+        if info["n"] < max(1, MERGE_MIN["process"] if min_n is None else min_n):
             continue
         proc_list.append({"name": v, "risk": f"derin analiz: {info['n']} repo öldürüyor",
                           "deep": True, "repos": info["n"]})
