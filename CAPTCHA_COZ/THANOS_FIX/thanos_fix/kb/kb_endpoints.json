@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 245,
+  "evidence_repos": 247,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -46,7 +46,7 @@
    "https://api.capsolver.com/createTask",
    "https://api.capsolver.com/getTaskResult"
   ],
-  "evidence_repos": 116,
+  "evidence_repos": 117,
   "example_repos": [
    "projectdiscovery/katana",
    "VeNoMouS/cloudscraper",
@@ -127,7 +127,7 @@
  },
  "endpoints": {
   "urls": [],
-  "evidence_repos": 549,
+  "evidence_repos": 553,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
