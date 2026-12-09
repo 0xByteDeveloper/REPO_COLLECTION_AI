@@ -34,3 +34,8 @@ jobs:
         if: always()
         run: |
           .\build\vmd_scan.exe
+          $code = $LASTEXITCODE
+          # 0 = temiz, 2 = bilinçli VM kararı (duvar) — ikisi de başarılı doğrulama;
+          # CI koşucunun kendisi Azure VM olduğundan 2 tipik sonuçtur.
+          if ($code -eq 0 -or $code -eq 2) { Write-Host "vmd_scan kararı: $code (başarılı)"; exit 0 }
+          exit 1
