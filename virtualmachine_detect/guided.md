@@ -315,11 +315,15 @@ Evidence::source taşıyor (pafish/al-khaser/VMAware/ZanderChang:712 VMXh, Leksa
 sonraki 2000'lik otomatik); `push_loop.sh` ~10 dakikada bir PROGRESS.md + push (fetch+rebase
 uyumlu). Parti-2 koşusu sürerken D2 kodlaması paralel yürüdü (aynı oturum).
 
-**Madde 3 (§20-3) — Windows derleme doğrulaması:** yerel MinGW kurulamadı (root yok) →
-GitHub Actions iş akışı `vmd-windows-build` (ilammy/msvc-dev-cmd + Ninja + MSVC x64 + MASM;
-WMI/iphlpapi otomatik bağlı). İlk iki koşu jeneratör sorunuyla düştü, üçüncü koşu izleniyor.
-vmd_guard.dll inject provası Windows CI'e D3 kuyruğuna bırakıldı (MSVC ortamında
-rundll32 provası iş akışına eklenecek).
+**Madde 3 (§20-3) — Windows derleme doğrulaması: TAMAMLANDI (CI YEŞİL).** Yerel MinGW kurulamadı
+(root yok) → GitHub Actions `vmd-windows-build` (ilammy/msvc-dev-cmd + Ninja + MSVC x64 + MASM):
+MSVC derleme + **Windows'ta 8/8 test + 101 metrik canlı koşum** (Azure koşucusu VIRTUAL_MACHINE
+olarak yakalandı — WMI "Virtual Machine"/"Hyper-V Video", SMBIOS "Hyper-V UEFI", CPUID "Microsoft Hv").
+Giderilen MSVC uyumsuzlukları: (1) makro argümanında #if yasağı → VMD_METRIC_FN dönüşümü
+(101 metrik gövdesi statik fonksiyona taşındı), (2) GCC __asm__ SIDT/SGDT → üçlü-yol
+(GCC asm / MSVC x86 inline / x64 MASM), (3) dirent.h korumaları, (4) ExecQuery parametre
+sırası, (5) VS jeneratörü yerine Ninja, (6) anonim yapı cast → adlı yapı.
+vmd_guard.dll inject provası D3 kuyruğunda (CI'da rundll32 provası eklenecek).
 
 **Sonraki emir (D3):** (1) parti_loop zincirini izle (hedef 60.676), her partide feed + defter
 satırı otomatik; (2) yanlış-pozitif matrisi (Aşama 3-2) — gerçek donanım Miss oranları;

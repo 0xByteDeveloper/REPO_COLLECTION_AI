@@ -44,13 +44,22 @@ virtio aygıtları, paylaşılan klasörler, hipervizör modülleri, cpuinfo bay
 doğrulaması, guest-agent dosyaları, ölü-VM yük dengesi → **101 metrik / 17 aile**.
 """
 
-LIVE_RUN = """### Linux geliştirme kutusunda canlı koşum (bu oturum)
+LIVE_RUN = """### Canlı koşumlar (iki platformda da doğrulandı — bu oturum)
 
-- 8/8 duman testi; karar: VIRTUAL_MACHINE, skor 0.780, 9 aile kanıtı — kutu zaten
-  KVM konteyneri: virtio blok (vda) + virtio_net + kataShared/virtiofs/.dockerenv
-  + cpuinfo hypervisor bayrağı + thermal/batarya yokluğu + süreç sayısı 13 gibi
-  kanallar HIT döndü. DMI/ACPI sysfs bu konteynerde yok → fw2.* kanalları Windows
-  CI'da gerçek veriyle koşar.
+**Linux geliştirme kutusu:** 8/8 duman testi; karar VIRTUAL_MACHINE, skor 0.780, 9 aile
+kanıtı (kutu zaten KVM konteyneri: virtio blok + virtio_net + kataShared/virtiofs +
+.dockerenv + cpuinfo bayrağı + thermal/batarya yokluğu + süreç sayısı 13...).
+
+**Windows (GitHub Actions koşucusu — Azure VM):** `vmd-windows-build` iş akışı YEŞİL:
+MSVC x64 + MASM derleme, **Windows'ta 8/8 test**, 101 metrik koştu → karar VIRTUAL_MACHINE,
+skor 0.560, 6 aile kanıtı. D2 kanallarının gerçek Windows kanıtları:
+- `Win32_ComputerSystem.Model = "Virtual Machine"` (WMI COM kanalı)
+- `Win32_VideoController.Name = "Microsoft Hyper-V Video"`, `Hyper-V Network Adapter`
+- SMBIOS: ürün `"Virtual Machine"`, BIOS `"Hyper-V UEFI Release v4.1"` (RSMB çözümleyici)
+- CPUID `"Microsoft Hv"`, TR=0x0040, thermal=0, batarya yok, uptime < 30 dk
+
+Windows derleme doğrulaması (§20-3 madde 3) böylece kapandı: MSVC x64 + `vmd_backdoor_x64.asm`
+(MASM: VMXh backdoor + sidt/sgdt/sldt/str) + WMI/iphlpapi kütüphane bağları CI'da kanıtlı.
 """
 
 CHAIN = """### Zincir sürücüler (kullanıcı emri: oturum kapanmaz)

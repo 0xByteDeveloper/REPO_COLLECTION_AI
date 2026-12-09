@@ -2,32 +2,32 @@
 
 > REPO_COLLECTION_AI — virtualmachine_detect — Aşama D2. Kullanıcı emri: partiler aynı oturumda zincirlenir (oturum kapanmaz), ~10 dakikada bir GitHub push. Bu oturumda D2 kodlama + Parti-2 koşusu aynı anda yürüdü.
 
-- **Parti-2 durumu:** devam ediyor (parti_loop sürücüsü ile) | işlenen: 514/2000 (toplam 2514/60.676) | hata: 20 | bulgulu repo: 200
-- **İndirilen:** ~37.3 MB (kota-dışı raw CDN) | analiz: 494 repo
+- **Parti-2 durumu:** devam ediyor (parti_loop sürücüsü ile) | işlenen: 1399/2000 (toplam 3399/60.676) | hata: 21 | bulgulu repo: 602
+- **İndirilen:** ~128.2 MB (kota-dışı raw CDN) | analiz: 1378 repo
 
 ### Parti-2 segment istatistikleri
 
 | Aile | Bulgu repo sayısı |
 | --- | --- |
-| HWID/parmak izi değiştirme (spoof tarafı) | 106 |
-| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 79 |
-| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 70 |
-| Süreç/pencere sayımı | 56 |
-| VM/korumalı bölge karakter dizileri | 44 |
-| Anti-debug yoldaşları (IsDebuggerPresent/NtQIP) | 42 |
-| RDTSC zamanlama taraması | 28 |
-| SMBIOS/DMI/WMI donanım sorguları | 24 |
-| CPUID hypervisor yaprağı (0x40000000-03) | 23 |
-| Sanal disk/BIOS model dizileri | 22 |
-| Tanımlayıcı tablolar (SIDT/SGDT/SLDT/SMSW/STR) | 19 |
-| CPUID vendor imzaları (VMwareVMware/KVMKVMKVM/XenVMM/VBox/Microsoft Hv/prl hyperv) | 8 |
-| Hypervisor/konuk-ana iletişim (vmcall/vmport/hypercall) | 8 |
-| Kayıt defteri anahtarları (VBoxDrv/vmtoolsd/BIOS) | 7 |
-| MAC adresi önekleri (sanal kart imzaları) | 6 |
-| Sanal sürücü/dosya artefaktları | 5 |
-| I/O port kapısı (VMXh / 0x5658 VMware backdoor) | 3 |
+| HWID/parmak izi değiştirme (spoof tarafı) | 320 |
+| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 251 |
+| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 241 |
+| Süreç/pencere sayımı | 203 |
+| VM/korumalı bölge karakter dizileri | 118 |
+| SMBIOS/DMI/WMI donanım sorguları | 111 |
+| Anti-debug yoldaşları (IsDebuggerPresent/NtQIP) | 107 |
+| Sanal disk/BIOS model dizileri | 92 |
+| RDTSC zamanlama taraması | 64 |
+| CPUID hypervisor yaprağı (0x40000000-03) | 57 |
+| Tanımlayıcı tablolar (SIDT/SGDT/SLDT/SMSW/STR) | 44 |
+| Kayıt defteri anahtarları (VBoxDrv/vmtoolsd/BIOS) | 34 |
+| Hypervisor/konuk-ana iletişim (vmcall/vmport/hypercall) | 31 |
+| CPUID vendor imzaları (VMwareVMware/KVMKVMKVM/XenVMM/VBox/Microsoft Hv/prl hyperv) | 28 |
+| Sanal sürücü/dosya artefaktları | 18 |
+| MAC adresi önekleri (sanal kart imzaları) | 17 |
+| I/O port kapısı (VMXh / 0x5658 VMware backdoor) | 10 |
 
-**En zengin parti-2 repoları:** `ZanderChang/anti-sandbox` (13), `samarpreetxd/Malware-Crypter` (12), `vipmaycom/AntiCheat-detection` (10), `blook-project/blook-drv` (9), `zeishr/awesome-anti-virtualization` (8), `wasimodo947-pixel/NexusKernelSpoofer` (8), `not1cyyy/PowerVM` (8), `eltavine/UserDrivenKernelAgent` (8), `Zodiachz/HZProtect` (8), `zhouzu/MinegamesAntiCheat` (7)
+**En zengin parti-2 repoları:** `Doseuser/AntiVMd0se` (15), `ZanderChang/anti-sandbox` (13), `zhihuiyuze/OpenHuizeBox` (12), `samarpreetxd/Malware-Crypter` (12), `navahc09/IICPC-AntiCheat-System` (12), `Anhdeface/fdebug` (12), `The1975z/ANTICHEAT_FIVEM` (11), `GertzDenis/VM-Detection-` (11), `wexter5/Anti-Cheat` (10), `vipmaycom/AntiCheat-detection` (10)
 
 ### D2 — 12 Windows kanalının gerçeklemesi (guided.md §20 → DEV kodu)
 
@@ -50,13 +50,22 @@
 virtio aygıtları, paylaşılan klasörler, hipervizör modülleri, cpuinfo bayrağı çapraz
 doğrulaması, guest-agent dosyaları, ölü-VM yük dengesi → **101 metrik / 17 aile**.
 
-### Linux geliştirme kutusunda canlı koşum (bu oturum)
+### Canlı koşumlar (iki platformda da doğrulandı — bu oturum)
 
-- 8/8 duman testi; karar: VIRTUAL_MACHINE, skor 0.780, 9 aile kanıtı — kutu zaten
-  KVM konteyneri: virtio blok (vda) + virtio_net + kataShared/virtiofs/.dockerenv
-  + cpuinfo hypervisor bayrağı + thermal/batarya yokluğu + süreç sayısı 13 gibi
-  kanallar HIT döndü. DMI/ACPI sysfs bu konteynerde yok → fw2.* kanalları Windows
-  CI'da gerçek veriyle koşar.
+**Linux geliştirme kutusu:** 8/8 duman testi; karar VIRTUAL_MACHINE, skor 0.780, 9 aile
+kanıtı (kutu zaten KVM konteyneri: virtio blok + virtio_net + kataShared/virtiofs +
+.dockerenv + cpuinfo bayrağı + thermal/batarya yokluğu + süreç sayısı 13...).
+
+**Windows (GitHub Actions koşucusu — Azure VM):** `vmd-windows-build` iş akışı YEŞİL:
+MSVC x64 + MASM derleme, **Windows'ta 8/8 test**, 101 metrik koştu → karar VIRTUAL_MACHINE,
+skor 0.560, 6 aile kanıtı. D2 kanallarının gerçek Windows kanıtları:
+- `Win32_ComputerSystem.Model = "Virtual Machine"` (WMI COM kanalı)
+- `Win32_VideoController.Name = "Microsoft Hyper-V Video"`, `Hyper-V Network Adapter`
+- SMBIOS: ürün `"Virtual Machine"`, BIOS `"Hyper-V UEFI Release v4.1"` (RSMB çözümleyici)
+- CPUID `"Microsoft Hv"`, TR=0x0040, thermal=0, batarya yok, uptime < 30 dk
+
+Windows derleme doğrulaması (§20-3 madde 3) böylece kapandı: MSVC x64 + `vmd_backdoor_x64.asm`
+(MASM: VMXh backdoor + sidt/sgdt/sldt/str) + WMI/iphlpapi kütüphane bağları CI'da kanıtlı.
 
 ### Zincir sürücüler (kullanıcı emri: oturum kapanmaz)
 
