@@ -65,3 +65,27 @@ Yeni komutlar: `a3x` `evb` `steam` `pyarmor` `dex` `jsdec` `bicim` `wxadec`
 
 Testler: **51/51 GOD MOD** + 34/34 AVENGERS + 35 v4.0 + 4/4 DEV_PLUS +
 59/59 öz-denetim · 0 FP
+
+# GOD MOD SSS TIER — FAZ 2 (v3.1): 70.864-REPO TAM SWEEP
+
+**DEEP listesinin 70.864 reposunun TAMAMI** part-part (P01-P17) indirilip
+her satırı taranıyor; bulgeler motor tablolarına otomatik entegre oluyor
+(detay: `docs/GOD_MOD_FAZ2_70K.md` — pipeline durumu `scripts/godmod2/`):
+
+- `up_gm_sweep.cpp` — 4 katmanlı sweep taraması:
+  - **kSweepDie**: DIE (10.923) + PEiD master (8.360) imza-DB'lerinden
+    aile-normalize hex imzalar (FP-elemeli)
+  - **kSweepPG**: PackGenome (CCS'23) unpacking-stub imzaları — **K-of-N**
+    eşleşme + overlay-öncesi konum filtresi
+  - **kSweepHex**: 70K taramadan frekans-doğrulanmış yeni magic'ler
+    (≥4 repo, ≥2 non-fork)
+  - **kSweepVer**: packer-sürüm string merdivenleri (VMProtect 1.25→3.9.4,
+    ASPack/tElock/NSPack/Themida/ConfuserEx/Reactor …) — ASCII + UTF-16LE
+- `up_gm_detect.cpp` — **VMProtect 3.5.1 kaynak sızıntısı katmanı**
+  (MulanYueh/VMProtect3.5.1): EP'de `mov eax,0xDEADC0DE` (loader hata yolu) ·
+  FACE0000 runtime marker'ları · 3.5.x rastgele bölüm adı şeması ·
+  3100-bayt sahte export (CheckDebugger) · SDK marker · gizli PACKER_INFO
+- **FP disiplini**: her aday imza 12 temiz sistem ikilisinde denenir;
+  eşleşen elenir → motor 0 FP (ls/python3/bash/git/curl/make)
+- Süreklilik: `manifest.json` repo-durum kaydı — oturum kesilse kaldığı
+  yerden devam (`runner.sh` + `watcher.sh` otomatik entegrasyon)
