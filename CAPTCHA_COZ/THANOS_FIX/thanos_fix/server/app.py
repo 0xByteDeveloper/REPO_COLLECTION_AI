@@ -19,7 +19,7 @@ from pydantic import BaseModel
 from ..common.types import CaptchaKind
 from ..detect import detect_html, detect_image
 from ..solve import (ThanosFix, solve_click, solve_rotation, slide_match,
-                     human_trajectory)
+                     human_trajectory, bezier_drag, timing_profile)
 from ..solve import pow_solver
 from ..common.logging import get_logger
 
@@ -104,7 +104,10 @@ def slider_route(body: SliderBody):
     dist, conf = slide_match(_b64(body.bg_b64), _b64(body.piece_b64))
     out = {"distance": dist, "confidence": round(conf, 4)}
     if body.trajectory:
-        out["trajectory"] = human_trajectory(dist)
+        # corpus-mined strategies (v2.2): bezier path + human timing
+        out["trajectory"] = bezier_drag(dist)
+        out["timing"] = timing_profile(
+            1000, max(14, int(dist / 9)) if dist > 0 else 0)
     return out
 
 
