@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 17:20:56)
+## Şu anki durum  (güncelleme: 2026-12-09 17:31:01)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 4000 / 60.676 |
-| Seçim penceresi | 4000 (bu zincir koşusu) |
-| Bulgulu repo | 691 |
-| Hata (boş/silinmiş) | 1 |
-| Korunan kaynak | 8.4 MB (%80 disk kuralı) |
+| İşlenen repo | 4378 / 60.676 |
+| Seçim penceresi | 6000 (bu zincir koşusu) |
+| Bulgulu repo | 85 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 0.6 MB (%80 disk kuralı) |
 | DEV metrik motoru | Linux x64 |
-| Son repo | mohsinyazdani/CyberScraper-2077 |
-| Son koşu zamanı | 2026-12-09 17:19:50 |
+| Son repo | Y45hK1r0l4/Face-Anti-Spoofing-System |
+| Son koşu zamanı | 2026-12-09 17:30:59 |
 
 ## Zincir
 
