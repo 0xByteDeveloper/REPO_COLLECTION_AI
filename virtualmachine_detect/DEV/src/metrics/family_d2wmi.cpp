@@ -132,7 +132,7 @@ struct WmiSession {
         IEnumWbemClassObject* en = nullptr;
         BSTR bq = SysAllocString(wql);
         if (!bq) return out;
-        HRESULT hr = svc->ExecQuery(bq, (BSTR)L"WQL",
+        HRESULT hr = svc->ExecQuery((BSTR)L"WQL", bq,
                                     WBEM_FLAG_FORWARD_ONLY | WBEM_FLAG_RETURN_IMMEDIATELY,
                                     nullptr, &en);
         SysFreeString(bq);
@@ -166,7 +166,7 @@ struct WmiSession {
         IEnumWbemClassObject* en = nullptr;
         BSTR bq = SysAllocString(wql);
         if (!bq) return (size_t)-1;
-        HRESULT hr = svc->ExecQuery(bq, (BSTR)L"WQL",
+        HRESULT hr = svc->ExecQuery((BSTR)L"WQL", bq,
                                     WBEM_FLAG_FORWARD_ONLY | WBEM_FLAG_RETURN_IMMEDIATELY,
                                     nullptr, &en);
         SysFreeString(bq);
