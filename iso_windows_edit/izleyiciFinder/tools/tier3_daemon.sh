@@ -17,13 +17,11 @@ echo "[$(date '+%F %H:%M:%S')] === TIER3 DAEMON BAŞLADI ===" >> "$LOG"
 TICK=0
 while : ; do
   TICK=$((TICK+1))
-  # kuyruk kalmadıysa ve merge yapıldıysa dur
+  # kuyruk kalmadıysa VE merge işaretleyicisi varsa dur
   LEFT=$(cd $SCRIPTS && python3 iz_tier3.py status 2>/dev/null | grep -oE 'kalan: [0-9]+' | grep -oE '[0-9]+')
   LEFT=${LEFT:-0}
-  if [ "$LEFT" -le 0 ]; then
-    echo "[$(date '+%F %H:%M:%S')] DAEMON: kuyruk bitmiş — son merge tığı" >> "$LOG"
-    bash "$SCRIPTS/tier3_loop.sh"
-    echo "[$(date '+%F %H:%M:%S')] === TIER3 DAEMON BİTTİ (kuyruk tamam) — tık sayısı $TICK ===" >> "$LOG"
+  if [ "$LEFT" -le 0 ] && [ -f "$SCRIPTS/deep/.tier3_merged" ]; then
+    echo "[$(date '+%F %H:%M:%S')] === TIER3 DAEMON BİTTİ (kuyruk + merge + GOD tamam) — tık sayısı $TICK ===" >> "$LOG"
     break
   fi
   echo "[$(date '+%F %H:%M:%S')] DAEMON tık $TICK · kalan $LEFT" >> "$LOG"

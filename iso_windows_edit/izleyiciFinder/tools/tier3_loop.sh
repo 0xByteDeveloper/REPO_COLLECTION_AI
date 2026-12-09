@@ -56,17 +56,29 @@ if [ "$LEFT" -gt 0 ]; then
 fi
 
 # --- 3) kuyruk bittiyse: merge -> rebuild -> GOD zinciri ------------------------
+# .tier3_merged işaretleyicisi: merge+GOD başarılıysa yazılır; yoksa sonraki tık yeniden dener
+DONE_MARK=$SCRIPTS/deep/.tier3_merged
 LEFT2=$(cd $SCRIPTS && python3 iz_tier3.py status 2>/dev/null | grep -oE 'kalan: [0-9]+' | grep -oE '[0-9]+')
 LEFT2=${LEFT2:-0}
-if [ "$LEFT2" -le 0 ] && [ "$LEFT" -gt 0 ]; then
-  log "KUYRUK TAMAMLANDI — merge zinciri başlıyor (agg -> x8 -> embed -> make -> GOD)"
-  cd $SCRIPTS && python3 iz_deep.py agg >> "$LOG" 2>&1 && log "agg OK"
-  cd $SCRIPTS && python3 iz_x8.py >> "$LOG" 2>&1 && log "iz_x8 OK"
-  cd "$IZ" && make embed >> "$LOG" 2>&1 && make -j4 >> "$LOG" 2>&1 && log "make OK"
-  DEMO=$(./izleyici bul --demo 2>/dev/null | grep -oE '[0-9]+ kan emici' | head -1)
-  TEMIZ=$(./izleyici bul --temiz 2>/dev/null | grep -oE '[0-9]+ kan emici' | head -1)
-  log "GOD zincir: demo=$DEMO temiz=$TEMIZ"
-  ./izleyici dogrula > /dev/null 2>&1 && log "dogrula exit 0 — GOD" || log "dogrula FAIL"
+if [ "$LEFT2" -le 0 ] && [ ! -f "$DONE_MARK" ]; then
+  # MERGE KİLİDİ — cron tığıyla yarış önlenir (çift DB yazımı = bozulma)
+  MLOCK=$SCRIPTS/deep/.merge_lock
+  if pgrep -f "iz_deep.py agg|iz_x8.py|embed_db.py" > /dev/null 2>&1; then
+    log "merge başka süreçte sürüyor — bu tık atlıyor"
+  elif [ -f "$MLOCK" ] && [ $(( $(date +%s) - $(cat "$MLOCK" 2>/dev/null || echo 0) )) -lt 1800 ]; then
+    log "merge kilidi taze (<30dk) — bu tık atlıyor"
+  else
+    date +%s > "$MLOCK"
+    log "KUYRUK TAMAMLANDI — merge zinciri başlıyor (agg -> x8 -> embed -> make -> GOD)"
+    cd $SCRIPTS && python3 iz_deep.py agg >> "$LOG" 2>&1 && log "agg OK"
+    cd $SCRIPTS && python3 iz_x8.py >> "$LOG" 2>&1 && log "iz_x8 OK"
+    cd "$IZ" && make embed >> "$LOG" 2>&1 && make -j4 >> "$LOG" 2>&1 && log "make OK"
+    DEMO=$(./izleyici bul --demo 2>/dev/null | grep -oE '[0-9]+ kan emici' | head -1)
+    TEMIZ=$(./izleyici bul --temiz 2>/dev/null | grep -oE '[0-9]+ kan emici' | head -1)
+    log "GOD zincir: demo=$DEMO temiz=$TEMIZ"
+    ./izleyici dogrula > /dev/null 2>&1 && { log "dogrula exit 0 — GOD"; touch "$DONE_MARK"; } || log "dogrula FAIL — işaretleyici YAZILMADI, sonraki tık yeniden dener"
+    rm -f "$MLOCK"
+  fi
 fi
 
 # --- 4) commit + push -----------------------------------------------------------
