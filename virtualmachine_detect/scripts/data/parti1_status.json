@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 10000, "processed_new": 77, "errors": 2, "repos_with_findings": 31, "done_total": 8077, "kept_bytes": 0, "keep_budget": 3673492684, "last_repo": "hashgraph-online/awesome-codex-plugins", "ts": 1796849033.0818887}
+{"parti": 1, "selected": 10000, "processed_new": 278, "errors": 2, "repos_with_findings": 130, "done_total": 8278, "kept_bytes": 1055743, "keep_budget": 3673492684, "last_repo": "Metarget/metarget", "ts": 1796849467.5077271}

@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 20:41:01)
+## Şu anki durum  (güncelleme: 2026-12-09 20:51:07)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 8000 / 60.676 |
-| Seçim penceresi | 8000 (bu zincir koşusu) |
-| Bulgulu repo | 2377 |
-| Hata (boş/silinmiş) | 164 |
-| Korunan kaynak | 35.2 MB (%80 disk kuralı) |
+| İşlenen repo | 8277 / 60.676 |
+| Seçim penceresi | 10000 (bu zincir koşusu) |
+| Bulgulu repo | 2506 |
+| Hata (boş/silinmiş) | 2 |
+| Korunan kaynak | 36.3 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | Teeeeq/Perm-Spoofer-ImGui |
-| Son koşu zamanı | 2026-12-09 20:40:02 |
+| Son repo | xialeiliu/Awesome-Incremental-Learning |
+| Son koşu zamanı | 2026-12-09 20:51:04 |
 
 ## Zincir
 
