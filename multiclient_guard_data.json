@@ -1,5 +1,5 @@
 {
- "total": 187066,
+ "total": 187532,
  "queries": [
   {
    "job": 34,
@@ -3291,6 +3291,15 @@
    "total_count": 8144,
    "n": 1000,
    "fetched_at": "2026-12-09 16:49"
+  },
+  {
+   "job": 40,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:Lua",
+   "sort": "best",
+   "total_count": 532,
+   "n": 500,
+   "fetched_at": "2026-12-09 17:09"
   },
   {
    "job": 34,
@@ -7866,22 +7875,22 @@
   {
    "file": "multiclient_guard_data_part01.json",
    "repos": 46578,
-   "bytes": 25359300
+   "bytes": 25359556
   },
   {
    "file": "multiclient_guard_data_part02.json",
    "repos": 49752,
-   "bytes": 25415447
+   "bytes": 25415543
   },
   {
    "file": "multiclient_guard_data_part03.json",
-   "repos": 52751,
-   "bytes": 25503797
+   "repos": 52740,
+   "bytes": 25503861
   },
   {
    "file": "multiclient_guard_data_part04.json",
-   "repos": 37985,
-   "bytes": 18556430
+   "repos": 38462,
+   "bytes": 18777974
   }
  ]
 }
