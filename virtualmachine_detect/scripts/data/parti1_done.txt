@@ -12061,3 +12061,8 @@ cmu-sei/welled
 bestxiangest/Intelligent-Guide-Cane
 MxIris-Reverse-Engineering/RuntimeViewer
 babarot/oksskolten
+liyupi/mianshiya-next
+TrudAX/TRUDUtilsD365
+NexvisionLab/Darkweb-search-engine
+thanhdo1110/Locket-Gold
+rustymagnet3000/lldb_debugger
