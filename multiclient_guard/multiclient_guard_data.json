@@ -1,0 +1,45 @@
+{
+  "name": "multiclient_guard_data",
+  "purpose": "Ana veri seti indeksi. Tam veri seti data_shards/ içinde 4 parçaya bölünmüştür (110MB tek blob GitHub sınırlarını aştığı için). Parçalar sırayla birleştirilir.",
+  "total_items": 187537,
+  "unique_repos": 187535,
+  "queries": 862,
+  "categories": {
+    "cheat": 148182,
+    "bypass": 16772,
+    "anticheat": 8730,
+    "hwid": 6340,
+    "multiclient": 4358,
+    "antidebug": 3488,
+    "vmdetect": 2434,
+    "game": 1709,
+    "multiboxing": 959,
+    "ai": 793,
+    "singleton": 489
+  },
+  "local_canonical_blob_sha": "6ee6e3c3074e23578cc639486d1238d402e819c2",
+  "frozen_note": "firstscan.md donmuş ilk-tarama anlık görüntüsüdür; ASLA değiştirilmez.",
+  "shards": [
+    {
+      "file": "multiclient_guard_data_part01.json",
+      "bytes": 25359556,
+      "sha": "d339bdb424f0a5692135038ac5f81dbc1c2aa29e"
+    },
+    {
+      "file": "multiclient_guard_data_part02.json",
+      "bytes": 25415543,
+      "sha": "ca6cbbe2d1884e4df4aaa7252c0064fd0356acaa"
+    },
+    {
+      "file": "multiclient_guard_data_part03.json",
+      "bytes": 25503861,
+      "sha": "4914dad7a131a6d24084957c4720b3dde5fe4232"
+    },
+    {
+      "file": "multiclient_guard_data_part04.json",
+      "bytes": 18777974,
+      "sha": "e7dbda07fcdc7fc0ab0490dd333503fe054bf214"
+    }
+  ],
+  "generated_at": "2026-12-09T19:53:31"
+}
