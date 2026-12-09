@@ -28,3 +28,17 @@ hwid / multiclient / antidebug / vmdetect / game / multiboxing / ai / singleton.
    nasıl görünürdü görünümü; korumayı etkisiz hale getirme planı (tespit dahil).
 
 Ayrıntılar: `DEV/README.md` — kaynak konsept: i4MConsoleLoader (PE manual map, çalıştırmadan bellek görünümü).
+
+## Canlı doğrulama (2026-12-09, commit 01b9e89)
+
+| Test | Komut | Sonuç |
+|---|---|---|
+| Mod 1 ilk örnek | `mcg --mode 1 --app MyGame` | exit 0 — İZİN; 36 VM vektöründen 31 isabet, skor 294 |
+| Mod 1 ikinci örnek | `mcg --mode 1 --app MyGame --second` | exit 2 — **BLOKLANDI** (mutex/event/paylaşımlı bellek/pencere/dosya kilidi/HWID sayacı) |
+| Mod 2 inceleme | `mcg --mode 2 --name GameClient --demo` | "Korunan Mevcut" kararı + hedef metrikleri |
+| Mod 3 Unicorn | `mcg --mode 3 --file hedef.exe --emu` | CreateMutexW→ERROR_ALREADY_EXISTS(183)→**ExitProcess(2): koruma ÇALIŞTI** |
+| Mod 3 bypass | `mcg --mode 3 --file hedef.exe --emu --bypass` | CreateMutexW→yeni handle→**ExitProcess(0): koruma ETKİSİZ** |
+
+Kanıt: `DEV/screenshots/` (5 terminal ekran görüntüsü) + `DEV/mcg_debug.log` (445 satır, tüm modların
+metrik dökümü). Toplu öğrenme: 3 parti / **5.330 repo** tarandı (`ANALYSIS/`).
+

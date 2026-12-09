@@ -84,3 +84,20 @@ Windows dışı derlemede platform metrikleri deterministik **VMware-guest simü
 akar (statü `SIM`); Windows derlemesinde aynı vektörler GERÇEK ölçür (registry/WMI/IOCTL/
 CPUID intrinsics). Mod 3'ün PE parser + Unicorn motoru her platformda GERÇEK çalışır
 (hedef dosyanın baytları üzerinden).
+
+## Canlı doğrulama + ekran görüntüleri (2026-12-09)
+
+Beş uçtan uca test `build/mcg` ile çalıştırıldı; terminal çıktıları `screenshots/` altında
+PNG kanıt olarak saklanır, tam metrik dökümü `mcg_debug.log`'dadır:
+
+| SS | Test | Gözlenen sonuç |
+|---|---|---|
+| `screenshots/mod1_normal.png` | `--mode 1 --app MyGame` | İZİN VERİLDİ (exit 0) — VM skor 294/31 isabet, tüm metrik tabloları listelendi |
+| `screenshots/mod1_second.png` | `--mode 1 --app MyGame --second` | **BLOKLANDI** (exit 2) — 7 engelleyici mekanizma nedeniyle |
+| `screenshots/mod2_demo.png` | `--mode 2 --name GameClient --demo` | Hedef metrikleri + "Korunan Mevcut" kararı |
+| `screenshots/mod3_emu.png` | `--mode 3 --file hedef.exe --emu --steps 4000` | Unicorn koşusu: CreateMutexW→ERROR_ALREADY_EXISTS(183)→ExitProcess(2) — **koruma ÇALIŞTI** |
+| `screenshots/mod3_bypass.png` | `--mode 3 --file hedef.exe --emu --bypass` | CreateMutexW→yeni handle, GetLastError=0→ExitProcess(0) — **koruma ETKİSİZ** |
+
+Unicorn koşusunun bellek görünümü bölümü yazmaçları (RAX/RCX/RDX/R8/RIP/RSP), stack ilk 16
+bayt, section hexdump'ları ve `TEB->BeingDebugged=0` değerini raporlar — "dosyayı açmadan
+process belleği nasıl görünürdü" hedefinin doğrudan gösterimi.
