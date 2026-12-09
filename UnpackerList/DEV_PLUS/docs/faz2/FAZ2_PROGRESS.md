@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 17:23:59 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 17:56:11 (otomatik — her 10 dk)
 
-- **Taranan repo:** 8,499 / 70,864 (%12.0)
-- **Bekleyen:** 62,271
+- **Taranan repo:** 8,648 / 70,864 (%12.2)
+- **Bekleyen:** 62,121
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2090 | 3216 | 10 | — | 🔄 koşuyor |
+| P03 | D4-A | 2239 | 3066 | 11 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -39,16 +39,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 7: inen=150/150 (dl:9s ex:9s tara:391s) | part-toplam: done=1049 empty=0 fail=1 | 2612s`
 - `[P03] dalga 8: inen=149/150 (dl:13s ex:40s tara:1621s) | part-toplam: done=1198 empty=0 fail=2 | 4293s`
+- `[P03] dalga 9: inen=149/150 (dl:20s ex:120s tara:2587s) | part-toplam: done=1347 empty=0 fail=3 | 7034s`
 
 ## Push döngüsü
 
-- ` virtualmachine_detect/scripts/data/parti1_done.txt |    400 +`
-- ` .../scripts/data/parti1_findings.jsonl             |   4082 +`
-- ` .../scripts/data/parti1_status.json                |      2 +-`
-- ` 20 files changed, 103809 insertions(+), 98801 deletions(-)`
-- ` create mode 100755 virtualmachine_detect/scripts/data/parti1_findings.jsonl`
+- `error: Please commit or stash them.`
+- `2026-12-09 17:55:10 pull-rebase gecikmesi — 60s sonra tekrar`
+- `error: cannot pull with rebase: You have unstaged changes.`
+- `error: additionally, your index contains uncommitted changes.`
+- `error: Please commit or stash them.`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
