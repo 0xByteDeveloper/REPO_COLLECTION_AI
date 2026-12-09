@@ -956,6 +956,56 @@ std::string current_username() {
         r.title = "Batarya/pil varlığı";
     }
 
+    static void mb_wmi2_sensor_classes_empty(MetricResult& r, const MetricContext& ctx) {
+        // Kaynak: zhaodice/qemu-anti-detection — yamanın KAPATAMADIĞI delik: QEMU konuğunda
+        // sensör sınıfları "No instance(s) available" döner (Win32_Fan, Win32_VoltageProbe,
+        // Win32_CacheMemory, Win32_TemperatureProbe). DÖRDÜ birden boşsa + thermal da yoksa
+        // zayıf VM ipucu (gerçek donanımda fan/cache tek tek boş olabilir ama dördü+nokta
+        // birlikte boş nadirdir) — düşük ağırlık, çapraz doğrulama şart.
+#if defined(VMD_OS_WINDOWS)
+        WmiSession w;
+        size_t fan = w.query_count(L"SELECT * FROM Win32_Fan");
+        size_t volt = w.query_count(L"SELECT * FROM Win32_VoltageProbe");
+        size_t cache = w.query_count(L"SELECT * FROM Win32_CacheMemory");
+        size_t temp = w.query_count(L"SELECT * FROM Win32_TemperatureProbe");
+        if (fan == (size_t)-1 || volt == (size_t)-1 || cache == (size_t)-1 ||
+            temp == (size_t)-1) {
+            r.status = ObsStatus::Unavailable;
+            Evidence e; e.detail = "WMI kanalı yok"; e.weight = 0; r.evidence.push_back(e);
+        } else if (fan == 0 && volt == 0 && cache == 0 && temp == 0) {
+            r.status = ObsStatus::Hit;
+            Evidence e;
+            e.detail = "Win32_Fan+VoltageProbe+CacheMemory+TemperatureProbe hepsi 0 örnek "
+                       "(QEMU boşluğu — yama kapatamıyor)";
+            e.source = "parti3:zhaodice/qemu-anti-detection README 'Flaws' bölümü";
+            e.weight = 2; r.evidence.push_back(e);
+        } else {
+            r.status = ObsStatus::Miss;
+            Evidence e;
+            e.detail = "sensör sınıfları dolu (fan=" + std::to_string((int)fan) +
+                        " volt=" + std::to_string((int)volt) + " cache=" +
+                        std::to_string((int)cache) + " temp=" + std::to_string((int)temp) + ")";
+            e.weight = 1; r.evidence.push_back(e);
+        }
+#elif defined(VMD_OS_LINUX)
+        // Eşlenik: hwmon + thermal birlikte boşsa zayıf ipucu (gerçek kutuda hwmon dolu).
+        auto hw = list_dir("/sys/class/hwmon");
+        auto th = list_dir("/sys/class/thermal");
+        if (hw.empty() && th.empty()) {
+            r.status = ObsStatus::Hit;
+            Evidence e;
+            e.detail = "hwmon+thermal sysfs ikisi de boş (QEMU/konteyner boşluğu)";
+            e.source = "parti3:zhaodice/qemu-anti-detection";
+            e.weight = 2; r.evidence.push_back(e);
+        } else {
+            r.status = ObsStatus::Miss;
+        }
+#else
+        r.status = ObsStatus::Unavailable;
+#endif
+        r.title = "Sensör sınıflarının toplu boşluğu";
+    }
+
 void register_family_d2wmi() {
 
     // ---- WMI: Win32_ComputerSystem ------------------------------------------
@@ -1009,6 +1059,9 @@ void register_family_d2wmi() {
 
     // ---- batarya yokluğu (masaüstü VM'lerde tipik) ---------------------------------
     VMD_METRIC_FN("wmi2.battery.absent", "thermal", 0.8f, mb_wmi2_battery_absent);
+
+    // ---- sensör sınıfları toplu boş (QEMU yamasının kapatamadığı delik) ------------
+    VMD_METRIC_FN("wmi2.sensor_classes_empty", "thermal", 0.7f, mb_wmi2_sensor_classes_empty);
 
 } // register_family_d2wmi
 
