@@ -1,9 +1,9 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 19:59:39 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 20:09:51 (otomatik — her 10 dk)
 
-- **Taranan repo:** 8,994 / 70,864 (%12.7)
-- **Bekleyen:** 61,725
+- **Taranan repo:** 9,076 / 70,864 (%12.8)
+- **Bekleyen:** 61,643
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2585 | 2670 | 61 | — | 🔄 koşuyor |
+| P03 | D4-A | 2667 | 2588 | 61 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -39,16 +39,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 2: inen=82/82 (dl:10s ex:84s tara:1561s) | part-toplam: done=164 empty=0 fail=0 | 3313s`
 - `[P03] dalga 3: inen=82/82 (dl:21s ex:92s tara:1670s) | part-toplam: done=246 empty=0 fail=0 | 5106s`
+- `[P03] dalga 4: inen=82/82 (dl:11s ex:89s tara:1572s) | part-toplam: done=328 empty=0 fail=0 | 6786s`
 
 ## Push döngüsü
 
-- ` rename firstscan.md => multiclient_guard/firstscan.md (100%)`
-- ` rename guided.md => multiclient_guard/guided.md (100%)`
-- ` rename multiclient_guard.md => multiclient_guard/multiclient_guard.md (100%)`
-- ` create mode 100644 multiclient_guard/multiclient_guard_data.json`
-- ` delete mode 100644 multiclient_guard_data.json`
+- ` virtualmachine_detect/PROGRESS.md                  |  20 +-`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt | 647 +++++++++++++++++++++`
+- ` .../scripts/data/parti1_status.json                |   2 +-`
+- ` virtualmachine_detect/scripts/push_loop.sh         |  31 +-`
+- ` 10 files changed, 806 insertions(+), 125 deletions(-)`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
