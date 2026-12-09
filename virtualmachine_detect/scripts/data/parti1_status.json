@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 6000, "processed_new": 956, "errors": 2, "repos_with_findings": 280, "done_total": 4956, "kept_bytes": 1972803, "keep_budget": 3753118924, "last_repo": "frankbria/ralph-claude-code", "ts": 1796838678.4278853}
+{"parti": 1, "selected": 6000, "processed_new": 1206, "errors": 2, "repos_with_findings": 392, "done_total": 5206, "kept_bytes": 5190707, "keep_budget": 3753118924, "last_repo": "autoscrape-labs/pydoll", "ts": 1796839288.0894809}
