@@ -448,3 +448,33 @@ Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-sourc
 - aday havuzu: Xiah (zarut/ClientlessBot) oyun listesine eklenebilir — ALIAS'a 'Xiah' girisi
 - 'Age of Camelot' = 'Dark Age of Camelot' zaten listede — aday-filtresine DAoT varyantlari ekle
 - loop_watch + t3_watch PID'leri: turn sonunda surecler durur; yeni turn'de yeniden baslatilmali
+
+## Oturum 26 (2026-12-09) — BIRLESIK KATALOG + AKIS-ANALIZI + WIN EXE
+
+**Kullanici talimati:** "hala eksik var, daha çok oyun var" + indir→analiz→sil dongusu ~8sa + **Windows C++ EXE + web UI paketi**.
+
+### Bu oturumda olanlar
+1. **Kurtarma**: sandbox sifirlamasi repo_collection_ai'yi sildi → re-clone (zig'i de tools_bin/'e kalici tasi)
+2. **Birlesik katalog**: catalog.json (63k, zengin alanlar) + catalog_v2.json (84k, taze etiketler) → **catalog_merged.json 102.556 repo** (oyun-etiketli 81.654)
+3. **Akis-analizi devrimi** (gh_loop_sqlite.py):
+   - extract yok → tar uyeleri bellekte ayristir: **1.4s/repo** (eski: 60sn)
+   - 12MB kesik akista kismi-tar (EOFError yakala, uyeleri koru)
+   - **buyuk-repo README fallback**: TrinityCore/ServUO/OpenKore gibi degerli emulatorler raw README ile 0.4s'de cozuluyor
+   - kesik-akis err duzeltmesi: +1568 repo kurtarilabilir hale geldi (retry_errors.py hazir)
+4. **Loop bulgulari kataloga islendi** (merge_loop_findings.py, SIKI filtre: README basligi VEYA repo-adi eslesmesi):
+   - 434 repo, 450 guvenilir etiket (Minecraft+140, PSO2+29, Flyff+11, Tibia+7, Nostale+6, Warframe+6, Elden Ring+6...)
+   - GEVSEK filtre denemesi (3749 etiket) REDDEDILDI — rea-video→'Matrix Online' tarzi yanlis pozitifler; temiz birlesim kuruldu, siki filtre tekrar islendi
+5. **uim 428 oyun** (Tibia 1569, Minecraft 2071 buyudu; Ragnarok alias'lari: Mobi→Mobile, Lighthouse→Online)
+6. **Windows EXE**: zig c++ -target x86_64-windows-gnu -lws2_32 → **PE32+ x64 687KB** — UIManager_v1.2_win64.zip (7.1MB, BASLAT.bat + OKUBENI + 298 logo + detail)
+7. **GAME_KEYS sozlugu genisletildi**: habbo/nostale/erupe/dolsharp/daoc/eqemu/ro3emu/canary/opentibia/nexusforever/wildstar kisa varyantlari
+
+### Dongu durumu (yazim aninda)
+- 24-30k analyzed, hiz 300-780/dk dalgalı, paralel 20, deadline 8h, watchdog aktif (sandbox oldururse restart)
+- Aday havuzu 380+: Age of Camelot(106 — DOLSharp/DAoC), Lineage II C4(23), Habbo(3), Genesis(ro3emu)...
+- Logo: 298 adet; z-ai image-search 429 IP-limiti BU TUR KAPALI (fallback bas-harf kutusu)
+
+### Siradaki oturum notlari
+- Döngu bitince: retry_errors.py calistir (~1.5k kesik-akis kurtarimi) → merge_loop_findings.py → build_uim_data.py → embed+derle (lin+win) → paketler
+- Adaylardan gercek yeni oyun taramasi: 'Age of Camelot' DAoC varyanti zaten listede; Lineage II C4→Lineage 2 alias
+- 429 limiti sonrasi: logos_t3.py ile ~130 eksik logo
+- loop.db SQLite checkpoint — surec olurse `setsid nohup python3 scripts/gh_loop_sqlite.py --deadline-saniye 28000 --paralel 20` ile devam
