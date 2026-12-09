@@ -558,3 +558,11 @@ Age of Camelot(103 — DAoT varyant), Lineage II C4(20), FFXI(2), and open-sourc
 - Loop 74.6k kalana dek surer; her tur merge + build + katman + derle + push otomatik
 - Kalan buyuk vektor: 35k 'oyun-bulunamadi' README'nin gameSummary/bolum bazli derin analizi
 - Part mantigi: her part sonunda WORKLOG + paket
+
+### Oturum 27c devam (19:55) — VEKTOR 5/6/7 TAMAMLANDI
+- Vektor-5 (README govdesi, 40.8k): 0 buluntu — 'oyun-bulunamadi' havuzu gercekten oyun icermiyor (temiz)
+- Vektor-6 (GitHub desc, 79.8k kart): 73 oyun, +302 etiket (Roblox 69, Valorant 28, Aion 2 11, Battlefield 8)
+- Vektor-7 (GitHub topics, 27.6k kart): 104 oyun, **+3.494 etiket** (Roblox 1819, Rust 675, OSRS 142, Honkai Star Rail 64, Zenless Zone Zero 23, Arknights Endfield 18, AssaultCube 20)
+- keywords alanlari terim (bypass/hack) — oyun degil, kaynak tukendi
+- **uim: 565 oyun / 133.284 eslesme** (oturum basi 121.5k → +11.8%)
+- Dongu: analyzed 117552/183.024 | kalan 65472
