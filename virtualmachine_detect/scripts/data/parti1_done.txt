@@ -8068,3 +8068,10 @@ gminustwo/primerecomp
 oshi/oshi
 cugu/awesome-forensics
 TimelifeCzy/Shell_Protect
+Kaustubh-Natuskar/moreThanFAANGM
+man-group/dtale
+HikariKnight/quickpassthrough
+Alia5/SISR
+punkpeye/awesome-remote-mcp-servers
+MatheuZSecurity/RingReaper
+hashgraph-online/awesome-codex-plugins

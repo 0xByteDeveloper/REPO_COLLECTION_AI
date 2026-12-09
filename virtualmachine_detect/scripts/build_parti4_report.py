@@ -137,7 +137,7 @@ sayar artık; push_loop ~10 dk'da bir iter.
 
     with open(OUT, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
-    print(f"[parti3_report] yazıldı: {OUT} ({'FINAL' if args.final else 'ARA'})")
+    print(f"[parti4_report] yazıldı: {OUT} ({'FINAL' if args.final else 'ARA'})")
     print(f"  bulgulu: {hits}, aile: {n_fam}, zengin: {len(rich)}")
 
 
