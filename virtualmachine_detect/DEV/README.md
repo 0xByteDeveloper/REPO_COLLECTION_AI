@@ -1,14 +1,14 @@
 # DEV — vmd: "en koruyucu" sanal makine tesbit/duvar/kırıcı/gerçek-PC süitinin çekirdeği
 
 > REPO_COLLECTION_AI / virtualmachine_detect / DEV — ProjectGuided.md'de tanımlı 4 yetenekli
-> süitin C++ gerçeklemesi. D2: motor + 17 aile + **101 metrik** + 12 Windows kanalı +
+> süitin C++ gerçeklemesi. D2/D3: motor + 17 aile + **103 metrik** + 12 Windows kanalı + DUVAR v2 + FP katmanı +
 > duvar + sertleştirme; parti döngüsü (60.676 repo) her partide büyütür.
 
 ## Modlar ve durum
 
 | Mod | Yetenek | Durum |
 | --- | --- | --- |
-| 1 — ALGILAYICI | sanal makine metrikleri (al-khaser ×5+ hedef) | **101 metrik / 17 aile** (D2); hedef: her parti +yeni imza |
+| 1 — ALGILAYICI | sanal makine metrikleri (al-khaser ×5+ hedef) | **103 metrik / 17 aile** (D3); hedef: her parti +yeni imza |
 | 2 — DUVAR | VM'de çalışmayı engelleme (2.1 DLL / 2.2 EXE) | wall + harden (ObfString + SelfCheck) + iki kabuk |
 | 3 — KIRICI | korumalı exe/dll etkisizleştirme (MVP_GOD + i4M) | dizin hazırlanmıştır (D6) |
 | 4 — VM_REALPC | sanal makineyi gerçek PC gösterme (CMx) | ProjectGuided.md Madde 4 planı (D7) |
@@ -31,7 +31,7 @@ DEV/
 │   ├── wall/             yaptırım: Refuse / SilentExit / Delayed / Trap
 │   ├── harden/           VMP ilhamlı: derleme-anı sabit şifreleme + imaj bütünlüğü
 │   └── dispatch/         exe_main.cpp (vmd_scan CLI) + dll_main.cpp (vmd_guard.dll)
-└── tests/                motor duman testi (>=101 metrik eşiği)
+└── tests/                motor duman testi (>=101 eşiği; 103 metrik) + host_inject.cpp (2.1 provası)
 ```
 
 ## D2 — 12 Windows kanalı (guided.md §20)
@@ -94,8 +94,11 @@ vmd_scan --wall     # 2.2: VM kararı → sessiz çıkış (EXE kılığı)
 vmd_scan --wall2    # D3: DUVAR v2 — katmanlı zırh (aşağıda) + sessiz yaptırım
 ```
 
-`vmd_guard.dll` (2.1): herhangi bir sürece inject/yükle — DllMain sessizce karar verir;
-VM ise exportlar "doğal" hata döner (`VMD_GateIsDown()`=1), süreç asla öldürülmez.
+`vmd_guard.dll` (2.1): herhangi bir sürece inject/yükle — ilk export çağrısında (DllMain
+hafif tutulur — loader-lock kuralı) karar koşar; VM ise exportlar "doğal" hata döner
+(`VMD_GateIsDown()`=1), süreç asla öldürülmez. **CI kanıtı** (Azure VM, gerçek koşum):
+`tests/host_inject.cpp` → vmd_host.exe NATİF konak LoadLibrary → `VMD_Check=2, VMD_GateIsDown=1`
+→ "DLL VM'de yüklendi, kapı KAPALI, karar verildi, süreç YAŞAR".
 
 ## Besleme protokolü (Parti döngüsü — 60.676 repo)
 
