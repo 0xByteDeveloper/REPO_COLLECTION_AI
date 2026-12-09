@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 20:20:02 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 20:30:18 (otomatik — her 10 dk)
 
 - **Taranan repo:** 9,076 / 70,864 (%12.8)
 - **Bekleyen:** 61,643
@@ -44,11 +44,11 @@
 
 ## Push döngüsü
 
-- ` create mode 100644 multiclient_guard/DEV/src/core/process_inspect.cpp`
-- ` create mode 100644 multiclient_guard/DEV/src/core/vm_detect.cpp`
-- ` create mode 100644 multiclient_guard/DEV/src/main.cpp`
-- ` create mode 100644 multiclient_guard/DEV/tools/make_test_pe.py`
-- ` create mode 100644 multiclient_guard/DEV/tools/unicorn_preview.py`
+- ` virtualmachine_detect/PROGRESS.md                  |      12 +-`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt |     387 +`
+- ` .../scripts/data/parti1_status.json                |       2 +-`
+- ` 21 files changed, 826 insertions(+), 1355577 deletions(-)`
+- ` create mode 100644 iso_windows_edit/izleyiciFinder/KULLANIM.txt`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
