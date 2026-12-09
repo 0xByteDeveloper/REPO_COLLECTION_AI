@@ -1,6 +1,15 @@
 {
- "total": 85036,
+ "total": 139209,
  "queries": [
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 548045,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:25"
+  },
   {
    "job": 26,
    "cat": "cheat",
@@ -72,6 +81,33 @@
    "total_count": 3617,
    "n": 500,
    "fetched_at": "2026-12-09 11:21"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "cheat provider",
+   "sort": "best",
+   "total_count": 52,
+   "n": 52,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 10903,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:15"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 5386,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:47"
   },
   {
    "job": 22,
@@ -258,6 +294,15 @@
    "fetched_at": "2026-12-09 11:18"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "trainer stars:1..10",
+   "sort": "best",
+   "total_count": 60456,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:35"
+  },
+  {
    "job": 23,
    "cat": "bypass",
    "q": "vanguard bypass",
@@ -274,6 +319,15 @@
    "total_count": 509,
    "n": 300,
    "fetched_at": "2026-12-09 01:26"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:101..1000",
+   "sort": "best",
+   "total_count": 923,
+   "n": 923,
+   "fetched_at": "2026-12-09 13:13"
   },
   {
    "job": 2,
@@ -375,6 +429,24 @@
    "fetched_at": "2026-12-09 02:35"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "trainer pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 199087,
+   "n": 99,
+   "fetched_at": "2026-12-09 13:36"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:11..100",
+   "sort": "best",
+   "total_count": 11312,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:20"
+  },
+  {
    "job": 7,
    "cat": "ai",
    "q": "neural anticheat",
@@ -382,6 +454,15 @@
    "total_count": 12,
    "n": 12,
    "fetched_at": "2026-12-08 21:06"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:C++",
+   "sort": "best",
+   "total_count": 16468,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:56"
   },
   {
    "job": 25,
@@ -402,6 +483,15 @@
    "fetched_at": "2026-12-08 21:01"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 8948,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:18"
+  },
+  {
    "job": 28,
    "cat": "anticheat",
    "q": "anticheat language:C",
@@ -409,6 +499,15 @@
    "total_count": 96,
    "n": 96,
    "fetched_at": "2026-12-09 11:44"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:HTML",
+   "sort": "best",
+   "total_count": 26216,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:04"
   },
   {
    "job": 21,
@@ -429,6 +528,15 @@
    "fetched_at": "2026-12-09 01:33"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:HTML",
+   "sort": "best",
+   "total_count": 87021,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:01"
+  },
+  {
    "job": 9,
    "cat": "hwid",
    "q": "machine id",
@@ -445,6 +553,15 @@
    "total_count": 3564,
    "n": 1000,
    "fetched_at": "2026-12-09 01:33"
+  },
+  {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass stars:1..10",
+   "sort": "best",
+   "total_count": 13718,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:28"
   },
   {
    "job": 22,
@@ -483,6 +600,15 @@
    "total_count": 4291,
    "n": 500,
    "fetched_at": "2026-12-09 01:21"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 387472,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:24"
   },
   {
    "job": 4,
@@ -570,6 +696,15 @@
    "fetched_at": "2026-12-09 10:11"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 9165,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:44"
+  },
+  {
    "job": 27,
    "cat": "cheat",
    "q": "logitech macro",
@@ -622,6 +757,33 @@
    "total_count": 8676,
    "n": 500,
    "fetched_at": "2026-12-08 23:54"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "trainer stars:11..100",
+   "sort": "best",
+   "total_count": 6534,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:36"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 10790,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:16"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:1..10",
+   "sort": "best",
+   "total_count": 145665,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:18"
   },
   {
    "job": 17,
@@ -696,6 +858,15 @@
    "fetched_at": "2026-12-09 11:17"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "undetected pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 5086,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:41"
+  },
+  {
    "job": 3,
    "cat": "bypass",
    "q": "driver mapper",
@@ -712,6 +883,24 @@
    "total_count": 25,
    "n": 25,
    "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 396,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:38"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 4222,
+   "n": 399,
+   "fetched_at": "2026-12-09 15:41"
   },
   {
    "job": 13,
@@ -741,6 +930,15 @@
    "fetched_at": "2026-12-09 11:34"
   },
   {
+   "job": 30,
+   "cat": "cheat",
+   "q": "rust cheat stars:0",
+   "sort": "best",
+   "total_count": 760,
+   "n": 299,
+   "fetched_at": "2026-12-09 12:43"
+  },
+  {
    "job": 7,
    "cat": "ai",
    "q": "machine learning anticheat",
@@ -757,6 +955,15 @@
    "total_count": 1595,
    "n": 500,
    "fetched_at": "2026-12-08 20:50"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "aob scan",
+   "sort": "best",
+   "total_count": 65,
+   "n": 65,
+   "fetched_at": "2026-12-09 12:46"
   },
   {
    "job": 20,
@@ -820,6 +1027,33 @@
    "total_count": 18222,
    "n": 500,
    "fetched_at": "2026-12-08 20:58"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp cheat stars:101..1000",
+   "sort": "best",
+   "total_count": 14,
+   "n": 14,
+   "fetched_at": "2026-12-09 12:32"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "rust script",
+   "sort": "best",
+   "total_count": 4349,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:43"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "vulnerable driver",
+   "sort": "best",
+   "total_count": 447,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:47"
   },
   {
    "job": 10,
@@ -901,6 +1135,15 @@
    "total_count": 3,
    "n": 3,
    "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 93201,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:25"
   },
   {
    "job": 7,
@@ -1004,6 +1247,15 @@
    "fetched_at": "2026-12-09 00:04"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "game overlay stars:0",
+   "sort": "best",
+   "total_count": 2225,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:35"
+  },
+  {
    "job": 19,
    "cat": "cheat",
    "q": "roblox executor pushed:2025-01-01..2025-12-31",
@@ -1049,6 +1301,15 @@
    "fetched_at": "2026-12-08 21:04"
   },
   {
+   "job": 30,
+   "cat": "cheat",
+   "q": "valorant spoofer",
+   "sort": "best",
+   "total_count": 110,
+   "n": 110,
+   "fetched_at": "2026-12-09 12:40"
+  },
+  {
    "job": 13,
    "cat": "cheat",
    "q": "minecraft hack client",
@@ -1083,6 +1344,15 @@
    "total_count": 3,
    "n": 3,
    "fetched_at": "2026-12-08 20:48"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "standoff 2 cheat",
+   "sort": "best",
+   "total_count": 68,
+   "n": 68,
+   "fetched_at": "2026-12-09 12:44"
   },
   {
    "job": 25,
@@ -1148,6 +1418,15 @@
    "fetched_at": "2026-12-09 11:37"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Java",
+   "sort": "best",
+   "total_count": 2232,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:52"
+  },
+  {
    "job": 20,
    "cat": "cheat",
    "q": "game hack language:Python",
@@ -1202,6 +1481,24 @@
    "fetched_at": "2026-12-09 02:39"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "overlay cheat stars:0",
+   "sort": "best",
+   "total_count": 501,
+   "n": 199,
+   "fetched_at": "2026-12-09 12:34"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat menu stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 1568,
+   "n": 199,
+   "fetched_at": "2026-12-09 15:48"
+  },
+  {
    "job": 20,
    "cat": "cheat",
    "q": "game hack stars:101..1000",
@@ -1211,6 +1508,15 @@
    "fetched_at": "2026-12-09 02:19"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "cheat menu pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 2765,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:39"
+  },
+  {
    "job": 16,
    "cat": "multiclient",
    "q": "multiclient pushed:>=2026-01-01",
@@ -1218,6 +1524,33 @@
    "total_count": 262,
    "n": 262,
    "fetched_at": "2026-12-09 01:28"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:>1000",
+   "sort": "best",
+   "total_count": 147,
+   "n": 147,
+   "fetched_at": "2026-12-09 13:13"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "game hacking tutorial",
+   "sort": "best",
+   "total_count": 98,
+   "n": 98,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 58644,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:29"
   },
   {
    "job": 22,
@@ -1269,6 +1602,15 @@
    "fetched_at": "2026-12-09 02:18"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "imgui overlay stars:0",
+   "sort": "best",
+   "total_count": 183,
+   "n": 182,
+   "fetched_at": "2026-12-09 12:36"
+  },
+  {
    "job": 22,
    "cat": "antidebug",
    "q": "anti-debug filename:README.md",
@@ -1278,6 +1620,24 @@
    "detail": 211,
    "basic": 0,
    "fetched_at": "2026-12-09 11:01"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "warzone cheat stars:0",
+   "sort": "best",
+   "total_count": 114,
+   "n": 114,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "memory scanner",
+   "sort": "best",
+   "total_count": 806,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:48"
   },
   {
    "job": 21,
@@ -1336,6 +1696,24 @@
    "fetched_at": "2026-12-09 01:15"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat stars:0",
+   "sort": "best",
+   "total_count": 423,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:36"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "division cheat stars:0",
+   "sort": "best",
+   "total_count": 31,
+   "n": 31,
+   "fetched_at": "2026-12-09 12:43"
+  },
+  {
    "job": 4,
    "cat": "hwid",
    "q": "hwid unban",
@@ -1354,6 +1732,15 @@
    "detail": 205,
    "basic": 0,
    "fetched_at": "2026-12-09 10:39"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 8082,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:19"
   },
   {
    "job": 19,
@@ -1381,6 +1768,15 @@
    "total_count": 897,
    "n": 300,
    "fetched_at": "2026-12-09 11:24"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 2362,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:23"
   },
   {
    "job": 1,
@@ -1486,6 +1882,15 @@
    "fetched_at": "2026-12-09 11:45"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Go",
+   "sort": "best",
+   "total_count": 394,
+   "n": 393,
+   "fetched_at": "2026-12-09 13:52"
+  },
+  {
    "job": 19,
    "cat": "cheat",
    "q": "roblox script pushed:2024-01-01..2024-12-31",
@@ -1551,6 +1956,15 @@
    "fetched_at": "2026-12-09 10:29"
   },
   {
+   "job": 35,
+   "cat": "bypass",
+   "q": "bypass stars:0 language:C++",
+   "sort": "best",
+   "total_count": 698,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:07"
+  },
+  {
    "job": 12,
    "cat": "hwid",
    "q": "topic:hwid-spoofer",
@@ -1591,6 +2005,15 @@
    "fetched_at": "2026-12-09 11:16"
   },
   {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass stars:0",
+   "sort": "best",
+   "total_count": 30038,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:26"
+  },
+  {
    "job": 28,
    "cat": "cheat",
    "q": "user:ufrisk",
@@ -1598,6 +2021,15 @@
    "total_count": 24,
    "n": 24,
    "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 71274,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:15"
   },
   {
    "job": 19,
@@ -1679,6 +2111,15 @@
    "total_count": 247,
    "n": 247,
    "fetched_at": "2026-12-09 02:34"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "battlefield cheat stars:0",
+   "sort": "best",
+   "total_count": 141,
+   "n": 141,
+   "fetched_at": "2026-12-09 12:42"
   },
   {
    "job": 21,
@@ -1829,6 +2270,15 @@
    "fetched_at": "2026-12-09 10:56"
   },
   {
+   "job": 30,
+   "cat": "cheat",
+   "q": "tarkov cheat stars:0",
+   "sort": "best",
+   "total_count": 44,
+   "n": 44,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
    "job": 6,
    "cat": "game",
    "q": "csgo anticheat",
@@ -1836,6 +2286,15 @@
    "total_count": 32,
    "n": 32,
    "fetched_at": "2026-12-08 21:04"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "arma 3 cheat",
+   "sort": "best",
+   "total_count": 20,
+   "n": 20,
+   "fetched_at": "2026-12-09 12:43"
   },
   {
    "job": 17,
@@ -1883,6 +2342,15 @@
    "fetched_at": "2026-12-09 11:35"
   },
   {
+   "job": 30,
+   "cat": "cheat",
+   "q": "gta 5 mod menu stars:0",
+   "sort": "best",
+   "total_count": 189,
+   "n": 189,
+   "fetched_at": "2026-12-09 12:44"
+  },
+  {
    "job": 23,
    "cat": "cheat",
    "q": "aimbot stars:>1000",
@@ -1908,6 +2376,15 @@
    "total_count": 13,
    "n": 13,
    "fetched_at": "2026-12-08 21:05"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 48474,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:30"
   },
   {
    "job": 28,
@@ -1953,6 +2430,15 @@
    "total_count": 76,
    "n": 76,
    "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:0",
+   "sort": "best",
+   "total_count": 875125,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:17"
   },
   {
    "job": 22,
@@ -2083,6 +2569,15 @@
    "fetched_at": "2026-12-09 01:46"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "injector stars:1..10",
+   "sort": "best",
+   "total_count": 10930,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:38"
+  },
+  {
    "job": 23,
    "cat": "cheat",
    "q": "dll injector stars:0",
@@ -2108,6 +2603,15 @@
    "total_count": 5126,
    "n": 500,
    "fetched_at": "2026-12-08 23:57"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "injector stars:0 language:C++",
+   "sort": "best",
+   "total_count": 1529,
+   "n": 399,
+   "fetched_at": "2026-12-09 14:08"
   },
   {
    "job": 24,
@@ -2144,6 +2648,15 @@
    "total_count": 872,
    "n": 500,
    "fetched_at": "2026-12-09 11:21"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "injector stars:11..100",
+   "sort": "best",
+   "total_count": 2201,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:39"
   },
   {
    "job": 27,
@@ -2254,6 +2767,15 @@
    "fetched_at": "2026-12-09 01:30"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 9420,
+   "n": 299,
+   "fetched_at": "2026-12-09 14:22"
+  },
+  {
    "job": 13,
    "cat": "cheat",
    "q": "arma cheat",
@@ -2283,6 +2805,15 @@
    "fetched_at": "2026-12-09 10:14"
   },
   {
+   "job": 31,
+   "cat": "hwid",
+   "q": "spoofer source code",
+   "sort": "best",
+   "total_count": 62,
+   "n": 62,
+   "fetched_at": "2026-12-09 12:52"
+  },
+  {
    "job": 24,
    "cat": "cheat",
    "q": "wallhack pushed:2024-01-01..2024-12-31",
@@ -2290,6 +2821,15 @@
    "total_count": 96,
    "n": 96,
    "fetched_at": "2026-12-09 11:23"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat stars:1..10",
+   "sort": "best",
+   "total_count": 355,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:37"
   },
   {
    "job": 27,
@@ -2357,6 +2897,15 @@
    "fetched_at": "2026-12-09 11:45"
   },
   {
+   "job": 30,
+   "cat": "cheat",
+   "q": "fortnite aimbot",
+   "sort": "best",
+   "total_count": 282,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:41"
+  },
+  {
    "job": 23,
    "cat": "cheat",
    "q": "esp cheat",
@@ -2411,6 +2960,15 @@
    "fetched_at": "2026-12-09 00:07"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:101..1000",
+   "sort": "best",
+   "total_count": 2098,
+   "n": 899,
+   "fetched_at": "2026-12-09 13:21"
+  },
+  {
    "job": 14,
    "cat": "anticheat",
    "q": "vanguard",
@@ -2418,6 +2976,24 @@
    "total_count": 7839,
    "n": 200,
    "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "valorant cheat stars:0",
+   "sort": "best",
+   "total_count": 524,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:40"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "menu mod gta",
+   "sort": "best",
+   "total_count": 652,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:40"
   },
   {
    "job": 15,
@@ -2456,6 +3032,33 @@
    "total_count": 3785,
    "n": 500,
    "fetched_at": "2026-12-09 01:22"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "free fire cheat",
+   "sort": "best",
+   "total_count": 99,
+   "n": 99,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "cheat menu",
+   "sort": "best",
+   "total_count": 3190,
+   "n": 500,
+   "fetched_at": "2026-12-09 12:38"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "pattern scan",
+   "sort": "best",
+   "total_count": 2877,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:46"
   },
   {
    "job": 28,
@@ -2498,6 +3101,15 @@
    "fetched_at": "2026-12-09 02:19"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:Python",
+   "sort": "best",
+   "total_count": 69074,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:03"
+  },
+  {
    "job": 12,
    "cat": "anticheat",
    "q": "topic:anticheat pushed:>=2024-01-01",
@@ -2514,6 +3126,24 @@
    "total_count": 18011,
    "n": 500,
    "fetched_at": "2026-12-09 02:01"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 6279,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:22"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "mobile legends cheat",
+   "sort": "best",
+   "total_count": 16,
+   "n": 16,
+   "fetched_at": "2026-12-09 12:44"
   },
   {
    "job": 25,
@@ -2559,6 +3189,24 @@
    "total_count": 570,
    "n": 300,
    "fetched_at": "2026-12-09 00:02"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "hooking library",
+   "sort": "best",
+   "total_count": 4341,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "overwatch cheat stars:0",
+   "sort": "best",
+   "total_count": 47,
+   "n": 47,
+   "fetched_at": "2026-12-09 12:42"
   },
   {
    "job": 8,
@@ -2615,6 +3263,15 @@
    "total_count": 1276,
    "n": 500,
    "fetched_at": "2026-12-09 01:34"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:JavaScript",
+   "sort": "best",
+   "total_count": 23435,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:02"
   },
   {
    "job": 28,
@@ -2682,6 +3339,15 @@
    "fetched_at": "2026-12-08 21:04"
   },
   {
+   "job": 31,
+   "cat": "bypass",
+   "q": "ac bypass",
+   "sort": "best",
+   "total_count": 527,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
    "job": 3,
    "cat": "bypass",
    "q": "anticheat bypass",
@@ -2689,6 +3355,15 @@
    "total_count": 229,
    "n": 229,
    "fetched_at": "2026-12-08 20:52"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:11..100",
+   "sort": "best",
+   "total_count": 3739,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:11"
   },
   {
    "job": 23,
@@ -2772,6 +3447,24 @@
    "fetched_at": "2026-12-09 11:35"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat language:Lua stars:1..10",
+   "sort": "best",
+   "total_count": 445,
+   "n": 445,
+   "fetched_at": "2026-12-09 14:11"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "apex legends cheat stars:0",
+   "sort": "best",
+   "total_count": 103,
+   "n": 103,
+   "fetched_at": "2026-12-09 12:40"
+  },
+  {
    "job": 27,
    "cat": "cheat",
    "q": "hvh cheat",
@@ -2817,6 +3510,15 @@
    "fetched_at": "2026-12-08 20:58"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:1..10",
+   "sort": "best",
+   "total_count": 23280,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:10"
+  },
+  {
    "job": 20,
    "cat": "cheat",
    "q": "mod menu stars:0",
@@ -2835,6 +3537,15 @@
    "fetched_at": "2026-12-08 23:50"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:PHP",
+   "sort": "best",
+   "total_count": 1523,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:04"
+  },
+  {
    "job": 13,
    "cat": "cheat",
    "q": "cs2 cheat",
@@ -2842,6 +3553,33 @@
    "total_count": 1239,
    "n": 300,
    "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:>1000",
+   "sort": "best",
+   "total_count": 411,
+   "n": 411,
+   "fetched_at": "2026-12-09 13:22"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:Python",
+   "sort": "best",
+   "total_count": 132742,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:54"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 8171,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:21"
   },
   {
    "job": 9,
@@ -2862,6 +3600,15 @@
    "fetched_at": "2026-12-09 11:32"
   },
   {
+   "job": 31,
+   "cat": "cheat",
+   "q": "game reversing",
+   "sort": "best",
+   "total_count": 2471,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
    "job": 20,
    "cat": "cheat",
    "q": "mod menu pushed:>=2026-01-01",
@@ -2869,6 +3616,15 @@
    "total_count": 7090,
    "n": 300,
    "fetched_at": "2026-12-09 02:06"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "ring0",
+   "sort": "best",
+   "total_count": 228,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:47"
   },
   {
    "job": 12,
@@ -2900,6 +3656,15 @@
    "fetched_at": "2026-12-09 00:04"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "game cheat pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 2386,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:42"
+  },
+  {
    "job": 22,
    "cat": "multiclient",
    "q": "duplicate login filename:README.md",
@@ -2922,6 +3687,15 @@
    "fetched_at": "2026-12-09 11:07"
   },
   {
+   "job": 31,
+   "cat": "cheat",
+   "q": "cheat base stars:0",
+   "sort": "best",
+   "total_count": 1419,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
    "job": 28,
    "cat": "cheat",
    "q": "user:dyang886",
@@ -2929,6 +3703,15 @@
    "total_count": 4,
    "n": 4,
    "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "warzone aimbot",
+   "sort": "best",
+   "total_count": 74,
+   "n": 74,
+   "fetched_at": "2026-12-09 12:42"
   },
   {
    "job": 23,
@@ -2951,6 +3734,15 @@
    "fetched_at": "2026-12-09 11:09"
   },
   {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass stars:11..100",
+   "sort": "best",
+   "total_count": 3222,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:30"
+  },
+  {
    "job": 6,
    "cat": "game",
    "q": "topic:minecraft-anticheat",
@@ -2967,6 +3759,15 @@
    "total_count": 216,
    "n": 216,
    "fetched_at": "2026-12-09 00:06"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 48176,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:17"
   },
   {
    "job": 13,
@@ -3032,6 +3833,15 @@
    "fetched_at": "2026-12-09 02:24"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 59488,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:14"
+  },
+  {
    "job": 28,
    "cat": "bypass",
    "q": "user:ekknod",
@@ -3039,6 +3849,15 @@
    "total_count": 32,
    "n": 32,
    "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:HTML",
+   "sort": "best",
+   "total_count": 14423,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:51"
   },
   {
    "job": 26,
@@ -3066,6 +3885,15 @@
    "total_count": 1066,
    "n": 500,
    "fetched_at": "2026-12-09 11:19"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "pattern scanner",
+   "sort": "best",
+   "total_count": 1384,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:46"
   },
   {
    "job": 11,
@@ -3104,6 +3932,15 @@
    "fetched_at": "2026-12-08 20:56"
   },
   {
+   "job": 31,
+   "cat": "cheat",
+   "q": "vmt hook",
+   "sort": "best",
+   "total_count": 51,
+   "n": 51,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
    "job": 11,
    "cat": "vmdetect",
    "q": "vm detection language:Rust",
@@ -3111,6 +3948,15 @@
    "total_count": 11,
    "n": 11,
    "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "pubg esp",
+   "sort": "best",
+   "total_count": 334,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:41"
   },
   {
    "job": 26,
@@ -3174,6 +4020,15 @@
    "total_count": 1023,
    "n": 500,
    "fetched_at": "2026-12-09 02:16"
+  },
+  {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass stars:101..1000",
+   "sort": "best",
+   "total_count": 923,
+   "n": 923,
+   "fetched_at": "2026-12-09 13:31"
   },
   {
    "job": 19,
@@ -3284,6 +4139,15 @@
    "fetched_at": "2026-12-09 01:58"
   },
   {
+   "job": 31,
+   "cat": "cheat",
+   "q": "detour hook",
+   "sort": "best",
+   "total_count": 202,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
    "job": 22,
    "cat": "cheat",
    "q": "pcileech filename:README.md",
@@ -3315,6 +4179,24 @@
    "fetched_at": "2026-12-08 23:55"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:JavaScript",
+   "sort": "best",
+   "total_count": 5070,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:46"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "imgui overlay",
+   "sort": "best",
+   "total_count": 399,
+   "n": 299,
+   "fetched_at": "2026-12-09 12:35"
+  },
+  {
    "job": 24,
    "cat": "cheat",
    "q": "triggerbot pushed:>=2025-01-01",
@@ -3322,6 +4204,15 @@
    "total_count": 1301,
    "n": 200,
    "fetched_at": "2026-12-09 11:23"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:Lua",
+   "sort": "best",
+   "total_count": 1516,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:57"
   },
   {
    "job": 21,
@@ -3351,6 +4242,15 @@
    "fetched_at": "2026-12-09 00:03"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "external esp language:C++",
+   "sort": "best",
+   "total_count": 1155,
+   "n": 199,
+   "fetched_at": "2026-12-09 12:33"
+  },
+  {
    "job": 23,
    "cat": "cheat",
    "q": "undetected cheat pushed:>=2026-01-01",
@@ -3369,6 +4269,15 @@
    "fetched_at": "2026-12-08 21:07"
   },
   {
+   "job": 30,
+   "cat": "cheat",
+   "q": "fortnite cheat stars:0",
+   "sort": "best",
+   "total_count": 459,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:41"
+  },
+  {
    "job": 17,
    "cat": "cheat",
    "q": "game cheat language:Java",
@@ -3376,6 +4285,15 @@
    "total_count": 214,
    "n": 214,
    "fetched_at": "2026-12-09 01:29"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "trainer stars:0",
+   "sort": "best",
+   "total_count": 266245,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:34"
   },
   {
    "job": 22,
@@ -3387,6 +4305,15 @@
    "detail": 0,
    "basic": 212,
    "fetched_at": "2026-12-09 11:11"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:PHP",
+   "sort": "best",
+   "total_count": 7551,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:58"
   },
   {
    "job": 1,
@@ -3479,6 +4406,15 @@
    "fetched_at": "2026-12-09 02:27"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 48033,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:31"
+  },
+  {
    "job": 15,
    "cat": "anticheat",
    "q": "anticheat stars:0",
@@ -3486,6 +4422,24 @@
    "total_count": 2484,
    "n": 500,
    "fetched_at": "2026-12-09 01:21"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "driver mapper",
+   "sort": "best",
+   "total_count": 1986,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:46"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat language:C++",
+   "sort": "best",
+   "total_count": 462,
+   "n": 462,
+   "fetched_at": "2026-12-09 12:37"
   },
   {
    "job": 27,
@@ -3607,6 +4561,15 @@
    "fetched_at": "2026-12-09 01:58"
   },
   {
+   "job": 36,
+   "cat": "hwid",
+   "q": "spoofer stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 6870,
+   "n": 98,
+   "fetched_at": "2026-12-09 15:48"
+  },
+  {
    "job": 23,
    "cat": "anticheat",
    "q": "kernel anticheat",
@@ -3636,6 +4599,24 @@
    "fetched_at": "2026-12-09 11:43"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 28917,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:37"
+  },
+  {
+   "job": 35,
+   "cat": "bypass",
+   "q": "bypass stars:0 language:JavaScript",
+   "sort": "best",
+   "total_count": 3044,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:06"
+  },
+  {
    "job": 11,
    "cat": "anticheat",
    "q": "anticheat language:Go",
@@ -3656,6 +4637,15 @@
    "fetched_at": "2026-12-09 10:59"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "hack menu stars:0",
+   "sort": "best",
+   "total_count": 1393,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:39"
+  },
+  {
    "job": 17,
    "cat": "hwid",
    "q": "topic:hwid",
@@ -3663,6 +4653,15 @@
    "total_count": 211,
    "n": 211,
    "fetched_at": "2026-12-09 01:30"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "gta v cheat",
+   "sort": "best",
+   "total_count": 114,
+   "n": 114,
+   "fetched_at": "2026-12-09 12:44"
   },
   {
    "job": 10,
@@ -3681,6 +4680,15 @@
    "total_count": 2289,
    "n": 399,
    "fetched_at": "2026-12-08 20:52"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp hack stars:1..10",
+   "sort": "best",
+   "total_count": 741,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:33"
   },
   {
    "job": 16,
@@ -3741,6 +4749,15 @@
    "fetched_at": "2026-12-09 11:40"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 166533,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:34"
+  },
+  {
    "job": 16,
    "cat": "hwid",
    "q": "spoofer pushed:>=2026-01-01",
@@ -3757,6 +4774,15 @@
    "total_count": 51,
    "n": 50,
    "fetched_at": "2026-12-09 02:24"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "pointer scan",
+   "sort": "best",
+   "total_count": 124,
+   "n": 124,
+   "fetched_at": "2026-12-09 12:49"
   },
   {
    "job": 25,
@@ -3851,6 +4877,33 @@
    "fetched_at": "2026-12-09 11:35"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat engine stars:0",
+   "sort": "best",
+   "total_count": 2023,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:42"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 439548,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:24"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "undetected stars:0",
+   "sort": "best",
+   "total_count": 4608,
+   "n": 699,
+   "fetched_at": "2026-12-09 13:40"
+  },
+  {
    "job": 18,
    "cat": "cheat",
    "q": "game hack pushed:2021-01-01..2021-12-31",
@@ -3867,6 +4920,15 @@
    "total_count": 1736,
    "n": 300,
    "fetched_at": "2026-12-09 02:28"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp overlay stars:0",
+   "sort": "best",
+   "total_count": 755,
+   "n": 299,
+   "fetched_at": "2026-12-09 12:34"
   },
   {
    "job": 28,
@@ -3986,6 +5048,24 @@
    "fetched_at": "2026-12-09 11:45"
   },
   {
+   "job": 35,
+   "cat": "bypass",
+   "q": "bypass stars:0 language:Java",
+   "sort": "best",
+   "total_count": 540,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:07"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:JavaScript",
+   "sort": "best",
+   "total_count": 125503,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:53"
+  },
+  {
    "job": 21,
    "cat": "cheat",
    "q": "pubg cheat pushed:>=2025-06-01",
@@ -4015,6 +5095,15 @@
    "fetched_at": "2026-12-09 11:09"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Lua",
+   "sort": "best",
+   "total_count": 1572,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:47"
+  },
+  {
    "job": 2,
    "cat": "anticheat",
    "q": "anticheat stars:1..10",
@@ -4024,6 +5113,15 @@
    "fetched_at": "2026-12-08 20:47"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 5502,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:46"
+  },
+  {
    "job": 25,
    "cat": "cheat",
    "q": "script hub stars:0 pushed:>=2025-01-01",
@@ -4031,6 +5129,24 @@
    "total_count": 8419,
    "n": 300,
    "fetched_at": "2026-12-09 11:31"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "aimbot pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 516,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:43"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "offsets game",
+   "sort": "best",
+   "total_count": 264,
+   "n": 264,
+   "fetched_at": "2026-12-09 12:45"
   },
   {
    "job": 11,
@@ -4067,6 +5183,24 @@
    "total_count": 127,
    "n": 127,
    "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 36,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 21148,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:38"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "cold war cheat",
+   "sort": "best",
+   "total_count": 8,
+   "n": 8,
+   "fetched_at": "2026-12-09 12:42"
   },
   {
    "job": 8,
@@ -4152,6 +5286,15 @@
    "fetched_at": "2026-12-09 01:13"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "cheat menu stars:0",
+   "sort": "best",
+   "total_count": 2248,
+   "n": 299,
+   "fetched_at": "2026-12-09 12:39"
+  },
+  {
    "job": 22,
    "cat": "antidebug",
    "q": "vmprotect filename:README.md",
@@ -4199,6 +5342,24 @@
    "total_count": 235,
    "n": 200,
    "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "memory editor",
+   "sort": "best",
+   "total_count": 1090,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:48"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "cheat base",
+   "sort": "best",
+   "total_count": 2276,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:49"
   },
   {
    "job": 22,
@@ -4293,6 +5454,15 @@
    "fetched_at": "2026-12-09 11:27"
   },
   {
+   "job": 31,
+   "cat": "cheat",
+   "q": "sig scanner",
+   "sort": "best",
+   "total_count": 720,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
    "job": 23,
    "cat": "cheat",
    "q": "manual mapper",
@@ -4318,6 +5488,15 @@
    "total_count": 27,
    "n": 27,
    "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "memory scanner stars:0",
+   "sort": "best",
+   "total_count": 473,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:48"
   },
   {
    "job": 20,
@@ -4367,6 +5546,15 @@
    "fetched_at": "2026-12-09 11:10"
   },
   {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:TypeScript",
+   "sort": "best",
+   "total_count": 3331,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:51"
+  },
+  {
    "job": 28,
    "cat": "cheat",
    "q": "aimbot language:Lua",
@@ -4394,6 +5582,15 @@
    "fetched_at": "2026-12-09 01:27"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp cheat pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 39,
+   "n": 39,
+   "fetched_at": "2026-12-09 12:32"
+  },
+  {
    "job": 7,
    "cat": "ai",
    "q": "ai anticheat",
@@ -4401,6 +5598,24 @@
    "total_count": 84,
    "n": 84,
    "fetched_at": "2026-12-08 21:06"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "modern warfare cheat",
+   "sort": "best",
+   "total_count": 72,
+   "n": 72,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat language:Rust",
+   "sort": "best",
+   "total_count": 18,
+   "n": 18,
+   "fetched_at": "2026-12-09 12:37"
   },
   {
    "job": 26,
@@ -4484,6 +5699,15 @@
    "fetched_at": "2026-12-08 23:51"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp cheat pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 12,
+   "n": 12,
+   "fetched_at": "2026-12-09 12:33"
+  },
+  {
    "job": 21,
    "cat": "cheat",
    "q": "csgo cheat language:C++",
@@ -4531,6 +5755,15 @@
    "fetched_at": "2026-12-09 11:35"
   },
   {
+   "job": 30,
+   "cat": "cheat",
+   "q": "pubg cheat stars:0",
+   "sort": "best",
+   "total_count": 162,
+   "n": 162,
+   "fetched_at": "2026-12-09 12:41"
+  },
+  {
    "job": 28,
    "cat": "anticheat",
    "q": "strafe anticheat",
@@ -4565,6 +5798,15 @@
    "total_count": 739,
    "n": 500,
    "fetched_at": "2026-12-09 01:10"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:PHP",
+   "sort": "best",
+   "total_count": 380,
+   "n": 380,
+   "fetched_at": "2026-12-09 13:48"
   },
   {
    "job": 28,
@@ -4668,6 +5910,15 @@
    "fetched_at": "2026-12-09 11:26"
   },
   {
+   "job": 30,
+   "cat": "cheat",
+   "q": "call of duty mobile cheat",
+   "sort": "best",
+   "total_count": 4,
+   "n": 4,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
    "job": 3,
    "cat": "bypass",
    "q": "anti-cheat bypass",
@@ -4740,6 +5991,15 @@
    "fetched_at": "2026-12-09 11:17"
   },
   {
+   "job": 31,
+   "cat": "bypass",
+   "q": "be bypass",
+   "sort": "best",
+   "total_count": 1070,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
    "job": 26,
    "cat": "cheat",
    "q": "topic:game-hacks",
@@ -4756,6 +6016,15 @@
    "total_count": 5615,
    "n": 500,
    "fetched_at": "2026-12-08 23:58"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 77961,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:26"
   },
   {
    "job": 22,
@@ -4821,6 +6090,15 @@
    "total_count": 197,
    "n": 197,
    "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 13939,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:33"
   },
   {
    "job": 15,
@@ -4895,6 +6173,24 @@
    "fetched_at": "2026-12-09 01:16"
   },
   {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 31343,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:33"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "vulnerable driver list",
+   "sort": "best",
+   "total_count": 9,
+   "n": 9,
+   "fetched_at": "2026-12-09 12:47"
+  },
+  {
    "job": 27,
    "cat": "cheat",
    "q": "antiaim",
@@ -4940,6 +6236,15 @@
    "fetched_at": "2026-12-09 01:30"
   },
   {
+   "job": 31,
+   "cat": "cheat",
+   "q": "ring 0 cheat",
+   "sort": "best",
+   "total_count": 14,
+   "n": 14,
+   "fetched_at": "2026-12-09 12:47"
+  },
+  {
    "job": 26,
    "cat": "cheat",
    "q": "topic:fivem",
@@ -4965,6 +6270,24 @@
    "total_count": 3,
    "n": 3,
    "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:C",
+   "sort": "best",
+   "total_count": 750,
+   "n": 750,
+   "fetched_at": "2026-12-09 13:49"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp cheat pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 20,
+   "n": 20,
+   "fetched_at": "2026-12-09 12:32"
   },
   {
    "job": 5,
@@ -4994,6 +6317,15 @@
    "fetched_at": "2026-12-08 21:05"
   },
   {
+   "job": 31,
+   "cat": "hwid",
+   "q": "spoofer source",
+   "sort": "best",
+   "total_count": 386,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:52"
+  },
+  {
    "job": 22,
    "cat": "cheat",
    "q": "fivem script filename:README.md",
@@ -5003,6 +6335,24 @@
    "detail": 0,
    "basic": 256,
    "fetched_at": "2026-12-09 11:13"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "game hack stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 3303,
+   "n": 599,
+   "fetched_at": "2026-12-09 15:48"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 12518,
+   "n": 899,
+   "fetched_at": "2026-12-09 15:40"
   },
   {
    "job": 27,
@@ -5066,6 +6416,24 @@
    "total_count": 57,
    "n": 57,
    "fetched_at": "2026-12-09 01:18"
+  },
+  {
+   "job": 36,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 2734,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:39"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 71430,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:27"
   },
   {
    "job": 10,
@@ -5223,6 +6591,15 @@
    "fetched_at": "2026-12-09 11:23"
   },
   {
+   "job": 31,
+   "cat": "cheat",
+   "q": "offset scraper",
+   "sort": "best",
+   "total_count": 8,
+   "n": 8,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
    "job": 3,
    "cat": "bypass",
    "q": "battleye",
@@ -5279,6 +6656,15 @@
    "fetched_at": "2026-12-08 20:56"
   },
   {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:0",
+   "sort": "best",
+   "total_count": 95801,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:09"
+  },
+  {
    "job": 24,
    "cat": "cheat",
    "q": "wallhack stars:11..100",
@@ -5295,6 +6681,42 @@
    "total_count": 207,
    "n": 207,
    "fetched_at": "2026-12-09 11:29"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "signature scan",
+   "sort": "best",
+   "total_count": 1137,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "hack menu",
+   "sort": "best",
+   "total_count": 1969,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:39"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "injector stars:0",
+   "sort": "best",
+   "total_count": 22352,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:37"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:C",
+   "sort": "best",
+   "total_count": 8229,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:59"
   },
   {
    "job": 10,
@@ -5317,6 +6739,24 @@
    "fetched_at": "2026-12-09 11:15"
   },
   {
+   "job": 36,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 23713,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:36"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat language:JavaScript stars:1..10",
+   "sort": "best",
+   "total_count": 1484,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:10"
+  },
+  {
    "job": 27,
    "cat": "cheat",
    "q": "farming bot",
@@ -5333,6 +6773,15 @@
    "total_count": 243,
    "n": 243,
    "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "minhook",
+   "sort": "best",
+   "total_count": 341,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:51"
   },
   {
    "job": 25,
@@ -5369,6 +6818,15 @@
    "total_count": 40,
    "n": 40,
    "fetched_at": "2026-12-08 20:51"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "injector stars:0 language:C#",
+   "sort": "best",
+   "total_count": 1150,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:08"
   },
   {
    "job": 12,
@@ -5481,6 +6939,15 @@
    "fetched_at": "2026-12-09 01:26"
   },
   {
+   "job": 31,
+   "cat": "cheat",
+   "q": "kernel bypass",
+   "sort": "best",
+   "total_count": 576,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:47"
+  },
+  {
    "job": 26,
    "cat": "cheat",
    "q": "topic:anticheat-bypass",
@@ -5553,6 +7020,15 @@
    "fetched_at": "2026-12-09 11:18"
   },
   {
+   "job": 35,
+   "cat": "bypass",
+   "q": "bypass stars:0 language:Python",
+   "sort": "best",
+   "total_count": 5799,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:05"
+  },
+  {
    "job": 28,
    "cat": "cheat",
    "q": "user:R3nzTheCodeGOD",
@@ -5600,6 +7076,15 @@
    "fetched_at": "2026-12-09 02:07"
   },
   {
+   "job": 29,
+   "cat": "cheat",
+   "q": "external esp language:Python",
+   "sort": "best",
+   "total_count": 104,
+   "n": 104,
+   "fetched_at": "2026-12-09 12:33"
+  },
+  {
    "job": 26,
    "cat": "cheat",
    "q": "topic:game-cheating",
@@ -5607,21 +7092,35 @@
    "total_count": 29,
    "n": 29,
    "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "cheat source",
+   "sort": "best",
+   "total_count": 1889,
+   "n": 199,
+   "fetched_at": "2026-12-09 12:49"
   }
  ],
  "generated": null,
- "note": "GitHub dosya boyut siniri nedeniyle tam veri seti parcalara bolunmustur: multiclient_guard_data_part01..02.json. Parcalarin birlesimi = tam veri seti. Lokal tam kopya: download/multiclient_guard_data.json",
+ "note": "GitHub dosya boyut siniri nedeniyle tam veri seti parcalara bolunmustur: multiclient_guard_data_part01..03.json. Parcalarin birlesimi = tam veri seti. Lokal tam kopya: download/multiclient_guard_data.json",
  "schema": "her repo kaydi: id, name, full_name, desc, stars, lang, pushed, topics, cats, qs, dom, ai",
  "parts": [
   {
    "file": "multiclient_guard_data_part01.json",
-   "repos": 44988,
-   "bytes": 25351930
+   "repos": 45274,
+   "bytes": 25360445
   },
   {
    "file": "multiclient_guard_data_part02.json",
-   "repos": 40048,
-   "bytes": 21010208
+   "repos": 51246,
+   "bytes": 25602870
+  },
+  {
+   "file": "multiclient_guard_data_part03.json",
+   "repos": 42689,
+   "bytes": 21025277
   }
  ]
 }
