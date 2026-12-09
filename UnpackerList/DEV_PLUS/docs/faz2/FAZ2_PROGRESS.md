@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 16:42:07 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 16:52:37 (otomatik — her 10 dk)
 
 - **Taranan repo:** 8,499 / 70,864 (%12.0)
 - **Bekleyen:** 62,271
@@ -44,11 +44,11 @@
 
 ## Push döngüsü
 
-- ` virtualmachine_detect/scripts/push_loop.sh         |      4 +-`
-- ` 38 files changed, 120056 insertions(+), 110389 deletions(-)`
-- ` create mode 100644 virtualmachine_detect/parti2_report.md`
-- ` create mode 100644 virtualmachine_detect/scripts/build_parti2_report.py`
-- ` create mode 100644 virtualmachine_detect/scripts/msvc_macro_fix.py`
+- ` .../DEV/src/metrics/family_processes.cpp           |      4 +-`
+- ` virtualmachine_detect/PROGRESS.md                  |     14 +-`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt |    324 +`
+- ` .../scripts/data/parti1_status.json                |      2 +-`
+- ` 19 files changed, 258919 insertions(+), 169575 deletions(-)`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
