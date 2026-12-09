@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 21:00:56 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-09 21:11:15 (otomatik — her 10 dk)
 
 - **Taranan repo:** 9,239 / 70,864 (%13.0)
 - **Bekleyen:** 61,479
@@ -44,11 +44,11 @@
 
 ## Push döngüsü
 
-- ` create mode 100644 virtualmachine_detect/livestep/third_party/include/unicorn/x86.h`
-- ` create mode 100755 virtualmachine_detect/livestep/third_party/lib/libcapstone.so`
-- ` create mode 100755 virtualmachine_detect/livestep/third_party/lib/libcapstone.so.5`
-- ` create mode 100755 virtualmachine_detect/livestep/third_party/lib/libunicorn.so`
-- ` create mode 100755 virtualmachine_detect/livestep/third_party/lib/libunicorn.so.2`
+- ` create mode 100644 iso_windows_edit/izleyiciFinder/docs/ARASTIRMA_svchost_ms_baglantilari.md`
+- ` create mode 100644 iso_windows_edit/izleyiciFinder/src/msip.cpp`
+- ` create mode 100644 multiclient_guard/ANALYSIS/batch1_stats.md`
+- ` create mode 100644 multiclient_guard/ANALYSIS/knowledge_base.json`
+- ` create mode 100644 multiclient_guard/ANALYSIS/learnings.md`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
