@@ -20,6 +20,11 @@ static void print_help() {
         "  x5 katmanlar: başlangıç (Run/klasör/Winlogon hijack), WMI gizli abonelikleri,\n"
         "  GDID/reklam kimliği + adli depolar (Amcache/ShimCache/Prefetch/Activities),\n"
         "  MS/Google port bankası ve IP aileleri.\n"
+        "  x6 ALTYAPI katmanı: paket yakalama (wireshark sınıfı: npcap/netsh trace/pktmon),\n"
+        "  kernel minifilterler + DB-dışı alarm, MDM/Azure AD kaydı, DLL enjeksiyon\n"
+        "  kanalları (AppInit/LSA/yazdırma), DNS (NRPT/DoH/WPAD), olay yönlendirme\n"
+        "  (WEC/Sysmon), MITM kök sertifikaları + GDID sınıfı 17 kimlik + 43 port +\n"
+        "  22 üçüncü-parti telemetri ailesi.\n"
         "\nKOMUTLAR\n"
         "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
         "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
@@ -30,6 +35,10 @@ static void print_help() {
         "                         vektörüne karşı — x3.3)\n"
         "  izle [--sn N]          canlı ağ izleme: bağlantıları sınıflandır (TELEMETRİ/\n"
         "                         NCSI/LLMNR/CRL/BİLİNMİYEN) — svchost atfıyla\n"
+        "  dogrula [--demo|--temiz]  x6: GOD döngüsünü KİLİTLE — kapat --uygula sonrası\n"
+        "                         kalıp kalmadığını denetler: kalan kan emiciler modül\n"
+        "                         modül listelenir + hosts engel sayısı + geri açılma\n"
+        "                         tespiti (exit 0 = GOD, 1 = açık kan emici kaldı)\n"
         "  atama                  PID → svchost servisleri haritası (x3.3: hangi svchost\n"
         "                         hangi servisi taşıyor, hangisi MS'ye bağlanıyor)\n"
         "  bekci kur|calis        WU geri açılma bekçisi: kur → 60 sn'de bir görev;\n"
@@ -182,6 +191,66 @@ int main(int argc, char* argv[]) {
         auto snap = pick_snapshot(argv, argc, i);
         auto r = find::run(snap);
         return report::console(r, snap->label());
+    }
+
+    if (cmd == "dogrula") {
+        // x6: GOD döngüsü kilitleyici — kapat --uygula sonrası artık denetim
+        int i = 2;
+        auto snap = pick_snapshot(argv, argc, i);
+        auto r = find::run(snap);
+        std::cout << "=== izleyiciFinder GOD DOĞRULAMA ===\n";
+        std::cout << "Mod: " << snap->label() << "\n\n";
+        if (r.kan_emici == 0) {
+            std::cout << "[GOD] TÜM KAN EMİCİLER KAPALI — doğrulandı (skor " << r.score << "/100)\n";
+        } else {
+            std::cout << "[!!] HENÜZ AÇIK KAN EMİCİ: " << r.kan_emici << " (skor " << r.score
+                      << "/100)\n";
+            std::cout << "kapat --uygula yarıda mı kaldı, yoksa WaaSMedicSvc geri mi açtı?\n";
+        }
+        // modül modül döküm
+        std::cout << "\nModül bazında kalan kan emici:\n";
+        std::map<std::string, int> per_mod;
+        for (auto& f : r.findings)
+            if (f.verdict == Verdict::KAN_EMICI) ++per_mod[f.module];
+        for (auto& kv : per_mod)
+            std::cout << "  " << std::left << std::setw(14) << kv.first << " " << kv.second << "\n";
+        if (per_mod.empty()) std::cout << "  (yok — hepsi kapalı)\n";
+        // hosts engel sayımı (canlı modda dosyadan, demo'da plan teorik değeri)
+        auto& db = data::db();
+        int hosts_total = 0;
+        if (db.domains) {
+            auto count = [](const Json* arr) {
+                return arr ? (int)arr->arr.size() : 0;
+            };
+            hosts_total += count(db.domains->get("ms_telemetry"));
+            hosts_total += count(db.domains->get("hosts_derived"));
+            if (const Json* tp = db.domains->get("thirdparty"))
+                for (auto& fam : tp->obj) hosts_total += count(fam.second.get());
+        }
+        std::cout << "\nhosts kanonu: " << hosts_total << " alan adı (kapat --uygula yazar)\n";
+#ifdef _WIN32
+        {
+            const char* sysroot = std::getenv("SystemRoot");
+            fs::path hosts = fs::path(sysroot ? sysroot : "C:\\Windows") / "System32" /
+                             "drivers" / "etc" / "hosts";
+            std::ifstream hf(hosts);
+            int blocked = 0;
+            std::string line;
+            while (hf && std::getline(hf, line))
+                if (util::starts_with(util::lower(util::trim(line)), "0.0.0.0 ") ||
+                    util::starts_with(util::lower(util::trim(line)), "0.0.0.0\t"))
+                    ++blocked;
+            std::cout << "hosts dosyasında 0.0.0.0 engeli: " << blocked << " satır\n";
+            if (hosts_total > 0) {
+                int pct = blocked * 100 / (hosts_total ? hosts_total : 1);
+                std::cout << "kapsama: ~" << pct << "%/kanon (engellenen/gönderilecek)\n";
+            }
+        }
+#endif
+        std::cout << "\nSonraki adım: " << (r.kan_emici == 0
+              ? "izleyici dogrula (bekçiyle birlikte 60 sn'de bir çalışır — kalıcı kilit)"
+              : "izleyici kapat --uygula --perm  (ACL kilidi + bekci kurulumu)") << "\n";
+        return r.kan_emici == 0 ? 0 : 1;
     }
 
     if (cmd == "kapat") {

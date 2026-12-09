@@ -39,6 +39,8 @@ Tek ikili; DB (`data/izleyici_db.json`) gömülü taşınır (`make embed` → `
 izleyici bul                     REM CANLI sistemde tara (Windows'ta) — rapor + GOD skoru
 izleyici kapat --dry             REM GOD SSS TIER planı (rapor_izleyici/plan.cmd)
 izleyici kapat --uygula --perm   REM UYGULA + ACL kilidi + bekci kurulumu (admin)
+izleyici dogrula                REM x6: GOD kilit denetimi — kalan kan emici modül
+                                 REM modül listeler + hosts kapsama (exit 0 = GOD)
 izleyici izle --sn 120           REM canlı ağ sınıflandırma: TELEMETRI/NCSI/LLMNR/CRL
 izleyici atama                   REM PID → svchost servisleri ("hangi svchost ne yapıyor")
 izleyici bekci kur               REM 60 sn'de bir WU geri açılma denetimi (SYSTEM görevi)
