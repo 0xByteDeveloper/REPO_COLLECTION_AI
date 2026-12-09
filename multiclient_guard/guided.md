@@ -291,6 +291,7 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 - Oturum 4 (kendi-kendini-donguye-alma, is19-23): 126 sorgu / 15.163 yeni repo; toplam 392 sorgu / 61.937 repo. Cekim oturumsuz API ile (token sandbox yenilenince kayboldu) -> PUSH BEKLIYOR.
 - Oturum 5 (dongu devam turu, is22+is24-28): 219 sorgu / 23.099 yeni repo; toplam 611 sorgu / 85.036 repo (alan-ilgili 38.132; AI isaretli 6.645). Kullanicinin yeni gonderdigi token 401 dondurdu -> PUSH YINE BEKLIYOR: 3 dosya lokal hazir.
 - Oturum 6 (10 dakikalik push dongusu, PLAN 1-40 tamamlama): token yeniden gecerli geldi -> tum bekleyen push'lar gonderildi; buyuk JSON (53-110MB) Contents+Blobs API sinirlarini asti -> veri seti data_shards/ parcalari + manifest olarak push edilir (push_all.py; degismeyen dosya blob-sha ile atlanir). Katalog 85.036 -> 187.532 repo (862 sorgu; alan-ilgili 68.403; AI isaretli 10.625). Dongu boyunca ~12 cadence push'u yapildi (~10 dk'da bir).
+- Oturum 7 (yapi degisikligi + DEV dogusu): repo yeniden yaplandirildi — data_shards/ -> multiclient_guard/data_shards/; firstscan/guided/multiclient_guard.md klasore tasindi (tek commit ed2cef9); kokeki 149KB data.json kopyasi silinip yerine parca-indeksi (manifest) kondu. **multiclient_guard/DEV C++ projesi kuruldu** (3 mod; asagiya bkz. bolum 8). Toplu indirme+analiz hatti basladi: Batch-1 = 1.727 repo tarball'i (4,4GB; 2.000-lik kuyruğun tamamı, disk %67 — %80 kuralına sadık). ANALYSIS/knowledge_base.json + learnings.md uretildi. Test PE uretici + Unicorn emu dogrulandi (koruma engelledi/bypass etkisiz senaryolari).
 - Etik cerceve: koleksiyon **savunma amacli** arastirmadir; bypass repolari saldiri yuzeyini anlamak icin kataloglanir, kullanilmaz.
 - Hicbir dosyada token/anahtar bulunmaz; sızıntı kontrolu yapildi (`github_pat` aramasi = 0 sonuc).
 
@@ -316,5 +317,22 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 | `scripts/push_all.py` | 10 dk'lik push dongusu (md+guided+manifest+parcalar; degismeyen dosya blob-sha ile atlanir) |
 | `scripts/shard_data.py` | Veri setini ~25MB parcalara bolen betik |
 | `scripts/analyze_v6.py` / `analyze_v6_final.py` | Oturum 6 ilk-kez-kesilen analizi (final: jobs 29-40) |
+| `scripts/restructure_repo.py` | Oturum 7: klasor yeniden-yapilandirma commit'i (data_shards -> multiclient_guard) |
+| `scripts/batch_download.py` | Oturum 7: toptan repo tarball indirici (oncelik katmanlari P0-P7; disk %80 bekcisi; kalici state) |
+| `scripts/analyze_batch.py` | Oturum 7: tarball tarayici (~60 teknik imzasi -> knowledge_base.json + learnings.md) |
+| `scripts/push_tree.py` | Oturum 7: Git Data API ile tek-commit cok-dosya push edici (blobs+tree+commit+ref) |
+| `multiclient_guard/DEV/**` | 3 modlu C++ projesi (bkz. bolum 8) |
+| `multiclient_guard/ANALYSIS/**` | Toplu analiz ciktilari (knowledge_base.json, learnings.md, batch istatistikleri) |
 | `scripts/data/raw/*.json` | Sorgu-basina ham sonuclar (862 dosya) |
 | `scripts/data/state.json` | Checkpoint (865 sorgu kaydi) |
+
+## 8) multiclient_guard/DEV — 3 modlu C++ projemiz (Oturum 7)
+
+**Konum:** `multiclient_guard/DEV` (repo icinde; lokal ayna `download/multiclient_guard/DEV`). Kaynak konsept: i4MConsoleLoader (PE manual map) + MVP_GOD_SSS_TIER_SIMULATOR_UI'nin UI'suz hali.
+
+**MODLAR:**
+1. *Kendi multiclient engelleyicimiz* — oyun gibi davranir; 36 vektorlu VMware algilayici + 15 vektorlu anti-debug + HWID(SHA-256) + 7 mekanizmali engelleyici; TUM metrikler konsol + mcg_debug.log'da listelenir; `--second` ile engelleme davranisi (exit 2).
+2. *Calisan process incelemesi* — hedefte koruma DLL'leri, mutex importlari/adaylari, VM byte izleri, debugger -> "koruma VAR MI?" karari.
+3. *Korumali exe/dll cozumu* — dosyayi ACMADAN bellek haritasi (i4M esdegeri) + IAT slot adresleri + TLS callback raporu + opcode imza taramasi (cpuid/rdtsc/SIDT/VMXh/0x5658) + somut adresli BYPASS PLANI + `--emu` Unicorn koşusu (stack+TEB/PEB+semantik API stub'lari): normal modda koruma ExitProcess(2) ile engeller; `--bypass` modunda CreateMutexW stub'i yeni handle doner -> koruma etkisiz (ExitProcess(0)) — dogrulanmis demo.
+
+**Ogrenme hatti (kullanici dongu talimati):** ~2.000'er repo in (depolama %80'ine kadar) -> TEK TEK analiz -> knowledge_base -> DEV'i besle -> sonraki ~2.000... ta ki 187.530 benzersiz reponun tamami projeye aktarilana kadar. Batch-1 tamamlandi (1.727 tarball/4,4GB; kalan 273 = >25MB veya bos repo). Sonraki batch: `python3 scripts/batch_download.py --limit 2000 --batch 2` (eski tarball'lar `--purge` ile dondurulebilir; state dosyasi devam ettirilebilir).
