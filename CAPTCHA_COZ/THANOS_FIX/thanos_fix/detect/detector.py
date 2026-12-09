@@ -251,7 +251,7 @@ def detect_html_kb(html: str) -> DetectResult:
     if not html:
         return base
     try:
-        from ..kb import evidence_ranked_markers
+        from ..kb import evidence_ranked_markers, family_confidence
     except ImportError:
         return base
     low = html.lower()
@@ -266,9 +266,11 @@ def detect_html_kb(html: str) -> DetectResult:
                     kind = CaptchaKind(fam)
                 except ValueError:
                     continue
+                # v2.2: corpus-calibrated confidence (log-scaled family
+                # prior + marker specificity) instead of the flat 0.55+
                 cand = DetectResult(
                     kind=kind,
-                    confidence=min(0.99, 0.55 + min(evidence, 400) / 1000),
+                    confidence=family_confidence(fam, mark),
                     evidence={"kb_marker": mark, "kb_evidence_repos": evidence},
                     source="kb")
                 if best_kb is None or cand.confidence > best_kb.confidence:

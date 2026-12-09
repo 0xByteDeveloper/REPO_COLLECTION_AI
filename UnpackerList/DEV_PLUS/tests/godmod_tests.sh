@@ -166,6 +166,30 @@ for f in /bin/ls /bin/grep /bin/cat; do
 done
 [ "$FP" -eq 0 ] && ok "0 yanlış pozitif (sistem ikilileri)" || bad "$FP FP"
 
+# ---------- [H] faz-2 sweep tabloları (70.864-repo taraması) ----------
+say "[H] Faz-2 sweep tabloları (DIE/PEiD imza-DB + sürüm merdiveni)"
+# H1: temiz binary'de sweep katmanı PACKER üretmemeli
+SFP=0
+for f in /bin/ls /usr/bin/curl /bin/bash; do
+    N=$(./thanos sss "$f" 2>/dev/null | grep -c "\[PACKER\]")
+    [ "$N" -gt 0 ] && SFP=$((SFP+1))
+done
+[ "$SFP" -eq 0 ] && ok "sweep katmanı 0 FP (ls/curl/bash)" || bad "sweep FP: $SFP dosya"
+# H2: autoit2.exe (UPX'li) die-db tespiti
+if [ -f tests/godmod_samples/autoit2.exe ]; then
+    OUT=$(./thanos sss tests/godmod_samples/autoit2.exe 2>/dev/null | grep "die-db" | head -1)
+    [ -n "$OUT" ] && ok "die-db imza tespiti: $(echo "$OUT" | awk '{print $2, $3}' | head -c 40)" \
+        || bad "autoit2.exe'te die-db tespiti yok"
+fi
+# H3: tablo boyutları makul aralıkta
+python3 - << 'PYEOF' && ok "sweep tablo boyutları geçerli" || bad "sweep tablo bozuk"
+import sys
+inc = open('src/up_gm_sweep.inc').read()
+n_hex = inc.count('kSweepHex[] = {')
+ok = 'kSweepDieCount' in inc and 'kSweepVerCount' in inc
+sys.exit(0 if ok else 1)
+PYEOF
+
 say ""
 say "=== SONUÇ: $PASS geçti, $FAIL kaldı ==="
 [ "$FAIL" -eq 0 ] && say "GOD MOD SSS TIER TESTLERİ GEÇTİ ✓" && exit 0

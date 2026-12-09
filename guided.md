@@ -1,6 +1,6 @@
 # guided - multiclient_guard Gorev Dosyasi (REPO_COLLECTION_AI)
 
-> Bu dosya "ne yaptik / ne yapacagiz" kaydidir. Koleksiyonun kendisi: `multiclient_guard.md` (17.246 repo).
+> Bu dosya "ne yaptik / ne yapacagiz" kaydidir. Koleksiyonun kendisi: `multiclient_guard.md` (28.588 repo). Ilk taramanin dondurulmus hali: `firstscan.md`.
 > Hedef repo: https://github.com/0xByteDeveloper/REPO_COLLECTION_AI (main branch)
 
 ## 1) Gorevin tanimi
@@ -8,9 +8,9 @@
 - **Kontrat:** Anticheat'lardan, multiclient engelleme projelerinden ve multiclient/anticheat bypass projelerinden (hepsi dahil) olabildigince fazla repoyu cekip tum yontemleri ogrenmek.
 - **Nihai hedef:** Ogrenilen tum yontemlerle dunyanin en koruyucu multiclient guard projesini insa etmek.
 - **Olcu:** ~500k'ya yakin proje cekimi (olcekleme plani bolum 5).
-- **Oturum is yuku:** oturum basina 10 is (job). Bu oturumda 10/10 kullandi: is1-9 fetch, is10 analiz+uretim.
+- **Oturum is yuku:** oturum basina 10 is (oturum 1) / 2 is (oturum 2 talebi: is11 firstscan aktarimi + is12 dev arastirma Vn+Vn+1). Oturum 1: is1-9 fetch + is10 analiz+uretim. Oturum 2: is11 + is12 (bu dosya 2-b).
 
-## 2) Bu oturumda yapilanlar (isler ve sonuclari)
+## 2) Oturum 1 - yapilanlar (is1-is10)
 
 | Is | Kapsam | Sorgu | Durum |
 |---|---|---|---|
@@ -37,6 +37,37 @@
 - GitHub Search API: oturumlu 30 istek/dk; sorgu basina 1000 sonuc ust siniri -> buyuk kategoriler `stars:` ve `pushed:` dilimleriyle parcalandi (anticheat=3911, anti-cheat=5704, hwid=5154, spoofer=18222, multi-client=19403 eslesme evreni).
 - Token yalnizca `GH_TOKEN` ortam degiskeninden okunur; uretilen hicbir dosyaya yazilmaz.
 - Kategoriler sorgu provenansindan turetir; kuratore bolumlerde alan-ilgililigi regex'i uygulanir (ham liste bolum 4'te filtresiz durur).
+
+## 2-b) Oturum 2 - dev arastirma (is11-is12, 2 is)
+
+| Is | Kapsam | Sorgu | Durum |
+|---|---|---|---|
+| is11 | `firstscan.md` aktarimi: ilk taramanin (17.246 repo / 95 sorgu) dondurulmus snapshot'u. 17.246 repo `multiclient_guard.md` icinde aynen kaldi (ham veri korunur, katalog buyur) | - | tamam |
+| is12 | dev arastirma Vn+Vn+1 (sonraki turlar onden alindi): job10 cheat/trainer/aimbot/esp/injector evreni + job11 dil dilimleri (language caprazlari) + job12 topic tam dilimleme + ceyrek pencereleri | 62 | tamam |
+
+**Sonuc: 62 yeni sorgu -> 14.625 eslesme cekildi -> 11.342 repo ILK KEZ kesfedildi. Katalog 17.246 -> 28.588 benzersiz repo** (alan-ilgili kuratore: 11.141 -> 19.346; AI/ML isaretli: 1.762 -> 3.473; sorgu: 95 -> 157).
+
+**is12 sorgu turlari (fetch_repos.py PLAN job 10-12):**
+- **job10 - Vn turu (25 sorgu):** game cheat (6.840 eslesme), game cheat pushed:>=2025-06, cheat trainer (3.273), game trainer, cheat engine (2.948), aimbot (11.436 eslesme / 1.000 cekildi), aimbot stars:1..100, aimbot pushed:>=2025 (8.676), wallhack (2.640), triggerbot, ragebot, esp hack, cheat injector, dll injector (2.433), undetected cheat, internal/external cheat, hack client (5.126), hacked client, game hack (16.978 eslesme evreni), game hacking pushed:>=2024, cheat detection, anti hack (1.186), radar hack.
+- **job11 - Vn+1 turu (24 sorgu):** anticheat/anti-cheat x language:C++/C#/Java/Python/Rust/Go/Kotlin/JavaScript + aimbot language:C++/Python + cheat language:Rust/Go + hwid language:C#/C++/Rust + vm detection language:Rust/C++ + multiboxing language:C#/Python.
+- **job12 - Vn+1 turu (13 sorgu):** topic:game-hacking (540), topic:game-cheat, topic:cheat-engine, topic:game-security, topic:aimbot, topic:hwid-spoofer, topic:cheating, topic:anticheat pushed:>=2024 + ceyrek pencereleri (anticheat 2024 + 2025H1, hwid 2024-2025H1, multiboxing 2024-2025H1, anti-cheat 2025 stars:1..50).
+
+**Ilk kez kesilen onemli yontem kaynaklari (is12 kesifleri):**
+- `cheat-engine/cheat-engine` (19.616 yildiz, Pascal): memory scanner/editor + debugger + trainer yapimi - bellek arama/duzenlemenin de facto araci.
+- `dyang886/Game-Cheats-Manager` (17.327): tek-oyuncu hile paket yoneticisi - hile dagitim ekosistemi.
+- `dsasmblr/game-hacking` (5.666): video oyunu tersine muhendisligi tutorial/tool kaynagi.
+- `R3nzTheCodeGOD/R3nzSkin` (4.823): LoL skin changer - oyun-ici asset yukleme istismari.
+- `danielkrupinski/Osiris` (3.938): CS2 external hack, Panorama GUI.
+- `imadr/Unity-game-hacking` (3.500): Unity (IL2CPP/Mono) oyun hileciligi rehberi.
+- `korcankaraokcu/PINCE` (3.164): GDB tabanli Linux memory scanner (Cheat Engine benzeri).
+- `DarthTon/Xenos` (2.720): Windows dll injector (manual mapping).
+- AI tarafi (yeni dogan kategori - "AI-agent anticheat"): `roufulhikam/mls-network-plugin` (163): KillAura/Aim Assist icin **sinir agi tespiti**; `AdityaaaTiwari/ANVIL` (5): AI kod ajanlarinin test-gaming'ini yakalayan anticheat; `Benyahya7/ai-cheat-engine` (0, cok yeni): AI ajanli memory scanner; `J-M-NG/LLM-cheating-arena` (0): LLM benchmark hile arenasi.
+
+**Uretilen/guncellenen dosyalar (oturum 2):**
+- `firstscan.md` - ilk taramanin dondurulmus snapshot'u (is11; 19.506 satir; bir daha guncellenmez).
+- `multiclient_guard.md` - 28.588 repolu yeni katalog (yeni bolum 4.5 "Cheat / Trainer / Aimbot / Injector" kategorisi: 9.906 repo; toplam ham liste buyudu).
+- `multiclient_guard_data.json` - 157 sorguluk ham veri seti.
+- `scripts/make_firstscan.py` (is11 uretici), `scripts/analyze_new.py` (is12 analizi: ilk-kez-kesilen repolar).
 
 ## 3) Yontem haritasi (hangi repodan ne ogreniyoruz)
 
@@ -94,6 +125,14 @@
 - Charlatano (663): JVM hileleri - tespit tarafinin Java davranis izlerini anlamak icin.
 - hookprobe (56, cok yeni): "Free AI that blocks hackers" - AI destekli otomatik savunma.
 
+### 3.9 Cheat evreni (is12 dev arastirma - saldiri araclari katalogu)
+- Cheat Engine (19.616) + PINCE (3.164, Linux karsiligi): memory scanner/editor + debugger. Ders: modding ve hilecilik ayni araci kullanir -> bellek erisim gorunumu (read/write izleme) guard'in M5-M6 katmanina eklenmeli.
+- Osiris (3.938): CS2 external hile (bellek okuma + overlay GUI); Xenos (2.720): dll injector, manual map -> injector imzasi ve manual-map kaliplari M6 icin tespit pratiği.
+- R3nzSkin (4.823): skin changer -> oyun-ici asset bütünlugu kontrolu (M5 integrity check dersi).
+- Unity-game-hacking (3.500): IL2CPP/Mono yuzeyleri -> managed runtime'larda tarama korumasi.
+- Game-Cheats-Manager (17.327) + dsasmblr/game-hacking (5.666): hile dagitim/egitim ekosistemi -> tehdit istihbarati kaynagi.
+- AI-agent anticheat dali (mls-network-plugin, ANVIL, ai-cheat-engine, LLM-cheating-arena): tespit tarafinin yeni siniri - M7 modulu icin dogrudan referans.
+
 ## 4) Bizim projenin mimarisi - "en koruyucu multiclient guard" (yapilacak)
 
 Her modul, katalogdaki kategorilerden beslenir:
@@ -113,7 +152,7 @@ On derece: once M1+M2+M3 (sunucu tarafinda multiclient engelleme cekirdegi), son
 
 ## 5) 500k olcekleme plani (matematik ve yol)
 
-**Gozlem:** 95 sorgu -> 17.246 tekil repo (~25 dk API suresi). Bu oturum nişin cekirdegini neredeyse tam kapsadi; ancak 500k tekil repo icin sorgu evreni genisletilip dilimlemeye devam edilecek.
+**Gozlem:** oturum 1: 95 sorgu -> 17.246 tekil repo; oturum 2 (is12 dev arastirma): +62 sorgu -> 28.588 tekil repo. Evren genisledikce yeni dilimler aciliyor; 500k icin genisletme + dilimleme devam eder.
 
 **API gercekleri:**
 - Oturumlu: 30 istek/dk -> 43.200 istek/gun; sayfa basina 100 repo -> teorik ~4.3M kayit/gun tarama (dedupe sonrasi ~1-2M tekil).
@@ -125,10 +164,8 @@ On derece: once M1+M2+M3 (sunucu tarafinda multiclient engelleme cekirdegi), son
 - Ileri duzey: GitHub Code Search API (readme/kod icinde anticheat ibaresi gecen repo keifi) + users (yuksek katkili guvenlik gelistiricilerinin tum repolari).
 
 **Sonraki oturum isleri (hazir tasarim):**
-- is11: cheat/trainer/aimbot/esp/injector evreni (stars x tarih dilimleriyle, ~40 sorgu)
-- is12: language dilimleri (language:C++ anticheat, language:Rust cheat...) (~30 sorgu)
-- is13: topic:game-hacking, topic:anticheat tam dilimleme (~20 sorgu)
-- is14: is16+ dilimleri: pushed:2023-01-01..2023-03-31 tarzi ceyrek pencereleri (uzun kuyrug tam sayim)
+- is11-13: TAMAMLANDI (oturum 2 / is12 kapsaminda: cheat evreni 25 + dil dilimleri 24 + topic/ceyrek 13 = 62 sorgu; 11.342 yeni repo)
+- is14: kalan uzun kuyruk ceyrek pencereleri (pushed:2023-2024 bantlari + stars:0 dilimleri) + yeni evren kelimeleri (ban evasion, gameguard, xigncode3, nprotect, denuvo...)
 - is15: code search API ile readme bazli keif (daha yavas, daha derin)
 - is16-19: tekrar eden dilim turlari (state.json otomatik atlar, kaldigi yerden devam eder)
 - is20: birlestir + multiclient_guard.md yeniden uret + push
@@ -143,7 +180,8 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 
 ## 6) Durum ve notlar
 
-- Bu oturum: 10/10 is harcandi; katalog + veri seti + gorev kaydi uretildi ve REPO_COLLECTION_AI'ye push edildi (bkz. bolum 7 sonucu).
+- Oturum 1 (10/10 is): 95 sorgu / 17.246 repo ile ilk tarama yapildi; katalog + veri seti + gorev kaydi uretildi ve push edildi.
+- Oturum 2 (2/2 is): is11 firstscan.md snapshot aktarimi + is12 dev arastirma (Vn+Vn+1: 62 sorgu / 11.342 yeni repo); toplam 157 sorgu / 28.588 repo. Dordu dosya REPO_COLLECTION_AI'ye push edildi: multiclient_guard.md, firstscan.md, guided.md, multiclient_guard_data.json.
 - Etik cerceve: koleksiyon **savunma amacli** arastirmadir; bypass repolari saldiri yuzeyini anlamak icin kataloglanir, kullanilmaz.
 - Hicbir dosyada token/anahtar bulunmaz; sızıntı kontrolu yapildi (`github_pat` aramasi = 0 sonuc).
 
@@ -151,10 +189,13 @@ Token hicbir zaman dosyalara yazilmaz; yalnizca ortam degiskeni.
 
 | Dosya | Icerik |
 |---|---|
-| `multiclient_guard.md` | Ana katalog (17.246 repo; kuratasyon + ham liste + istatistik) |
-| `multiclient_guard_data.json` | Ham veri seti (repolar, eslestikleri sorgular; makine okunur) |
+| `multiclient_guard.md` | Ana katalog (28.588 repo; kuratasyon + ham liste + istatistik; oturum1+2 birlesik) |
+| `firstscan.md` | Ilk taramanin dondurulmus snapshot'u (17.246 repo; is11; guncellenmez) |
+| `multiclient_guard_data.json` | Ham veri seti (157 sorgu; repolar, eslestikleri sorgular; makine okunur) |
 | `guided.md` | Bu dosya: gorev, yontem haritasi, mimari, olcekleme plani |
-| `scripts/fetch_repos.py` | Fetch pipeline (10+ is plani, checkpoint) |
-| `scripts/build_md.py` | Katalog uretici |
-| `scripts/data/raw/*.json` | Sorgu-basina ham sonuclar (95 dosya) |
+| `scripts/fetch_repos.py` | Fetch pipeline (job 1-12 plani, checkpoint) |
+| `scripts/build_md.py` | Katalog uretici (11 kategori; cheat kategorisi oturum 2'de eklendi) |
+| `scripts/make_firstscan.py` | firstscan.md snapshot uretici (is11; bir kez calistirilir) |
+| `scripts/analyze_new.py` | Ilk-kez-kesilen repo analizi (is12) |
+| `scripts/data/raw/*.json` | Sorgu-basina ham sonuclar (157 dosya) |
 | `scripts/data/state.json` | Checkpoint (hangi sorgular bitti) |

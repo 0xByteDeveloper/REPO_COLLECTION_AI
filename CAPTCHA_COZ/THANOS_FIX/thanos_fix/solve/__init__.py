@@ -7,4 +7,6 @@ from .click import (solve_click, parse_order, find_targets,  # noqa: F401
 from .audio import transcribe, transcribe_any, transcribe_vosk, transcribe_whisper  # noqa: F401
 from . import pow_solver  # noqa: F401
 from . import crypto_kit  # noqa: F401
+from .strategies import (bezier_drag, easeinout_cubic, timing_profile,  # noqa: F401
+                          click_sequence)
 from .gauntlet import ThanosFix, solve  # noqa: F401

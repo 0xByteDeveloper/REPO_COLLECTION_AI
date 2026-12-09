@@ -16,7 +16,10 @@
 
 namespace thanos { namespace up { namespace gmd {
 
-using gmc::le32; using gmc::be32;
+using gmc::le32; using gmc::be32; using gmc::le16;
+
+// up_gm_sweep.cpp — faz-2 70.864-repo sweep taraması
+std::vector<SssMatch> sweepDetect(const BinaryInfo& bin);
 
 // ============================================================ de4dot tablosu
 // de4dot/de4dot deobfuscators/* — her satır: (aile, kanıt dizgisi/akışı, kaynak)
@@ -200,6 +203,141 @@ std::vector<SssMatch> detectExtras(const BinaryInfo& bin) {
             add("VMP", "VMProtect", "PACKER_INFO tablosu", 92,
                 "PACKER_INFO + LZMA geri-kazanım kalıbı (VMP bölümü mevcut)",
                 "notsnakesilent/VMPStatic");
+    }
+
+    // ---------------- VMP 3.5.1 sızıntı katmanı (deep_4b: MulanYueh/VMProtect3.5.1)
+    if (bin.isPE) {
+        // 1) DEADC0DE — loader hata yolu (intel.cc:23977: mov eax,0xDEADC0DE + ExitProcess)
+        if (bin.entryFileOff != (uint64_t)-1) {
+            size_t lo = bin.entryFileOff > 256 ? bin.entryFileOff - 256 : 0;
+            size_t hi = std::min(n - 4, bin.entryFileOff + 256);
+            static const uint8_t DC[5] = {0xB8, 0xDE, 0xC0, 0xAD, 0xDE};
+            for (size_t p = lo; p + 5 <= hi; ++p)
+                if (!memcmp(data.data() + p, DC, 5)) {
+                    add("VMP", "VMProtect 3.x", "loader-DEADC0DE", 95,
+                        "EP bölgesinde mov eax,0xDEADC0DE (loader hata yolu)",
+                        "MulanYueh/VMProtect3.5.1: intel.cc:23977", p);
+                    break;
+                }
+        }
+        // 2) FACE marker dword'ları — runtime/common.h:74-204 (v & 0xFFFF0000)==0xFACE0000
+        {
+            size_t faceHits = 0, firstFace = 0;
+            for (size_t p = 0; p + 4 <= n; ++p)
+                if ((le32(data.data() + p) & 0xFFFF0000u) == 0xFACE0000u) {
+                    if (++faceHits == 1) firstFace = p;
+                    if (faceHits >= 4) break;   // 4+ yeterli kanıt
+                }
+            if (faceHits >= 2)
+                add("VMP", "VMProtect 3.x", "FACE runtime kalıntısı", faceHits >= 4 ? 88 : 78,
+                    std::to_string(faceHits) + "+ FACE0000 dword'u (runtime marker)",
+                    "MulanYueh/VMProtect3.5.1: runtime/common.h", firstFace);
+        }
+        // 3) 3.5.x RASTGELE bölüm adı — core.cc:3561: "." + 3 rastgele alfanumerik
+        {
+            size_t rndSections = 0;
+            for (auto& s : bin.sections) {
+                if (s.name.size() >= 4 && s.name[0] == '.' && s.name.size() <= 6) {
+                    bool alnum = true;
+                    for (char c : s.name.substr(1))
+                        if (!isalnum((unsigned char)c)) { alnum = false; break; }
+                    // klasik bilinen adları hariç tut
+                    if (alnum && s.name != ".text" && s.name != ".data" && s.name != ".rdata" &&
+                        s.name != ".rsrc" && s.name != ".reloc" && s.name != ".bss" &&
+                        s.name != ".idata" && s.name != ".edata" && s.name != ".tls" &&
+                        s.name != ".pdata" && s.name != ".xdata" && s.name != ".CRT" &&
+                        s.name != ".didat" && s.name != ".debug" && s.name != ".gfids")
+                        ++rndSections;
+                }
+            }
+            // tek başına zayıf: .vmp bölümü YOKSA ve >=1 rastgele-adlı + yüksek entropili bölüm varsa
+            bool hasVmp = false;
+            for (auto& s : bin.sections)
+                if (s.name.find("vmp") != std::string::npos) { hasVmp = true; break; }
+            if (!hasVmp && rndSections >= 1 && bin.sections.size() <= 8)
+                add("VMP", "VMProtect 3.5.x", "rastgele bölüm adı", 62,
+                    std::to_string(rndSections) + " rastgele adlı bölüm (.Xxx0 şeması — 3.5.x)",
+                    "MulanYueh/VMProtect3.5.1: core.cc:3561");
+        }
+        // 4) 3100-bayt sahte export — pefile.cc:1257: CheckDebugger açıkken
+        //    export tablosuna uzunluğu TAM 3100 olan rastgele baytlı isim eklenir
+        {
+            // PE export dizinini elle çöz: DOS->PE->opt64/32->dir[0]
+            auto u16at = [&](size_t o) -> uint16_t { return o + 2 <= n ? le16(data.data() + o) : 0; };
+            auto u32at = [&](size_t o) -> uint32_t { return o + 4 <= n ? le32(data.data() + o) : 0; };
+            if (n > 0x100 && data[0] == 'M' && data[1] == 'Z') {
+                size_t pe = u32at(0x3C);
+                if (pe + 4 <= n && !memcmp(data.data() + pe, "PE\0\0", 4)) {
+                    uint16_t optSize = u16at(pe + 20);
+                    uint16_t magic = u16at(pe + 24);
+                    size_t dirOff = (magic == 0x20B) ? pe + 24 + 112 : pe + 24 + 96;
+                    uint32_t expRva = u32at(dirOff), expSize = u32at(dirOff + 4);
+                    (void)expSize;
+                    // RVA->dosya ofseti (section tablosundan)
+                    if (expRva) {
+                        uint16_t nsec = u16at(pe + 6);
+                        size_t secTab = pe + 24 + optSize;
+                        for (uint16_t i = 0; i < nsec && !expSize; ++i) {
+                            size_t so = secTab + i * 40;
+                            uint32_t va = u32at(so + 12), vs = u32at(so + 8);
+                            uint32_t rp = u32at(so + 20);
+                            if (expRva >= va && expRva < va + vs) {
+                                size_t eo = rp + (expRva - va);
+                                uint32_t nNames = u32at(eo + 24);
+                                uint32_t namesRva = u32at(eo + 32);
+                                size_t namesOff = rp + (namesRva - va);
+                                // isimler dizisinde 3100-uzunluklu rastgele isim ara:
+                                // (isimler RVA listesi; isim kendi başına null'suz olabilir)
+                                for (uint32_t k = 0; k < nNames && k < 4096; ++k) {
+                                    uint32_t nrva = u32at(namesOff + k * 4);
+                                    if (!nrva) continue;
+                                    size_t no = rp + (nrva - va);
+                                    // null'lanmamış 3100 baytlık blok: ardışık 3100 baytta NUL yok + yazdırılamaz çoğunluk
+                                    if (no + 3100 <= n) {
+                                        bool hasNul = false;
+                                        size_t nonprint = 0;
+                                        for (size_t q = no; q < no + 300; ++q)
+                                            if (data[q] == 0) { hasNul = true; break; }
+                                            else if (data[q] < 0x20 || data[q] > 0x7E) ++nonprint;
+                                        if (!hasNul && nonprint > 250)
+                                            add("VMP", "VMProtect 3.x", "3100B sahte export", 96,
+                                                "export tablosunda 3100-bayt rastgele isim (CheckDebugger)",
+                                                "MulanYueh/VMProtect3.5.1: pefile.cc:1257", no);
+                                    }
+                                    break;  // ilk isim yeterli (gerçek export isimleri kısa olur; VMP sahte ismi genelde tek/baştadır)
+                                }
+                                break;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        // 5) SDK marker'ları — intel.cc:19393: EB 10 "VMProtect begin" / EB 0E "VMProtect end"
+        {
+            size_t p = findA("VMProtect begin");
+            if (p != SIZE_MAX && p >= 2 && data[p - 2] == 0xEB && data[p - 1] == 0x10)
+                add("VMP", "VMProtect", "SDK marker", 88,
+                    "\"VMProtect begin\" string + jmp stub (EB 10)",
+                    "MulanYueh/VMProtect3.5.1: intel.cc:19393", p);
+            else {
+                size_t q = findA("VMProtect end");
+                if (q != SIZE_MAX && q >= 2 && data[q - 2] == 0xEB && data[q - 1] == 0x0E)
+                    add("VMP", "VMProtect", "SDK marker", 86,
+                        "\"VMProtect end\" string + jmp stub (EB 0E)",
+                        "MulanYueh/VMProtect3.5.1: intel.cc:19393", q);
+            }
+        }
+        // 6) PACKER_INFO — 3.5.x'te bölüm adı rastgele: bölüm şartı olmadan da dene
+        if (gm::vmp_packer_info_unpack(data.data(), n, nullptr)) {
+            bool already = false;
+            for (auto& s : bin.sections)
+                if (s.name.find("vmp") != std::string::npos) { already = true; break; }
+            if (!already)
+                add("VMP", "VMProtect", "PACKER_INFO tablosu (gizli)", 86,
+                    "PACKER_INFO + LZMA kalıbı — rastgele adlı bölüm (3.5.x)",
+                    "MulanYueh/VMProtect3.5.1: intel.cc:23121");
+        }
     }
 
     // ---------------- Themida merdiveni + gavz + makine-ID
@@ -449,6 +587,12 @@ std::vector<SssMatch> detectExtras(const BinaryInfo& bin) {
     if (n > 8 && memcmp(data.data(), "V1MMWX", 6) == 0)
         add("WXA", "wxapkg", "PC şifreli (V1MMWX)", 94, "V1MMWX başlığı — PBKDF2(saltiest)+AES-256-CBC",
             "KillWxapkg/BlackTrace");
+
+    // ---------------- faz-2 sweep (70.864-repo satır taraması tabloları)
+    {
+        std::vector<SssMatch> sw = sweepDetect(bin);
+        out.insert(out.end(), sw.begin(), sw.end());
+    }
 
     return out;
 }
