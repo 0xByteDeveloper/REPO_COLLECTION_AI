@@ -110,6 +110,12 @@ Somut mekaniği (önceki oturumların kanıtlanmış boru hattı aynen kullanıl
 *(Bu tablo döngü ilerledikçe doldurulur — ProjectGuided.md aynı zamanda ilerleme defteridir.
 Her partiden sonra buraya bir satır + "öğrenilenler" özeti yazılır.)*
 
+**D5 MİLİMİTAŞI — MOD 3 LIVESTEP ÇALIŞIYOR (bu oturum):** `livestep/` — MVP_GOD motoru
+UI'sız konsol kılığı: `load` (Windows-loader 7-adım map) → `mem/disasm` (process-belleği
+görünümü) → `edit/undo` (yama) → `run` (Unicorn+API-shim koşu — 01_hello VE 03_packer
+senaryoları kanıtlı tamamlandı) → `mem2` (koşu-sonrası bellek = packer'ın çözülmüş
+görüntüsü) → `proc` (tam K0-K10). Mod 3'ün "korumayı etkisizleştirme" çekirdeği ayakta.
+
 **D4/D5 kaynak envanteri (bu oturumda yerelde çözümlendi — analiz hazır):**
 
 | Mod | Kaynak | Konum | Boyut/İçerik |

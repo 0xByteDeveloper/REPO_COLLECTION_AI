@@ -8469,3 +8469,13 @@ inokawa/virtua
 Idov31/NovaHypervisor
 iDC-NEU/YiGraph
 mars-tw/anti-gambling-trader-tw
+Unity-Technologies/megacity-metro
+getkern/kern
+freeCodeCamp/awesome-quincy-larson-emails
+py7hagoras/OfficeMacro64
+OpenDriveLab/End-to-end-Autonomous-Driving
+shinyquagsire23/Klepton
+OTFCG/Awesome-Game-Analysis
+jameskerr/react-arborist
+NtDallas/Draugr
+mobizt/FirebaseClient
