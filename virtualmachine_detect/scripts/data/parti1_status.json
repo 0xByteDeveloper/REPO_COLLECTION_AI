@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 20000, "processed_new": 333, "errors": 0, "repos_with_findings": 120, "done_total": 19310, "kept_bytes": 759025, "keep_budget": 1289080012, "last_repo": "intel/cpuid", "ts": 1796898828.8868973}
+{"parti": 1, "selected": 20000, "processed_new": 460, "errors": 2, "repos_with_findings": 184, "done_total": 19437, "kept_bytes": 2695087, "keep_budget": 1289080012, "last_repo": "AstralSightStudios/qemu-miwear", "ts": 1796899068.2238777}

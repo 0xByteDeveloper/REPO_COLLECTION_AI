@@ -1,0 +1,5 @@
+.encoding = "UTF-8"
+displayName = "Clone of Admib"
+guestOS = "windows9-64"
+memsize = "2048"
+ethernet0.addressType = "generated"

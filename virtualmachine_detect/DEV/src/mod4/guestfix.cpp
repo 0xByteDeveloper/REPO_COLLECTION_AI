@@ -196,38 +196,37 @@ static bool find_text_cave(uint64_t dtb, uint64_t* caveVa, uint32_t* caveLen,
     uint8_t hdr[0x400];
     // kullanıcı uzayı 0x10000'den yürü — büyük MZ bul (exe modülü en büyük görünür)
     uint64_t bestBase = 0; uint32_t bestSize = 0;
+    uint32_t e_lfanew = 0;   // fonksiyon-kapsamı: döngü SONRASI bölüm taramasında da gerekir
     for (uint64_t va = 0x10000; va < 0x0002000000000000ull; va += 0x1000) {
         uint16_t mz = 0;
         if (!rdV(dtb, va, &mz, 2)) continue;
         if (mz != 0x5A4D) continue;
         if (!rdV(dtb, va, hdr, sizeof(hdr))) continue;
-        uint32_t e_lfanew;
-        std::memcpy(&e_lfanew, hdr + 0x3C, 4);
-        if (e_lfanew > 0x380) continue;
-        if (std::memcmp(hdr + e_lfanew, "PE\0\0", 4) != 0) continue;
-        uint16_t nsec;
-        std::memcpy(&nsec, hdr + e_lfanew + 6, 2);
+        uint32_t lf;
+        std::memcpy(&lf, hdr + 0x3C, 4);
+        if (lf > 0x380) continue;
+        if (std::memcmp(hdr + lf, "PE\0\0", 4) != 0) continue;
+        uint16_t ns;
+        std::memcpy(&ns, hdr + lf + 6, 2);
         // SizeOfImage @ opt+56
         uint32_t sizeImg;
-        std::memcpy(&sizeImg, hdr + e_lfanew + 24 + 56, 4);
-        if (sizeImg > bestSize) { bestSize = sizeImg; bestBase = va; }
+        std::memcpy(&sizeImg, hdr + lf + 24 + 56, 4);
+        if (sizeImg > bestSize) { bestSize = sizeImg; bestBase = va; e_lfanew = lf; }
         va += 0x1000;   // modül bir sonraki olası sayfaya
         if (bestSize > 0x800000) break;   // yeterince büyük exe bulundu
     }
     if (!bestBase) return false;
     *imgBase = bestBase;
 
-    // bölümleri yürü — exec bölüm + kıyı boşluğu
+    // bölümleri yürü — exec bölüm + kıyı boşluğu (başlığı yeniden oku: en büyük modül)
     uint8_t sechdr[40];
-    uint16_t nsec;
-    std::memcpy(&nsec, hdr + 0, 0);   // (yeniden okuma yapılmaz — hdr zaten üstte dolu)
-    // başlığı yeniden oku (döngüde hdr yeniden kullanılıyor olabilir)
     if (!rdV(dtb, bestBase, hdr, sizeof(hdr))) return false;
+    uint16_t nsec;
     std::memcpy(&nsec, hdr + e_lfanew + 6, 2);
     uint16_t optSz;
     std::memcpy(&optSz, hdr + e_lfanew + 20, 2);
     uint32_t secTab = e_lfanew + 24 + optSz;
-    uint32_t bestCave = 0, bestCaveVa = 0;
+    uint32_t bestCave = 0; uint64_t bestCaveVa = 0;
     for (uint16_t s = 0; s < nsec && s < 96; ++s) {
         if (!rdV(dtb, bestBase + secTab + 40 * s, sechdr, 40)) continue;
         uint32_t chars;

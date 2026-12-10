@@ -515,7 +515,6 @@ std::vector<VmEntry> x1_inventory(std::string* err) {
 
     // 3) listede olup envanterde olmayan VM'leri ekle (UI:2315-2339)
     {
-        char* ctx = nullptr;
         // listOut'u satır satır tara: "C:\...vmx" yolu satır sonunda
         const char* q = listOut.c_str();
         while (*q) {
