@@ -1,11 +1,11 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-10 00:40:56 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 00:51:07 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
-- **Taranan repo:** 8,448 / 70,864 (%11.9)
-- **Bekleyen:** 62,323
+- **Taranan repo:** 8,528 / 70,864 (%12.0)
+- **Bekleyen:** 62,241
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2039 | 3268 | 9 | — | 🔄 koşuyor |
+| P03 | D4-A | 2119 | 3186 | 11 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -41,16 +41,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 13: inen=82/82 (dl:6s ex:9s tara:217s) | part-toplam: done=1065 empty=0 fail=1 | 2764s`
 - `[P03] dalga 14: inen=82/82 (dl:10s ex:19s tara:729s) | part-toplam: done=1147 empty=0 fail=1 | 3524s`
+- `[P03] dalga 15: inen=80/82 (dl:9s ex:54s tara:1376s) | part-toplam: done=1227 empty=0 fail=3 | 4972s`
 
 ## Push döngüsü
 
-- ` MMORPG_Clientless_Cheat/research_data/loop.db      | Bin 41336832 -> 42291200 bytes`
-- ` virtualmachine_detect/PROGRESS.md                  |  12 +-`
-- ` virtualmachine_detect/scripts/data/parti1_done.txt | 495 +++++++++++++++++++++`
-- ` .../scripts/data/parti1_status.json                |   2 +-`
-- ` 8 files changed, 569 insertions(+), 74 deletions(-)`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/world-of-warcra.png`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/wuthering-waves.png`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/wuthering.png`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/xiah.png`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/zenless-zone-zero.png`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
