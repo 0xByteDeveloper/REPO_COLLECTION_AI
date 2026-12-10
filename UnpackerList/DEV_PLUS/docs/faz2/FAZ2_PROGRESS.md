@@ -1,11 +1,11 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-10 02:53:07 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 03:03:11 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
-- **Taranan repo:** 8,856 / 70,864 (%12.5)
-- **Bekleyen:** 61,913
+- **Taranan repo:** 8,938 / 70,864 (%12.6)
+- **Bekleyen:** 61,831
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2447 | 2858 | 11 | — | 🔄 koşuyor |
+| P03 | D4-A | 2529 | 2776 | 11 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -41,13 +41,13 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 18: inen=82/82 (dl:15s ex:81s tara:1457s) | part-toplam: done=1473 empty=0 fail=3 | 9599s`
 - `[P03] dalga 19: inen=82/82 (dl:10s ex:81s tara:1584s) | part-toplam: done=1555 empty=0 fail=3 | 11282s`
+- `[P03] dalga 20: inen=82/82 (dl:9s ex:82s tara:1551s) | part-toplam: done=1637 empty=0 fail=3 | 12932s`
 
 ## Push döngüsü
 
-- `   ed7679e..fdd135e  HEAD -> main`
-- `2026-12-10 02:43:02 PUSH OK: fdd135e faz-2 otomatik durum: 8856/70864 repo — 2026-12-10 02:43`
+- `   fdd135e..d8a02ff  HEAD -> main`
+- `2026-12-10 02:53:06 PUSH OK: d8a02ff faz-2 otomatik durum: 8856/70864 repo — 2026-12-10 02:53`
 - `From https://github.com/0xByteDeveloper/REPO_COLLECTION_AI`
 - ` * branch            main       -> FETCH_HEAD`
 - `Already up to date.`
