@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 271,
+  "evidence_repos": 272,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -32,7 +32,7 @@
    "https://api.capmonster.cloud/createTask",
    "https://api.capmonster.cloud/getTaskResult"
   ],
-  "evidence_repos": 49,
+  "evidence_repos": 50,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "TheSmallHanCat/flow2api",
