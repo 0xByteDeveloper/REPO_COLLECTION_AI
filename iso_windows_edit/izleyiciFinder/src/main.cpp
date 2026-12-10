@@ -9,9 +9,10 @@ static void print_version() {
     std::cout << "izleyiciFinder — CANLI Windows kan emici tarayıcısı v" << VERSION
               << "\n" << CODENAME << " · tek ikili · gömülü bilgi bankası\n"
               << "211.351 repo tarandı (x9.1: tier-2 153.255 %100 + tier-3 8.253 + taze 943)\n"
-              << "1.144.765 bilgi bankası girişi (x11: +316 resmî MS IP aralığı + 7 hayati servis)"
+              << "1.144.765 bilgi bankası girişi (x11: +316 resmî MS IP aralığı + 8 hayati servis)"
               << " · demo 1.134.802 kan emici tanımı\n"
-              << "x12: 4 MODLU panel — Tarayıcı · Kapatan · Canlı İzleme · GENİŞ OPTİMIZER (70+ ince ayar)\n";
+              << "x12: 4 MODLU panel — Tarayıcı · Kapatan · Canlı İzleme · GENİŞ OPTİMIZER (90+ ince ayar)\n"
+              << "x13: SIFIR GÜVEN — NCSI pasif mod · DoH kilidi · WNS kanalı · DEFAULT-DENY giden duvar\n";
 }
 
 static void print_help() {

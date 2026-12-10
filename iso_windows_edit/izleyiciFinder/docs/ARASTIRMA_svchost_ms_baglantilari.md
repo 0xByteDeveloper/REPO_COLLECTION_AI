@@ -125,7 +125,63 @@ içindeki servisler** yazılır — örn. `svchost.exe (DiagTrack)`.
 | **GÜNCELLEME DENEMESİ sayacı** — izinsiz güncelleme denemelerinin ayrı istatistiği | canlı izleme istatistik kutuları |
 | **Panel bilgi kutusu** — svchost→Microsoft araştırmasının kısa özeti (IP rotasyonu kanıtı + internet gitme sebebi + AKILLI KORUMA) | 3·MOD üst bilgi kutusu |
 
-## 5. Kaynaklar
+## 5. v1.4.0 — "SÜREKLİ Microsoft'a bağlı svchost kim?" + NCSI PASİF MOD çözümü
+
+> Kullanıcı gözlemi: *"svchostların biri mi sihost mu bi servis mi ne svchostla çalışıyo ama sürekli
+> microsofta bağlı onu kapatınca internete bağlanamıyosun çok garip — bunu algılayabiliyor musun?"*
+> Cevap: **EVET, artık adıyla anılıyor.** Sürekli Microsoft'a bağlı görünen 3 ayrı aktör vardır ve
+> üçü de birbirinden FARKLIDIR:
+
+| Aktör (svchost içinde) | Bağlantı şekli | Ne yapar | Kapatınca ne olur | Hüküm |
+|---|---|---|---|---|
+| **WpnService** (Windows Push Notification) | `*.notify.windows.com:443` — **SÜREKLİ AÇIK** (kalıcı bağlantı) | Mağaza/uygulama bildirimlerini taşır | **İnternet ASLA etkilenmez** — yalnız bildirimler ölür. İşte senin "sürekli bağlı" gözleminin ASIL SAHİBİ budur | Bilgi — istersen 4·OPTIMIZER "WpnService" ile kesilir (CIS Windows 11 kıyaslama seti de "Disabled" önerir) |
+| **NCSI** (NlaSvc/NcsiSvc) | `www.msftconnecttest.com` + `dns.msftncsi.com` — **periyodik yoklama** (30 dk - 6 saat) | "İnternet var mı?" ölçer — internet taşıyıcı DEĞİLDİR | Windows "internet yok" ikonu basar, UWP/Store uygulamaları bağlanmayı REDDER (gerçekte bağlantı çalışır) — "internet gitti" HİSSİ budur | Hayati — ASLA kapatılmaz (8 hayati servis listesinde); MS trafiği NCSI PASİF MOD ile sıfırlanır |
+| **Dnscache** (DNS İstemcisi) | SENİN tarayıcın adına DNS sorgusu (Microsoft'a değil) | google.com → IP çevirisi | Tüm programlar ad çözümleyemez → **internet gerçekten ölür** (tarayıcılar açılmaz) | HAYATİ — AKILLI KORUMA asla kesmez |
+| **Dhcp** | Modemle (67/68) konuşur | IP adresi alımı | Ağ yenilenince bağlantı düşer | HAYATİ — AKILLI KORUMA asla kesmez |
+
+### NCSI PASİF MOD — "kapatmadan sıfırlama" (v1.4.0 çözümü, MS resmî)
+Senin istediğin tam olarak bu: **servisi kapatmadan Microsoft'a giden tek paketi kesmek.**
+
+```cmd
+:: 4·GENİŞ OPTİMIZER → SIFIR GÜVEN → "NCSI pasif mod" (tek tık) — arka planda bu çalışır:
+reg add "HKLM\SYSTEM\CurrentControlSet\Services\NlaSvc\Parameters\Internet" /v EnableActiveProbing /t REG_DWORD /d 0 /f
+```
+- **Nasıl çalışır:** `EnableActiveProbing=0` → Windows aktif yoklamayı bırakır, **PASİF yoklamaya** geçer:
+  MS resmî dokümanı: "The system relies on passive probing... uses network statistics such as
+  recently sent/received packets, TTL values" — yani bağlantı durumunu SENİN gerçek trafiğinin
+  akışından çıkarır. Microsoft'a TEK PAKET gitmez.
+- **Neden güvenli:** NCSI servisi çalışmaya devam eder → "internet yok" ikonu felaketi yaşanmaz,
+  UWP/Store reddetmez. (Aktif yoklama kapatıldığında ikonun ilk tespiti ~15-30 sn gecikebilir —
+  PassivePollPeriod=15s varsayılan; ilk gerçek trafikle ikon düzelir.)
+- **Çift kilit (opsiyonel):** 4·OPTIMIZER "NCSI uçlarını hosts'a yaz" — msftconnecttest.com +
+  dns.msftncsi.com ailesini hosts'ta 0.0.0.0'a çiviler; pasif mod bir güncellemeyle yenilense bile
+  yoklama DNS düzeyinde boğulur.
+- Kaynak: <https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/troubleshoot-ncsi-guidance>
+
+### DoH kilidi — hosts'u atlayan şifreli DNS (v1.4.0)
+Windows 11'in ve tarayıcıların DoH'u hosts dosyasını atlayabilir. SIFIR GÜVEN kategorisi iki
+kilit birden vurur: (1) `netsh dnsclient set global doh=no` (resmî: istemcide DoH yasaklar),
+(2) bilinen DoH IP'lerine (1.1.1.1/8.8.8.8/9.9.9.9...) 443(TCP+QUIC) + 853(TCP=DoT) giden engeli —
+düz DNS (53) serbest kalır, internet bozulmaz.
+Kaynak: <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-dnsclient>
+
+### DEFAULT-DENY giden duvar — "Microsoft'a %0.1 şans" (v1.4.0)
+Tüm bu maddelerin ÜSTÜNE fiziksel çözüm: izin listesi dışında her giden bağlantı engellenir
+(`blockoutbound`). Yarın Microsoft yeni bir telemetri ucu eklerse — **zaten kapalıdır**, çünkü
+beyaz listede değil. İzinler: yerel ağ DNS/DHCP/NTP + tarayıcılar. Detay ve 9-madde puan dökümü:
+`docs/PUANLAMA_basari_analizi.md` bölüm 6-7.
+
+### v1.4.0'da araca eklenen somut özellikler (bu soru için)
+
+| Özellik | Nerede |
+|---|---|
+| **WPN/WNS tanıma** — svchost (WpnService) → notify.windows.com bağlantısı "BİLGİ — SÜREKLİ BAĞLI KANAL" olarak adlandırılır, otomatik kesilmez | canlı izleme olay akışı |
+| **NCSI olay açıklaması** — NCSI bağlantısında "servis ASLA kapatılmaz; MS trafiği için NCSI pasif mod" yönlendirmesi | canlı izleme olay akışı |
+| **SIFIR GÜVEN kategorisi** — NCSI pasif mod · NCSI hosts çift kilidi · DoH kapat · DoH IP engeli · WpnService kapat · DEFAULT-DENY giden duvar (geri al komutlarıyla) | 4·GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü) |
+| **8 hayati servis** — NcsiSvc hayati listeye eklendi (kapatınca Windows 'internet yok' der) | AKILLI KORUMA (msip motoru) |
+| **9-madde puan dökümü + %100 merdiveni** — 91 → 96 → 99,9 → fizik | `docs/PUANLAMA_basari_analizi.md` bölüm 6-7 |
+
+## 6. Kaynaklar
 
 1. Microsoft Download Center — Azure IP Ranges and Service Tags (haftalık):
    https://www.microsoft.com/en-us/download/details.aspx?id=56519
@@ -151,3 +207,15 @@ içindeki servisler** yazılır — örn. `svchost.exe (DiagTrack)`.
    https://www.reddit.com/r/AskNetsec/comments/e0015b/svchost_persistently_connecting_to_azure_ip
 9. Bu projenin resmî anlık görüntüsü: `ServiceTags_Public_20261207.json` (changeNumber 430) —
    DB `ms_ip_ranges.kaynak` alanına gömülü.
+10. MS Learn — NCSI troubleshooting guidance (EnableActiveProbing, pasif yoklama, probe uçları):
+    https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/troubleshoot-ncsi-guidance
+    — *"The system relies on passive probing to determine network connectivity… uses network
+    statistics such as recently sent/received packets, TTL values."* (v1.4.0 NCSI pasif modun dayanağı)
+11. MS Learn — netsh dnsclient (`set global doh=no`: "Forbids the use of DoH by the DNS client"):
+    https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-dnsclient
+12. MS Learn — netsh advfirewall (firewallpolicy = varsayılan giden davranışı yapılandırır):
+    https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-advfirewall
+13. Tenable CIS Windows 11 kıyaslama seti — WpnService 'StartupType Disabled' önerisi:
+    https://www.tenable.com/audits/items/CIS_Microsoft_Windows_11_Stand-alone_v5.0.0_L2.audit:587f6013de8c3a8688a66ec233e378d1
+14. MS Learn — Windows Push Notification Services (WNS) overview (bildirim kanalı):
+    https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/wns-overview

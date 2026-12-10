@@ -1,8 +1,8 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.3.0)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.4.0)
 
-> **4 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME · ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 85 ince ayar: kategori çipleri · ★önerilen · GERİ AL · canlı UYGULANMIŞ/AÇIK durumu · NVIDIA/Intel/Logitech/Razer/SteelSeries/Corsair/AMD donanım telemetrisi).**
+> **4 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME · ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 90+ ince ayar · 10 kategori: SIFIR GÜVEN dahil (NCSI pasif mod · DoH kilidi · WNS kanalı · DEFAULT-DENY giden duvar — 'Microsoft'a %0.1 şans' profili) · kategori çipleri · ★önerilen · GERİ AL · canlı UYGULANMIŞ/AÇIK durumu · NVIDIA/Intel/Logitech/Razer/SteelSeries/Corsair/AMD donanım telemetrisi).**
 > Bilgi bankası: **211.351 repo taraması** (x9.1 birleşik) → **1.144.765 giriş**
-> (x11: +316 resmî MS IP aralığı + 7 hayati servis) ·
+> (x11: +316 resmî MS IP aralığı + 8 hayati servis) ·
 > uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 · reg 6.310 · ETW 224 ·
 > appx 4.801 · WMI 7 · güvenlik duvarı 18 · GDID/kimlik 17 — demo **1.134.802 kan emici**.
 >

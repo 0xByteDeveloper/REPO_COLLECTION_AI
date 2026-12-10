@@ -26,8 +26,8 @@ namespace fs = std::filesystem;
 
 namespace iz {
 
-inline const char* VERSION = "1.3.0";
-inline const char* CODENAME = "GOD SSS TIER · VETERAN · x12 GENİŞ OPTİMIZER";
+inline const char* VERSION = "1.4.0";
+inline const char* CODENAME = "GOD SSS TIER · VETERAN · x13 SIFIR GÜVEN";
 
 // ---------------------------------------------------------------------------
 // Minik JSON (IWX motoruyla aynı yaklaşım — tek ikili, bağımlılıksız)

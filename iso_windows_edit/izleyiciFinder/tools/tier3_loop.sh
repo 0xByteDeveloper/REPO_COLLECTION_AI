@@ -67,7 +67,6 @@ if [ "$LEFT2" -le 0 ] && [ ! -f "$DONE_MARK" ]; then
     DEMO=$(./izleyici bul --demo 2>/dev/null | grep -oE '[0-9]+ kan emici' | head -1)
     TEMIZ=$(./izleyici bul --temiz 2>/dev/null | grep -oE '[0-9]+ kan emici' | head -1)
     log "GOD zincir: demo=$DEMO temiz=$TEMIZ"
-    # dogrula GOD-SİCİL doğrulaması --temiz ile yapılır (varsayılan=vanilla demo → her zaman exit 1)
     ./izleyici dogrula --temiz > /dev/null 2>&1 && { log "dogrula --temiz exit 0 — GOD"; touch "$DONE_MARK"; } || log "dogrula --temiz FAIL — işaretleyici YAZILMADI, sonraki tık yeniden dener"
     rm -f "$MLOCK"
   fi

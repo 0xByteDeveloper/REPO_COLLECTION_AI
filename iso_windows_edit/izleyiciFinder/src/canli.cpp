@@ -97,6 +97,18 @@ std::string svchost_hukum(const std::string& services, std::string& hukum,
                 "tek tek kapatılır (DiagTrack...) + uçlar hosts bloğunda";
         return hayati;
     }
+    // x13: WpnService — SÜREKLİ BAĞLI WNS bildirim kanalı (senin 'svchost sürekli
+    // Microsoft'a bağlı' gözleminin asıl sahibi): *.notify.windows.com:443'ye
+    // kalıcı bağlantı tutar. İnterneti taşıMAZ; kapatınca yalnız bildirimler
+    // ölür (4·OPTIMIZER → 'WpnService'). Otomatik kesim listesine girmez.
+    if (util::contains(s, "wpnservice") || util::contains(s, "wpnuserservice")) {
+        hukum = "BİLGİ";
+        neden = "SÜREKLİ BAĞLI KANAL: WNS bildirim servisi (*.notify.windows.com:443) "
+                "— Windows'un kalıcı bağlantı tutan tek masum svchost'u. İnternet "
+                "taşıyıcı DEĞİLDİR; kesmek istersen 4·OPTIMIZER 'WpnService' "
+                "(bildirimler ölür, internet etkilenmez) — otomatik kesilmez";
+        return "WpnService";
+    }
     if (util::contains(s, "diagtrack") || util::contains(s, "dmwappush") ||
         util::contains(s, "wercs") || util::contains(s, "usosvc") ||
         util::contains(s, "wuauserv") || util::contains(s, "dosvc")) {
@@ -164,6 +176,15 @@ void tur_windows() {
         std::string neden = hukum == "KAN EMİCİ"
             ? "senin iznin dışında giden bağlantı — hosts bloğu + güvenlik duvarı kapatır"
             : "sınıflandırılmış bağlantı (Wireshark gözlemi)";
+        // x13: NCSI — 'internet var mı' yoklaması (masum ama Microsoft'a gider):
+        // tek paket bile gitmesin istiyorsan 4·OPTIMIZER 'NCSI pasif mod' —
+        // EnableActiveProbing=0 → Windows durumu trafiğin akışından çıkarır (MS resmî)
+        if (util::contains(sinif, "NCSI"))
+            neden = "NCSI 'internet var mı' yoklaması (www.msftconnecttest.com) — "
+                    "internet taşıyıcı DEĞİL, ölçer. Servis ASLA kapatılmaz: kapatınca "
+                    "Windows 'internet yok' der ve UWP/Store uygulamaları reddeder "
+                    "(senin 'kapatınca internet gitti' gizemi). Microsoft'a gitmesini "
+                    "istemiyorsan: 4·OPTIMIZER 'NCSI pasif mod' — tek paket sıfırlanır";
         std::string aksiyon;
         bool svchost = util::contains(util::lower(c.process), "svchost");
         bool ms_aralik = util::contains(sinif, "MS-ARALIK");
@@ -307,7 +328,7 @@ const Sahne SAHNELER[] = {
     {"TCP", "rundll32.exe", "20.55.13x.x:443", "BİLİNMİYEN",
      "tanımsız süreç giden bağlantı kurdu — süreci ve hedefi izleyiciFinder'dan sorgula", "ŞÜPHELİ"},
     {"TCP", "svchost.exe (NlaSvc — NCSI)", "www.msftconnecttest.com:80", "NCSI",
-     "ağ bağlantı denetimi (normalde masum ama kapatılabilir)", "BİLGİ"},
+     "NCSI 'internet var mı' yoklaması — internet taşıyıcı DEĞİL, ölçer. Servis ASLA kapatılmaz: kapatınca Windows 'internet yok' der ve UWP/Store reddeder (senin 'kapatınca internet gitti' gizemi). Microsoft'a gitmesini sıfırlamak istersen: 4·OPTIMIZER → SIFIR GÜVEN → 'NCSI pasif mod' (EnableActiveProbing=0 — MS resmî pasif yoklama)", "BİLGİ"},
     {"GÖREV", "Görev Zamanlayıcı", "\\Microsoft\\Windows\\WindowsUpdate\\Automatic App Update",
      "mağaza uygulaması güncellemesi", "Store uygulamaları arka planda kendi kendine güncellenir", "KAN EMİCİ"},
     {"TCP", "jusched.exe (Java)", "java.com:443", "ÜÇÜNCÜ PARTİ (java)",
@@ -333,7 +354,7 @@ const Sahne SAHNELER[] = {
      "bu svchost DNS İstemcisi + Ağ Konumu taşıyor — internetin yaşam damarı; MS uçlarına giden bağlantı servis içindeki başka bir kanaldan, YALNIZ uç bloğu kapatılır", "BİLGİ"},
     {"SVCHOST→MS", "svchost.exe (WpnService — WNS)", "notify.windows.com:443",
      "MS — WNS anlık bildirim (FQDN sabit, IP aralıkları Microsoft tarafından yayınlanmaz)",
-     "bildirim kanalı: IP'ler 'periodically değişir' (resmî sayfa) ama FQDN sabittir (*.notify.windows.com) — istenirse hosts bloğuna eklenir, svchost asla kesilmez", "BİLGİ"},
+     "SÜREKLİ BAĞLI KANAL: WNS bildirim servisi Windows'un kalıcı bağlantı tutan tek masum svchost'u (*.notify.windows.com:443) — senin 'svchost sürekli Microsoft'a bağlı' gözleminin asıl sahibi. İnternet ASLA etkilenmez; kesmek istersen 4·OPTIMIZER → SIFIR GÜVEN → 'WpnService' (bildirimler ölür) — otomatik kesilmez", "BİLGİ"},
     {"GÜNCELLEME", "svchost.exe (wuauserv)", "40.90.8.52:443",
      "MS-ARALIK — MS — Windows Update teslim ağı (Delivery Optimization) [resmî ServiceTags]",
      "Windows Update senin iznin dışında güncelleme çekiyor — wuauserv/UsoSvc/WaaSMedicSvc üçlüsü + DoSvc kapatılır, hosts bloğu update uçlarını 0.0.0.0 yapar", "KAN EMİCİ"},

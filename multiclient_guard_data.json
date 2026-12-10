@@ -1,0 +1,7752 @@
+{
+ "total": 180103,
+ "queries": [
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 548045,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:25"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "the finals cheat",
+   "sort": "best",
+   "total_count": 110,
+   "n": 110,
+   "fetched_at": "2026-12-09 11:33"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "overlay cheat",
+   "sort": "best",
+   "total_count": 787,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:46"
+  },
+  {
+   "job": 5,
+   "cat": "antidebug",
+   "q": "hook detection",
+   "sort": "best",
+   "total_count": 740,
+   "n": 200,
+   "fetched_at": "2026-12-08 21:01"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "game cheat stars:1..10",
+   "sort": "best",
+   "total_count": 1404,
+   "n": 1000,
+   "fetched_at": "2026-12-09 01:18"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 565,
+   "n": 200,
+   "fetched_at": "2026-12-09 01:53"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anti-cheat language:C++",
+   "sort": "best",
+   "total_count": 425,
+   "n": 425,
+   "fetched_at": "2026-12-09 00:01"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "equ8",
+   "sort": "best",
+   "total_count": 16,
+   "n": 16,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "game overlay",
+   "sort": "best",
+   "total_count": 3617,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:21"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 920,
+   "n": 920,
+   "fetched_at": "2026-12-09 16:33"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "cheat provider",
+   "sort": "best",
+   "total_count": 52,
+   "n": 52,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 624,
+   "n": 624,
+   "fetched_at": "2026-12-09 16:55"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 10903,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:15"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 5386,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:47"
+  },
+  {
+   "job": 22,
+   "cat": "ai",
+   "q": "cheat detection machine learning filename:README.md",
+   "sort": "code",
+   "total_count": 7776,
+   "n": 134,
+   "detail": 0,
+   "basic": 134,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external cheat language:C++",
+   "sort": "best",
+   "total_count": 855,
+   "n": 199,
+   "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 22,
+   "cat": "vmdetect",
+   "q": "hypervisor detection filename:README.md",
+   "sort": "code",
+   "total_count": 5968,
+   "n": 160,
+   "detail": 0,
+   "basic": 160,
+   "fetched_at": "2026-12-09 11:08"
+  },
+  {
+   "job": 1,
+   "cat": "multiboxing",
+   "q": "multiboxing pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 107,
+   "n": 107,
+   "fetched_at": "2026-12-08 20:45"
+  },
+  {
+   "job": 5,
+   "cat": "antidebug",
+   "q": "process protection",
+   "sort": "best",
+   "total_count": 1191,
+   "n": 300,
+   "fetched_at": "2026-12-08 21:01"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:DarthTon",
+   "sort": "user",
+   "total_count": 7,
+   "n": 7,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "tarkov cheat",
+   "sort": "best",
+   "total_count": 82,
+   "n": 82,
+   "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox hack",
+   "sort": "best",
+   "total_count": 1883,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:00"
+  },
+  {
+   "job": 28,
+   "cat": "hwid",
+   "q": "hwid spoofer language:C#",
+   "sort": "best",
+   "total_count": 39,
+   "n": 39,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "rage cheat",
+   "sort": "best",
+   "total_count": 187,
+   "n": 187,
+   "fetched_at": "2026-12-09 11:41"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack pushed:2019-01-01..2019-12-31",
+   "sort": "best",
+   "total_count": 757,
+   "n": 200,
+   "fetched_at": "2026-12-09 02:19"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 132,
+   "n": 132,
+   "fetched_at": "2026-12-09 16:38"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "topic:escape-from-tarkov",
+   "sort": "best",
+   "total_count": 252,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:37"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "cheat trainer",
+   "sort": "best",
+   "total_count": 3273,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:51"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "cs2 cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 999,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:31"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "sea of thieves cheat",
+   "sort": "best",
+   "total_count": 68,
+   "n": 68,
+   "fetched_at": "2026-12-09 02:24"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "triggerbot",
+   "sort": "best",
+   "total_count": 1691,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:55"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "gta anticheat",
+   "sort": "best",
+   "total_count": 14,
+   "n": 14,
+   "fetched_at": "2026-12-08 21:05"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "game cheat pushed:>=2025-06-01",
+   "sort": "updated",
+   "total_count": 3451,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:51"
+  },
+  {
+   "job": 1,
+   "cat": "multiboxing",
+   "q": "multiboxing",
+   "sort": "best",
+   "total_count": 203,
+   "n": 203,
+   "fetched_at": "2026-12-08 20:44"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "esp cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 3310,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:18"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "trainer stars:1..10",
+   "sort": "best",
+   "total_count": 60456,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:35"
+  },
+  {
+   "job": 23,
+   "cat": "bypass",
+   "q": "vanguard bypass",
+   "sort": "best",
+   "total_count": 69,
+   "n": 69,
+   "fetched_at": "2026-12-09 02:35"
+  },
+  {
+   "job": 16,
+   "cat": "hwid",
+   "q": "hwid pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 509,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:26"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:101..1000",
+   "sort": "best",
+   "total_count": 923,
+   "n": 923,
+   "fetched_at": "2026-12-09 13:13"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "anticheat stars:11..100",
+   "sort": "best",
+   "total_count": 255,
+   "n": 255,
+   "fetched_at": "2026-12-08 20:48"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "division cheat",
+   "sort": "best",
+   "total_count": 36,
+   "n": 36,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "battlefield cheat",
+   "sort": "best",
+   "total_count": 163,
+   "n": 163,
+   "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "game cheat pushed:2019-01-01..2019-12-31",
+   "sort": "best",
+   "total_count": 131,
+   "n": 131,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "gameguard",
+   "sort": "best",
+   "total_count": 185,
+   "n": 185,
+   "fetched_at": "2026-12-08 20:52"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "game cheat stars:0 pushed:2025-07-01..2025-09-30",
+   "sort": "best",
+   "total_count": 345,
+   "n": 345,
+   "fetched_at": "2026-12-09 16:44"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "skin changer",
+   "sort": "best",
+   "total_count": 2243,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:38"
+  },
+  {
+   "job": 11,
+   "cat": "hwid",
+   "q": "hwid language:Rust",
+   "sort": "best",
+   "total_count": 45,
+   "n": 45,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 21,
+   "cat": "game",
+   "q": "minecraft anticheat language:Java",
+   "sort": "best",
+   "total_count": 267,
+   "n": 267,
+   "fetched_at": "2026-12-09 02:26"
+  },
+  {
+   "job": 12,
+   "cat": "hwid",
+   "q": "hwid pushed:2024-01-01..2025-06-30",
+   "sort": "best",
+   "total_count": 629,
+   "n": 500,
+   "fetched_at": "2026-12-09 00:07"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "hvh",
+   "sort": "best",
+   "total_count": 1456,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:38"
+  },
+  {
+   "job": 23,
+   "cat": "hwid",
+   "q": "hwid spoofer pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 786,
+   "n": 198,
+   "fetched_at": "2026-12-09 02:35"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "trainer pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 199087,
+   "n": 99,
+   "fetched_at": "2026-12-09 13:36"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:11..100",
+   "sort": "best",
+   "total_count": 11312,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:20"
+  },
+  {
+   "job": 7,
+   "cat": "ai",
+   "q": "neural anticheat",
+   "sort": "best",
+   "total_count": 12,
+   "n": 12,
+   "fetched_at": "2026-12-08 21:06"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:C++",
+   "sort": "best",
+   "total_count": 16468,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:56"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox exploit pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 547,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:33"
+  },
+  {
+   "job": 5,
+   "cat": "vmdetect",
+   "q": "vm detection",
+   "sort": "best",
+   "total_count": 716,
+   "n": 500,
+   "fetched_at": "2026-12-08 21:01"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 8948,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:18"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "anticheat language:C",
+   "sort": "best",
+   "total_count": 96,
+   "n": 96,
+   "fetched_at": "2026-12-09 11:44"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:HTML",
+   "sort": "best",
+   "total_count": 26216,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:04"
+  },
+  {
+   "job": 21,
+   "cat": "game",
+   "q": "minecraft anticheat stars:0",
+   "sort": "best",
+   "total_count": 233,
+   "n": 233,
+   "fetched_at": "2026-12-09 02:25"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "game hack stars:11..100",
+   "sort": "best",
+   "total_count": 410,
+   "n": 410,
+   "fetched_at": "2026-12-09 01:33"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:HTML",
+   "sort": "best",
+   "total_count": 87021,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:01"
+  },
+  {
+   "job": 9,
+   "cat": "hwid",
+   "q": "machine id",
+   "sort": "best",
+   "total_count": 8206,
+   "n": 200,
+   "fetched_at": "2026-12-08 21:10"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "game hack stars:1..10",
+   "sort": "best",
+   "total_count": 3564,
+   "n": 1000,
+   "fetched_at": "2026-12-09 01:33"
+  },
+  {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass stars:1..10",
+   "sort": "best",
+   "total_count": 13718,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:28"
+  },
+  {
+   "job": 22,
+   "cat": "hwid",
+   "q": "hardware fingerprint filename:README.md",
+   "sort": "code",
+   "total_count": 56000,
+   "n": 269,
+   "detail": 269,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:53"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub stars:1..10",
+   "sort": "best",
+   "total_count": 2037,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:12"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script language:Lua pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 5735,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:55"
+  },
+  {
+   "job": 15,
+   "cat": "hwid",
+   "q": "hwid stars:0",
+   "sort": "best",
+   "total_count": 4291,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:21"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 387472,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:24"
+  },
+  {
+   "job": 4,
+   "cat": "hwid",
+   "q": "hwid pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 2403,
+   "n": 98,
+   "fetched_at": "2026-12-08 20:59"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "wallhack stars:1..10",
+   "sort": "best",
+   "total_count": 376,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:23"
+  },
+  {
+   "job": 16,
+   "cat": "cheat",
+   "q": "aimbot pushed:2022-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 1035,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:25"
+  },
+  {
+   "job": 11,
+   "cat": "hwid",
+   "q": "hwid spoofer language:C++",
+   "sort": "best",
+   "total_count": 147,
+   "n": 147,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 22,
+   "cat": "anticheat",
+   "q": "anticheat filename:README.md",
+   "sort": "code",
+   "total_count": 5408,
+   "n": 358,
+   "fetched_at": "2026-12-09 10:08"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "cheat engine filename:README.md",
+   "sort": "code",
+   "total_count": 94464,
+   "n": 167,
+   "detail": 0,
+   "basic": 167,
+   "fetched_at": "2026-12-09 11:14"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2025-07-01..2025-12-31",
+   "sort": "best",
+   "total_count": 31970,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:22"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "kernel driver filename:README.md",
+   "sort": "code",
+   "total_count": 204800,
+   "n": 272,
+   "detail": 0,
+   "basic": 272,
+   "fetched_at": "2026-12-09 11:14"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 1230,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:53"
+  },
+  {
+   "job": 22,
+   "cat": "anticheat",
+   "q": "anti-cheat filename:README.md",
+   "sort": "code",
+   "total_count": 19232,
+   "n": 263,
+   "fetched_at": "2026-12-09 10:11"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 9165,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:44"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "logitech macro",
+   "sort": "best",
+   "total_count": 162,
+   "n": 162,
+   "fetched_at": "2026-12-09 11:40"
+  },
+  {
+   "job": 22,
+   "cat": "multiclient",
+   "q": "multiclient filename:README.md",
+   "sort": "code",
+   "total_count": 1692,
+   "n": 258,
+   "fetched_at": "2026-12-09 10:17"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "dll injector",
+   "sort": "best",
+   "total_count": 2433,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:56"
+  },
+  {
+   "job": 21,
+   "cat": "game",
+   "q": "minecraft anticheat stars:101..1000",
+   "sort": "best",
+   "total_count": 7,
+   "n": 7,
+   "fetched_at": "2026-12-09 02:26"
+  },
+  {
+   "job": 1,
+   "cat": "multiboxing",
+   "q": "multibox",
+   "sort": "best",
+   "total_count": 767,
+   "n": 500,
+   "fetched_at": "2026-12-08 20:45"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "aimbot pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 8676,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:54"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "trainer stars:11..100",
+   "sort": "best",
+   "total_count": 6534,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:36"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 10790,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:16"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2025-07-01..2025-09-30",
+   "sort": "best",
+   "total_count": 38602,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:58"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 1447,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:39"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:1..10",
+   "sort": "best",
+   "total_count": 145665,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:18"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "apex external",
+   "sort": "best",
+   "total_count": 197,
+   "n": 197,
+   "fetched_at": "2026-12-09 01:30"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 9169,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:28"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack language:Java",
+   "sort": "best",
+   "total_count": 621,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:18"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 12676,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:26"
+  },
+  {
+   "job": 9,
+   "cat": "bypass",
+   "q": "cheat engine bypass",
+   "sort": "best",
+   "total_count": 32,
+   "n": 32,
+   "fetched_at": "2026-12-08 21:11"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "rust cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 746,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:34"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu stars:11..100",
+   "sort": "best",
+   "total_count": 401,
+   "n": 401,
+   "fetched_at": "2026-12-09 02:06"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox executor pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 890,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:57"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:EquiFox",
+   "sort": "user",
+   "total_count": 9,
+   "n": 9,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "undetected pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 5086,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:41"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 817,
+   "n": 817,
+   "fetched_at": "2026-12-09 16:46"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "driver mapper",
+   "sort": "best",
+   "total_count": 1986,
+   "n": 300,
+   "fetched_at": "2026-12-08 20:55"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "eft external",
+   "sort": "best",
+   "total_count": 25,
+   "n": 25,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 396,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:38"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 4222,
+   "n": 399,
+   "fetched_at": "2026-12-09 15:41"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "minecraft cheat client",
+   "sort": "best",
+   "total_count": 403,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:14"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 10979,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:25"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "cheat loader",
+   "sort": "best",
+   "total_count": 666,
+   "n": 99,
+   "fetched_at": "2026-12-09 11:42"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "cod cheat",
+   "sort": "best",
+   "total_count": 2564,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:34"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "rust cheat stars:0",
+   "sort": "best",
+   "total_count": 760,
+   "n": 299,
+   "fetched_at": "2026-12-09 12:43"
+  },
+  {
+   "job": 7,
+   "cat": "ai",
+   "q": "machine learning anticheat",
+   "sort": "best",
+   "total_count": 12,
+   "n": 12,
+   "fetched_at": "2026-12-08 21:06"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "anti-cheat stars:1..10",
+   "sort": "best",
+   "total_count": 1595,
+   "n": 500,
+   "fetched_at": "2026-12-08 20:50"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "aob scan",
+   "sort": "best",
+   "total_count": 65,
+   "n": 65,
+   "fetched_at": "2026-12-09 12:46"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub stars:11..100",
+   "sort": "best",
+   "total_count": 273,
+   "n": 273,
+   "fetched_at": "2026-12-09 02:12"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 993,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:27"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "xdefiant cheat",
+   "sort": "best",
+   "total_count": 20,
+   "n": 20,
+   "fetched_at": "2026-12-09 11:33"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "radar hack",
+   "sort": "best",
+   "total_count": 985,
+   "n": 200,
+   "fetched_at": "2026-12-08 23:59"
+  },
+  {
+   "job": 16,
+   "cat": "cheat",
+   "q": "game cheat pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 403,
+   "n": 403,
+   "fetched_at": "2026-12-09 01:23"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox executor stars:1..10",
+   "sort": "best",
+   "total_count": 251,
+   "n": 251,
+   "fetched_at": "2026-12-09 01:56"
+  },
+  {
+   "job": 4,
+   "cat": "hwid",
+   "q": "spoofer",
+   "sort": "best",
+   "total_count": 18222,
+   "n": 500,
+   "fetched_at": "2026-12-08 20:58"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp cheat stars:101..1000",
+   "sort": "best",
+   "total_count": 14,
+   "n": 14,
+   "fetched_at": "2026-12-09 12:32"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "rust script",
+   "sort": "best",
+   "total_count": 4349,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:43"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "vulnerable driver",
+   "sort": "best",
+   "total_count": 447,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:47"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "external cheat",
+   "sort": "best",
+   "total_count": 1932,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:57"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox executor stars:0",
+   "sort": "best",
+   "total_count": 1100,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:55"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script stars:0",
+   "sort": "updated",
+   "total_count": 18896,
+   "n": 1000,
+   "fetched_at": "2026-12-09 01:46"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "minecraft anticheat",
+   "sort": "best",
+   "total_count": 503,
+   "n": 503,
+   "fetched_at": "2026-12-08 21:03"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "game hack language:Rust",
+   "sort": "best",
+   "total_count": 86,
+   "n": 86,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "anti-cheat",
+   "sort": "best",
+   "total_count": 5704,
+   "n": 1000,
+   "fetched_at": "2026-12-08 20:49"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "bhop cheat",
+   "sort": "best",
+   "total_count": 82,
+   "n": 82,
+   "fetched_at": "2026-12-09 11:39"
+  },
+  {
+   "job": 16,
+   "cat": "anticheat",
+   "q": "anti-cheat pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 289,
+   "n": 289,
+   "fetched_at": "2026-12-09 01:25"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "moss anticheat",
+   "sort": "best",
+   "total_count": 3,
+   "n": 3,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 93201,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:25"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2026-04-01..2026-06-30",
+   "sort": "best",
+   "total_count": 50994,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:01"
+  },
+  {
+   "job": 7,
+   "cat": "ai",
+   "q": "ai anticheat pushed:>=2024-06-01",
+   "sort": "updated",
+   "total_count": 74,
+   "n": 74,
+   "fetched_at": "2026-12-08 21:07"
+  },
+  {
+   "job": 14,
+   "cat": "antidebug",
+   "q": "integrity check",
+   "sort": "best",
+   "total_count": 6456,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "warzone cheat",
+   "sort": "best",
+   "total_count": 243,
+   "n": 243,
+   "fetched_at": "2026-12-09 01:12"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anti-cheat language:Rust",
+   "sort": "best",
+   "total_count": 104,
+   "n": 104,
+   "fetched_at": "2026-12-09 00:02"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "wellbia",
+   "sort": "best",
+   "total_count": 7,
+   "n": 7,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox bypass",
+   "sort": "best",
+   "total_count": 464,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:02"
+  },
+  {
+   "job": 22,
+   "cat": "antidebug",
+   "q": "anti-debugging filename:README.md",
+   "sort": "code",
+   "total_count": 2308,
+   "n": 87,
+   "detail": 87,
+   "basic": 0,
+   "fetched_at": "2026-12-09 11:02"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 10695,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:51"
+  },
+  {
+   "job": 16,
+   "cat": "anticheat",
+   "q": "anti-cheat pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 182,
+   "n": 182,
+   "fetched_at": "2026-12-09 01:26"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "apex cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 167,
+   "n": 167,
+   "fetched_at": "2026-12-09 02:32"
+  },
+  {
+   "job": 11,
+   "cat": "hwid",
+   "q": "hwid language:C#",
+   "sort": "best",
+   "total_count": 195,
+   "n": 195,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "game overlay stars:0",
+   "sort": "best",
+   "total_count": 2225,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:35"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox executor pushed:2025-01-01..2025-12-31",
+   "sort": "best",
+   "total_count": 248,
+   "n": 248,
+   "fetched_at": "2026-12-09 01:57"
+  },
+  {
+   "job": 14,
+   "cat": "antidebug",
+   "q": "injection detection",
+   "sort": "best",
+   "total_count": 3984,
+   "n": 200,
+   "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2025-01-01..2025-03-31",
+   "sort": "best",
+   "total_count": 31389,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:55"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "game offsets",
+   "sort": "best",
+   "total_count": 264,
+   "n": 264,
+   "fetched_at": "2026-12-09 11:42"
+  },
+  {
+   "job": 12,
+   "cat": "anticheat",
+   "q": "topic:game-security",
+   "sort": "best",
+   "total_count": 99,
+   "n": 99,
+   "fetched_at": "2026-12-09 00:05"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "byfron",
+   "sort": "best",
+   "total_count": 189,
+   "n": 189,
+   "fetched_at": "2026-12-08 21:04"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "valorant spoofer",
+   "sort": "best",
+   "total_count": 110,
+   "n": 110,
+   "fetched_at": "2026-12-09 12:40"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 665,
+   "n": 665,
+   "fetched_at": "2026-12-09 16:52"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "minecraft hack client",
+   "sort": "best",
+   "total_count": 737,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:14"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "game hack stars:0",
+   "sort": "best",
+   "total_count": 12924,
+   "n": 1000,
+   "fetched_at": "2026-12-09 01:32"
+  },
+  {
+   "job": 16,
+   "cat": "anticheat",
+   "q": "anti-cheat pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 333,
+   "n": 333,
+   "fetched_at": "2026-12-09 01:25"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "anticheat stars:>1000",
+   "sort": "best",
+   "total_count": 3,
+   "n": 3,
+   "fetched_at": "2026-12-08 20:48"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "standoff 2 cheat",
+   "sort": "best",
+   "total_count": 68,
+   "n": 68,
+   "fetched_at": "2026-12-09 12:44"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script language:Lua stars:0",
+   "sort": "best",
+   "total_count": 6686,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:29"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "dma cheat",
+   "sort": "best",
+   "total_count": 240,
+   "n": 240,
+   "fetched_at": "2026-12-09 02:44"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack language:C#",
+   "sort": "best",
+   "total_count": 1699,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:16"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "minecraft hacked client",
+   "sort": "best",
+   "total_count": 667,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:26"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "bunny hop cheat",
+   "sort": "best",
+   "total_count": 96,
+   "n": 96,
+   "fetched_at": "2026-12-09 11:39"
+  },
+  {
+   "job": 1,
+   "cat": "singleton",
+   "q": "single instance",
+   "sort": "best",
+   "total_count": 3184,
+   "n": 300,
+   "fetched_at": "2026-12-08 20:45"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "topic:mod-menu",
+   "sort": "best",
+   "total_count": 209,
+   "n": 209,
+   "fetched_at": "2026-12-09 11:37"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Java",
+   "sort": "best",
+   "total_count": 2232,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:52"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack language:Python",
+   "sort": "best",
+   "total_count": 1780,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:17"
+  },
+  {
+   "job": 9,
+   "cat": "game",
+   "q": "anticheat topic:ai",
+   "sort": "best",
+   "total_count": 12,
+   "n": 12,
+   "fetched_at": "2026-12-08 21:11"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "csgo cheat stars:0",
+   "sort": "best",
+   "total_count": 488,
+   "n": 488,
+   "fetched_at": "2026-12-09 02:29"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub stars:0",
+   "sort": "best",
+   "total_count": 12457,
+   "n": 1000,
+   "fetched_at": "2026-12-09 02:11"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "mod menu language:C++ stars:0",
+   "sort": "best",
+   "total_count": 564,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:32"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "wallhack stars:0",
+   "sort": "best",
+   "total_count": 2204,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:39"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "overlay cheat stars:0",
+   "sort": "best",
+   "total_count": 501,
+   "n": 199,
+   "fetched_at": "2026-12-09 12:34"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat menu stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 1568,
+   "n": 199,
+   "fetched_at": "2026-12-09 15:48"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 21493,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:16"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack stars:101..1000",
+   "sort": "best",
+   "total_count": 68,
+   "n": 68,
+   "fetched_at": "2026-12-09 02:19"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "cheat menu pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 2765,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:39"
+  },
+  {
+   "job": 16,
+   "cat": "multiclient",
+   "q": "multiclient pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 262,
+   "n": 262,
+   "fetched_at": "2026-12-09 01:28"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:>1000",
+   "sort": "best",
+   "total_count": 147,
+   "n": 147,
+   "fetched_at": "2026-12-09 13:13"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "game hacking tutorial",
+   "sort": "best",
+   "total_count": 98,
+   "n": 98,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 58644,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:29"
+  },
+  {
+   "job": 22,
+   "cat": "bypass",
+   "q": "anticheat bypass filename:README.md",
+   "sort": "code",
+   "total_count": 1184,
+   "n": 201,
+   "detail": 201,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:33"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "hackshield",
+   "sort": "best",
+   "total_count": 74,
+   "n": 74,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 22,
+   "cat": "multiclient",
+   "q": "smurf filename:README.md",
+   "sort": "code",
+   "total_count": 5368,
+   "n": 174,
+   "detail": 174,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:30"
+  },
+  {
+   "job": 14,
+   "cat": "antidebug",
+   "q": "enigma protector",
+   "sort": "best",
+   "total_count": 9,
+   "n": 9,
+   "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack language:Lua",
+   "sort": "best",
+   "total_count": 146,
+   "n": 146,
+   "fetched_at": "2026-12-09 02:18"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "imgui overlay stars:0",
+   "sort": "best",
+   "total_count": 183,
+   "n": 182,
+   "fetched_at": "2026-12-09 12:36"
+  },
+  {
+   "job": 22,
+   "cat": "antidebug",
+   "q": "anti-debug filename:README.md",
+   "sort": "code",
+   "total_count": 4936,
+   "n": 211,
+   "detail": 211,
+   "basic": 0,
+   "fetched_at": "2026-12-09 11:01"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "warzone cheat stars:0",
+   "sort": "best",
+   "total_count": 114,
+   "n": 114,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "memory scanner",
+   "sort": "best",
+   "total_count": 806,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:48"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "league of legends cheat",
+   "sort": "best",
+   "total_count": 68,
+   "n": 68,
+   "fetched_at": "2026-12-09 02:23"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub language:HTML",
+   "sort": "best",
+   "total_count": 630,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:14"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "cheat engine",
+   "sort": "best",
+   "total_count": 2948,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:52"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "mod menu pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 9115,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:19"
+  },
+  {
+   "job": 22,
+   "cat": "bypass",
+   "q": "kdmapper filename:README.md",
+   "sort": "code",
+   "total_count": 378,
+   "n": 159,
+   "detail": 159,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:43"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "xigncode3",
+   "sort": "best",
+   "total_count": 26,
+   "n": 26,
+   "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat stars:0",
+   "sort": "best",
+   "total_count": 423,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:36"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "game cheat stars:0 pushed:2025-01-01..2025-03-31",
+   "sort": "best",
+   "total_count": 94,
+   "n": 94,
+   "fetched_at": "2026-12-09 16:43"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "division cheat stars:0",
+   "sort": "best",
+   "total_count": 31,
+   "n": 31,
+   "fetched_at": "2026-12-09 12:43"
+  },
+  {
+   "job": 4,
+   "cat": "hwid",
+   "q": "hwid unban",
+   "sort": "best",
+   "total_count": 41,
+   "n": 41,
+   "fetched_at": "2026-12-08 20:58"
+  },
+  {
+   "job": 22,
+   "cat": "bypass",
+   "q": "hwid ban filename:README.md",
+   "sort": "code",
+   "total_count": 2820,
+   "n": 205,
+   "detail": 205,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:39"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 8082,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:19"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script language:Lua",
+   "sort": "best",
+   "total_count": 7590,
+   "n": 1000,
+   "fetched_at": "2026-12-09 01:48"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack pushed:2018-01-01..2018-12-31",
+   "sort": "best",
+   "total_count": 766,
+   "n": 200,
+   "fetched_at": "2026-12-09 02:20"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "radar cheat",
+   "sort": "best",
+   "total_count": 897,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:24"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 2362,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:23"
+  },
+  {
+   "job": 1,
+   "cat": "multiclient",
+   "q": "session guard",
+   "sort": "best",
+   "total_count": 984,
+   "n": 200,
+   "fetched_at": "2026-12-08 20:44"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "game cheat stars:0 pushed:2025-04-01..2025-06-30",
+   "sort": "best",
+   "total_count": 1268,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:44"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 167,
+   "n": 167,
+   "fetched_at": "2026-12-09 01:53"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "roblox exploit filename:README.md",
+   "sort": "code",
+   "total_count": 1808,
+   "n": 233,
+   "detail": 0,
+   "basic": 233,
+   "fetched_at": "2026-12-09 11:12"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "deadlock cheat",
+   "sort": "best",
+   "total_count": 128,
+   "n": 128,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "esp stars:0",
+   "sort": "best",
+   "total_count": 305509,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:23"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "pubg cheat",
+   "sort": "best",
+   "total_count": 246,
+   "n": 246,
+   "fetched_at": "2026-12-09 01:09"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub language:Lua",
+   "sort": "best",
+   "total_count": 3025,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:14"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anti-cheat language:C#",
+   "sort": "best",
+   "total_count": 335,
+   "n": 300,
+   "fetched_at": "2026-12-09 00:01"
+  },
+  {
+   "job": 22,
+   "cat": "vmdetect",
+   "q": "virtual machine detection filename:README.md",
+   "sort": "code",
+   "total_count": 143872,
+   "n": 172,
+   "detail": 0,
+   "basic": 172,
+   "fetched_at": "2026-12-09 11:08"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "overwatch cheat",
+   "sort": "best",
+   "total_count": 88,
+   "n": 88,
+   "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "anticheat language:Lua",
+   "sort": "best",
+   "total_count": 406,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Go",
+   "sort": "best",
+   "total_count": 394,
+   "n": 393,
+   "fetched_at": "2026-12-09 13:52"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 1217,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:52"
+  },
+  {
+   "job": 8,
+   "cat": "bypass",
+   "q": "anticheat bypass pushed:>=2025-06-01",
+   "sort": "updated",
+   "total_count": 101,
+   "n": 101,
+   "fetched_at": "2026-12-08 21:09"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 5657,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:31"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "palworld cheat",
+   "sort": "best",
+   "total_count": 56,
+   "n": 56,
+   "fetched_at": "2026-12-09 01:14"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external cheat language:Python",
+   "sort": "best",
+   "total_count": 121,
+   "n": 121,
+   "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "cheat loader stars:0",
+   "sort": "best",
+   "total_count": 419,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:42"
+  },
+  {
+   "job": 16,
+   "cat": "anticheat",
+   "q": "anti-cheat pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 280,
+   "n": 280,
+   "fetched_at": "2026-12-09 01:25"
+  },
+  {
+   "job": 22,
+   "cat": "multiclient",
+   "q": "alt account filename:README.md",
+   "sort": "code",
+   "total_count": 1896448,
+   "n": 183,
+   "detail": 183,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:29"
+  },
+  {
+   "job": 35,
+   "cat": "bypass",
+   "q": "bypass stars:0 language:C++",
+   "sort": "best",
+   "total_count": 698,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:07"
+  },
+  {
+   "job": 12,
+   "cat": "hwid",
+   "q": "topic:hwid-spoofer",
+   "sort": "best",
+   "total_count": 96,
+   "n": 96,
+   "fetched_at": "2026-12-09 00:06"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "mw3 cheat",
+   "sort": "best",
+   "total_count": 29,
+   "n": 29,
+   "fetched_at": "2026-12-09 11:34"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "memory hack filename:README.md",
+   "sort": "code",
+   "total_count": 141056,
+   "n": 171,
+   "detail": 0,
+   "basic": 171,
+   "fetched_at": "2026-12-09 11:15"
+  },
+  {
+   "job": 22,
+   "cat": "game",
+   "q": "anticheat plugin minecraft filename:README.md",
+   "sort": "code",
+   "total_count": 499,
+   "n": 64,
+   "detail": 0,
+   "basic": 64,
+   "fetched_at": "2026-12-09 11:16"
+  },
+  {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass stars:0",
+   "sort": "best",
+   "total_count": 30038,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:26"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:ufrisk",
+   "sort": "user",
+   "total_count": 24,
+   "n": 24,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 71274,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:15"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox cheat",
+   "sort": "best",
+   "total_count": 1444,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:01"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "aimbot stars:0",
+   "sort": "best",
+   "total_count": 9516,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:19"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 9862,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:11"
+  },
+  {
+   "job": 9,
+   "cat": "multiclient",
+   "q": "instance lock",
+   "sort": "best",
+   "total_count": 316,
+   "n": 200,
+   "fetched_at": "2026-12-08 21:10"
+  },
+  {
+   "job": 8,
+   "cat": "anticheat",
+   "q": "anticheat pushed:>=2026-06-01",
+   "sort": "updated",
+   "total_count": 1191,
+   "n": 399,
+   "fetched_at": "2026-12-08 21:08"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 900,
+   "n": 200,
+   "fetched_at": "2026-12-09 02:08"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "game cheat language:C++",
+   "sort": "best",
+   "total_count": 623,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:28"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "skinchanger",
+   "sort": "best",
+   "total_count": 657,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:39"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "triggerbot stars:0",
+   "sort": "best",
+   "total_count": 1288,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:38"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "gta 5 mod menu",
+   "sort": "best",
+   "total_count": 247,
+   "n": 247,
+   "fetched_at": "2026-12-09 02:34"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "battlefield cheat stars:0",
+   "sort": "best",
+   "total_count": 141,
+   "n": 141,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "growtopia cheat",
+   "sort": "best",
+   "total_count": 37,
+   "n": 37,
+   "fetched_at": "2026-12-09 02:28"
+  },
+  {
+   "job": 16,
+   "cat": "cheat",
+   "q": "aimbot pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 6061,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:24"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox executor stars:11..100",
+   "sort": "best",
+   "total_count": 179,
+   "n": 179,
+   "fetched_at": "2026-12-09 01:56"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "wallhack pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 1656,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:23"
+  },
+  {
+   "job": 5,
+   "cat": "vmdetect",
+   "q": "virtual machine detection",
+   "sort": "best",
+   "total_count": 312,
+   "n": 300,
+   "fetched_at": "2026-12-08 21:02"
+  },
+  {
+   "job": 16,
+   "cat": "cheat",
+   "q": "game cheat pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 371,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:24"
+  },
+  {
+   "job": 22,
+   "cat": "game",
+   "q": "roblox anticheat filename:README.md",
+   "sort": "code",
+   "total_count": 201,
+   "n": 112,
+   "detail": 0,
+   "basic": 112,
+   "fetched_at": "2026-12-09 11:16"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "fortnite cheat",
+   "sort": "best",
+   "total_count": 821,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:09"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "script hub",
+   "sort": "best",
+   "total_count": 14795,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:20"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external cheat language:Rust",
+   "sort": "best",
+   "total_count": 33,
+   "n": 33,
+   "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "topic:anti-cheat",
+   "sort": "best",
+   "total_count": 394,
+   "n": 393,
+   "fetched_at": "2026-12-08 20:51"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "vanguard anticheat",
+   "sort": "best",
+   "total_count": 19,
+   "n": 19,
+   "fetched_at": "2026-12-08 21:04"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "rust cheat",
+   "sort": "best",
+   "total_count": 1064,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anti-cheat language:Java",
+   "sort": "best",
+   "total_count": 602,
+   "n": 500,
+   "fetched_at": "2026-12-09 00:02"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 1893,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:40"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external esp",
+   "sort": "best",
+   "total_count": 2004,
+   "n": 299,
+   "fetched_at": "2026-12-09 11:19"
+  },
+  {
+   "job": 22,
+   "cat": "hwid",
+   "q": "device fingerprint filename:README.md",
+   "sort": "code",
+   "total_count": 121088,
+   "n": 207,
+   "detail": 207,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:56"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "tarkov cheat stars:0",
+   "sort": "best",
+   "total_count": 44,
+   "n": 44,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 391,
+   "n": 391,
+   "fetched_at": "2026-12-09 16:51"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "csgo anticheat",
+   "sort": "best",
+   "total_count": 32,
+   "n": 32,
+   "fetched_at": "2026-12-08 21:04"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "arma 3 cheat",
+   "sort": "best",
+   "total_count": 20,
+   "n": 20,
+   "fetched_at": "2026-12-09 12:43"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "game cheat language:Python",
+   "sort": "best",
+   "total_count": 752,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:29"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 998,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:28"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "external overlay",
+   "sort": "best",
+   "total_count": 806,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:45"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2026-07-01..2026-09-30",
+   "sort": "best",
+   "total_count": 66738,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:02"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "esea anticheat",
+   "sort": "best",
+   "total_count": 1,
+   "n": 1,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "apex external cheat",
+   "sort": "best",
+   "total_count": 24,
+   "n": 24,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "gta 5 mod menu stars:0",
+   "sort": "best",
+   "total_count": 189,
+   "n": 189,
+   "fetched_at": "2026-12-09 12:44"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox executor pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 84,
+   "n": 84,
+   "fetched_at": "2026-12-09 16:57"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "aimbot stars:>1000",
+   "sort": "best",
+   "total_count": 3,
+   "n": 3,
+   "fetched_at": "2026-12-09 02:37"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "topic:anticheat-bypass",
+   "sort": "best",
+   "total_count": 16,
+   "n": 16,
+   "fetched_at": "2026-12-08 20:56"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "fortnite anticheat",
+   "sort": "best",
+   "total_count": 13,
+   "n": 13,
+   "fetched_at": "2026-12-08 21:05"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 48474,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:30"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "cheat language:Lua",
+   "sort": "best",
+   "total_count": 2188,
+   "n": 199,
+   "fetched_at": "2026-12-09 11:44"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anticheat language:Rust",
+   "sort": "best",
+   "total_count": 29,
+   "n": 29,
+   "fetched_at": "2026-12-09 00:01"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "roblox anticheat",
+   "sort": "best",
+   "total_count": 124,
+   "n": 124,
+   "fetched_at": "2026-12-08 21:04"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 9452,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:15"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "anticheat language:TypeScript",
+   "sort": "best",
+   "total_count": 76,
+   "n": 76,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:0",
+   "sort": "best",
+   "total_count": 875125,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:17"
+  },
+  {
+   "job": 22,
+   "cat": "anticheat",
+   "q": "cheat detection filename:README.md",
+   "sort": "code",
+   "total_count": 53888,
+   "n": 174,
+   "fetched_at": "2026-12-09 10:13"
+  },
+  {
+   "job": 5,
+   "cat": "vmdetect",
+   "q": "emulator detection",
+   "sort": "best",
+   "total_count": 315,
+   "n": 300,
+   "fetched_at": "2026-12-08 21:03"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "bo6 cheat",
+   "sort": "best",
+   "total_count": 14,
+   "n": 14,
+   "fetched_at": "2026-12-09 11:34"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox exploit stars:1..10",
+   "sort": "best",
+   "total_count": 278,
+   "n": 278,
+   "fetched_at": "2026-12-09 01:58"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 30926,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:18"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox executor pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 155,
+   "n": 155,
+   "fetched_at": "2026-12-09 01:57"
+  },
+  {
+   "job": 22,
+   "cat": "bypass",
+   "q": "manual mapper filename:README.md",
+   "sort": "code",
+   "total_count": 51584,
+   "n": 181,
+   "detail": 181,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:45"
+  },
+  {
+   "job": 1,
+   "cat": "multiclient",
+   "q": "client guard",
+   "sort": "best",
+   "total_count": 1360,
+   "n": 300,
+   "fetched_at": "2026-12-08 20:43"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "aimbot language:C#",
+   "sort": "best",
+   "total_count": 221,
+   "n": 221,
+   "fetched_at": "2026-12-09 11:44"
+  },
+  {
+   "job": 22,
+   "cat": "multiclient",
+   "q": "multi-client filename:README.md",
+   "sort": "code",
+   "total_count": 15872,
+   "n": 280,
+   "fetched_at": "2026-12-09 10:20"
+  },
+  {
+   "job": 5,
+   "cat": "antidebug",
+   "q": "anti-tamper",
+   "sort": "best",
+   "total_count": 584,
+   "n": 300,
+   "fetched_at": "2026-12-08 21:00"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "mod menu language:C++",
+   "sort": "best",
+   "total_count": 1264,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:30"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 559,
+   "n": 559,
+   "fetched_at": "2026-12-09 16:53"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 1077,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:07"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "call of duty cheat",
+   "sort": "best",
+   "total_count": 287,
+   "n": 287,
+   "fetched_at": "2026-12-09 11:34"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script stars:1..10",
+   "sort": "best",
+   "total_count": 2628,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:46"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 1224,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:50"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 166,
+   "n": 166,
+   "fetched_at": "2026-12-09 16:53"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "injector stars:1..10",
+   "sort": "best",
+   "total_count": 10930,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:38"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "dll injector stars:0",
+   "sort": "best",
+   "total_count": 1199,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:42"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "hvh stars:0",
+   "sort": "best",
+   "total_count": 1286,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:38"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "hack client",
+   "sort": "best",
+   "total_count": 5126,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:57"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "injector stars:0 language:C++",
+   "sort": "best",
+   "total_count": 1529,
+   "n": 399,
+   "fetched_at": "2026-12-09 14:08"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "aim assist cheat",
+   "sort": "best",
+   "total_count": 270,
+   "n": 270,
+   "fetched_at": "2026-12-09 11:26"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "gta mod menu pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 427,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:31"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "anticheat",
+   "sort": "best",
+   "total_count": 3911,
+   "n": 1000,
+   "fetched_at": "2026-12-08 20:46"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external cheat stars:0",
+   "sort": "best",
+   "total_count": 872,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:21"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "injector stars:11..100",
+   "sort": "best",
+   "total_count": 2201,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:39"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "sdk dumper",
+   "sort": "best",
+   "total_count": 76,
+   "n": 76,
+   "fetched_at": "2026-12-09 11:41"
+  },
+  {
+   "job": 9,
+   "cat": "hwid",
+   "q": "hardware id detection",
+   "sort": "best",
+   "total_count": 54,
+   "n": 54,
+   "fetched_at": "2026-12-08 21:10"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "esp cheat stars:1..10",
+   "sort": "best",
+   "total_count": 840,
+   "n": 199,
+   "fetched_at": "2026-12-09 11:18"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "nprotect",
+   "sort": "best",
+   "total_count": 24,
+   "n": 24,
+   "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "csgo cheat",
+   "sort": "best",
+   "total_count": 1001,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:10"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "rust external",
+   "sort": "best",
+   "total_count": 3557,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 12,
+   "cat": "cheat",
+   "q": "topic:game-cheat",
+   "sort": "best",
+   "total_count": 138,
+   "n": 138,
+   "fetched_at": "2026-12-09 00:05"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 10443,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:04"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:danielkrupinski",
+   "sort": "user",
+   "total_count": 100,
+   "n": 100,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 16,
+   "cat": "multiboxing",
+   "q": "multiboxing pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 83,
+   "n": 83,
+   "fetched_at": "2026-12-09 01:27"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "cheat detection",
+   "sort": "best",
+   "total_count": 1965,
+   "n": 500,
+   "fetched_at": "2026-12-08 20:51"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "nprotect gameguard",
+   "sort": "best",
+   "total_count": 7,
+   "n": 7,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "eft cheat",
+   "sort": "best",
+   "total_count": 44,
+   "n": 44,
+   "fetched_at": "2026-12-09 01:30"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 9420,
+   "n": 299,
+   "fetched_at": "2026-12-09 14:22"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "arma cheat",
+   "sort": "best",
+   "total_count": 43,
+   "n": 43,
+   "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 22,
+   "cat": "antidebug",
+   "q": "isdebuggerpresent filename:README.md",
+   "sort": "code",
+   "total_count": 2284,
+   "n": 71,
+   "detail": 0,
+   "basic": 71,
+   "fetched_at": "2026-12-09 11:07"
+  },
+  {
+   "job": 22,
+   "cat": "anticheat",
+   "q": "anticheat plugin filename:README.md",
+   "sort": "code",
+   "total_count": 1208,
+   "n": 60,
+   "fetched_at": "2026-12-09 10:14"
+  },
+  {
+   "job": 31,
+   "cat": "hwid",
+   "q": "spoofer source code",
+   "sort": "best",
+   "total_count": 62,
+   "n": 62,
+   "fetched_at": "2026-12-09 12:52"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2025-04-01..2025-06-30",
+   "sort": "best",
+   "total_count": 33934,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:56"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "wallhack pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 96,
+   "n": 96,
+   "fetched_at": "2026-12-09 11:23"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat stars:1..10",
+   "sort": "best",
+   "total_count": 355,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:37"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "cheat source code",
+   "sort": "best",
+   "total_count": 354,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:42"
+  },
+  {
+   "job": 22,
+   "cat": "multiboxing",
+   "q": "multiboxing filename:README.md",
+   "sort": "code",
+   "total_count": 195,
+   "n": 124,
+   "detail": 124,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:25"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "cheat table",
+   "sort": "best",
+   "total_count": 985,
+   "n": 200,
+   "fetched_at": "2026-12-09 02:47"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 10101,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:23"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "dayz cheat",
+   "sort": "best",
+   "total_count": 120,
+   "n": 120,
+   "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "xigncode",
+   "sort": "best",
+   "total_count": 39,
+   "n": 39,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:11..100 pushed:>=2024-01-01",
+   "sort": "best",
+   "total_count": 4030,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:09"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anticheat language:C++",
+   "sort": "best",
+   "total_count": 292,
+   "n": 292,
+   "fetched_at": "2026-12-09 00:00"
+  },
+  {
+   "job": 28,
+   "cat": "hwid",
+   "q": "spoofer pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 780,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "fortnite aimbot",
+   "sort": "best",
+   "total_count": 282,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:41"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "esp cheat",
+   "sort": "best",
+   "total_count": 3646,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:40"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script language:Python",
+   "sort": "best",
+   "total_count": 383,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:49"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "warzone external",
+   "sort": "best",
+   "total_count": 86,
+   "n": 86,
+   "fetched_at": "2026-12-09 11:34"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "ragebot",
+   "sort": "best",
+   "total_count": 163,
+   "n": 163,
+   "fetched_at": "2026-12-08 23:55"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "cheat detection",
+   "sort": "best",
+   "total_count": 1965,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:59"
+  },
+  {
+   "job": 12,
+   "cat": "multiboxing",
+   "q": "multiboxing pushed:2024-01-01..2025-06-30",
+   "sort": "best",
+   "total_count": 14,
+   "n": 14,
+   "fetched_at": "2026-12-09 00:07"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:1..10 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 8144,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:49"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:101..1000",
+   "sort": "best",
+   "total_count": 2098,
+   "n": 899,
+   "fetched_at": "2026-12-09 13:21"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "vanguard",
+   "sort": "best",
+   "total_count": 7839,
+   "n": 200,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "valorant cheat stars:0",
+   "sort": "best",
+   "total_count": 524,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:40"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2025-01-01..2025-12-31",
+   "sort": "best",
+   "total_count": 54807,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:19"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "menu mod gta",
+   "sort": "best",
+   "total_count": 652,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:40"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "game cheat stars:0",
+   "sort": "best",
+   "total_count": 5138,
+   "n": 1000,
+   "fetched_at": "2026-12-09 01:17"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "game hack pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 1055,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:35"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "aimbot filename:README.md",
+   "sort": "code",
+   "total_count": 4480,
+   "n": 191,
+   "detail": 0,
+   "basic": 191,
+   "fetched_at": "2026-12-09 11:09"
+  },
+  {
+   "job": 15,
+   "cat": "anticheat",
+   "q": "anti-cheat stars:0",
+   "sort": "best",
+   "total_count": 3785,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:22"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "free fire cheat",
+   "sort": "best",
+   "total_count": 99,
+   "n": 99,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "cheat menu",
+   "sort": "best",
+   "total_count": 3190,
+   "n": 500,
+   "fetched_at": "2026-12-09 12:38"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "pattern scan",
+   "sort": "best",
+   "total_count": 2877,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:46"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "anybrain",
+   "sort": "best",
+   "total_count": 10,
+   "n": 10,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 22,
+   "cat": "ai",
+   "q": "neural network aimbot filename:README.md",
+   "sort": "code",
+   "total_count": 126,
+   "n": 98,
+   "detail": 0,
+   "basic": 98,
+   "fetched_at": "2026-12-09 11:16"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "mod menu filename:README.md",
+   "sort": "code",
+   "total_count": 1550336,
+   "n": 205,
+   "detail": 0,
+   "basic": 205,
+   "fetched_at": "2026-12-09 11:11"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 4070,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:19"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:Python",
+   "sort": "best",
+   "total_count": 69074,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:03"
+  },
+  {
+   "job": 12,
+   "cat": "anticheat",
+   "q": "topic:anticheat pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 369,
+   "n": 369,
+   "fetched_at": "2026-12-09 00:06"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox scripts",
+   "sort": "best",
+   "total_count": 18011,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:01"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 6279,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:22"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "mobile legends cheat",
+   "sort": "best",
+   "total_count": 16,
+   "n": 16,
+   "fetched_at": "2026-12-09 12:44"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 13299,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:12"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "script hub pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 6091,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:31"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 354,
+   "n": 354,
+   "fetched_at": "2026-12-09 16:54"
+  },
+  {
+   "job": 1,
+   "cat": "singleton",
+   "q": "one instance",
+   "sort": "best",
+   "total_count": 4241,
+   "n": 200,
+   "fetched_at": "2026-12-08 20:45"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "fairfight",
+   "sort": "best",
+   "total_count": 29,
+   "n": 29,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 4,
+   "cat": "hwid",
+   "q": "device fingerprint",
+   "sort": "best",
+   "total_count": 1809,
+   "n": 300,
+   "fetched_at": "2026-12-08 20:59"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anti-cheat language:Python",
+   "sort": "best",
+   "total_count": 570,
+   "n": 300,
+   "fetched_at": "2026-12-09 00:02"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "hooking library",
+   "sort": "best",
+   "total_count": 4341,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 1514,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:47"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "overwatch cheat stars:0",
+   "sort": "best",
+   "total_count": 47,
+   "n": 47,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 8,
+   "cat": "vmdetect",
+   "q": "sandbox detection pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 703,
+   "n": 300,
+   "fetched_at": "2026-12-08 21:09"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 22,
+   "n": 22,
+   "fetched_at": "2026-12-09 16:38"
+  },
+  {
+   "job": 1,
+   "cat": "multiclient",
+   "q": "multiclient",
+   "sort": "updated",
+   "total_count": 1370,
+   "n": 1000,
+   "fetched_at": "2026-12-08 20:42"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "skeleton esp",
+   "sort": "best",
+   "total_count": 344,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:25"
+  },
+  {
+   "job": 1,
+   "cat": "multiclient",
+   "q": "duplicate login",
+   "sort": "best",
+   "total_count": 370,
+   "n": 300,
+   "fetched_at": "2026-12-08 20:44"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "dma cheat filename:README.md",
+   "sort": "code",
+   "total_count": 42688,
+   "n": 141,
+   "detail": 0,
+   "basic": 141,
+   "fetched_at": "2026-12-09 11:13"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "game hack pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 1276,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:34"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:JavaScript",
+   "sort": "best",
+   "total_count": 23435,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:02"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "aimbot language:JavaScript",
+   "sort": "best",
+   "total_count": 281,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:44"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script stars:1..10 pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 1889,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:29"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox exploit pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 136,
+   "n": 136,
+   "fetched_at": "2026-12-09 01:58"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "tf2 cheat",
+   "sort": "best",
+   "total_count": 122,
+   "n": 122,
+   "fetched_at": "2026-12-09 01:14"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 1529,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:38"
+  },
+  {
+   "job": 16,
+   "cat": "cheat",
+   "q": "game cheat pushed:>=2026-06-01",
+   "sort": "updated",
+   "total_count": 1919,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:23"
+  },
+  {
+   "job": 22,
+   "cat": "bypass",
+   "q": "hwid spoofer filename:README.md",
+   "sort": "code",
+   "total_count": 342,
+   "n": 129,
+   "detail": 129,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:37"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "valorant anticheat",
+   "sort": "best",
+   "total_count": 17,
+   "n": 17,
+   "fetched_at": "2026-12-08 21:04"
+  },
+  {
+   "job": 31,
+   "cat": "bypass",
+   "q": "ac bypass",
+   "sort": "best",
+   "total_count": 527,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "anticheat bypass",
+   "sort": "best",
+   "total_count": 229,
+   "n": 229,
+   "fetched_at": "2026-12-08 20:52"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:11..100",
+   "sort": "best",
+   "total_count": 3739,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:11"
+  },
+  {
+   "job": 23,
+   "cat": "hwid",
+   "q": "hwid spoofer stars:101..1000",
+   "sort": "best",
+   "total_count": 11,
+   "n": 11,
+   "fetched_at": "2026-12-09 02:35"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "aimbot stars:101..1000",
+   "sort": "best",
+   "total_count": 40,
+   "n": 40,
+   "fetched_at": "2026-12-09 02:37"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "kernel driver cheat",
+   "sort": "best",
+   "total_count": 119,
+   "n": 119,
+   "fetched_at": "2026-12-09 02:43"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "kdmapper",
+   "sort": "best",
+   "total_count": 131,
+   "n": 131,
+   "fetched_at": "2026-12-08 20:55"
+  },
+  {
+   "job": 16,
+   "cat": "hwid",
+   "q": "spoofer pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 1061,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:27"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 25,
+   "n": 25,
+   "fetched_at": "2026-12-09 16:38"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack language:JavaScript",
+   "sort": "best",
+   "total_count": 2228,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:18"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "krunker cheat",
+   "sort": "best",
+   "total_count": 110,
+   "n": 110,
+   "fetched_at": "2026-12-09 02:27"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script stars:>1000",
+   "sort": "best",
+   "total_count": 1,
+   "n": 1,
+   "fetched_at": "2026-12-09 01:47"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "pubg mobile cheat",
+   "sort": "best",
+   "total_count": 37,
+   "n": 37,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat language:Lua stars:1..10",
+   "sort": "best",
+   "total_count": 445,
+   "n": 445,
+   "fetched_at": "2026-12-09 14:11"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "apex legends cheat stars:0",
+   "sort": "best",
+   "total_count": 103,
+   "n": 103,
+   "fetched_at": "2026-12-09 12:40"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "hvh cheat",
+   "sort": "best",
+   "total_count": 72,
+   "n": 72,
+   "fetched_at": "2026-12-09 11:38"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2026-01-01..2026-03-31",
+   "sort": "best",
+   "total_count": 52297,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:00"
+  },
+  {
+   "job": 16,
+   "cat": "anticheat",
+   "q": "anticheat pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 285,
+   "n": 285,
+   "fetched_at": "2026-12-09 01:26"
+  },
+  {
+   "job": 23,
+   "cat": "hwid",
+   "q": "spoofer language:C++",
+   "sort": "best",
+   "total_count": 945,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:37"
+  },
+  {
+   "job": 14,
+   "cat": "antidebug",
+   "q": "themida",
+   "sort": "best",
+   "total_count": 114,
+   "n": 114,
+   "fetched_at": "2026-12-09 01:14"
+  },
+  {
+   "job": 4,
+   "cat": "hwid",
+   "q": "hardware fingerprint",
+   "sort": "best",
+   "total_count": 426,
+   "n": 300,
+   "fetched_at": "2026-12-08 20:58"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:1..10",
+   "sort": "best",
+   "total_count": 23280,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:10"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu stars:0",
+   "sort": "best",
+   "total_count": 10480,
+   "n": 1000,
+   "fetched_at": "2026-12-09 02:04"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "game cheat",
+   "sort": "best",
+   "total_count": 6840,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:50"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2026-01-01..2026-12-31",
+   "sort": "best",
+   "total_count": 127059,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:20"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "trainer stars:0 language:PHP",
+   "sort": "best",
+   "total_count": 1523,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:04"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "cs2 cheat",
+   "sort": "best",
+   "total_count": 1239,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack stars:>1000",
+   "sort": "best",
+   "total_count": 411,
+   "n": 411,
+   "fetched_at": "2026-12-09 13:22"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:Python",
+   "sort": "best",
+   "total_count": 132742,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:54"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 8171,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:21"
+  },
+  {
+   "job": 9,
+   "cat": "anticheat",
+   "q": "heartbeat anticheat",
+   "sort": "best",
+   "total_count": 2,
+   "n": 2,
+   "fetched_at": "2026-12-08 21:11"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 7952,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:32"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "game reversing",
+   "sort": "best",
+   "total_count": 2471,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 7090,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:06"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "ring0",
+   "sort": "best",
+   "total_count": 228,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:47"
+  },
+  {
+   "job": 12,
+   "cat": "anticheat",
+   "q": "anti-cheat pushed:2025-01-01..2025-12-31 stars:1..50",
+   "sort": "best",
+   "total_count": 264,
+   "n": 264,
+   "fetched_at": "2026-12-09 00:08"
+  },
+  {
+   "job": 22,
+   "cat": "game",
+   "q": "minecraft anticheat filename:README.md",
+   "sort": "code",
+   "total_count": 993,
+   "n": 88,
+   "detail": 0,
+   "basic": 88,
+   "fetched_at": "2026-12-09 11:16"
+  },
+  {
+   "job": 11,
+   "cat": "vmdetect",
+   "q": "vm detection language:C++",
+   "sort": "best",
+   "total_count": 33,
+   "n": 33,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "game cheat pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 2386,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:42"
+  },
+  {
+   "job": 22,
+   "cat": "multiclient",
+   "q": "duplicate login filename:README.md",
+   "sort": "code",
+   "total_count": 285184,
+   "n": 197,
+   "detail": 197,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:23"
+  },
+  {
+   "job": 22,
+   "cat": "antidebug",
+   "q": "themida filename:README.md",
+   "sort": "code",
+   "total_count": 778,
+   "n": 69,
+   "detail": 65,
+   "basic": 4,
+   "fetched_at": "2026-12-09 11:07"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "cheat base stars:0",
+   "sort": "best",
+   "total_count": 1419,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:dyang886",
+   "sort": "user",
+   "total_count": 4,
+   "n": 4,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "warzone aimbot",
+   "sort": "best",
+   "total_count": 74,
+   "n": 74,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "game offset dumper",
+   "sort": "best",
+   "total_count": 21,
+   "n": 21,
+   "fetched_at": "2026-12-09 02:47"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "wallhack filename:README.md",
+   "sort": "code",
+   "total_count": 1436,
+   "n": 130,
+   "detail": 0,
+   "basic": 130,
+   "fetched_at": "2026-12-09 11:09"
+  },
+  {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass stars:11..100",
+   "sort": "best",
+   "total_count": 3222,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:30"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "topic:minecraft-anticheat",
+   "sort": "best",
+   "total_count": 23,
+   "n": 23,
+   "fetched_at": "2026-12-08 21:04"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 1086,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:34"
+  },
+  {
+   "job": 12,
+   "cat": "cheat",
+   "q": "topic:cheating",
+   "sort": "best",
+   "total_count": 216,
+   "n": 216,
+   "fetched_at": "2026-12-09 00:06"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 6737,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:32"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "cheat stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 48176,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:17"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "apex cheat",
+   "sort": "best",
+   "total_count": 282,
+   "n": 282,
+   "fetched_at": "2026-12-09 01:09"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 1160,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:15"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "roblox script",
+   "sort": "best",
+   "total_count": 21746,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:13"
+  },
+  {
+   "job": 12,
+   "cat": "anticheat",
+   "q": "anticheat pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 319,
+   "n": 319,
+   "fetched_at": "2026-12-09 00:07"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "valorant external",
+   "sort": "best",
+   "total_count": 237,
+   "n": 237,
+   "fetched_at": "2026-12-09 01:30"
+  },
+  {
+   "job": 23,
+   "cat": "bypass",
+   "q": "battleye bypass pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 36,
+   "n": 36,
+   "fetched_at": "2026-12-09 02:34"
+  },
+  {
+   "job": 21,
+   "cat": "game",
+   "q": "hypixel anticheat",
+   "sort": "best",
+   "total_count": 8,
+   "n": 8,
+   "fetched_at": "2026-12-09 02:24"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 59488,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:14"
+  },
+  {
+   "job": 28,
+   "cat": "bypass",
+   "q": "user:ekknod",
+   "sort": "user",
+   "total_count": 32,
+   "n": 32,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:HTML",
+   "sort": "best",
+   "total_count": 14423,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:51"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "delta force cheat",
+   "sort": "best",
+   "total_count": 77,
+   "n": 77,
+   "fetched_at": "2026-12-09 11:33"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "pcileech",
+   "sort": "best",
+   "total_count": 254,
+   "n": 254,
+   "fetched_at": "2026-12-09 02:44"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external esp stars:0",
+   "sort": "best",
+   "total_count": 1066,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:19"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "pattern scanner",
+   "sort": "best",
+   "total_count": 1384,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:46"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anticheat language:Java",
+   "sort": "best",
+   "total_count": 727,
+   "n": 499,
+   "fetched_at": "2026-12-09 00:00"
+  },
+  {
+   "job": 28,
+   "cat": "hwid",
+   "q": "hwid language:C",
+   "sort": "best",
+   "total_count": 73,
+   "n": 73,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "spinbot",
+   "sort": "best",
+   "total_count": 171,
+   "n": 171,
+   "fetched_at": "2026-12-09 11:39"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "vulnerable driver",
+   "sort": "best",
+   "total_count": 447,
+   "n": 300,
+   "fetched_at": "2026-12-08 20:56"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "vmt hook",
+   "sort": "best",
+   "total_count": 51,
+   "n": 51,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 3502,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:28"
+  },
+  {
+   "job": 11,
+   "cat": "vmdetect",
+   "q": "vm detection language:Rust",
+   "sort": "best",
+   "total_count": 11,
+   "n": 11,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "pubg esp",
+   "sort": "best",
+   "total_count": 334,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:41"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack pushed:>=2020-01-01 stars:0",
+   "sort": "best",
+   "total_count": 737215,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:10"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "topic:game-hack",
+   "sort": "best",
+   "total_count": 70,
+   "n": 70,
+   "fetched_at": "2026-12-09 11:37"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "among us cheat",
+   "sort": "best",
+   "total_count": 144,
+   "n": 144,
+   "fetched_at": "2026-12-09 02:29"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "mod menu",
+   "sort": "best",
+   "total_count": 13650,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:19"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "eac bypass",
+   "sort": "best",
+   "total_count": 205,
+   "n": 205,
+   "fetched_at": "2026-12-08 20:54"
+  },
+  {
+   "job": 9,
+   "cat": "anticheat",
+   "q": "server-side anticheat",
+   "sort": "best",
+   "total_count": 58,
+   "n": 58,
+   "fetched_at": "2026-12-08 21:10"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "radar hack stars:0",
+   "sort": "best",
+   "total_count": 713,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:24"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack language:C++",
+   "sort": "best",
+   "total_count": 1023,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:16"
+  },
+  {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass stars:101..1000",
+   "sort": "best",
+   "total_count": 923,
+   "n": 923,
+   "fetched_at": "2026-12-09 13:31"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script pushed:2025-01-01..2025-12-31",
+   "sort": "best",
+   "total_count": 6502,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:51"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 15004,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:08"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu stars:101..1000",
+   "sort": "best",
+   "total_count": 45,
+   "n": 45,
+   "fetched_at": "2026-12-09 02:06"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script language:C++",
+   "sort": "best",
+   "total_count": 115,
+   "n": 115,
+   "fetched_at": "2026-12-09 01:49"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "rust anticheat",
+   "sort": "best",
+   "total_count": 31,
+   "n": 31,
+   "fetched_at": "2026-12-08 21:05"
+  },
+  {
+   "job": 13,
+   "cat": "game",
+   "q": "fivem anticheat",
+   "sort": "best",
+   "total_count": 282,
+   "n": 282,
+   "fetched_at": "2026-12-09 01:08"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack stars:0",
+   "sort": "updated",
+   "total_count": 12925,
+   "n": 1000,
+   "fetched_at": "2026-12-09 02:23"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 14475,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:07"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "mod menu pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 493,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:32"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "game cheat language:Lua",
+   "sort": "best",
+   "total_count": 139,
+   "n": 139,
+   "fetched_at": "2026-12-09 01:29"
+  },
+  {
+   "job": 15,
+   "cat": "hwid",
+   "q": "spoofer stars:0",
+   "sort": "best",
+   "total_count": 12236,
+   "n": 199,
+   "fetched_at": "2026-12-09 01:20"
+  },
+  {
+   "job": 5,
+   "cat": "vmdetect",
+   "q": "topic:vm-detection",
+   "sort": "best",
+   "total_count": 24,
+   "n": 24,
+   "fetched_at": "2026-12-08 21:02"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "cheat bypass",
+   "sort": "best",
+   "total_count": 728,
+   "n": 500,
+   "fetched_at": "2026-12-08 20:54"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox exploit pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 199,
+   "n": 199,
+   "fetched_at": "2026-12-09 01:58"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "detour hook",
+   "sort": "best",
+   "total_count": 202,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:50"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "pcileech filename:README.md",
+   "sort": "code",
+   "total_count": 477,
+   "n": 80,
+   "detail": 0,
+   "basic": 80,
+   "fetched_at": "2026-12-09 11:14"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "roblox script filename:README.md",
+   "sort": "code",
+   "total_count": 16928,
+   "n": 322,
+   "detail": 0,
+   "basic": 322,
+   "fetched_at": "2026-12-09 11:13"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "cheat injector",
+   "sort": "best",
+   "total_count": 512,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:55"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:JavaScript",
+   "sort": "best",
+   "total_count": 5070,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:46"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "imgui overlay",
+   "sort": "best",
+   "total_count": 399,
+   "n": 299,
+   "fetched_at": "2026-12-09 12:35"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "triggerbot pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 1301,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:23"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:Lua",
+   "sort": "best",
+   "total_count": 1516,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:57"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "tarkov cheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 52,
+   "n": 52,
+   "fetched_at": "2026-12-09 02:34"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "byfron",
+   "sort": "best",
+   "total_count": 190,
+   "n": 190,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 11,
+   "cat": "cheat",
+   "q": "aimbot language:C++",
+   "sort": "best",
+   "total_count": 921,
+   "n": 500,
+   "fetched_at": "2026-12-09 00:03"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "external esp language:C++",
+   "sort": "best",
+   "total_count": 1155,
+   "n": 199,
+   "fetched_at": "2026-12-09 12:33"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 2140,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:41"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "undetected cheat pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 1632,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:48"
+  },
+  {
+   "job": 7,
+   "cat": "ai",
+   "q": "bot detection",
+   "sort": "best",
+   "total_count": 9017,
+   "n": 300,
+   "fetched_at": "2026-12-08 21:07"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "fortnite cheat stars:0",
+   "sort": "best",
+   "total_count": 459,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:41"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "game cheat language:Java",
+   "sort": "best",
+   "total_count": 214,
+   "n": 214,
+   "fetched_at": "2026-12-09 01:29"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "trainer stars:0",
+   "sort": "best",
+   "total_count": 266245,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:34"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "dll injector filename:README.md",
+   "sort": "code",
+   "total_count": 6304,
+   "n": 212,
+   "detail": 0,
+   "basic": 212,
+   "fetched_at": "2026-12-09 11:11"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:PHP",
+   "sort": "best",
+   "total_count": 7551,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:58"
+  },
+  {
+   "job": 1,
+   "cat": "multiclient",
+   "q": "multi-client",
+   "sort": "best",
+   "total_count": 19403,
+   "n": 500,
+   "fetched_at": "2026-12-08 20:43"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "roblox script pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 17193,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:31"
+  },
+  {
+   "job": 23,
+   "cat": "bypass",
+   "q": "eac bypass pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 148,
+   "n": 148,
+   "fetched_at": "2026-12-09 02:35"
+  },
+  {
+   "job": 21,
+   "cat": "game",
+   "q": "minecraft anticheat stars:11..100",
+   "sort": "best",
+   "total_count": 59,
+   "n": 59,
+   "fetched_at": "2026-12-09 02:25"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external cheat pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 127,
+   "n": 127,
+   "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external esp pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 1625,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:20"
+  },
+  {
+   "job": 12,
+   "cat": "bypass",
+   "q": "topic:game-hacking",
+   "sort": "best",
+   "total_count": 540,
+   "n": 540,
+   "fetched_at": "2026-12-09 00:05"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "pubg external",
+   "sort": "best",
+   "total_count": 105,
+   "n": 105,
+   "fetched_at": "2026-12-09 01:30"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "streamproof",
+   "sort": "best",
+   "total_count": 280,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:40"
+  },
+  {
+   "job": 21,
+   "cat": "game",
+   "q": "roblox anticheat stars:0",
+   "sort": "best",
+   "total_count": 86,
+   "n": 86,
+   "fetched_at": "2026-12-09 02:27"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 48033,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:31"
+  },
+  {
+   "job": 15,
+   "cat": "anticheat",
+   "q": "anticheat stars:0",
+   "sort": "best",
+   "total_count": 2484,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:21"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "driver mapper",
+   "sort": "best",
+   "total_count": 1986,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:46"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 1271,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:36"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat language:C++",
+   "sort": "best",
+   "total_count": 462,
+   "n": 462,
+   "fetched_at": "2026-12-09 12:37"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "cheat auth",
+   "sort": "best",
+   "total_count": 101,
+   "n": 101,
+   "fetched_at": "2026-12-09 11:42"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "esp hack",
+   "sort": "best",
+   "total_count": 2503,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:55"
+  },
+  {
+   "job": 22,
+   "cat": "vmdetect",
+   "q": "vm detection filename:README.md",
+   "sort": "code",
+   "total_count": 225792,
+   "n": 210,
+   "detail": 0,
+   "basic": 210,
+   "fetched_at": "2026-12-09 11:08"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox executor stars:0 pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 749,
+   "n": 299,
+   "fetched_at": "2026-12-09 11:33"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "hack client stars:0",
+   "sort": "best",
+   "total_count": 3523,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:36"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "cs2 anticheat",
+   "sort": "best",
+   "total_count": 44,
+   "n": 44,
+   "fetched_at": "2026-12-08 21:04"
+  },
+  {
+   "job": 23,
+   "cat": "hwid",
+   "q": "spoofer pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 1049,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:36"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 1966,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:48"
+  },
+  {
+   "job": 11,
+   "cat": "cheat",
+   "q": "cheat language:Go",
+   "sort": "best",
+   "total_count": 543,
+   "n": 300,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "gta mod menu",
+   "sort": "best",
+   "total_count": 651,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:08"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "cheat engine table",
+   "sort": "best",
+   "total_count": 366,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:52"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "roblox script stars:0",
+   "sort": "best",
+   "total_count": 18895,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:36"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anticheat language:Python",
+   "sort": "best",
+   "total_count": 201,
+   "n": 201,
+   "fetched_at": "2026-12-09 00:00"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2025-10-01..2025-12-31",
+   "sort": "best",
+   "total_count": 42086,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:59"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox exploit stars:11..100",
+   "sort": "best",
+   "total_count": 123,
+   "n": 123,
+   "fetched_at": "2026-12-09 01:58"
+  },
+  {
+   "job": 36,
+   "cat": "hwid",
+   "q": "spoofer stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 6870,
+   "n": 98,
+   "fetched_at": "2026-12-09 15:48"
+  },
+  {
+   "job": 23,
+   "cat": "anticheat",
+   "q": "kernel anticheat",
+   "sort": "best",
+   "total_count": 80,
+   "n": 80,
+   "fetched_at": "2026-12-09 02:47"
+  },
+  {
+   "job": 22,
+   "cat": "bypass",
+   "q": "ban evasion filename:README.md",
+   "sort": "code",
+   "total_count": 9536,
+   "n": 230,
+   "detail": 230,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:41"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "battleye anticheat",
+   "sort": "best",
+   "total_count": 8,
+   "n": 8,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 28917,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:37"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "cheat stars:1..10 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 2293,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:42"
+  },
+  {
+   "job": 35,
+   "cat": "bypass",
+   "q": "bypass stars:0 language:JavaScript",
+   "sort": "best",
+   "total_count": 3044,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:06"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anticheat language:Go",
+   "sort": "best",
+   "total_count": 18,
+   "n": 18,
+   "fetched_at": "2026-12-09 00:01"
+  },
+  {
+   "job": 22,
+   "cat": "hwid",
+   "q": "hwid ban filename:README.md",
+   "sort": "code",
+   "total_count": 2820,
+   "n": 0,
+   "detail": 0,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:59"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "hack menu stars:0",
+   "sort": "best",
+   "total_count": 1393,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:39"
+  },
+  {
+   "job": 17,
+   "cat": "hwid",
+   "q": "topic:hwid",
+   "sort": "best",
+   "total_count": 211,
+   "n": 211,
+   "fetched_at": "2026-12-09 01:30"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "gta v cheat",
+   "sort": "best",
+   "total_count": 114,
+   "n": 114,
+   "fetched_at": "2026-12-09 12:44"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "internal cheat",
+   "sort": "best",
+   "total_count": 885,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:57"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "anticheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 2289,
+   "n": 399,
+   "fetched_at": "2026-12-08 20:52"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp hack stars:1..10",
+   "sort": "best",
+   "total_count": 741,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:33"
+  },
+  {
+   "job": 16,
+   "cat": "anticheat",
+   "q": "anticheat pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 305,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:26"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "esp overlay",
+   "sort": "best",
+   "total_count": 981,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:20"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "cheat table filename:README.md",
+   "sort": "code",
+   "total_count": 148480,
+   "n": 140,
+   "detail": 0,
+   "basic": 140,
+   "fetched_at": "2026-12-09 11:11"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "gta 5 cheat",
+   "sort": "best",
+   "total_count": 233,
+   "n": 233,
+   "fetched_at": "2026-12-09 01:08"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 463,
+   "n": 463,
+   "fetched_at": "2026-12-09 16:57"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "undetected filename:README.md",
+   "sort": "code",
+   "total_count": 21120,
+   "n": 356,
+   "detail": 0,
+   "basic": 356,
+   "fetched_at": "2026-12-09 11:15"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "macro cheat",
+   "sort": "best",
+   "total_count": 154,
+   "n": 154,
+   "fetched_at": "2026-12-09 11:40"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 166533,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:34"
+  },
+  {
+   "job": 16,
+   "cat": "hwid",
+   "q": "spoofer pushed:>=2026-01-01",
+   "sort": "updated",
+   "total_count": 9217,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:27"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "game cheat stars:0 pushed:2025-10-01..2025-12-31",
+   "sort": "best",
+   "total_count": 351,
+   "n": 351,
+   "fetched_at": "2026-12-09 16:45"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "dbd cheat",
+   "sort": "best",
+   "total_count": 51,
+   "n": 50,
+   "fetched_at": "2026-12-09 02:24"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "pointer scan",
+   "sort": "best",
+   "total_count": 124,
+   "n": 124,
+   "fetched_at": "2026-12-09 12:49"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script language:Lua pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 483,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:30"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "team fortress 2 cheat",
+   "sort": "best",
+   "total_count": 57,
+   "n": 57,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "roblox executor filename:README.md",
+   "sort": "code",
+   "total_count": 1996,
+   "n": 212,
+   "detail": 0,
+   "basic": 212,
+   "fetched_at": "2026-12-09 11:12"
+  },
+  {
+   "job": 9,
+   "cat": "multiclient",
+   "q": "session limit",
+   "sort": "best",
+   "total_count": 2036,
+   "n": 200,
+   "fetched_at": "2026-12-08 21:10"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "faceit anticheat",
+   "sort": "best",
+   "total_count": 6,
+   "n": 6,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "cheat overlay",
+   "sort": "best",
+   "total_count": 741,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:20"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "script hub pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 729,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:31"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "arduino aimbot",
+   "sort": "best",
+   "total_count": 36,
+   "n": 36,
+   "fetched_at": "2026-12-09 02:44"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "game cheat language:C#",
+   "sort": "best",
+   "total_count": 537,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:28"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "fortnite external",
+   "sort": "best",
+   "total_count": 393,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat engine stars:0",
+   "sort": "best",
+   "total_count": 2023,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:42"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "hack pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 439548,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:24"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "undetected stars:0",
+   "sort": "best",
+   "total_count": 4608,
+   "n": 699,
+   "fetched_at": "2026-12-09 13:40"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "game hack pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 1105,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:34"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "growtopia",
+   "sort": "best",
+   "total_count": 1736,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:28"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp overlay stars:0",
+   "sort": "best",
+   "total_count": 755,
+   "n": 299,
+   "fetched_at": "2026-12-09 12:34"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "punkbuster",
+   "sort": "best",
+   "total_count": 35,
+   "n": 35,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "dead by daylight cheat",
+   "sort": "best",
+   "total_count": 69,
+   "n": 68,
+   "fetched_at": "2026-12-09 02:24"
+  },
+  {
+   "job": 14,
+   "cat": "bypass",
+   "q": "hwid ban",
+   "sort": "best",
+   "total_count": 190,
+   "n": 188,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 477,
+   "n": 477,
+   "fetched_at": "2026-12-09 16:51"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script stars:1..10 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 182,
+   "n": 182,
+   "fetched_at": "2026-12-09 11:29"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "no recoil",
+   "sort": "best",
+   "total_count": 1625,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:39"
+  },
+  {
+   "job": 12,
+   "cat": "cheat",
+   "q": "topic:cheat-engine",
+   "sort": "best",
+   "total_count": 285,
+   "n": 285,
+   "fetched_at": "2026-12-09 00:05"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 132,
+   "n": 132,
+   "fetched_at": "2026-12-09 16:56"
+  },
+  {
+   "job": 26,
+   "cat": "game",
+   "q": "topic:rust-cheat",
+   "sort": "best",
+   "total_count": 55,
+   "n": 55,
+   "fetched_at": "2026-12-09 11:37"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox scripts pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 15219,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:30"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "league of legends script",
+   "sort": "best",
+   "total_count": 379,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:24"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "roblox executor",
+   "sort": "best",
+   "total_count": 1527,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:13"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external cheat language:Go",
+   "sort": "best",
+   "total_count": 6,
+   "n": 6,
+   "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 15,
+   "cat": "anticheat",
+   "q": "anti-cheat stars:11..100",
+   "sort": "best",
+   "total_count": 266,
+   "n": 266,
+   "fetched_at": "2026-12-09 01:22"
+  },
+  {
+   "job": 28,
+   "cat": "multiclient",
+   "q": "multiclient pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 94,
+   "n": 94,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 35,
+   "cat": "bypass",
+   "q": "bypass stars:0 language:Java",
+   "sort": "best",
+   "total_count": 540,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:07"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:JavaScript",
+   "sort": "best",
+   "total_count": 125503,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:53"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "pubg cheat pushed:>=2025-06-01",
+   "sort": "updated",
+   "total_count": 112,
+   "n": 112,
+   "fetched_at": "2026-12-09 02:32"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "krunker script",
+   "sort": "best",
+   "total_count": 67,
+   "n": 67,
+   "fetched_at": "2026-12-09 02:28"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "esp cheat filename:README.md",
+   "sort": "code",
+   "total_count": 139520,
+   "n": 175,
+   "detail": 0,
+   "basic": 175,
+   "fetched_at": "2026-12-09 11:09"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:Lua",
+   "sort": "best",
+   "total_count": 1572,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:47"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "anticheat stars:1..10",
+   "sort": "best",
+   "total_count": 1125,
+   "n": 1000,
+   "fetched_at": "2026-12-08 20:47"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 90,
+   "n": 90,
+   "fetched_at": "2026-12-09 16:38"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "roblox executor pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 1117,
+   "n": 98,
+   "fetched_at": "2026-12-09 16:57"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "mod menu stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 5502,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:46"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 8419,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:31"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "aimbot pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 516,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:43"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "offsets game",
+   "sort": "best",
+   "total_count": 264,
+   "n": 264,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anticheat language:C#",
+   "sort": "best",
+   "total_count": 161,
+   "n": 161,
+   "fetched_at": "2026-12-09 00:00"
+  },
+  {
+   "job": 9,
+   "cat": "multiclient",
+   "q": "smurf detection",
+   "sort": "best",
+   "total_count": 92,
+   "n": 92,
+   "fetched_at": "2026-12-08 21:10"
+  },
+  {
+   "job": 23,
+   "cat": "bypass",
+   "q": "valorant bypass",
+   "sort": "best",
+   "total_count": 87,
+   "n": 87,
+   "fetched_at": "2026-12-09 02:35"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external cheat language:C#",
+   "sort": "best",
+   "total_count": 127,
+   "n": 127,
+   "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 36,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 21148,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:38"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "cold war cheat",
+   "sort": "best",
+   "total_count": 8,
+   "n": 8,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 8,
+   "cat": "hwid",
+   "q": "hwid pushed:>=2026-06-01",
+   "sort": "updated",
+   "total_count": 1594,
+   "n": 98,
+   "fetched_at": "2026-12-08 21:08"
+  },
+  {
+   "job": 39,
+   "cat": "cheat",
+   "q": "script hub stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 835,
+   "n": 835,
+   "fetched_at": "2026-12-09 16:56"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "r6 cheat",
+   "sort": "best",
+   "total_count": 119,
+   "n": 119,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 1047,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:28"
+  },
+  {
+   "job": 22,
+   "cat": "vmdetect",
+   "q": "sandbox detection filename:README.md",
+   "sort": "code",
+   "total_count": 118784,
+   "n": 249,
+   "detail": 0,
+   "basic": 249,
+   "fetched_at": "2026-12-09 11:08"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "apex legends cheat",
+   "sort": "best",
+   "total_count": 154,
+   "n": 154,
+   "fetched_at": "2026-12-09 01:09"
+  },
+  {
+   "job": 14,
+   "cat": "hwid",
+   "q": "hwid ban bypass",
+   "sort": "best",
+   "total_count": 91,
+   "n": 91,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 11,
+   "cat": "multiboxing",
+   "q": "multiboxing language:C#",
+   "sort": "best",
+   "total_count": 37,
+   "n": 37,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 1199,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:53"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "roblox exploit",
+   "sort": "best",
+   "total_count": 1710,
+   "n": 1000,
+   "fetched_at": "2026-12-09 01:13"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "cheat menu stars:0",
+   "sort": "best",
+   "total_count": 2248,
+   "n": 299,
+   "fetched_at": "2026-12-09 12:39"
+  },
+  {
+   "job": 22,
+   "cat": "antidebug",
+   "q": "vmprotect filename:README.md",
+   "sort": "code",
+   "total_count": 1112,
+   "n": 179,
+   "detail": 179,
+   "basic": 0,
+   "fetched_at": "2026-12-09 11:06"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "anti hack",
+   "sort": "best",
+   "total_count": 1186,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:59"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "game hack filename:README.md",
+   "sort": "code",
+   "total_count": 118272,
+   "n": 322,
+   "detail": 0,
+   "basic": 322,
+   "fetched_at": "2026-12-09 11:11"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "glow esp",
+   "sort": "best",
+   "total_count": 275,
+   "n": 275,
+   "fetched_at": "2026-12-09 11:25"
+  },
+  {
+   "job": 27,
+   "cat": "bypass",
+   "q": "signature bypass",
+   "sort": "best",
+   "total_count": 235,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "memory editor",
+   "sort": "best",
+   "total_count": 1090,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:48"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "cheat base",
+   "sort": "best",
+   "total_count": 2276,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:49"
+  },
+  {
+   "job": 22,
+   "cat": "hwid",
+   "q": "hwid filename:README.md",
+   "sort": "code",
+   "total_count": 10672,
+   "n": 282,
+   "detail": 282,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:50"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "valorant external cheat",
+   "sort": "best",
+   "total_count": 141,
+   "n": 141,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "aimbot pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 340,
+   "n": 200,
+   "fetched_at": "2026-12-09 02:37"
+  },
+  {
+   "job": 5,
+   "cat": "vmdetect",
+   "q": "sandbox detection",
+   "sort": "best",
+   "total_count": 828,
+   "n": 500,
+   "fetched_at": "2026-12-08 21:02"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script stars:11..100",
+   "sort": "best",
+   "total_count": 208,
+   "n": 208,
+   "fetched_at": "2026-12-09 01:46"
+  },
+  {
+   "job": 16,
+   "cat": "cheat",
+   "q": "game cheat pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 351,
+   "n": 351,
+   "fetched_at": "2026-12-09 01:24"
+  },
+  {
+   "job": 16,
+   "cat": "cheat",
+   "q": "aimbot pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 879,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:24"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "ud cheat",
+   "sort": "best",
+   "total_count": 126,
+   "n": 126,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anticheat language:Kotlin",
+   "sort": "best",
+   "total_count": 42,
+   "n": 42,
+   "fetched_at": "2026-12-09 00:01"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:2025-01-01..2025-12-31",
+   "sort": "best",
+   "total_count": 5965,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:27"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "sig scanner",
+   "sort": "best",
+   "total_count": 720,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "manual mapper",
+   "sort": "best",
+   "total_count": 1409,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:43"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "kernel cheat",
+   "sort": "best",
+   "total_count": 450,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:43"
+  },
+  {
+   "job": 11,
+   "cat": "multiboxing",
+   "q": "multiboxing language:Python",
+   "sort": "best",
+   "total_count": 27,
+   "n": 27,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "memory scanner stars:0",
+   "sort": "best",
+   "total_count": 473,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:48"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub stars:101..1000",
+   "sort": "best",
+   "total_count": 28,
+   "n": 28,
+   "fetched_at": "2026-12-09 02:12"
+  },
+  {
+   "job": 4,
+   "cat": "hwid",
+   "q": "hwid spoofer",
+   "sort": "best",
+   "total_count": 1113,
+   "n": 598,
+   "fetched_at": "2026-12-08 20:57"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "game injector",
+   "sort": "best",
+   "total_count": 745,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:20"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack stars:>1000",
+   "sort": "best",
+   "total_count": 11,
+   "n": 11,
+   "fetched_at": "2026-12-09 02:19"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "external cheat filename:README.md",
+   "sort": "code",
+   "total_count": 53120,
+   "n": 185,
+   "detail": 0,
+   "basic": 185,
+   "fetched_at": "2026-12-09 11:10"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:101..1000 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 810,
+   "n": 299,
+   "fetched_at": "2026-12-09 16:09"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:TypeScript",
+   "sort": "best",
+   "total_count": 3331,
+   "n": 500,
+   "fetched_at": "2026-12-09 13:51"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "aimbot language:Lua",
+   "sort": "best",
+   "total_count": 1236,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:44"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:dsasmblr",
+   "sort": "user",
+   "total_count": 15,
+   "n": 15,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 16,
+   "cat": "hwid",
+   "q": "hwid pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 511,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:27"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 12304,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:06"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp cheat pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 39,
+   "n": 39,
+   "fetched_at": "2026-12-09 12:32"
+  },
+  {
+   "job": 7,
+   "cat": "ai",
+   "q": "ai anticheat",
+   "sort": "best",
+   "total_count": 84,
+   "n": 84,
+   "fetched_at": "2026-12-08 21:06"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "undetected stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 100,
+   "n": 100,
+   "fetched_at": "2026-12-09 16:38"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "modern warfare cheat",
+   "sort": "best",
+   "total_count": 72,
+   "n": 72,
+   "fetched_at": "2026-12-09 12:42"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "internal cheat language:Rust",
+   "sort": "best",
+   "total_count": 18,
+   "n": 18,
+   "fetched_at": "2026-12-09 12:37"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "destiny 2 cheat",
+   "sort": "best",
+   "total_count": 34,
+   "n": 34,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "game hack language:C",
+   "sort": "best",
+   "total_count": 265,
+   "n": 265,
+   "fetched_at": "2026-12-09 02:19"
+  },
+  {
+   "job": 14,
+   "cat": "antidebug",
+   "q": "code virtualizer",
+   "sort": "best",
+   "total_count": 10201,
+   "n": 200,
+   "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "anticheat language:PHP",
+   "sort": "best",
+   "total_count": 67,
+   "n": 67,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "anticheat stars:101..1000",
+   "sort": "best",
+   "total_count": 47,
+   "n": 47,
+   "fetched_at": "2026-12-08 20:48"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "battleye bypass",
+   "sort": "best",
+   "total_count": 56,
+   "n": 56,
+   "fetched_at": "2026-12-08 20:54"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "script hub stars:1..10 pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 867,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:32"
+  },
+  {
+   "job": 8,
+   "cat": "multiclient",
+   "q": "multiclient pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 569,
+   "n": 300,
+   "fetched_at": "2026-12-08 21:09"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "game trainer",
+   "sort": "best",
+   "total_count": 11121,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:51"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp cheat pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 12,
+   "n": 12,
+   "fetched_at": "2026-12-09 12:33"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "csgo cheat language:C++",
+   "sort": "best",
+   "total_count": 398,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:30"
+  },
+  {
+   "job": 11,
+   "cat": "cheat",
+   "q": "aimbot language:Python",
+   "sort": "best",
+   "total_count": 906,
+   "n": 300,
+   "fetched_at": "2026-12-09 00:03"
+  },
+  {
+   "job": 9,
+   "cat": "multiclient",
+   "q": "alt account detection",
+   "sort": "best",
+   "total_count": 18,
+   "n": 18,
+   "fetched_at": "2026-12-08 21:10"
+  },
+  {
+   "job": 22,
+   "cat": "bypass",
+   "q": "bypass anticheat filename:README.md",
+   "sort": "code",
+   "total_count": 1184,
+   "n": 20,
+   "detail": 20,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:33"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "csgo external",
+   "sort": "best",
+   "total_count": 392,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "pubg cheat stars:0",
+   "sort": "best",
+   "total_count": 162,
+   "n": 162,
+   "fetched_at": "2026-12-09 12:41"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "strafe anticheat",
+   "sort": "best",
+   "total_count": 1,
+   "n": 1,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "esp cheat stars:0",
+   "sort": "best",
+   "total_count": 2612,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:18"
+  },
+  {
+   "job": 5,
+   "cat": "antidebug",
+   "q": "anti dump",
+   "sort": "best",
+   "total_count": 143,
+   "n": 143,
+   "fetched_at": "2026-12-08 21:00"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "valorant cheat",
+   "sort": "best",
+   "total_count": 739,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:10"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:PHP",
+   "sort": "best",
+   "total_count": 380,
+   "n": 380,
+   "fetched_at": "2026-12-09 13:48"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 3711,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:29"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:carmaa",
+   "sort": "user",
+   "total_count": 16,
+   "n": 16,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "fortnite cheat pushed:>=2025-06-01",
+   "sort": "updated",
+   "total_count": 271,
+   "n": 271,
+   "fetched_at": "2026-12-09 02:32"
+  },
+  {
+   "job": 21,
+   "cat": "game",
+   "q": "roblox anticheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 87,
+   "n": 87,
+   "fetched_at": "2026-12-09 02:27"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 23339,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:17"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "bypass anticheat",
+   "sort": "best",
+   "total_count": 229,
+   "n": 229,
+   "fetched_at": "2026-12-08 20:53"
+  },
+  {
+   "job": 15,
+   "cat": "multiclient",
+   "q": "multi-client stars:0",
+   "sort": "best",
+   "total_count": 14900,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:22"
+  },
+  {
+   "job": 22,
+   "cat": "multiboxing",
+   "q": "multibox filename:README.md",
+   "sort": "code",
+   "total_count": 4416,
+   "n": 181,
+   "detail": 181,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:27"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "game hack",
+   "sort": "best",
+   "total_count": 16978,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:58"
+  },
+  {
+   "job": 7,
+   "cat": "ai",
+   "q": "aimbot detection",
+   "sort": "best",
+   "total_count": 137,
+   "n": 137,
+   "fetched_at": "2026-12-08 21:06"
+  },
+  {
+   "job": 4,
+   "cat": "hwid",
+   "q": "hwid",
+   "sort": "best",
+   "total_count": 5154,
+   "n": 198,
+   "fetched_at": "2026-12-08 20:56"
+  },
+  {
+   "job": 11,
+   "cat": "cheat",
+   "q": "cheat language:Rust",
+   "sort": "best",
+   "total_count": 706,
+   "n": 300,
+   "fetched_at": "2026-12-09 00:04"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "esp hack pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 1939,
+   "n": 299,
+   "fetched_at": "2026-12-09 11:26"
+  },
+  {
+   "job": 30,
+   "cat": "cheat",
+   "q": "call of duty mobile cheat",
+   "sort": "best",
+   "total_count": 4,
+   "n": 4,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "anti-cheat bypass",
+   "sort": "updated",
+   "total_count": 338,
+   "n": 338,
+   "fetched_at": "2026-12-08 20:53"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "cs2 external",
+   "sort": "best",
+   "total_count": 637,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:35"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "anti-cheat pushed:2019-01-01..2019-12-31",
+   "sort": "best",
+   "total_count": 69,
+   "n": 69,
+   "fetched_at": "2026-12-09 11:45"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "memory hack",
+   "sort": "best",
+   "total_count": 1623,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:46"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "ace anticheat",
+   "sort": "best",
+   "total_count": 12,
+   "n": 12,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "game cheat language:JavaScript",
+   "sort": "best",
+   "total_count": 368,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:29"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "marvel rivals cheat",
+   "sort": "best",
+   "total_count": 673,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:34"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:korcankaraokcu",
+   "sort": "user",
+   "total_count": 17,
+   "n": 17,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 31,
+   "cat": "bypass",
+   "q": "be bypass",
+   "sort": "best",
+   "total_count": 1070,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "topic:game-hacks",
+   "sort": "best",
+   "total_count": 14,
+   "n": 14,
+   "fetched_at": "2026-12-09 11:37"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "game hacking pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 5615,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:58"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 77961,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:26"
+  },
+  {
+   "job": 22,
+   "cat": "bypass",
+   "q": "battleye filename:README.md",
+   "sort": "code",
+   "total_count": 1544,
+   "n": 158,
+   "detail": 158,
+   "basic": 0,
+   "fetched_at": "2026-12-09 10:35"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu pushed:2025-01-01..2025-12-31",
+   "sort": "best",
+   "total_count": 2025,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:07"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "topic:cheats",
+   "sort": "best",
+   "total_count": 458,
+   "n": 458,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 5,
+   "cat": "antidebug",
+   "q": "vmprotect",
+   "sort": "best",
+   "total_count": 239,
+   "n": 200,
+   "fetched_at": "2026-12-08 21:00"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "game cheat stars:11..100",
+   "sort": "best",
+   "total_count": 239,
+   "n": 239,
+   "fetched_at": "2026-12-09 01:18"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "esp cheat stars:11..100",
+   "sort": "best",
+   "total_count": 112,
+   "n": 112,
+   "fetched_at": "2026-12-09 11:18"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "external cheat pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 197,
+   "n": 197,
+   "fetched_at": "2026-12-09 11:22"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 13939,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:33"
+  },
+  {
+   "job": 15,
+   "cat": "hwid",
+   "q": "spoofer stars:1..10",
+   "sort": "best",
+   "total_count": 4939,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:20"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "aimbot stars:1..100",
+   "sort": "best",
+   "total_count": 1879,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:53"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "topic:anticheat",
+   "sort": "best",
+   "total_count": 541,
+   "n": 541,
+   "fetched_at": "2026-12-08 20:50"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 966,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:15"
+  },
+  {
+   "job": 1,
+   "cat": "multiclient",
+   "q": "multiclient",
+   "sort": "best",
+   "total_count": 1370,
+   "n": 1000,
+   "fetched_at": "2026-12-08 20:41"
+  },
+  {
+   "job": 14,
+   "cat": "cheat",
+   "q": "unban tool",
+   "sort": "best",
+   "total_count": 150,
+   "n": 150,
+   "fetched_at": "2026-12-09 01:17"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "tarkov external",
+   "sort": "best",
+   "total_count": 36,
+   "n": 36,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 14,
+   "cat": "bypass",
+   "q": "ban evasion",
+   "sort": "best",
+   "total_count": 51,
+   "n": 51,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 34,
+   "cat": "bypass",
+   "q": "bypass pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 31343,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:33"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "vulnerable driver list",
+   "sort": "best",
+   "total_count": 9,
+   "n": 9,
+   "fetched_at": "2026-12-09 12:47"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "antiaim",
+   "sort": "best",
+   "total_count": 48,
+   "n": 48,
+   "fetched_at": "2026-12-09 11:39"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script stars:101..1000",
+   "sort": "best",
+   "total_count": 17,
+   "n": 17,
+   "fetched_at": "2026-12-09 01:47"
+  },
+  {
+   "job": 17,
+   "cat": "bypass",
+   "q": "topic:game-hacking pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 270,
+   "n": 270,
+   "fetched_at": "2026-12-09 01:31"
+  },
+  {
+   "job": 11,
+   "cat": "anticheat",
+   "q": "anti-cheat language:JavaScript",
+   "sort": "best",
+   "total_count": 472,
+   "n": 300,
+   "fetched_at": "2026-12-09 00:02"
+  },
+  {
+   "job": 17,
+   "cat": "cheat",
+   "q": "escape from tarkov cheat",
+   "sort": "best",
+   "total_count": 59,
+   "n": 59,
+   "fetched_at": "2026-12-09 01:30"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "esp stars:0 pushed:2025-01-01..2025-06-30",
+   "sort": "best",
+   "total_count": 22837,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:21"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "ring 0 cheat",
+   "sort": "best",
+   "total_count": 14,
+   "n": 14,
+   "fetched_at": "2026-12-09 12:47"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "topic:fivem",
+   "sort": "best",
+   "total_count": 4498,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:37"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "silent aim stars:0",
+   "sort": "best",
+   "total_count": 1672,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:26"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "ricochet anticheat",
+   "sort": "best",
+   "total_count": 3,
+   "n": 3,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat stars:0 language:C",
+   "sort": "best",
+   "total_count": 750,
+   "n": 750,
+   "fetched_at": "2026-12-09 13:49"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "esp cheat pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 20,
+   "n": 20,
+   "fetched_at": "2026-12-09 12:32"
+  },
+  {
+   "job": 5,
+   "cat": "vmdetect",
+   "q": "topic:sandbox-detection",
+   "sort": "best",
+   "total_count": 16,
+   "n": 16,
+   "fetched_at": "2026-12-08 21:02"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "silent aim",
+   "sort": "best",
+   "total_count": 1854,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:25"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "easy anti cheat",
+   "sort": "best",
+   "total_count": 175,
+   "n": 175,
+   "fetched_at": "2026-12-08 21:05"
+  },
+  {
+   "job": 31,
+   "cat": "hwid",
+   "q": "spoofer source",
+   "sort": "best",
+   "total_count": 386,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:52"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "fivem script filename:README.md",
+   "sort": "code",
+   "total_count": 15600,
+   "n": 256,
+   "detail": 0,
+   "basic": 256,
+   "fetched_at": "2026-12-09 11:13"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 1467,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:37"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "game hack stars:0 pushed:>=2026-01-01",
+   "sort": "best",
+   "total_count": 3303,
+   "n": 599,
+   "fetched_at": "2026-12-09 15:48"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "injector stars:0 pushed:>=2025-01-01",
+   "sort": "best",
+   "total_count": 12518,
+   "n": 899,
+   "fetched_at": "2026-12-09 15:40"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "auto clicker",
+   "sort": "best",
+   "total_count": 15807,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:40"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "denuvo",
+   "sort": "best",
+   "total_count": 108,
+   "n": 108,
+   "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script language:C#",
+   "sort": "best",
+   "total_count": 146,
+   "n": 146,
+   "fetched_at": "2026-12-09 01:49"
+  },
+  {
+   "job": 14,
+   "cat": "anticheat",
+   "q": "mhyprot",
+   "sort": "best",
+   "total_count": 17,
+   "n": 17,
+   "fetched_at": "2026-12-09 01:16"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "mod menu pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 644,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:32"
+  },
+  {
+   "job": 28,
+   "cat": "anticheat",
+   "q": "sentinel anticheat",
+   "sort": "best",
+   "total_count": 32,
+   "n": 32,
+   "fetched_at": "2026-12-09 11:43"
+  },
+  {
+   "job": 15,
+   "cat": "cheat",
+   "q": "game cheat stars:101..1000",
+   "sort": "best",
+   "total_count": 57,
+   "n": 57,
+   "fetched_at": "2026-12-09 01:18"
+  },
+  {
+   "job": 36,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 2734,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:39"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 71430,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:27"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "undetected cheat",
+   "sort": "updated",
+   "total_count": 1943,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:56"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "internal cheat filename:README.md",
+   "sort": "code",
+   "total_count": 61568,
+   "n": 185,
+   "detail": 0,
+   "basic": 185,
+   "fetched_at": "2026-12-09 11:10"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "rainbow six cheat",
+   "sort": "best",
+   "total_count": 118,
+   "n": 118,
+   "fetched_at": "2026-12-09 01:11"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "rainbow six siege cheat",
+   "sort": "best",
+   "total_count": 104,
+   "n": 104,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 5,
+   "cat": "antidebug",
+   "q": "antidebug",
+   "sort": "best",
+   "total_count": 181,
+   "n": 181,
+   "fetched_at": "2026-12-08 20:59"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "lol cheat",
+   "sort": "best",
+   "total_count": 193,
+   "n": 193,
+   "fetched_at": "2026-12-09 02:23"
+  },
+  {
+   "job": 15,
+   "cat": "hwid",
+   "q": "spoofer stars:11..100",
+   "sort": "best",
+   "total_count": 789,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:21"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "script hub language:JavaScript",
+   "sort": "best",
+   "total_count": 836,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:13"
+  },
+  {
+   "job": 8,
+   "cat": "multiboxing",
+   "q": "multiboxing pushed:>=2025-06-01",
+   "sort": "updated",
+   "total_count": 96,
+   "n": 96,
+   "fetched_at": "2026-12-08 21:09"
+  },
+  {
+   "job": 12,
+   "cat": "cheat",
+   "q": "topic:aimbot",
+   "sort": "best",
+   "total_count": 299,
+   "n": 299,
+   "fetched_at": "2026-12-09 00:06"
+  },
+  {
+   "job": 5,
+   "cat": "antidebug",
+   "q": "anti-debug",
+   "sort": "best",
+   "total_count": 882,
+   "n": 500,
+   "fetched_at": "2026-12-08 20:59"
+  },
+  {
+   "job": 21,
+   "cat": "cheat",
+   "q": "valorant cheat language:C++",
+   "sort": "best",
+   "total_count": 127,
+   "n": 127,
+   "fetched_at": "2026-12-09 02:33"
+  },
+  {
+   "job": 37,
+   "cat": "cheat",
+   "q": "hack stars:0 pushed:2026-10-01..2026-12-31",
+   "sort": "best",
+   "total_count": 71462,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:03"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "box esp",
+   "sort": "best",
+   "total_count": 1254,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:25"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "esp cheat pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 47,
+   "n": 47,
+   "fetched_at": "2026-12-09 11:19"
+  },
+  {
+   "job": 9,
+   "cat": "anticheat",
+   "q": "movement check",
+   "sort": "best",
+   "total_count": 660,
+   "n": 200,
+   "fetched_at": "2026-12-08 21:11"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu stars:1..10",
+   "sort": "best",
+   "total_count": 2722,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:05"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "triggerbot stars:1..10",
+   "sort": "best",
+   "total_count": 348,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:23"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "offset scraper",
+   "sort": "best",
+   "total_count": 8,
+   "n": 8,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "battleye",
+   "sort": "best",
+   "total_count": 334,
+   "n": 334,
+   "fetched_at": "2026-12-08 20:54"
+  },
+  {
+   "job": 22,
+   "cat": "ai",
+   "q": "ai anticheat filename:README.md",
+   "sort": "code",
+   "total_count": 4400,
+   "n": 30,
+   "detail": 0,
+   "basic": 30,
+   "fetched_at": "2026-12-09 11:16"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:n1nj4sec",
+   "sort": "user",
+   "total_count": 20,
+   "n": 20,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 23,
+   "cat": "bypass",
+   "q": "faceit bypass",
+   "sort": "best",
+   "total_count": 10,
+   "n": 10,
+   "fetched_at": "2026-12-09 02:35"
+  },
+  {
+   "job": 23,
+   "cat": "cheat",
+   "q": "esp hack stars:0",
+   "sort": "best",
+   "total_count": 1623,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:39"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "sandbox evasion",
+   "sort": "best",
+   "total_count": 95,
+   "n": 95,
+   "fetched_at": "2026-12-08 20:56"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "cheat stars:0",
+   "sort": "best",
+   "total_count": 95801,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:09"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "wallhack stars:11..100",
+   "sort": "best",
+   "total_count": 53,
+   "n": 53,
+   "fetched_at": "2026-12-09 11:23"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox script stars:1..10 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 207,
+   "n": 207,
+   "fetched_at": "2026-12-09 11:29"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "signature scan",
+   "sort": "best",
+   "total_count": 1137,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:45"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "hack menu",
+   "sort": "best",
+   "total_count": 1969,
+   "n": 300,
+   "fetched_at": "2026-12-09 12:39"
+  },
+  {
+   "job": 34,
+   "cat": "cheat",
+   "q": "injector stars:0",
+   "sort": "best",
+   "total_count": 22352,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:37"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "hack stars:0 language:C",
+   "sort": "best",
+   "total_count": 8229,
+   "n": 1000,
+   "fetched_at": "2026-12-09 13:59"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "hacked client",
+   "sort": "best",
+   "total_count": 2928,
+   "n": 300,
+   "fetched_at": "2026-12-08 23:57"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 17920,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:27"
+  },
+  {
+   "job": 22,
+   "cat": "anticheat",
+   "q": "kernel anticheat filename:README.md",
+   "sort": "code",
+   "total_count": 684,
+   "n": 49,
+   "detail": 0,
+   "basic": 49,
+   "fetched_at": "2026-12-09 11:15"
+  },
+  {
+   "job": 36,
+   "cat": "cheat",
+   "q": "trainer stars:0 pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 23713,
+   "n": 1000,
+   "fetched_at": "2026-12-09 15:36"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "cheat language:JavaScript stars:1..10",
+   "sort": "best",
+   "total_count": 1484,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:10"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "farming bot",
+   "sort": "best",
+   "total_count": 1539,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:41"
+  },
+  {
+   "job": 14,
+   "cat": "antidebug",
+   "q": "anti reverse engineering",
+   "sort": "best",
+   "total_count": 243,
+   "n": 243,
+   "fetched_at": "2026-12-09 01:15"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "minhook",
+   "sort": "best",
+   "total_count": 341,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:51"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "hack client stars:0 pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 1298,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:33"
+  },
+  {
+   "job": 8,
+   "cat": "anticheat",
+   "q": "anti-cheat pushed:>=2026-06-01",
+   "sort": "updated",
+   "total_count": 2453,
+   "n": 899,
+   "fetched_at": "2026-12-08 21:08"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "game hack pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 1186,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:34"
+  },
+  {
+   "job": 2,
+   "cat": "anticheat",
+   "q": "topic:cheat-detection",
+   "sort": "best",
+   "total_count": 40,
+   "n": 40,
+   "fetched_at": "2026-12-08 20:51"
+  },
+  {
+   "job": 35,
+   "cat": "cheat",
+   "q": "injector stars:0 language:C#",
+   "sort": "best",
+   "total_count": 1150,
+   "n": 500,
+   "fetched_at": "2026-12-09 14:08"
+  },
+  {
+   "job": 12,
+   "cat": "anticheat",
+   "q": "anticheat pushed:2025-01-01..2025-06-30",
+   "sort": "best",
+   "total_count": 283,
+   "n": 283,
+   "fetched_at": "2026-12-09 00:07"
+  },
+  {
+   "job": 22,
+   "cat": "cheat",
+   "q": "script hub filename:README.md",
+   "sort": "code",
+   "total_count": 12517376,
+   "n": 257,
+   "detail": 0,
+   "basic": 257,
+   "fetched_at": "2026-12-09 11:12"
+  },
+  {
+   "job": 4,
+   "cat": "hwid",
+   "q": "hwid stars:1..10",
+   "sort": "best",
+   "total_count": 687,
+   "n": 500,
+   "fetched_at": "2026-12-08 20:57"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script stars:0 pushed:>=2024-01-01",
+   "sort": "updated",
+   "total_count": 16129,
+   "n": 500,
+   "fetched_at": "2026-12-09 02:02"
+  },
+  {
+   "job": 3,
+   "cat": "bypass",
+   "q": "kernel bypass",
+   "sort": "best",
+   "total_count": 576,
+   "n": 300,
+   "fetched_at": "2026-12-08 20:55"
+  },
+  {
+   "job": 38,
+   "cat": "cheat",
+   "q": "trainer stars:1..10 pushed:2022-01-01..2022-12-31",
+   "sort": "best",
+   "total_count": 4201,
+   "n": 1000,
+   "fetched_at": "2026-12-09 16:30"
+  },
+  {
+   "job": 13,
+   "cat": "cheat",
+   "q": "fivem cheat",
+   "sort": "best",
+   "total_count": 635,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:08"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "game hack language:Go",
+   "sort": "best",
+   "total_count": 64,
+   "n": 64,
+   "fetched_at": "2026-12-09 11:44"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:btbd",
+   "sort": "user",
+   "total_count": 21,
+   "n": 21,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script language:HTML",
+   "sort": "best",
+   "total_count": 938,
+   "n": 300,
+   "fetched_at": "2026-12-09 01:50"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "recoil script",
+   "sort": "best",
+   "total_count": 505,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:40"
+  },
+  {
+   "job": 6,
+   "cat": "game",
+   "q": "minecraft anticheat pushed:>=2025-01-01",
+   "sort": "updated",
+   "total_count": 318,
+   "n": 318,
+   "fetched_at": "2026-12-08 21:06"
+  },
+  {
+   "job": 16,
+   "cat": "anticheat",
+   "q": "anti-cheat pushed:2021-01-01..2021-12-31",
+   "sort": "best",
+   "total_count": 234,
+   "n": 234,
+   "fetched_at": "2026-12-09 01:26"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "kernel bypass",
+   "sort": "best",
+   "total_count": 576,
+   "n": 200,
+   "fetched_at": "2026-12-09 12:47"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "topic:anticheat-bypass",
+   "sort": "best",
+   "total_count": 16,
+   "n": 16,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 21,
+   "cat": "game",
+   "q": "minecraft anticheat stars:1..10",
+   "sort": "best",
+   "total_count": 203,
+   "n": 203,
+   "fetched_at": "2026-12-09 02:25"
+  },
+  {
+   "job": 25,
+   "cat": "cheat",
+   "q": "roblox scripts stars:0",
+   "sort": "best",
+   "total_count": 15385,
+   "n": 500,
+   "fetched_at": "2026-12-09 11:30"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "cheat config",
+   "sort": "best",
+   "total_count": 731,
+   "n": 300,
+   "fetched_at": "2026-12-09 11:41"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "aimbot",
+   "sort": "best",
+   "total_count": 11436,
+   "n": 1000,
+   "fetched_at": "2026-12-08 23:53"
+  },
+  {
+   "job": 27,
+   "cat": "cheat",
+   "q": "stream proof",
+   "sort": "best",
+   "total_count": 940,
+   "n": 200,
+   "fetched_at": "2026-12-09 11:41"
+  },
+  {
+   "job": 19,
+   "cat": "cheat",
+   "q": "roblox script language:JavaScript",
+   "sort": "best",
+   "total_count": 221,
+   "n": 221,
+   "fetched_at": "2026-12-09 01:48"
+  },
+  {
+   "job": 24,
+   "cat": "cheat",
+   "q": "esp cheat pushed:2024-01-01..2024-12-31",
+   "sort": "best",
+   "total_count": 129,
+   "n": 129,
+   "fetched_at": "2026-12-09 11:18"
+  },
+  {
+   "job": 35,
+   "cat": "bypass",
+   "q": "bypass stars:0 language:Python",
+   "sort": "best",
+   "total_count": 5799,
+   "n": 1000,
+   "fetched_at": "2026-12-09 14:05"
+  },
+  {
+   "job": 28,
+   "cat": "cheat",
+   "q": "user:R3nzTheCodeGOD",
+   "sort": "user",
+   "total_count": 11,
+   "n": 11,
+   "fetched_at": "2026-12-09 11:17"
+  },
+  {
+   "job": 18,
+   "cat": "cheat",
+   "q": "roblox exploit stars:0",
+   "sort": "best",
+   "total_count": 1306,
+   "n": 500,
+   "fetched_at": "2026-12-09 01:35"
+  },
+  {
+   "job": 10,
+   "cat": "cheat",
+   "q": "wallhack",
+   "sort": "best",
+   "total_count": 2640,
+   "n": 500,
+   "fetched_at": "2026-12-08 23:54"
+  },
+  {
+   "job": 22,
+   "cat": "antidebug",
+   "q": "anti-tamper filename:README.md",
+   "sort": "code",
+   "total_count": 3392,
+   "n": 200,
+   "detail": 200,
+   "basic": 0,
+   "fetched_at": "2026-12-09 11:04"
+  },
+  {
+   "job": 39,
+   "cat": "bypass",
+   "q": "bypass stars:0 pushed:2020-01-01..2020-12-31",
+   "sort": "best",
+   "total_count": 565,
+   "n": 565,
+   "fetched_at": "2026-12-09 16:45"
+  },
+  {
+   "job": 20,
+   "cat": "cheat",
+   "q": "mod menu pushed:2023-01-01..2023-12-31",
+   "sort": "best",
+   "total_count": 790,
+   "n": 300,
+   "fetched_at": "2026-12-09 02:07"
+  },
+  {
+   "job": 29,
+   "cat": "cheat",
+   "q": "external esp language:Python",
+   "sort": "best",
+   "total_count": 104,
+   "n": 104,
+   "fetched_at": "2026-12-09 12:33"
+  },
+  {
+   "job": 26,
+   "cat": "cheat",
+   "q": "topic:game-cheating",
+   "sort": "best",
+   "total_count": 29,
+   "n": 29,
+   "fetched_at": "2026-12-09 11:36"
+  },
+  {
+   "job": 31,
+   "cat": "cheat",
+   "q": "cheat source",
+   "sort": "best",
+   "total_count": 1889,
+   "n": 199,
+   "fetched_at": "2026-12-09 12:49"
+  }
+ ],
+ "generated": null,
+ "note": "GitHub dosya boyut siniri nedeniyle tam veri seti parcalara bolunmustur: multiclient_guard_data_part01..04.json. Parcalarin birlesimi = tam veri seti. Lokal tam kopya: download/multiclient_guard_data.json",
+ "schema": "her repo kaydi: id, name, full_name, desc, stars, lang, pushed, topics, cats, qs, dom, ai",
+ "parts": [
+  {
+   "file": "multiclient_guard_data_part01.json",
+   "repos": 46480,
+   "bytes": 25359178
+  },
+  {
+   "file": "multiclient_guard_data_part02.json",
+   "repos": 49458,
+   "bytes": 25418155
+  },
+  {
+   "file": "multiclient_guard_data_part03.json",
+   "repos": 52869,
+   "bytes": 25500301
+  },
+  {
+   "file": "multiclient_guard_data_part04.json",
+   "repos": 31296,
+   "bytes": 15365060
+  }
+ ]
+}

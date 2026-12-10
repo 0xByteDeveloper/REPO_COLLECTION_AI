@@ -1,7 +1,8 @@
 ══════════════════════════════════════════════════════════════════════
- izleyiciFinder v1.3.0 — VETERAN · 4 MODLU UI · x12 GENİŞ OPTİMIZER
+ izleyiciFinder v1.4.0 — VETERAN · 4 MODLU UI · x12 GENİŞ OPTİMIZER + x13 SIFIR GÜVEN
  ① KAN EMİCİLERİ TARAYICI  ② KAN EMİCİLERİ KAPATAN  ③ CANLI İZLEME
- ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 85 ince ayar:
+ ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 90+ ince ayar:
+   yeni kategori SIFIR GÜVEN: NCSI pasif mod · DoH kilidi · WpnService/WNS · DEFAULT-DENY giden duvar:
    telemetri · güncelleme · gizlilik · güvenlik · performans ·
    SÜRÜCÜ DONANIM [NVIDIA·Intel·Logitech·Razer·SteelSeries·Corsair·
    AMD + flash bellek/USB adli iz] · tarayıcılar · Windows 11 · uygulama)
@@ -94,7 +95,7 @@ PANELDE YAPILABİLENLER
 KOMUT SATIRI (GUI'siz)
 ─────────────────────
   izleyiciFinder.exe optimizer --demo
-      85 ince ayarı durumlarıyla listele (UYGULANMIŞ/AÇIK/★/risk)
+      90+ ince ayarı durumlarıyla listele (UYGULANMIŞ/AÇIK/★/risk)
   izleyiciFinder.exe optimizer --uygula --onerilen
       ★ işaretli TÜM ince ayarları uygula (yönetici)
   izleyiciFinder.exe optimizer --uygula --id sur_nvtelemetry,giz_gdid
@@ -103,6 +104,12 @@ KOMUT SATIRI (GUI'siz)
       seçili ince ayarı FABRİKA değerine döndür
   izleyiciFinder.exe optimizer --kat "Sürücü & Donanım"
       yalnız donanım/sürücü kategorisini listele
+  izleyiciFinder.exe optimizer --kat "Sıfır Güven"
+      'Microsoft'a %0.1 şans' profili: NCSI pasif mod · DoH kilidi · WNS · default-deny
+  izleyiciFinder.exe optimizer --uygula --id sg_ncsi_pasif,sg_doh_sistem,sg_doh_engelle
+      Sıfır Güven'in güvenli çekirdeği (default-deny istersen ayrıca: sg_giden_default_deny)
+  izleyiciFinder.exe optimizer --geri-al --id sg_giden_default_deny
+      default-deny duvar profilini tamamen geri al (polika + IZF-SIFIR kuralları silinir)
   izleyiciFinder.exe tarayici --log C:\rapor\kan_emici.txt
       tam tarama + raporu dosyaya yaz (.txt/.csv/.json — uzantıdan)
   izleyiciFinder.exe kapatan --dry
@@ -153,8 +160,8 @@ DOSYALAR
   docs/ARASTIRMA_surucu_klavye_flashbellek.md
                        NVIDIA/Intel/klavye/flash bellek telemetri analizi
   docs/PUANLAMA_basari_analizi.md
-                       proje puanı (91/100) + 'tam def eder mi?' + gerçek PC
-                       test planı
+                       proje puanı (91/100) + 9 puanın madde madde dökümü (bölüm 6)
+                       + %100 merdiveni 91→96→99,9→fizik (bölüm 7) + gerçek PC test planı
   state/               tarama durumu (done.txt, toplam_repo.txt,
                        ms_ip_ranges.json [msip guncelle çıktısı])
   tools/               veri hattı (iz_deep.py, embed_db.py, iz_push.sh, ...)
