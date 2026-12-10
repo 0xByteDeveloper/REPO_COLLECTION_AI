@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 11:34:26)
+## Şu anki durum  (güncelleme: 2026-12-10 11:44:32)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 21167 / 60.676 |
+| İşlenen repo | 21498 / 60.676 |
 | Seçim penceresi | 22000 (bu zincir koşusu) |
-| Bulgulu repo | 7708 |
+| Bulgulu repo | 7864 |
 | Hata (boş/silinmiş) | 4 |
-| Korunan kaynak | 91.5 MB (%80 disk kuralı) |
+| Korunan kaynak | 92.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | devs-group/skillbox |
-| Son koşu zamanı | 2026-12-10 11:34:25 |
+| Son repo | Wenzel/xenctrl |
+| Son koşu zamanı | 2026-12-10 11:44:31 |
 
 ## Zincir
 
