@@ -261,7 +261,8 @@ function card(g){
   var el=document.createElement("div");
   el.className="card";el.dataset.name=g.name;
   var ini=esc(g.name.slice(0,2).toUpperCase());
-  var logoHtml='<div class="logo" style="background-image:url(\'/logo/'+encodeURIComponent(g.slug)+'.png\')" onerror="this.style.backgroundImage=\'none\';this.textContent=\''+ini+'\'">'+ini+'</div>';
+  // logo: <img> ile — onerror gercekten calisir; bas harfler fallback
+  var logoHtml='<div class="logo" id="lg-'+esc(g.slug)+'"></div>';
   var chips=(g.cats||[]).slice(0,4).map(function(c){
     return '<span class="chip">'+esc(catLabel(c.n))+' <b>'+c.c+'</b></span>';
   }).join("");
@@ -269,6 +270,13 @@ function card(g){
     '<div class="card-t"><div class="nm">'+esc(g.name)+'</div>'+
     '<div class="rs">'+g.repos+' repo · ⭐ '+fmt(g.stars)+'</div></div></div>'+
     '<div class="chips">'+chips+'</div>';
+  // logo yukle: img yoluyla, fail → bas-harf fallback
+  (function(box){
+    var img=new Image();
+    img.onload=function(){box.style.backgroundImage="url('/logo/"+encodeURIComponent(g.slug)+".png')";box.textContent=""};
+    img.onerror=function(){box.style.backgroundImage="none";box.textContent=ini};
+    img.src='/logo/'+encodeURIComponent(g.slug)+'.png';
+  })(el.querySelector(".logo"));
   el.addEventListener("click",function(){openGame(g)});
   return el;
 }
@@ -277,9 +285,12 @@ function fmt(n){n=+n||0;if(n>=1e6)return(n/1e6).toFixed(1)+"M";if(n>=1e3)return(
 /* ---- oyun detay modal ---- */
 var ov=$("#ov");
 function openGame(g){
-  $("#m-logo").textContent=g.name.slice(0,2).toUpperCase();
-  $("#m-logo").style.backgroundImage="url('/logo/"+encodeURIComponent(g.slug)+".png')";
-  $("#m-logo").onerror=function(){this.style.backgroundImage="none"};
+  var mlogo=$("#m-logo");
+  mlogo.style.backgroundImage="none";mlogo.textContent=g.name.slice(0,2).toUpperCase();
+  var img=new Image();
+  img.onload=function(){mlogo.style.backgroundImage="url('/logo/"+encodeURIComponent(g.slug)+".png')";mlogo.textContent=""};
+  img.onerror=function(){mlogo.style.backgroundImage="none"};
+  img.src='/logo/'+encodeURIComponent(g.slug)+'.png';
   $("#m-name").textContent=g.name;
   $("#m-sub").textContent=g.repos+" depo · ⭐ "+fmt(g.stars);
   $("#m-bars").innerHTML='<div class="loader" style="padding:8px"><div class="spin"></div> yükleniyor…</div>';

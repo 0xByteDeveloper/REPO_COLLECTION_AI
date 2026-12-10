@@ -651,3 +651,35 @@ secici + modal kategori filtresi, (3) MD'leri kategori bazli dosyalara ayir.
 ### 4) Durum
 - 566 oyun / 183.024 repo / 133.728 eslesme; loop 52.893 pending, restart edildi
 - UIManager v1.8.1 (linux+win) download/ altinda
+
+## Oturum 27f (2026-12-10 01:10) — 566 OYUNUN TAMAMINA LOGO
+
+**Kullanici istegi:** UIManager'da tum oyunlarin logolari internetteki gercek logolariyla gorunsun.
+
+### Yontem (scripts/fetch_logos_27f.py — 4 fazli)
+- **Faz A kapsam**: C++ makeSlug'in birebir Python kopyasi — dosya adi ile main.cpp slug'i
+  eksiksiz eslesmeli (onceki scriptler 40-karakter kesme yapiyordu → uzun isimlerde gizli logo bug'i riski)
+- **Wikipedia pageimages 429**: sandbox IP'si Wikimedia'da limitte — Faz B atlandi
+- **Steam storesearch**: 111 logo (onemli bulgu: API kucuk harf lang/cc kabul etmiyor;
+  lang=english&cc=US + tarayici UA gerekiyor — aksi halde total:0 donuyor)
+- **z-ai image-search**: 152 logo (4 dalga, tempolu; OSS host Wikipedia limitinden etkilenmez)
+- **Hedefli sorgu eslemesi (ALT_QUERY)**: yazim hatasi/isim varyantlari icin 25 manuel esleme
+  (Toontown Rewri→Toontown Rewritten, Crimson Stone (JP)→... )
+
+### Sonuc
+- Logo: 298 → **561** (566/567 oyun; kalan 6: AertherPS, gtbotmodified, rspsXTEAConverter gibi
+  turetilmis repo/bot isimleri — gercek oyun markasi degiller, bas-harf fallback dogru davranis)
+- Tum dosyalar 96x96 PNG, beyaz zemin, 4.6MB toplam; 0 bos/corrupt
+- Kalite taramasi: PIL ile hepsi acildi, histogram non-white >0.02 sarti
+
+### Controller.html logo bug fix (gorsel)
+- ESKI: `<div style="background-image:..." onerror=...>RO</div>` — DOM metni her zaman
+  background'in USTUNDE render edilir; background-image'te onerror OLAYI YOKTUR (asla tetiklenmez);
+  yani her kartta bas-harf yazisi logonun uzerinde duruyordu
+- YENI: `new Image()` preload — onload → background-image + yazi temizle; onerror → bas-harf fallback
+- Tarayici dogrulamasi (agent-browser): 50/50 kart logo-bg'li, 0 tanesinde yazi; modal + arama
+  (Enter ile filtre) + fallback 404 hepsi test edildi
+
+### Teslim
+- UIManager v1.9 (561 logo): win64 + linux64 paketler download/ altinda
+- GitHub: logolar + duzeltilmis Controller.html + embed yeniden derlendi (568 satir)
