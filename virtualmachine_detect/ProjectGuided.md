@@ -105,8 +105,9 @@ Somut mekaniği (önceki oturumların kanıtlanmış boru hattı aynen kullanıl
 | 4 | 6001-8000 | **BİTTİ** (zincir otomatik; Parti 5 kendiliğinden başladı 20:41) | 2067 işlenen; **137 bulgulu** (segment düşük verimli: anti-cheat yoğun dilim — en zengin Arc-Anticheat 6 aile); kümülatif bulgulu 2377; imzalar: registry 67 + files 52 + disk 41 + wmi 32; D4 turu: Mod 3/4 kaynak analizi + tasarım brifleri (mod3_livestep_brief.md, mod4_vmrealpc_brief.md) | 2026-12-10 |
 | 5 | 8001-10000 | **BİTTİ** (zincir otomatik; Parti 6 kendiliğinden başladı 21:53) | 2034 işlenen; **874 bulgulu** (segment zengin: PokeL-ARecomp 5 aile, Fabio...); kümülatif bulgulu 3238; imzalar: registry 69 + files 58 + mac 14 + disk 53 + wmi 33; **D5 MİLİMİTAŞI: MOD 3 LIVESTEP ÇALIŞAN ARAÇ** (livestep/ — koşu-sonrası bellek görünümü, packer senaryosu kanıtlı) | 2026-12-10 |
 | 6 | 10001-12000 | **BİTTİ** (bu oturumun 4. partı — 4-PART EMRİ KARŞILANDI; Parti 7 kendiliğinden başladı 22:59) | ~2050 işlenen; **780 bulgulu** (zengin dilim: xmduke/GameShield 7, hypnguyen1209 7, OverlordDev/ryzen-hypervisor 7, community.vmware 6...); kümülatif bulgulu 3995; imzalar: registry 69 + files 61 + disk 61 + mac 15 + wmi 36; zincir derleme+test yeniden sağlıklı (wall2 dahil, 0 hata) | 2026-12-10 |
-| 7 | 10001-12000 sonrası: 12001-14000 | **KOŞUYOR** (otomatik zincir — oturum kapanmaz) | — | 2026-12-10 |
-| 8..N | kalan dilimler | parti_loop.sh otomatik zincirler (hedef 60.676/60.676) | — | — |
+| 7 | 12001-14000 | **BİTTİ** (zincirin 5. partı bu oturumda; Parti 8 başladı 00:09) | ~2000 işlenen; **941 bulgulu**; kümülatif bulgulu 4923; imzalar: registry 74 + files 63 + disk 72 + mac 19 + wmi 38 | 2026-12-10 |
+| 8 | 14001-16000 | **KOŞUYOR** (otomatik zincir — oturum kapanmaz) | — | 2026-12-10 |
+| 9..N | kalan dilimler | parti_loop.sh otomatik zincirler (hedef 60.676/60.676) | — | — |
 
 *(Bu tablo döngü ilerledikçe doldurulur — ProjectGuided.md aynı zamanda ilerleme defteridir.
 Her partiden sonra buraya bir satır + "öğrenilenler" özeti yazılır.)*
