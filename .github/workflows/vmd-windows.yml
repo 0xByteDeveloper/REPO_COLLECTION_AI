@@ -111,3 +111,33 @@ jobs:
           }
           Write-Host "Mod 4 selftest beklenen kanitleri uretemedi"
           exit 1
+
+      - name: Mod 4 kabuk koşum provası (D11-a — vekil C2 kanıtı)
+        if: always()
+        run: |
+          .\build\vmd_realpc.exe shellprov > shellprov_out.txt
+          $code = $LASTEXITCODE
+          Get-Content shellprov_out.txt | ForEach-Object { Write-Host $_ }
+          # Kanıt satırı: komut-seviyesi koşum (Nt* sırası + UTF-16 + özgün dönüş)
+          $ok = Select-String -Path shellprov_out.txt -Pattern "KABUK KOSUM PROVASI KANIT" -SimpleMatch
+          if ($code -eq 0 -and $ok) {
+            Write-Host "D11-a KANIT: katman-3 kabugu komut-seviyesinde kosuldu (vekil senaryosu)"
+            exit 0
+          }
+          Write-Host "Kabuk kosum provasi beklenen kaniti uretemedi"
+          exit 1
+
+      - name: Mod 4 wmic/reg tam ölçüm bataryası (D11-c — 20 sonda paneli)
+        if: always()
+        run: |
+          .\build\vmd_realpc.exe gmeasure > gmeasure_out.txt
+          $code = $LASTEXITCODE
+          Get-Content gmeasure_out.txt | ForEach-Object { Write-Host $_ }
+          # Kanıt satırı: 20 satır + VM-desenli KALDI etiketleme
+          $ok = Select-String -Path gmeasure_out.txt -Pattern "GMEASURE KANIT" -SimpleMatch
+          if ($code -eq 0 -and $ok) {
+            Write-Host "D11-c KANIT: wmic/reg tam batarya satırları üretildi (skor paneli dolu)"
+            exit 0
+          }
+          Write-Host "Gmeasure bataryası beklenen kaniti uretemedi"
+          exit 1

@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 24000, "processed_new": 1167, "errors": 5, "repos_with_findings": 583, "done_total": 23246, "kept_bytes": 5715399, "keep_budget": 6220378931, "last_repo": "jmerelnyc/proxmox-mcp", "ts": 1796919462.0377164}
+{"parti": 1, "selected": 24000, "processed_new": 1334, "errors": 7, "repos_with_findings": 665, "done_total": 23413, "kept_bytes": 6515355, "keep_budget": 6220378931, "last_repo": "luka0x73/vmxodus", "ts": 1796919760.781902}
