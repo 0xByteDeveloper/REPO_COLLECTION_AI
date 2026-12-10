@@ -101,10 +101,10 @@ txt = f"""# virtualmachine_detect — Canlı İlerleme
 - D2: 12 Windows kanalı (WMI/RSMB/RSDT/NtQSI/VMXh-SEH/GetAdaptersInfo/IOCTL_STORAGE/
   snapshot/GetUserNameA/NtQueryDirectoryObject/PnP-ACPI/services) → 101 metrik;
   Parti 2 bitti; Windows CI YEŞİL (MSVC+MASM, Azure koşucu VM yakalandı).
-- D3 (bu oturum): DUVAR v2 — VMP 3.x runtime kazıması (xiangu) → katmanlı zırh
-  (integrity core, anti-debug core, geç-ölüm zehri, kapı) 15/15 test; FP katmanı:
-  Hyper-V kök-partisyon istisnası + JSON katı-geçerli + --audit FP matrisi → 102 metrik;
-  Parti 3 koşuyor; kullanıcı emri: TEK OTURUMDA 4+ PART (3→4→5→6, →12000/60676).
+- D3: DUVAR v2 — VMP 3.x runtime kazıması (xiangu) → katmanlı zırh; FP katmanı → 103 metrik.
+- D9 (bu oturum): MOD 4 VM_REALPC_controlmanager D5-1..6 (üç katman yama motoru + x1
+  panel + skor paneli + konuk-ölçüm + SSN çözümü) + LIVESTEP FAZ 3 sembol katmanı
+  (funcs/sym/bt/apilog); CI Azure kanıtı yeşil; 9-parti zinciri (10'dan itibaren).
 """
 open(PROG, "w", encoding="utf-8").write(txt)
 print("[push_loop] PROGRESS.md yazıldı: done=%s metrics=%s" % (done, metrics))
