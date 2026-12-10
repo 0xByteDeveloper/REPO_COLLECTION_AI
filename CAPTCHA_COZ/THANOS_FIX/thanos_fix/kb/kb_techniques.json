@@ -14,7 +14,7 @@
  "absdiff": {
   "implementation": "solve.slider.slide_comparison",
   "description": "absdiff two-frame gap location",
-  "evidence_repos": 70,
+  "evidence_repos": 71,
   "example_repos": [
    "Yuan1z0825/nature-skills",
    "alchaincyf/huashu-design",
@@ -122,7 +122,7 @@
  "trajectory": {
   "implementation": "solve.slider.human_trajectory",
   "description": "humanized slider trajectory",
-  "evidence_repos": 4251,
+  "evidence_repos": 4264,
   "example_repos": [
    "ytdl-org/youtube-dl",
    "D4Vinci/Scrapling",
@@ -134,7 +134,7 @@
  "bezier": {
   "implementation": "browser.stealth.human_move",
   "description": "bezier-arc mouse paths",
-  "evidence_repos": 2128,
+  "evidence_repos": 2132,
   "example_repos": [
    "Snailclimb/JavaGuide",
    "Ebony-Vinyl/dsh-our-free-model",
@@ -158,7 +158,7 @@
  "crnn": {
   "implementation": "solve.ocr_engine.CustomOnnxOcr",
   "description": "CRNN ONNX inference hook",
-  "evidence_repos": 69,
+  "evidence_repos": 70,
   "example_repos": [
    "datawhalechina/competition-baseline",
    "guanshuicheng/invoice",
@@ -170,7 +170,7 @@
  "siamese": {
   "implementation": "solve.click (similarity hook)",
   "description": "Siamese icon-similarity ranking",
-  "evidence_repos": 104,
+  "evidence_repos": 105,
   "example_repos": [
    "wechat-miniprogram/miniprogram-demo",
    "qianyiai/KuroCat",
@@ -182,7 +182,7 @@
  "cnn": {
   "implementation": "solve.ocr_engine (onnxruntime)",
   "description": "CNN inference via onnxruntime",
-  "evidence_repos": 569,
+  "evidence_repos": 572,
   "example_repos": [
    "liguodongiot/llm-action",
    "MLEveryday/100-Days-Of-ML-Code",
@@ -194,7 +194,7 @@
  "pow_sha256": {
   "implementation": "solve.pow_solver.aws_waf",
   "description": "sha256 leading-zero PoW",
-  "evidence_repos": 1809,
+  "evidence_repos": 1813,
   "example_repos": [
    "D4Vinci/Scrapling",
    "thedaviddias/Front-End-Checklist",
@@ -206,7 +206,7 @@
  "pow_scrypt": {
   "implementation": "solve.pow_solver (scrypt variant)",
   "description": "scrypt memory-hard PoW",
-  "evidence_repos": 614,
+  "evidence_repos": 615,
   "example_repos": [
    "wistbean/learn_python3_spider",
    "myhhub/stock",
@@ -218,7 +218,7 @@
  "tls_impersonate": {
   "implementation": "transport.http_stealth.make_session",
   "description": "curl_cffi TLS impersonation",
-  "evidence_repos": 1584,
+  "evidence_repos": 1590,
   "example_repos": [
    "browser-use/browser-use",
    "D4Vinci/Scrapling",
@@ -242,7 +242,7 @@
  "camoufox": {
   "implementation": "browser.stealth",
   "description": "camoufox anti-fp Firefox backend",
-  "evidence_repos": 124,
+  "evidence_repos": 125,
   "example_repos": [
    "JenkinWoo/sheeridVerify",
    "imraywang/wewrite",
@@ -290,7 +290,7 @@
  "route_fulfill": {
   "implementation": "browser.stealth.TurnstileWidgetSolver",
   "description": "route.fulfill widget hosting",
-  "evidence_repos": 359,
+  "evidence_repos": 360,
   "example_repos": [
    "D4Vinci/Scrapling",
    "thedaviddias/Front-End-Checklist",
@@ -302,7 +302,7 @@
  "iframe_shadow": {
   "implementation": "browser.stealth.find_in_shadow_roots",
   "description": "shadow-DOM piercing",
-  "evidence_repos": 834,
+  "evidence_repos": 836,
   "example_repos": [
    "browser-use/browser-use",
    "D4Vinci/Scrapling",
@@ -314,7 +314,7 @@
  "proto_encode": {
   "implementation": "solve.crypto_kit.pb_encode_fields",
   "description": "protobuf wire encoding",
-  "evidence_repos": 1358,
+  "evidence_repos": 1364,
   "example_repos": [
    "NaiboWang/EasySpider",
    "YunaiV/ruoyi-vue-pro",
@@ -326,7 +326,7 @@
  "rsa_blob": {
   "implementation": "solve.crypto_kit.rsa_encrypt_pkcs1",
   "description": "RSA PKCS1 blob encryption",
-  "evidence_repos": 8461,
+  "evidence_repos": 8495,
   "example_repos": [
    "ytdl-org/youtube-dl",
    "browser-use/browser-use",
@@ -362,7 +362,7 @@
  "har_replay": {
   "implementation": "browser.stealth (har replay)",
   "description": "HAR capture replay",
-  "evidence_repos": 4489,
+  "evidence_repos": 4511,
   "example_repos": [
    "xiaoleGun/KernelSU_Action",
    "mawoka-myblock/ClassQuiz",
@@ -374,7 +374,7 @@
  "redis_cache": {
   "implementation": "server.app (state store)",
   "description": "redis-backed session cache",
-  "evidence_repos": 4592,
+  "evidence_repos": 4613,
   "example_repos": [
    "xiaoleGun/KernelSU_Action",
    "mawoka-myblock/ClassQuiz",
@@ -434,7 +434,7 @@
  "aes_payload": {
   "implementation": "solve.crypto_kit",
   "description": "AES payload decryption",
-  "evidence_repos": 2127,
+  "evidence_repos": 2139,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "gp247-official/s-cart",
@@ -446,7 +446,7 @@
  "chacha20": {
   "implementation": "solve.crypto_kit",
   "description": "ChaCha20 stream payloads",
-  "evidence_repos": 392,
+  "evidence_repos": 393,
   "example_repos": [
    "openAnimeFlow/AnimeFlow",
    "darryllane/Bluto",
@@ -458,7 +458,7 @@
  "jwt_session": {
   "implementation": "transport.http_stealth",
   "description": "JWT session tokens",
-  "evidence_repos": 554,
+  "evidence_repos": 557,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "itwanger/PaiAgent",
@@ -470,7 +470,7 @@
  "canvas_fingerprint": {
   "implementation": "browser.stealth (fp spoof)",
   "description": "canvas fingerprint spoofing",
-  "evidence_repos": 1201,
+  "evidence_repos": 1203,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "b0bac/ApolloScanner",
@@ -506,7 +506,7 @@
  "mouse_biometrics": {
   "implementation": "browser.stealth.human_move",
   "description": "humanized mouse biometrics",
-  "evidence_repos": 2447,
+  "evidence_repos": 2450,
   "example_repos": [
    "b0bac/ApolloScanner",
    "WallBreaker2/op",
@@ -518,7 +518,7 @@
  "touch_biometrics": {
   "implementation": "browser.stealth.human_move",
   "description": "touch event biometrics",
-  "evidence_repos": 1752,
+  "evidence_repos": 1756,
   "example_repos": [
    "b0bac/ApolloScanner",
    "CarGuo/GSYGithubAppWeex",
@@ -542,7 +542,7 @@
  "headless_detect": {
   "implementation": "browser.stealth",
   "description": "headless detection evasion",
-  "evidence_repos": 2919,
+  "evidence_repos": 2933,
   "example_repos": [
    "ZFC-Digital/cf-clearance-scraper",
    "b0bac/ApolloScanner",
@@ -554,7 +554,7 @@
  "proxy_rotate": {
   "implementation": "transport.http_stealth",
   "description": "proxy pool rotation",
-  "evidence_repos": 1450,
+  "evidence_repos": 1456,
   "example_repos": [
    "thinkoaa/Deadpool",
    "Echocipher/AUTO-EARN",
@@ -566,7 +566,7 @@
  "cdp_protocol": {
   "implementation": "browser.stealth",
   "description": "raw CDP automation",
-  "evidence_repos": 2350,
+  "evidence_repos": 2359,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "ZFC-Digital/cf-clearance-scraper",
@@ -578,7 +578,7 @@
  "beam_decode": {
   "implementation": "solve.ocr_engine",
   "description": "beam-search CTC decoding",
-  "evidence_repos": 178,
+  "evidence_repos": 179,
   "example_repos": [
    "luhua-rain/MRC_Competition_Dureader",
    "LazyAGI/LazyCraft",
@@ -590,7 +590,7 @@
  "resnet_backbone": {
   "implementation": "solve.rotation (RotNet)",
   "description": "ResNet angle backbone",
-  "evidence_repos": 407,
+  "evidence_repos": 408,
   "example_repos": [
    "uhub/awesome-lua",
    "mbadry1/Trending-Deep-Learning",
@@ -602,7 +602,7 @@
  "img_denoise": {
   "implementation": "common.images",
   "description": "noise removal preprocessing",
-  "evidence_repos": 598,
+  "evidence_repos": 599,
   "example_repos": [
    "WallBreaker2/op",
    "lcg0124/bootdo",
@@ -614,7 +614,7 @@
  "img_threshold": {
   "implementation": "common.images",
   "description": "binarization preprocessing",
-  "evidence_repos": 974,
+  "evidence_repos": 975,
   "example_repos": [
    "WallBreaker2/op",
    "itwanger/PaiAgent",
@@ -638,7 +638,7 @@
  "pow_v2_sha3": {
   "implementation": "solve.pow_solver",
   "description": "keccak/sha3 PoW variant",
-  "evidence_repos": 831,
+  "evidence_repos": 834,
   "example_repos": [
    "itwanger/PaiAgent",
    "uhub/awesome-lua",
@@ -662,7 +662,7 @@
  "opencv": {
   "implementation": "solve.slider + solve.click + solve.rotation",
   "description": "OpenCV CV core",
-  "evidence_repos": 1926,
+  "evidence_repos": 1933,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "NaiboWang/EasySpider",
@@ -686,7 +686,7 @@
  "tesseract": {
   "implementation": "solve.ocr_engine (tesseract fallback)",
   "description": "pytesseract fallback OCR",
-  "evidence_repos": 399,
+  "evidence_repos": 401,
   "example_repos": [
    "NaiboWang/EasySpider",
    "Anionex/banana-slides",
@@ -722,7 +722,7 @@
  "char_rnn": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 3875,
+  "evidence_repos": 3892,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "ZFC-Digital/cf-clearance-scraper",
@@ -734,7 +734,7 @@
  "freq_domain": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 3000,
+  "evidence_repos": 3011,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -746,7 +746,7 @@
  "ws_transport": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2713,
+  "evidence_repos": 2728,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "CarGuo/GSYGithubAppWeex",
@@ -758,7 +758,7 @@
  "bpe_tokenize": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2711,
+  "evidence_repos": 2726,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -770,7 +770,7 @@
  "lsb_extract": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2633,
+  "evidence_repos": 2645,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -782,7 +782,7 @@
  "attention": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2516,
+  "evidence_repos": 2526,
   "example_repos": [
    "jpush/jpush-api-java-client",
    "GavinCT/AndroidMP3Recorder",
@@ -794,7 +794,7 @@
  "automation_check": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2036,
+  "evidence_repos": 2042,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -806,7 +806,7 @@
  "ua_rotate": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 1634,
+  "evidence_repos": 1641,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -818,7 +818,7 @@
  "timing_biometrics": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 1503,
+  "evidence_repos": 1508,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "b0bac/ApolloScanner",
@@ -830,7 +830,7 @@
  "docker_deploy": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 1409,
+  "evidence_repos": 1416,
   "example_repos": [
    "gp247-official/s-cart",
    "WallBreaker2/op",
@@ -842,7 +842,7 @@
  "session_pool": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 974,
+  "evidence_repos": 977,
   "example_repos": [
    "78778443/xssplatform",
    "ZFC-Digital/cf-clearance-scraper",
@@ -854,7 +854,7 @@
  "fastapi_service": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 916,
+  "evidence_repos": 921,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "XIE7654/django-vue3-admin",
@@ -866,7 +866,7 @@
  "transformers": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 911,
+  "evidence_repos": 921,
   "example_repos": [
    "uhub/awesome-lua",
    "luhua-rain/MRC_Competition_Dureader",
@@ -878,7 +878,7 @@
  "grpc_transport": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 895,
+  "evidence_repos": 903,
   "example_repos": [
    "uhub/awesome-lua",
    "TencentCloud/tencentcloud-sdk-go",
@@ -890,7 +890,7 @@
  "express_captcha": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 862,
+  "evidence_repos": 866,
   "example_repos": [
    "WallBreaker2/op",
    "openAnimeFlow/AnimeFlow",
@@ -902,7 +902,7 @@
  "httpx_async": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 847,
+  "evidence_repos": 848,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "anymouschina/TapCanvas",
@@ -926,7 +926,7 @@
  "unet_seg": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 780,
+  "evidence_repos": 783,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "lcg0124/bootdo",
@@ -938,7 +938,7 @@
  "aiohttp_pool": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 670,
+  "evidence_repos": 671,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "b0bac/ApolloScanner",
@@ -950,7 +950,7 @@
  "yolo_det": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 662,
+  "evidence_repos": 664,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "WallBreaker2/op",
@@ -962,7 +962,7 @@
  "torch": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 655,
+  "evidence_repos": 657,
   "example_repos": [
    "luhua-rain/MRC_Competition_Dureader",
    "unit-mesh/build-your-ai-coding-assistant",
@@ -974,7 +974,7 @@
  "font_fingerprint": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 646,
+  "evidence_repos": 648,
   "example_repos": [
    "WalnutBai/lx-lxwalnut-music-mobile",
    "lesnolie/Tigris",
@@ -986,7 +986,7 @@
  "distil": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 642,
+  "evidence_repos": 647,
   "example_repos": [
    "anymouschina/TapCanvas",
    "uhub/awesome-lua",
@@ -998,7 +998,7 @@
  "endpoints": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 616,
+  "evidence_repos": 617,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
@@ -1058,7 +1058,7 @@
  "tensorflow": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 349,
+  "evidence_repos": 351,
   "example_repos": [
    "luhua-rain/MRC_Competition_Dureader",
    "nladuo/captcha-break",
@@ -1070,7 +1070,7 @@
  "resolve": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 321,
+  "evidence_repos": 322,
   "example_repos": [
    "aermin/vue-chat",
    "rudyxu1102/vue-blog",
@@ -1082,7 +1082,7 @@
  "vit_backbone": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 313,
+  "evidence_repos": 315,
   "example_repos": [
    "uhub/awesome-lua",
    "Sophia-11/Awesome-CVPR-Paper",
@@ -1106,7 +1106,7 @@
  "twocaptcha": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 276,
+  "evidence_repos": 277,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -1118,7 +1118,7 @@
  "celery_queue": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 259,
+  "evidence_repos": 262,
   "example_repos": [
    "XIE7654/django-vue3-admin",
    "pythonzm/Ops",
@@ -1175,6 +1175,18 @@
    "seth-shi/monday-shop"
   ]
  },
+ "mnist_cnn": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 229,
+  "example_repos": [
+   "nladuo/captcha-break",
+   "mbadry1/Trending-Deep-Learning",
+   "trackawesomelist/trackawesomelist",
+   "liutaocode/TTS-arxiv-daily",
+   "positive666/yolo_research"
+  ]
+ },
  "toSelector": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -1187,22 +1199,10 @@
    "seth-shi/monday-shop"
   ]
  },
- "mnist_cnn": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 227,
-  "example_repos": [
-   "nladuo/captcha-break",
-   "mbadry1/Trending-Deep-Learning",
-   "trackawesomelist/trackawesomelist",
-   "liutaocode/TTS-arxiv-daily",
-   "positive666/yolo_research"
-  ]
- },
  "gradio_demo": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 219,
+  "evidence_repos": 224,
   "example_repos": [
    "unit-mesh/build-your-ai-coding-assistant",
    "BrandPeng/Langchain1.0-Langgraph1.0-Learning",
@@ -1238,7 +1238,7 @@
  "select": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 201,
+  "evidence_repos": 202,
   "example_repos": [
    "lesnolie/Tigris",
    "yourkevin/NiterForum",
@@ -1250,7 +1250,7 @@
  "kmeans_seg": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 200,
+  "evidence_repos": 201,
   "example_repos": [
    "hmmnxkl/LLM-Based-Intelligent-Public-Opinion-Analytics-Assistant",
    "LazyAGI/LazyCraft",
@@ -1274,7 +1274,7 @@
  "mitm_proxy": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 181,
+  "evidence_repos": 182,
   "example_repos": [
    "yeximm/Access_wechat_article",
    "alphaSeclab/sec-tool-list",
@@ -1442,13 +1442,25 @@
  "matches": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 103,
+  "evidence_repos": 104,
   "example_repos": [
    "MichengAI/dsh-skills-manager",
    "Jia-Ethan/keysmith-switch",
    "skygazer42/GustoBot",
    "violetjack/FEProjectDemos",
    "huang303513/SourceCodeResearchAndExploration"
+  ]
+ },
+ "efficentnet": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 99,
+  "example_repos": [
+   "positive666/yolo_research",
+   "zstar1003/FreeTex",
+   "ZitongYu/DeepFAS",
+   "ahong007007/awesomeCV",
+   "northBeggar/Plug-and-Play"
   ]
  },
  "decrypt": {
@@ -1461,18 +1473,6 @@
    "0xsongsu/dailytask",
    "yhy0/CHYing-agent",
    "maneatingape/advent-of-code-rust"
-  ]
- },
- "efficentnet": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 98,
-  "example_repos": [
-   "positive666/yolo_research",
-   "zstar1003/FreeTex",
-   "ZitongYu/DeepFAS",
-   "ahong007007/awesomeCV",
-   "northBeggar/Plug-and-Play"
   ]
  },
  "verify_password": {
@@ -1502,7 +1502,7 @@
  "Captcha": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 85,
+  "evidence_repos": 86,
   "example_repos": [
    "desec-io/desec-stack",
    "V-I-C-T-O-R/12306",
@@ -1514,7 +1514,7 @@
  "detect": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 85,
+  "evidence_repos": 86,
   "example_repos": [
    "lesnolie/Tigris",
    "positive666/yolo_research",
@@ -1574,7 +1574,7 @@
  "watershed": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 76,
+  "evidence_repos": 77,
   "example_repos": [
    "nullfuzz-pentest/shodan-dorks",
    "fuzhengwei/guide-idea-plugin",
@@ -1598,7 +1598,7 @@
  "click": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 64,
+  "evidence_repos": 65,
   "example_repos": [
    "oss-invisible/playwright_mcp",
    "BND-1/horseMD",
@@ -1730,7 +1730,7 @@
  "token": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 53,
+  "evidence_repos": 54,
   "example_repos": [
    "NoahCardoza/CaptchaHarvester",
    "xHossein/PyPasser",
@@ -1749,6 +1749,18 @@
    "V4NSH4J/discord-mass-DM-GO",
    "MsLolita/grass",
    "antdimot/awesome-lowcode"
+  ]
+ },
+ "Tokenizer": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 49,
+  "example_repos": [
+   "jasoncao11/nlp-notebook",
+   "AaronJny/DeepLearningExamples",
+   "dstroot/skeleton",
+   "shibing624/dialogbot",
+   "king-wang123/PyTorch-DeepLearning-Practice-Projects"
   ]
  },
  "verify_token": {
@@ -1773,18 +1785,6 @@
    "546669204/vps-inventory-monitoring",
    "Cmochance/codex-app-transfer",
    "ae86sen/aomaker"
-  ]
- },
- "Tokenizer": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 48,
-  "example_repos": [
-   "jasoncao11/nlp-notebook",
-   "AaronJny/DeepLearningExamples",
-   "dstroot/skeleton",
-   "shibing624/dialogbot",
-   "king-wang123/PyTorch-DeepLearning-Practice-Projects"
   ]
  },
  "clickHandler": {
@@ -2051,6 +2051,18 @@
    "osuAkatsuki/bancho.py"
   ]
  },
+ "Rectangle": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 37,
+  "example_repos": [
+   "lvy010/Algo-Atlas",
+   "mrchuanxu/RegularNotes",
+   "wty-yy/KataCR",
+   "hunanmaniu/AndroidNotes",
+   "FeMiner/wms"
+  ]
+ },
  "SelectGroup": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -2133,18 +2145,6 @@
    "Dionis1902/AccountGeneratorHelper",
    "sergey-scat/unicaps",
    "clawdbrunner/captcha-solver"
-  ]
- },
- "Rectangle": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 36,
-  "example_repos": [
-   "lvy010/Algo-Atlas",
-   "mrchuanxu/RegularNotes",
-   "wty-yy/KataCR",
-   "hunanmaniu/AndroidNotes",
-   "FeMiner/wms"
   ]
  },
  "SelectValue": {
@@ -2507,6 +2507,18 @@
    "abishekmuthian/open-payment-host"
   ]
  },
+ "Detect": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 28,
+  "example_repos": [
+   "positive666/yolo_research",
+   "maximedrn/opensea-automatic-bulk-upload-and-sale",
+   "wdragondragon/apex-yolov5",
+   "Oneflow-Inc/one-yolov5",
+   "Away0x/gin_bbs"
+  ]
+ },
  "estimateTokens": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -2529,18 +2541,6 @@
    "phoenixthrush/AniWorld-Downloader",
    "yang7758258/ohhh_QL-Script",
    "rix1337/Quasarr"
-  ]
- },
- "Detect": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 27,
-  "example_repos": [
-   "positive666/yolo_research",
-   "maximedrn/opensea-automatic-bulk-upload-and-sale",
-   "wdragondragon/apex-yolov5",
-   "Oneflow-Inc/one-yolov5",
-   "Away0x/gin_bbs"
   ]
  },
  "Endpoint": {
@@ -2747,6 +2747,18 @@
    "2951461586/DeepAICode2API"
   ]
  },
+ "CaptchaController": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 24,
+  "example_repos": [
+   "bingcool/swoolefy",
+   "moell-peng/mojito",
+   "Gregwar/CaptchaBundle",
+   "546669204/vps-inventory-monitoring",
+   "hettiger/larapress"
+  ]
+ },
  "Challenge": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -2913,18 +2925,6 @@
    "HJYHJYHJY/xianyu-auto-reply",
    "hqw700/ScrcpyOverWebRTC",
    "CooperJiang/coding-tool"
-  ]
- },
- "CaptchaController": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 23,
-  "example_repos": [
-   "bingcool/swoolefy",
-   "moell-peng/mojito",
-   "Gregwar/CaptchaBundle",
-   "546669204/vps-inventory-monitoring",
-   "hettiger/larapress"
   ]
  },
  "Checkpoint": {
@@ -3167,6 +3167,18 @@
    "xstongxue/XS-VLM-OCR"
   ]
  },
+ "Selector": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 21,
+  "example_repos": [
+   "tinygeeker/webSpiderProject",
+   "PaddlePaddle/TrustAI",
+   "yfedoseev/browser_oxide",
+   "templaza/astroid-framework",
+   "HPCL-EI/RoboWaiter"
+  ]
+ },
  "checkpoint": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -3225,18 +3237,6 @@
    "debbide/nav-dashboard",
    "ycbing/Shortify-AI",
    "HelTi/daily-hot-api"
-  ]
- },
- "Selector": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 20,
-  "example_repos": [
-   "tinygeeker/webSpiderProject",
-   "PaddlePaddle/TrustAI",
-   "yfedoseev/browser_oxide",
-   "templaza/astroid-framework",
-   "HPCL-EI/RoboWaiter"
   ]
  },
  "TokenData": {
@@ -7931,6 +7931,18 @@
    "XXXXXQ-0206/focus-agent"
   ]
  },
+ "prediction": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 8,
+  "example_repos": [
+   "tp-yan/WebStockPredict",
+   "luckdogone/alpha-pulse",
+   "hongshuo-wang/local-captcha-solver",
+   "amitrajitbose/cat-v-dog-classifier-pytorch",
+   "2185359703/reserver"
+  ]
+ },
  "querySelectorAll": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -9623,18 +9635,6 @@
    "huanfeng/AndroidTransToolPlus"
   ]
  },
- "prediction": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 7,
-  "example_repos": [
-   "tp-yan/WebStockPredict",
-   "luckdogone/alpha-pulse",
-   "hongshuo-wang/local-captcha-solver",
-   "amitrajitbose/cat-v-dog-classifier-pytorch",
-   "2185359703/reserver"
-  ]
- },
  "process_captcha": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -10101,6 +10101,18 @@
    "shi-gg/mellow-web",
    "zorillajs/zorilla",
    "bropat/eufy-security-client"
+  ]
+ },
+ "CaptchaServiceProvider": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 6,
+  "example_repos": [
+   "thinhbuzz/laravel-google-captcha",
+   "hettiger/larapress",
+   "RahulDey12/laravel-captcha",
+   "igoshev/laravel-captcha",
+   "erikwang2013/game-platform-php"
   ]
  },
  "CaptchaTest": {
@@ -13787,18 +13799,6 @@
    "OLmatter/glm-coding-helper"
   ]
  },
- "CaptchaServiceProvider": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 5,
-  "example_repos": [
-   "thinhbuzz/laravel-google-captcha",
-   "hettiger/larapress",
-   "RahulDey12/laravel-captcha",
-   "igoshev/laravel-captcha",
-   "erikwang2013/game-platform-php"
-  ]
- },
  "CaptchaSession": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -14889,6 +14889,18 @@
    "Practice019/multi2api",
    "xJogger/MangaAlpha",
    "CJackHwang/ds2api"
+  ]
+ },
+ "ResolvePaths": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 5,
+  "example_repos": [
+   "Ernket/CodeScan-Artex",
+   "panda0x123/artex-ymh",
+   "XXXXXQ-0206/focus-agent",
+   "Domren/Jingwei",
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "RotateTest": {
@@ -16473,6 +16485,18 @@
    "JustForSO/Sentra-Agent",
    "XXXXXQ-0206/focus-agent",
    "Domren/Jingwei"
+  ]
+ },
+ "detectVersion": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 5,
+  "example_repos": [
+   "Jjo37/new-acad",
+   "ArvinQi/dsh-mcp",
+   "zzturn/claude-auto-mode-unlock",
+   "howmp/dsh-pentest",
+   "zu1k/nali"
   ]
  },
  "detect_kind": {
@@ -19167,6 +19191,17 @@
    "Averyy/wafer"
   ]
  },
+ "ChatGLMTokenizer": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "michael-wzhu/PromptCBLUE",
+   "wei-potato/Train-llm-from-scratch",
+   "DLLXW/baby-llama2-chinese",
+   "Tongjilibo/build_MiniLLM_from_scratch"
+  ]
+ },
  "CheckpointFunction": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -20905,17 +20940,6 @@
    "CJackHwang/ds2api"
   ]
  },
- "ResolvePaths": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 4,
-  "example_repos": [
-   "Ernket/CodeScan-Artex",
-   "panda0x123/artex-ymh",
-   "XXXXXQ-0206/focus-agent",
-   "Domren/Jingwei"
-  ]
- },
  "ResolveResult": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -20991,6 +21015,17 @@
    "iammaimai/claude-code-fixed",
    "kyxiaxiang/redcode",
    "huangserva/claude-code-cli"
+  ]
+ },
+ "SPTokenizer": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "michael-wzhu/PromptCBLUE",
+   "wei-potato/Train-llm-from-scratch",
+   "DLLXW/baby-llama2-chinese",
+   "Tongjilibo/build_MiniLLM_from_scratch"
   ]
  },
  "STrack": {
@@ -21079,6 +21114,17 @@
    "kangvcar/AwsomeSpider",
    "mrh0wl/Cloudmare",
    "caspartse/QQ-Groups-Spider"
+  ]
+ },
+ "SelectorList": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "Jeomon/Web-Use",
+   "omkarcloud/botasaurus-driver",
+   "mrh0wl/Cloudmare",
+   "striver-ing/wechat-spider"
   ]
  },
  "Selectors": {
@@ -23402,6 +23448,17 @@
    "MoFrom-FG/G4W"
   ]
  },
+ "defaultResolve": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "laplace-pym/Codexis",
+   "Fenglin-Maple/star-owner",
+   "llSourcell/my_ai_intern",
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "default_max_tokens": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -23499,17 +23556,6 @@
    "lingion/sleepy",
    "ShiGuangSchedule/shiguang_warehouse",
    "qiqqqqq517/shangkeschedule"
-  ]
- },
- "detectVersion": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 4,
-  "example_repos": [
-   "Jjo37/new-acad",
-   "ArvinQi/dsh-mcp",
-   "zzturn/claude-auto-mode-unlock",
-   "howmp/dsh-pentest"
   ]
  },
  "detectWebGL": {
@@ -26482,6 +26528,17 @@
    "rao1219/olhandicrafts"
   ]
  },
+ "selectPlatform": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "ZHANGTIANYAO1/teamspeak-music-bot",
+   "whoamihappyhacking/just-talk-go",
+   "Slldyd2077/PowerfulTS",
+   "shiyutim/tickets"
+  ]
+ },
  "selectSemesterStartDate": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -28226,16 +28283,6 @@
    "OnyxAxisOwO/ObsidianArc"
   ]
  },
- "ChatGLMTokenizer": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 3,
-  "example_repos": [
-   "michael-wzhu/PromptCBLUE",
-   "wei-potato/Train-llm-from-scratch",
-   "DLLXW/baby-llama2-chinese"
-  ]
- },
  "CheckAltTokens": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -29976,6 +30023,16 @@
    "Domren/Jingwei"
   ]
  },
+ "NewTracker": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "Kirby980/backend-handbook",
+   "OnyxAxisOwO/ObsidianArc",
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "NewtonScore": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -30034,6 +30091,16 @@
    "swordstudiox/vohive-plus",
    "ZenGeekLabs/DJOneHub",
    "rogerbush007-a11y/DJOneHub-mac-enhanced"
+  ]
+ },
+ "NumberToken": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "mozilla/pilo",
+   "agentpit-io/hunter-community",
+   "gurecn/YuyanIme"
   ]
  },
  "OCRResponse": {
@@ -30104,6 +30171,16 @@
    "wansui976/CoursePilot",
    "Skyerolic/sts2-adviser",
    "ArknightsAutoHelper/ArknightsAutoHelper"
+  ]
+ },
+ "OperatorToken": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "ai-yang/AlphaPilot",
+   "overmind1980/oeasy-python-tutorial",
+   "gurecn/YuyanIme"
   ]
  },
  "OptionalMatcher": {
@@ -32926,16 +33003,6 @@
    "supElement/ComfyUI_MinimaxH3_AutoContext"
   ]
  },
- "SPTokenizer": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 3,
-  "example_repos": [
-   "michael-wzhu/PromptCBLUE",
-   "wei-potato/Train-llm-from-scratch",
-   "DLLXW/baby-llama2-chinese"
-  ]
- },
  "SQLInjectionScanner": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -33134,16 +33201,6 @@
    "ucxn/Bili.Libre.Speed",
    "dev4harmony/PiliNara",
    "Ricoz217/WarDogs_Distance_Calculator"
-  ]
- },
- "SelectorList": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 3,
-  "example_repos": [
-   "Jeomon/Web-Use",
-   "omkarcloud/botasaurus-driver",
-   "mrh0wl/Cloudmare"
   ]
  },
  "SerializeEncryptedKey": {
@@ -33364,6 +33421,16 @@
    "0x727/BugRepoter_0x727",
    "horvey/Library-Manager",
    "phalapi/phalapi-library"
+  ]
+ },
+ "SoftmaxCrossEntropyLoss": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "DeepAlchemy/DCIC22_SAR_ship_detection",
+   "AskyJx/xDeepLearningBook",
+   "yangwohenmai/LSTM"
   ]
  },
  "SolveChallenge": {
@@ -37486,6 +37553,16 @@
    "novaestellar/novahaku"
   ]
  },
+ "collect_tokens": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "owo-dusk/owo-dusk",
+   "frank-quant/TradingAgents-CN-studio",
+   "Tongjilibo/build_MiniLLM_from_scratch"
+  ]
+ },
  "comparePoints": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -37976,16 +38053,6 @@
    "qist/xray-ui"
   ]
  },
- "defaultResolve": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 3,
-  "example_repos": [
-   "laplace-pym/Codexis",
-   "Fenglin-Maple/star-owner",
-   "llSourcell/my_ai_intern"
-  ]
- },
  "defaultTLSChallengeCertTemplate": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -38364,6 +38431,16 @@
    "Cec1c/Aletheia-Lens",
    "huaifeng1993/FashionAI_Key_Points_Detection",
    "TsMask/deep-sort-mask-rcnn"
+  ]
+ },
+ "dialTarget": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "iQingshan/Toshell",
+   "fscarmen/cfnat",
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "diff_match_patch": {
@@ -43876,16 +43953,6 @@
    "iduu/grokbot-animation"
   ]
  },
- "selectPlatform": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 3,
-  "example_repos": [
-   "ZHANGTIANYAO1/teamspeak-music-bot",
-   "whoamihappyhacking/just-talk-go",
-   "Slldyd2077/PowerfulTS"
-  ]
- },
  "selectPoint": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -45844,6 +45911,16 @@
    "weixiao030/poe2_price",
    "savellonirourou107-hue/SLX-Studio",
    "niyouqianma/workbuddy2api-hub"
+  ]
+ },
+ "write_tokenizer": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "taishan1994/Chinese-LLaMA-Alpaca-LoRA-Tuning",
+   "LlamaChinese/Llama-Chinese",
+   "CVI-SZU/Linly"
   ]
  },
  "writevRaceDetect": {
@@ -49637,6 +49714,15 @@
    "alenkimov/anycaptcha"
   ]
  },
+ "FunctionToken": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 2,
+  "example_repos": [
+   "mozilla/pilo",
+   "gurecn/YuyanIme"
+  ]
+ },
  "FuzzyMatcher": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -52193,15 +52279,6 @@
    "linclin/gopub"
   ]
  },
- "NewTracker": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "Kirby980/backend-handbook",
-   "OnyxAxisOwO/ObsidianArc"
-  ]
- },
  "NextEditPredictionDataset": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -52380,15 +52457,6 @@
   "example_repos": [
    "youyingxiang/yxx_admin",
    "may-admin/Tp5-TuFanInc-Admin"
-  ]
- },
- "NumberToken": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "mozilla/pilo",
-   "agentpit-io/hunter-community"
   ]
  },
  "OAuth2AccessToken": {
@@ -52587,15 +52655,6 @@
   "example_repos": [
    "ZG0704666/Aries-AI",
    "easysub-org/easysub"
-  ]
- },
- "OperatorToken": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "ai-yang/AlphaPilot",
-   "overmind1980/oeasy-python-tutorial"
   ]
  },
  "OptionalMatchersHelper": {
@@ -55863,15 +55922,6 @@
   "example_repos": [
    "jinbooooom/OriginDL",
    "Leavesfly/TinyDL-0.01"
-  ]
- },
- "SoftmaxCrossEntropyLoss": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "DeepAlchemy/DCIC22_SAR_ship_detection",
-   "AskyJx/xDeepLearningBook"
   ]
  },
  "SolveCaptcha": {
@@ -60282,6 +60332,15 @@
   "example_repos": [
    "summerblue/gohub",
    "vicanso/tiny-site"
+  ]
+ },
+ "VariableToken": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 2,
+  "example_repos": [
+   "kyuridenamida/atcoder-tools",
+   "gurecn/YuyanIme"
   ]
  },
  "VerifyAccount": {
@@ -67898,15 +67957,6 @@
    "1850298154/memory_agent_hub"
   ]
  },
- "collect_tokens": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "owo-dusk/owo-dusk",
-   "frank-quant/TradingAgents-CN-studio"
-  ]
- },
  "colorFormatChange": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -70389,15 +70439,6 @@
   "example_repos": [
    "Echocipher/AUTO-EARN",
    "shmilylty/OneForAll"
-  ]
- },
- "dialTarget": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "iQingshan/Toshell",
-   "fscarmen/cfnat"
   ]
  },
  "dictMatchLength": {
@@ -86420,6 +86461,15 @@
    "NanGePlus/RagLangChainTest"
   ]
  },
+ "sentiment_score": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 2,
+  "example_repos": [
+   "Robin-WZQ/Text-sentiment-polarity-judgment",
+   "jm199504/Financial-Knowledge-Graphs"
+  ]
+ },
  "serializeTrackList": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -91386,15 +91436,6 @@
   "example_repos": [
    "svipm/cursor-i18n-zh",
    "woshimaniubi8/CVE-2026-43499-root-KernelSU"
-  ]
- },
- "write_tokenizer": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "taishan1994/Chinese-LLaMA-Alpaca-LoRA-Tuning",
-   "LlamaChinese/Llama-Chinese"
   ]
  },
  "write_tokens_file": {
@@ -100684,6 +100725,22 @@
    "abishekmuthian/open-payment-host"
   ]
  },
+ "AuthenticityTokenInputProps": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "sergiodxa/remix-utils"
+  ]
+ },
+ "AuthenticityTokenProviderProps": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "sergiodxa/remix-utils"
+  ]
+ },
  "AuthenticityTokenWithSecret": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -107482,6 +107539,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "chflame163/ComfyUI_CineStyle"
+  ]
+ },
+ "CSelect": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "cnk3x/xunlei"
   ]
  },
  "CSelectChr": {
@@ -144012,6 +144077,14 @@
    "slacker-HD/creo_toolkit"
   ]
  },
+ "FlagAppend": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "cnk3x/xunlei"
+  ]
+ },
  "FlagCxx11Features": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -145842,14 +145915,6 @@
   "evidence_repos": 1,
   "example_repos": [
    "titaniumnetwork-dev/Ultraviolet"
-  ]
- },
- "FunctionToken": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 1,
-  "example_repos": [
-   "mozilla/pilo"
   ]
  },
  "FunctionalBilinearMatcher": {
@@ -150034,6 +150099,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "GhostTroops/ksubdomain"
+  ]
+ },
+ "GetRandomPower": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "kiccer/Soldier76"
   ]
  },
  "GetReCaptchaScore": {
@@ -157932,6 +158005,14 @@
    "Ricoz217/WarDogs_Distance_Calculator"
   ]
  },
+ "HotspotRatePoint": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "HourlyChartPoint": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -160170,6 +160251,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "zhiwendesign/comfyui-kktools"
+  ]
+ },
+ "ImeConnectionTarget": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gurecn/YuyanIme"
   ]
  },
  "ImgCropperSelectDirective": {
@@ -166100,6 +166189,14 @@
    "Shadowell/Alpha"
   ]
  },
+ "KlingAPIError": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "op7418/NanoBanana-PPT-Skills"
+  ]
+ },
  "KmeansPredict": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -170834,6 +170931,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "Gladtbam/TellyMeta"
+  ]
+ },
+ "LumenCaptchaController": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "mewebstudio/captcha"
   ]
  },
  "LunchGapTests": {
@@ -188940,6 +189045,14 @@
    "TencentCloud/tencentcloud-sdk-go"
   ]
  },
+ "NewUpstreamResolver": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "NewUserDeviceShareMultiDeleteTokenLogic": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -198908,6 +199021,14 @@
    "pptt121212/content-auto-manager"
   ]
  },
+ "PhraseEditTarget": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gurecn/YuyanIme"
+  ]
+ },
  "PhraseMatcher": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -206226,6 +206347,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "wingsky-1/dsh-plugin-hub"
+  ]
+ },
+ "ProbePoint": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "ProbeToken": {
@@ -215756,6 +215885,14 @@
    "liangdabiao/crewai_stock_analysis_system"
   ]
  },
+ "ReportToEndpoint": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "sergiodxa/remix-utils"
+  ]
+ },
  "ReportTokenUsage": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -215794,6 +215931,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "omkarcloud/botasaurus-driver"
+  ]
+ },
+ "ReportingEndpointOptions": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "sergiodxa/remix-utils"
   ]
  },
  "ReportingSolver": {
@@ -229196,6 +229341,14 @@
    "lostvip-com/ruoyi-go"
   ]
  },
+ "SelectDo": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "cnk3x/xunlei"
+  ]
+ },
  "SelectDropdownOption": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -241988,6 +242141,14 @@
    "weilanhanf/wxcrm"
   ]
  },
+ "StudioSelect": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "StudioTarget": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -246002,6 +246163,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "lid664951-crypto/transcriptionist-v3"
+  ]
+ },
+ "TemplateCatalogItem": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "study8677/awesome-architecture"
   ]
  },
  "TemplateCategory": {
@@ -253226,6 +253395,22 @@
   "evidence_repos": 1,
   "example_repos": [
    "Prohao42/aimy-skill"
+  ]
+ },
+ "TestAuthBypassHTTPAndHTTPSHotUpdate": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
+ "TestAuthBypassUsesExactPeerIP": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestAuthDisabledWithoutToken": {
@@ -267540,6 +267725,14 @@
    "caoergou/cnpip"
   ]
  },
+ "TestDefaultUpdateListHonorsMultipleSelection": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "zu1k/nali"
+  ]
+ },
  "TestDefaultVersionMatchesReleaseVersionFile": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -272332,6 +272525,14 @@
    "Domren/Jingwei"
   ]
  },
+ "TestEgressHealthThresholdAlerts": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestEgressPoolHealthProbeRotatesBeforeUse": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -272698,6 +272899,22 @@
   "evidence_repos": 1,
   "example_repos": [
    "chainreactors/fingers"
+  ]
+ },
+ "TestEnable_FillsFirewallConfigFromDetect": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
+ "TestEnable_RefreshesDetectedIPOnReapply": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestEnabledFeatureFlags": {
@@ -274708,12 +274925,28 @@
    "Mxucc/cpa-account-config-manager"
   ]
  },
+ "TestExplicitProxyRoutingAndTracking": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestExplicitResumeClearsOnlyTheSelectedCheckoutClaim": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
   "evidence_repos": 1,
   "example_repos": [
    "gokele/ovh"
+  ]
+ },
+ "TestExplicitSilentTLSFallbackTracksAndLearns": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestExplicitZeroUsageIsReturnedWithoutInventedTokenCharges": {
@@ -280372,6 +280605,14 @@
    "OnyxAxisOwO/ObsidianArc"
   ]
  },
+ "TestHTTPProxyAuthBypassValidation": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestHTTPProxyIgnoresAmbientProxyAndTracksDirectHTTP": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -282418,6 +282659,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "dark-hxx/jev-safety-gateway"
+  ]
+ },
+ "TestIPinfoDetection": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "zu1k/nali"
   ]
  },
  "TestIPv6EndpointSocketProtection": {
@@ -286450,6 +286699,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "mllt992/qing-zhou"
+  ]
+ },
+ "TestLegacyDetectedByForeignKeys": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestLegacyMediaLayoutMatchesExistingTree": {
@@ -310588,6 +310845,14 @@
    "tllovesxs/cc-switch-route"
   ]
  },
+ "TestResolveHostTUNStatus": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestResolveICCIDForRow": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -313396,6 +313661,14 @@
    "linzixuanzz/daidai-panel"
   ]
  },
+ "TestResolveUpdateTagSpecificVersionDoesNotFetchNetwork": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestResolveUpstream": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -315554,6 +315827,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "Practice019/multi2api"
+  ]
+ },
+ "TestRoutingPolicyFirstMatchWins": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestRoutingRuntimeExcludesActivelyUnhealthyTarget": {
@@ -320266,6 +320547,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "OnyxAxisOwO/ObsidianArc"
+  ]
+ },
+ "TestServerGlobalProxyOutageFailsOverMatchedRuleAndRecovers": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestServerMasterKeyRotationAndRecovery": {
@@ -325148,6 +325437,14 @@
    "huanmin123/juhe-ai"
   ]
  },
+ "TestSupervisorNotifiesProxyHealthHook": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestSupportCreateUsesSelectedCategories": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -329012,6 +329309,14 @@
    "mllt992/qing-zhou"
   ]
  },
+ "TestTrackerArchivesAndAggregates": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestTrackerClear": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -329020,12 +329325,28 @@
    "Lanlan13-14/zephyr"
   ]
  },
+ "TestTrackerConcurrent": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestTrackerCountsAnIPv6SubnetAsOneCaller": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
   "evidence_repos": 1,
   "example_repos": [
    "OnyxAxisOwO/ObsidianArc"
+  ]
+ },
+ "TestTrackerDeviceActivityUsesBytesNotConnectionLifecycle": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestTrackerDynamicDifficultyAndRateLimit": {
@@ -329050,6 +329371,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "whoamihappyhacking/just-talk-go"
+  ]
+ },
+ "TestTrackerFirstResponseTimingIsStable": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestTrackerFollowsRecentWindow": {
@@ -329092,6 +329421,30 @@
    "Lanlan13-14/zephyr"
   ]
  },
+ "TestTrackerRecentRetention": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
+ "TestTrackerRecordDialFailure": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
+ "TestTrackerRecordRejected": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestTrackerRefusesNewAddressesPastItsCeiling": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -329116,6 +329469,14 @@
    "Lanlan13-14/zephyr"
   ]
  },
+ "TestTrackerSamplesTraffic": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestTrackerSidedStandardCombo": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -329130,6 +329491,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "xJogger/MangaAlpha"
+  ]
+ },
+ "TestTrackerSnapshotIncludesActiveConnectionsInAggregates": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestTrackingFallback": {
@@ -329626,6 +329995,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "perfect-panel/ppanel-node"
+  ]
+ },
+ "TestUDPRelayListenerMatchesPFLoopbackDestination": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestUIBadTokenQueryIsNotAnOracle": {
@@ -330140,6 +330517,14 @@
    "Q16G/aster"
   ]
  },
+ "TestUpdateDBDefaultListIncludesSelectedOptionalDB": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "zu1k/nali"
+  ]
+ },
  "TestUpdateFirstTokenFromPayloadDetectsClaudeTextDelta": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -330250,6 +330635,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "gatecha-org/gatecha"
+  ]
+ },
+ "TestUpdateListsResolveToDefaultDBs": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "zu1k/nali"
   ]
  },
  "TestUpdateNamespaceFeaturesAcceptsLegacyChannelCodes": {
@@ -331226,6 +331619,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "openlegion-ai/openlegion"
+  ]
+ },
+ "TestUsageTracksActualProxyPeerAndDirectSeparately": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "TestUseToken": {
@@ -336668,6 +337069,14 @@
    "ziplokk1/incapsula-cracker-py3"
   ]
  },
+ "TestWiFiPowerParsing": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TestWideByteQuoteBypassDetectsCharsetTrick": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -338212,6 +338621,14 @@
    "yongzhuo/Pytorch-NLU"
   ]
  },
+ "TextTarget": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gurecn/YuyanIme"
+  ]
+ },
  "TextTemplate": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -338516,6 +338933,14 @@
    "cyanfish-x/dsh-live2d-pets"
   ]
  },
+ "ThemeSelectPreference": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gurecn/YuyanIme"
+  ]
+ },
  "ThemeSelectProps": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -338538,6 +338963,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "zxj-2023/my-pi-agent"
+  ]
+ },
+ "ThemeSelectorPanel": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "ThemeSelectorProps": {
@@ -345572,6 +346005,14 @@
    "heizaheiza/Charles-mcp"
   ]
  },
+ "TrafficPoint": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "TrafficTimelinePoint": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -350994,14 +351435,6 @@
   "evidence_repos": 1,
   "example_repos": [
    "sunweisheng/jenkins-json-build"
-  ]
- },
- "VariableToken": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 1,
-  "example_repos": [
-   "kyuridenamida/atcoder-tools"
   ]
  },
  "VariableTracker": {
@@ -486820,6 +487253,14 @@
    "hancao97/hanai-investment-dsh"
   ]
  },
+ "cluster_select": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "zcw576020095/Armada"
+  ]
+ },
  "clv_points": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -495498,6 +495939,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "alove77580/ai-getaway"
+  ]
+ },
+ "createAPIToken": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "createAclTokenMetadataAdapters": {
@@ -513292,6 +513741,14 @@
    "thinkgin/thinkgin"
   ]
  },
+ "detectRouteInterface": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "detectRuQiu": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -513866,6 +514323,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "thecnical/cybermind"
+  ]
+ },
+ "detectSubnet": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "detectSubtitleStreamsDeliveryUrl": {
@@ -530450,6 +530915,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "harry1080/AutoFuck"
+  ]
+ },
+ "egressProbeTarget": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "egressResolverServer": {
@@ -557868,6 +558341,14 @@
    "Weaxs/stock-analysis-plugin"
   ]
  },
+ "generate_slide": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "op7418/NanoBanana-PPT-Skills"
+  ]
+ },
  "generate_slide_deck": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -563604,6 +564085,14 @@
    "TomyJan/Yunzai-TomyJan-Plugin"
   ]
  },
+ "getReportingEndpoints": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "sergiodxa/remix-utils"
+  ]
+ },
  "getReqToken": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -565394,6 +565883,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "LiuYuYang01/ThriveX-Admin"
+  ]
+ },
+ "getTargetAsset": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "zu1k/nali"
   ]
  },
  "getTargetChapters": {
@@ -621164,6 +621661,14 @@
    "X-jun-0130/LLM-Pretrain-FineTune"
   ]
  },
+ "load_style_template": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "op7418/NanoBanana-PPT-Skills"
+  ]
+ },
  "load_synthetic_matches": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -630274,6 +630779,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "yfedoseev/browser_oxide"
+  ]
+ },
+ "match_genre": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "larashero3-dotcom/lieflat-gongwen"
   ]
  },
  "match_grid_polygon": {
@@ -650218,6 +650731,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "MoSunDay/opencoder"
+  ]
+ },
+ "old_one_byte_marker_requires_matching_confirmation": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "shiyutim/tickets"
   ]
  },
  "old_pattern_matches": {
@@ -705556,6 +706077,14 @@
    "MichengAI/dsh-automation"
   ]
  },
+ "resolveHostTUNStatus": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "resolveHostTarget": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -715972,6 +716501,14 @@
    "mozilla/pilo"
   ]
  },
+ "resolveServiceHome": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
+  ]
+ },
  "resolveServiceToken": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -719690,6 +720227,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "linzixuanzz/daidai-panel"
+  ]
+ },
+ "resolveUpdateTag": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "resolveUpdateTarget": {
@@ -749276,6 +749821,14 @@
    "xianer235/115-media-hub"
   ]
  },
+ "scan_slide_images": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "op7418/NanoBanana-PPT-Skills"
+  ]
+ },
  "scan_svg_targets": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -761196,6 +761749,14 @@
    "LiarMTTT/TavernWeave"
   ]
  },
+ "selectScreen": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "shiyutim/tickets"
+  ]
+ },
  "selectSearchInput": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -761210,6 +761771,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "daimiaopeng/coolapk-desktop"
+  ]
+ },
+ "selectSearchProject": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "shiyutim/tickets"
   ]
  },
  "selectSectionRule": {
@@ -761786,6 +762355,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "CialloKing/ba-click-fx"
+  ]
+ },
+ "selectTicket": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "shiyutim/tickets"
   ]
  },
  "selectTicketOption": {
@@ -763356,6 +763933,14 @@
    "smart-open/TraeWorkAssistant"
   ]
  },
+ "select_cluster": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "zcw576020095/Armada"
+  ]
+ },
  "select_color": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -764466,6 +765051,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "ziiyuecheng/vibe-coding-cn"
+  ]
+ },
+ "select_interface": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "baihengaead/wlan-sec-test-tool"
   ]
  },
  "select_intervals": {
@@ -768764,6 +769357,14 @@
    "dreamlonglll/mini-term"
   ]
  },
+ "selected_ticket": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "shiyutim/tickets"
+  ]
+ },
  "selected_tool_step": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -770972,12 +771573,12 @@
    "nemo-crypto/SignalAtlas"
   ]
  },
- "sentiment_score": {
+ "sentiment_score_list": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
   "evidence_repos": 1,
   "example_repos": [
-   "Robin-WZQ/Text-sentiment-polarity-judgment"
+   "jm199504/Financial-Knowledge-Graphs"
   ]
  },
  "sentinel_fingerprint": {
@@ -776994,6 +777595,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "ltczding-gif/ref-downloader"
+  ]
+ },
+ "sidebarTemplates": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "study8677/awesome-architecture"
   ]
  },
  "sig_match": {
@@ -788226,6 +788835,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "kuliantnt/qq-maid-bot"
+  ]
+ },
+ "strip_matching_quotes": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "baihengaead/wlan-sec-test-tool"
   ]
  },
  "strip_noise_tags": {
@@ -933316,6 +933933,14 @@
    "sderosiaux/chrome-agent"
   ]
  },
+ "unrecognized_response_blocks_the_other_process": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "shiyutim/tickets"
+  ]
+ },
  "unregisterWebhookId": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -948172,6 +948797,14 @@
    "niyouqianma/workbuddy2api-hub"
   ]
  },
+ "verify_eureka": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "AabyssZG/SpringBoot-Scan"
+  ]
+ },
  "verify_event_signature": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -956370,6 +957003,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "mindstellar/shopclass"
+  ]
+ },
+ "wifiPower": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Tght1211/lan-proxy-gateway"
   ]
  },
  "wikitext_detokenizer": {
