@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-10 00:51:07 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 01:01:27 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
@@ -46,11 +46,11 @@
 
 ## Push döngüsü
 
-- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/world-of-warcra.png`
-- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/wuthering-waves.png`
-- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/wuthering.png`
-- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/xiah.png`
-- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/zenless-zone-zero.png`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/zyve.png`
+- ` create mode 100644 iso_windows_edit/izleyiciFinder/docs/ss/izleyiciFinder_UI_7_optimizer_sifir_guven.png`
+- ` create mode 100755 multiclient_guard_data.json`
+- ` create mode 100644 virtualmachine_detect/parti8_report.md`
+- ` create mode 100644 virtualmachine_detect/scripts/build_parti8_report.py`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
