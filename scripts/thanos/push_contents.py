@@ -85,16 +85,11 @@ for rel in files:
     except Exception as e:
         print(f"FAIL {rel}: {e}")
 
+# GUARD: snapshot rollback'ları lokal ağacı kısmî gösterdiğinde uzakta
+# silme YAPMA — 2026-12-09 kazası: 35 dosya yanlışlıkla silindi ve git
+# geçmişinden geri yüklenmek zorunda kalındı. Artık sadece put; "stale"
+# dosyalar güvenli tarafa düşüp asla silinmiyor.
 for rel in sorted(remote_files - set(files)):
-    path = f"{REMOTE}/{rel}"
-    try:
-        meta = gh(f"{API}/contents/{path}?ref={BRANCH}")
-        body = json.dumps({"message": f"remove stale: {rel}",
-                           "sha": meta["sha"], "branch": BRANCH}).encode()
-        gh(f"{API}/contents/{path}", data=body, method="DELETE")
-        n_del += 1
-        print(f"del {rel}")
-    except Exception as e:
-        print(f"del FAIL {rel}: {e}")
+    print(f"skip delete (GUARD): {rel}")
 
 print(f"done: {n_put} put, {n_del} deleted")
