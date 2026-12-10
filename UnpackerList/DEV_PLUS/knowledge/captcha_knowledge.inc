@@ -1,5 +1,5 @@
 // ============================================================================
-// THANOS_FIX captcha_knowledge.inc — ÜRETİLDİ (build_cpp_feed.py) 2026-12-10 00:08 UTC
+// THANOS_FIX captcha_knowledge.inc — ÜRETİLDİ (build_cpp_feed.py) 2026-12-10 00:55 UTC
 // Kaynak: kb.sqlite hasadı — 510,096 kanıt satırı, 13,392 sinyal-taşıyan repo
 // Her kaydın provenance'ı hasadın gerçek satırından gelir
 // (repo:file:line | eşleşen satır). C++ tarafında sss/tarama çıktıları
@@ -32,6 +32,10 @@ static const KFamily kFamilies[] = {
     { "friendly_captcha", "friendly.?captcha", "Friendly Captcha", 286 },
     { "mtcaptcha", "mtcaptcha", "MT Captcha", 91 },
     { "keycaptcha", "keycaptcha", "KeyCaptcha", 60 },
+    { "yandex_smart", "yandex.?captcha|smartcaptcha|YandexSmartCaptcha", "Yandex Smart Captcha", 0 },
+    { "audio_captcha", "audio.?captcha|recaptcha.?audio", "Ses tabanlı (reCAPTCHA audio vb.)", 553 },
+    { "pow_captcha", "proof.?of.?work|altcha|pow_solver", "PoW tabanlı (Altcha vb.)", 0 },
+    { "aws_waf", "awswaf|aws.?waf|captcha-challenge", "AWS WAF Captcha", 0 },
 
 };
 
