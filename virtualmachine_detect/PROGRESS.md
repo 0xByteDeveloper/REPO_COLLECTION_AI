@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 01:24:26)
+## Şu anki durum  (güncelleme: 2026-12-10 01:34:38)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 16818 / 60.676 |
+| İşlenen repo | 17167 / 60.676 |
 | Seçim penceresi | 18000 (bu zincir koşusu) |
-| Bulgulu repo | 5639 |
-| Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 81.7 MB (%80 disk kuralı) |
+| Bulgulu repo | 5798 |
+| Hata (boş/silinmiş) | 3 |
+| Korunan kaynak | 84.3 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | AsBuiltReport/AsBuiltReport.VMware.vSphere |
-| Son koşu zamanı | 2026-12-10 01:24:24 |
+| Son repo | maudzung/SFA3D |
+| Son koşu zamanı | 2026-12-10 01:34:36 |
 
 ## Zincir
 

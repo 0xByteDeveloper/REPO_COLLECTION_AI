@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 18000, "processed_new": 820, "errors": 2, "repos_with_findings": 392, "done_total": 16820, "kept_bytes": 7145416, "keep_budget": 3588325376, "last_repo": "postmanlabs/postman-sandbox", "ts": 1796865866.9346545}
+{"parti": 1, "selected": 18000, "processed_new": 1168, "errors": 3, "repos_with_findings": 552, "done_total": 17168, "kept_bytes": 9809584, "keep_budget": 3588325376, "last_repo": "ahxp/RustVM", "ts": 1796866478.462485}
