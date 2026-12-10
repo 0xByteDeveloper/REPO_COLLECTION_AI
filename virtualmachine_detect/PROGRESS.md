@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-09 23:52:57)
+## Şu anki durum  (güncelleme: 2026-12-10 00:03:03)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 13558 / 60.676 |
+| İşlenen repo | 13844 / 60.676 |
 | Seçim penceresi | 14000 (bu zincir koşusu) |
-| Bulgulu repo | 4708 |
+| Bulgulu repo | 4848 |
 | Hata (boş/silinmiş) | 6 |
-| Korunan kaynak | 67.5 MB (%80 disk kuralı) |
+| Korunan kaynak | 69.2 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | limitlessprojects/Go-Hybrid |
-| Son koşu zamanı | 2026-12-09 23:52:49 |
+| Son repo | rhargreaves/vmmouse-nt3 |
+| Son koşu zamanı | 2026-12-10 00:02:58 |
 
 ## Zincir
 
