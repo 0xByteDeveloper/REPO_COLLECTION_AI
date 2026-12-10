@@ -202,7 +202,7 @@ static int selftest() {
 
     // 3) uygulama → yeniden plan artık tamamen KEEP olmalı (idempotent)
     //    (geçici dosya üzerinden; taşınabilir yollar)
-    const std::string tmpPath = "/tmp/selftest.vmx";
+    const std::string tmpPath = "selftest_tmp.vmx";   // göreli yol: Windows+Linux taşınabilir
     const std::wstring wtmp(tmpPath.begin(), tmpPath.end());
     FILE* f = std::fopen(tmpPath.c_str(), "wb");
     if (f) { std::fwrite(sample.data(), 1, sample.size(), f); std::fclose(f); }
