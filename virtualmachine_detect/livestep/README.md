@@ -28,6 +28,8 @@ step [n] / regs / mem2 <addr>   koşu-SONRASI bellek (livestep'in özü)
 funcs [n]       FAZ 3: pdbless fonksiyon tablosu (E8/E9 call-hedef taraması +
                 export tablosu; refs = güven skoru, sıralı)
 sym <addr>      FAZ 3: en yakın sembol çözümü ("sub_140001060+0x1a")
+pdb <file.pdb>  D11-b: GERÇEK PDB sembolleri (PDBX taşıması: MSF 7.00 +
+                S_GPROC32/S_PUB32) — sym/bt/apilog gerçek adlarla çözülür
 bt [n]          FAZ 3: koşu-sonrası yığın backtrace — dönüş adresleri
                 sembollerle (frame-pointer'siz tarama)
 apilog [n]      FAZ 3: shim API çağrı günlüğü — çağıran sembolleriyle

@@ -12,6 +12,7 @@
 #include "format/binary.h"
 #include "format/pe.h"
 #include "format/image.h"
+#include "format/pdb.h"
 #include "mapper/mapper.h"
 #include "emulate/emulator.h"
 #include "sim/process.h"
@@ -153,11 +154,16 @@ static void DisasmAt(u64 va, size_t count) {
 struct FuncSym {
     u64         va = 0;
     std::string name;      // "sub_140001234" ya da export adı
-    char        src = '?'; // E=export C=call-target I=entry-point
+    char        src = '?'; // E=export C=call-target I=entry-point P=PDB (D11-b)
     int         refs = 0;  // kaç call bu adaya gidiyor (güven skoru)
 };
 static std::vector<FuncSym> g_funcs;
 static bool g_funcsBuilt = false;
+
+// ---- Faz 3 / D11-b: GERÇEK PDB sembol katmanı (PDBX taşıması) ------------
+// pdb <file.pdb> yüklenince: sym/bt/apilog GERÇEK adlarla çözülür (pdbless
+// taramasının ÜZERİNE — P=kanıt kaynağı en üstte).
+static livestep::PdbFile* g_pdb = nullptr;
 
 static void BuildFuncs() {
     g_funcs.clear();
@@ -168,6 +174,16 @@ static void BuildFuncs() {
         FuncSym f; f.va = e.va;
         f.name = e.name; f.src = 'E'; f.refs = 1000;
         byVa[f.va] = f;
+    }
+    // 1b) PDB sembolleri (D11-b): GERÇEK adlar — export adını geçersiz kılar
+    //     (refs=5000: pdbless güven hiyerarşisinin en üstü).
+    if (g_pdb) {
+        for (auto& s : g_pdb->Symbols()) {
+            if (!s.va || !s.isFunc) continue;   // fonksiyon sembolleri (GPROC32)
+            FuncSym f; f.va = s.va;
+            f.name = s.name; f.src = 'P'; f.refs = 5000;
+            byVa[f.va] = f;
+        }
     }
     // 2) call-hedef taraması: exec bölümlerinde E8 (call rel32) / E9 (jmp rel32)
     // not: Section.va zaten imageBase+vaddr içerir (pe.cpp:159) — taban ekleme!
@@ -209,7 +225,12 @@ static void BuildFuncs() {
 }
 
 // en yakın fonksiyon sembolü çözümü: "name+0xoff" (bulunamazsa ham adres)
+// D11-b: PDB yüklenmişse GERÇEK semboller önce (gövdeleriyle beraber).
 static std::string SymAt(u64 addr) {
+    if (g_pdb) {
+        std::string out;
+        if (g_pdb->Lookup(addr, out)) return out;
+    }
     if (!g_funcsBuilt) BuildFuncs();
     if (g_funcs.empty()) return "?";
     // alt sınır: ilk va >= addr → kesin eşleşme ya da bir adım geri
@@ -322,6 +343,7 @@ int main(int argc, char** argv) {
 "  mem2 <addr> [len]     KOŞU SONRASI bellek (emülatör görüntüsünden)\n"
 "  funcs [n]             FONKSIYON TABLOSU: pdbless cagri-hedef taramasi + export\n"
 "  sym <addr>             en yakin sembol cozumu (name+off)\n"
+"  pdb <file.pdb>         D11-b: GERCEK PDB sembolleri (PDBX tasinmasi)\n"
 "  bt [n=12]              koşu-sonrasi yigin backtrace (donus adresleri)\n"
 "  apilog [n]             shim API cagri gunlugu (caller sembolleriyle)\n"
 "  proc                  Faz 3: tam K0-K10 process benzetimi (rapor)\n"
@@ -531,6 +553,30 @@ int main(int argc, char** argv) {
             Log("  0x%llx = %s\n", (unsigned long long)va, SymAt(va).c_str());
         }
 
+        else if (cmd == "pdb") {
+            if (t.size() < 2) { LogErr("kullanim: pdb <file.pdb> (load'dan SONRA)"); continue; }
+            if (!g_s.pe) { LogErr("once load <exe> — bolum tablosu gerekli (seg->VA)"); continue; }
+            if (g_pdb) { delete g_pdb; g_pdb = nullptr; }
+            g_pdb = new livestep::PdbFile();
+            std::string perr;
+            if (!g_pdb->Load(t[1].c_str(), perr)) {
+                LogErr(("PDB yuklenemedi: " + perr).c_str());
+                delete g_pdb; g_pdb = nullptr;
+                continue;
+            }
+            // seg/off → VA: yüklü görüntünün bölüm tablosu (1 tabanlı pdb bölüm no)
+            std::vector<u64> secVa;
+            for (auto& s : g_s.pe->Sections()) secVa.push_back(s.va);
+            g_pdb->ResolveSections(secVa);
+            g_funcsBuilt = false;                       // funcs tablosu PDB ile yeniden
+            LogLine(LogColor::Green, "PDB yuklendi: GERCEK semboller devrede (D11-b)\n");
+            Log("  GUID=%s  age=%u  akis=%zu\n", g_pdb->Guid(), g_pdb->Age(),
+                (unsigned)g_pdb->StreamCount());
+            Log("  fonksiyon (S_GPROC32)=%zu  public (S_PUB32)=%zu\n",
+                g_pdb->FuncCount(), g_pdb->PubCount());
+            Log("  simdi: sym <addr> gercek adlarla cozer; funcs listesi P=kaynak\n");
+        }
+
         else if (cmd == "bt") {
             size_t n = t.size() > 1 ? (size_t)strtoul(t[1].c_str(), nullptr, 0) : 12;
             CmdBt(n);
@@ -556,6 +602,7 @@ int main(int argc, char** argv) {
         else if (cmd == "clear") {
             if (g_s.pe) { delete g_s.pe; g_s.pe = nullptr; }
             if (g_s.emu) { delete g_s.emu; g_s.emu = nullptr; }
+            if (g_pdb) { delete g_pdb; g_pdb = nullptr; }
             g_s.edits.clear();
             LogLine(LogColor::Green, "oturum bosaltildi\n");
         }

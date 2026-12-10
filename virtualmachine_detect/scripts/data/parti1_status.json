@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 24000, "processed_new": 825, "errors": 5, "repos_with_findings": 415, "done_total": 22904, "kept_bytes": 5715399, "keep_budget": 6220378931, "last_repo": "matsud224/raspvisor", "ts": 1796918856.131473}
+{"parti": 1, "selected": 24000, "processed_new": 1024, "errors": 5, "repos_with_findings": 507, "done_total": 23103, "kept_bytes": 5715399, "keep_budget": 6220378931, "last_repo": "muhac/vmware-macos-unlocker", "ts": 1796919211.8115566}

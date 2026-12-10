@@ -103,11 +103,45 @@ vmd_realpc rampatch <vmx>          # Katman 2 v2 (SMBIOS T1 alan + kovan dizeler
 vmd_realpc guestfix [proc]         # Katman 3 (vmtoolsd vekili)
 vmd_realpc ssn [proc]               # vekil ntdll export + Nt* SSN cozum tablosu
 vmd_realpc metrics <vmx>           # D5-5 skor paneli
+vmd_realpc shellprov               # D11-a: kabuk koşum provası (taşınabilir)
+vmd_realpc gmeasure                # D11-c: wmic/reg tam ölçüm bataryası (fikstür provası)
 vmd_realpc selftest                # taşınabilir katman-1 testleri (Linux CI kapsamı)
 ```
 
 Kanal→katman haritası (hangi metrik kanalı hangi katmandan kapanır):
 SMBIOS→1+2+3 · CPUID→1 · MAC→1+2+3 · registry→3 · dosya→3 · ACPI→2 · KUSER_SHARED_DATA→2.
+
+## Mod 4 D11 — derin iş üçlüsü (canlı-VM doğrulama kanalları)
+
+**D11-a — kabuğun canlı-VM doğrulaması (vmtoolsd vekilinde koşum provası):**
+`src/mod4/shellrun.cpp` — katı mini-x64 yorumlayıcı + sahte NT çekirdeği. RIP-hijack'ten
+uyanan vmtoolsd thread'inin yerine geçen KOMUT-SEVİYESİ yürütme: kabuk baytları
+yönerge-yönerge koşar (beyaz liste dışı tek bayt = prova hatası), `0F 05` syscall'ları
+SSN ile eşleştirilir, argümanlar Windows x64 syscall ABI'den (r10/rdx/r8/r9/[rsp+0x28]/[rsp+0x30])
+okunur. Kanıt: NtOpenKey→NtSetValueKey→NtClose sırası + UTF-16'dan çözülen yol/değer/veri +
+ret=özgün dönüş adresi + yığın paritesi + rbx/rbp korunumu. Linux+MSVC+MinGW koşar.
+
+> **Prova gerçek bir hata yakaladı:** eski kabukta `48 83 EC B8` (sub rsp,0xB8) — imm8
+> İŞARET-uzatılır (0xB8=-72 → rsp 72 bayt ARTAR, yerel alan ÇAĞIRAN yığınına taşardı!).
+> Düzeltme: `48 81 EC B8 00 00 00` (imm32 formu — shellbuild.cpp). Bayt-deseni testleri
+> bunu göremezdi; komut-seviyesi koşum gördü. Yorumlayıcı ayrıca REX bit eşlemesindeki
+> hatayı da yüzeye çıkardı (R bit2'dir — bit1 X'tir) — düzeltildi.
+
+**D11-b — PDBX/PDBless motor taşınması (gerçek sembol çözümü):** `../livestep/engine/format/pdb.cpp`
+— MVP_GOD PDBX çekirdeğinin odaklı taşıması: MSF 7.00 konteyneri (süperblok + akış
+dizini) + bilgi akışı (GUID/age) + modül akışları (S_GPROC32) + globals (S_PUB32) →
+seg/off → VA → sembol. `pdb <file.pdb>` yüklenince `sym`/`bt`/`apilog` GERÇEK adlarla
+çözer (kanıt korpusu: test32.exe + sentetik test32.pdb → `sym 0x401000 = Topla`,
+`sym 0x401012 = Deneme+0x2`); pdbless katman PDB yokken aynen sürer (13/13 denetim).
+
+**D11-c — metrics panelinin wmic/reg tam ölçüm satırları:** `src/mod4/gmeasure.cpp` —
+D5-2'nin 4 sondalık ölçümü 20 sondalık tam bataryaya büyüdü: BIOS (reg 4 sonda + wmic
+SerialNumber/ReleaseDate) · CS Manufacturer/Model · CSProduct Vendor/Name/UUID ·
+Baseboard · MemoryChip · DiskDrive · MAC (getmac + NetAdapter) · kalıntı sondaları
+(Services.vm*, VMware Tools anahtarı, sürücüler). Her çıktı taşınabilir ayrıştırıcıdan
+geçer (reg: REG_SZ son sütunu; wmic: son değer satırı) → skor paneline katman-etiketli
+MetricRow. Varlık sondaları: kalıntı yok = GEÇTİ. VMware MAC OUI (00:0C:29) dahil
+desen kümesi; Dell Inc. hedef değer YANLIŞ-POZİTİF sayılmaz (düzeltme kaydı).
 
 ## Derleme
 
