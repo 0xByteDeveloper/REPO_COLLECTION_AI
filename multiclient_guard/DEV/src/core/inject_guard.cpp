@@ -47,7 +47,11 @@ InjVerdict checkInjection(Registry& reg) {
             HANDLE th = OpenThread(THREAD_QUERY_INFORMATION, FALSE, te.th32ThreadID);
             if (!th) continue;
             void* start = nullptr;
-            GetThreadStartAddress(th, (PVOID*)&start);   // win >= vista
+            // NtQueryInformationThread(ThreadQuerySetWin32StartAddress=9)
+            typedef LONG (WINAPI* PNtQIT)(HANDLE, int, PVOID, ULONG, PULONG);
+            static PNtQIT NtQIT = (PNtQIT)(void*)GetProcAddress(GetModuleHandleA("ntdll.dll"),
+                                            "NtQueryInformationThread");
+            if (NtQIT) NtQIT(th, 9, &start, sizeof(start), nullptr);
             CloseHandle(th);
             if (start && (start < lo || start >= hi)) {
                 v.foreignThreads++;

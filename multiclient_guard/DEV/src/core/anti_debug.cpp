@@ -22,6 +22,25 @@
 
 namespace mg {
 
+#ifdef _WIN32
+// ---- VEH + kasıtlı INT3 (seh_vectored: 30 repo) — ayrı saf fonksiyon ----
+// MSVC C2712 (__try + unwinding çakışması) yüzünden C++ nesnesi yok.
+static volatile LONG g_vehCaught = 0;
+static LONG WINAPI vehHandler(PEXCEPTION_POINTERS) {
+    g_vehCaught = 1;
+    return EXCEPTION_CONTINUE_EXECUTION;
+}
+static int vehInt3Trip() {
+    g_vehCaught = 0;
+    PVOID h = AddVectoredExceptionHandler(1, vehHandler);
+    if (!h) return -1;
+    __try { __debugbreak(); }   // kasıtlı INT 3
+    __except (EXCEPTION_EXECUTE_HANDLER) {}
+    RemoveVectoredExceptionHandler(h);
+    return g_vehCaught;
+}
+#endif
+
 AdVerdict detectDebugger(Registry& reg) {
     int hits = 0, total = 0, score = 0;
 
@@ -276,21 +295,13 @@ AdVerdict detectDebugger(Registry& reg) {
     //      yakalayamazsa debugger/monitor akışı bozar (hit).
     total++;
     {
-        static volatile LONG g_vehCaught = 0;
-        auto veh = [](PEXCEPTION_POINTERS) -> LONG {
-            g_vehCaught = 1;
-            return EXCEPTION_CONTINUE_EXECUTION;
-        };
-        PVOID h = AddVectoredExceptionHandler(1, veh);
-        if (h) {
-            __try { __debugbreak(); }            // INT 3 — kernel'de degil, user-mode
-            __except (EXCEPTION_EXECUTE_HANDLER) {}
-            RemoveVectoredExceptionHandler(h);
-            char ev[64]; snprintf(ev, sizeof ev, "VEH yakaladi=%d", g_vehCaught);
+        int caught = vehInt3Trip();
+        if (caught >= 0) {
+            char ev[64]; snprintf(ev, sizeof ev, "VEH yakaladi=%d", caught);
             reg.add("AD.VEH.INT3_TRIP", "AddVectoredExceptionHandler + kasitli INT3", "ad", 7,
-                    g_vehCaught ? St::Miss : St::Hit, ev,
+                    caught ? St::Miss : St::Hit, ev,
                     "seh_vectored: 30 repo — handler yakaladiysa temiz akis demektir");
-            if (!g_vehCaught) { hits++; score += 7; }
+            if (!caught) { hits++; score += 7; }
         } else reg.add("AD.VEH.INT3_TRIP", "VEH kurulumu", "ad", 7, St::Err, "handler eklenemedi");
     }
 

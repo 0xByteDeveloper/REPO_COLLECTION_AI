@@ -42,6 +42,12 @@ static const ApiProbe kProbes[] = {
     {"user32.dll",      "FindWindowW"},             // pencere tarayıcı
 };
 
+// hotpatch noktasını ayrı saf fonksiyonda oku (MSVC C2712: __try + unwinding çakışması)
+static bool hotpatchAt(const uint8_t* fn) {
+    __try { return fn[-5] == 0xE9 && fn[0] == 0x8B && fn[1] == 0xFF; }
+    __except (EXCEPTION_EXECUTE_HANDLER) { return false; }
+}
+
 static int scanInlineHooks(Registry& reg) {
     int hits = 0, total = 0;
     for (auto& pr : kProbes) {
@@ -60,7 +66,7 @@ static int scanInlineHooks(Registry& reg) {
             continue;
         }
         // 2) hotpatch noktası: [fn-5]=E9 jmp short + [fn]=8B FF mov edi,edi kuralı
-        if (fn[-5] == 0xE9 && fn[0] == 0x8B && fn[1] == 0xFF) {
+        if (hotpatchAt(fn)) {
             reg.hit("HK.HOOK.HOTPATCH", "Microsoft hotpatch noktası kullanılmış (mov edi,edi + E9)", "hk",
                     10, ev, "hotpatch alanına sonradan jmp yerleştirilmiş");
             hits++;
