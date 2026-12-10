@@ -1,11 +1,11 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-09 23:50:01 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 00:00:08 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
-- **Taranan repo:** 7,956 / 70,864 (%11.2)
-- **Bekleyen:** 62,815
+- **Taranan repo:** 8,202 / 70,864 (%11.6)
+- **Bekleyen:** 62,569
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 1547 | 3760 | 9 | — | 🔄 koşuyor |
+| P03 | D4-A | 1793 | 3514 | 9 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -41,16 +41,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 7: inen=82/82 (dl:21s ex:12s tara:179s) | part-toplam: done=573 empty=0 fail=1 | 1413s`
-- `[P03] dalga 8: inen=82/82 (dl:5s ex:9s tara:194s) | part-toplam: done=655 empty=0 fail=1 | 1622s`
+- `[P03] dalga 10: inen=82/82 (dl:5s ex:9s tara:223s) | part-toplam: done=819 empty=0 fail=1 | 2076s`
+- `[P03] dalga 11: inen=82/82 (dl:5s ex:9s tara:218s) | part-toplam: done=901 empty=0 fail=1 | 2310s`
 
 ## Push döngüsü
 
-- `Fast-forward`
-- ` virtualmachine_detect/PROGRESS.md                  |  14 +-`
-- ` virtualmachine_detect/scripts/data/parti1_done.txt | 290 +++++++++++++++++++++`
-- ` .../scripts/data/parti1_status.json                |   2 +-`
-- ` 3 files changed, 298 insertions(+), 8 deletions(-)`
+- ` create mode 100644 multiclient_guard/DEV/screenshots/mod1_normal.png`
+- ` create mode 100644 multiclient_guard/DEV/screenshots/mod1_second.png`
+- ` create mode 100644 multiclient_guard/DEV/screenshots/mod2_demo.png`
+- ` create mode 100644 multiclient_guard/DEV/screenshots/mod3_bypass.png`
+- ` create mode 100644 multiclient_guard/DEV/screenshots/mod3_emu.png`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
