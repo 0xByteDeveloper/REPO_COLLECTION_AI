@@ -9,6 +9,8 @@ g++ -std=c++17 -O2 -Wall -I"$DEV/include" \
     "$DEV/src/core/metrics.cpp" \
     "$DEV/src/core/vm_detect.cpp" \
     "$DEV/src/core/anti_debug.cpp" \
+    "$DEV/src/core/anticheat_deep.cpp" \
+    "$DEV/src/core/disasm_guard.cpp" \
     "$DEV/src/core/hook_scan.cpp" \
     "$DEV/src/core/env_check.cpp" \
     "$DEV/src/core/inject_guard.cpp" \

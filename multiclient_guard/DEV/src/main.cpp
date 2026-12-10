@@ -96,6 +96,9 @@ int main(int argc, char** argv) {
         // 2e) Derin anticheat — algoritma madenciliği beslemesi (al-khaser + top repolar)
         DeepVerdict dp = detectDeepAnticheat(reg);
         printf("[B5] DERIN ANTICHEAT -> %s\n", dp.summary.c_str());
+        // 2f) Anti-disassembly guard — obfuscation taraması (oturum-10)
+        DisasmVerdict dg = scanSelfAntiDisasm(reg);
+        printf("[B6] DISASM GUARD   -> %s\n", dg.summary.c_str());
         // 3) HWID
         HwidResult hw = computeHwid(reg);
         // 4) Multiclient engelleyici
@@ -114,6 +117,7 @@ int main(int argc, char** argv) {
         printCategory(reg, "env", "ORTAM / EBEVEYN / OTURUM METRIKLERI");
         printCategory(reg, "inj", "ENJEKSIYON / PENCERE METRIKLERI");
         printCategory(reg, "dp", "DERIN ANTICHEAT METRIKLERI (al-khaser madenciligi)");
+        printCategory(reg, "dis", "ANTI-DISASSEMBLY METRIKLERI (oturum-10)");
         printCategory(reg, "hw", "HWID METRIKLERI");
         printCategory(reg, "mc", "MULTICLIENT ENGELLEYICI METRIKLERI");
 
@@ -129,6 +133,9 @@ int main(int argc, char** argv) {
                inj.injected ? "TESPIT EDILDI" : "temiz", inj.foreignThreads, inj.unknownMods);
         printf(" DerinAnti   : %s (%d/%d vektor — LFH/KUSER/TF/NtYield/Job/Wine...)\n",
                dp.debugger ? "DERIN IZ VAR" : "temiz", dp.hits, dp.total);
+        printf(" Disasm      : %s (opak=%d jnext=%d chain=%d dyncall=%d)\n",
+               dg.obfuscated ? "OBFUSKASYON IZI" : "temiz",
+               dg.opaque, dg.jumpNext, dg.jumpChain, dg.dynCall);
         printf(" HWID        : %.32s\n", hw.composite.c_str());
         printf(" Instance    : %s (gorulen=%d)\n",
                mc.decision == McDecision::Blocked ? "ENGELLENDI (multiclient korumasi calisiyor)"
@@ -138,7 +145,8 @@ int main(int argc, char** argv) {
                  (ad.debugger ? "var" : "yok") + " hook=" +
                  (hk.hooked ? "var" : "yok") + " inj=" +
                  (inj.injected ? "var" : "yok") + " deep=" +
-                 (dp.debugger ? "var" : "yok") + " mc=" +
+                 (dp.debugger ? "var" : "yok") + " disasm=" +
+                 (dg.obfuscated ? "obf" : "temiz") + " mc=" +
                  (mc.decision == McDecision::Blocked ? "BLOCKED" : "ALLOWED"));
         logClose();
         return (mc.decision == McDecision::Blocked) ? 2 : 0;

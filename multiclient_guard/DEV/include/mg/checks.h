@@ -38,6 +38,25 @@ struct DeepVerdict {
 };
 DeepVerdict detectDeepAnticheat(Registry& reg);
 
+// ============================== ANTI-DISASSEMBLY GUARD (oturum-10) ===========
+// Aile: anti_disasm — opak koşul önermeleri, EB 00/EB FE desync, E8/E9
+// zincirleri, call reg dinamik hedefleri, UD2. Kaynak: al-khaser
+// AntiDisassm.cpp madenciliği (algorithm_snippets.md).
+struct AntiDisasmCounts {
+    int opaque, jumpNext, jumpChain, dynCall, ud2;
+    std::vector<uint64_t> sampleRvas;   // ilk bulguların offset/RVA'ları
+};
+struct DisasmVerdict {
+    int opaque, jumpNext, jumpChain, dynCall, ud2;
+    int hits, total;
+    bool obfuscated;
+    std::string summary;
+};
+// ham bayt tarayıcı — pe_file.cpp (mod 3) da hedef section'lar için çağırır
+AntiDisasmCounts scanAntiDisasmBytes(const uint8_t* p, size_t n);
+// mod 1: kendi imajımızın .text'ini tarar (Windows PE / Linux ELF gerçek bayt)
+DisasmVerdict scanSelfAntiDisasm(Registry& reg);
+
 // ============================== HOOK TARAMASI (batch-8 beslemesi) ===========
 // Aileler: function_hooking(278) iat_patch(1112) unhooking(173)
 //          memory_write_patch(56) — inline hook, hotpatch, IAT yonlendirme,
@@ -123,6 +142,8 @@ struct PEInfo {
     std::vector<std::string> stringsA;          // ASCII ilginç stringler
     std::vector<std::string> stringsW;          // UTF-16 ilginç stringler
     std::vector<PEFinding> findings;            // koruma kanıtları (adresli)
+    // anti-disasm derin tarama toplamları (disasm_guard — oturum-10)
+    int disasmOpaque = 0, disasmJmpNext = 0, disasmChain = 0, disasmDynCall = 0, disasmUd2 = 0;
 };
 // Dosyayı AÇMADAN, Windows yükleyicisinin yapacağı bellek haritasını çıkarır.
 PEInfo parsePE(const std::string& path);

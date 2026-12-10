@@ -10,6 +10,7 @@ add_executable(mcg
     src/core/vm_detect.cpp
     src/core/anti_debug.cpp
     src/core/anticheat_deep.cpp
+    src/core/disasm_guard.cpp
     src/core/hook_scan.cpp
     src/core/env_check.cpp
     src/core/inject_guard.cpp

@@ -85,6 +85,13 @@ code.extend(
     b"\x0F\x00\x18"        # sldt/str ailesi (0F 00, modrm<0xC0, reg=0)
     b"\x68\x58\x4D\x56"    # push dword 'VMXh'
 )
+# ---- anti-disasm tuzaklari (disasm_guard.cpp test kaniti) ----
+# 1) opak koşul önermesi: xor eax,eax; jz +2; çöp E9 — doğrusal disassembler desync
+code.extend(b"\x31\xC0\x74\x02\xE9\xCC\xCC")
+# 2) EB 00 desync + EB FE self-jump
+code.extend(b"\xEB\x00\xEB\xFE")
+# 3) E8 zinciri (chunk-chain): call +0 hedefi bir sonraki E8 — zincir imzası
+code.extend(b"\xE8\x00\x00\x00\x00" b"\xE8\x00\x00\x00\x00" b"\x90\x90\x90\x90")
 assert len(code) <= TEXT_SZ
 
 for pos, what in fixups:

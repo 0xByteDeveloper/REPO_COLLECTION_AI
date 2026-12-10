@@ -240,6 +240,7 @@ PEInfo parsePE(const std::string& path) {
     }
 
     // ---- çalıştırılabilir sectionlarda byte imzaları ----
+    int disOpaque = 0, disJmpNext = 0, disChain = 0, disDynCall = 0, disUd2 = 0;
     auto scanBytes = [&](const PESection& s, const char* name, const std::vector<uint8_t>& pat, size_t lim) {
         size_t base = s.rawPtr, end = s.rawPtr + s.rawSize;
         if (end > b.size()) end = b.size();
@@ -299,9 +300,23 @@ PEInfo parsePE(const std::string& path) {
                 run = 0;
             }
         }
+        // ---- anti-disasm derin tarama (disasm_guard.cpp — oturum-10) ----
+        // opak önerme + junk, EB 00/EB FE, E8/E9 zincir, call reg yoğunluğu, UD2
+        if (end > base && end - base > 8) {
+            AntiDisasmCounts adc = scanAntiDisasmBytes(b.data() + base, end - base);
+            disOpaque += adc.opaque; disJmpNext += adc.jumpNext; disChain += adc.jumpChain;
+            disDynCall += adc.dynCall; disUd2 += adc.ud2;
+            for (size_t k = 0; k < adc.sampleRvas.size() && k < 3; k++) {
+                uint32_t rva = (uint32_t)s.va + (uint32_t)adc.sampleRvas[k];
+                pe.findings.push_back({"anti_disasm:deep", "opaque/jnext/chain", rva,
+                                        s.name + " +" + std::to_string(adc.sampleRvas[k])});
+            }
+        }
     }
 
     pe.valid = true;
+    pe.disasmOpaque = disOpaque; pe.disasmJmpNext = disJmpNext; pe.disasmChain = disChain;
+    pe.disasmDynCall = disDynCall; pe.disasmUd2 = disUd2;
     return pe;
 }
 
@@ -381,6 +396,19 @@ void reportPE(Registry& reg, const PEInfo& pe) {
             std::to_string(adF));
     reg.add("PE.MUTEX_CANDIDATES", "Mutex adi adaylari", "pe", 22,
             mcF ? St::Hit : St::Miss, std::to_string(mcF));
+
+    // ---- anti-disasm derin tarama metrikleri (disasm_guard — oturum-10) ----
+    reg.add("PE.DISASM.OPAQUE", "Opak koşul önermesi (xor+jcc+çöp bayt)", "pe", 8,
+            pe.disasmOpaque ? St::Hit : St::Miss, std::to_string(pe.disasmOpaque),
+            "doğrusal disassembler desync tuzağı (al-khaser AntiDisassm)");
+    reg.add("PE.DISASM.JMPNEXT", "EB 00 / EB FE desync baytları", "pe", 8,
+            pe.disasmJmpNext ? St::Hit : St::Miss, std::to_string(pe.disasmJmpNext));
+    reg.add("PE.DISASM.CHAIN", "E8/E9 zincir (chunk-chain obfuscation)", "pe", 6,
+            pe.disasmChain ? St::Hit : St::Miss, std::to_string(pe.disasmChain));
+    reg.add("PE.DISASM.DYNCALL", "call reg dinamik hedef yoğunluğu", "pe", 0, St::Info,
+            std::to_string(pe.disasmDynCall), "obfuscasyon göstergesi");
+    reg.add("PE.DISASM.UD2", "UD2 tuzak sayısı", "pe", 6,
+            pe.disasmUd2 ? St::Hit : St::Miss, std::to_string(pe.disasmUd2));
 
     for (size_t i = 0; i < std::min<size_t>(pe.findings.size(), 14); i++) {
         auto& f = pe.findings[i];

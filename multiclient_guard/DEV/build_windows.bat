@@ -6,6 +6,7 @@ set CORE=src\core
 cl /nologo /std:c++17 /EHsc /O2 /W3 /utf-8 ^
    /I include ^
    %SRC%\main.cpp %CORE%\metrics.cpp %CORE%\vm_detect.cpp %CORE%\anti_debug.cpp ^
+   %CORE%\anticheat_deep.cpp %CORE%\disasm_guard.cpp ^
    %CORE%\hook_scan.cpp %CORE%\env_check.cpp %CORE%\inject_guard.cpp ^
    %CORE%\hwid.cpp %CORE%\multiclient.cpp %CORE%\process_inspect.cpp ^
    %CORE%\pe_file.cpp %CORE%\emu_preview.cpp ^
