@@ -321,6 +321,29 @@ AdVerdict detectDebugger(Registry& reg) {
         else reg.miss("AD.CPUID.LATENCY", "CPUID dongu gecikmesi", "ad", 6);
     }
 
+    // 14i) NtDelayExecution gecikme dogrulugu — timing_attacks ailesi
+    //      (al-khaser timing.cpp madenciliği: Sleep->SleepEx->NtDelayExecution zinciri;
+    //       sanal makine/emulator 1ms istegini sisirebilir — ölçüsü QPC ile).
+    total++;
+    {
+        typedef LONG (WINAPI *pNtDelayExecution)(BOOLEAN, PLARGE_INTEGER);
+        pNtDelayExecution nde = (pNtDelayExecution)(void*)GetProcAddress(
+            GetModuleHandleA("ntdll.dll"), "NtDelayExecution");
+        if (nde) {
+            LARGE_INTEGER f{}, a{}, b{}; QueryPerformanceFrequency(&f);
+            LARGE_INTEGER li; li.QuadPart = -10000LL;  // 1 ms
+            QueryPerformanceCounter(&a);
+            nde(FALSE, &li);
+            QueryPerformanceCounter(&b);
+            double ms = f.QuadPart ? (double)(b.QuadPart - a.QuadPart) * 1000.0 / f.QuadPart : 0.0;
+            char ev[64]; snprintf(ev, sizeof ev, "istenen 1ms, gercek %.2fms", ms);
+            if (ms > 50.0) { reg.add("AD.TIMING.NTDELAY", "NtDelayExecution gecikme sismasi", "ad", 5,
+                                     St::Hit, ev, "timing_attacks: emulator/sandbox istenen gecikmeyi sisirir");
+                hits++; score += 5; }
+            else reg.miss("AD.TIMING.NTDELAY", "NtDelayExecution gecikme dogrulugu", "ad", 5);
+        } else reg.miss("AD.TIMING.NTDELAY", "NtDelayExecution (bulunamadi)", "ad", 5);
+    }
+
     // 15) TLS callback raporu (bilgi)
     total++;
     reg.add("AD.TLS.CALLBACKS", "Kendi goruntunun TLS callback tablosu", "ad", 2, St::Info,
@@ -356,6 +379,8 @@ AdVerdict detectDebugger(Registry& reg) {
                      "VEH yakaladi=1 — temiz akis");
     total++; reg.sim("AD.CPUID.LATENCY", "CPUID dongu gecikmesi (emulation_bypass)", "ad", 6,
                      "596 ns/cagri (esik aldi, VM tarafindan zaten raporlandi)");
+    total++; reg.sim("AD.TIMING.NTDELAY", "NtDelayExecution gecikme dogrulugu (timing_attacks)", "ad", 5,
+                     "istenen 1ms, gercek 1.31ms (temiz)");
     hits = 0;  // simülasyon: temiz
 #endif
 
