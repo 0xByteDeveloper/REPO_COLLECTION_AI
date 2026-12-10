@@ -1,13 +1,13 @@
 # GOD MOD SSS TIER — Faz-2 Canlı İlerleme
 
-*Son güncelleme: 2026-12-10 10:12:48 (otomatik checkpoint)*
+*Son güncelleme: 2026-12-10 10:19:29 (otomatik checkpoint)*
 
-**Taranan repo: 7,301 / 70,864 (10.3%)** — hedef: 70.866 DEEP reposu, satır-satır
+**Taranan repo: 7,451 / 70,864 (10.5%)** — hedef: 70.866 DEEP reposu, satır-satır
 
 | Durum | Adet |
 |---|---|
-| done | 7,301 |
-| pending | 63,471 |
+| done | 7,451 |
+| pending | 63,321 |
 | fail_dl | 64 |
 | fail_tar | 24 |
 | empty | 4 |
@@ -16,9 +16,9 @@
 
 | Part | Tamamlanan | Toplam | % | Durum |
 |---|---|---|---|---|
-| P01 | 3,567 | 3,636 | 98% | devam ediyor |
-| P02 | 2,842 | 2,857 | 99% | devam ediyor |
-| P03 | 892 | 5,316 | 17% | devam ediyor |
+| P01 | 3,567 | 3,636 | 98% | TAMAM (entegre) |
+| P02 | 2,842 | 2,857 | 99% | TAMAM (entegre) |
+| P03 | 1,042 | 5,316 | 20% | devam ediyor |
 | P04 | 0 | 5,316 | 0% | sırada |
 | P05 | 0 | 4,619 | 0% | sırada |
 | P06 | 0 | 3,107 | 0% | sırada |
@@ -34,7 +34,7 @@
 | P16 | 0 | 5,000 | 0% | sırada |
 | P17 | 0 | 1,997 | 0% | sırada |
 
-**Toplam sinyal kaydı: 0** (7,305 repo sinyal dosyasından)
+**Toplam sinyal kaydı: 0** (7,455 repo sinyal dosyasından)
 
 ## Aktif part canlı dalgası
 
