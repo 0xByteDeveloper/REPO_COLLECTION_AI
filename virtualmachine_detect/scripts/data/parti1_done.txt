@@ -22047,3 +22047,13 @@ mlalejandre/visual-soma
 semakers/senew-emu
 lo9manbk/B_BOX
 derfsss/AmigaNVMeDevice
+timothayyy/Interval
+CRISTOP-bot/novaos
+omercsbn/CLKernel
+derfsss/Virtio9PFS-handler
+amnottdevv/Equinox-os
+Siddhesh-source/BharatOS
+gmailbob/bobchouOS
+Panda-Intelligence/panda-ai-os-simulator
+noohkhan7232/Mem-Forge-OS
+EndruMdk/riscv-kernel-os1

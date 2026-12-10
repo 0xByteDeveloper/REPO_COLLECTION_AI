@@ -459,3 +459,43 @@ yol. Linux'ta korunan Windows TU'ları ancak MSVC derler → kod gözden geçirm
 aileleri/asm kayboldu) — depo klonundan geri yüklendi + parti_loop derleme satırına
 mod4 eklendi (yeni sürücü taze script ile yeniden başlatıldı). Kaynak materyaller
 kalıcı downloads/'a alındı (cmx_src + i4m_src).
+
+---
+
+## D10 TURU — MOD 4 DERİNLEŞTİRME + PARTİ 11 (2026-12-10 öğle)
+
+**Emir:** sonraki 9 parti zinciri (Parti 10'dan itibaren) + derin görevler. Durum:
+Parti 10 (+926, kümülatif 7174) ve **Parti 11 (+965, kümülatif 8141) BİTTİ** —
+Parti 12 koşuyor (hedef 24000; zincir kendi kendine yürüyor: parti bitince
+besleme → derleme (shellbuild dahil) → 28/28 test → push → sonraki parti).
+
+**rampatch v2 (D10-1):** SMBIOS **Type 1 GERÇEK alan yaması** — _DMI_ EPS çözümleme
+(tableLength/tableAddress) → yapı yürüyüşü (Type/Length/Handle + dize tablosu çift-NUL
+sonlandırıcılı) → dize tablosu indeksleme (1=üretici, 2=ürün, 4=seri) → **eş-uzunluk
+boşluk-dolgulu yazım** (dize ofsetleri korunur, sonraki yapılar kaymaz) → geri-okuma
+doğrulaması. + **kovan UTF-16 dize yaması** (RAM-geneli "VMware, Inc."/"VMware Virtual
+Platform"/innotek/VirtualBox → Dell/OptiPlex eş-uzunluk; volatile-hive kanalı — açılışta
+yeniden üretildikleri için açılış-sonrası görev olarak tekrarlanır).
+
+**guestfix v2 (D10-2):** vekilde **ntdll export çözümü + SSN taraması** (MZ sweep +
+export-dizin adı doğrulaması + ad tablosu yürüyüşü + `4C 8B D1 B8 <ssn>` saplaması;
+ssn CLI komutu: NtSetValueKey/NtCreateKey/NtCreateFile/... 8 fonksiyon tablosu) +
+**kayıt-yama KABUĞU** (`shellbuild.cpp` — taşınabilir): NtOpenKey→NtSetValueKey
+(REG_SZ)→NtClose; konum-izleyici iki-geçişli inşa (RIP-göreli disp alanları işaretlenir,
+veri eklendikten sonra yamalanır); yığın paritesi (push/pop + sub/add eşleşik; ret =
+özgün dönüş adresine — KTRAP'dan uyanan thread'in kullanıcı yığını bozulmaz);
+SSN'ler canlı çözülür (sürüm bağımsız). **objdump disasm KANITI**: jl→epilogue (0xbc),
+lea rip+→0xC8/0x130/0x158 (veri bölgesi), imm 0x14 = doğru veri uzunluğu; OA
+RootDirectory 9-bayt sıfır-yazım dersi (8-bayt emisyon son lea'yı bozuyordu — disasm
+yakaladı, düzeltildi). 28/28 test (kabuk yapısal: prologue/3 syscall/epilogue/UTF-16
+gömülü/js hedefi).
+
+**Konuk-içi ölçüm (D5-2 tamamı):** x1_guest_exec (vmrun -gu/-gp runProgramInGuest)
++ guest_output_has_vm_signature (VMware/VBox/QEMU/Xen/Hyper-V + vmxnet/VMMEMCTL/...);
+`metrics <vmx> --guest u p` kipi: BIOS reg/wmic Serial/getmac/wmic CS sorguları
+konukta koşar, VM-deseni taramasıyla skor paneline GECTI/KALDI satırı.
+
+**CI Azure: run 40-43 YEŞİL** (MSVC derleme + 28/28 + vmd_scan + DUVAR v2 + 2.1
+inject + Mod 4 kanıt adımı). Parti 11 segmenti: G4sp4rCS/C2R2-v2 (10 aile —
+uptime/çekirdek/RAM sandbox eşikleri motor kapsamında doğrulandı), umpolungfish/toxoglosser
+(9 — süreç listeleri/MAC OUI/sleep-timing zaten motor ailelerinde).
