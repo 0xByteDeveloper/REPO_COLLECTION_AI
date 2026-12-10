@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 22000, "processed_new": 919, "errors": 4, "repos_with_findings": 382, "done_total": 21822, "kept_bytes": 2486917, "keep_budget": 1225523200, "last_repo": "vmware-archive/vcenter-event-broker-appliance", "ts": 1796903678.6314304}
+{"parti": 1, "selected": 22000, "processed_new": 1097, "errors": 4, "repos_with_findings": 478, "done_total": 22000, "kept_bytes": 4999557, "keep_budget": 1225523200, "last_repo": "carls0n/deception", "ts": 1796904201.646088}

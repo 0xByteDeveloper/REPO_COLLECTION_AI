@@ -1,15 +1,15 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 7143
+//Kaynak: data/parti1_findings.jsonl | repo: 8108
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
     "HARDWARE\\DESCRIPTION\\System\\BIOS",
-    "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
     "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
+    "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
     "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
-    "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS",
     "SYSTEM\\ControlSet001\\Services\\VBoxMouse",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS",
     "SYSTEM\\ControlSet001\\Services\\VBoxGuest",
     "HARDWARE\\DESCRIPTION\\System",
     "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
@@ -17,8 +17,9 @@ static const char* gParti1RegistryKeys[] = {
     "SYSTEM\\ControlSet001\\Services\\VBoxSF",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxMouse",
     "SYSTEM\\CurrentControlSet\\Services\\vmci",
-    "HKLM\\HARDWARE\\Description\\System \\",
     "SYSTEM\\CurrentControlSet\\Services\\vmmouse",
+    "HKLM\\HARDWARE\\Description\\System \\",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxGuest",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxMouse",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxService",
@@ -26,12 +27,15 @@ static const char* gParti1RegistryKeys[] = {
     "HKLM\\HARDWARE\\ACPI\\RSDT\\VBOX__",
     "HARDWARE\\DESCRIPTION\\System\\SystemBiosVersion",
     "HARDWARE\\DEVICEMAP\\Scsi",
-    "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\",
     "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxService",
+    "SYSTEM\\CurrentControlSet\\Services\\VBoxSF",
     "HKLM\\HARDWARE\\Description\\System\\SystemBiosVersion",
     "HKEY_LOCAL_MACHINE\\HARDWARE\\ACPI\\FADT\\VBOX__",
+    "SYSTEM\\ControlSet001\\Services\\VirtIO-FS Service",
+    "SYSTEM\\ControlSet001\\Services\\VirtioSerial",
+    "SYSTEM\\ControlSet001\\Services\\vmci",
     "HKLM\\HARDWARE\\Description\\System",
     "HARDWARE\\DESCRIPTION\\System -Name SystemBiosVersion -Value",
     "HARDWARE\\DESCRIPTION\\System -Name VideoBiosVersion -Value",
@@ -41,13 +45,9 @@ static const char* gParti1RegistryKeys[] = {
     "HKLM\\SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
     "HARDWARE\\DESCRIPTION\\System\\CentralProcessor",
     "HKLM\\HARDWARE\\DEVICEMAP\\Scsi",
-    "SYSTEM\\CurrentControlSet\\Services\\VBoxSF",
     "HARDWARE\\DESCRIPTION\\System -Name SystemBiosVersion",
     "HARDWARE\\DESCRIPTION\\System\\MultifunctionAdapter\\0\\DiskController\\0",
     "CurrentControlSet\\Services\\VboxGuest",
-    "SYSTEM\\ControlSet001\\Services\\VirtIO-FS Service",
-    "SYSTEM\\ControlSet001\\Services\\VirtioSerial",
-    "SYSTEM\\ControlSet001\\Services\\vmci",
     "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__) ... OK",
     "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__) ... OK",
     "CurrentControlSet\\Enum\\SCSI\\Disk",
@@ -82,7 +82,12 @@ static const char* gParti1RegistryKeys[] = {
     "HKLM\\HARDWARE\\Description\\System\\VideoBiosVersion",
     "HKEY_LOCAL_MACHINE\\HARDWARE\\ACPI\\DSDT\\VBOX__",
     "HKEY_LOCAL_MACHINE\\HARDWARE\\ACPI\\RSDT\\VBOX__",
-    "HARDWARE\\DESCRIPTION\\System\\BI"
+    "HARDWARE\\DESCRIPTION\\System\\BI",
+    "HKLM\\SYSTEM\\ControlSet001\\Services\\vmmouse",
+    "SYSTEM\\ControlSet001\\Services\\vmmouse",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS --",
+    "HARDWARE\\DESCRIPTION\\System\\BIOS --",
+    "HARDWARE\\DESCRIPTION\\System\\"
 };
 
 static const char* gParti1ArtifactFiles[] = {
@@ -96,20 +101,20 @@ static const char* gParti1ArtifactFiles[] = {
     "vmmouse.sys",
     "vmci.sys",
     "vmwareuser.exe",
-    "VBoxVideo.sys",
     "xenservice.exe",
+    "VBoxVideo.sys",
     "prl_tools.exe",
     "vmware.exe",
     "vmacthlp.exe",
     "VMwareService.exe",
-    "vmsrvc.exe",
     "prl_cc.exe",
+    "vmsrvc.exe",
     "vmhgfs.sys",
-    "vboxdrv.sys",
     "vboxmrxnp.dll",
-    "VBoxHook.dll",
-    "vmmousever.dll",
+    "vboxdrv.sys",
     "vboxdisp.dll",
+    "vmmousever.dll",
+    "VBoxHook.dll",
     "vmx.exe",
     "vmusrvc.exe",
     "VBoxControl.exe",
@@ -137,6 +142,9 @@ static const char* gParti1ArtifactFiles[] = {
     "vmwp.exe",
     "vmusbmouse.sys",
     "prl_tools_service.exe",
+    "vmouse.sys",
+    "vmusb.sys",
+    "vm3dmp.sys",
     "VBoxWindowsAdditions.exe",
     "vmx_fb.sys",
     "vmmouse_bak.sys",
@@ -156,7 +164,10 @@ static const char* gParti1ArtifactFiles[] = {
     "VBoxManage.exe",
     "xen.sys",
     "vmx86.sys",
-    "vmnetcfg.exe"
+    "vmnetcfg.exe",
+    "vmwaretoolboxcmd.exe",
+    "qemu.exe",
+    "vmnet.sys"
 };
 
 static const char* gParti1ProcessNames[] = {
@@ -185,6 +196,7 @@ static const char* gParti1MacPrefixes[] = {
     "20:3B:97",
     "5B:0D:D3",
     "00:22:33",
+    "AE:AE:00",
     "E0:61:28",
     "59:5E:96",
     "00:25:86",
@@ -194,7 +206,9 @@ static const char* gParti1MacPrefixes[] = {
     "96:5D:00",
     "90:B8:D0",
     "00:00:00",
-    "00:E0:4C"
+    "00:E0:4C",
+    "00:D0:7C",
+    "BC:24:11"
 };
 
 static const char* gParti1DiskModels[] = {
@@ -206,13 +220,14 @@ static const char* gParti1DiskModels[] = {
     "VMware Virtual Disk",
     "VMware Virtual Machine",
     "VMware Virtual USB CCID",
+    "VMware virtual disks",
     "VMwareVirtualPlatform",
     "VMware Player or VirtualBox",
     "Virtual machines",
     "virtio-blk disk",
+    "VMware Virtual Machine Monitor",
     "VMware Virtual Machines",
     "QEMU HARDDISK Media",
-    "VMware virtual disks",
     "virtio-scsi disk",
     "virtio-disk",
     "QEMU HARDDISK inside of",
@@ -223,8 +238,12 @@ static const char* gParti1DiskModels[] = {
     "VMware Virtual",
     "VMware or VirtualBox",
     "QEMU Virtual Machines",
+    "virtio-blk disks",
     "QEMU Virtual Machine",
     "VMware virtual disk by ID",
+    "virtio_disk_init",
+    "virtio mmio disk interface",
+    "Virtual Machine",
     "VBOX",
     "virtiofs VirtualBuddyShared",
     "VirtIO root disk controller",
@@ -254,7 +273,6 @@ static const char* gParti1DiskModels[] = {
     "VMware",
     "virtio-block disk driver",
     "Virtual Machine VirtualBox",
-    "VMware Virtual Machine Monitor",
     "virtio-blk disks at create",
     "VMware VirtualCenter Server",
     "VirtualBox Virtual Disk Image",
@@ -267,7 +285,6 @@ static const char* gParti1DiskModels[] = {
     "QEMU LCD",
     "Virtual machine like Virtual Box",
     "VirtualBox is a separate driver",
-    "virtio-blk disks",
     "virtio-blk disks and",
     "VirtualBox_",
     "VMware disk has snapshots",
@@ -282,8 +299,6 @@ static const char* gParti1DiskModels[] = {
     "VMware Virtual Machine Disk",
     "VMware virtual disk ID",
     "QEMU HARDDISK signature",
-    "virtio_disk_init",
-    "virtio mmio disk interface",
     "VMware Fusion And VirtualBox",
     "VMware disk transfer performance",
     "VMware-vix-disklib-8",
@@ -293,8 +308,15 @@ static const char* gParti1DiskModels[] = {
     "VMware virtual disk string",
     "virtio qcow2 disk",
     "VMware Tools maps to the disk",
-    "Virtual Machine",
-    "QEMU opens the disk"
+    "QEMU opens the disk",
+    "virtio disk with no",
+    "virtio NIC on Virtualization",
+    "VMware Virtual Networking Driver",
+    "QEMU virtio block disk image",
+    "VMware_Virtual_IDE_CDROM_Drive",
+    "QEMU disk",
+    "VirtIO BLK device",
+    "virtio block"
 };
 
 static const char* gParti1VendorStrings[] = {
@@ -313,8 +335,8 @@ static const char* gParti1WmiClasses[] = {
     "Win32_ComputerSystem",
     "Win32_BIOS",
     "Win32_DiskDrive",
-    "Win32_BaseBoard",
     "Win32_Processor",
+    "Win32_BaseBoard",
     "Win32_ComputerSystemProduct",
     "Win32_NetworkAdapter",
     "Win32_NetworkAdapterConfiguration",
@@ -322,15 +344,17 @@ static const char* gParti1WmiClasses[] = {
     "Win32_Fan",
     "Win32_CacheMemory",
     "Win32_VoltageProbe",
-    "Win32_VideoController",
     "Win32_PnPEntity",
+    "Win32_VideoController",
     "Win32_Process",
     "Win32_PortConnector",
     "Win32_LogicalDisk",
     "Win32_From",
     "Win32_Tpm",
     "Win32_BIOSInfo",
+    "Win32_processo",
     "Win32_Product",
+    "Win32_Ope",
     "Win32_SCSIController",
     "Win32_NTEventlogFile",
     "Win32_PnPEnti",
@@ -341,7 +365,6 @@ static const char* gParti1WmiClasses[] = {
     "Win32_ComputerSystemProd",
     "Win32_ShadowCop",
     "Win32_ShadowCopy",
-    "Win32_Processo",
     "Win32_BaseBoa",
     "Win32_Motherboard",
     "Win32_PnPSigned",
@@ -354,8 +377,9 @@ static const char* gParti1WmiClasses[] = {
     "Win32_ProcessStartTrace",
     "Win32_TSGeneralSetting",
     "Win32_Log",
-    "Win32_Ope",
-    "Win32_NetworkAdapterCon"
+    "Win32_NetworkAdapterCon",
+    "Win32_DeviceMemoryAddress",
+    "Win32_ComputerS"
 };
 
-static constexpr int gParti1Counts[7] = {80,71,10,22,97,9,46};
+static constexpr int gParti1Counts[7] = {85,77,10,25,105,9,48};
