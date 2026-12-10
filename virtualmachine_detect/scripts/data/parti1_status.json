@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 22000, "processed_new": 897, "errors": 0, "repos_with_findings": 482, "done_total": 20897, "kept_bytes": 8388501, "keep_budget": 1244767846, "last_repo": "BeryJu/infrastructure", "ts": 1796902011.056161}
+{"parti": 1, "selected": 22000, "processed_new": 265, "errors": 4, "repos_with_findings": 78, "done_total": 21168, "kept_bytes": 621023, "keep_budget": 1225523200, "last_repo": "kapilratnani/aienv", "ts": 1796902467.0493376}

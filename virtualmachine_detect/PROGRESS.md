@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 11:24:21)
+## Şu anki durum  (güncelleme: 2026-12-10 11:34:26)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 20827 / 60.676 |
+| İşlenen repo | 21167 / 60.676 |
 | Seçim penceresi | 22000 (bu zincir koşusu) |
-| Bulgulu repo | 7595 |
-| Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 90.8 MB (%80 disk kuralı) |
+| Bulgulu repo | 7708 |
+| Hata (boş/silinmiş) | 4 |
+| Korunan kaynak | 91.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | shroominic/codebox-api |
-| Son koşu zamanı | 2026-12-10 11:24:19 |
+| Son repo | devs-group/skillbox |
+| Son koşu zamanı | 2026-12-10 11:34:25 |
 
 ## Zincir
 

@@ -87,8 +87,8 @@ rastgele-zamanlıdır. `WallV2::gate()` her export çağrısında rastgele bir k
 | Katman | Ne | Dosya | Kaynak kanıt |
 | --- | --- | --- | --- |
 | **1 — .vmx yaması** | SMBIOS.reflectHost, statik MAC, uuid.bios, useNamedFile...; idempotent plan + `.vmdbackup` + geri alma + denetim | `src/mod4/vmxpatch_text.cpp` (taşınabilir — Linux test kapsamı) | uiGuestOsName:2192-2258 ayrıştırma deyimi |
-| **2 — RAM yaması** | SeDebugPrivilege → vmware-vmx → .vmem eşleme (VirtualQueryEx + PCI deliği) → RPM/WPM (+.vmem dosya modu) → 4-düzey yürüyüş → VgReadVirt/WriteVirt; _DMI_/_SM3_ SMBIOS çapası, KSD (PML4[495]), ACPI OEM; tarama-yama-doğrula | `src/mod4/vmrealpc.cpp` | vmxgate3.cpp:998-1676, 2574-2604 |
-| **3 — Vekil-in-guest** | EPROCESS imza taraması → vmtoolsd DTB → .text mağarası (PTE Exec/RW doğrulamalı) → KTRAP_FRAME (Rip@+0x168, CS=0x33/SS=0x2B, syscall 0F05@rip-2) → RIP'e 8-bayt hizalı TEK atomik yazım → kabuk usermodunda koşar (marker 0x600DCAFE) | `src/mod4/guestfix.cpp` | UI:930-983, 1783-1790; vmxgate3.cpp:1779-1839 |
+| **2 — RAM yaması v2** | motor zinciri (SeDebug→vmx→.vmem→RPM/WPM→4-düzey yürüyüş); **SMBIOS Type 1 GERÇEK alan yaması** (EPS çözümle → yapı yürü → dize tablosu → eş-uzunluk yazım: üretici/ürün/seri); kovan UTF-16 dize yaması (RAM-geneli VMware dizeleri → konak değerleri); KSD (PML4[495]); ACPI OEM; tarama-yama-doğrula | `src/mod4/vmrealpc.cpp` | vmxgate3.cpp:998-1676, 2574-2604 |
+| **3 — Vekil-in-guest v2** | EPROCESS imza taraması → vmtoolsd DTB → .text mağarası (PTE Exec/RW doğrulamalı) → KTRAP_FRAME (Rip@+0x168, CS=0x33/SS=0x2B, syscall 0F05@rip-2) → RIP'e 8-bayt hizalı TEK atomik yazım → **ntdll export + SSN çözümü** + **kayıt-yama kabuğu** (NtOpenKey→NtSetValueKey REG_SZ→NtClose; RIP-göreli gömülü UTF-16 veri; yığın paritesi; ret = özgün dönüş) — objdump disasm kanıtlı | `src/mod4/guestfix.cpp` + `src/mod4/shellbuild.cpp` (taşınabilir) | UI:930-983, 1783-1790; vmxgate3.cpp:1779-1839 |
 | **x1 paneli** | VM envanteri (vmrun -T ws list + inventory.vmls + .vmx birleştirme) + güç fiilleri (▶/⏸/⏵/⏻g/⏻h/⟳/⏲/⏲) + 50sn vmrun asılma sınırı | `src/dispatch/realpc_main.cpp` | uiVmRefresh:2260-2341, fiil eşlemesi:3204-3207 |
 | **D5-5 skor paneli** | katman denetimi + RAM ölçümü → GECTI/KALDI tablosu + `TUM METRIKLER GECTI` satırı | `vmrealpc.cpp` (score_render) | ui.html kalıbı |
 
@@ -99,7 +99,7 @@ vmd_realpc power <verb> <vmx>      # start|suspend|resume|shutdown|stophard|rese
 vmd_realpc vmxpatch <vmx> [mac]    # Katman 1 (--dry = plan)
 vmd_realpc rollback <vmx>          # D5-6 geri alma
 vmd_realpc audit <vmx>             # D5-6 denetim tablosu
-vmd_realpc rampatch <vmx>          # Katman 2 (canlı vmware-vmx gerekir)
+vmd_realpc rampatch <vmx>          # Katman 2 v2 (SMBIOS T1 alan + kovan dizeleri + KSD + ACPI)
 vmd_realpc guestfix [proc]         # Katman 3 (vmtoolsd vekili)
 vmd_realpc ssn [proc]               # vekil ntdll export + Nt* SSN cozum tablosu
 vmd_realpc metrics <vmx>           # D5-5 skor paneli
