@@ -32,6 +32,7 @@ add_library(vmd_core STATIC
     src/harden/crc.cpp
     src/mod4/vmrealpc.cpp
     src/mod4/vmxpatch_text.cpp
+    src/mod4/shellbuild.cpp
 )
 target_include_directories(vmd_core PUBLIC include)
 
@@ -52,7 +53,7 @@ endif()
 
 # Mod 4 — VM_REALPC_controlmanager (D5-1..6): x1 paneli + 3 katman yama motoru.
 # Windows'ta vmrun/vmx/vmem zinciri canlı; Linux'ta vmxpatch/audit/selftest kanalı.
-add_executable(vmd_realpc src/dispatch/realpc_main.cpp src/mod4/guestfix.cpp)
+add_executable(vmd_realpc src/dispatch/realpc_main.cpp src/mod4/guestfix.cpp src/mod4/shellbuild.cpp)
 target_link_libraries(vmd_realpc PRIVATE vmd_core)
 
 # Test (motor duman testi — Linux'ta canlı kanallarla koşar).

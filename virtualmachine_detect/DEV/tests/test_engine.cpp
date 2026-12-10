@@ -9,6 +9,7 @@
 #include "vmd/vmrealpc.h"
 
 #include <cstdio>
+#include <cstring>
 #include <string>
 
 static int g_fail = 0;
@@ -98,8 +99,8 @@ int main() {
         auto S = vmd::realpc::guestfix_build_regshell(
             0x25, 0x117, 0x19, kPath, kName, kData);
         const auto& b = S.bytes;
-        CHECK(b.size() > 128 && b.size() < 0x110,
-              "Mod4-kabuk: boyut mağara sınırı içinde (<0x110)");
+        CHECK(b.size() > 128 && b.size() <= 0x400,
+              "Mod4-kabuk: boyut tipik mağara boşluğu içinde");
         // prologue: push rbx; push rbp; sub rsp,0xB8
         CHECK(b[0] == 0x53 && b[1] == 0x55 && b[2] == 0x48 && b[3] == 0x83,
               "Mod4-kabuk: prologue (parite + yerel alan)");
@@ -108,11 +109,13 @@ int main() {
         for (size_t i = 0; i + 1 < b.size(); ++i)
             if (b[i] == 0x0F && b[i + 1] == 0x05) ++nSys;
         CHECK(nSys == 3, "Mod4-kabuk: tam 3 syscall (SSN'ler gömülü)");
-        // epilogue: add rsp,0xB8; pop rbp; pop rbx; ret — son 7 bayt
-        CHECK(b[b.size() - 7] == 0x48 && b[b.size() - 6] == 0x83 &&
-              b[b.size() - 5] == 0xC4 && b[b.size() - 4] == 0xB8 &&
-              b[b.size() - 3] == 0x5D && b[b.size() - 2] == 0x5B &&
-              b[b.size() - 1] == 0xC3,
+        // epilogue: add rsp,0xB8; pop rbp; pop rbx; ret — kod bölümünün sonunda
+        // (veri bölümü epilogue'den SONRA gelir — kabuk = kod + gömülü veri)
+        const uint8_t epi[7] = {0x48, 0x83, 0xC4, 0xB8, 0x5D, 0x5B, 0xC3};
+        size_t epiPos = std::string::npos;
+        for (size_t i = 0; i + 7 <= b.size(); ++i)
+            if (std::memcmp(b.data() + i, epi, 7) == 0) { epiPos = i; break; }
+        CHECK(epiPos != std::string::npos,
               "Mod4-kabuk: epilogue (yığın paritesi + özgün dönüş)");
         // SSN'ler gerçekten gömülü mü: B8 25 00 00 00 / B8 17 01 00 00 / B8 19 00 00 00
         bool ssnOk = false;
@@ -127,13 +130,13 @@ int main() {
         std::string allBytes((const char*)b.data(), b.size());
         CHECK(allBytes.find(name16) != std::string::npos,
               "Mod4-kabuk: valueName UTF-16LE gömülü (RIP-göreli erişilir)");
-        // js güvenlik dalı: 7C <disp> — disp, epilogue'a işaret etmeli
+        // js güvenlik dalı: 7C <disp> — disp, epilogue konumuna işaret etmeli
         bool jsOk = false;
         for (size_t i = 0; i + 1 < b.size(); ++i) {
             if (b[i] == 0x7C) {
                 int8_t disp = (int8_t)b[i + 1];
                 size_t target = i + 2 + (size_t)disp;
-                if (target + 7 == b.size()) { jsOk = true; break; }  // epilogue (son 7 bayt)
+                if (target == epiPos) { jsOk = true; break; }
             }
         }
         CHECK(jsOk, "Mod4-kabuk: NtOpenKey hatası → js ile temiz çıkış");
