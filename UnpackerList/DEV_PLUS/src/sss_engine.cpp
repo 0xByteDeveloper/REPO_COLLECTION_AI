@@ -387,6 +387,8 @@ static const DotNetSig kDotNetSigs[] = {
     // P03 el denetimi (D4 kümesi) — 2026-12-10
     {"DarksVM",                    "DarksVM (KoiVM mod)",  "CFX", "0x25bit/KoiVM-modded KoiVM.Runtime/DarksVM.cs:16", 88, false},
     {"LoGiCdotNet",                "LoGiC.NET",            "D4",  "lamle25/LoGiC.NET-Deobfuscator Protections/Watermark.cs:15 filigranı", 92, false},
+    {"UnXorToString",              "XUnion",               "D4",  "miso-xyz/GruMinion XUnion/Deobfuscators/4.0.0.cs:242 yöntem adı", 88, false},
+    {"GetDelegateForPtr",          "XUnion (proxy çağrı)","D4",  "miso-xyz/GruMinion XUnion/Deobfuscators/4.0.0.cs:277 proxy", 80, false},
 };
 
 // ConfuserEx kripto sabitleri (dword taraması) — Confuser.Runtime kaynaklarından
