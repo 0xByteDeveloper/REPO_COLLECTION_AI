@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 26000, "processed_new": 812, "errors": 2, "repos_with_findings": 420, "done_total": 24812, "kept_bytes": 4358650, "keep_budget": 3596196249, "last_repo": "RFerreira014/kali-virtualbox", "ts": 1796922490.2766185}
+{"parti": 1, "selected": 26000, "processed_new": 1111, "errors": 4, "repos_with_findings": 598, "done_total": 25111, "kept_bytes": 7117215, "keep_budget": 3596196249, "last_repo": "Starkka15/webos-pdk-runner", "ts": 1796923099.984458}

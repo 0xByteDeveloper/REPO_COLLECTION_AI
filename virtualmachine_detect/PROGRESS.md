@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 17:08:15)
+## Şu anki durum  (güncelleme: 2026-12-10 17:18:21)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 24812 / 60.676 |
+| İşlenen repo | 25111 / 60.676 |
 | Seçim penceresi | 26000 (bu zincir koşusu) |
-| Bulgulu repo | 9553 |
-| Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 119.4 MB (%80 disk kuralı) |
-| DEV metrik motoru | ? |
-| Son repo | RFerreira014/kali-virtualbox |
-| Son koşu zamanı | 2026-12-10 17:08:10 |
+| Bulgulu repo | 9731 |
+| Hata (boş/silinmiş) | 4 |
+| Korunan kaynak | 122.2 MB (%80 disk kuralı) |
+| DEV metrik motoru | 103 |
+| Son repo | Starkka15/webos-pdk-runner |
+| Son koşu zamanı | 2026-12-10 17:18:19 |
 
 ## Zincir
 
