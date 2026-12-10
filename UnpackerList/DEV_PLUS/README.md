@@ -53,17 +53,23 @@ algoritmaların tamamı tek projede (detay: `docs/GOD_MOD_SSS_TIER_AVENGERS.md`)
   RGSSAD) · firmware (binwalk tablosu + uImage/boot/AVB + D-Link AES) ·
   Android (DEX oyma+onarım + ZIP + imza bloğu) · wxapkg V1MMWX çözme · XPACK ·
   VMP EP imzaları + PACKER_INFO + filigran · Themida merdiveni + makine-ID
+- `up_gm_rnc` — **RNC (Rob Northen Compression) v1**: imza+başlık çift-CRC16
+  doğrulaması + tam Huffman×3/LZ77 açma (Kaynak: aybe/RNCUnpacker —
+  Simon Tatham algoritması; gidiş-dönüş testi bayt-bayt doğrulandı)
 - `up_gm_js` — obfuscator.io (dizi + döndürme + base64 + RC4 statik) ·
   p.a.c.k.e.r (radix çözümü) · JSFuck/sojson/Akamai/webpack tespitleri
 - `up_gm_detect` — de4dot ~100-obfuscator tablosu + ConfuserEx kripto sabitleri
   + KoiVM + JVM şekilleri + Electron fuses + Mach-O cryptid + Android .so
   tablosu → `sss` motoruna katman
+- **P03/P04 el denetimi tespitleri** — LoGiC.NET (filigran) · DarksVM (KoiVM
+  mod) · XUnion (UnXorToString/GetDelegateForPtr) · DotWall (deneme
+  filigranı, UTF-16) · MemeVM.Runtime · Specter (Python, çift-koşul)
 - **3 kritik hata düzeltmesi**: asar LE pickle zinciri · wxapkg mutlak-ofset
   düzeni · DEX map_list girdi düzeni
 
-Yeni komutlar: `a3x` `evb` `steam` `pyarmor` `dex` `jsdec` `bicim` `wxadec`
+Yeni komutlar: `a3x` `evb` `steam` `pyarmor` `dex` `jsdec` `bicim` `wxadec` `rnc`
 
-Testler: **51/51 GOD MOD** + 34/34 AVENGERS + 35 v4.0 + 4/4 DEV_PLUS +
+Testler: **62/62 GOD MOD** + 34/34 AVENGERS + 4/4 DEV_PLUS +
 59/59 öz-denetim · 0 FP
 
 # GOD MOD SSS TIER — FAZ 2 (v3.1): 70.864-REPO TAM SWEEP
