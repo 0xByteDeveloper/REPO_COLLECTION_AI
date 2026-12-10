@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 00:43:40)
+## Şu anki durum  (güncelleme: 2026-12-10 00:53:52)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 15403 / 60.676 |
+| İşlenen repo | 15913 / 60.676 |
 | Seçim penceresi | 16000 (bu zincir koşusu) |
-| Bulgulu repo | 5170 |
-| Hata (boş/silinmiş) | 116 |
-| Korunan kaynak | 74.1 MB (%80 disk kuralı) |
+| Bulgulu repo | 5205 |
+| Hata (boş/silinmiş) | 165 |
+| Korunan kaynak | 74.2 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | gmh5225/anti-cheat-CSGO |
-| Son koşu zamanı | 2026-12-10 00:43:38 |
+| Son repo | vmmescape/Loader-Source |
+| Son koşu zamanı | 2026-12-10 00:53:50 |
 
 ## Zincir
 
