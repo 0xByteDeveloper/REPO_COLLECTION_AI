@@ -1,11 +1,11 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-10 02:22:54 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 02:32:59 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
-- **Taranan repo:** 8,774 / 70,864 (%12.4)
-- **Bekleyen:** 61,995
+- **Taranan repo:** 8,856 / 70,864 (%12.5)
+- **Bekleyen:** 61,913
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2365 | 2940 | 11 | — | 🔄 koşuyor |
+| P03 | D4-A | 2447 | 2858 | 11 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -41,16 +41,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 17: inen=82/82 (dl:10s ex:76s tara:1588s) | part-toplam: done=1391 empty=0 fail=3 | 8038s`
 - `[P03] dalga 18: inen=82/82 (dl:15s ex:81s tara:1457s) | part-toplam: done=1473 empty=0 fail=3 | 9599s`
+- `[P03] dalga 19: inen=82/82 (dl:10s ex:81s tara:1584s) | part-toplam: done=1555 empty=0 fail=3 | 11282s`
 
 ## Push döngüsü
 
 - `Fast-forward`
 - ` virtualmachine_detect/PROGRESS.md                  |  14 +-`
-- ` virtualmachine_detect/scripts/data/parti1_done.txt | 306 +++++++++++++++++++++`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt | 310 +++++++++++++++++++++`
 - ` .../scripts/data/parti1_status.json                |   2 +-`
-- ` 3 files changed, 314 insertions(+), 8 deletions(-)`
+- ` 3 files changed, 318 insertions(+), 8 deletions(-)`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
