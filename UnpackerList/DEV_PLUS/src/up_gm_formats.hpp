@@ -142,6 +142,25 @@ bool xpack_unpack(const uint8_t* d, size_t n, XpackResult* r = nullptr);
 struct RepkgResult { bool ok = false; std::string detail; size_t entries = 0; };
 bool repkg_detect(const uint8_t* d, size_t n, RepkgResult* r = nullptr);
 
+// ============================================================ RNC (Rob Northen Compression)
+// Kaynak: aybe/RNCUnpacker (rnc.cpp — Simon Tatham, MIT) — P03 el denetimi
+struct RncResult {
+    bool ok = false;
+    int version = 0;              // 1 veya 2
+    uint32_t rawSize = 0;         // BE +4
+    uint32_t packedSize = 0;      // BE +8
+    uint16_t rawCrc = 0;          // BE +12
+    uint16_t packedCrc = 0;       // BE +14
+    uint8_t leeway = 0;           // +16
+    uint8_t chunks = 0;           // +17
+    bool packedCrcValid = false;
+    bool truncated = false;
+    std::string detail;
+};
+bool rnc_detect(const uint8_t* d, size_t n, RncResult* r = nullptr);
+// v1 tam açma (3 Huffman tablosu + LZ77 geri-kopya + çift CRC16)
+bool rnc1_unpack(const uint8_t* input, size_t n, Bytes& out, std::string* err = nullptr);
+
 // ============================================================ VMP statik (notsnakesilent/VMPStatic)
 struct VmpStaticResult {
     bool ok = false;

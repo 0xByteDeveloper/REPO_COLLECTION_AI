@@ -1534,6 +1534,17 @@ static void scanStandalone(const ScanCtx& cx, const std::string& fileName, Adder
         add("OYN", "RenPy derlenmiş betik (.rpyc)", "RPC2", 95,
             "RENPY RPC2 magic + 12-bayt slot tablosu", "unrpyc unrpyc.py:129-137", 0);
 
+    // ---- RNC (Rob Northen Compression) [SRB/OYN] — aybe/RNCUnpacker P03 el denetimi ----
+    {
+        gm::RncResult rr;
+        if (gm::rnc_detect(d, n, &rr)) {
+            add("SRB", "RNC (Rob Northen Compression)",
+                rr.version == 1 ? "RNC v1" : "RNC v2",
+                rr.packedCrcValid ? 96 : 90,
+                rr.detail, "aybe/RNCUnpacker rnc.cpp (Simon Tatham)", 0);
+        }
+    }
+
     // ---- Unity [OYN] — UtinyRipper/Il2CppDumper ----
     if (n >= 8 && (memcmp(d, "UnityFS\0", 8) == 0 || memcmp(d, "UnityRaw\0", 9) == 0 ||
                    memcmp(d, "UnityWeb\0", 9) == 0)) {

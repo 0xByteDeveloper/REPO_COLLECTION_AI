@@ -10,7 +10,7 @@ SRC      := src/parsers.cpp src/entropy.cpp src/sigengine.cpp src/heuristics.cpp
 		src/hardcore.cpp src/tools.cpp src/sss_engine.cpp src/sss_selftest.cpp \
 		src/httpserver.cpp src/web_assets.cpp src/main.cpp
 # GOD MOD SSS TIER (796-depo denetimi): kripto çekirdeği + biçim motorları + tespit
-GM_SRC := src/gm_crypto.cpp src/up_gm_formats.cpp src/up_gm_formats2.cpp src/up_gm_js.cpp src/up_gm_detect.cpp src/up_gm_sweep.cpp
+GM_SRC := src/gm_crypto.cpp src/up_gm_formats.cpp src/up_gm_formats2.cpp src/up_gm_rnc.cpp src/up_gm_js.cpp src/up_gm_detect.cpp src/up_gm_sweep.cpp
 # AVENGERS_PLUS_HARDCORE: 95-depo denetimi modülleri (bulucu da kullanır:
 # analyzer→up_carve, hardcore→aph_forensics/aph_authenticode/aph_floss)
 APH_SRC := src/up_carve.cpp src/aph_forensics.cpp src/aph_authenticode.cpp src/aph_floss.cpp
@@ -54,7 +54,7 @@ clean:
 UP_SRC := src/up_algo.cpp src/up_upx_pe.cpp src/up_upx_elf.cpp src/up_formats.cpp \
 		src/up_engine.cpp src/up_main.cpp src/*.hpp knowledge/*.inc tools/pipe/ziparc.hpp
 # GOD MOD SSS TIER (796-depo denetimi): kripto çekirdeği + biçim motorları + tespit
-GM_SRC := src/gm_crypto.cpp src/up_gm_formats.cpp src/up_gm_formats2.cpp src/up_gm_js.cpp src/up_gm_detect.cpp src/up_gm_sweep.cpp
+GM_SRC := src/gm_crypto.cpp src/up_gm_formats.cpp src/up_gm_formats2.cpp src/up_gm_rnc.cpp src/up_gm_js.cpp src/up_gm_detect.cpp src/up_gm_sweep.cpp
 # (APH_SRC yukarıda tanımlı — analyzer/hardcore bu modülleri çağırır)
 APH_UP_SRC := src/up_crypt.cpp
 

@@ -266,6 +266,28 @@ int main(int argc, char** argv) {
         } else printf("statik çözüm yolu yok (tespit tablosuna bakın)\n");
         return r.ok ? 0 : 1;
     }
+    // RNC (Rob Northen Compression) — aybe/RNCUnpacker P03 el denetimi
+    if (cmd == "rnc" && argc >= 3) {
+        Bytes data;
+        if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
+        gm::RncResult rr;
+        if (!gm::rnc_detect(data.data(), data.size(), &rr)) {
+            printf("RNC imzası yok (RNC\\x01 / RNC\\x02 bekleniyor)\n");
+            return 1;
+        }
+        printf("TESPIT %s — %s\n", rr.version == 1 ? "RNC v1" : "RNC v2", rr.detail.c_str());
+        if (rr.version != 1) { printf("RNC v2 paketleyici algoritması henüz motorda değil (yalnız tespit)\n"); return 0; }
+        Bytes out; std::string err;
+        if (gm::rnc1_unpack(data.data(), data.size(), out, &err)) {
+            printf("AÇILDI: %zu bayt (CRC16 çift doğrulama geçti)\n", out.size());
+            const char* of = (argc >= 5 && std::string(argv[3]) == "-o") ? argv[4] : "/tmp/rnc_out.bin";
+            FILE* f = fopen(of, "wb");
+            if (f) { fwrite(out.data(), 1, out.size(), f); fclose(f); printf("  yazıldı: %s\n", of); }
+            return 0;
+        }
+        printf("AÇMA HATASI: %s\n", err.c_str());
+        return 1;
+    }
     if ((cmd == "bicim" || cmd == "format") && argc >= 3) {
         Bytes data;
         if (!loadFile(argv[2], data)) { fprintf(stderr, "HATA: okunamadı\n"); return 2; }
