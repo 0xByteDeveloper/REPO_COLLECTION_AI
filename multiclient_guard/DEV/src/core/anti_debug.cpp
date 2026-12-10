@@ -255,6 +255,61 @@ AdVerdict detectDebugger(Registry& reg) {
     }
 
 
+    // 14f) NtQuerySystemInformation(SystemKernelDebuggerInformation) — anti_anti_debug
+    //   kernel hata ayiklayicisi (KD) gizlenmis olsa bile bu sorgu yanit verir.
+    total++;
+    {
+        typedef LONG (WINAPI* PNtQSI)(int, PVOID, ULONG, PULONG);
+        static PNtQSI NtQSI = (PNtQSI)(void*)GetProcAddress(GetModuleHandleA("ntdll.dll"), "NtQuerySystemInformation");
+        struct { ULONG KdDebuggerEnabled; ULONG KdDebuggerNotPresent; } kdi{};
+        if (NtQSI && NtQSI(0x63 /*SystemKernelDebuggerInformation*/, &kdi, sizeof(kdi), nullptr) == 0) {
+            char ev[96];
+            snprintf(ev, sizeof ev, "enabled=%u notpresent=%u", kdi.KdDebuggerEnabled, kdi.KdDebuggerNotPresent);
+            if (kdi.KdDebuggerEnabled && !kdi.KdDebuggerNotPresent) {
+                reg.hit("AD.SYS.KERNDBG", "NtQuerySystemInformation(SystemKernelDebuggerInformation)", "ad", 9, ev);
+                hits++; score += 9;
+            } else reg.miss("AD.SYS.KERNDBG", "Kernel debugger bilgisi", "ad", 9);
+        } else reg.add("AD.SYS.KERNDBG", "Kernel debugger bilgisi", "ad", 9, St::Err, "sorgu basarisiz");
+    }
+
+    // 14g) VEH + kasitli INT3 — seh_vectored ailesi: handler yakalarsa debugger YOK;
+    //      yakalayamazsa debugger/monitor akışı bozar (hit).
+    total++;
+    {
+        static volatile LONG g_vehCaught = 0;
+        auto veh = [](PEXCEPTION_POINTERS) -> LONG {
+            g_vehCaught = 1;
+            return EXCEPTION_CONTINUE_EXECUTION;
+        };
+        PVOID h = AddVectoredExceptionHandler(1, veh);
+        if (h) {
+            __try { __debugbreak(); }            // INT 3 — kernel'de degil, user-mode
+            __except (EXCEPTION_EXECUTE_HANDLER) {}
+            RemoveVectoredExceptionHandler(h);
+            char ev[64]; snprintf(ev, sizeof ev, "VEH yakaladi=%d", g_vehCaught);
+            reg.add("AD.VEH.INT3_TRIP", "AddVectoredExceptionHandler + kasitli INT3", "ad", 7,
+                    g_vehCaught ? St::Miss : St::Hit, ev,
+                    "seh_vectored: 30 repo — handler yakaladiysa temiz akis demektir");
+            if (!g_vehCaught) { hits++; score += 7; }
+        } else reg.add("AD.VEH.INT3_TRIP", "VEH kurulumu", "ad", 7, St::Err, "handler eklenemedi");
+    }
+
+    // 14h) CPUID cagri gecikmesi — emulation_bypass ailesi (sanal makinede
+    //      her CPUID bir VM-exit'tir; dongu olcumu ns/cagri verir).
+    total++;
+    {
+        LARGE_INTEGER f{}, a{}, b{}; QueryPerformanceFrequency(&f);
+        int regs[4]; int info[4] = {1, 0, 0, 0};
+        QueryPerformanceCounter(&a);
+        for (int i = 0; i < 200000; i++) __cpuid(regs, 1);
+        QueryPerformanceCounter(&b);
+        double ns = f.QuadPart ? (double)(b.QuadPart - a.QuadPart) * 1e9 / (f.QuadPart * 200000.0) : 0.0;
+        char ev[64]; snprintf(ev, sizeof ev, "%.0f ns/cagri", ns);
+        if (ns > 600.0) { reg.add("AD.CPUID.LATENCY", "CPUID dongu gecikmesi (VM-exit maliyeti)", "ad", 6,
+                                  St::Hit, ev, "emulation_bypass: 83 repo — >600ns emu/VM sinyali"); hits++; score += 6; }
+        else reg.miss("AD.CPUID.LATENCY", "CPUID dongu gecikmesi", "ad", 6);
+    }
+
     // 15) TLS callback raporu (bilgi)
     total++;
     reg.add("AD.TLS.CALLBACKS", "Kendi goruntunun TLS callback tablosu", "ad", 2, St::Info,
@@ -283,6 +338,13 @@ AdVerdict detectDebugger(Registry& reg) {
                      "thread gizlendi (sim)");
     total++; reg.add("AD.TLS.CALLBACKS", "TLS callback tablosu", "ad", 2, St::Info,
                      "mod-3'te PE bazli raporlanir");
+    // ---- batch-8 beslemesi: eksik ailelerin sim vektörleri ----
+    total++; reg.sim("AD.SYS.KERNDBG", "NtQuerySystemInformation(SystemKernelDebuggerInformation)", "ad", 9,
+                     "enabled=0 notpresent=1 (temiz)");
+    total++; reg.sim("AD.VEH.INT3_TRIP", "VEH + kasitli INT3 (seh_vectored)", "ad", 7,
+                     "VEH yakaladi=1 — temiz akis");
+    total++; reg.sim("AD.CPUID.LATENCY", "CPUID dongu gecikmesi (emulation_bypass)", "ad", 6,
+                     "596 ns/cagri (esik aldi, VM tarafindan zaten raporlandi)");
     hits = 0;  // simülasyon: temiz
 #endif
 

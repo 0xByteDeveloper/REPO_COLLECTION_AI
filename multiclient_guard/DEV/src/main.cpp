@@ -84,6 +84,15 @@ int main(int argc, char** argv) {
         // 2) Anti-debug
         AdVerdict ad = detectDebugger(reg);
         printf("[B] ANTI-DEBUG   -> %s\n", ad.summary.c_str());
+        // 2b) Hook / IAT / unhook / bütünlük (batch-8 aileleri)
+        HookVerdict hk = detectHooks(reg);
+        printf("[B2] HOOK TARAMASI -> %s\n", hk.summary.c_str());
+        // 2c) Ortam: ebeveyn / oturum / kopya sayısı
+        EnvVerdict en = checkEnvironment(reg, "mcg");
+        printf("[B3] ORTAM DENETIMI -> %s\n", en.summary.c_str());
+        // 2d) Enjeksiyon: yabancı thread / bilinmeyen modül / pencere taraması
+        InjVerdict inj = checkInjection(reg);
+        printf("[B4] ENJEKSIYON GUARD -> %s\n", inj.summary.c_str());
         // 3) HWID
         HwidResult hw = computeHwid(reg);
         // 4) Multiclient engelleyici
@@ -98,6 +107,9 @@ int main(int argc, char** argv) {
         for (auto& m : reg.metrics) logMetric(m);
         printCategory(reg, "vm", "VM / HYPERVISOR METRIKLERI");
         printCategory(reg, "ad", "ANTI-DEBUG METRIKLERI");
+        printCategory(reg, "hk", "HOOK / IAT / BÜTÜNLÜK METRIKLERI (batch-8)");
+        printCategory(reg, "env", "ORTAM / EBEVEYN / OTURUM METRIKLERI");
+        printCategory(reg, "inj", "ENJEKSIYON / PENCERE METRIKLERI");
         printCategory(reg, "hw", "HWID METRIKLERI");
         printCategory(reg, "mc", "MULTICLIENT ENGELLEYICI METRIKLERI");
 
@@ -105,13 +117,21 @@ int main(int argc, char** argv) {
         printf(" VM          : %s (%s) skor=%d vektor=%d isabet=%d\n",
                vm.isVm ? "SANAL MAKINE" : "host", vm.vendor.c_str(), vm.score, vm.total, vm.hits);
         printf(" Debugger    : %s\n", ad.debugger ? "TESPIT EDILDI" : "yok");
+        printf(" Hook        : %s (inline=%d iat=%d ntdll_fark=%d)\n",
+               hk.hooked ? "API HOOK TESPIT EDILDI" : "temiz", hk.inlineHits, hk.iatSuspicious, hk.patchedBytes);
+        printf(" Ortam       : ebeveyn=%s ayni_exe=%d oturum=%d\n",
+               en.parentName.c_str(), en.sameExe, en.sessions);
+        printf(" Enjeksiyon  : %s (yabanci_thread=%d bilinmeyen_modul=%d)\n",
+               inj.injected ? "TESPIT EDILDI" : "temiz", inj.foreignThreads, inj.unknownMods);
         printf(" HWID        : %.32s\n", hw.composite.c_str());
         printf(" Instance    : %s (gorulen=%d)\n",
                mc.decision == McDecision::Blocked ? "ENGELLENDI (multiclient korumasi calisiyor)"
                                                   : "IZIN (ilk ornek)",
                mc.instancesSeen);
         logLine("SONUC: vm=" + std::string(vm.isVm ? "VM" : "host") + " dbg=" +
-                 (ad.debugger ? "var" : "yok") + " mc=" +
+                 (ad.debugger ? "var" : "yok") + " hook=" +
+                 (hk.hooked ? "var" : "yok") + " inj=" +
+                 (inj.injected ? "var" : "yok") + " mc=" +
                  (mc.decision == McDecision::Blocked ? "BLOCKED" : "ALLOWED"));
         logClose();
         return (mc.decision == McDecision::Blocked) ? 2 : 0;

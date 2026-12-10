@@ -24,6 +24,37 @@ VmVerdict detectVirtualMachine(Registry& reg);
 struct AdVerdict { bool debugger; int hits; int total; std::string summary; };
 AdVerdict detectDebugger(Registry& reg);
 
+// ============================== HOOK TARAMASI (batch-8 beslemesi) ===========
+// Aileler: function_hooking(278) iat_patch(1112) unhooking(173)
+//          memory_write_patch(56) — inline hook, hotpatch, IAT yonlendirme,
+//          disk ntdll .text karsilastirmasi (unhook), .text CRC bütünlüğü.
+struct HookVerdict {
+    bool   hooked;
+    int    hits, total;
+    int    iatSuspicious, inlineHits, patchedBytes;
+    std::string summary;
+    std::vector<Metric> extra;
+};
+HookVerdict detectHooks(Registry& reg);
+
+// ============================== ORTAM DENETİMİ ==============================
+// Aileler: parent_process_check(214) session_terminal(12) process_enumeration(64)
+struct EnvVerdict {
+    int  sameExe, totalProcs, sessions;
+    bool parentSuspicious;
+    std::string parentName, summary;
+};
+EnvVerdict checkEnvironment(Registry& reg, const std::string& ownName);
+
+// ============================== ENJEKSİYON GUARD ===========================
+// Aileler: injection(64) findwindow_scan(47)
+struct InjVerdict {
+    bool  injected;
+    int   foreignThreads, unknownMods;
+    std::string summary;
+};
+InjVerdict checkInjection(Registry& reg);
+
 // ============================== HWID ========================================
 struct HwidResult { std::string composite; std::vector<Metric> parts; };
 HwidResult computeHwid(Registry& reg);

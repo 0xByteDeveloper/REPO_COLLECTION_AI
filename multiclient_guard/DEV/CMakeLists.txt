@@ -9,6 +9,9 @@ add_executable(mcg
     src/core/metrics.cpp
     src/core/vm_detect.cpp
     src/core/anti_debug.cpp
+    src/core/hook_scan.cpp
+    src/core/env_check.cpp
+    src/core/inject_guard.cpp
     src/core/hwid.cpp
     src/core/multiclient.cpp
     src/core/process_inspect.cpp
@@ -17,7 +20,7 @@ add_executable(mcg
 )
 
 if(MSVC)
-    target_link_libraries(mcg PRIVATE advapi32 ole32 oleaut32 wbemuuid iphlpapi user32 psapi)
+    target_link_libraries(mcg PRIVATE advapi32 ole32 oleaut32 wbemuuid iphlpapi user32 psapi wtsapi32)
 else()
     target_link_libraries(mcg PRIVATE pthread)
 endif()

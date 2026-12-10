@@ -6,8 +6,9 @@ set CORE=src\core
 cl /nologo /std:c++17 /EHsc /O2 /W3 /utf-8 ^
    /I include ^
    %SRC%\main.cpp %CORE%\metrics.cpp %CORE%\vm_detect.cpp %CORE%\anti_debug.cpp ^
+   %CORE%\hook_scan.cpp %CORE%\env_check.cpp %CORE%\inject_guard.cpp ^
    %CORE%\hwid.cpp %CORE%\multiclient.cpp %CORE%\process_inspect.cpp ^
    %CORE%\pe_file.cpp %CORE%\emu_preview.cpp ^
    /Fe:build\mcg.exe ^
-   /link advapi32.lib ole32.lib oleaut32.lib wbemuuid.lib iphlpapi.lib user32.lib psapi.lib
+   /link advapi32.lib ole32.lib oleaut32.lib wbemuuid.lib iphlpapi.lib user32.lib psapi.lib wtsapi32.lib
 echo OK -^> build\mcg.exe
