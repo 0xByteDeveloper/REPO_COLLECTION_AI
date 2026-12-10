@@ -1,14 +1,14 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 4923
+//Kaynak: data/parti1_findings.jsonl | repo: 5247
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
     "HARDWARE\\DESCRIPTION\\System\\BIOS",
-    "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
     "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
+    "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
+    "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
     "SYSTEM\\ControlSet001\\Services\\VBoxMouse",
-    "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "SYSTEM\\ControlSet001\\Services\\VBoxGuest",
     "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS",
@@ -76,7 +76,8 @@ static const char* gParti1RegistryKeys[] = {
     "SYSTEM\\CurrentControlSet\\Services\\virtio serial",
     "HARDWARE\\DESCRIPTION\\System\\(SystemBiosVersion",
     "HARDWARE\\DESCRIPTION\\System\\BIOS -Name SystemManufacturer",
-    "HKEY_LOCAL_MACHINE\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor"
+    "HKEY_LOCAL_MACHINE\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor",
+    "SOFTWARE\\Oracle\\Virt"
 };
 
 static const char* gParti1ArtifactFiles[] = {
@@ -88,25 +89,27 @@ static const char* gParti1ArtifactFiles[] = {
     "VBoxSF.sys",
     "vmmouse.sys",
     "vmwaretray.exe",
-    "vmwareuser.exe",
     "vmci.sys",
+    "vmwareuser.exe",
     "xenservice.exe",
-    "vmware.exe",
     "VBoxVideo.sys",
+    "vmware.exe",
     "prl_tools.exe",
+    "VMwareService.exe",
     "vmsrvc.exe",
     "vmacthlp.exe",
     "prl_cc.exe",
-    "VMwareService.exe",
     "vmhgfs.sys",
     "vboxdrv.sys",
-    "vboxmrxnp.dll",
-    "vmusrvc.exe",
-    "vboxogl.dll",
-    "vboxdisp.dll",
     "VBoxHook.dll",
-    "vboxsup.sys",
+    "vboxmrxnp.dll",
+    "vmmousever.dll",
+    "vmusrvc.exe",
+    "vboxdisp.dll",
     "vm3dservice.exe",
+    "vboxogl.dll",
+    "vboxsup.sys",
+    "VBoxSF.dll",
     "VBoxDrvInst.exe",
     "vmhgfs.dll",
     "vmGuestLib.dll",
@@ -115,11 +118,9 @@ static const char* gParti1ArtifactFiles[] = {
     "VBoxControl.exe",
     "vmwaretrat.exe",
     "vmdetect.exe",
-    "vmmousever.dll",
     "vboxoglpassthroughspu.dll",
     "vmscsi.sys",
     "vmmemctl.sys",
-    "VBoxSF.dll",
     "prlcc_.exe",
     "vmrun.exe",
     "vboxguest.exe",
@@ -166,12 +167,13 @@ static const char* gParti1MacPrefixes[] = {
     "00:0C:29",
     "AA:BB:CC",
     "C0:FF:EE",
+    "64:00:6A",
+    "08:00:27",
     "20:3B:97",
     "5B:0D:D3",
     "E0:61:28",
     "59:5E:96",
     "00:25:86",
-    "08:00:27",
     "00:00:0C",
     "70:F1:A1",
     "00:01:00",
@@ -184,9 +186,9 @@ static const char* gParti1DiskModels[] = {
     "QEMU HARDDISK",
     "VBOX HARDDISK",
     "VMware Virtual Platform",
+    "QEMU DVD-ROM",
     "VMware Virtual Disk",
     "virtio disk",
-    "QEMU DVD-ROM",
     "VMware Virtual USB CCID",
     "VMwareVirtualPlatform",
     "VMware Player or VirtualBox",
@@ -252,17 +254,19 @@ static const char* gParti1DiskModels[] = {
     "virtio-blk disks and",
     "VirtualBox_",
     "VMware disk has snapshots",
-    "VirtIO Thread for disk images"
+    "VirtIO Thread for disk images",
+    "Virtualbox",
+    "virtio disk name"
 };
 
 static const char* gParti1VendorStrings[] = {
     "Microsoft Hv",
-    "VMwareVMware",
     "KVMKVMKVM",
+    "VMwareVMware",
     "VBoxVBoxVBox",
     "XenVMMXenVMM",
-    "prl hyperv",
     "TCGTCGTCGTCG",
+    "prl hyperv",
     "lrpepyh vr",
     "prl hypervisor"
 };
@@ -308,4 +312,4 @@ static const char* gParti1WmiClasses[] = {
     "Win32_VideoCon"
 };
 
-static constexpr int gParti1Counts[7] = {74,63,10,19,72,9,38};
+static constexpr int gParti1Counts[7] = {75,63,10,20,74,9,38};

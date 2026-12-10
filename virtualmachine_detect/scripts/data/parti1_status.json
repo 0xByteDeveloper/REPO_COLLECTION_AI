@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 16000, "processed_new": 1915, "errors": 165, "repos_with_findings": 284, "done_total": 15915, "kept_bytes": 3706857, "keep_budget": 3583318425, "last_repo": "xshaun/arp-spoof", "ts": 1796864033.2961473}
+{"parti": 1, "selected": 16000, "processed_new": 2000, "errors": 165, "repos_with_findings": 324, "done_total": 16000, "kept_bytes": 4038612, "keep_budget": 3583318425, "last_repo": "openwrt/procd", "ts": 1796864193.1830375}
