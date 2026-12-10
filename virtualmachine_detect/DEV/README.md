@@ -101,6 +101,7 @@ vmd_realpc rollback <vmx>          # D5-6 geri alma
 vmd_realpc audit <vmx>             # D5-6 denetim tablosu
 vmd_realpc rampatch <vmx>          # Katman 2 (canlı vmware-vmx gerekir)
 vmd_realpc guestfix [proc]         # Katman 3 (vmtoolsd vekili)
+vmd_realpc ssn [proc]               # vekil ntdll export + Nt* SSN cozum tablosu
 vmd_realpc metrics <vmx>           # D5-5 skor paneli
 vmd_realpc selftest                # taşınabilir katman-1 testleri (Linux CI kapsamı)
 ```

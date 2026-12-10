@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 10:43:26)
+## Şu anki durum  (güncelleme: 2026-12-10 10:53:32)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 19616 / 60.676 |
+| İşlenen repo | 19940 / 60.676 |
 | Seçim penceresi | 20000 (bu zincir koşusu) |
-| Bulgulu repo | 6959 |
-| Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 81.3 MB (%80 disk kuralı) |
+| Bulgulu repo | 7115 |
+| Hata (boş/silinmiş) | 3 |
+| Korunan kaynak | 82.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | geerlingguy/ansible-role-packer_rhel |
-| Son koşu zamanı | 2026-12-10 10:43:26 |
+| Son repo | crytic/awesome-ethereum-security |
+| Son koşu zamanı | 2026-12-10 10:53:31 |
 
 ## Zincir
 

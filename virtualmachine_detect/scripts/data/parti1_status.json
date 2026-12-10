@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 20000, "processed_new": 733, "errors": 3, "repos_with_findings": 314, "done_total": 19710, "kept_bytes": 4548982, "keep_budget": 1289080012, "last_repo": "regaan/sqlmap-tamper-collection", "ts": 1796899584.4854965}
+{"parti": 1, "selected": 20000, "processed_new": 964, "errors": 3, "repos_with_findings": 422, "done_total": 19941, "kept_bytes": 5610815, "keep_budget": 1289080012, "last_repo": "aind-containers/aind", "ts": 1796900012.5192971}
