@@ -28,7 +28,7 @@ static int usage() {
     std::puts("  audit <vmx>                 katman-1 denetim tablosu");
     std::puts("  rampatch <vmx> [--vmem f]   Katman 2: SMBIOS/KSD/ACPI RAM yamasi");
     std::puts("  guestfix [proc]             Katman 3: vekil C2 (vmtoolsd oncelikli)");
-    std::puts("  metrics <vmx>               D5-5 skor paneli");
+    std::puts("  metrics <vmx> [--guest u p]    D5-5 skor paneli (+konuk-içi ölçüm)");
     std::puts("  selftest                    tasinabilir katman-1 testleri");
     return 1;
 }
@@ -135,7 +135,7 @@ static int cmd_guestfix(const char* proc) {
     return r.threadFound ? 0 : 2;
 }
 
-static int cmd_metrics(const std::wstring& vmx) {
+static int cmd_metrics(const std::wstring& vmx, const char* guser, const char* gpass) {
     // D5-5: katman-1 denetimi + RAM ölçümleri → skor paneli
     std::string text;
     FILE* f = nullptr; _wfopen_s(&f, vmx.c_str(), L"rb");
@@ -162,6 +162,29 @@ static int cmd_metrics(const std::wstring& vmx) {
         MetricRow m; m.name = "KSD (RAM)"; m.channel = "katman2";
         m.before = m.after = "motor kapali"; m.pass = false;
         score_add_row(p, m);
+    }
+    // D5-2: KONUK-İÇİ ÖLÇÜM (vmrun Tools RPC — VMware Tools kuruluysa)
+    if (guser && gpass) {
+        struct { const char* name; const char* cmd; } probes[] = {
+            {"BIOS (reg BIOS)",       "reg query HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS /v BIOSVersion"},
+            {"SMBIOS Serial",        "cmd /c wmic bios get SerialNumber"},
+            {"MAC (getmac)",         "cmd /c getmac"},
+            {"Üretici (CS)",         "cmd /c wmic cs get Manufacturer"},
+        };
+        for (auto& pr : probes) {
+            VmrunResult r = x1_guest_exec(vmx, guser, gpass, pr.cmd);
+            MetricRow m; m.name = pr.name; m.channel = "katman2+3";
+            // vmrun çıktısını özetle (ilk anlamlı satır)
+            std::string out = r.output;
+            // satırları düzleştir: ilk 200 bayt
+            if (out.size() > 200) out = out.substr(0, 200) + "...";
+            bool vmSig = guest_output_has_vm_signature(r.output);
+            m.before = vmSig ? "VM deseni VAR" : "temiz";
+            m.after = "gercek-PC deseni";
+            m.pass = r.ok && !vmSig;
+            score_add_row(p, m);
+            std::printf("[konuk] %s → %s\n", pr.name, out.empty() ? "(cikti yok)" : out.substr(0, 120).c_str());
+        }
     }
     std::puts(score_render(p).c_str());
     return p.allPassed ? 0 : 2;
@@ -317,7 +340,11 @@ int realpc_main(int argc, char** argv) {
     }
     if (!std::strcmp(cmd, "metrics") && argc >= 3) {
         std::wstring vmx(argv[2], argv[2] + std::strlen(argv[2]));
-        return cmd_metrics(vmx);
+        // --guest <user> <pass>: konuk-içi ölçüm (D5-2)
+        const char* gu = nullptr, * gp = nullptr;
+        for (int i = 3; i + 2 <= argc; ++i)
+            if (!std::strcmp(argv[i], "--guest")) { gu = argv[i + 1]; gp = argv[i + 2]; break; }
+        return cmd_metrics(vmx, gu, gp);
     }
 #else
     if (!std::strcmp(cmd, "inv") || !std::strcmp(cmd, "power") ||

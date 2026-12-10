@@ -578,6 +578,38 @@ VmrunResult x1_power(const std::wstring& vmxPath, PowerVerb verb) {
     return r;
 }
 
+// Konuk-içi komut çalıştır (D5-2 ölçüm kanalı — vmrun Tools RPC):
+//   vmrun -T ws -gu <user> -gp <pass> runProgramInGuest <vmx> <cmd>
+// BENIOKU notu: vmtoolsd vekili vmrun RPC'de uyanır (vekil sırasının 1. sırası).
+VmrunResult x1_guest_exec(const std::wstring& vmxPath, const char* user,
+                                 const char* pass, const char* cmd) {
+    char args[4096];
+    std::string vmxA(vmxPath.begin(), vmxPath.end());
+    _snprintf_s(args, _TRUNCATE,
+                "-T ws -gu %s -gp %s runProgramInGuest \"%s\" \"%s\"",
+                user, pass, vmxA.c_str(), cmd);
+    VmrunResult r;
+    r.ok = vmrun_exec(args, r.output, &r.exitCode, &r.timedOut);
+    return r;
+}
+
+// Konuk çıktısında VM deseni taraması (katmanlar kapalıysa temiz döner).
+// Desenler: imza motorunun 17 ailesinden en sık kanıtlanan konuk-tarafı izler.
+bool guest_output_has_vm_signature(const std::string& out) {
+    static const char* kSigs[] = {
+        "VMware", "vmware", "VMW",                 // SMBIOS/BIOS/CPUID vendor
+        "VirtualBox", "VBOX", "innotek",
+        "Parallels", "QEMU", "GenuineQemu", "KVM",
+        "Xen", "Hyper-V", "Virtual Machine",
+        "0x56 0x4d 0x00",                          // 'VMware' bayt deseni
+        "S3 Trio", "Boxvga", "SVGA3D",              // video adapter
+        "VMW_svga", "vmxnet", "vmx_svga", "VMMEMCTL"// sürücü/hizmet kalıntıları
+    };
+    for (const char* s : kSigs)
+        if (out.find(s) != std::string::npos) return true;
+    return false;
+}
+
 // ================================================================== D5-3: rampatch
 // Tarama-yama-doğrula döngüsü (Katman 2). Çapalar: SMBIOS _SM3_/_DMI_, ACPI OEM.
 // KSD sabit VA 0xFFFFF78000000000 — DTB ile yaz.

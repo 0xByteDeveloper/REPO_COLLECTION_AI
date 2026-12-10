@@ -171,6 +171,11 @@ bool vg_write_virt(uint64_t dtb, uint64_t va, const void* buf, uint32_t len);
 std::vector<VmEntry> x1_inventory(std::string* err = nullptr);
 VmrunResult x1_power(const std::wstring& vmxPath, PowerVerb verb);
 
+// D5-2: konuk-içi ölçüm (vmrun Tools RPC: runProgramInGuest) + VM-deseni taraması.
+VmrunResult x1_guest_exec(const std::wstring& vmxPath, const char* user,
+                          const char* pass, const char* cmd);
+bool guest_output_has_vm_signature(const std::string& out);
+
 // Katman 2 (D5-3): tarama-yama-doğrula döngüsü
 struct RamPatchHit {
     std::string anchor;     // "_SM3_/_DMI_", "KSD", "regf", "ACPI OEM"
