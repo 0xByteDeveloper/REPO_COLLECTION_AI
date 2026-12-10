@@ -89,6 +89,56 @@ int main() {
               "Mod4: tam-geçiş yokken TUM METRIKLER satırı YOK");
     }
 
+    // ---- Mod 4 / guestfix v2: vekil C2 kabuğu (kayıt-yama) yapısal doğrulama ----
+    {
+        // kabuğu inşa et (taşınabilir inşacı — Windows'ta cave'a yazılır)
+        const wchar_t* kPath = L"\\Registry\\Machine\\HARDWARE\\DESCRIPTION\\System\\BIOS";
+        const wchar_t* kName = L"SystemBiosVersion";
+        const wchar_t* kData = L"Dell Inc.";
+        auto S = vmd::realpc::guestfix_build_regshell(
+            0x25, 0x117, 0x19, kPath, kName, kData);
+        const auto& b = S.bytes;
+        CHECK(b.size() > 128 && b.size() < 0x110,
+              "Mod4-kabuk: boyut mağara sınırı içinde (<0x110)");
+        // prologue: push rbx; push rbp; sub rsp,0xB8
+        CHECK(b[0] == 0x53 && b[1] == 0x55 && b[2] == 0x48 && b[3] == 0x83,
+              "Mod4-kabuk: prologue (parite + yerel alan)");
+        // 3 syscall (NtOpenKey/NtSetValueKey/NtClose)
+        int nSys = 0;
+        for (size_t i = 0; i + 1 < b.size(); ++i)
+            if (b[i] == 0x0F && b[i + 1] == 0x05) ++nSys;
+        CHECK(nSys == 3, "Mod4-kabuk: tam 3 syscall (SSN'ler gömülü)");
+        // epilogue: add rsp,0xB8; pop rbp; pop rbx; ret — son 7 bayt
+        CHECK(b[b.size() - 7] == 0x48 && b[b.size() - 6] == 0x83 &&
+              b[b.size() - 5] == 0xC4 && b[b.size() - 4] == 0xB8 &&
+              b[b.size() - 3] == 0x5D && b[b.size() - 2] == 0x5B &&
+              b[b.size() - 1] == 0xC3,
+              "Mod4-kabuk: epilogue (yığın paritesi + özgün dönüş)");
+        // SSN'ler gerçekten gömülü mü: B8 25 00 00 00 / B8 17 01 00 00 / B8 19 00 00 00
+        bool ssnOk = false;
+        for (size_t i = 0; i + 4 < b.size(); ++i)
+            if (b[i] == 0xB8 && b[i + 1] == 0x25 && b[i + 2] == 0) { ssnOk = true; break; }
+        CHECK(ssnOk, "Mod4-kabuk: NtOpenKey SSN (mov eax, 0x25) gömülü");
+        // gömülü UTF-16LE veri: kName dizisi kabuğun sonunda bulunmalı
+        std::string name16;
+        for (size_t i = 0; kName[i]; ++i) {
+            name16.push_back((char)kName[i]); name16.push_back('\0');
+        }
+        std::string allBytes((const char*)b.data(), b.size());
+        CHECK(allBytes.find(name16) != std::string::npos,
+              "Mod4-kabuk: valueName UTF-16LE gömülü (RIP-göreli erişilir)");
+        // js güvenlik dalı: 7C <disp> — disp, epilogue'a işaret etmeli
+        bool jsOk = false;
+        for (size_t i = 0; i + 1 < b.size(); ++i) {
+            if (b[i] == 0x7C) {
+                int8_t disp = (int8_t)b[i + 1];
+                size_t target = i + 2 + (size_t)disp;
+                if (target + 7 == b.size()) { jsOk = true; break; }  // epilogue (son 7 bayt)
+            }
+        }
+        CHECK(jsOk, "Mod4-kabuk: NtOpenKey hatası → js ile temiz çıkış");
+    }
+
     std::printf("\nsonuç: %d hata | skor=%.3f karar=%s aile_kanıtı=%d\n",
                 g_fail, rep.score, vmd::verdict_name(rep.verdict), rep.families_hit);
     return g_fail == 0 ? 0 : 1;

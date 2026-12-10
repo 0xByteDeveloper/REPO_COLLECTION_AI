@@ -229,6 +229,15 @@ bool guestfix_ssn_report(const std::wstring& processName, const char** want,
 
 #endif  // VMD_OS_WINDOWS
 
+// ------------------------------------------------------------------ kabuk inşası (taşınabilir)
+// Vekil C2 kayıt-yama kabuğu (guestfix.cpp Katman-3'ün yükü): NtOpenKey →
+// NtSetValueKey(REG_SZ) → NtClose; SSN'ler canlı çözümlenir, sabit gömme yok.
+// RIP-göreli gömülü veri; yığın paritesi korunur; ret = özgün dönüş adresi.
+struct ShellLayout { std::vector<uint8_t> bytes; };
+ShellLayout guestfix_build_regshell(uint32_t ssnOpenKey, uint32_t ssnSetValueKey,
+                                    uint32_t ssnClose, const wchar_t* keyPath,
+                                    const wchar_t* valueName, const wchar_t* valueData);
+
 // ------------------------------------------------------------------ konsol front-end
 // src/dispatch/realpc_main.cpp kullanır; Linux'ta kısıtlı komut seti kalır.
 int realpc_main(int argc, char** argv);
