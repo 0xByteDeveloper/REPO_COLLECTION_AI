@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<title>izleyiciFinder — Kan Emici Tarayıcı · Kapatan · Canlı İzleme</title>
+<title>izleyiciFinder — Kan Emici Tarayıcı · Kapatan · Canlı İzleme · Geniş Optimizer</title>
 <style>
   :root{
     --bg:#0a0e14; --panel:#0d1117; --card:#11161d; --line:#30363d;
@@ -92,6 +92,32 @@
   .anahtar.on .top{background:#5c1d1f;border-color:var(--red)}
   .anahtar.on .top::after{left:19px;background:var(--red)}
   .anahtar.on{color:var(--red);font-weight:700}
+  /* ---- 4 · GENİŞ OPTİMIZER (winutil tarzı geniş menü) ---- */
+  .optcips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+  .optcips button{background:#21262d;color:var(--txt);border:1px solid var(--line);border-radius:16px;
+    padding:5px 13px;font-size:12px;cursor:pointer;font-weight:600}
+  .optcips button.on{background:#1f6feb;border-color:#1f6feb;color:#fff}
+  .optcips button .s{color:var(--mut);font-weight:400;margin-left:5px}
+  .optcips button.on .s{color:#cfe3ff}
+  .optgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:8px;margin:10px 0;
+    max-height:620px;overflow-y:auto;padding:2px}
+  .optkutu{border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:var(--card);
+    cursor:pointer;position:relative;transition:border-color .15s}
+  .optkutu:hover{border-color:#58a6ff66}
+  .optkutu.on{border-color:var(--red);box-shadow:0 0 0 1px #f8514933 inset}
+  .optkutu .ust{display:flex;gap:8px;align-items:flex-start}
+  .optkutu input[type=checkbox]{margin-top:3px;flex:none}
+  .optkutu .ad{font-size:13px;font-weight:700;line-height:1.35}
+  .optkutu .acik{font-size:11.5px;color:var(--mut);line-height:1.45;margin-top:4px}
+  .optkutu .alt{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px;align-items:center}
+  .optrozet{font-size:10px;font-weight:800;border-radius:4px;padding:1px 7px;border:1px solid var(--line);background:#21262d;color:var(--mut)}
+  .optrozet.oneri{color:#7ee787;border-color:#1f4d2a}
+  .optrozet.risk-orta{color:var(--amber);border-color:#4a3a12}
+  .optrozet.risk-yuksek{color:var(--red);border-color:#5c1d1f}
+  .optrozet.dur-uygulanmis{color:var(--green);border-color:#1f4d2a}
+  .optrozet.dur-acik{color:var(--red);border-color:#5c1d1f}
+  .optrozet.kaynak{color:var(--blue);border-color:#1f3a5f;font-weight:600}
+  .optrozet.aktif{background:#1f6feb33;border-color:#1f6feb;color:#cfe3ff}
   .uyari{border:1px solid var(--amber);background:#161309;color:var(--amber);border-radius:8px;padding:10px 14px;font-size:13px;margin:10px 0}
   .bilgi-not{border:1px solid #1f3a5f;background:#0f1620;color:var(--blue);border-radius:8px;padding:10px 14px;font-size:13px;margin:10px 0}
   .sonuc-ok{color:var(--green);font-family:var(--mono);font-size:12px}
@@ -117,6 +143,7 @@
   <button id="tab-tarayici" class="on"><span class="num">1</span>KAN EMİCİLERİ TARAYICI</button>
   <button id="tab-kapatan"><span class="num">2</span>KAN EMİCİLERİ KAPATAN</button>
   <button id="tab-canli"><span class="num">3</span>CANLI İZLEME</button>
+  <button id="tab-optimizer"><span class="num">4</span>GENİŞ OPTİMIZER</button>
 </nav>
 
 <main>
@@ -291,6 +318,49 @@
     <div class="durumsatiri" id="canliLogDurum"></div>
   </div>
 </section>
+
+<!-- ============================ 4 · GENİŞ OPTİMIZER ============================ -->
+<section id="s-optimizer" class="modul">
+  <div class="bilgi-not"><b>winutil Optimizer tarzı GENİŞ MENÜ:</b> 70+ ince ayarı
+  <b>aynı ekranda</b> görürsün — kategori çipleriyle süz, ara, kutuları işaretle,
+  PLAN ÖNİZLE → UYGULA (veya GERİ AL). Her kutu: canlı <b>durum</b>
+  (<span style="color:var(--green)">UYGULANMIŞ</span> / <span style="color:var(--red)">AÇIK</span> / ?),
+  ★ önerilen, risk ve kaynak (211.351 repo kanıtı). Sürücü &amp; Donanım kategorisi
+  NVIDIA · Intel · Logitech · Razer · SteelSeries · Corsair · AMD donanım telemetrisini kapsar.</div>
+
+  <div class="satir">
+    <button class="ikincil" id="btnOptYenile">DURUMU YENİLE</button>
+    <button class="ikincil" id="btnOptOnerilen">★ ÖNERİLENLERİ SEÇ</button>
+    <button class="ikincil" id="btnOptTemizle">SEÇİMİ TEMİZLE</button>
+    <input type="text" id="optAra" placeholder="ince ayar ara: nvidia, telemetry, update, gizlilik…" style="min-width:230px">
+    <span class="dus" id="optDurum"></span>
+  </div>
+
+  <div class="optcips" id="optCips"></div>
+
+  <div class="grid" style="margin-top:6px">
+    <div class="stat"><span>TOPLAM İNCE AYAR</span><b id="o-top">–</b></div>
+    <div class="stat tem"><span>UYGULANMIŞ</span><b id="o-uyg">–</b></div>
+    <div class="stat kan"><span>AÇIK (UYGULANABİLİR)</span><b id="o-acik">–</b></div>
+    <div class="stat sup"><span>ÖNERİLEN ★</span><b id="o-oneri">–</b></div>
+    <div class="stat"><span>SEÇİLİ</span><b id="o-sec">0</b></div>
+  </div>
+
+  <div class="optgrid" id="optGrid"></div>
+
+  <div class="secimbar">
+    <span class="bilgi" id="optSecimBilgi">0 ince ayar seçili</span>
+    <button class="ikincil" id="btnOptPlan">PLAN ÖNİZLEME (--dry)</button>
+    <button class="ikincil" id="btnOptGerial">SEÇİLENLERİ GERİ AL</button>
+    <button class="ana" id="btnOptUygula">SEÇİLENLERİ UYGULA</button>
+  </div>
+
+  <div class="panelkutu" id="optPlanKutu" style="display:none">
+    <h2>Optimizer planı</h2>
+    <div class="durumsatiri" id="optPlanDurum"></div>
+    <div id="optPlanListe"></div>
+  </div>
+</section>
 </main>
 
 <footer>
@@ -328,6 +398,7 @@ function tabAc(ad){
   $("s-"+ad).classList.add("on"); $("tab-"+ad).classList.add("on");
   if(ad==="kapatan") kapatanKontrol();
   if(ad==="canli") canliSekmeAc();
+  if(ad==="optimizer"&&!optVeri) optimizerYukle();
 }
 async function canliSekmeAc(){   // motor sunucuda çalışıyorsa akışı otomatik bağla
   const r=await api("/api/canli/olaylar?son=0");
@@ -337,6 +408,7 @@ async function canliSekmeAc(){   // motor sunucuda çalışıyorsa akışı otom
 $("tab-tarayici").onclick=()=>tabAc("tarayici");
 $("tab-kapatan").onclick=()=>tabAc("kapatan");
 $("tab-canli").onclick=()=>tabAc("canli");
+$("tab-optimizer").onclick=()=>tabAc("optimizer");
 
 /* ---------------- başlık / durum ---------------- */
 async function basligiYenile(){
@@ -550,6 +622,108 @@ async function kapatGonder(uygula){
 }
 $("btnPlan").onclick=()=>kapatGonder(false);
 $("btnUygula").onclick=()=>kapatGonder(true);
+
+/* ---------------- 4 · GENİŞ OPTİMIZER ---------------- */
+let optVeri=null, optKat="", optSec=new Set();
+async function optimizerYukle(){
+  $("optDurum").innerHTML='<span class="spinner"></span>durum okunuyor…';
+  try{
+    optVeri=await api("/api/optimizer");
+    $("optDurum").innerHTML="kaynak: <b>"+esc(optVeri.kaynak)+"</b>";
+    optCiz();
+  }catch(e){ $("optDurum").textContent="yüklenemedi: "+e; }
+}
+$("btnOptYenile").onclick=optimizerYukle;
+
+function optCipsCiz(){
+  const a=$("optCips"); a.innerHTML="";
+  const k=optVeri.kategoriler||{};
+  const hepsi=document.createElement("button");
+  hepsi.textContent="TÜMÜ"; hepsi.className=optKat===""?"on":"";
+  hepsi.innerHTML="TÜMÜ <span class='s'>"+fmt(optVeri.toplam)+"</span>";
+  hepsi.onclick=()=>{optKat="";optCiz();};
+  a.appendChild(hepsi);
+  for(const [ad,sayi] of Object.entries(k)){
+    const b=document.createElement("button");
+    b.className=optKat===ad?"on":"";
+    b.innerHTML=esc(ad)+" <span class='s'>"+fmt(sayi)+"</span>";
+    b.onclick=()=>{optKat=optKat===ad?"":ad;optCiz();};
+    a.appendChild(b);
+  }
+}
+
+function optKutuCiz(t){
+  const sec=optSec.has(t.id);
+  const dur=t.durum==="uygulanmis"?"<span class='optrozet dur-uygulanmis'>UYGULANMIŞ ✓</span>"
+           :t.durum==="acik"?"<span class='optrozet dur-acik'>AÇIK — kan emiyor</span>"
+           :"<span class='optrozet'>? bilinmiyor</span>";
+  const risk=t.risk?"<span class='optrozet risk-"+(t.risk==="yüksek"?"yuksek":t.risk==="orta"?"orta":"") +"'>risk: "+esc(t.risk)+"</span>":"";
+  const oneri=t.onerilen?"<span class='optrozet oneri'>★ önerilen</span>":"";
+  const gerial=t.geri_al_var?"<span class='optrozet'>geri al var</span>":"";
+  return `<div class="optkutu${sec?" on":""}" data-id="${esc(t.id)}">
+    <div class="ust"><input type="checkbox" ${sec?"checked":""}>
+      <div><div class="ad">${esc(t.ad)}</div>
+      <div class="acik">${esc(t.aciklama)}</div></div></div>
+    <div class="alt">${dur}${oneri}${risk}${gerial}
+      <span class='optrozet kaynak'>${esc(t.kaynak)}</span></div>
+  </div>`;
+}
+
+function optCiz(){
+  if(!optVeri) return;
+  optCipsCiz();
+  const ara=$("optAra").value.trim().toLowerCase();
+  const liste=optVeri.tweaks.filter(t=>
+    (!optKat||t.kategori===optKat)&&
+    (!ara||(t.ad+" "+t.aciklama+" "+t.kategori).toLowerCase().includes(ara)));
+  $("optGrid").innerHTML=liste.map(optKutuCiz).join("")||'<div class="dus" style="padding:14px">— eşleşen ince ayar yok —</div>';
+  for(const kutu of document.querySelectorAll("#optGrid .optkutu")){
+    kutu.onclick=e=>{ const id=kutu.dataset.id;
+      if(e.target.tagName==="INPUT") return;
+      optSec.has(id)?optSec.delete(id):optSec.add(id); optCiz(); };
+    kutu.querySelector("input").onclick=e=>{ const id=kutu.dataset.id;
+      e.target.checked?optSec.add(id):optSec.delete(id); kutu.classList.toggle("on",e.target.checked); optSayilar(); };
+  }
+  optSayilar();
+}
+function optSayilar(){
+  const t=optVeri.tweaks;
+  $("o-top").textContent=fmt(t.length);
+  $("o-uyg").textContent=fmt(t.filter(x=>x.durum==="uygulanmis").length);
+  $("o-acik").textContent=fmt(t.filter(x=>x.durum==="acik").length);
+  $("o-oneri").textContent=fmt(t.filter(x=>x.onerilen).length);
+  $("o-sec").textContent=fmt(optSec.size);
+  $("optSecimBilgi").textContent=fmt(optSec.size)+" ince ayar seçili";
+}
+let optAraZ=0;
+$("optAra").oninput=()=>{clearTimeout(optAraZ);optAraZ=setTimeout(optCiz,300);};
+$("btnOptOnerilen").onclick=()=>{
+  for(const t of optVeri.tweaks) if(t.onerilen) optSec.add(t.id);
+  optCiz();
+};
+$("btnOptTemizle").onclick=()=>{optSec.clear();optCiz();};
+
+async function optGonder(uygula,geriAl){
+  if(!optSec.size){alert("Önce ince ayar seç.");return;}
+  const ids=[...optSec];
+  if(uygula&&!confirm((geriAl?"GERİ ALINACAK\n":"UYGULANACAK\n")+ids.length+" ince ayar.\nEmin misin?"))return;
+  $("optPlanDurum").innerHTML='<span class="spinner"></span>plan üretiliyor…';
+  const r=await api("/api/optimizer/uygula",{ids,uygula,geri_al:geriAl});
+  $("optPlanKutu").style.display="block";
+  $("optPlanDurum").innerHTML="<b>"+r.plan_adim+" adım</b>"+(r.uygulandi
+    ?" — UYGULANDI: "+r.uygulanan+" ok · "+r.hata+" hata"
+    :" — önizleme (uygula için onayla)")+(r.not?"<br><span class='kucuk'>"+esc(r.not)+"</span>":"");
+  let h='<table><tr><th>Tür</th><th>Komut</th><th>Açıklama</th><th>Sonuç</th></tr>';
+  for(const p of r.plan)
+    h+=`<tr><td class="dus">${esc(p.tur)}</td><td><code>${esc(p.komut).slice(0,150)}</code></td>
+      <td class="kucuk dus">${esc(p.aciklama).slice(0,150)}</td>
+      <td>${p.tamam===undefined?"":(p.tamam?'<span class="sonuc-ok">OK</span>':'<span class="sonuc-hata">HATA</span>')}</td></tr>`;
+  $("optPlanListe").innerHTML=h+"</table>";
+  if(r.uygulandi) optimizerYukle();
+}
+$("btnOptPlan").onclick=()=>optGonder(false,false);
+$("btnOptUygula").onclick=()=>optGonder(true,false);
+$("btnOptGerial").onclick=()=>optGonder(true,true);
 
 /* ---------------- 3 · güncelleme radarı ---------------- */
 async function radarYenile(){

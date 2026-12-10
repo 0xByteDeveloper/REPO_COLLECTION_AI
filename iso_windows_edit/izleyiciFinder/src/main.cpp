@@ -10,7 +10,8 @@ static void print_version() {
               << "\n" << CODENAME << " · tek ikili · gömülü bilgi bankası\n"
               << "211.351 repo tarandı (x9.1: tier-2 153.255 %100 + tier-3 8.253 + taze 943)\n"
               << "1.144.765 bilgi bankası girişi (x11: +316 resmî MS IP aralığı + 7 hayati servis)"
-              << " · demo 1.134.802 kan emici tanımı\n";
+              << " · demo 1.134.802 kan emici tanımı\n"
+              << "x12: 4 MODLU panel — Tarayıcı · Kapatan · Canlı İzleme · GENİŞ OPTİMIZER (70+ ince ayar)\n";
 }
 
 static void print_help() {
@@ -38,7 +39,7 @@ static void print_help() {
         "  x11 MS-IP AKILLI: Microsoft'in resmî (haftalık değişen) IP aralıkları\n"
         "  (Azure Service Tags · 316 CIDR) + hayati svchost koruması (Dnscache/\n"
         "  Dhcp/NlaSvc taşıyan svchost ASLA kesilmez — internet giderdi).\n"
-        "\nKOMUTLAR — 3 MOD\n"
+        "\nKOMUTLAR — 4 MOD\n"
         "  1·tarayici [--demo|--temiz] [--log YOL]\n"
         "                        KAN EMİCİLERİ TARAYICI: tara + katman kırılımı.\n"
         "                        --log YOL: bulgu listesini seçtiğin dosyaya yaz\n"
@@ -49,11 +50,19 @@ static void print_help() {
         "                        (satır satın ID; 'hosts' ve 'port' anahtar kelime)\n"
         "  3·izle|canli [--sn N]  CANLI İZLEME: bağlantıları sınıflandır (TELEMETRİ/\n"
         "                         NCSI/LLMNR/CRL/BİLİNMİYEN) — svchost atfıyla\n"
+        "  4·optimizer [--dry|--uygula] [--onerilen] [--geri-al]\n"
+        "             [--id id1,id2] [--kat \"Sürücü & Donanım\"] [--demo|--temiz]\n"
+        "                        GENİŞ OPTİMIZER — winutil Optimizer tarzı geniş\n"
+        "                        menü: 70+ ince ayar (telemetri · güncelleme · gizlilik ·\n"
+        "                        güvenlik · performans · SÜRÜCÜ DONANIM [NVIDIA · Intel ·\n"
+        "                        Logitech · Razer] · tarayıcılar · Windows 11 · uygulama)\n"
+        "                        her satır: UYGULANMIŞ/AÇIK durumu · ★ önerilen ·\n"
+        "                        risk · GERİ AL komutu\n"
         "  gui [--port N] [--demo|--temiz]\n"
-        "                         WEB PANELİ — 127.0.0.1:BOŞ PORT: 3 mod birden\n"
+        "                         WEB PANELİ — 127.0.0.1:BOŞ PORT: 4 mod birden\n"
         "                         (tarayıcı+log, seçerek kapat, canlı izleme +\n"
-        "                         otomatik engelleme) — panel ikilinin içinde\n"
-        "                         (argümansız çalıştırılınca da otomatik açılır)\n"
+        "                         otomatik engelleme, GENİŞ OPTİMIZER) — panel\n"
+        "                         ikilinin içinde (argümansız da otomatik açılır)\n"
         "\nKOMUTLAR — diğer\n"
         "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
         "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
@@ -427,6 +436,10 @@ int main(int argc, char* argv[]) {
                 sn = atoi(v.c_str());
             }
         return netmon::live_loop(sn, "izleyici_akis.tsv");
+    }
+
+    if (cmd == "optimizer" || cmd == "genis" || cmd == "opt") {   // 4. MOD
+        return optimizer::cli_calistir(argc, argv);
     }
 
     if (cmd == "msip") {   // x11: resmî MS IP aralıkları motoru

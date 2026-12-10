@@ -1,6 +1,10 @@
-════════════════════════════════════════════════════════════════════
- izleyiciFinder v1.2.0 — VETERAN · 3 MODLU UI · x11 MS-IP AKILLI
+══════════════════════════════════════════════════════════════════════
+ izleyiciFinder v1.3.0 — VETERAN · 4 MODLU UI · x12 GENİŞ OPTİMIZER
  ① KAN EMİCİLERİ TARAYICI  ② KAN EMİCİLERİ KAPATAN  ③ CANLI İZLEME
+ ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 85 ince ayar:
+   telemetri · güncelleme · gizlilik · güvenlik · performans ·
+   SÜRÜCÜ DONANIM [NVIDIA·Intel·Logitech·Razer·SteelSeries·Corsair·
+   AMD + flash bellek/USB adli iz] · tarayıcılar · Windows 11 · uygulama)
  bilgi bankası gömülü: 1.144.765 giriş (211.351 repo taraması — x9.1
  birleşik: tier-2 153.255 %100 + tier-3 8.253 + taze 943
  + x11: 316 resmî Microsoft IP aralığı + 7 hayati servis)
@@ -20,7 +24,8 @@ KOMUT SATIRI:
 1) cmd'i YÖNETİCİ olarak aç
 2) izleyiciFinder.exe gui
    → http://127.0.0.1:<boş port>/ yazdırılır → tarayıcıda açılır
-   → 3 modlu panel: ① TARAYICI  ② KAPATAN  ③ CANLI İZLEME
+   → 4 modlu panel: ① TARAYICI  ② KAPATAN  ③ CANLI İZLEME
+     ④ GENİŞ OPTİMIZER
 
 PANELDE YAPILABİLENLER
 ──────────────────────
@@ -65,8 +70,39 @@ PANELDE YAPILABİLENLER
       bunun yerine telemetri servisi tek tek kapatılır + uçlar hosts'ta
     - Olayları TSV/CSV/JSON olarak istediğin yola kaydet
 
+4 · GENİŞ OPTİMIZER  (winutil Optimizer tarzı GENİŞ MENÜ — birçok
+    seçeneği aynı anda görürsün)
+    - 85 ince ayar tek ekranda: yoğun kart ızgarası + kategori çipleri
+      (TÜMÜ · Telemetri · Güncelleme · Gizlilik · Güvenlik · Performans ·
+      Sürücü & Donanım · Tarayıcılar · Windows 11 · Uygulama) + arama
+    - Her kart: canlı DURUM (UYGULANMIŞ ✓ / AÇIK — kan emiyor / ?),
+      ★ önerilen işareti, risk düzeyi, kaynak (211.351 repo kanıtı),
+      GERİ AL VAR bilgisi
+    - ★ ÖNERİLENLERİ SEÇ → PLAN ÖNİZLEME → UYGULA (veya GERİ AL)
+    - SÜRÜCÜ & DONANIM kategorisi (klavye/ekran kartı/flash bellek
+      sorusunun cevabı): NVIDIA Telemetry Container + NetworkService +
+      görevleri · GeForce Experience · Intel CIP (esrv.exe) · Intel DSA ·
+      IntelAudioService · Arc Control · Logitech G HUB updater · Razer
+      Synapse bulut · SteelSeries GG · Corsair iCUE · AMD updater ·
+      USB adli iz açıklaması (ayrıntı: docs/ARASTIRMA_surucu_klavye_
+      flashbellek.md)
+    - Yüksek riskli satırlar (wuauserv tam kapatma, Defender RT kapatma,
+      biyometri) ÖNERİLEN değildir — yalnız bilinçli seçimle uygulanır
+    - Proje puanı ve 'kan emicileri tam def eder mi?' analizi:
+      docs/PUANLAMA_basari_analizi.md (91/100)
+
 KOMUT SATIRI (GUI'siz)
 ─────────────────────
+  izleyiciFinder.exe optimizer --demo
+      85 ince ayarı durumlarıyla listele (UYGULANMIŞ/AÇIK/★/risk)
+  izleyiciFinder.exe optimizer --uygula --onerilen
+      ★ işaretli TÜM ince ayarları uygula (yönetici)
+  izleyiciFinder.exe optimizer --uygula --id sur_nvtelemetry,giz_gdid
+      seçili ID'leri uygula
+  izleyiciFinder.exe optimizer --geri-al --id giz_gdid
+      seçili ince ayarı FABRİKA değerine döndür
+  izleyiciFinder.exe optimizer --kat "Sürücü & Donanım"
+      yalnız donanım/sürücü kategorisini listele
   izleyiciFinder.exe tarayici --log C:\rapor\kan_emici.txt
       tam tarama + raporu dosyaya yaz (.txt/.csv/.json — uzantıdan)
   izleyiciFinder.exe kapatan --dry
@@ -111,9 +147,14 @@ DOSYALAR
   src/                 DERLENEBİLİR tam kaynak (db_data.cpp + web_data.cpp dahil)
   web/panel.html       panel kaynağı (ikiliye gömülü kopyası web_data.cpp)
   data/izleyici_db.json  bilgi bankası kaynağı (1.144.765 giriş)
-  docs/ss/             UI ekran görüntüleri (3 mod)
+  docs/ss/             UI ekran görüntüleri (4 mod + sürücü kategorisi + plan)
   docs/ARASTIRMA_svchost_ms_baglantilari.md
                        svchost→Microsoft araştırması + kaynaklar
+  docs/ARASTIRMA_surucu_klavye_flashbellek.md
+                       NVIDIA/Intel/klavye/flash bellek telemetri analizi
+  docs/PUANLAMA_basari_analizi.md
+                       proje puanı (91/100) + 'tam def eder mi?' + gerçek PC
+                       test planı
   state/               tarama durumu (done.txt, toplam_repo.txt,
                        ms_ip_ranges.json [msip guncelle çıktısı])
   tools/               veri hattı (iz_deep.py, embed_db.py, iz_push.sh, ...)

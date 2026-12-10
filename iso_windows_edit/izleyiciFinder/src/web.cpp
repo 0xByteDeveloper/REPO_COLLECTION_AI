@@ -1,7 +1,10 @@
-// web.cpp — x10 UI: 3 MODLU web paneli sunucusu (127.0.0.1:<boş port>)
+// web.cpp — x12 UI: 4 MODLU web paneli sunucusu (127.0.0.1:<boş port>)
 //   1 · KAN EMİCİLERİ TARAYICI  (tam tarama + katman kırılımı + paged liste)
 //   2 · KAN EMİCİLERİ KAPATAN   (Optimizer/winutil tarzı seçmeli kapatma)
 //   3 · CANLI İZLEME            (canli.cpp olay motoru + otomatik engelleme)
+//   4 · GENİŞ OPTİMIZER          (winutil Optimizer tarzı geniş menü — 70+
+//                                 ince ayar tek ekranda: kategori · önerilen ·
+//                                 GERİ AL · risk · NVIDIA/Intel donanım telemetrisi)
 //   + LOG: raporu/olayları kullanıcının istediği dosyaya yaz (TXT/CSV/JSON)
 // Panel HTML'i iklinin İÇİNE gömülüdür (src/web_data.cpp — tools/embed_web.py);
 // geliştirme kipinde web/panel.html varsa o okunur.
@@ -502,6 +505,36 @@ bool istek_isle(SOCKET c, const std::string& metod, const std::string& tam_yol,
         return true;
     }
 
+    // ---------- 4. MOD: GENİŞ OPTİMIZER ----------
+    if (yol == "/api/optimizer") {
+        // ?mod= ile demo/temiz önizleme (yoksa panel modu)
+        std::string mod = P.count("mod") ? P["mod"] : g_mod;
+        if (mod != "canli" && mod != "demo" && mod != "temiz") mod = "demo";
+#ifndef _WIN32
+        if (mod == "canli") mod = "demo";   // Linux'ta canlı toplama yok
+#endif
+        yanit_json(c, optimizer::api_json_durum(mod));
+        return true;
+    }
+    if (yol == "/api/optimizer/uygula" && metod == "POST") {
+        std::set<std::string> ids;
+        bool uygula_ = false, geri_al = false;
+        if (gov) {
+            uygula_ = gov->get_bool("uygula", false);
+            geri_al = gov->get_bool("geri_al", false);
+            if (const Json* m = gov->get("ids"))
+                for (auto& e : m->arr)
+                    if (e->is_str()) ids.insert(e->str);
+        }
+        if (ids.empty()) {
+            yanit_hata(c, "400 Bad Request", "seçilen tweak yok");
+            return true;
+        }
+        auto s = optimizer::api_uygula(ids, uygula_, geri_al);
+        yanit_json(c, s.json);
+        return true;
+    }
+
     // ---------- 3. MOD: canlı izleme ----------
     if (yol == "/api/canli/basla" && metod == "POST") {
         int sn = gov ? (int)gov->get_num("sn", 5) : 5;
@@ -693,7 +726,7 @@ int serve(int port, const std::string& mod) {
     getsockname(srv, reinterpret_cast<sockaddr*>(&got), &glen);
     int gercek_port = ntohs(got.sin_port);
 
-    std::cout << "\nizleyiciFinder — 3 MODLU WEB PANELİ (v" << VERSION << " · " << CODENAME << ")\n"
+    std::cout << "\nizleyiciFinder — 4 MODLU WEB PANELİ (v" << VERSION << " · " << CODENAME << ")\n"
               << "┌────────────────────────────────────────────────────────────────┐\n"
               << "│  http://127.0.0.1:" << gercek_port << "/" << (gercek_port < 10000 ? " " : "") << "                                  │\n"
               << "├────────────────────────────────────────────────────────────────┤\n"
@@ -702,6 +735,8 @@ int serve(int port, const std::string& mod) {
               << "│  2 · KAN EMİCİLERİ KAPATAN    — seçerek kapat (Optimizer/winutil)│\n"
               << "│  3 · CANLI İZLEME             — TCP/görev/güncelleme/süreç     │\n"
               << "│      yakala + otomatik engelle (iznin dışında her şey)         │\n"
+              << "│  4 · GENİŞ OPTİMIZER          — 70+ ince ayar tek ekranda      │\n"
+              << "│      (kategori · önerilen · geri al · NVIDIA/Intel sürücü)     │\n"
               << "└────────────────────────────────────────────────────────────────┘\n"
               << "mod: " << g_mod << " · " << db_toplam_giris() << " bilgi bankası · "
               << g_repo_scanned << "\n"

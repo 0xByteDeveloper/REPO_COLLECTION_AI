@@ -1,6 +1,6 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.2.0)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.3.0)
 
-> **3 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME.**
+> **4 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME · ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 85 ince ayar: kategori çipleri · ★önerilen · GERİ AL · canlı UYGULANMIŞ/AÇIK durumu · NVIDIA/Intel/Logitech/Razer/SteelSeries/Corsair/AMD donanım telemetrisi).**
 > Bilgi bankası: **211.351 repo taraması** (x9.1 birleşik) → **1.144.765 giriş**
 > (x11: +316 resmî MS IP aralığı + 7 hayati servis) ·
 > uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 · reg 6.310 · ETW 224 ·
@@ -54,6 +54,10 @@ Tek ikili; DB (`data/izleyici_db.json`) gömülü taşınır (`make embed` → `
 
 ```bat
 izleyici bul                     REM CANLI sistemde tara (Windows'ta) — rapor + GOD skoru
+izleyici optimizer              REM 4.MOD: 85 ince ayar — durumla listele (UYGULANMIŞ/AÇIK/★)
+izleyici optimizer --uygula --onerilen   REM ★ işaretli ayarları UYGULA (admin)
+izleyici optimizer --geri-al --id giz_gdid   REM tekniği FABRİKA değerine döndür
+izleyici optimizer --kat "Sürücü & Donanım"  REM NVIDIA/Intel/klavye/USB kategorisi
 izleyici kapat --dry             REM GOD SSS TIER planı (rapor_izleyici/plan.cmd)
 izleyici kapat --uygula --perm   REM UYGULA + ACL kilidi + bekci kurulumu (admin)
 izleyici dogrula                REM x6: GOD kilit denetimi — kalan kan emici modül

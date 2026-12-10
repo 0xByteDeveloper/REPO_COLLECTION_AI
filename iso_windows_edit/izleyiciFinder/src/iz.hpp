@@ -26,8 +26,8 @@ namespace fs = std::filesystem;
 
 namespace iz {
 
-inline const char* VERSION = "1.2.0";
-inline const char* CODENAME = "GOD SSS TIER · VETERAN · x11 MS-IP AKILLI";
+inline const char* VERSION = "1.3.0";
+inline const char* CODENAME = "GOD SSS TIER · VETERAN · x12 GENİŞ OPTİMIZER";
 
 // ---------------------------------------------------------------------------
 // Minik JSON (IWX motoruyla aynı yaklaşım — tek ikili, bağımlılıksız)
@@ -459,6 +459,25 @@ void kapat();                 // süreç çıkışı: thread temizliği
 namespace web {
 int serve(int port, const std::string& mod);   // mod: canli|demo|temiz
 }
+
+// ---------------------------------------------------------------------------
+// x12 GENİŞ OPTİMIZER — 4. MOD (optimizer.cpp): winutil Optimizer tarzı
+// geniş menü: 70+ ince ayar (kategori · uygula · GERİ AL · önerilen · risk)
+// Sürücü & Donanım kategorisi: NVIDIA/Intel/Logitech/Razer/SteelSeries/Corsair
+// donanım telemetrisi (klavye/ekran kartı/flash bellek sorusu)
+// ---------------------------------------------------------------------------
+namespace optimizer {
+int cli_calistir(int argc, char* argv[]);   // `izleyiciFinder optimizer ...`
+// web API: durum JSON (GET /api/optimizer) + plan (POST /api/optimizer/uygula)
+std::string api_json_durum(const std::string& mod);   // mod: canli|demo|temiz
+// ids → plan/uygula; geri_al=true → geri al komutları; log_out → sonuç satırları
+struct Sonuc {
+    int adim = 0, ok = 0, hata = 0;
+    bool uygulandi = false;
+    std::string json;   // hazır JSON yanıt
+};
+Sonuc api_uygula(const std::set<std::string>& ids, bool gerceklestir, bool geri_al);
+}  // namespace optimizer
 
 // demo (Linux) — IWX tarzı mock: "kan emiciler tam açık" vanilla Vista
 std::shared_ptr<SystemSnapshot> make_demo_snapshot(bool dirty);
