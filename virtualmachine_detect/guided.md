@@ -397,3 +397,65 @@ görünümü (packer'ın çözülmüş görüntüsü) = Mod 3'ün "korumayı etk
 sürücüler yeniden başlatılır (done.txt'ten kaldığı yerden). Bash-script-dersi: çalışan
 sürücünün scriptini düzenlemek hafızadaki eski sürümü değiştirmez → düzenlemeden sonra
 yeniden başlat (bu oturumda 3 parti boyunca sessiz derleme-hatası böyle oluştu — düzeltildi).
+
+---
+
+## D9 TURU — MOD 4 KURULDU + FAZ 3 SEMBOLLER + 9-PARTİ ZİNCİRİ SÜRÜYOR (2026-12-10)
+
+**Emir (bu oturum):** sonraki 9 parti (Parti 10..18 zinciri) + sıradaki derin görev:
+"Mod 4 VMRealPC.cpp uygulaması (brifteki D5-1..6 planı) ve livestep Faz 3 sembol katmanı"
+— ikisi de TAMAMLANDI; parti zinciri Parti 10'u sürüyor (19200+/20000).
+
+**MOD 4 VM_REALPC_controlmanager (D5-1..6) — üç katmanlı yama motoru:**
+
+- **D5-1 (x1 paneli):** `realpc_main.cpp` — vmrun -T ws list + inventory.vmls + .vmx
+  birleştirmeli envanter (displayName/guestOS/memsize/running/suspended), güç fiilleri
+  ▶/⏸/⏵/⏻g/⏻h/⟳/⏲/⏲ (fiil eşlemesi UI:3204-3207'den), 50sn vmrun asılma sınırı,
+  vmrunExec boru-yakalama (UI:2097-2173 deseni).
+- **D5-2 (vmxpatch + ölçüm):** `vmxpatch_text.cpp` (TAŞINABİLİR — Linux test kapsamı):
+  katman-1 anahtar seti (SMBIOS.reflectHost, statik MAC, uuid.bios nötr,
+  mainMem.useNamedFile=TRUE şartı, disable_advanced_vmtools), idempotent plan (Keep/Set),
+  `.vmdbackup` yedek + geri alma + denetim tablosu. Konuk-içi ölçüm: vmrun -gu/-gp
+  runProgramInGuest (reg BIOS / wmic Serial / getmac / wmic CS) +
+  guest_output_has_vm_signature (17-aile konuk-tarafı desenleri).
+- **D5-3 (rampatch):** `vmrealpc.cpp` — vmxgate3.cpp zincirinin DEV taşıması:
+  SeDebugPrivilege → vmware-vmx bul → OpenProcess(RW) → .vmem VirtualQueryEx yürüyüşü
+  (16MB-1TB filtre) → GPA aralıkları PCI deliğiyle ([0,3GB)+[4GB,+) ) → RPM/WPM +
+  .vmem DOSYA modu (askıdaki VM; GPA=ofset) → 4-düzey yürüyüş (1GB/2MB/4K + geçiş
+  sayfaları) → VgReadVirt/WriteVirt. Çapalar: _DMI_/_SM3_ (SMBIOS), KSD
+  (PML4[495] doğrulaması: +0x18/+0x1C zaman, +0x30 SystemRoot), ACPI OEM (APIC tablosu).
+  Tarama-yama-doğrula döngüsü (yaz-geri oku-eşle).
+- **D5-4 (guestfix):** `guestfix.cpp` — EPROCESS imza taraması (Type=3/boy 0x30-0x100/
+  16-bayt adım/DTB+0x28/ofset setleri {448,2f0,2e8,188}×{5A8,450,450,2e0}) → vmtoolsd
+  DTB → MZ sweep + .text mağara (exec 0x20000000, kıyı boşluğu, ölü-doldurma
+  0x00/0xCC, minCave 0x110) → PTE doğrulamaları (awGetPte/Exec NX=0/RW bit1=1) →
+  KTRAP_FRAME taraması (Rip@+0x168 CS=0x33@+0x170 RSP@+0x180 SS=0x2B@+0x188 +
+  syscall 0F05@rip-2) → RIP'e 8-bayt hizalı TEK ATOMİK yazım (UI:1783-1790) →
+  vekil sırası vmtoolsd→dwm→csrss→sihost→taskhostw→svchost→winlogon→explorer (conhost SON).
+- **D5-5 (skor paneli):** GECTI/KALDI tablosu + `TUM METRIKLER GECTI` satırı;
+  kanal→katman haritası (SMBIOS→1+2+3, CPUID→1, MAC→1+2+3, registry→3, dosya→3, ACPI→2,
+  KUSER_SHARED_DATA→2).
+- **D5-6 (sertleştirme):** rollback (yedekten birebir), audit (EKSIK/FARKLI/GECTI),
+  selftest idempotency kanıtı.
+
+**CI KANITLARI (Azure Windows koşucusu, run 35+36 YEŞİL):** vmd_realpc selftest →
+"MOD 4 KANIT: katman-1 motoru canli (idempotent + skor paneli)" + "TUM METRIKLER GECTI
+satiri uretildi". Motor 20/20 test (wall2 15 + Mod4 5 yeni) + selftest 7/7.
+
+**LIVESTEP FAZ 3 SEMBOL KATMANI:** funcs (pdbless E8/E9 çağrı-hedef taraması + export
+tablosu; refs=güven skoru — gerçeKT ControlManagerCMD.exe'de 579 fonksiyon), sym
+(kesin+yakın eşleşme name+off), bt (koşu-sonrası yığın backtrace: dönüş adresleri
+sembollerle — pe/04_stacktest.exe kanıtı: #0 sub_140001040+0x5, #1 entry+0x9), apilog
+(API zinciri çağıran sembolleriyle: __acrt_iob_func/setvbuf/_crt_atexit/...).
+Hata düzeltimleri: Section.va zaten tabanlı (çift-taban ekleme), yığın penceresi üst
+sınıra taşarsa kademeli küçült.
+
+**MSVC dersleri (bu tur):** SE_DEBUG_NAME dar-dize → LookupPrivilegeValueW'de geniş
+literal; e_lfanew döngü-kapsamı sızıntısı (Linux TU boş derlendiği için yalnız CI'da
+göründü); SHGetFolderPathW → shell32; selftest /tmp yolu Windows'ta geçersiz → göreli
+yol. Linux'ta korunan Windows TU'ları ancak MSVC derler → kod gözden geçirme zorunlu.
+
+**Ek altyapı notu:** sandbox geri dönüşümü yerel DEV ağacını eskitmiş (wall2.h/d2
+aileleri/asm kayboldu) — depo klonundan geri yüklendi + parti_loop derleme satırına
+mod4 eklendi (yeni sürücü taze script ile yeniden başlatıldı). Kaynak materyaller
+kalıcı downloads/'a alındı (cmx_src + i4m_src).
