@@ -32,7 +32,6 @@
 
 #ifdef _WIN32
   #include <shellapi.h>
-  #include <eh.h>       // _set_se_translator (crash yakalayici)
 #endif
 
 using uim::HttpRequest;
@@ -43,8 +42,12 @@ namespace {
 // ------------------------------------------------------------------ crash kaydi
 // Windows'ta exe cokerse konsol aninda kapanir; kullanici sadece "actim, calismadi"
 // gorur. Iz birakmak icin: (a) uim_last_run.log dosyasina asama asama yaz,
-// (b) SEH cevirici ile erisim ihlali gibi hatalari yakala, kaydet ve bekle.
+// (b) SetUnhandledExceptionFilter ile erisim ihlali gibi hatalari yakala, kaydet ve bekle.
 std::string g_runLogPath;
+std::string nowStamp();  // ileri tanim (asagida tanimli)
+
+void runLog(const char* step);
+void logLine(const std::string& msg);  // ileri tanim (asagida tanimli)
 
 void runLog(const char* step) {
     if (g_runLogPath.empty()) return;
@@ -54,13 +57,11 @@ void runLog(const char* step) {
 }
 
 #ifdef _WIN32
-void sehHandler(unsigned code, EXCEPTION_POINTERS* ep) {
+LONG crashFilter(EXCEPTION_POINTERS* ep) {
     char b[160];
-    snprintf(b, sizeof(b),
-             "CRASH  kod=0x%08X  adres=0x%08llX",
-             code,
-             (unsigned long long)(ep ? ep->ExceptionRecord ? ep->ExceptionRecord->ExceptionAddress
-                                                           : nullptr : nullptr));
+    snprintf(b, sizeof(b), "CRASH  kod=0x%08X  adres=0x%08llX",
+             ep && ep->ExceptionRecord ? ep->ExceptionRecord->ExceptionCode : 0,
+             (unsigned long long)(ep && ep->ExceptionRecord ? ep->ExceptionRecord->ExceptionAddress : nullptr));
     logLine(std::string(b) + "  — detay: uim_last_run.log");
     if (!g_runLogPath.empty()) {
         std::ofstream f(g_runLogPath, std::ios::app);
@@ -68,7 +69,7 @@ void sehHandler(unsigned code, EXCEPTION_POINTERS* ep) {
     }
     // mesaji gorebilsin diye 8 sn bekle, sonra kapan
     Sleep(8000);
-    exit(3);
+    return EXCEPTION_EXECUTE_HANDLER;
 }
 #endif
 
@@ -455,7 +456,34 @@ HttpResponse apiGame(const HttpRequest& req) {
     if (it != g_detailByName.end()) {
         const DetailEntry& e = g_details[it->second];
         detailJson = g_detailText.substr(e.offset, e.length);
-        if (detailJson.size() > 2 * 1024 * 1024) detailJson.resize(2 * 1024 * 1024);  // sinir
+        // 2MB siniri: diziyi ORTASINDAN kirpmak gecersiz JSON uretir.
+        // String-farkinda tarayici: son tamamlanmis ust-duzey } objesinin SONUNDA kes,
+        // ']' ile kapat. ('}' string icinde olabilir — bu yuzden inString takibi sart)
+        const size_t CAP = 2 * 1024 * 1024;
+        if (detailJson.size() > CAP) {
+            std::string capped = detailJson.substr(0, CAP);
+            size_t cut = std::string::npos;   // son gecerli } sonrasi pozisyonu
+            bool inStr = false;
+            int depth = 0;
+            for (size_t i = 0; i < capped.size(); ++i) {
+                char ch = capped[i];
+                if (inStr) {
+                    if (ch == '\\') { ++i; continue; }   // kacis: sonraki karakteri atla
+                    if (ch == '"') inStr = false;
+                    continue;
+                }
+                if (ch == '"') { inStr = true; continue; }
+                if (ch == '{') ++depth;
+                else if (ch == '}') {
+                    --depth;
+                    if (depth == 0) cut = i + 1;         // ust-duzey obje tamamlandi
+                }
+            }
+            if (cut != std::string::npos && cut > 1)
+                detailJson = capped.substr(0, cut) + "]";
+            else
+                detailJson = "[]";
+        }
     }
 
     std::string o = "{\"name\":" + jstr(g.name) + ",\"slug\":" + jstr(g.slug);
@@ -563,7 +591,7 @@ int main() {
         std::ofstream f(g_runLogPath, std::ios::trunc);
         if (f) f << "UIManager baslatiliyor " __DATE__ " " __TIME__ "\n";
     }
-    _set_se_translator(sehHandler);
+    SetUnhandledExceptionFilter(crashFilter);
     runLog("konsol+log hazir");
     WSADATA wsa;
     if (WSAStartup(MAKEWORD(2, 2), &wsa) != 0) {
@@ -595,7 +623,7 @@ int main() {
         size_t total = 0;
         for (size_t i = 0; i < uim::raw::HTML_COUNT; ++i) total += strlen(uim::raw::HTML[i]);
         html.reserve(total);
-        for (size_t i = 0; i < uim::raw::HTML_COUNT; ++i) html += uim::raw::HTML[i]);
+        for (size_t i = 0; i < uim::raw::HTML_COUNT; ++i) html += uim::raw::HTML[i];
         g_htmlCache = html;
     }
     runLog("html hazir");

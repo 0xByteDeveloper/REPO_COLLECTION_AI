@@ -683,3 +683,43 @@ secici + modal kategori filtresi, (3) MD'leri kategori bazli dosyalara ayir.
 ### Teslim
 - UIManager v1.9 (561 logo): win64 + linux64 paketler download/ altinda
 - GitHub: logolar + duzeltilmis Controller.html + embed yeniden derlendi (568 satir)
+
+## Oturum 27g (2026-12-10 01:55) — WINDOWS CMD CRASH FIX (v1.9.1)
+
+**Kullanici bildirimi:** UIManager_v1.9_win64 CMD'de acilisi cokuyor. Duzeltme + UI'dan ss istendi.
+
+### Kok neden (uc katmanli)
+1. **Toolchain**: v1.5'ten beri tum Windows exe'leri (v1.8.1 + v1.9 dahil, 2.69MB)
+   27e'de "Zig include'larindan onarilmis" KARISIK mingw baslik setiyle derlenmisti.
+   Linux'ta sorunsuz ama gercek Windows'ta acilista coker. Bilinen iyi profil
+   WORKLOG v1.2'deki zig derlemesiydi (687KB) — zig 0.13.0 /tmp'den kalici
+   tools_bin'e kopyalandi (recycle korumasi) ve exe zig tarifiyle yeniden derlendi:
+   **713KB, saf import (kernel32/msvcrt/shell32/ws2_32)** — zig c++ -target x86_64-windows-gnu
+2. **Partial-send bug (http_server.hpp:223)**: govde TEK send() ile gonderiliyordu;
+   2MB+ govdede yarida kesiliyor → tarayici "unterminated string in JSON at 2090686"
+   hatasi aliyordu (Roblox detay modali 0 bar/0 repo). Windows'ta buyuk govde
+   gonderiminde kilitlenme/cokme vektoru ayni yerden. Duzeltme: 64KB'lik parcalarla
+   dongulu gonderim, gonderilen toplam takip edilir.
+3. **apiGame 2MB kirpma (main.cpp:459)**: detay dizisi resize() ile ortasindan
+   kirpiliyor → gecersiz JSON. Duzeltme: string-farkinda (inStr + kacis) tarayici ile
+   son tamamlanan ust-duzey obje sonunda ']' ile kapatma. Dogrulama: Roblox 9413 repo
+   tek seferde parse OK; modal 14 kategori bari + 300 repo satiri render ediyor.
+
+### Ek koruma katmani (ayni pakette)
+- **Crash izleme**: Windows'ta exe yanina bin/uim_last_run.log yazar (asama asama);
+  SetUnhandledExceptionFilter ile access-violation yakalanir → konsol 8 sn acik kalir.
+- **BASLAT.bat**: artik exe'yi onden calistirir; exit kodu != 0 ise
+  "HATA (kod: N)" + bin\uim_last_run.log referansi + pause gosterir.
+  (Eski "start" kullanimi konsolu aninda kapatip hata mesajini yutuyordu.)
+
+### Dogrulama (wine kurulamadi — sudo yok; statik deliller)
+- zig exe: 713728 bayt, PE32+ 11 sections (onceki mingw: 2692448, 18 sections —
+  birebir v1.8.1 ile ayni byte araligi = ayni bozuk toolchain kaniti)
+- /api/game?name=Roblox: 9413 repos_list, gecerli JSON, tek istekte
+- Modal: 14 bar + 300 repo; grid: 50/50 logo; arama 'metin' → Metin2
+- Ekran goruntuleri: download/UIManager_ss{1_grid,2_modal,3_search}.png
+
+### Teslim
+- UIManager_v1.9.1_win64.zip (10.4MB) + linux64 (10.2MB): zig exe + crash-log
+  katmani + yeni BASLAT.bat + 561 logo + duzeltilmis http_server/main
+- GitHub push: bu oturumda (commit mesajinda 27g)

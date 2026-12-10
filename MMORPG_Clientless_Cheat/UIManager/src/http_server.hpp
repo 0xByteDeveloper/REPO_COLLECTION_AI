@@ -219,8 +219,26 @@ private:
                           "Connection: close\r\n\r\n",
                           resp.status, statusText.c_str(),
                           resp.contentType.c_str(), resp.body.size());
-        send(cs, head, hn, 0);
-        send(cs, resp.body.data(), (int)resp.body.size(), 0);
+        // kismi yazma icin: gonderilen toplam bayt sayisini izleyerek donguyle gonder
+        // (tek send() 2MB+ govdede yarida kesilebilir; Windows'ta ozellikle)
+        {
+            const char* p = head;
+            size_t left = (size_t)hn;
+            while (left > 0) {
+                int n = send(cs, p, (int)(left > 65536 ? 65536 : left), 0);
+                if (n <= 0) break;
+                p += n; left -= (size_t)n;
+            }
+        }
+        {
+            const char* p = resp.body.data();
+            size_t left = resp.body.size();
+            while (left > 0) {
+                int n = send(cs, p, (int)(left > 65536 ? 65536 : left), 0);
+                if (n <= 0) break;
+                p += n; left -= (size_t)n;
+            }
+        }
         UIM_CLOSESOCK(cs);
     }
 
