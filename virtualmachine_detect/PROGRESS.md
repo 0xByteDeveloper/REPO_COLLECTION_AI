@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 00:03:03)
+## Şu anki durum  (güncelleme: 2026-12-10 00:13:09)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 13844 / 60.676 |
-| Seçim penceresi | 14000 (bu zincir koşusu) |
-| Bulgulu repo | 4848 |
-| Hata (boş/silinmiş) | 6 |
-| Korunan kaynak | 69.2 MB (%80 disk kuralı) |
+| İşlenen repo | 14094 / 60.676 |
+| Seçim penceresi | 16000 (bu zincir koşusu) |
+| Bulgulu repo | 4972 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 71.2 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | rhargreaves/vmmouse-nt3 |
-| Son koşu zamanı | 2026-12-10 00:02:58 |
+| Son repo | michaelkleber/privacy-model |
+| Son koşu zamanı | 2026-12-10 00:13:07 |
 
 ## Zincir
 
