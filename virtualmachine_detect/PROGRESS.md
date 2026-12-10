@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 17:28:28)
+## Şu anki durum  (güncelleme: 2026-12-10 17:38:35)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 25431 / 60.676 |
+| İşlenen repo | 25770 / 60.676 |
 | Seçim penceresi | 26000 (bu zincir koşusu) |
-| Bulgulu repo | 9901 |
-| Hata (boş/silinmiş) | 4 |
-| Korunan kaynak | 123.8 MB (%80 disk kuralı) |
+| Bulgulu repo | 10073 |
+| Hata (boş/silinmiş) | 5 |
+| Korunan kaynak | 125.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | mischa85/AMDViMapper |
-| Son koşu zamanı | 2026-12-10 17:28:25 |
+| Son repo | mikey1168/Claude-Arsenal |
+| Son koşu zamanı | 2026-12-10 17:38:32 |
 
 ## Zincir
 
