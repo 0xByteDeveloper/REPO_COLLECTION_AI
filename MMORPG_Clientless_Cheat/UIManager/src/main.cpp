@@ -32,12 +32,45 @@
 
 #ifdef _WIN32
   #include <shellapi.h>
+  #include <eh.h>       // _set_se_translator (crash yakalayici)
 #endif
 
 using uim::HttpRequest;
 using uim::HttpResponse;
 
 namespace {
+
+// ------------------------------------------------------------------ crash kaydi
+// Windows'ta exe cokerse konsol aninda kapanir; kullanici sadece "actim, calismadi"
+// gorur. Iz birakmak icin: (a) uim_last_run.log dosyasina asama asama yaz,
+// (b) SEH cevirici ile erisim ihlali gibi hatalari yakala, kaydet ve bekle.
+std::string g_runLogPath;
+
+void runLog(const char* step) {
+    if (g_runLogPath.empty()) return;
+    std::ofstream f(g_runLogPath, std::ios::app);
+    if (!f) return;
+    f << nowStamp() << "  " << step << "\n";
+}
+
+#ifdef _WIN32
+void sehHandler(unsigned code, EXCEPTION_POINTERS* ep) {
+    char b[160];
+    snprintf(b, sizeof(b),
+             "CRASH  kod=0x%08X  adres=0x%08llX",
+             code,
+             (unsigned long long)(ep ? ep->ExceptionRecord ? ep->ExceptionRecord->ExceptionAddress
+                                                           : nullptr : nullptr));
+    logLine(std::string(b) + "  — detay: uim_last_run.log");
+    if (!g_runLogPath.empty()) {
+        std::ofstream f(g_runLogPath, std::ios::app);
+        if (f) f << b << "\n";
+    }
+    // mesaji gorebilsin diye 8 sn bekle, sonra kapan
+    Sleep(8000);
+    exit(3);
+}
+#endif
 
 // ------------------------------------------------------------------ yardimcilar
 std::string toLower(std::string s) {
@@ -524,23 +557,37 @@ void openBrowser(const std::string& url) {
 int main() {
 #ifdef _WIN32
     SetConsoleOutputCP(65001);  // UTF-8 konsol
+    // crash izi: exe'nin yanina uim_last_run.log — "actim, calismadi" derdine ilac
+    g_runLogPath = exeDir() + "/uim_last_run.log";
+    {
+        std::ofstream f(g_runLogPath, std::ios::trunc);
+        if (f) f << "UIManager baslatiliyor " __DATE__ " " __TIME__ "\n";
+    }
+    _set_se_translator(sehHandler);
+    runLog("konsol+log hazir");
     WSADATA wsa;
     if (WSAStartup(MAKEWORD(2, 2), &wsa) != 0) {
         logLine("FATAL: WinSock baslatilamadi");
+        runLog("FATAL: WinSock baslatilamadi");
         return 1;
     }
+    runLog("winsock ok");
 #endif
+    runLog("kod akisi: main");
 
     // Veriyi yukle
     loadCatalog();
     if (g_cat.games.empty()) {
         logLine("FATAL: gomulu oyun katalogu bos (tools/embed.py yeniden calistirin)");
+        runLog("FATAL: katalog bos");
         return 1;
     }
+    runLog("katalog yuklendi");
     // detay dosyasi: UIManager kokundeki detail/uim_detail.json (bin/ icinden ../ ile)
     loadDetails(exeDir() + "/../detail/uim_detail.json");
     if (g_details.empty())
         loadDetails(exeDir() + "/detail/uim_detail.json");
+    runLog("detay yuklendi");
 
     // Gomulu HTML
     {
@@ -548,9 +595,11 @@ int main() {
         size_t total = 0;
         for (size_t i = 0; i < uim::raw::HTML_COUNT; ++i) total += strlen(uim::raw::HTML[i]);
         html.reserve(total);
-        for (size_t i = 0; i < uim::raw::HTML_COUNT; ++i) html += uim::raw::HTML[i];
+        for (size_t i = 0; i < uim::raw::HTML_COUNT; ++i) html += uim::raw::HTML[i]);
         g_htmlCache = html;
     }
+    runLog("html hazir");
+
 
     // Port: 8800'den basla, doluysa sonraki bos porta gec
     const int kPreferredPort = 8800;
