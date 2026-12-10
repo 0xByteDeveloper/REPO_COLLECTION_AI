@@ -105,11 +105,19 @@ static int cmd_rampatch(const std::wstring& vmx, const char* vmemFile) {
         return 2;
     }
     if (!engine_init_live(false)) return 2;
-    std::puts("[katman2] SMBIOS (_DMI_ capasi) tarama-yama-dogrula:");
-    auto r1 = rampatch_smbios("");
-    std::printf("  SMBIOS: eslesen=%d yamali=%d dogrulanmis=%d (%s)\n",
-                (int)r1.hits.size(), r1.patched, r1.verified,
-                r1.ok ? "OK" : r1.error.c_str());
+    std::puts("[katman2 v2] SMBIOS Type 1 (System Information) GERCEK alan yamasi:");
+    auto r1 = rampatch_smbios_type1("Dell Inc.", "OptiPlex 7090", "DESKTOP-7X4K2L");
+    for (auto& h : r1.hits) {
+        std::string oldS((const char*)h.oldBytes.data(),
+                         std::min<size_t>(h.oldBytes.size(), 32));
+        std::string newS((const char*)h.newBytes.data(),
+                         std::min<size_t>(h.newBytes.size(), 32));
+        std::printf("  %-28s gpa=%llX  '%s' -> '%s'  yama=%d dogrulama=%d\n",
+                    h.anchor.c_str(), (unsigned long long)h.gpa,
+                    oldS.c_str(), newS.c_str(), h.patched ? 1 : 0, h.verified ? 1 : 0);
+    }
+    std::printf("  SMBIOS T1: yamali=%d dogrulanmis=%d (%s)\n",
+                r1.patched, r1.verified, r1.ok ? "OK" : r1.error.c_str());
     std::puts("[katman2] KUSER_SHARED_DATA (PML4[495]):");
     auto r2 = rampatch_ksd();
     std::printf("  KSD: dtb=%llX (%s)\n", (unsigned long long)vg_dtb_system(),

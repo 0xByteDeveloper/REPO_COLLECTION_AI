@@ -673,6 +673,116 @@ RamPatchReport rampatch_smbios(const std::string& serialHex) {
         });
 }
 
+// ============================================================ rampatch v2 (D10-1)
+// SMBIOS Type 1 (System Information) GERÇEK alan yaması: üretici/ürün/seri.
+// _DMI_ EPS: imza(5) + checksum(1) + tableLength(2,LE) + rev(1) + res(1) +
+//            tableAddress(4,LE) + numStructures(2,LE) + bcdRev(1) = 0xF bayt.
+// Yapı yürüyüşü: Type(1) + Length(1) + Handle(2) + formatted(Length-4) + dize tablosu
+// (NUL-sonlandırılmış sıralı dizeler + çift-NUL son) → sonraki yapı.
+// Eş-uzunluk tekniği: yeni dize, eski dizenin uzunluğuna BOŞLUK doldurularak yazılır —
+// dize-ofsetleri korunur, sonraki yapılar kaymaz; doğrulama geri-okumayla.
+RamPatchReport rampatch_smbios_type1(const std::string& manufacturer,
+                                     const std::string& productName,
+                                     const std::string& serial) {
+    RamPatchReport rep;
+    // 1) _DMI_ çapasını RAM'de bul (fiziksel tarama — EPS F0000-E0000 bölgesinde
+    //    genelde; tüm RAM'i tara güvenli olsun diye)
+    const uint64_t CHUNK = 1 << 20;
+    std::vector<uint8_t> buf(CHUNK + 0x100);
+    uint64_t epsGpa = 0, tableGpa = 0; uint32_t tableLen = 0;
+    for (uint64_t g = 0; g + 0x1000 <= vg_ram_size() && !tableGpa; g += CHUNK) {
+        uint32_t want = (uint32_t)std::min<uint64_t>(CHUNK + 0x100, vg_ram_size() - g);
+        if (!vg_read_phys(g, buf.data(), want)) continue;
+        for (uint32_t off = 0; off + 0x20 <= want; ++off) {
+            if (std::memcmp(buf.data() + off, "_DMI_", 5) != 0) continue;
+            // checksum alanını atla; tableLength @ +6 (WORD LE)
+            uint16_t tl;
+            std::memcpy(&tl, buf.data() + off + 6, 2);
+            uint32_t ta;
+            std::memcpy(&ta, buf.data() + off + 0x10, 4);   // StructureTableAddress
+            if (!tl || !ta) continue;
+            if (ta + tl > vg_ram_size()) continue;           // tablo RAM içinde olmalı
+            epsGpa = g + off; tableGpa = ta; tableLen = tl;
+            break;
+        }
+    }
+    if (!tableGpa) { rep.error = "_DMI_ EPS bulunamadi"; return rep; }
+
+    // 2) yapıları yürü — Type 1 (System Information) bul
+    std::vector<uint8_t> tab(tableLen);
+    if (!vg_read_phys(tableGpa, tab.data(), tableLen)) {
+        rep.error = "SMBIOS tablosu okunamadi"; return rep;
+    }
+    uint32_t p = 0;
+    uint32_t t1Off = 0xFFFFFFFF;
+    while (p + 4 <= tableLen) {
+        uint8_t type = tab[p];
+        uint8_t len = tab[p + 1];
+        if (len < 4) break;
+        if (type == 1) { t1Off = p; break; }
+        // dize tablosunu atla (çift-NUL sonlandırıcıya dek)
+        uint32_t q = p + len;
+        int nul = 0;
+        while (q < tableLen) {
+            if (tab[q] == 0) { ++nul; ++q; if (nul == 2) break; }
+            else { nul = 0; ++q; }
+        }
+        p = q;
+    }
+    if (t1Off == 0xFFFFFFFF) { rep.error = "Type 1 (System Information) yok"; return rep; }
+
+    // 3) dize tablosunu çözümle: her dizenin (konuk-GPA, uzunluk) — sıraNo → alan
+    //    Type 1 dizeleri: 1=Üretici, 2=Ürün adı, 3=Sürüm, 4=Seri no, 5=SKU...
+    struct SmbStr { uint64_t gpa; uint32_t len; };
+    SmbStr strs[16] = {};
+    int nStr = 0;
+    uint32_t q = t1Off + tab[t1Off + 1];   // biçimli alan sonu
+    uint32_t strStart = q;
+    while (q < tableLen && nStr < 16) {
+        if (tab[q] == 0) {
+            uint32_t slen = q - strStart;
+            if (slen == 0) break;   // dize tablosu sonu (boş dize)
+            strs[nStr].gpa = tableGpa + strStart;
+            strs[nStr].len = slen;
+            ++nStr;
+            strStart = q + 1;
+        }
+        ++q;
+    }
+    if (nStr < 4) { rep.error = "Type 1 dize tablosu eksik (<4)"; return rep; }
+
+    // 4) eş-uzunluk yamalar: üretici(1) / ürün(2) / seri(4)
+    auto patch = [&](int idx, const std::string& newVal, const char* tag) {
+        const SmbStr& s = strs[idx];
+        if (s.len < 4) return;   // çok kısa dizeye dokunma
+        std::vector<uint8_t> nv(s.len, ' ');   // boşluk-dolgulu eş-uzunluk
+        uint32_t copyLen = (uint32_t)newVal.size() < s.len ? (uint32_t)newVal.size() : s.len;
+        std::memcpy(nv.data(), newVal.data(), copyLen);
+        // dize-karakter sanitizasyonu: yazdırılabilir ASCII kalır
+        for (auto& b : nv) if (b < 0x20 || b > 0x7E) b = ' ';
+        RamPatchHit h;
+        h.anchor = tag; h.gpa = s.gpa;
+        uint8_t oldB[64] = {};
+        vg_read_phys(s.gpa, oldB, std::min<uint32_t>(s.len, 64));
+        h.oldBytes.assign(oldB, oldB + std::min<uint32_t>(s.len, 64));
+        h.newBytes = nv;
+        if (vg_write_phys(s.gpa, nv.data(), s.len)) {
+            uint8_t back[64] = {};
+            h.patched = true;
+            h.verified = vg_read_phys(s.gpa, back, std::min<uint32_t>(s.len, 64))
+                         && std::memcmp(back, nv.data(), std::min<uint32_t>(s.len, 64)) == 0;
+            if (h.verified) ++rep.verified;
+        }
+        rep.hits.push_back(h);
+    };
+    patch(0, manufacturer, "SMBIOS.T1.manufacturer");
+    patch(1, productName,  "SMBIOS.T1.product");
+    patch(3, serial,       "SMBIOS.T1.serial");
+    rep.patched = rep.verified = (int)rep.hits.size();
+    rep.ok = !rep.hits.empty() && rep.verified == (int)rep.hits.size();
+    return rep;
+}
+
 RamPatchReport rampatch_ksd() {
     // KUSER_SHARED_DATA (0xFFFFF78000000000): NtMajorVersion/NtProductType gibi alanlar
     // değil — VM kantarı verileri (HostSystemRoot...). v1: DTB bul → doğrula.

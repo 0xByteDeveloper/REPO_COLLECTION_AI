@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 22000, "processed_new": 53, "errors": 0, "repos_with_findings": 37, "done_total": 20053, "kept_bytes": 1422125, "keep_budget": 1244767846, "last_repo": "dimeko/malsmug", "ts": 1796900316.2538621}
+{"parti": 1, "selected": 22000, "processed_new": 93, "errors": 0, "repos_with_findings": 59, "done_total": 20093, "kept_bytes": 1492599, "keep_budget": 1244767846, "last_repo": "amimo/ollvm-breaker", "ts": 1796900406.7912312}
