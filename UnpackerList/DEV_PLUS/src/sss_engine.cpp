@@ -389,6 +389,9 @@ static const DotNetSig kDotNetSigs[] = {
     {"LoGiCdotNet",                "LoGiC.NET",            "D4",  "lamle25/LoGiC.NET-Deobfuscator Protections/Watermark.cs:15 filigranı", 92, false},
     {"UnXorToString",              "XUnion",               "D4",  "miso-xyz/GruMinion XUnion/Deobfuscators/4.0.0.cs:242 yöntem adı", 88, false},
     {"GetDelegateForPtr",          "XUnion (proxy çağrı)","D4",  "miso-xyz/GruMinion XUnion/Deobfuscators/4.0.0.cs:277 proxy", 80, false},
+    // P04 el denetimi (NotPrab listesi kapsama) — 2026-12-10
+    {"protected by an evaluation version of Dotwall Obfuscator", "DotWall (eval)", "D4", "NicolasBZN/DotWall-Deobfuscator Form1.cs:172 deneme filigranı", 95, true},
+    {"MemeVM.Runtime",             "MemeVM",               "D4",  "CodeVirtualZ/MemeVM MemeVM.Runtime/Entry.cs:5 ad alanı", 90, false},
 };
 
 // ConfuserEx kripto sabitleri (dword taraması) — Confuser.Runtime kaynaklarından
@@ -1022,6 +1025,14 @@ static void scanPython(const ScanCtx& cx, const BinaryInfo& bin, Adder add) {
     if (off >= 0)
         add("PYC", "PyArmor (pytransform)", "", 88, "pytransform çalışma zamanı dizisi",
             "PyArmor pytransform.dll/so", (uint64_t)off);
+    // Specter (billythagoat356/Specter — Python kaynak karıştırıcı)
+    // imzalar: AngeloD2022/SpecterDeobfuscator main.py STAGE A/C çözümleme dizileri
+    // çift koşul: Func.define( + decode lambda (FP önlemi — ikisi de Specter çıktısında zorunlu)
+    off = findAscii(cx.d, cx.n, "Func.define(");
+    if (off >= 0 && findAscii(cx.d, cx.n, "lambda") >= 0)
+        add("PYC", "Specter (Python obfuscator)", "", 90,
+            "'Func.define(' çağrı deseni + decode lambda",
+            "billythagoat356/Specter + AngeloD2022/SpecterDeobfuscator", (uint64_t)off);
     // Nuitka
     off = findAscii(cx.d, cx.n, "Nuitka");
     if (off >= 0) {
