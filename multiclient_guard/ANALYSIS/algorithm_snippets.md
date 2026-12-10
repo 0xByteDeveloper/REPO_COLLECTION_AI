@@ -997,43 +997,6 @@ kaynak: vmware/open-vm-tools / tclodefs.h
 ```
 
 
-## wine_detect
-
-kaynak: IAmForeverAloneToo/malware-analysis / vmp_winenv.py
-```cpp
-"""
-Fake Windows loader environment for the Unicorn harness.
-
-A protector stub does not call the IAT: it walks PEB->Ldr to find the system
-modules, then resolves exports by name. An empty or malformed module list makes it
-bail before doing anything interesting, so these images are real enough to survive
-that walk -- valid PE headers, a correctly laid out export directory, and properly
-linked LDR_DATA_TABLE_ENTRY structures on all three lists.
-
-Two details cost real time to find and are load-bearing:
-  * IMAGE_EXPORT_DIRECTORY is exactly 40 bytes. An oversized struct silently
-    shifts every field from Name onward, so exports look unresolvable.
-  * Export names must be sorted lexicographically. Resolvers binary-search
-    AddressOfNames, so an unsorted table fails every lookup.
-  * BaseDllName casing should match the sample's own strings.
-"""
-import struct
-
-PAGE = 0x1000
-
-# The Nt* entry points and their Zw* aliases both have to be here. Resolution
-# is a binary search over the sorted name array, and every Zw* name sorts after
-# every Rtl* name and before the lowercase CRT helpers -- so a table with no
-# Zw* entries makes each lookup walk to that gap and fail, which is exactly what
-# this sample's loader was doing.
-_NT = [
-    'AllocateVirtualMemory', 'ProtectVirtualMemory', 'QueryInformationProcess',
-    'QuerySystemInformation', 'CreateFile', 'WriteFile', 'ReadFile',
-    'Close', 'OpenProcess', 'CreateThreadEx', 'QueryVirtualMemory',
-    'FreeVirtualMemory', 'SetInformation
-```
-
-
 ## write_watch
 
 kaynak: ayoubfaouzi/al-khaser / writewatch.cpp
