@@ -475,6 +475,24 @@ std::string bypassPlan(const PEInfo& pe) {
           << " — process baslamadan once KOSAR; koruma/anti-debug burada gizlenir.\n"
           << "       Karsi önlem: callback tablosunu sifirla veya 0x90'a cek (plan dosyada).\n";
     }
+    // 4b) PEB bayrakları — peb_patch ailesi (P6_bypass madenciliği: 12 repo)
+    {
+        int dbgImpLocal = 0;
+        for (auto& im : pe.imports)
+            for (auto& fn : im.funcs)
+                if (containsI(fn, "IsDebuggerPresent") || containsI(fn, "CheckRemoteDebugger") ||
+                    containsI(fn, "FindWindow")) dbgImpLocal++;
+        if (dbgImpLocal) {
+            o << "  [" << ++step << "] PEB bayrak paketi: BeingDebugged + NtGlobalFlag + ProcessHeap "
+              << "ForceFlags\n"
+              << "       Hedef anti-debug kullanıyorsa (importlar: IsDebuggerPresent/CRDP): "
+              << "bypass için\n"
+              << "       hedefin PEB'ine yaz (WriteProcessMemory): BeingDebugged=0 (0x2 offset),\n"
+              << "       NtGlobalFlag=0 (0xBC), heap ForceFlags düzelt — mod-3 --emu zaten "
+              << "TEB/PEB'yi\n"
+              << "       kurar (unicorn_preview: BeingDebugged=0 raporlar).\n";
+        }
+    }
     // 5) anti-disasm / obfuscasyon uyarısı (disasm_guard — oturum-10)
     if (pe.disasmOpaque + pe.disasmJmpNext + pe.disasmChain > 0) {
         o << "  [" << ++step << "] OBFUSKASYON TESPITI: anti-disasm izleri "

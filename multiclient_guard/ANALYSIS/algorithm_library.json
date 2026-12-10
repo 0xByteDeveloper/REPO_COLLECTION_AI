@@ -1,7 +1,21 @@
 {
- "generated": "2026-12-10 20:52",
+ "generated": "2026-12-10 22:26",
  "repos_mined": 30,
  "algorithms": {
+  "peb_patch": [
+   "Autoplay1999/mhyprot2",
+   "Dy-Baby/ReadWriteDriver",
+   "FelixGarciaOrg/Vendetta",
+   "RngesusSolutions/Checkmate",
+   "Roadmvn/C-Full-Offensive-Course",
+   "ayoubfaouzi/al-khaser",
+   "lhaasper/EternitySpooferSIGNED",
+   "mallgrab/CWHook",
+   "pinopostino/conan-tool",
+   "sank20144/MNS-System",
+   "un4ckn0wl3z/HerculesAC",
+   "xhscfq/UnrealVTDbg"
+  ],
   "lfh_front_end_heap": [
    "ayoubfaouzi/al-khaser",
    "lhaasper/EternitySpooferSIGNED",
@@ -16,6 +30,21 @@
    "ayoubfaouzi/al-khaser",
    "lhaasper/EternitySpooferSIGNED",
    "sank20144/MNS-System"
+  ],
+  "iat_bypass": [
+   "ANormalFreeModel/Debloat-Engine",
+   "DevMatheusPontes/NoMercy",
+   "EobanZ/Anti-Cheat_Bachelor",
+   "Lovuwer/FluffyApp-RE",
+   "MulanYueh/VMProtect3.5.1",
+   "Roadmvn/C-Full-Offensive-Course",
+   "ayoubfaouzi/al-khaser",
+   "lhaasper/EternitySpooferSIGNED",
+   "mallgrab/CWHook",
+   "sank20144/MNS-System",
+   "un4ckn0wl3z/HerculesAC",
+   "x3ucher/hooxbox",
+   "xhscfq/UnrealVTDbg"
   ],
   "ntquery_object_dbg": [
    "ayoubfaouzi/al-khaser",
@@ -80,6 +109,7 @@
    "sank20144/MNS-System"
   ],
   "xen_detect": [
+   "InsideExploit/phoenix-ac",
    "ayoubfaouzi/al-khaser",
    "sank20144/MNS-System"
   ],
@@ -94,12 +124,18 @@
    "sank20144/MNS-System"
   ],
   "hyperv_detect": [
+   "DevMatheusPontes/NoMercy",
    "Roadmvn/C-Full-Offensive-Course",
    "Seth9976/DenuvOwO_SRC_V4",
    "xhscfq/UnrealVTDbg"
   ],
-  "vmware_backdoor": [
-   "vmware/open-vm-tools"
+  "mutex_bypass": [
+   "DevMatheusPontes/NoMercy",
+   "DrunkenDream/Bypass_DBG",
+   "Roadmvn/C-Full-Offensive-Course"
+  ],
+  "driver_mapper": [
+   "Dy-Baby/ReadWriteDriver"
   ]
  }
 }

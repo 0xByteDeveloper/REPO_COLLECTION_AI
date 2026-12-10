@@ -102,6 +102,59 @@ VOID ErasePEHeaderFromMemory()
 ```
 
 
+## driver_mapper
+
+kaynak: Dy-Baby/ReadWriteDriver / driver.c
+```cpp
+#include "driver.h"
+#include <ntdef.h>
+#include <ntifs.h>
+#include <intrin.h>
+#include <ntimage.h>
+#include <minwindef.h>
+
+typedef PVOID(__fastcall* MmAllocateIndependentPages_t)(IN  SIZE_T NumberOfBytes, IN  ULONG Node);
+MmAllocateIndependentPages_t MmAllocateIndependentPages;
+
+typedef BOOLEAN(__fastcall* MmSetPageProtection_t)(__in_bcount(NumberOfBytes) PVOID VirtualAddress, __in SIZE_T NumberOfBytes, __in ULONG NewProtect);
+MmSetPageProtection_t MmSetPageProtection;
+
+extern NTSYSAPI PVOID RtlPcToFileHeader(PVOID PcValue, PVOID* BaseOfImage);
+
+PVOID allocated_memory;
+DWORD32 usermode_module_pid = 0;
+
+void CopyHeadersAndSections(LPVOID source, LPVOID destination, PIMAGE_NT_HEADERS pNTHeader)
+{
+	// Don't copy PE header - could be detected
+	//memcpy(destination, source, pNTHeader->OptionalHeader.SizeOfHeaders);
+
+	PIMAGE_SECTION_HEADER pSectionHeader = IMAGE_FIRST_SECTION(pNTHeader);
+	for (WORD i = 0; i < pNTHeader->FileHeader.NumberOfSections; i++)
+	{
+		if (!pSectionHeader[i].SizeOfRawData)
+			continue;
+
+		memcpy((PBYTE)destination + pSectionHeader[i].VirtualAddress, (PBYTE)source + pSectionHeader[i].PointerToRawData, pSectionHeader[i].SizeOfRawData);
+	}
+}
+
+UNICODE_STRING ASCIIToUnicode(char* ascii, wchar_t* memory, size_t memory_size)
+{
+	UNICODE_STRING str;
+	wchar_t* wchar_meme = memory;
+	while (*memory++ = *ascii++)
+		memory_size--;
+
+	str.Buffer = wchar_meme;
+	str.Length = memory_size * sizeof(wchar_t);
+	return str;
+}
+
+void FixIAT(LPVOID destination, PIMAGE_NT_HEADERS pNTHea
+```
+
+
 ## handle_protection
 
 kaynak: ayoubfaouzi/al-khaser / sethandleinformation_api.cpp
@@ -145,48 +198,101 @@ BOOL SetHandleInformatiom_ProtectedHandle()
 
 ## hyperv_detect
 
-kaynak: Roadmvn/C-Full-Offensive-Course / example.c
+kaynak: DevMatheusPontes/NoMercy / antihypervisor.cpp
 ```cpp
+#include "NM_Index.h"
+#include "NM_Main.h"
+#include "AntiDebug.h"
+
+bool CAntiDebug::CheckCPUId()
+{
+	INT CPUInfo[4] = { -1 };
+
+	/* Query hypervisor precense using CPUID (EAX=1), BIT 31 in ECX */
+	__cpuid(CPUInfo, 1);
+	return ((CPUInfo[2] >> 31) & 1);
+}
+
+bool CAntiDebug::HypervisorCheckTriggered()
+{
+	auto bRet = FALSE;
+#ifndef _M_X64
+	__asm
+	{
+		pushad
+			pushfd
+			pop eax
+			or eax, 0x00200000
+			push eax
+			popfd
+			pushfd
+			pop eax
+			and eax, 0x00200000
+			jz CPUID_NOT_SUPPORTED
+			xor eax, eax
+			xor edx, edx
+			xor ecx, ecx
+			xor ebx, ebx
+			inc eax
+			cpuid
+			test ecx, 0x80000000
+			jnz Hypervisor
+			mov bRet, 0
+			jmp bye
+		Hypervisor :
+		mov bRet, 1
+			jmp bye
+		CPUID_NOT_SUPPORTED :
+		mov bRet, 2
+		bye :
+			popad
+	}
+#endif
+	return (bRet == TRUE);
+}
+
+bool CAntiDebug::CheckUdpPorts()
+{
+	auto bRet = false;
+	auto pUdpTable = (PMIB_UDPTABLE)g_nmApp->DynamicWinapiInstance()->NTHelper()->Alloc(sizeof(PMIB_UDPTABLE), __FUNCTION__);
+
+	auto dwNeedSize = 0UL;
+	auto dwUdpRet = GetUdpTable(pUdpTable, &dwNeedSize, TRUE);
+
+	if (dwUdpRet == ERROR_INSUFFICIENT_BUFFER)
+	{
+		g_nmApp->DynamicWinapiInstance()->NTHelper()->Free(pUdpTable);
+		pUdpTable = (PMIB_UDPTABLE)g_nmApp->DynamicWinapiInstance()->NTHelper()->Alloc(dwNeedSize, __FUNCTION__);
+
+		dwUdpRet = GetUdpTable(pUdpTable, &dwNeedSize, TRUE);
+	}
+
+	if (dwUdpRet == NO_ERROR)
+	{
+		if (pUdpTable->dwNumEntries > 0)
+		{
+			auto iPortCount = 0UL;
+			for (auto i = 0UL; i < pUdpTable->dwNumEntries; i++)
+			{
+				switch (pUdpTable->table
+```
+
+
+## iat_bypass
+
+kaynak: ayoubfaouzi/al-khaser / moduleboundshookcheck.cpp
+```cpp
+#include "pch.h"
+
 /*
- * OBJECTIF  : Detection et interaction avec les hyperviseurs
- * PREREQUIS : Architecture CPU, VT-x/AMD-V, CPUID
- * COMPILE   : cl example.c /Fe:example.exe
- *
- * Les hyperviseurs (Hyper-V, VMware, VirtualBox) sont detectables.
- * Important pour les malwares (anti-sandbox) et les rootkits
- * (certains utilisent un hyperviseur custom).
- */
 
-#include <windows.h>
-#include <stdio.h>
-#include <intrin.h>
+This check works by asking for the addresses of a whole load of APIs from a library, then checking that the resulting pointer is within that library's memory addrress space.
 
-void demo_cpuid_detection(void) {
-    printf("[1] Detection hyperviseur via CPUID\n\n");
+Note that this is an incomplete set of APIs on purpose. Some APIs are redirected to alternative implementations on Windows 10, and those APIs have been omitted.
 
-    /* CPUID leaf 1 : bit 31 de ECX = hyperviseur present */
-    int regs[4] = {0};
-    __cpuid(regs, 1);
-    int hypervisor_present = (regs[2] >> 31) & 1;
-    printf("    CPUID(1).ECX bit 31 : %d (%s)\n\n",
-           hypervisor_present,
-           hypervisor_present ? "HYPERVISEUR DETECTE" : "Bare metal");
+*/
 
-    if (hypervisor_present) {
-        /* CPUID leaf 0x40000000 : hyperviseur vendor string */
-        __cpuid(regs, 0x40000000);
-        char vendor[13] = {0};
-        memcpy(vendor, &regs[1], 4);
-        memcpy(vendor + 4, &regs[2], 4);
-        memcpy(vendor + 8, &regs[3], 4);
-        printf("    Vendor string : %s\n", vendor);
-
-        /* Identifier l'hyperviseur */
-        const char* name = "Inconnu";
-        if (strncmp(vendor, "Microsoft Hv", 12) == 0) name = "Hyper-V / WSL2";
-        else if (strncmp(vendor, "VMwareVMware", 12) == 0) name = "VMware";
-        else if (strncmp(vendor, "VBoxVBoxVBox", 12) == 0) name = "VirtualBox";
-        else if (strncmp(vendor, "KVMKVMKVM", 9) 
+char apis_kernel32[] = "ActivateActCtx ActivateActCtxWorker AddAtomA AddAtomW AddConsoleAliasA AddConsoleAliasW AddIntegrityLabelToBoundaryDescriptor AddLocalAlternateComputerNameA AddLocalAlternateComputerNameW AddRefActCtx AddRefActCtxWorker AddResourceAttributeAce AddSIDToBoundaryDescriptor AddScopedPolicyIDAce AddSecureMemoryCacheCallback AdjustCalendarDate AllocConsole AllocateUserPhysicalPages AllocateUserPhysicalPagesNuma ApplicationRecoveryFinished ApplicationRecoveryInProgress AreFileApisANSI AssignProcessToJobObject AttachConsole BackupRead BackupSeek BackupWrite BaseCheckAppcompatCache BaseCheckAppcompatCacheEx BaseCheckAppcompatCacheExWorker BaseCheckAppcompatCacheWorker BaseCheckElevation BaseCleanupAppcompatCacheSupport BaseCleanupAppcompatCacheSupportWorker BaseDestroyVDMEnvironment BaseDllReadWriteIniFile BaseDumpAppcompatCache BaseDumpAppcompatCacheWorker BaseElevationPostProcessing BaseFlushAppcompatCache BaseFlushAppcompatCacheWorker BaseFormatObjectAttributes BaseFormatTimeOut BaseFreeAppCompatDataForProcessWorker BaseGenerateAppCompatData BaseGetNamedObjectDirectory BaseInitAppcompatCacheSupport Bas
 ```
 
 
@@ -373,6 +479,70 @@ Note that this is an incomplete set of APIs on purpose. Some APIs are redirected
 */
 
 char apis_kernel32[] = "ActivateActCtx ActivateActCtxWorker AddAtomA AddAtomW AddConsoleAliasA AddConsoleAliasW AddIntegrityLabelToBoundaryDescriptor AddLocalAlternateComputerNameA AddLocalAlternateComputerNameW AddRefActCtx AddRefActCtxWorker AddResourceAttributeAce AddSIDToBoundaryDescriptor AddScopedPolicyIDAce AddSecureMemoryCacheCallback AdjustCalendarDate AllocConsole AllocateUserPhysicalPages AllocateUserPhysicalPagesNuma ApplicationRecoveryFinished ApplicationRecoveryInProgress AreFileApisANSI AssignProcessToJobObject AttachConsole BackupRead BackupSeek BackupWrite BaseCheckAppcompatCache BaseCheckAppcompatCacheEx BaseCheckAppcompatCacheExWorker BaseCheckAppcompatCacheWorker BaseCheckElevation BaseCleanupAppcompatCacheSupport BaseCleanupAppcompatCacheSupportWorker BaseDestroyVDMEnvironment BaseDllReadWriteIniFile BaseDumpAppcompatCache BaseDumpAppcompatCacheWorker BaseElevationPostProcessing BaseFlushAppcompatCache BaseFlushAppcompatCacheWorker BaseFormatObjectAttributes BaseFormatTimeOut BaseFreeAppCompatDataForProcessWorker BaseGenerateAppCompatData BaseGetNamedObjectDirectory BaseInitAppcompatCacheSupport Bas
+```
+
+
+## mutex_bypass
+
+kaynak: DevMatheusPontes/NoMercy / mutexhelper.h
+```cpp
+#pragma once
+#include <windows.h> 
+#include <string>
+
+class CLimitSingleInstance
+{
+	public:
+		CLimitSingleInstance() = default;
+		CLimitSingleInstance(const std::string & szMutexName) :
+			m_szMutexName(szMutexName)
+		{
+		}   
+		~CLimitSingleInstance() = default;
+
+		bool CreateInstance()
+		{
+			SECURITY_ATTRIBUTES sa	= { 0 };
+			sa.nLength				= sizeof(sa);
+
+			m_hMutex = CreateMutexA(&sa, FALSE, m_szMutexName.c_str());
+			if (!m_hMutex || m_hMutex == INVALID_HANDLE_VALUE)
+				return false;
+
+			return true;
+		}
+
+		void CloseInstance()
+		{
+			if (m_hMutex)
+			{
+				CloseHandle(m_hMutex);
+				m_hMutex = NULL;
+			}
+		}
+
+		bool IsAnotherInstanceRunning() 
+		{
+			CreateInstance();
+
+			auto dwLastError = GetLastError();
+
+			CloseInstance();
+			return (ERROR_ALREADY_EXISTS == dwLastError);
+		}
+
+		bool ProtectInstance()
+		{
+			if (!m_hMutex || m_hMutex == INVALID_HANDLE_VALUE)
+				return false;
+			return SetHandleInformation(m_hMutex, HANDLE_FLAG_PROTECT_FROM_CLOSE, HANDLE_FLAG_PROTECT_FROM_CLOSE);
+		}
+
+	private:
+		std::string m_szMutexName;
+		HANDLE		m_hMutex;
+};
+
 ```
 
 
@@ -587,6 +757,50 @@ BOOL parallels_check_mac()
 {
 	// Parallels, Inc. 
 	return check_mac_addr(_T("\x00\x1C\x42"));
+}
+
+```
+
+
+## peb_patch
+
+kaynak: ayoubfaouzi/al-khaser / beingdebugged.cpp
+```cpp
+#include "pch.h"
+#include "BeingDebugged.h"
+
+
+BOOL
+IsDebuggerPresentPEB(
+	VOID
+)
+/*++
+
+Routine Description:
+
+	Checks if the BeingDebugged flag is set in the Process Environment Block (PEB).
+	This is effectively the same code that IsDebuggerPresent() executes internally.
+	The PEB pointer is fetched from DWORD FS:[0x30] on x86_32 and QWORD GS:[0x60] on x86_64.
+
+Arguments:
+
+	None
+
+Return Value:
+
+	TRUE - if debugger was detected
+	FALSE - otherwise
+--*/
+{
+#if defined (ENV64BIT)
+	PPEB pPeb = (PPEB)__readgsqword(0x60);
+
+#elif defined(ENV32BIT)
+	PPEB pPeb = (PPEB)__readfsdword(0x30);
+
+#endif
+
+	return pPeb->BeingDebugged == 1;
 }
 
 ```
@@ -951,49 +1165,6 @@ VOID virtual_pc_reg_keys()
 	}
 }
 
-```
-
-
-## vmware_backdoor
-
-kaynak: vmware/open-vm-tools / tclodefs.h
-```cpp
-/*********************************************************
- * Copyright (c) 2009-2025 Broadcom. All Rights Reserved.
- * The term "Broadcom" refers to Broadcom Inc. and/or its subsidiaries.
- *
- * This program is free software; you can redistribute it and/or modify it
- * under the terms of the GNU Lesser General Public License as published
- * by the Free Software Foundation version 2.1 and no later version.
- *
- * This program is distributed in the hope that it will be useful, but
- * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY
- * or FITNESS FOR A PARTICULAR PURPOSE.  See the Lesser GNU General Public
- * License for more details.
- *
- * You should have received a copy of the GNU Lesser General Public License
- * along with this program; if not, write to the Free Software Foundation, Inc.,
- * 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA.
- *
- *********************************************************/
-
-#ifndef _TCLODEFS_H_
-#define _TCLODEFS_H_
-
-/**
- * @file tclodefs.h
- *
- * Miscelaneous GuestRPC definitions. There include generic definitions not
- * particular to any application, and also some application-specific definitions
- * that don't really justify a separate header file.
- */
-
-/** TCLO channel name for the main Tools service. */
-#define TOOLS_DAEMON_NAME         "toolbox"
-/** TCLO channel name for the Tools configuration UI. */
-#define TOOLS_CTLPANEL_NAME       "toolbox-ui"
-/** TCLO channel name for the Tools user service. */
-#define TOOL
 ```
 
 
