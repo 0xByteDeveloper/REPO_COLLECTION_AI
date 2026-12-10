@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 18000, "processed_new": 1168, "errors": 3, "repos_with_findings": 552, "done_total": 17168, "kept_bytes": 9809584, "keep_budget": 3588325376, "last_repo": "ahxp/RustVM", "ts": 1796866478.462485}
+{"parti": 1, "selected": 18000, "processed_new": 1470, "errors": 4, "repos_with_findings": 701, "done_total": 17470, "kept_bytes": 11249789, "keep_budget": 3588325376, "last_repo": "olegshirko/anvil", "ts": 1796867088.6127412}
