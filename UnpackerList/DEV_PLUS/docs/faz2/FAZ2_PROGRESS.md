@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-10 00:20:39 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 00:30:45 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
@@ -46,11 +46,11 @@
 
 ## Push döngüsü
 
-- ` mode change 100644 => 100755 iso_windows_edit/izleyiciFinder/tools/rescan_carriers.py`
-- ` mode change 100644 => 100755 iso_windows_edit/izleyiciFinder/web/panel.html`
-- ` create mode 100644 multiclient_guard/ANALYSIS/batch4_stats.md`
-- ` create mode 100644 virtualmachine_detect/parti7_report.md`
-- ` create mode 100644 virtualmachine_detect/scripts/build_parti7_report.py`
+- ` virtualmachine_detect/PROGRESS.md                  |  12 +-`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt | 299 +++++++++++++++++++++`
+- ` .../scripts/data/parti1_status.json                |   2 +-`
+- ` 4 files changed, 334 insertions(+), 7 deletions(-)`
+- ` create mode 100644 multiclient_guard/ANALYSIS/batch5_stats.md`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
