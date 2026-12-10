@@ -21998,3 +21998,16 @@ mkmk435/BYOKSH
 mkmk435/SnitchSlayer
 opsecblueberry/Aegis-FS
 carls0n/deception
+fluffycats31/insider
+yasimmy/HardwareID-changer
+0TheSpy/LoadlibraryIntercept
+Lain-droid/saturn
+Apollonny/KeyAuth-Patcher
+Jahsehonfroy12/Baldur-s-Gate-3
+Dagoat000/VeilNET
+miguel-herrog/CHIP-8-Interpreter
+HelgeSverre/lira
+Alex230805/JAAT
+FrederikTobner/CHIP-8
+tachyon-tachnologies/tachyon-vm
+N230881/MiniC-Compiler

@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 22000, "processed_new": 1097, "errors": 4, "repos_with_findings": 478, "done_total": 22000, "kept_bytes": 4999557, "keep_budget": 1225523200, "last_repo": "carls0n/deception", "ts": 1796904201.646088}
+{"parti": 1, "selected": 24000, "processed_new": 13, "errors": 0, "repos_with_findings": 6, "done_total": 22013, "kept_bytes": 111245, "keep_budget": 1190559744, "last_repo": "N230881/MiniC-Compiler", "ts": 1796904286.374587}

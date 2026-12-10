@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 11:54:40)
+## Şu anki durum  (güncelleme: 2026-12-10 12:04:46)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 21822 / 60.676 |
-| Seçim penceresi | 22000 (bu zincir koşusu) |
-| Bulgulu repo | 8012 |
-| Hata (boş/silinmiş) | 4 |
-| Korunan kaynak | 93.3 MB (%80 disk kuralı) |
+| İşlenen repo | 22012 / 60.676 |
+| Seçim penceresi | 24000 (bu zincir koşusu) |
+| Bulgulu repo | 8114 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 96.0 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | vmware-archive/vcenter-event-broker-appliance |
-| Son koşu zamanı | 2026-12-10 11:54:38 |
+| Son repo | tachyon-tachnologies/tachyon-vm |
+| Son koşu zamanı | 2026-12-10 12:04:44 |
 
 ## Zincir
 
