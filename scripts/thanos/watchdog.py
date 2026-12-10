@@ -27,7 +27,9 @@ EVENTS = f"{HARVEST}/events.jsonl"
 REPORT = f"{ROOT}/download/THANOS_FIX_10saat_Durum_Raporu.md"
 
 CHECK_INTERVAL = 60          # seconds between liveness checks
-CHECKPOINT_EVERY = 90 * 60   # intermediate build_kb + push cadence
+# v3.0: kullanıcı talimatı — 10 dakikada bir checkpoint (ZIP push), pencere
+# WATCH_HOURS ile (bu oturumda 6 saat)
+CHECKPOINT_EVERY = int(os.environ.get("CHECKPOINT_MIN", "10")) * 60
 END_TS = None                # set in main() from target clock time
 
 
@@ -39,15 +41,44 @@ def log(msg: str):
 
 
 def loop_alive() -> bool:
+    # v2.5.2: liveness = süreç VAR + (loop.log taze YA DA süreç CPU'da
+    # aktif). ANALYZE batch yazımı 15-25 dk sürer ve bu sürede log akamaz —
+    # eski "events yaşı" testi canlı ANALYZE'i öldürüyordu (581-yetim
+    # kazası). CPU taraması /proc tick'leriyle yapılır.
     r = subprocess.run(["pgrep", "-f", "deep_loop.py"],
                        capture_output=True)
     if r.returncode != 0:
         return False
-    try:
-        age = time.time() - os.path.getmtime(EVENTS)
-        return age < 12 * 60
-    except OSError:
+    for probe in (f"{HARVEST}/loop.log", EVENTS):
+        try:
+            if time.time() - os.path.getmtime(probe) < 10 * 60:
+                return True
+        except OSError:
+            continue
+    return _loop_cpu_active()
+
+
+def _loop_cpu_active() -> bool:
+    """deep_loop süreç(ler)i son 3 saniyede CPU harcadıysa canlıdır."""
+    def ticks(pids):
+        total = 0
+        for pid in pids:
+            try:
+                with open(f"/proc/{pid}/stat") as f:
+                    parts = f.read().rsplit(")", 1)[1].split()
+                    total += int(parts[11]) + int(parts[12])  # utime+stime
+            except (OSError, IndexError, ValueError):
+                pass
+        return total
+    pids = [p for p in subprocess.run(
+        ["pgrep", "-f", "deep_loop.py"], capture_output=True,
+        text=True).stdout.split() if p.strip()]
+    if not pids:
         return False
+    a = ticks(pids)
+    time.sleep(3)
+    b = ticks(pids)
+    return b > a
 
 
 def _loop_pid_count() -> int:
@@ -84,14 +115,19 @@ def restart_loop():
 
 
 def checkpoint(tag: str):
+    # v3.0: kullanıcı talimatı — checkpoint artık ZIP: kaynak kod (C++)
+    # + kaçıncı repoda kaldık + kalan repo listesi; GitHub CHECKPOINTS/
+    # altına checkpoint<N>.zip. Her açtığında son numaraya bakar.
     for step, cmd in (
         ("build_kb", [sys.executable, f"{ROOT}/scripts/thanos/build_kb.py"]),
-        ("push", [sys.executable, f"{ROOT}/scripts/thanos/push_contents.py"]),
+        ("cpp_feed", [sys.executable, f"{ROOT}/scripts/thanos/build_cpp_feed.py"]),
+        ("ckpt_zip", [sys.executable, f"{ROOT}/scripts/thanos/checkpoint_zip.py"]),
     ):
         try:
             r = subprocess.run(cmd, capture_output=True, text=True,
-                                timeout=420, cwd=ROOT)
-            log(f"{tag}/{step}: {'ok' if r.returncode == 0 else 'FAIL'}")
+                               timeout=420, cwd=ROOT)
+            tail = (r.stdout or "").strip().splitlines()[-1:] or ['']
+            log(f"{tag}/{step}: {'ok' if r.returncode == 0 else 'FAIL'} — {tail[0][:80]}")
         except Exception as e:  # noqa: BLE001
             log(f"{tag}/{step}: error {e.__class__.__name__}")
 
