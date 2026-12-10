@@ -35,7 +35,7 @@
    "funcaptcha",
    "arkoselabs"
   ],
-  "evidence_repos": 202,
+  "evidence_repos": 203,
   "example_repos": [
    "sml2h3/ddddocr",
    "3441293738/creatorhub",
@@ -50,7 +50,7 @@
    "__ddg",
    "ddg9"
   ],
-  "evidence_repos": 245,
+  "evidence_repos": 246,
   "example_repos": [
    "D4Vinci/Scrapling",
    "CloakHQ/CloakBrowser",
@@ -81,7 +81,7 @@
    "visid_incap",
    "incap_ses"
   ],
-  "evidence_repos": 210,
+  "evidence_repos": 211,
   "example_repos": [
    "D4Vinci/Scrapling",
    "soxoj/maigret",
@@ -126,7 +126,7 @@
    "cf-turnstile",
    "turnstile.js"
   ],
-  "evidence_repos": 692,
+  "evidence_repos": 694,
   "example_repos": [
    "D4Vinci/Scrapling",
    "Yuan1z0825/nature-skills",
@@ -211,7 +211,7 @@
   "markers": [
    "altcha"
   ],
-  "evidence_repos": 138,
+  "evidence_repos": 139,
   "example_repos": [
    "dromara/Sa-Token",
    "HIllya51/LunaTranslator",
@@ -226,7 +226,7 @@
    "dxsecurity",
    "r3f"
   ],
-  "evidence_repos": 910,
+  "evidence_repos": 921,
   "example_repos": [
    "WallBreaker2/op",
    "itwanger/PaiAgent",
@@ -241,7 +241,7 @@
    "bmak",
    "akamai"
   ],
-  "evidence_repos": 571,
+  "evidence_repos": 576,
   "example_repos": [
    "TencentCloud/tencentcloud-sdk-go",
    "dr-dumpling/PaperSearch",
@@ -352,7 +352,7 @@
    "geetest-v4",
    "gt4"
   ],
-  "evidence_repos": 945,
+  "evidence_repos": 959,
   "example_repos": [
    "78778443/xssplatform",
    "yeximm/Access_wechat_article",
@@ -367,7 +367,7 @@
    "__cf_chl",
    "challenge-platform"
   ],
-  "evidence_repos": 174,
+  "evidence_repos": 177,
   "example_repos": [
    "deanxv/genspark2api",
    "xiaolajiaoyyds/regplatformm",
@@ -435,7 +435,7 @@
   "markers": [
    "rapidocr"
   ],
-  "evidence_repos": 60,
+  "evidence_repos": 62,
   "example_repos": [
    "yujian0815/fnmedia-ext",
    "toolsdk-ai/toolsdk-mcp-registry",
@@ -503,7 +503,7 @@
    "jigsaw",
    "\u6ed1\u5757"
   ],
-  "evidence_repos": 2008,
+  "evidence_repos": 2019,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -518,7 +518,7 @@
    "\u6587\u5b57\u70b9\u9009",
    "click-captcha"
   ],
-  "evidence_repos": 1278,
+  "evidence_repos": 1292,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
