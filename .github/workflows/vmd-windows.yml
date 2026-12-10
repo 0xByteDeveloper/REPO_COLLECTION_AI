@@ -95,3 +95,19 @@ jobs:
           if ($g -eq 1 -and ($v -eq 2 -or $v -eq 3)) { Write-Host "MADDE 2.1 KANIT: DLL VM'de yuklendi, kapı KAPALI, karar verildi — süreç yaşadı" }
           [VMD.VMDInject]::FreeLibrary($h) | Out-Null
           exit 0
+
+      - name: Mod 4 VMRealPC kanıtı (vmd_realpc selftest — D5-1..6, Madde 4)
+        if: always()
+        run: |
+          .\build\vmd_realpc.exe selftest > realpc_out.txt
+          $code = $LASTEXITCODE
+          Get-Content realpc_out.txt | ForEach-Object { Write-Host $_ }
+          # Kanıt satırları: idempotent plan + geri alma + TÜM METRİKLER GEÇTİ üretimi
+          $ok1 = Select-String -Path realpc_out.txt -Pattern "idempotent" -SimpleMatch
+          $ok2 = Select-String -Path realpc_out.txt -Pattern "TUM METRIKLER GECTI" -SimpleMatch
+          if ($code -eq 0 -and $ok1 -and $ok2) {
+            Write-Host "MOD 4 KANIT: katman-1 motoru canli (idempotent + skor paneli)"
+            exit 0
+          }
+          Write-Host "Mod 4 selftest beklenen kanitleri uretemedi"
+          exit 1
