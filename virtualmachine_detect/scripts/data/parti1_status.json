@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 24000, "processed_new": 59, "errors": 0, "repos_with_findings": 49, "done_total": 22059, "kept_bytes": 111245, "keep_budget": 1190559744, "last_repo": "EndruMdk/riscv-kernel-os1", "ts": 1796904406.9442503}
+{"parti": 1, "selected": 24000, "processed_new": 286, "errors": 0, "repos_with_findings": 174, "done_total": 22286, "kept_bytes": 2701546, "keep_budget": 1190559744, "last_repo": "overkazaf/unpack", "ts": 1796904889.8629158}

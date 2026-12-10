@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 12:04:46)
+## Şu anki durum  (güncelleme: 2026-12-10 12:14:49)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 22012 / 60.676 |
+| İşlenen repo | 22285 / 60.676 |
 | Seçim penceresi | 24000 (bu zincir koşusu) |
-| Bulgulu repo | 8114 |
+| Bulgulu repo | 8281 |
 | Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 96.0 MB (%80 disk kuralı) |
+| Korunan kaynak | 98.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | tachyon-tachnologies/tachyon-vm |
-| Son koşu zamanı | 2026-12-10 12:04:44 |
+| Son repo | DimaReverse/vorthyx |
+| Son koşu zamanı | 2026-12-10 12:14:48 |
 
 ## Zincir
 
