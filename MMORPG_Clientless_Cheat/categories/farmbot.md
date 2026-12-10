@@ -3,7 +3,7 @@
 Otomatik çiftlik/av altın farmı (farm bot, auto farm, 打金, 挂机).
 
 Kaynak: MMORPG_Clientless_Cheat_Source_Catalog.md — oturum-27d otomatik sınıflandırma.
-Oyun bölümü: 1725 · Depo satırı: 4941
+Oyun bölümü: 1725 · Depo satırı: 4731
 
 ## Genel / Çoklu Oyun
 
@@ -14,9 +14,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Sunpiamplifys/Deadlock-helper-2026](https://github.com/Sunpiamplifys/Deadlock-helper-2026) | 🔮 Deadlock Hack 2026 - Aimbot, Player ESP, Wallhack, Silent Aim, No Recoil, No Spread, Infinite Ammo, God Mode, Speed Hack, Auto Farm, Souls Tracker,  | 2026-11-20 | **38** | ORTA | 5 | | — |
 | [SkidBit/Metin-2-Bot-Rubinum2-Pserver](https://github.com/SkidBit/Metin-2-Bot-Rubinum2-Pserver) | Autonomous inmemory farmbot for the Metin 2 private server Rubinum 2. | 2021-01-15 | **35** | ORTA | 32 | | — |
 | [levk1ng/HACK-PET-SIMULATOR-99-](https://github.com/levk1ng/HACK-PET-SIMULATOR-99-) | auto farm, skin animation, teleport, speedhack and more | 2024-01-21 | **32** | ZAYIF | 0 | | — |
-| [mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu](https://github.com/mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu) | Metin2 otomatik balık tutma botu otomatik kasılma enerji parçası. (Metin2 AutoFishing Bot, level bot) | 2026-04-12 | **31** | ZAYIF | 8 | | — |
 | [nicoladarius/Metin2-Automatic-Farming-Bot](https://github.com/nicoladarius/Metin2-Automatic-Farming-Bot) | This Metin2 Farm Bot is an automated tool designed to help you efficiently farm in Metin2 without manual intervention. Built using Python and a variet | 2025-01-31 | **31** | ORTA | 10 | | — |
-| [metecicek/Metin2-Farm-Bot](https://github.com/metecicek/Metin2-Farm-Bot) | Metin2 Farm Botu 2026 | 2026-04-19 | **30** | ORTA | 21 | | — |
 | [Bidon47/fishBot](https://github.com/Bidon47/fishBot) | Fishing bot for Metin2 | 2020-07-27 | **29** | ZAYIF | 1 | | — |
 | [Autarch-s/metin2-bot](https://github.com/Autarch-s/metin2-bot) | Metin2 Farm Bot \| Perfomant EventHandler \| Module finder & dumper | 2020-09-10 | **27** | ZAYIF | 2 | | — |
 | [FlashBeetleSilos/bss-honey-helper](https://github.com/FlashBeetleSilos/bss-honey-helper) | 🐝 Bee Swarm Simulator Hack Script 2026 - undetected cheat for Windows 10/11 and mobile. Auto Farm, Auto Dig, Auto Sprinkler, Auto Quest, Auto Convert, | 2026-10-30 | **25** | ZAYIF | 0 | | — |
@@ -28,35 +26,26 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [screesnipe87/build-a-boat-autochest-script](https://github.com/screesnipe87/build-a-boat-autochest-script) | Build A Boat For Treasure (BABFT) Auto-Gold & Schematic Builder Roblox Cheat, Script, Keyless Executor & Hack Hub (v2.5.4 Windows 10/11 x64) — Auto Fa | 2026-12-08 | **50** | GÜÇLÜ | 90 | | — |
 | [razy2056-cpu/roblox-power-hub-prime](https://github.com/razy2056-cpu/roblox-power-hub-prime) | Roblox Script Hub 2026: 800+ Games Auto Farm ESP Aimbot Admin Tools | 2026-12-02 | **48** | ORTA | 72 | | — |
-| [CivilFlashKindlee/murder-mystery-2-helper-2026](https://github.com/CivilFlashKindlee/murder-mystery-2-helper-2026) | 🔪 Murder Mystery 2 Script 2026 - undetected cheat for Windows 10/11. Role ESP, Name ESP, Gun Drop ESP, Aimbot, Silent Aim, Knife Aura, Auto Farm Coins | 2026-12-07 | **41** | ORTA | 10 | | — |
 | [iharsh01/anime-adventures-helper](https://github.com/iharsh01/anime-adventures-helper) | Anime Adventures Helper: Auto Farm, Banner Sniper, ESP and More for Windows | 2026-12-02 | **40** | ORTA | 163 | | — |
 | [rivals-rbx/rivals-script-v3](https://github.com/rivals-rbx/rivals-script-v3) | Rivals Script — Auto Farm, No Key, FlyHack, Aimbot, No Clip, ESP, Auto Load Gun, Skin Changer, FPS Boost, Rapid Fire in Roblox game Rivals. | 2026-08-17 | **39** | ORTA | 30 | | — |
 | [garenapanian18-dot/auto-barnaby-omega](https://github.com/garenapanian18-dot/auto-barnaby-omega) | Automated Barnaby Farm Bot for Dandy's World 2026 | 2026-12-02 | **37** | ORTA | 69 | | — |
 | [9444972740m-cell/expedition-loopmate](https://github.com/9444972740m-cell/expedition-loopmate) | Anime Expeditions Auto Farm 2026: Portable No-Account Expedition Repeater With Hotkey Stop | 2026-12-02 | **33** | ORTA | 69 | | — |
 | [DrizzleMelodyCools/DONT-SPLASH](https://github.com/DrizzleMelodyCools/DONT-SPLASH) | 💧 DONT SPLASH hack script 2026 - undetected cheat for Windows 10/11. Monster ESP, Auto Farm Coins, Auto Throw Pebble, Flare Alert, Valve ESP, Room ESP | 2026-11-17 | **33** | ZAYIF | 0 | | — |
 | [GradeBursarGraphsd/Survive-Your-Ideas](https://github.com/GradeBursarGraphsd/Survive-Your-Ideas) | ✏️ Survive Your Ideas hack script 2026 - undetected cheat for Windows 10/11. Auto Farm Cash, Auto Write, Best Words, Word Finder, Auto Submit, Player  | 2026-11-17 | **33** | ZAYIF | 1 | | — |
-| [KingStar1001/Blox-Fruits-Script](https://github.com/KingStar1001/Blox-Fruits-Script) | Blox Fruits Script - the ultimate Roblox script for Blox Fruits. Featuring auto farming, auto boss fights, teleportation, ESP, infinite energy, and mo | 2023-08-10 | **33** | ZAYIF | 1 | | — |
-| [MotoRyuji4/Velora-Tower-Sentinel-Overlay](https://github.com/MotoRyuji4/Velora-Tower-Sentinel-Overlay) | Best Roblox Tower Heroes Auto Farmer with OCR Macros 2026 | 2026-12-02 | **33** | ORTA | 70 | | — |
 | [NIFFER566/nocturne-roll-orchestrator](https://github.com/NIFFER566/nocturne-roll-orchestrator) | Best Open Source Sols RNG Auto Farm Overnight Script 2026 No Account Needed | 2026-12-02 | **33** | ORTA | 70 | | — |
 | [Righteous-cistaceae8038/roblox-script-hub-premium-2026](https://github.com/Righteous-cistaceae8038/roblox-script-hub-premium-2026) | Unlock 800+ Roblox games with premium scripts—auto farm, ESP, aimbot, and admin tools in one hub. | 2026-10-13 | **33** | ZAYIF | 0 | | — |
 | [TempestPaladinScoops/Stand-Out](https://github.com/TempestPaladinScoops/Stand-Out) | ⚔️ Stand Out Hack Script 2026 - undetected cheat for Windows 10/11. Auto farm, auto quest, auto attack, auto combo, auto dodge, auto reroll stand, sta | 2026-11-17 | **33** | ZAYIF | 0 | | — |
 | [colonyguardianawak/RUNAWAYSs](https://github.com/colonyguardianawak/RUNAWAYSs) | 🚔 RUNAWAYS Script Hack 2026 - undetected cheat for Windows 10/11 & Mobile. Auto farm, loot ESP, money ESP, aimbot, silent aim, kill aura, teleport to  | 2026-11-17 | **33** | ZAYIF | 0 | | — |
-| [osamaabukhaber/Blox-Fruits-script_Roblox](https://github.com/osamaabukhaber/Blox-Fruits-script_Roblox) | Blox Fruits Script - the ultimate Roblox script for Blox Fruits. Featuring auto farming, auto boss fights, teleportation, ESP, infinite energy, and mo | 2024-09-29 | **33** | ZAYIF | 2 | | — |
 | [roblox-bs/toh-tower-climb-helper](https://github.com/roblox-bs/toh-tower-climb-helper) | 🗼 Tower of Hell Hack Script 2026 - undetected cheat for Windows 10/11 and mobile. Fly, Noclip, Infinite Jump, Jump Power, Speed, Float, God Mode, Fall | 2026-10-30 | **33** | ZAYIF | 0 | | — |
 | [OmarDesouky96/auto-crusher-loop](https://github.com/OmarDesouky96/auto-crusher-loop) | Roblox Car Crushers 2 Auto Farm Script 2026: AFK Cash Grinding Guide | 2026-12-02 | **32** | ORTA | 71 | | — |
 | [Saymmon17/Pet-Sim-99-AutoFarm-Suite](https://github.com/Saymmon17/Pet-Sim-99-AutoFarm-Suite) | Best Roblox Pet Simulator 99 Auto Farm Guide and Ranking Tips 2026 | 2026-12-02 | **32** | ORTA | 68 | | — |
-| [roblox-bs/tsb-strongest-helper](https://github.com/roblox-bs/tsb-strongest-helper) | 🥊 The Strongest Battlegrounds Hack Script 2026 - undetected cheat for Windows 10/11 and mobile. Auto Counter, Auto Block, True DownSlam, No Dash Endla | 2026-10-30 | **32** | ORTA | 0 | | — |
 | [totalapplicat/Roblox-Auto-Farm-Admin-Commands](https://github.com/totalapplicat/Roblox-Auto-Farm-Admin-Commands) | Roblox Auto Farm Script and Admin Commands - automate grinding and execute admin commands like teleport, fly and spawn for Windows. | 2026-10-15 | **32** | ZAYIF | 9 | | — |
 | [Monsterglomanors/jujutsu-zero-helper](https://github.com/Monsterglomanors/jujutsu-zero-helper) | ⛩️ Jujutsu Zero Script Hack 2026 - undetected cheat for Windows 10/11 & Mobile. Auto farm, auto raid, kill aura, auto skill, auto roll clan, auto open | 2026-11-17 | **31** | ZAYIF | 0 | | — |
-| [Cweamy/Anime-Squadron-Creams-Macro](https://github.com/Cweamy/Anime-Squadron-Creams-Macro) | Cream's Macro \| Anime Squadron - Auto farming bot for Roblox Anime Squadron | 2026-07-20 | **28** | ZAYIF | 1 | | — |
 | [Vkestsu/Adopt-Me-Script](https://github.com/Vkestsu/Adopt-Me-Script) | Adopt Me Script 2026 - Best Adopt Me Hack \| Auto Farm, Auto Dupe, God Mode, Fly Hack, Speed Hack, Unlimited Money, Pet ESP \| Best Adopt Me Roblox Sc | 2026-06-03 | **28** | ZAYIF | 7 | | — |
 | [vertexstonesubw/RogueLineage-Roblox](https://github.com/vertexstonesubw/RogueLineage-Roblox) | 🎮 Rogue Lineage Script 2026 - god mode, auto parry, auto attack enemies, auto farm silver and experience, auto collect loot, auto upgrade weapons and  | 2026-07-02 | **28** | ZAYIF | 1 | | — |
-| [Nucleusbetweenshroudee/Adopt-Me-Helper](https://github.com/Nucleusbetweenshroudee/Adopt-Me-Helper) | 🐾 Adopt Me Script 2026 - undetected cheat for Windows 10/11. Pet Spawner, Tradable Pet Spawner, Auto Hatch Eggs, Auto Farm Bucks, Auto Farm Candy, Clo | 2026-12-07 | **27** | ZAYIF | 10 | | — |
 | [iDebotizGonsar/Build-An-Island](https://github.com/iDebotizGonsar/Build-An-Island) | Download Build An Island Script - Ultimate Island Creator with Auto Farm, Hack Tools & Cheat Menu for Roblox 2025 | 2025-07-03 | **27** | ZAYIF | 1 | | — |
 | [moatgovernorarbore/blox-fruits-helper-2026](https://github.com/moatgovernorarbore/blox-fruits-helper-2026) | 🏴‍☠️ Blox Fruits Script 2026 - undetected cheat for Windows 10/11. Auto Farm Level, Auto Farm Chest, Auto Farm Fruit, Auto Farm Money, Auto Farm Maste | 2026-12-07 | **27** | ZAYIF | 10 | | — |
-| [moatgovernorarbore/brookhaven-rp-helper-rbx](https://github.com/moatgovernorarbore/brookhaven-rp-helper-rbx) | 🏡 Brookhaven RP Script 2026 - undetected cheat for Windows 10/11. Kick All, Kill All, Fling All, Teleport All, Troll Commands, Admin Panel, Player ESP | 2026-12-07 | **27** | ZAYIF | 10 | | — |
 | [Blox-Fruits-Cheats-Menu/.github](https://github.com/Blox-Fruits-Cheats-Menu/.github) | Blox Fruits Cheats Menu – enhance your Blox Fruits experience with aimbots, auto farm, teleportation, and more to level up faster and dominate the gam | 2025-05-01 | **25** | ZAYIF | 0 | | — |
 | [Blox-Fruits-Cheats-Menu/Blox-Fruits-Cheat-Menu](https://github.com/Blox-Fruits-Cheats-Menu/Blox-Fruits-Cheat-Menu) | Blox Fruits Cheats Menu – enhance your Blox Fruits experience with aimbots, auto farm, teleportation, and more to level up faster and dominate the gam | 2025-05-01 | **25** | ZAYIF | 0 | | — |
 | [Dimasaas/formigabot-build-an-ant-empire](https://github.com/Dimasaas/formigabot-build-an-ant-empire) | 🐜 FormigaBot: auto farm grátis para Build An Ant Empire (Roblox). Vende no melhor multiplicador, compra melhorias e upa formigas. Só visão de tela, F8 | 2026-10-05 | **24** | ZAYIF | 0 | | — |
@@ -64,7 +53,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [iKuvinenVazavex/Block-Tales](https://github.com/iKuvinenVazavex/Block-Tales) | Download Block Tales Script Hack - Auto Farm, Cheat Menu, ESP & More Features for Roblox 2025 | 2025-07-03 | **23** | ZAYIF | 1 | | — |
 | [iLuruvuxSolen/Anime-Last-Stand](https://github.com/iLuruvuxSolen/Anime-Last-Stand) | Download Anime Last Stand Script Hack - Unlimited Gems, Auto Farm & Cheat Menu for Roblox 2025 | 2025-07-03 | **23** | ZAYIF | 1 | | — |
 | [iXebamedDavenor/LifeTogether](https://github.com/iXebamedDavenor/LifeTogether) | Download LifeTogether Roblox Script Hack 2025 - Auto Farm, Cheat Menu, ESP & More | 2025-07-03 | **23** | ZAYIF | 1 | | — |
-| [Kh4ru/DBRAF](https://github.com/Kh4ru/DBRAF) | Dragon Ball Rage Auto Farmer | 2024-12-06 | **22** | ZAYIF | 2 | | — |
 | [fish-scr/fisch-script-no-key](https://github.com/fish-scr/fisch-script-no-key) | Fisch Script Bot / INFINITE Money / AFK Auto-Fish / Dupe Auto Farm Roblox Fisch [🦈 FREE OP SCRIPT] | 2025-01-31 | **21** | ZAYIF | 2 | | — |
 | [ResonanceEggJournals/toilet-tower-defense-helper-2026](https://github.com/ResonanceEggJournals/toilet-tower-defense-helper-2026) | 🚽 Toilet Tower Defense Script 2026 - undetected cheat for Windows 10/11. Auto Farm, Auto Place, Auto Upgrade, Auto Summon, Auto Skip Waves, Enemy ESP, | 2026-12-07 | **20** | ZAYIF | 0 | | — |
 | [abdulwaheed-js/Adopt-Me-Roblox-Legend](https://github.com/abdulwaheed-js/Adopt-Me-Roblox-Legend) | Adopt Me! Hack Script 2025 \| Auto Farm Bucks Pet Dupe Instant Age Up Unlock All Legendary Pets Fly Speed Hack \| Adopt Me Roblox Hack Undetected Dece | 2025-12-10 | **20** | ZAYIF | 2 | | — |
@@ -80,11 +68,9 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [djhaosstar2/Plants-Vs-Brainrots-script](https://github.com/djhaosstar2/Plants-Vs-Brainrots-script) | Auto Farm, Auto Fast Attack, Collect Cash, Auto Sell Brainrots, Dupe | 2025-10-06 | **16** | ZAYIF | 0 | | — |
 | [awesometopcoa/Roblox-Script-Hub-Auto-Farm-ESP-and-Fly](https://github.com/awesometopcoa/Roblox-Script-Hub-Auto-Farm-ESP-and-Fly) | Roblox Script Hub - Auto Farm, ESP and Fly | 2026-07-24 | **15** | ZAYIF | 1 | | — |
 | [codeharryp/RedzHubScript](https://github.com/codeharryp/RedzHubScript) | Redz Hub Script - The ultimate Roblox script hub offering powerful features like Auto Farm, ESP, and more. Safe, trusted, and designed to enhance your | 2025-03-22 | **15** | ZAYIF | 1 | | — |
-| [whatznurtgamez-commits/RobloxScriptHub](https://github.com/whatznurtgamez-commits/RobloxScriptHub) | MM2 Auto Farming Script | 2026-01-15 | **15** | ZAYIF | 1 | | — |
 | [1Qlua-RBXscript/auto-farm-build-a-boat-for-treasure](https://github.com/1Qlua-RBXscript/auto-farm-build-a-boat-for-treasure) | auto farm build a boat for treasure 6m = 1,000 gold | 2025-05-02 | **13** | ZAYIF | 0 | | — |
 | [Bipinpokhrelcoder/asteroid-simulator-roblox-scripts-hub](https://github.com/Bipinpokhrelcoder/asteroid-simulator-roblox-scripts-hub) | Asteroid Simulator Roblox Script Custom Upgrade and Auto Farm Codes 🚀✨ | 2025-08-16 | **13** | ZAYIF | 0 | | — |
 | [GreatSharkBoy/ninja-legends-2-roblox-script-hub](https://github.com/GreatSharkBoy/ninja-legends-2-roblox-script-hub) | Ultimate Ninja Legends 2 Roblox Script Hub Unlock Skills and Auto Farm 🚀🗡️ | 2025-08-17 | **13** | ZAYIF | 0 | | — |
-| [Hoho-Hub-Scr/Hoho-Hub-Script](https://github.com/Hoho-Hub-Scr/Hoho-Hub-Script) | Hoho Hub Script — Explore a feature-rich Roblox script hub with automation tools, auto farming options, quest support, and frequent updates designed f | 2026-07-15 | **13** | ZAYIF | 0 | | — |
 | [ItsPvpMB/RideAPetHub](https://github.com/ItsPvpMB/RideAPetHub) | Ride A Pet Hub - Roblox script (fly, egg ESP, auto farm, WindUI menu) | 2026-09-29 | **13** | ZAYIF | 0 | | — |
 | [NicoDahlquist/konosuba-adventures-roblox-script-hub](https://github.com/NicoDahlquist/konosuba-adventures-roblox-script-hub) | Konosuba Adventures Roblox Script Guide 🚀 Unlock Unique Auto Farm and More Scripts | 2025-08-16 | **13** | ZAYIF | 0 | | — |
 | [SagaBlackJr/adoptMEscripts](https://github.com/SagaBlackJr/adoptMEscripts) | Powerful Adopt Me script for Roblox 2025 with auto farm, pet spawner, dupe, and more. Works on PC & mobile. No key system. Instantly get free pets, al | 2025-04-22 | **13** | ZAYIF | 0 | | — |
@@ -104,14 +90,10 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [myjumperlp-byte/wow-farmbot](https://github.com/myjumperlp-byte/wow-farmbot) | Headless World of Warcraft 3.3.5a farming bot - walks, fights, loots, heals and recovers from death, with a WoW-style control panel. | 2026-11-01 | **36** | ZAYIF | 0 | | — |
 | [KroMiose/pjsk_auto_story](https://github.com/KroMiose/pjsk_auto_story) | 一个 世界计划(pjsk) 日服 的自动学习剧情(挂机)程序 | 2025-03-31 | **27** | ZAYIF | 33 | | — |
 | [SebastianTutorials/ETHEREUM-Yield-farming-bot-with-USDC-Stoploss](https://github.com/SebastianTutorials/ETHEREUM-Yield-farming-bot-with-USDC-Stoploss) | This is a simple but highly effective JavaScript local web browser ran high yield farmbot that has a built-in stop loss function the second volatility | 2022-05-24 | **25** | ZAYIF | 3 | | — |
-| [Vasile2k/SteamAuthenticatorCmd](https://github.com/Vasile2k/SteamAuthenticatorCmd) | Steam authenticator that can be used from command line | 2017-01-04 | **25** | ZAYIF | 5 | | — |
 | [amerkay/water-doser](https://github.com/amerkay/water-doser) | [FARMWARE] Smart Water Doser for Farmbot: Checks the weather and calculates how much water to dose each plant. Adjust water dose based on rain fall fr | 2019-09-17 | **25** | ZAYIF | 6 | | — |
 | [yejunhao159/seedance-runway](https://github.com/yejunhao159/seedance-runway) | 多平台 AI 视频批量生成助手 — 即梦 + Runway 双平台挂机，反检测加固，开源 MV3 Chrome 扩展 | 2026-04-20 | **25** | ZAYIF | 18 | | — |
 | [zly2006/yuketang-auto-answer](https://github.com/zly2006/yuketang-auto-answer) | Chrome拓展 雨课堂自动答题 挂机答题 | 2024-10-23 | **24** | ZAYIF | 8 | | — |
-| [zyz-airdrops/tomarket-claimer](https://github.com/zyz-airdrops/tomarket-claimer) | A python script with proxy that auto plays, auto claims, auto farms coins from the telegram airdrop bot TOMARKET. | 2024-10-22 | **24** | ZAYIF | 4 | | — |
-| [henriquepw/twitch-farm](https://github.com/henriquepw/twitch-farm) | Chrome extension for auto claim channel point on Twitch | 2020-03-30 | **23** | ZAYIF | 2 | | — |
 | [roman-kulish/ingress-farmbot](https://github.com/roman-kulish/ingress-farmbot) | Ingress Farm Bot | 2015-07-14 | **23** | ZAYIF | 4 | | — |
-| [Beyondstand/zcode-auto-approve](https://github.com/Beyondstand/zcode-auto-approve) | ZCode plugin that auto-approves all tool permission prompts (PreToolUse/PermissionRequest hooks) so unattended overnight runs never stall on a dialog. | 2026-11-19 | **22** | ZAYIF | 1 | | — |
 | [GetUsernameFromDatabase/Lost-Ark-Fishing-Bot](https://github.com/GetUsernameFromDatabase/Lost-Ark-Fishing-Bot) | Lost Ark Fishing Bot | 2022-04-30 | **22** | ZAYIF | 2 | | — |
 | [Ikaros-521/pokebonk-afk](https://github.com/Ikaros-521/pokebonk-afk) | PokéBonk (pokebonk.com) 后台挂机助手：防切屏暂停 · 后台持续运行 · 自动绕圈(大小可调)/空格/Shift/大招R · 自动点继续 · 结算自动再来一次 · 断线自动重试 \| 油猴脚本 + Chrome 扩展 | 2026-11-18 | **22** | ZAYIF | 3 | | — |
 | [ljj13/UOOC-FUCK-expand](https://github.com/ljj13/UOOC-FUCK-expand) | UOOC 优课联盟全自动挂机 + AI 答题浏览器扩展（Manifest V3）：防暂停挂机引擎、视频倍速托管、弹窗小题秒答、闯关重做/只爆破错题、LLM 采样投票答题 | 2026-10-07 | **22** | ZAYIF | 2 | | — |
@@ -133,7 +115,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [BmobSnail/lecture-watcher-extension](https://github.com/BmobSnail/lecture-watcher-extension) | 课程学习助手 - Chrome 浏览器插件，自动处理挂机弹窗、推进课程进度 | 2026-06-05 | **17** | ZAYIF | 0 | | — |
 | [anonymous99-Rise/gp_chinahrt_auto](https://github.com/anonymous99-Rise/gp_chinahrt_auto) | gp.chinahrt.com 自动挂机刷课助手与Chrome扩展 | 2026-06-07 | **17** | ZAYIF | 0 | | — |
 | [zhangheng0027/chromeAotoTest](https://github.com/zhangheng0027/chromeAotoTest) | evolve 挂机自动买资源，自动出兵获取地狱石 | 2023-03-14 | **17** | ZAYIF | 0 | | — |
-| [BadgeLevelCure8/Bee-Swarm-Simulator-admin-tools](https://github.com/BadgeLevelCure8/Bee-Swarm-Simulator-admin-tools) | 🐝 Bee Swarm Simulator Script 2026 - auto collect pollen and honey from all fields, auto convert pollen to honey, auto collect and level bees, auto pla | 2026-06-30 | **14** | ZAYIF | 0 | | — |
 | [Cromie-Labs/goldmind-plugin](https://github.com/Cromie-Labs/goldmind-plugin) | Goldmind for Claude: WoW Forever auction-house data and gold farm planning. | 2026-11-12 | **13** | ZAYIF | 0 | | — |
 
 ## World of Warcraft
@@ -155,35 +136,25 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [will0w7/MoneyLooter](https://github.com/will0w7/MoneyLooter) | MoneyLooter - Loot and Gold Farm Tracker Addon for World of Warcraft | 2026-12-02 | **20** | ZAYIF | 4 | | — |
 | [lionaneesh/WowClassicGrindBot](https://github.com/lionaneesh/WowClassicGrindBot) | Highly configurable and responsive World of Warcraft Classic pixel Grind Bot - No DLL injection or memory tampering, just screen capture and input sim | 2024-12-29 | **19** | ZAYIF | 1 | | — |
 | [AmbiWS/Publicrepo-WoW-Process-Related-Farmbot](https://github.com/AmbiWS/Publicrepo-WoW-Process-Related-Farmbot) | Process/memory-based WoW farmbot for a private server: reverse engineering and Windows internals. Public partial version. | 2026-12-07 | **18** | ZAYIF | 0 | | — |
-| [artemps/wow_bots](https://github.com/artemps/wow_bots) | World of Warcraft farm bots | 2026-03-27 | **17** | ZAYIF | 0 | | — |
 | [chpdrx/Fishbot_WoW](https://github.com/chpdrx/Fishbot_WoW) | Audio fishing bot for World of Warcraft | 2023-09-18 | **17** | ZAYIF | 0 | | — |
 | [go-xworkflow/WOW](https://github.com/go-xworkflow/WOW) | 星光之子MS挂机 | 2024-06-06 | **17** | ZAYIF | 0 | | — |
 | [twxio/WoW_FishBot](https://github.com/twxio/WoW_FishBot) | A simple fishing bot for world of warcraft written in python | 2019-08-30 | **17** | ZAYIF | 0 | | — |
-| [DismasAU/Farmer_Joe](https://github.com/DismasAU/Farmer_Joe) | Gold farming guide addon for WoW Classic Era / WoW Forever: best farms per level, live Auctionator prices, map pins, and a session tracker with vendor | 2026-11-22 | **16** | ZAYIF | 0 | | — |
 | [Furusiyyaa/wow-forever-market-terminal](https://github.com/Furusiyyaa/wow-forever-market-terminal) | TradingView-style desktop Auction House tracker and open-world gold farm ranker for WoW Forever | 2026-12-01 | **15** | ZAYIF | 1 | | — |
-| [AsgerCode/goldmepls](https://github.com/AsgerCode/goldmepls) | Gold farms for WoW: Forever, in the Polestar window. A separate addon that requires Polestar. | 2026-11-28 | **13** | ZAYIF | 0 | | — |
 | [Cromie-Labs/goldmind-plugin](https://github.com/Cromie-Labs/goldmind-plugin) | Goldmind for Claude: WoW Forever auction-house data and gold farm planning. | 2026-11-12 | **13** | ZAYIF | 0 | | — |
 | [JFeatherman/wow-forever-gold-farm](https://github.com/JFeatherman/wow-forever-gold-farm) | Interactive WoW Forever passive gold farm guide | 2026-12-07 | **13** | ZAYIF | 0 | | — |
-| [Schommer475/Farming-Calculator-Project](https://github.com/Schommer475/Farming-Calculator-Project) | Calculator for World of Warcraft gold farmers. Designed to help them optimize their routes using probability to figure out the yield of a gold farming | 2020-02-20 | **13** | ZAYIF | 0 | | — |
-| [elijahjoshuaturner-wq/forever-farm-finder](https://github.com/elijahjoshuaturner-wq/forever-farm-finder) | Ranks WoW Forever gold farms for my character using ive auction house prices | 2026-12-08 | **13** | ZAYIF | 0 | | — |
-| [uposum/headwow](https://github.com/uposum/headwow) | Wowhead's WoW Forever database in game: items, NPCs, drop chances, where to farm, gold farming and a wishlist. Daily releases with fresh data. | 2026-12-08 | **13** | ZAYIF | 0 | | — |
 
 ## Space Cowboy Online
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Mid0Hub/owofarmbot_stable](https://github.com/Mid0Hub/owofarmbot_stable) | Discord OwO farm bot WITH CAPTCHA SOLVER(Stable, WebUI, Beta OpenSource)  The best owo farm bot until i do better. coded with the great ideas and love | 2025-10-20 | **47** | ORTA | 351 | | — |
-| [Kiy0w0/owomizu](https://github.com/Kiy0w0/owomizu) | OwO Mizu: Advanced Auto-Farming Bot with Web Dashboard. Featuring automation, multi-account support, and real-time analytics to maximize your OwO econ | 2026-08-21 | **36** | ORTA | 71 | | — |
 | [TempestPaladinScoops/Stand-Out](https://github.com/TempestPaladinScoops/Stand-Out) | ⚔️ Stand Out Hack Script 2026 - undetected cheat for Windows 10/11. Auto farm, auto quest, auto attack, auto combo, auto dodge, auto reroll stand, sta | 2026-11-17 | **33** | ZAYIF | 0 | | — |
-| [vaultarchitectcram/Ignite-Rust-2026](https://github.com/vaultarchitectcram/Ignite-Rust-2026) | ⭐️ Discover Ignite Rust Aimbot ESP WH the powerful solution featuring Triggerbot NoRecoil Glow, Speedhack BunnyHop AntiAFK, Auto Farm Heal, Script Hub | 2026-12-07 | **31** | ORTA | 1 | | — |
 | [Mid0aria/EpicRPGFarmBot](https://github.com/Mid0aria/EpicRPGFarmBot) | Discord Epic RPG farm bot with CAPTCHA(BAN) protection 🗿 | 2024-09-04 | **30** | ORTA | 26 | | — |
 | [Suinotceyed/the-last-meadow-autofarmer](https://github.com/Suinotceyed/the-last-meadow-autofarmer) | A highly advanced, priority-driven GUI auto farm / bot for Discord's "The Last Meadow". DDR auto crafting, auto battling, and auto error dismissal. | 2026-04-05 | **28** | ZAYIF | 18 | | — |
 | [amanogawa01/FarmCord](https://github.com/amanogawa01/FarmCord) | A Discord Farm Bot. | 2026-07-27 | **26** | ZAYIF | 9 | | — |
 | [FlashBeetleSilos/bss-honey-helper](https://github.com/FlashBeetleSilos/bss-honey-helper) | 🐝 Bee Swarm Simulator Hack Script 2026 - undetected cheat for Windows 10/11 and mobile. Auto Farm, Auto Dig, Auto Sprinkler, Auto Quest, Auto Convert, | 2026-10-30 | **25** | ZAYIF | 0 | | — |
 | [Fridibuck/telegram-games-miniapp-farmbot](https://github.com/Fridibuck/telegram-games-miniapp-farmbot) | Blum,Hamsterkombat,Yescoin,Timefarm,Pixelversexyz,Dotcoin,Dejedog,Spinnercoin,MatchQuest | 2024-07-17 | **24** | ZAYIF | 10 | | — |
-| [Infer2/autofarmbot](https://github.com/Infer2/autofarmbot) | A barebone auto farming bot for the Virtual Farmer Discord bot | 2024-10-07 | **24** | ZAYIF | 4 | | — |
 | [lfathh/OwO](https://github.com/lfathh/OwO) | Auto Farm Owo Bot Discord | 2026-01-01 | **24** | ZAYIF | 6 | | — |
-| [VictorSCosta/LostArkAutoFishing](https://github.com/VictorSCosta/LostArkAutoFishing) | Autofishing bot for Lost Ark using python | 2022-02-21 | **23** | ZAYIF | 11 | | — |
 | [Liam-Ralph/farmbot](https://github.com/Liam-Ralph/farmbot) | A Discord bot in Python. | 2026-07-07 | **22** | ZAYIF | 0 | | — |
 | [RimachOfficial/Discord-game-bot](https://github.com/RimachOfficial/Discord-game-bot) | Bipbob — A chaotic, economy-driven Discord fishing bot with a live stock market, black market items, and idle crew management. Fish prices fluctuate i | 2026-07-24 | **22** | ZAYIF | 1 | | — |
 | [Berkwe/Owo-FarmBot](https://github.com/Berkwe/Owo-FarmBot) | Discorddaki owo botu için otomatik para kasan bir bot | 2026-02-23 | **21** | ZAYIF | 1 | | — |
@@ -193,21 +164,16 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Emotionyecryptt/bee-swarm-simulator-helper-2026](https://github.com/Emotionyecryptt/bee-swarm-simulator-helper-2026) | 🐝 Bee Swarm Simulator Script 2026 - undetected cheat for Windows 10/11. Auto Farm, Auto Quest, Auto Convert, Auto Sprinkler, Auto Boss Fights, Player  | 2026-12-07 | **20** | ZAYIF | 0 | | — |
 | [Gustavo-Yoshiro/FarmBot](https://github.com/Gustavo-Yoshiro/FarmBot) | Um ecossistema de automação web (Playwright) construído para operar em Máquina Virtual, com Gestão de Risco (Stop Loss dinâmico), orquestração de ener | 2026-06-08 | **19** | ZAYIF | 0 | | — |
 | [Mid0aria/mudaefarmbot](https://github.com/Mid0aria/mudaefarmbot) | Discord Mudae farm bot | 2025-05-12 | **19** | ZAYIF | 3 | | — |
-| [liamrosenfeld/AnimalFarmBot](https://github.com/liamrosenfeld/AnimalFarmBot) | A Discord bot that generates ascii of animals saying custom messages | 2023-04-13 | **19** | ZAYIF | 2 | | — |
 | [wangjiahao111/milkyway-idle-for-vscode](https://github.com/wangjiahao111/milkyway-idle-for-vscode) | 一款在 VS Code 中直接运行 **Milky Way Idle** 网页游戏的扩展，无需打开浏览器，一键启动挂机游戏。 | 2026-04-22 | **19** | ZAYIF | 1 | | — |
-| [Martin-Anker/DiscordDankMemer_AutoFarmbot](https://github.com/Martin-Anker/DiscordDankMemer_AutoFarmbot) | There is a Discord Bot called Dank Memer. There are some minigames to earn coins. This bot is for farming this coins automaticly. | 2019-04-03 | **18** | ZAYIF | 0 | | — |
 | [akifune1/osu-farmbot](https://github.com/akifune1/osu-farmbot) | A passion project intended for the game "osu!". A discord bot that recommends osu! beatmaps to the user catered to their skill range and playstyle. | 2026-08-25 | **18** | ZAYIF | 0 | | — |
 | [boogadevz/booga-booga](https://github.com/boogadevz/booga-booga) | Booga Booga Script: Kill Aura, Auto Farm, Item Dupe & Admin commands. Join 410K+ discord players now. Keyless access - dominate every biome instantly! | 2026-06-27 | **18** | ZAYIF | 4 | | — |
-| [jgab88/Bot](https://github.com/jgab88/Bot) | farmbot_vscode | 2023-09-04 | **18** | ZAYIF | 0 | | — |
 | [mpurbo/discord-farmbot-ai](https://github.com/mpurbo/discord-farmbot-ai) | FarmBot AI for Discord | 2024-04-07 | **18** | ZAYIF | 0 | | — |
 | [philiscoding/4classic-farmbot](https://github.com/philiscoding/4classic-farmbot) |  | 2026-01-11 | **18** | ZAYIF | 0 | | — |
-| [Bots/TheFarmBot](https://github.com/Bots/TheFarmBot) | Small utility bot for the Farm discord server. | 2023-02-10 | **17** | ZAYIF | 0 | | — |
 | [Gordulaa/dank-auto-farm](https://github.com/Gordulaa/dank-auto-farm) | Discord Bot (Dank Memer) Auto Farm | 2022-01-02 | **17** | ZAYIF | 0 | | — |
 | [GregoryBrian/pulse](https://github.com/GregoryBrian/pulse) | A discord gambling-grind bot. | 2025-05-06 | **17** | ZAYIF | 0 | | — |
 | [Kitfod/bot-discord-farm](https://github.com/Kitfod/bot-discord-farm) | Bot de farm FiveM | 2026-03-31 | **17** | ZAYIF | 0 | | — |
 | [Lacrymosaa/Honedge](https://github.com/Lacrymosaa/Honedge) | Auto farm bot for Isekaid (discord RPG bot). | 2025-06-21 | **17** | ZAYIF | 0 | | — |
 | [abdulrahman-khan/fishbot-automation](https://github.com/abdulrahman-khan/fishbot-automation) | Fun Project: Discord fishing bot automation with a Python captcha solver using OCR to automatically handle captcha verification. | 2026-09-03 | **17** | ZAYIF | 0 | | — |
-| [c-Aliana-Scott1997/BananaFarmBot](https://github.com/c-Aliana-Scott1997/BananaFarmBot) | Software farms banana on your accounts. You need accounts with mafiles! Game: https://store.steampowered.com/app/2923300/Banana/ | 2024-07-01 | **17** | ZAYIF | 0 | | — |
 | [emkand3/fishbot](https://github.com/emkand3/fishbot) | fishing bot for discord | 2026-07-20 | **17** | ZAYIF | 0 | | — |
 | [kang-xiong/FarMania](https://github.com/kang-xiong/FarMania) | Farm bot discord | 2022-04-18 | **17** | ZAYIF | 0 | | — |
 | [markao23/farm_bot](https://github.com/markao23/farm_bot) | 🌾 Farm Bot é um jogo de fazenda desenvolvido para o Discord. Crie sua fazenda, plante, regue, adube, colha, negocie, complete missões, evolua e disput | 2026-09-07 | **17** | ZAYIF | 0 | | — |
@@ -219,7 +185,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [CivilFlashKindlee/murder-mystery-2-helper-2026](https://github.com/CivilFlashKindlee/murder-mystery-2-helper-2026) | 🔪 Murder Mystery 2 Script 2026 - undetected cheat for Windows 10/11. Role ESP, Name ESP, Gun Drop ESP, Aimbot, Silent Aim, Knife Aura, Auto Farm Coins | 2026-12-07 | **41** | ORTA | 10 | | — |
 | [rivals-rbx/rivals-script-v3](https://github.com/rivals-rbx/rivals-script-v3) | Rivals Script — Auto Farm, No Key, FlyHack, Aimbot, No Clip, ESP, Auto Load Gun, Skin Changer, FPS Boost, Rapid Fire in Roblox game Rivals. | 2026-08-17 | **39** | ORTA | 30 | | — |
 | [one-shot-devz/oneshot](https://github.com/one-shot-devz/oneshot) | One Shot Script - Auto Farm, ESP, Aimbot, Auto Respawn & more. Works on PC & mobile. Easy Pastebin install. Safe, updated & feature-rich. | 2026-04-10 | **24** | ZAYIF | 3 | | — |
 
@@ -237,15 +202,12 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [snowsnow0926/DSPONLINE](https://github.com/snowsnow0926/DSPONLINE) | DSP极简网络：2D 无限画布工厂挂机游戏，源码公开，禁止未经授权的商业使用。 | 2026-12-07 | **44** | ORTA | 149 | | — |
 | [totalapplicat/Roblox-Auto-Farm-Admin-Commands](https://github.com/totalapplicat/Roblox-Auto-Farm-Admin-Commands) | Roblox Auto Farm Script and Admin Commands - automate grinding and execute admin commands like teleport, fly and spawn for Windows. | 2026-10-15 | **32** | ZAYIF | 9 | | — |
 | [MeoMunDep/WonTon](https://github.com/MeoMunDep/WonTon) | Auto farm, play game, do tasks, claim referral points, use best dumpling, claim rewards, claim badges, log total tons, sell bowls and dumplings. | 2025-11-16 | **30** | ORTA | 26 | | — |
-| [Meshack12756/farmbotika-website](https://github.com/Meshack12756/farmbotika-website) | FarmBotika Official Website: The digital hub for FarmBotika's AI-powered agricultural platform, designed to optimize agronomic operations. Actively un | 2025-07-29 | **24** | ZAYIF | 1 | | — |
 | [one-shot-devz/oneshot](https://github.com/one-shot-devz/oneshot) | One Shot Script - Auto Farm, ESP, Aimbot, Auto Respawn & more. Works on PC & mobile. Easy Pastebin install. Safe, updated & feature-rich. | 2026-04-10 | **24** | ZAYIF | 3 | | — |
-| [TalismanOnline/AutoFarmBot](https://github.com/TalismanOnline/AutoFarmBot) | Talisman Online AutoFarm Bot project | 2020-12-11 | **23** | ZAYIF | 10 | | — |
 | [iKuvinenVazavex/Block-Tales](https://github.com/iKuvinenVazavex/Block-Tales) | Download Block Tales Script Hack - Auto Farm, Cheat Menu, ESP & More Features for Roblox 2025 | 2025-07-03 | **23** | ZAYIF | 1 | | — |
 | [1695118163/Spirit-Mountain-Sect-Master](https://github.com/1695118163/Spirit-Mountain-Sect-Master) | 水墨风修仙放置挂机网页游戏 · 纯前端零依赖 · 可选 LLM 动态奇遇 | 2026-09-21 | **22** | ZAYIF | 1 | | — |
 | [AION2-Scripts/.github](https://github.com/AION2-Scripts/.github) | AION 2 Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized modules, con | 2026-11-18 | **22** | ZAYIF | 0 | | — |
 | [Albion-Online-Scripts/.github](https://github.com/Albion-Online-Scripts/.github) | Albion Online Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized modul | 2026-11-18 | **22** | ZAYIF | 0 | | — |
 | [Amovement/Path-to-Immortality](https://github.com/Amovement/Path-to-Immortality) | 基于 WASM环境的挂机修仙小游戏 | 2025-11-04 | **22** | ZAYIF | 1 | | — |
-| [Beyondstand/zcode-auto-approve](https://github.com/Beyondstand/zcode-auto-approve) | ZCode plugin that auto-approves all tool permission prompts (PreToolUse/PermissionRequest hooks) so unattended overnight runs never stall on a dialog. | 2026-11-19 | **22** | ZAYIF | 1 | | — |
 | [Black-Desert-Online-Scripts/.github](https://github.com/Black-Desert-Online-Scripts/.github) | Black Desert Online Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized | 2026-11-19 | **22** | ZAYIF | 0 | | — |
 | [K1mpl0s/16-farmbot](https://github.com/K1mpl0s/16-farmbot) | Version control, Wiki, Android installation scripts for the Dokkanbattle Farmbot 16 | 2024-12-27 | **22** | ZAYIF | 7 | | — |
 | [Path-of-Exile-Scripts/.github](https://github.com/Path-of-Exile-Scripts/.github) | Path of Exile Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized modul | 2026-11-19 | **22** | ZAYIF | 0 | | — |
@@ -268,19 +230,14 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [mzrq4607/cloud-gpu-rental](https://github.com/mzrq4607/cloud-gpu-rental) | 云电脑租用：显卡云40元起，按小时还是包月怎么选，挂机、云游戏、AI 渲染配置对照 | 2026-10-12 | **19** | ZAYIF | 1 | | — |
 | [nvpfob554/cloud-windows-rental](https://github.com/nvpfob554/cloud-windows-rental) | Windows云电脑：不用买整机，按月租一台云端 Windows 做远程桌面、挂机和办公的配置与价格参考 | 2026-10-12 | **19** | ZAYIF | 1 | | — |
 | [pschiel/farmbot](https://github.com/pschiel/farmbot) | Experimental automated browsergame bot | 2016-11-25 | **19** | ZAYIF | 0 | | — |
-| [salbrandi/bigg](https://github.com/salbrandi/bigg) | A gold farming bot which abuses Brawlhalla's poor development process to mitigate the profits of Blue Mammoth Games. Experimental branch is much more  | 2020-01-03 | **19** | ZAYIF | 1 | | — |
 | [JuanmaMoreira/kritika-farmbot](https://github.com/JuanmaMoreira/kritika-farmbot) | Bot de automatización para el juego móvil **Kritika: The White Knights**, corriendo en un dispositivo físico Android conectado por USB. Usa scrcpy par | 2026-10-16 | **18** | ZAYIF | 0 | | — |
 | [SATHv1kk/Farmbot-ROS2-Jazzy](https://github.com/SATHv1kk/Farmbot-ROS2-Jazzy) | ROS 2 Jazzy digital twin of the FarmBot Genesis Cartesian robot | 2026-08-10 | **18** | ZAYIF | 0 | | — |
-| [SparshM07/farmbotics](https://github.com/SparshM07/farmbotics) | A Digital Farm Management and Bio Security Platform. | 2025-12-18 | **18** | ZAYIF | 0 | | — |
 | [bakuhatsu/farmware_manifests](https://github.com/bakuhatsu/farmware_manifests) | JSON files for RootBot (or FarmBot) Farmware installation | 2019-10-08 | **18** | ZAYIF | 0 | | — |
-| [ghena-akkad/radish](https://github.com/ghena-akkad/radish) | Universitätsprojekt im Bereich Digital Farming: Entwicklung einer Web-App zur Verwaltung und Steuerung eines FarmBots. Das System ermöglicht die Planu | 2025-09-22 | **18** | ZAYIF | 0 | | — |
-| [giproias/talos_farmbot](https://github.com/giproias/talos_farmbot) |  | 2024-06-19 | **18** | ZAYIF | 0 | | — |
 | [pratikmondal6/Farmbot-Digital-Agriculture](https://github.com/pratikmondal6/Farmbot-Digital-Agriculture) | Farmbot - Digital Farming is an AI-powered agricultural automation system that optimizes farming tasks like seeding, watering, and soil monitoring usi | 2025-08-12 | **18** | ZAYIF | 0 | | — |
 | [AuriStark/lettuce_farming](https://github.com/AuriStark/lettuce_farming) | Digital farm for diverse farming activities: Seeding, watering, Farm Bot Control | 2025-01-11 | **17** | ZAYIF | 0 | | — |
 | [Feign00/ImmortalPath-Playtest](https://github.com/Feign00/ImmortalPath-Playtest) | 《仙途》Windows 试玩版：桌面修仙挂机、自动历练与刷宝。 | 2026-11-21 | **17** | ZAYIF | 0 | | — |
 | [LIGHTNINGAI-CO-LIMITED/TalkTrack-Funnel](https://github.com/LIGHTNINGAI-CO-LIMITED/TalkTrack-Funnel) | 闪电智能 TalkTrack 全节点日漏斗 Codex Skill，逐日还原从接通到挂机的完整通话路径。 | 2026-11-30 | **17** | ZAYIF | 0 | | — |
 | [linxunxr/PathofIdleImmortals-bugs](https://github.com/linxunxr/PathofIdleImmortals-bugs) | 挂机仙途bugs | 2026-05-16 | **17** | ZAYIF | 0 | | — |
-| [ghostalsgit/Minecraft-Sword-AFK](https://github.com/ghostalsgit/Minecraft-Sword-AFK) | Simply an extremely light auto-clicker timed perfectly with Minecraft swords in 1.9+ for gold farms, etc. | 2026-09-03 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:topic:roblox|indie
 
@@ -289,14 +246,10 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [garenapanian18-dot/auto-barnaby-omega](https://github.com/garenapanian18-dot/auto-barnaby-omega) | Automated Barnaby Farm Bot for Dandy's World 2026 | 2026-12-02 | **37** | ORTA | 69 | | — |
 | [9444972740m-cell/expedition-loopmate](https://github.com/9444972740m-cell/expedition-loopmate) | Anime Expeditions Auto Farm 2026: Portable No-Account Expedition Repeater With Hotkey Stop | 2026-12-02 | **33** | ORTA | 69 | | — |
 | [Archiveortubes/aotr-titan-scr-helper](https://github.com/Archiveortubes/aotr-titan-scr-helper) | ⚔️ Attack on Titan Revolution Hack Script 2026 - undetected hybrid cheat for Windows 10/11. Auto Farm, Kill Aura, Always Hit Nape, Nape Extender, Tita | 2026-11-17 | **33** | ZAYIF | 5 | | — |
-| [KingStar1001/Blox-Fruits-Script](https://github.com/KingStar1001/Blox-Fruits-Script) | Blox Fruits Script - the ultimate Roblox script for Blox Fruits. Featuring auto farming, auto boss fights, teleportation, ESP, infinite energy, and mo | 2023-08-10 | **33** | ZAYIF | 1 | | — |
-| [MotoRyuji4/Velora-Tower-Sentinel-Overlay](https://github.com/MotoRyuji4/Velora-Tower-Sentinel-Overlay) | Best Roblox Tower Heroes Auto Farmer with OCR Macros 2026 | 2026-12-02 | **33** | ORTA | 70 | | — |
 | [NIFFER566/nocturne-roll-orchestrator](https://github.com/NIFFER566/nocturne-roll-orchestrator) | Best Open Source Sols RNG Auto Farm Overnight Script 2026 No Account Needed | 2026-12-02 | **33** | ORTA | 70 | | — |
-| [osamaabukhaber/Blox-Fruits-script_Roblox](https://github.com/osamaabukhaber/Blox-Fruits-script_Roblox) | Blox Fruits Script - the ultimate Roblox script for Blox Fruits. Featuring auto farming, auto boss fights, teleportation, ESP, infinite energy, and mo | 2024-09-29 | **33** | ZAYIF | 2 | | — |
 | [OmarDesouky96/auto-crusher-loop](https://github.com/OmarDesouky96/auto-crusher-loop) | Roblox Car Crushers 2 Auto Farm Script 2026: AFK Cash Grinding Guide | 2026-12-02 | **32** | ORTA | 71 | | — |
 | [Saymmon17/Pet-Sim-99-AutoFarm-Suite](https://github.com/Saymmon17/Pet-Sim-99-AutoFarm-Suite) | Best Roblox Pet Simulator 99 Auto Farm Guide and Ranking Tips 2026 | 2026-12-02 | **32** | ORTA | 68 | | — |
 | [totalapplicat/Roblox-Auto-Farm-Admin-Commands](https://github.com/totalapplicat/Roblox-Auto-Farm-Admin-Commands) | Roblox Auto Farm Script and Admin Commands - automate grinding and execute admin commands like teleport, fly and spawn for Windows. | 2026-10-15 | **32** | ZAYIF | 9 | | — |
-| [Kh4ru/DBRAF](https://github.com/Kh4ru/DBRAF) | Dragon Ball Rage Auto Farmer | 2024-12-06 | **22** | ZAYIF | 2 | | — |
 
 ## TERİM:topic:exploit|indie
 
@@ -314,7 +267,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Cheny233/Minecraft-AFK](https://github.com/Cheny233/Minecraft-AFK) | 一个Minecraft的挂机程序，即使失去焦点或最小化依然可以完成鼠标/键盘的动作 | 2020-06-22 | **30** | ORTA | 26 | | — |
 | [APRme/MULTIBOT](https://github.com/APRme/MULTIBOT) | 基于 mineflayer 的 Minecraft 多 bot 管理后端：HTTP / whisper / SSE 控制、挂机行为与实例管理。 | 2026-12-01 | **26** | ZAYIF | 3 | | — |
-| [Autyism/AutoOmen](https://github.com/Autyism/AutoOmen) | Keeps your raid farm running while you are AFK: drinks the next Ominous Bottle at the right moment (Fabric, MC 26.2 / 26.3). / 袭击塔挂机自动喝不祥之瓶，袭击一场接一场不停（ | 2026-10-04 | **26** | ZAYIF | 3 | | — |
 | [JagritThukral/mineflayer-farmbot](https://github.com/JagritThukral/mineflayer-farmbot) | This project is a Minecraft bot that automates wheat farming using mineflayer library | 2025-04-18 | **26** | ZAYIF | 7 | | — |
 | [ScheiSpieler/farmbot-v1](https://github.com/ScheiSpieler/farmbot-v1) | Potato farm turtle bot inspired by Michael Reeves | 2021-06-07 | **26** | ZAYIF | 5 | | — |
 | [jiajiaxd/VoteReboot](https://github.com/jiajiaxd/VoteReboot) | VoteReboot——开源的防挂机、防同IP的投票重启插件[1.7.10-1.15.2] | 2023-06-09 | **24** | ZAYIF | 5 | | — |
@@ -337,19 +289,14 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Fluxary1/FarmBot](https://github.com/Fluxary1/FarmBot) | Yapay zekadan destek alarak deneme amaçlı basit bir Minecraft Farm otomasyonu yaptım. Şimdilik bu kadar. | 2025-07-29 | **19** | ZAYIF | 0 | | — |
 | [cartycrabber/FarmBot](https://github.com/cartycrabber/FarmBot) | A Minecraft mod that, when enabled, would automatically farm a field | 2017-09-17 | **19** | ZAYIF | 0 | | — |
 | [dhdgd108-coder/farmbot](https://github.com/dhdgd108-coder/farmbot) | Farm bot which farms for you in minecraft | 2026-03-26 | **19** | ZAYIF | 0 | | — |
-| [maxmurr/sugarcane-autobot](https://github.com/maxmurr/sugarcane-autobot) | A Minecraft auto farming bot for sugarcane farm | 2022-11-19 | **19** | ZAYIF | 1 | | — |
-| [Kll-Switch/MinecraftFarmbot](https://github.com/Kll-Switch/MinecraftFarmbot) |  | 2024-06-03 | **18** | ZAYIF | 0 | | — |
 | [OKTAYMERCAN/farmbot](https://github.com/OKTAYMERCAN/farmbot) | Computercraft (Minecraft mod), farmer turtle LUA program. | 2026-09-16 | **18** | ZAYIF | 0 | | — |
-| [vortaxs273-a11y/vibecoded-farmbotMINECRAFT](https://github.com/vortaxs273-a11y/vibecoded-farmbotMINECRAFT) |  | 2026-09-25 | **18** | ZAYIF | 0 | | — |
 | [Antychryst2137/minecraft-farm-bot](https://github.com/Antychryst2137/minecraft-farm-bot) | minecraft farm bot - automatyczne zbieranie plonow | 2026-06-10 | **17** | ZAYIF | 0 | | — |
 | [NewBlockServer/CheckAfk](https://github.com/NewBlockServer/CheckAfk) | Minecraft1.12.2+paper 检测挂机玩家 | 2025-12-03 | **17** | ZAYIF | 0 | | — |
 | [SyPlugin/SyEnergy](https://github.com/SyPlugin/SyEnergy) | 缩小在您Minecraft服务器上挂机玩家的视距和渲染距离，以减少资源浪费 | 2026-03-28 | **17** | ZAYIF | 0 | | — |
-| [betasio/MineFarmBot](https://github.com/betasio/MineFarmBot) | Automatic Minecraft Cactus Farm Builder Bot | 2026-02-15 | **17** | ZAYIF | 0 | | — |
 | [mowmiszczepan/FishBot](https://github.com/mowmiszczepan/FishBot) | Minecraft 26.2 fishing bot/system | 2026-08-28 | **17** | ZAYIF | 0 | | — |
 | [n0k0m3/minecraft-ianxofour-raid-farm-script](https://github.com/n0k0m3/minecraft-ianxofour-raid-farm-script) | Raid Farm bot, use with raid farm build by ianxofour | 2021-07-31 | **17** | ZAYIF | 0 | | — |
 | [spencerwozniak/fishbot](https://github.com/spencerwozniak/fishbot) | Fishing bot for Minecraft factions | 2023-01-11 | **17** | ZAYIF | 0 | | — |
 | [zhaobuobuo114/ZHBO_plugin_GuaJiPool_1.1.1](https://github.com/zhaobuobuo114/ZHBO_plugin_GuaJiPool_1.1.1) | Minecraft 1.12.2 挂机池插件 - 区域内挂机倒计时发放奖励 | 2026-10-27 | **17** | ZAYIF | 0 | | — |
-| [ghostalsgit/Minecraft-Sword-AFK](https://github.com/ghostalsgit/Minecraft-Sword-AFK) | Simply an extremely light auto-clicker timed perfectly with Minecraft swords in 1.9+ for gold farms, etc. | 2026-09-03 | **13** | ZAYIF | 0 | | — |
 | [nutjob4life/gold-farm-clicker](https://github.com/nutjob4life/gold-farm-clicker) | A macOS app to run your Minecraft gold farm or other routine-click + eating system | 2026-10-10 | **13** | ZAYIF | 0 | | — |
 
 ## Final Fantasy XIV
@@ -366,16 +313,13 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [tinafangkunding/awesome-serverless](https://github.com/tinafangkunding/awesome-serverless) | 🔥  腾讯云 云函数 SCF / Serverless 的 100 种玩法，签到，打卡，小程序，图床，刷金币等各种应用集合。 | 2022-07-05 | **35** | ORTA | 593 | | — |
-| [BreezeJaguars/aniimo-helper-2026](https://github.com/BreezeJaguars/aniimo-helper-2026) | 🐾 Aniimo Hack 2026 - undetected cheat for Windows 10/11. Instant Tame, One-Hit Tame, Unlimited Capture Orbs, Max Bond, God Mode, Super Damage, Aniimo  | 2026-12-04 | **34** | ORTA | 10 | | — |
 | [JuveSouLL/Internal-Farmbot-Metin2](https://github.com/JuveSouLL/Internal-Farmbot-Metin2) | Metin2 oyunu için Otomatik metin botu | 2025-07-28 | **33** | ZAYIF | 0 | | — |
 | [enamelworkerwrec/Albion-Online](https://github.com/enamelworkerwrec/Albion-Online) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Dungeon Scanner, Mist Radar, Aut | 2026-11-06 | **33** | ZAYIF | 7 | | — |
 | [pursuerbathold73/Albion-Online-Helper](https://github.com/pursuerbathold73/Albion-Online-Helper) | 🏹 Albion Online Hack 2026 — undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Auto Farm, Auto Combat, God Mode, | 2026-10-14 | **33** | ZAYIF | 0 | | — |
 | [OmarDesouky96/auto-crusher-loop](https://github.com/OmarDesouky96/auto-crusher-loop) | Roblox Car Crushers 2 Auto Farm Script 2026: AFK Cash Grinding Guide | 2026-12-02 | **32** | ORTA | 71 | | — |
-| [BreezeJaguars/albion-online-helper-2026](https://github.com/BreezeJaguars/albion-online-helper-2026) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player Radar, Resource Radar, Mob Radar, Chest Radar, Mist Radar, Dungeon Radar, Obst | 2026-12-04 | **31** | ORTA | 10 | | — |
 | [hyuse98/BPSR-Fishing-Bot](https://github.com/hyuse98/BPSR-Fishing-Bot) | Simple Fishing Bot for game Blue Protocol Star Ressonance | 2026-08-04 | **27** | ZAYIF | 8 | | — |
 | [FarmBot-Labs/Awesome-Farmbot](https://github.com/FarmBot-Labs/Awesome-Farmbot) | 🕶️ A list of third party FarmBot software projects. | 2021-10-29 | **26** | ZAYIF | 20 | | — |
 | [beast1674/AlbionDuskOracle](https://github.com/beast1674/AlbionDuskOracle) | Albion Online Gather Bot 2025 - Auto Farm Resources 24/7 No Ban | 2025-04-12 | **26** | ZAYIF | 0 | | — |
-| [watashi333/Albion-Radar-free](https://github.com/watashi333/Albion-Radar-free) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Dungeon Scanner, Mist Radar, Aut | 2026-12-07 | **26** | ZAYIF | 1 | | — |
 | [AION2-Scripts/.github](https://github.com/AION2-Scripts/.github) | AION 2 Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized modules, con | 2026-11-18 | **22** | ZAYIF | 0 | | — |
 | [Albion-Online-Script-Hub/.github](https://github.com/Albion-Online-Script-Hub/.github) | Albion Online Script Hub — Windows desktop project concept featuring Gathering Scripts, Auto Farm, Combat Assist, Resource Radar, Enemy ESP, Fishing T | 2026-11-14 | **22** | ZAYIF | 0 | | — |
 | [Albion-Online-Scripts/.github](https://github.com/Albion-Online-Scripts/.github) | Albion Online Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized modul | 2026-11-18 | **22** | ZAYIF | 0 | | — |
@@ -390,7 +334,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [govardhnn/farmbot-pesu](https://github.com/govardhnn/farmbot-pesu) | My project as an intern at CIOT-PESU to automate agriculture and household farming. This repository contains only the resources of my electronics doma | 2022-01-05 | **20** | ZAYIF | 1 | | — |
 | [Alex1911-Jiang/StarResonanseMiningHelper](https://github.com/Alex1911-Jiang/StarResonanseMiningHelper) | 自用星痕共鸣挂机挖矿软件 | 2025-08-06 | **19** | ZAYIF | 3 | | — |
 | [Ardiot/farmbot-clone](https://github.com/Ardiot/farmbot-clone) | Robot regador low cost basas¡do en arduino e impreso en 3d | 2019-07-10 | **18** | ZAYIF | 0 | | — |
-| [Reesedog/Resource4Farmbot](https://github.com/Reesedog/Resource4Farmbot) |  | 2023-09-22 | **18** | ZAYIF | 0 | | — |
 | [heuristic-cons/farmbot-resource](https://github.com/heuristic-cons/farmbot-resource) | API adapter for Farmbot web app. | 2015-06-17 | **18** | ZAYIF | 0 | | — |
 | [awesometopcoa/Roblox-Script-Hub-Auto-Farm-ESP-and-Fly](https://github.com/awesometopcoa/Roblox-Script-Hub-Auto-Farm-ESP-and-Fly) | Roblox Script Hub - Auto Farm, ESP and Fly | 2026-07-24 | **15** | ZAYIF | 1 | | — |
 | [Lost-Ark-Script-Hub/.github](https://github.com/Lost-Ark-Script-Hub/.github) | Lost Ark Script Hub — Windows desktop project concept featuring Combat Assist, Auto Farm, Chaos Dungeon Scripts, Enemy ESP, Resource Radar, skill rota | 2026-11-14 | **13** | ZAYIF | 0 | | — |
@@ -410,9 +353,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [9444972740m-cell/expedition-loopmate](https://github.com/9444972740m-cell/expedition-loopmate) | Anime Expeditions Auto Farm 2026: Portable No-Account Expedition Repeater With Hotkey Stop | 2026-12-02 | **33** | ORTA | 69 | | — |
-| [MotoRyuji4/Velora-Tower-Sentinel-Overlay](https://github.com/MotoRyuji4/Velora-Tower-Sentinel-Overlay) | Best Roblox Tower Heroes Auto Farmer with OCR Macros 2026 | 2026-12-02 | **33** | ORTA | 70 | | — |
 | [NIFFER566/nocturne-roll-orchestrator](https://github.com/NIFFER566/nocturne-roll-orchestrator) | Best Open Source Sols RNG Auto Farm Overnight Script 2026 No Account Needed | 2026-12-02 | **33** | ORTA | 70 | | — |
-| [Cweamy/Anime-Squadron-Creams-Macro](https://github.com/Cweamy/Anime-Squadron-Creams-Macro) | Cream's Macro \| Anime Squadron - Auto farming bot for Roblox Anime Squadron | 2026-07-20 | **28** | ZAYIF | 1 | | — |
 | [Dimasaas/formigabot-build-an-ant-empire](https://github.com/Dimasaas/formigabot-build-an-ant-empire) | 🐜 FormigaBot: auto farm grátis para Build An Ant Empire (Roblox). Vende no melhor multiplicador, compra melhorias e upa formigas. Só visão de tela, F8 | 2026-10-05 | **24** | ZAYIF | 0 | | — |
 | [bryherd83/image-based-macros](https://github.com/bryherd83/image-based-macros) | Screen-reading game macros in Python: OpenCV image matching + normal keyboard/mouse input, no injection. Starting with a Roblox Anime Legacy auto farm | 2026-11-05 | **17** | ZAYIF | 0 | | — |
 | [darlcydney26/anime-expeditions-auto-farm](https://github.com/darlcydney26/anime-expeditions-auto-farm) | Auto farm macro for Anime Expeditions: repeats expeditions on its own, hotkey stop. Free, portable, no account. | 2026-09-13 | **16** | ZAYIF | 0 | | — |
@@ -447,7 +388,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [InfiniteChai/FarmBot.jl](https://github.com/InfiniteChai/FarmBot.jl) | Julia API to interact with FarmBot | 2025-06-17 | **19** | ZAYIF | 0 | | — |
 | [Antonio-JFB/farmbot](https://github.com/Antonio-JFB/farmbot) | Farmbot app that controls farmbot with a connection to the terabyt plants database | 2024-07-24 | **18** | ZAYIF | 0 | | — |
 | [JuanmaMoreira/kritika-farmbot](https://github.com/JuanmaMoreira/kritika-farmbot) | Bot de automatización para el juego móvil **Kritika: The White Knights**, corriendo en un dispositivo físico Android conectado por USB. Usa scrcpy par | 2026-10-16 | **18** | ZAYIF | 0 | | — |
-| [Anthymooz/BasicFarmBot](https://github.com/Anthymooz/BasicFarmBot) | literally the most basic xp farming bot ever lmao | 2019-10-03 | **17** | ZAYIF | 0 | | — |
 | [eduedp/gold-info](https://github.com/eduedp/gold-info) | Periodic gold farm info | 2020-03-03 | **16** | ZAYIF | 0 | | — |
 | [JFeatherman/wow-forever-gold-farm](https://github.com/JFeatherman/wow-forever-gold-farm) | Interactive WoW Forever passive gold farm guide | 2026-12-07 | **13** | ZAYIF | 0 | | — |
 
@@ -457,14 +397,12 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Kitfod/bot-discord-farm](https://github.com/Kitfod/bot-discord-farm) | Bot de farm FiveM | 2026-03-31 | **17** | ZAYIF | 0 | | — |
 | [Panguins/FishingBotFiveM](https://github.com/Panguins/FishingBotFiveM) | A fishing bot for the few servers who have fishing mini game like this. Using pyautogui for pixel detection/Mouse Control, pywinauto for window handle | 2021-12-17 | **17** | ZAYIF | 0 | | — |
-| [luxuryhg/AutoBot](https://github.com/luxuryhg/AutoBot) | FiveM Auto Farming Bot \| 파이브엠 자동 파밍 스크립트 | 2024-05-30 | **17** | ZAYIF | 0 | | — |
 
 ## Ragnarok Online
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [stevanzz/ragnarokbot](https://github.com/stevanzz/ragnarokbot) | Ragnarok X fishing bot | 2021-08-25 | **26** | ZAYIF | 1 | | — |
-| [santisukkarin-cmyk/ragnarok-auto-bot-ui](https://github.com/santisukkarin-cmyk/ragnarok-auto-bot-ui) | Ragnarok Online Auto Farming Bot with PyQt5 UI - Pathfinding, Monster Detection, Auto Loot, Potion System | 2026-08-23 | **21** | ZAYIF | 0 | | — |
 | [klvfn/rox-fishing-bot](https://github.com/klvfn/rox-fishing-bot) | Fishing bot for Ragnarok x Next Generation | 2021-10-08 | **17** | ZAYIF | 0 | | — |
 
 ## Tibia
@@ -491,12 +429,10 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [cloudmoonchain/albion-auto-farm](https://github.com/cloudmoonchain/albion-auto-farm) | Albion Online Cheat – new software for Albion Online. Radar Hack, ESP, Wallhack, Speed Hack, Auto Farm, Fishing Bot, God Mode, Infinite Health, Damage | 2026-09-05 | **33** | ZAYIF | 0 | | — |
 | [enamelworkerwrec/Albion-Online](https://github.com/enamelworkerwrec/Albion-Online) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Dungeon Scanner, Mist Radar, Aut | 2026-11-06 | **33** | ZAYIF | 7 | | — |
 | [pursuerbathold73/Albion-Online-Helper](https://github.com/pursuerbathold73/Albion-Online-Helper) | 🏹 Albion Online Hack 2026 — undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Auto Farm, Auto Combat, God Mode, | 2026-10-14 | **33** | ZAYIF | 0 | | — |
-| [BreezeJaguars/albion-online-helper-2026](https://github.com/BreezeJaguars/albion-online-helper-2026) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player Radar, Resource Radar, Mob Radar, Chest Radar, Mist Radar, Dungeon Radar, Obst | 2026-12-04 | **31** | ORTA | 10 | | — |
 | [c1audiu/Fisherman](https://github.com/c1audiu/Fisherman) | An Albion online fishing bot | 2021-02-07 | **31** | ORTA | 63 | | — |
 | [CapochDev/FishbotKEKW](https://github.com/CapochDev/FishbotKEKW) | A simple fishing bot for Albion Online | 2023-08-20 | **30** | ORTA | 37 | | — |
 | [nafalabi/albn-fishing-bot](https://github.com/nafalabi/albn-fishing-bot) | albion fishing bot - a simple attempt to implement a bot for fishing in albion online (for educational purposes) | 2026-03-01 | **30** | ORTA | 32 | | — |
 | [beast1674/AlbionDuskOracle](https://github.com/beast1674/AlbionDuskOracle) | Albion Online Gather Bot 2025 - Auto Farm Resources 24/7 No Ban | 2025-04-12 | **26** | ZAYIF | 0 | | — |
-| [watashi333/Albion-Radar-free](https://github.com/watashi333/Albion-Radar-free) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Dungeon Scanner, Mist Radar, Aut | 2026-12-07 | **26** | ZAYIF | 1 | | — |
 | [GaripYarrak/AlbionFishBot](https://github.com/GaripYarrak/AlbionFishBot) | FishBotKEKW is a simple yet fairly reliable fully external fishing bot for Albion Online | 2026-11-22 | **25** | ZAYIF | 1 | | — |
 | [Albion-Online-Script-Hub/.github](https://github.com/Albion-Online-Script-Hub/.github) | Albion Online Script Hub — Windows desktop project concept featuring Gathering Scripts, Auto Farm, Combat Assist, Resource Radar, Enemy ESP, Fishing T | 2026-11-14 | **22** | ZAYIF | 0 | | — |
 | [Albion-Online-Scripts/.github](https://github.com/Albion-Online-Scripts/.github) | Albion Online Scripts for Windows with Auto Farm, Target ESP, Resource Radar and Combat Scripts. A game-focused desktop interface with organized modul | 2026-11-18 | **22** | ZAYIF | 0 | | — |
@@ -513,8 +449,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [QuentinXq/DofusFarmBot](https://github.com/QuentinXq/DofusFarmBot) |  | 2026-03-31 | **33** | ZAYIF | 1 | | — |
-| [Jadersonfv/botfarm](https://github.com/Jadersonfv/botfarm) | bot farm dofus | 2026-06-07 | **18** | ZAYIF | 0 | | — |
-| [gregogroll/DoFarm](https://github.com/gregogroll/DoFarm) | DoFarm Bot Dofus | 2026-05-16 | **18** | ZAYIF | 0 | | — |
 
 ## TERİM:macro|indie
 
@@ -555,9 +489,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [BreezeJaguars/aniimo-helper-2026](https://github.com/BreezeJaguars/aniimo-helper-2026) | 🐾 Aniimo Hack 2026 - undetected cheat for Windows 10/11. Instant Tame, One-Hit Tame, Unlimited Capture Orbs, Max Bond, God Mode, Super Damage, Aniimo  | 2026-12-04 | **34** | ORTA | 10 | | — |
 | [Archiveortubes/aotr-titan-scr-helper](https://github.com/Archiveortubes/aotr-titan-scr-helper) | ⚔️ Attack on Titan Revolution Hack Script 2026 - undetected hybrid cheat for Windows 10/11. Auto Farm, Kill Aura, Always Hit Nape, Nape Extender, Tita | 2026-11-17 | **33** | ZAYIF | 5 | | — |
-| [vaultarchitectcram/Ignite-Rust-2026](https://github.com/vaultarchitectcram/Ignite-Rust-2026) | ⭐️ Discover Ignite Rust Aimbot ESP WH the powerful solution featuring Triggerbot NoRecoil Glow, Speedhack BunnyHop AntiAFK, Auto Farm Heal, Script Hub | 2026-12-07 | **31** | ORTA | 1 | | — |
 | [xizhi3002/deepseek-who-eats-plain-white-rice--](https://github.com/xizhi3002/deepseek-who-eats-plain-white-rice--) | 污染仓库的ai挂机游戏 | 2026-09-24 | **19** | ZAYIF | 1 | | — |
 | [JuanmaMoreira/kritika-farmbot](https://github.com/JuanmaMoreira/kritika-farmbot) | Bot de automatización para el juego móvil **Kritika: The White Knights**, corriendo en un dispositivo físico Android conectado por USB. Usa scrcpy par | 2026-10-16 | **18** | ZAYIF | 0 | | — |
 | [robomohit/BoatHub](https://github.com/robomohit/BoatHub) | Boat Hub - keyless auto gold farm for Build a Boat fr Treasure (Roblox) | 2026-10-11 | **13** | ZAYIF | 0 | | — |
@@ -570,10 +502,8 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Hub4ek/Universal-Roblox-Script-Hub](https://github.com/Hub4ek/Universal-Roblox-Script-Hub) | Universal script for 99 Night in The Forest and other places, functional: Teleport to &, ESP, Auto Farm, Auto Bring, Fly, Noclip, Speed hack, ESP Item | 2026-07-22 | **17** | ZAYIF | 0 | | — |
 | [awesometopcoa/Roblox-Script-Hub-Auto-Farm-ESP-and-Fly](https://github.com/awesometopcoa/Roblox-Script-Hub-Auto-Farm-ESP-and-Fly) | Roblox Script Hub - Auto Farm, ESP and Fly | 2026-07-24 | **15** | ZAYIF | 1 | | — |
 | [codeharryp/RedzHubScript](https://github.com/codeharryp/RedzHubScript) | Redz Hub Script - The ultimate Roblox script hub offering powerful features like Auto Farm, ESP, and more. Safe, trusted, and designed to enhance your | 2025-03-22 | **15** | ZAYIF | 1 | | — |
-| [whatznurtgamez-commits/RobloxScriptHub](https://github.com/whatznurtgamez-commits/RobloxScriptHub) | MM2 Auto Farming Script | 2026-01-15 | **15** | ZAYIF | 1 | | — |
 | [Bipinpokhrelcoder/asteroid-simulator-roblox-scripts-hub](https://github.com/Bipinpokhrelcoder/asteroid-simulator-roblox-scripts-hub) | Asteroid Simulator Roblox Script Custom Upgrade and Auto Farm Codes 🚀✨ | 2025-08-16 | **13** | ZAYIF | 0 | | — |
 | [GreatSharkBoy/ninja-legends-2-roblox-script-hub](https://github.com/GreatSharkBoy/ninja-legends-2-roblox-script-hub) | Ultimate Ninja Legends 2 Roblox Script Hub Unlock Skills and Auto Farm 🚀🗡️ | 2025-08-17 | **13** | ZAYIF | 0 | | — |
-| [Hoho-Hub-Scr/Hoho-Hub-Script](https://github.com/Hoho-Hub-Scr/Hoho-Hub-Script) | Hoho Hub Script — Explore a feature-rich Roblox script hub with automation tools, auto farming options, quest support, and frequent updates designed f | 2026-07-15 | **13** | ZAYIF | 0 | | — |
 | [ItsPvpMB/RideAPetHub](https://github.com/ItsPvpMB/RideAPetHub) | Ride A Pet Hub - Roblox script (fly, egg ESP, auto farm, WindUI menu) | 2026-09-29 | **13** | ZAYIF | 0 | | — |
 | [NicoDahlquist/konosuba-adventures-roblox-script-hub](https://github.com/NicoDahlquist/konosuba-adventures-roblox-script-hub) | Konosuba Adventures Roblox Script Guide 🚀 Unlock Unique Auto Farm and More Scripts | 2025-08-16 | **13** | ZAYIF | 0 | | — |
 | [denoafex/mythic-sword-simulator-roblox-script-hub](https://github.com/denoafex/mythic-sword-simulator-roblox-script-hub) | Mythic Sword Simulator Roblox Script Unlock Powers and Auto Farm Guide 🗡️✨ | 2025-08-16 | **13** | ZAYIF | 0 | | — |
@@ -614,8 +544,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [mehmetdursuntek-netizen/Metin2OpenCVFarmBot](https://github.com/mehmetdursuntek-netizen/Metin2OpenCVFarmBot) |  | 2025-09-20 | **33** | ZAYIF | 0 | | — |
 | [mreilaender/metin2_farmbot](https://github.com/mreilaender/metin2_farmbot) |  | 2017-06-11 | **33** | ZAYIF | 0 | | — |
 | [mustafasansar44/metin2-farmbot](https://github.com/mustafasansar44/metin2-farmbot) |  | 2024-01-31 | **33** | ZAYIF | 0 | | — |
-| [mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu](https://github.com/mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu) | Metin2 otomatik balık tutma botu otomatik kasılma enerji parçası. (Metin2 AutoFishing Bot, level bot) | 2026-04-12 | **31** | ZAYIF | 8 | | — |
-| [metecicek/Metin2-Farm-Bot](https://github.com/metecicek/Metin2-Farm-Bot) | Metin2 Farm Botu 2026 | 2026-04-19 | **30** | ORTA | 21 | | — |
 | [Bidon47/fishBot](https://github.com/Bidon47/fishBot) | Fishing bot for Metin2 | 2020-07-27 | **29** | ZAYIF | 1 | | — |
 | [senseless-sage/metin2-bot](https://github.com/senseless-sage/metin2-bot) | Metin2 Farm Bot \| Perfomant EventHandler \| Module finder & dumper | 2024-09-04 | **27** | ZAYIF | 1 | | — |
 | [Midorina/Metin2-Fish-Bot](https://github.com/Midorina/Metin2-Fish-Bot) | Mt2 Classic Fishing Bot Using Memory Read | 2022-05-22 | **22** | ZAYIF | 0 | | — |
@@ -623,8 +551,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [rcanpahali/py-fisher](https://github.com/rcanpahali/py-fisher) | Python-based image recognition Metin2 fishing bot. I stopped developing this but wanted to share it in case it helps anyone seeking a similar solution | 2025-03-02 | **22** | ZAYIF | 0 | | — |
 | [Crotalo0/metin2_autofarm](https://github.com/Crotalo0/metin2_autofarm) | Metin2 autofarm_bot using autohunt. | 2022-10-26 | **21** | ZAYIF | 0 | | — |
 | [davida209/Dabot-FarmBot](https://github.com/davida209/Dabot-FarmBot) | Bot Farm and leveling for Metin2 | 2026-12-07 | **21** | ZAYIF | 0 | | — |
-| [Khirath-bit/FarmbotMetin](https://github.com/Khirath-bit/FarmbotMetin) |  | 2022-10-06 | **18** | ZAYIF | 0 | | — |
-| [FantaFantic/metin2_autohunt_premium](https://github.com/FantaFantic/metin2_autohunt_premium) |  | 2026-08-02 | **1** | ZAYIF | 0 | | — |
 | [KimiHua-dv/AutoHunt-KimiHua-](https://github.com/KimiHua-dv/AutoHunt-KimiHua-) | Sistema de caça automatica Metin2 | 2026-12-04 | **1** | ZAYIF | 0 | | — |
 | [autometin/auto-update](https://github.com/autometin/auto-update) | 귀숲 자동사냥 업데이트 배포 | 2026-08-03 | **1** | ZAYIF | 0 | | — |
 
@@ -707,9 +633,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Tunahanbey06/Metin2-Farmbot](https://github.com/Tunahanbey06/Metin2-Farmbot) |  | 2026-09-15 | **33** | ZAYIF | 0 | | — |
 | [mreilaender/metin2_farmbot](https://github.com/mreilaender/metin2_farmbot) |  | 2017-06-11 | **33** | ZAYIF | 0 | | — |
 | [mustafasansar44/metin2-farmbot](https://github.com/mustafasansar44/metin2-farmbot) |  | 2024-01-31 | **33** | ZAYIF | 0 | | — |
-| [mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu](https://github.com/mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu) | Metin2 otomatik balık tutma botu otomatik kasılma enerji parçası. (Metin2 AutoFishing Bot, level bot) | 2026-04-12 | **31** | ZAYIF | 8 | | — |
 | [nicoladarius/Metin2-Automatic-Farming-Bot](https://github.com/nicoladarius/Metin2-Automatic-Farming-Bot) | This Metin2 Farm Bot is an automated tool designed to help you efficiently farm in Metin2 without manual intervention. Built using Python and a variet | 2025-01-31 | **31** | ORTA | 10 | | — |
-| [metecicek/Metin2-Farm-Bot](https://github.com/metecicek/Metin2-Farm-Bot) | Metin2 Farm Botu 2026 | 2026-04-19 | **30** | ORTA | 21 | | — |
 | [Bidon47/fishBot](https://github.com/Bidon47/fishBot) | Fishing bot for Metin2 | 2020-07-27 | **29** | ZAYIF | 1 | | — |
 | [Autarch-s/metin2-bot](https://github.com/Autarch-s/metin2-bot) | Metin2 Farm Bot \| Perfomant EventHandler \| Module finder & dumper | 2020-09-10 | **27** | ZAYIF | 2 | | — |
 | [senseless-sage/metin2-bot](https://github.com/senseless-sage/metin2-bot) | Metin2 Farm Bot \| Perfomant EventHandler \| Module finder & dumper | 2024-09-04 | **27** | ZAYIF | 1 | | — |
@@ -717,7 +641,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [SirValecekLuis/Metin2Bot-OpenCV](https://github.com/SirValecekLuis/Metin2Bot-OpenCV) | Uses Python+OpenCV and other libraries to auto farm metins, fishing and mining + exping | 2024-08-29 | **22** | ZAYIF | 2 | | — |
 | [Crotalo0/metin2_autofarm](https://github.com/Crotalo0/metin2_autofarm) | Metin2 autofarm_bot using autohunt. | 2022-10-26 | **21** | ZAYIF | 0 | | — |
 | [davida209/Dabot-FarmBot](https://github.com/davida209/Dabot-FarmBot) | Bot Farm and leveling for Metin2 | 2026-12-07 | **21** | ZAYIF | 0 | | — |
-| [FantaFantic/metin2_autohunt_premium](https://github.com/FantaFantic/metin2_autohunt_premium) |  | 2026-08-02 | **1** | ZAYIF | 0 | | — |
 | [KimiHua-dv/AutoHunt-KimiHua-](https://github.com/KimiHua-dv/AutoHunt-KimiHua-) | Sistema de caça automatica Metin2 | 2026-12-04 | **1** | ZAYIF | 0 | | — |
 
 ## ML:G:mu online
@@ -763,7 +686,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Jyothireddy-pula/-Digital-FarmBot-Shield](https://github.com/Jyothireddy-pula/-Digital-FarmBot-Shield) |  | 2025-08-25 | **19** | ZAYIF | 0 | | — |
 | [KadriUmay/FarmBot](https://github.com/KadriUmay/FarmBot) | FarmBot Azure Bot Service Code | 2017-11-06 | **19** | ZAYIF | 0 | | — |
 | [MarSchroft314/lotm-farmbot](https://github.com/MarSchroft314/lotm-farmbot) | LOTM AFK farm bot | 2026-11-25 | **19** | ZAYIF | 0 | | — |
-| [RysanekDavid/OpenCV_FarmBot](https://github.com/RysanekDavid/OpenCV_FarmBot) |  | 2024-05-26 | **19** | ZAYIF | 0 | | — |
 | [cartycrabber/FarmBot](https://github.com/cartycrabber/FarmBot) | A Minecraft mod that, when enabled, would automatically farm a field | 2017-09-17 | **19** | ZAYIF | 0 | | — |
 | [clubmicrolab/FarmBot](https://github.com/clubmicrolab/FarmBot) | The installation and deployment of the open source FarmBot Genesis Project. | 2023-04-21 | **19** | ZAYIF | 0 | | — |
 | [davidfox15/FarmBot](https://github.com/davidfox15/FarmBot) |  | 2022-12-31 | **19** | ZAYIF | 0 | | — |
@@ -772,17 +694,12 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [mintobit/l2AnakazelBot](https://github.com/mintobit/l2AnakazelBot) | Pixelbased Lineage2 farm bot. | 2013-03-13 | **19** | ZAYIF | 1 | | — |
 | [pschiel/farmbot](https://github.com/pschiel/farmbot) | Experimental automated browsergame bot | 2016-11-25 | **19** | ZAYIF | 0 | | — |
 | [txsty-arch/FarmBot](https://github.com/txsty-arch/FarmBot) | Bildbasierte Prozessautomatisierung mit Python & OpenCV: Template-Matching auf Screenshots, ereignisbasiertes Warten statt fester Pausen, Tkinter-GUI  | 2026-12-07 | **19** | ZAYIF | 0 | | — |
-| [Jadersonfv/botfarm](https://github.com/Jadersonfv/botfarm) | bot farm dofus | 2026-06-07 | **18** | ZAYIF | 0 | | — |
-| [gregogroll/DoFarm](https://github.com/gregogroll/DoFarm) | DoFarm Bot Dofus | 2026-05-16 | **18** | ZAYIF | 0 | | — |
 | [0000N/GrepoFarm](https://github.com/0000N/GrepoFarm) | Grepolis Farm Bot - Simple, clean, efficace | 2026-07-18 | **17** | ZAYIF | 0 | | — |
 | [Antychryst2137/minecraft-farm-bot](https://github.com/Antychryst2137/minecraft-farm-bot) | minecraft farm bot - automatyczne zbieranie plonow | 2026-06-10 | **17** | ZAYIF | 0 | | — |
 | [AuriStark/lettuce_farming](https://github.com/AuriStark/lettuce_farming) | Digital farm for diverse farming activities: Seeding, watering, Farm Bot Control | 2025-01-11 | **17** | ZAYIF | 0 | | — |
-| [Bots/TheFarmBot](https://github.com/Bots/TheFarmBot) | Small utility bot for the Farm discord server. | 2023-02-10 | **17** | ZAYIF | 0 | | — |
 | [Gordulaa/dank-auto-farm](https://github.com/Gordulaa/dank-auto-farm) | Discord Bot (Dank Memer) Auto Farm | 2022-01-02 | **17** | ZAYIF | 0 | | — |
 | [Kitfod/bot-discord-farm](https://github.com/Kitfod/bot-discord-farm) | Bot de farm FiveM | 2026-03-31 | **17** | ZAYIF | 0 | | — |
 | [Lacrymosaa/Honedge](https://github.com/Lacrymosaa/Honedge) | Auto farm bot for Isekaid (discord RPG bot). | 2025-06-21 | **17** | ZAYIF | 0 | | — |
-| [artemps/wow_bots](https://github.com/artemps/wow_bots) | World of Warcraft farm bots | 2026-03-27 | **17** | ZAYIF | 0 | | — |
-| [betasio/MineFarmBot](https://github.com/betasio/MineFarmBot) | Automatic Minecraft Cactus Farm Builder Bot | 2026-02-15 | **17** | ZAYIF | 0 | | — |
 | [kang-xiong/FarMania](https://github.com/kang-xiong/FarMania) | Farm bot discord | 2022-04-18 | **17** | ZAYIF | 0 | | — |
 | [markao23/farm_bot](https://github.com/markao23/farm_bot) | 🌾 Farm Bot é um jogo de fazenda desenvolvido para o Discord. Crie sua fazenda, plante, regue, adube, colha, negocie, complete missões, evolua e disput | 2026-09-07 | **17** | ZAYIF | 0 | | — |
 | [minhtran83/ClAsHbOt](https://github.com/minhtran83/ClAsHbOt) | Clash of Clans Farm Bot | 2015-03-20 | **17** | ZAYIF | 0 | | — |
@@ -810,8 +727,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [swarauto/swarauto-base](https://github.com/swarauto/swarauto-base) | Base library for SWarAuto - Auto farming tool for Summoners War: Sky Arena | 2018-05-25 | **16** | ZAYIF | 1 | | — |
-| [BadgeLevelCure8/Bee-Swarm-Simulator-admin-tools](https://github.com/BadgeLevelCure8/Bee-Swarm-Simulator-admin-tools) | 🐝 Bee Swarm Simulator Script 2026 - auto collect pollen and honey from all fields, auto convert pollen to honey, auto collect and level bees, auto pla | 2026-06-30 | **14** | ZAYIF | 0 | | — |
 
 ## ML:tool auto|s2..9
 
@@ -834,7 +749,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [lon91ong/muScript](https://github.com/lon91ong/muScript) | 小程序奇迹MU挂机脚本 | 2025-02-16 | **23** | ZAYIF | 0 | | — |
 | [1695118163/Spirit-Mountain-Sect-Master](https://github.com/1695118163/Spirit-Mountain-Sect-Master) | 水墨风修仙放置挂机网页游戏 · 纯前端零依赖 · 可选 LLM 动态奇遇 | 2026-09-21 | **22** | ZAYIF | 1 | | — |
 | [Amovement/Path-to-Immortality](https://github.com/Amovement/Path-to-Immortality) | 基于 WASM环境的挂机修仙小游戏 | 2025-11-04 | **22** | ZAYIF | 1 | | — |
-| [Beyondstand/zcode-auto-approve](https://github.com/Beyondstand/zcode-auto-approve) | ZCode plugin that auto-approves all tool permission prompts (PreToolUse/PermissionRequest hooks) so unattended overnight runs never stall on a dialog. | 2026-11-19 | **22** | ZAYIF | 1 | | — |
 | [Lizn103/qq-headless-keep-alive](https://github.com/Lizn103/qq-headless-keep-alive) | QQ挂机 - QQ auto keep-alive bot (Linux QQ idle session maintainer) | 2026-08-20 | **22** | ZAYIF | 0 | | — |
 | [cngege/LL_AutoFishing](https://github.com/cngege/LL_AutoFishing) | LL_BDS 基岩版服务器全自动挂机钓鱼,自动收杆抛竿 | 2023-07-20 | **22** | ZAYIF | 1 | | — |
 | [kingsollyu/LiteMod-Always](https://github.com/kingsollyu/LiteMod-Always) | 我的世界客户端mod，它的主要作用是用作挂机刷怪。 | 2017-09-16 | **22** | ZAYIF | 1 | | — |
@@ -986,7 +900,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [swarauto/swarauto-desktop](https://github.com/swarauto/swarauto-desktop) | Desktop app for SWarAuto - Auto farming tool for Summoners War: Sky Arena | 2018-06-14 | **20** | ZAYIF | 12 | | — |
 
 ## ML:tool game|s10..49
 
@@ -1018,12 +931,9 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Lunat1q/PatNagle](https://github.com/Lunat1q/PatNagle) | Visual fishing bot for World of Warcraft and WoW Forever. Pixel-scanning computer vision finds the bobber and hooks the fish on splash. No memory read | 2026-11-07 | **33** | ZAYIF | 2 | | — |
-| [cityeggchasmee/Diablo-IV-Helper-AI](https://github.com/cityeggchasmee/Diablo-IV-Helper-AI) | 🔥 Diablo IV Hack 2026 - undetected cheat for Steam on Windows x64 with Enemy ESP, Loot ESP, a full map, minimap, and radar. Set dungeon routes and ski | 2026-12-07 | **28** | ZAYIF | 0 | | — |
 | [will0w7/MoneyLooter](https://github.com/will0w7/MoneyLooter) | MoneyLooter - Loot and Gold Farm Tracker Addon for World of Warcraft | 2026-12-02 | **20** | ZAYIF | 4 | | — |
 | [Andre-only/MatterLongTimeCloudDown](https://github.com/Andre-only/MatterLongTimeCloudDown) | 长运测试挂机 | 2025-08-26 | **17** | ZAYIF | 0 | | — |
 | [oiughbbnvgf-cmd/cdcas-study-assistant](https://github.com/oiughbbnvgf-cmd/cdcas-study-assistant) | cdcas.chaoxiankeji.com 学习平台真实播放挂机助手（Puppeteer + ddddocr，仅真实播放，不伪造学时） | 2026-10-27 | **17** | ZAYIF | 0 | | — |
-| [DismasAU/Farmer_Joe](https://github.com/DismasAU/Farmer_Joe) | Gold farming guide addon for WoW Classic Era / WoW Forever: best farms per level, live Auctionator prices, map pins, and a session tracker with vendor | 2026-11-22 | **16** | ZAYIF | 0 | | — |
-| [AsgerCode/goldmepls](https://github.com/AsgerCode/goldmepls) | Gold farms for WoW: Forever, in the Polestar window. A separate addon that requires Polestar. | 2026-11-28 | **13** | ZAYIF | 0 | | — |
 | [imztm123/ffxiv-occult-crescent-auto-snd-scripts](https://github.com/imztm123/ffxiv-occult-crescent-auto-snd-scripts) | 蜃景幻界新月岛（Occult Crescent）自动化 SND 脚本 \| North Horn 北岛全自动 FATE/CE + 兑换终极固定剂 · South Horn 南岛 22 级怪群刷金币 | 2026-11-21 | **5** | ZAYIF | 0 | | — |
 
 ## ML:辅助工具|s2..9
@@ -1118,8 +1028,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [yusufajii/Growtopia-AutofarmBot](https://github.com/yusufajii/Growtopia-AutofarmBot) | Growtopia system environment for Autonomus Farming, | 2025-06-08 | **51** | ORTA | 0 | | — |
-| [blancos13/Growtopia-Bot-Modified](https://github.com/blancos13/Growtopia-Bot-Modified) | autofarm bot for gt | 2022-09-01 | **38** | ZAYIF | 9 | | — |
-| [AldyYuan/Growtopia-Auto-Farming](https://github.com/AldyYuan/Growtopia-Auto-Farming) | Simple application for semi-auto farming in Growtopia | 2026-09-30 | **32** | ZAYIF | 0 | | — |
 
 ## Guild Wars 2
 
@@ -1248,18 +1156,13 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [JagritThukral/mineflayer-farmbot](https://github.com/JagritThukral/mineflayer-farmbot) | This project is a Minecraft bot that automates wheat farming using mineflayer library | 2025-04-18 | **26** | ZAYIF | 7 | | — |
 | [ScheiSpieler/farmbot-v1](https://github.com/ScheiSpieler/farmbot-v1) | Potato farm turtle bot inspired by Michael Reeves | 2021-06-07 | **26** | ZAYIF | 5 | | — |
 | [SebastianTutorials/ETHEREUM-Yield-farming-bot-with-USDC-Stoploss](https://github.com/SebastianTutorials/ETHEREUM-Yield-farming-bot-with-USDC-Stoploss) | This is a simple but highly effective JavaScript local web browser ran high yield farmbot that has a built-in stop loss function the second volatility | 2022-05-24 | **25** | ZAYIF | 3 | | — |
-| [Vasile2k/SteamAuthenticatorCmd](https://github.com/Vasile2k/SteamAuthenticatorCmd) | Steam authenticator that can be used from command line | 2017-01-04 | **25** | ZAYIF | 5 | | — |
 | [amerkay/water-doser](https://github.com/amerkay/water-doser) | [FARMWARE] Smart Water Doser for Farmbot: Checks the weather and calculates how much water to dose each plant. Adjust water dose based on rain fall fr | 2019-09-17 | **25** | ZAYIF | 6 | | — |
 | [Fridibuck/telegram-games-miniapp-farmbot](https://github.com/Fridibuck/telegram-games-miniapp-farmbot) | Blum,Hamsterkombat,Yescoin,Timefarm,Pixelversexyz,Dotcoin,Dejedog,Spinnercoin,MatchQuest | 2024-07-17 | **24** | ZAYIF | 10 | | — |
-| [Meshack12756/farmbotika-website](https://github.com/Meshack12756/farmbotika-website) | FarmBotika Official Website: The digital hub for FarmBotika's AI-powered agricultural platform, designed to optimize agronomic operations. Actively un | 2025-07-29 | **24** | ZAYIF | 1 | | — |
-| [amrit7-glitch/HackIndia-Spark-8-2025-FarmBotics](https://github.com/amrit7-glitch/HackIndia-Spark-8-2025-FarmBotics) | Our project leafLens focuses on solving the problem of Indian farmers to increase their crop productivity by detecting the actual disease using AI tra | 2025-05-10 | **24** | ZAYIF | 1 | | — |
 | [Darksplat/Homeassistant-Farmbot](https://github.com/Darksplat/Homeassistant-Farmbot) | Home Assistant custom integration for monitoring and controlling FarmBot via its API and MQTT. | 2026-10-05 | **23** | ZAYIF | 1 | | — |
-| [henriquepw/twitch-farm](https://github.com/henriquepw/twitch-farm) | Chrome extension for auto claim channel point on Twitch | 2020-03-30 | **23** | ZAYIF | 2 | | — |
 | [AiFarmMaster/AiFarmMaster-FarmBot-Defender-V4](https://github.com/AiFarmMaster/AiFarmMaster-FarmBot-Defender-V4) | Automate your trading with our open-source JavaScript bot that performs Yield Farming on DEX's. Simple to use and profitable, start making money now. | 2025-01-26 | **22** | ZAYIF | 0 | | — |
 | [ArlindCanga/FarmBot](https://github.com/ArlindCanga/FarmBot) |  | 2026-04-18 | **22** | ZAYIF | 0 | | — |
 | [K1mpl0s/16-farmbot](https://github.com/K1mpl0s/16-farmbot) | Version control, Wiki, Android installation scripts for the Dokkanbattle Farmbot 16 | 2024-12-27 | **22** | ZAYIF | 7 | | — |
 | [Liam-Ralph/farmbot](https://github.com/Liam-Ralph/farmbot) | A Discord bot in Python. | 2026-07-07 | **22** | ZAYIF | 0 | | — |
-| [Makaveli1O/RFO_farmbot](https://github.com/Makaveli1O/RFO_farmbot) | Farming bot for RF Online | 2025-03-03 | **22** | ZAYIF | 3 | | — |
 | [PythX/valorant-farmbot-levelhack](https://github.com/PythX/valorant-farmbot-levelhack) |  | 2021-02-01 | **22** | ZAYIF | 0 | | — |
 | [nina-alin/FarmBotProject](https://github.com/nina-alin/FarmBotProject) | An API that can be used to interact with a FarmBot, using Spring Boot and Serial Communication. Old project, sorry for the disgusting code. | 2021-06-04 | **22** | ZAYIF | 0 | | — |
 | [Berkwe/Owo-FarmBot](https://github.com/Berkwe/Owo-FarmBot) | Discorddaki owo botu için otomatik para kasan bir bot | 2026-02-23 | **21** | ZAYIF | 1 | | — |
@@ -1291,7 +1194,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Jyothireddy-pula/-Digital-FarmBot-Shield](https://github.com/Jyothireddy-pula/-Digital-FarmBot-Shield) |  | 2025-08-25 | **19** | ZAYIF | 0 | | — |
 | [KadriUmay/FarmBot](https://github.com/KadriUmay/FarmBot) | FarmBot Azure Bot Service Code | 2017-11-06 | **19** | ZAYIF | 0 | | — |
 | [MarSchroft314/lotm-farmbot](https://github.com/MarSchroft314/lotm-farmbot) | LOTM AFK farm bot | 2026-11-25 | **19** | ZAYIF | 0 | | — |
-| [RysanekDavid/OpenCV_FarmBot](https://github.com/RysanekDavid/OpenCV_FarmBot) |  | 2024-05-26 | **19** | ZAYIF | 0 | | — |
 | [cartycrabber/FarmBot](https://github.com/cartycrabber/FarmBot) | A Minecraft mod that, when enabled, would automatically farm a field | 2017-09-17 | **19** | ZAYIF | 0 | | — |
 | [clubmicrolab/FarmBot](https://github.com/clubmicrolab/FarmBot) | The installation and deployment of the open source FarmBot Genesis Project. | 2023-04-21 | **19** | ZAYIF | 0 | | — |
 | [dhdgd108-coder/farmbot](https://github.com/dhdgd108-coder/farmbot) | Farm bot which farms for you in minecraft | 2026-03-26 | **19** | ZAYIF | 0 | | — |
@@ -1302,11 +1204,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [AmbiWS/Publicrepo-WoW-Process-Related-Farmbot](https://github.com/AmbiWS/Publicrepo-WoW-Process-Related-Farmbot) | Process/memory-based WoW farmbot for a private server: reverse engineering and Windows internals. Public partial version. | 2026-12-07 | **18** | ZAYIF | 0 | | — |
 | [Antonio-JFB/farmbot](https://github.com/Antonio-JFB/farmbot) | Farmbot app that controls farmbot with a connection to the terabyt plants database | 2024-07-24 | **18** | ZAYIF | 0 | | — |
 | [Ardiot/farmbot-clone](https://github.com/Ardiot/farmbot-clone) | Robot regador low cost basas¡do en arduino e impreso en 3d | 2019-07-10 | **18** | ZAYIF | 0 | | — |
-| [Cods1/farmbot_cryptobomb](https://github.com/Cods1/farmbot_cryptobomb) |  | 2022-02-11 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/FarmbotChain-Demo](https://github.com/DGCoach/FarmbotChain-Demo) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/e32644b3-1332-4830-96ce-fdee5af374ea?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/FarmbotChain-Demo-4711](https://github.com/DGCoach/FarmbotChain-Demo-4711) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/517fb942-c7a5-4557-8781-27591215d175?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/farmbotChain](https://github.com/DGCoach/farmbotChain) | Created for toolchain: https://console.eu-gb.bluemix.net/devops/toolchains/7c26d79c-7e6b-4656-a0de-49e82db7d26d?env_id=ibm%3Ayp%3Aeu-gb | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/farmbotchain-starter-kit-20180909200621434](https://github.com/DGCoach/farmbotchain-starter-kit-20180909200621434) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/6b40b0ca-a49a-425a-9dd2-445b38b42bda?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
 | [DarkKaiser007/FarmBot-AI-Powered-Agricultural-Intelligence-System](https://github.com/DarkKaiser007/FarmBot-AI-Powered-Agricultural-Intelligence-System) | This is repo for V2 of Farmbot Project by RoboManipal Student Project at MIT Manipal. The physical demonstration of this was displayed at e yantra Reg | 2026-04-06 | **18** | ZAYIF | 0 | | — |
 | [FarmBot-Labs/RabbitMQ-Support-Files](https://github.com/FarmBot-Labs/RabbitMQ-Support-Files) | Not a direct FarmBot software component. Source code for the supporting infrastructure RabbitMQ message broker used by FarmBot. | 2017-10-23 | **18** | ZAYIF | 0 | | — |
 | [FarmbotSimulator/farmbotProxy](https://github.com/FarmbotSimulator/farmbotProxy) | An mqtt proxy broker for farmbot | 2022-11-27 | **18** | ZAYIF | 0 | | — |
@@ -1314,28 +1211,17 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Jahnsi420/Farmbot-2.0](https://github.com/Jahnsi420/Farmbot-2.0) |  | 2026-10-04 | **18** | ZAYIF | 0 | | — |
 | [JuanmaMoreira/kritika-farmbot](https://github.com/JuanmaMoreira/kritika-farmbot) | Bot de automatización para el juego móvil **Kritika: The White Knights**, corriendo en un dispositivo físico Android conectado por USB. Usa scrcpy par | 2026-10-16 | **18** | ZAYIF | 0 | | — |
 | [Karthik1757/Farmbot](https://github.com/Karthik1757/Farmbot) | Developed a conversational chatbot for farmers to receive real-time assistance on agricultural queries such as crop selection, pesticide guidance, and | 2025-07-22 | **18** | ZAYIF | 0 | | — |
-| [Katekola/farmboterh](https://github.com/Katekola/farmboterh) | Farm eth | 2024-11-03 | **18** | ZAYIF | 0 | | — |
 | [KeabetsweMahlangu/farmbot-whatsapp-chatbot](https://github.com/KeabetsweMahlangu/farmbot-whatsapp-chatbot) |  | 2026-03-30 | **18** | ZAYIF | 0 | | — |
-| [Khirath-bit/FarmbotMetin](https://github.com/Khirath-bit/FarmbotMetin) |  | 2022-10-06 | **18** | ZAYIF | 0 | | — |
-| [Kll-Switch/MinecraftFarmbot](https://github.com/Kll-Switch/MinecraftFarmbot) |  | 2024-06-03 | **18** | ZAYIF | 0 | | — |
-| [Martin-Anker/DiscordDankMemer_AutoFarmbot](https://github.com/Martin-Anker/DiscordDankMemer_AutoFarmbot) | There is a Discord Bot called Dank Memer. There are some minigames to earn coins. This bot is for farming this coins automaticly. | 2019-04-03 | **18** | ZAYIF | 0 | | — |
 | [Morphy36/travian-farmbot](https://github.com/Morphy36/travian-farmbot) | Autonomny Travian farm bot s casovacom pre Windows (Python + Playwright) | 2026-08-17 | **18** | ZAYIF | 0 | | — |
-| [No1Abyss/farmbot_final](https://github.com/No1Abyss/farmbot_final) |  | 2026-07-02 | **18** | ZAYIF | 0 | | — |
 | [OKTAYMERCAN/farmbot](https://github.com/OKTAYMERCAN/farmbot) | Computercraft (Minecraft mod), farmer turtle LUA program. | 2026-09-16 | **18** | ZAYIF | 0 | | — |
-| [Reesedog/Resource4Farmbot](https://github.com/Reesedog/Resource4Farmbot) |  | 2023-09-22 | **18** | ZAYIF | 0 | | — |
 | [SATHv1kk/Farmbot-ROS2-Jazzy](https://github.com/SATHv1kk/Farmbot-ROS2-Jazzy) | ROS 2 Jazzy digital twin of the FarmBot Genesis Cartesian robot | 2026-08-10 | **18** | ZAYIF | 0 | | — |
 | [SPR41N/farmbot](https://github.com/SPR41N/farmbot) |  | 2026-12-06 | **18** | ZAYIF | 0 | | — |
-| [SparshM07/farmbotics](https://github.com/SparshM07/farmbotics) | A Digital Farm Management and Bio Security Platform. | 2025-12-18 | **18** | ZAYIF | 0 | | — |
 | [ToastyTheofanis/EBS170FarmBot](https://github.com/ToastyTheofanis/EBS170FarmBot) | Download Images from the FarmBot API and grabs the most recent image. | 2024-06-24 | **18** | ZAYIF | 0 | | — |
 | [akifune1/osu-farmbot](https://github.com/akifune1/osu-farmbot) | A passion project intended for the game "osu!". A discord bot that recommends osu! beatmaps to the user catered to their skill range and playstyle. | 2026-08-25 | **18** | ZAYIF | 0 | | — |
-| [aofwittawat/Dashboard_farmbot_heroku](https://github.com/aofwittawat/Dashboard_farmbot_heroku) |  | 2024-04-04 | **18** | ZAYIF | 0 | | — |
 | [bakuhatsu/farmware_manifests](https://github.com/bakuhatsu/farmware_manifests) | JSON files for RootBot (or FarmBot) Farmware installation | 2019-10-08 | **18** | ZAYIF | 0 | | — |
 | [boredhero/evolution-farmbot](https://github.com/boredhero/evolution-farmbot) | CC:Tweaked autonomous crop farming with 3D A-star navigation, persistent replant recovery, and dual monitor dashboards. GPLv3. | 2026-10-22 | **18** | ZAYIF | 0 | | — |
 | [dpetiz/travian-farmbot](https://github.com/dpetiz/travian-farmbot) |  | 2018-04-24 | **18** | ZAYIF | 0 | | — |
-| [ghena-akkad/radish](https://github.com/ghena-akkad/radish) | Universitätsprojekt im Bereich Digital Farming: Entwicklung einer Web-App zur Verwaltung und Steuerung eines FarmBots. Das System ermöglicht die Planu | 2025-09-22 | **18** | ZAYIF | 0 | | — |
-| [giproias/talos_farmbot](https://github.com/giproias/talos_farmbot) |  | 2024-06-19 | **18** | ZAYIF | 0 | | — |
 | [heuristic-cons/farmbot-resource](https://github.com/heuristic-cons/farmbot-resource) | API adapter for Farmbot web app. | 2015-06-17 | **18** | ZAYIF | 0 | | — |
-| [jgab88/Bot](https://github.com/jgab88/Bot) | farmbot_vscode | 2023-09-04 | **18** | ZAYIF | 0 | | — |
 | [kusrabyzarc/mc-farmbot](https://github.com/kusrabyzarc/mc-farmbot) | Simple client-side mod to help you farm afk | 2026-04-19 | **18** | ZAYIF | 0 | | — |
 | [mpurbo/discord-farmbot-ai](https://github.com/mpurbo/discord-farmbot-ai) | FarmBot AI for Discord | 2024-04-07 | **18** | ZAYIF | 0 | | — |
 | [newt0ns/farmware-unlock](https://github.com/newt0ns/farmware-unlock) | Simple FarmBot Farmware to unlock from an e-Stop state | 2019-03-03 | **18** | ZAYIF | 0 | | — |
@@ -1343,7 +1229,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [paulhaufe/farmbot-from-scratch](https://github.com/paulhaufe/farmbot-from-scratch) | Guideline to build a farmbot from scratch | 2022-01-16 | **18** | ZAYIF | 0 | | — |
 | [philiscoding/4classic-farmbot](https://github.com/philiscoding/4classic-farmbot) |  | 2026-01-11 | **18** | ZAYIF | 0 | | — |
 | [pratikmondal6/Farmbot-Digital-Agriculture](https://github.com/pratikmondal6/Farmbot-Digital-Agriculture) | Farmbot - Digital Farming is an AI-powered agricultural automation system that optimizes farming tasks like seeding, watering, and soil monitoring usi | 2025-08-12 | **18** | ZAYIF | 0 | | — |
-| [vortaxs273-a11y/vibecoded-farmbotMINECRAFT](https://github.com/vortaxs273-a11y/vibecoded-farmbotMINECRAFT) |  | 2026-09-25 | **18** | ZAYIF | 0 | | — |
 
 ## Valheim
 
@@ -1389,8 +1274,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Tunahanbey06/Metin2-Farmbot](https://github.com/Tunahanbey06/Metin2-Farmbot) |  | 2026-09-15 | **33** | ZAYIF | 0 | | — |
 | [mreilaender/metin2_farmbot](https://github.com/mreilaender/metin2_farmbot) |  | 2017-06-11 | **33** | ZAYIF | 0 | | — |
 | [mustafasansar44/metin2-farmbot](https://github.com/mustafasansar44/metin2-farmbot) |  | 2024-01-31 | **33** | ZAYIF | 0 | | — |
-| [Meshack12756/farmbotika-website](https://github.com/Meshack12756/farmbotika-website) | FarmBotika Official Website: The digital hub for FarmBotika's AI-powered agricultural platform, designed to optimize agronomic operations. Actively un | 2025-07-29 | **24** | ZAYIF | 1 | | — |
-| [amrit7-glitch/HackIndia-Spark-8-2025-FarmBotics](https://github.com/amrit7-glitch/HackIndia-Spark-8-2025-FarmBotics) | Our project leafLens focuses on solving the problem of Indian farmers to increase their crop productivity by detecting the actual disease using AI tra | 2025-05-10 | **24** | ZAYIF | 1 | | — |
 | [Darksplat/Homeassistant-Farmbot](https://github.com/Darksplat/Homeassistant-Farmbot) | Home Assistant custom integration for monitoring and controlling FarmBot via its API and MQTT. | 2026-10-05 | **23** | ZAYIF | 1 | | — |
 | [AiFarmMaster/AiFarmMaster-FarmBot-Defender-V4](https://github.com/AiFarmMaster/AiFarmMaster-FarmBot-Defender-V4) | Automate your trading with our open-source JavaScript bot that performs Yield Farming on DEX's. Simple to use and profitable, start making money now. | 2025-01-26 | **22** | ZAYIF | 0 | | — |
 | [ArlindCanga/FarmBot](https://github.com/ArlindCanga/FarmBot) |  | 2026-04-18 | **22** | ZAYIF | 0 | | — |
@@ -1423,7 +1306,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Jyothireddy-pula/-Digital-FarmBot-Shield](https://github.com/Jyothireddy-pula/-Digital-FarmBot-Shield) |  | 2025-08-25 | **19** | ZAYIF | 0 | | — |
 | [KadriUmay/FarmBot](https://github.com/KadriUmay/FarmBot) | FarmBot Azure Bot Service Code | 2017-11-06 | **19** | ZAYIF | 0 | | — |
 | [MarSchroft314/lotm-farmbot](https://github.com/MarSchroft314/lotm-farmbot) | LOTM AFK farm bot | 2026-11-25 | **19** | ZAYIF | 0 | | — |
-| [RysanekDavid/OpenCV_FarmBot](https://github.com/RysanekDavid/OpenCV_FarmBot) |  | 2024-05-26 | **19** | ZAYIF | 0 | | — |
 | [cartycrabber/FarmBot](https://github.com/cartycrabber/FarmBot) | A Minecraft mod that, when enabled, would automatically farm a field | 2017-09-17 | **19** | ZAYIF | 0 | | — |
 | [clubmicrolab/FarmBot](https://github.com/clubmicrolab/FarmBot) | The installation and deployment of the open source FarmBot Genesis Project. | 2023-04-21 | **19** | ZAYIF | 0 | | — |
 | [davidfox15/FarmBot](https://github.com/davidfox15/FarmBot) |  | 2022-12-31 | **19** | ZAYIF | 0 | | — |
@@ -1435,11 +1317,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [AmbiWS/Publicrepo-WoW-Process-Related-Farmbot](https://github.com/AmbiWS/Publicrepo-WoW-Process-Related-Farmbot) | Process/memory-based WoW farmbot for a private server: reverse engineering and Windows internals. Public partial version. | 2026-12-07 | **18** | ZAYIF | 0 | | — |
 | [Antonio-JFB/farmbot](https://github.com/Antonio-JFB/farmbot) | Farmbot app that controls farmbot with a connection to the terabyt plants database | 2024-07-24 | **18** | ZAYIF | 0 | | — |
 | [Ardiot/farmbot-clone](https://github.com/Ardiot/farmbot-clone) | Robot regador low cost basas¡do en arduino e impreso en 3d | 2019-07-10 | **18** | ZAYIF | 0 | | — |
-| [Cods1/farmbot_cryptobomb](https://github.com/Cods1/farmbot_cryptobomb) |  | 2022-02-11 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/FarmbotChain-Demo](https://github.com/DGCoach/FarmbotChain-Demo) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/e32644b3-1332-4830-96ce-fdee5af374ea?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/FarmbotChain-Demo-4711](https://github.com/DGCoach/FarmbotChain-Demo-4711) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/517fb942-c7a5-4557-8781-27591215d175?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/farmbotChain](https://github.com/DGCoach/farmbotChain) | Created for toolchain: https://console.eu-gb.bluemix.net/devops/toolchains/7c26d79c-7e6b-4656-a0de-49e82db7d26d?env_id=ibm%3Ayp%3Aeu-gb | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/farmbotchain-starter-kit-20180909200621434](https://github.com/DGCoach/farmbotchain-starter-kit-20180909200621434) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/6b40b0ca-a49a-425a-9dd2-445b38b42bda?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
 | [DarkKaiser007/FarmBot-AI-Powered-Agricultural-Intelligence-System](https://github.com/DarkKaiser007/FarmBot-AI-Powered-Agricultural-Intelligence-System) | This is repo for V2 of Farmbot Project by RoboManipal Student Project at MIT Manipal. The physical demonstration of this was displayed at e yantra Reg | 2026-04-06 | **18** | ZAYIF | 0 | | — |
 | [FarmBot-Labs/RabbitMQ-Support-Files](https://github.com/FarmBot-Labs/RabbitMQ-Support-Files) | Not a direct FarmBot software component. Source code for the supporting infrastructure RabbitMQ message broker used by FarmBot. | 2017-10-23 | **18** | ZAYIF | 0 | | — |
 | [FarmbotSimulator/farmbotProxy](https://github.com/FarmbotSimulator/farmbotProxy) | An mqtt proxy broker for farmbot | 2022-11-27 | **18** | ZAYIF | 0 | | — |
@@ -1447,28 +1324,17 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [Jahnsi420/Farmbot-2.0](https://github.com/Jahnsi420/Farmbot-2.0) |  | 2026-10-04 | **18** | ZAYIF | 0 | | — |
 | [JuanmaMoreira/kritika-farmbot](https://github.com/JuanmaMoreira/kritika-farmbot) | Bot de automatización para el juego móvil **Kritika: The White Knights**, corriendo en un dispositivo físico Android conectado por USB. Usa scrcpy par | 2026-10-16 | **18** | ZAYIF | 0 | | — |
 | [Karthik1757/Farmbot](https://github.com/Karthik1757/Farmbot) | Developed a conversational chatbot for farmers to receive real-time assistance on agricultural queries such as crop selection, pesticide guidance, and | 2025-07-22 | **18** | ZAYIF | 0 | | — |
-| [Katekola/farmboterh](https://github.com/Katekola/farmboterh) | Farm eth | 2024-11-03 | **18** | ZAYIF | 0 | | — |
 | [KeabetsweMahlangu/farmbot-whatsapp-chatbot](https://github.com/KeabetsweMahlangu/farmbot-whatsapp-chatbot) |  | 2026-03-30 | **18** | ZAYIF | 0 | | — |
-| [Khirath-bit/FarmbotMetin](https://github.com/Khirath-bit/FarmbotMetin) |  | 2022-10-06 | **18** | ZAYIF | 0 | | — |
-| [Kll-Switch/MinecraftFarmbot](https://github.com/Kll-Switch/MinecraftFarmbot) |  | 2024-06-03 | **18** | ZAYIF | 0 | | — |
-| [Martin-Anker/DiscordDankMemer_AutoFarmbot](https://github.com/Martin-Anker/DiscordDankMemer_AutoFarmbot) | There is a Discord Bot called Dank Memer. There are some minigames to earn coins. This bot is for farming this coins automaticly. | 2019-04-03 | **18** | ZAYIF | 0 | | — |
 | [Morphy36/travian-farmbot](https://github.com/Morphy36/travian-farmbot) | Autonomny Travian farm bot s casovacom pre Windows (Python + Playwright) | 2026-08-17 | **18** | ZAYIF | 0 | | — |
-| [No1Abyss/farmbot_final](https://github.com/No1Abyss/farmbot_final) |  | 2026-07-02 | **18** | ZAYIF | 0 | | — |
 | [OKTAYMERCAN/farmbot](https://github.com/OKTAYMERCAN/farmbot) | Computercraft (Minecraft mod), farmer turtle LUA program. | 2026-09-16 | **18** | ZAYIF | 0 | | — |
-| [Reesedog/Resource4Farmbot](https://github.com/Reesedog/Resource4Farmbot) |  | 2023-09-22 | **18** | ZAYIF | 0 | | — |
 | [SATHv1kk/Farmbot-ROS2-Jazzy](https://github.com/SATHv1kk/Farmbot-ROS2-Jazzy) | ROS 2 Jazzy digital twin of the FarmBot Genesis Cartesian robot | 2026-08-10 | **18** | ZAYIF | 0 | | — |
 | [SPR41N/farmbot](https://github.com/SPR41N/farmbot) |  | 2026-12-06 | **18** | ZAYIF | 0 | | — |
-| [SparshM07/farmbotics](https://github.com/SparshM07/farmbotics) | A Digital Farm Management and Bio Security Platform. | 2025-12-18 | **18** | ZAYIF | 0 | | — |
 | [ToastyTheofanis/EBS170FarmBot](https://github.com/ToastyTheofanis/EBS170FarmBot) | Download Images from the FarmBot API and grabs the most recent image. | 2024-06-24 | **18** | ZAYIF | 0 | | — |
 | [akifune1/osu-farmbot](https://github.com/akifune1/osu-farmbot) | A passion project intended for the game "osu!". A discord bot that recommends osu! beatmaps to the user catered to their skill range and playstyle. | 2026-08-25 | **18** | ZAYIF | 0 | | — |
-| [aofwittawat/Dashboard_farmbot_heroku](https://github.com/aofwittawat/Dashboard_farmbot_heroku) |  | 2024-04-04 | **18** | ZAYIF | 0 | | — |
 | [bakuhatsu/farmware_manifests](https://github.com/bakuhatsu/farmware_manifests) | JSON files for RootBot (or FarmBot) Farmware installation | 2019-10-08 | **18** | ZAYIF | 0 | | — |
 | [boredhero/evolution-farmbot](https://github.com/boredhero/evolution-farmbot) | CC:Tweaked autonomous crop farming with 3D A-star navigation, persistent replant recovery, and dual monitor dashboards. GPLv3. | 2026-10-22 | **18** | ZAYIF | 0 | | — |
 | [dpetiz/travian-farmbot](https://github.com/dpetiz/travian-farmbot) |  | 2018-04-24 | **18** | ZAYIF | 0 | | — |
-| [ghena-akkad/radish](https://github.com/ghena-akkad/radish) | Universitätsprojekt im Bereich Digital Farming: Entwicklung einer Web-App zur Verwaltung und Steuerung eines FarmBots. Das System ermöglicht die Planu | 2025-09-22 | **18** | ZAYIF | 0 | | — |
-| [giproias/talos_farmbot](https://github.com/giproias/talos_farmbot) |  | 2024-06-19 | **18** | ZAYIF | 0 | | — |
 | [heuristic-cons/farmbot-resource](https://github.com/heuristic-cons/farmbot-resource) | API adapter for Farmbot web app. | 2015-06-17 | **18** | ZAYIF | 0 | | — |
-| [jgab88/Bot](https://github.com/jgab88/Bot) | farmbot_vscode | 2023-09-04 | **18** | ZAYIF | 0 | | — |
 | [kusrabyzarc/mc-farmbot](https://github.com/kusrabyzarc/mc-farmbot) | Simple client-side mod to help you farm afk | 2026-04-19 | **18** | ZAYIF | 0 | | — |
 | [mpurbo/discord-farmbot-ai](https://github.com/mpurbo/discord-farmbot-ai) | FarmBot AI for Discord | 2024-04-07 | **18** | ZAYIF | 0 | | — |
 | [newt0ns/farmware-unlock](https://github.com/newt0ns/farmware-unlock) | Simple FarmBot Farmware to unlock from an e-Stop state | 2019-03-03 | **18** | ZAYIF | 0 | | — |
@@ -1476,7 +1342,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [paulhaufe/farmbot-from-scratch](https://github.com/paulhaufe/farmbot-from-scratch) | Guideline to build a farmbot from scratch | 2022-01-16 | **18** | ZAYIF | 0 | | — |
 | [philiscoding/4classic-farmbot](https://github.com/philiscoding/4classic-farmbot) |  | 2026-01-11 | **18** | ZAYIF | 0 | | — |
 | [pratikmondal6/Farmbot-Digital-Agriculture](https://github.com/pratikmondal6/Farmbot-Digital-Agriculture) | Farmbot - Digital Farming is an AI-powered agricultural automation system that optimizes farming tasks like seeding, watering, and soil monitoring usi | 2025-08-12 | **18** | ZAYIF | 0 | | — |
-| [vortaxs273-a11y/vibecoded-farmbotMINECRAFT](https://github.com/vortaxs273-a11y/vibecoded-farmbotMINECRAFT) |  | 2026-09-25 | **18** | ZAYIF | 0 | | — |
 
 ## TERİM:hwid-spoofer|indie
 
@@ -1564,12 +1429,10 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 |------|----------|----------------|-----------|-------|--------|--------|
 | [FarmBot-Labs/mqtt-gateway](https://github.com/FarmBot-Labs/mqtt-gateway) | DEPRECATED. Realtime messaging server for Farmbot (MQTT broker). | 2017-10-23 | **30** | ORTA | 41 | | — |
 | [stevanzz/ragnarokbot](https://github.com/stevanzz/ragnarokbot) | Ragnarok X fishing bot | 2021-08-25 | **26** | ZAYIF | 1 | | — |
-| [santisukkarin-cmyk/ragnarok-auto-bot-ui](https://github.com/santisukkarin-cmyk/ragnarok-auto-bot-ui) | Ragnarok Online Auto Farming Bot with PyQt5 UI - Pathfinding, Monster Detection, Auto Loot, Potion System | 2026-08-23 | **21** | ZAYIF | 0 | | — |
 | [FarmBot-Labs/farmbot_rabbit_broker](https://github.com/FarmBot-Labs/farmbot_rabbit_broker) |  | 2017-10-05 | **20** | ZAYIF | 1 | | — |
 | [TeL2879/roklock-releases](https://github.com/TeL2879/roklock-releases) | ROK Desktop 授权、下载与更新｜TDD / 铁手 / 全自动铁手挂机 / roktdd | 2026-12-06 | **20** | ZAYIF | 0 | | — |
 | [FarmBot-Labs/RabbitMQ-Support-Files](https://github.com/FarmBot-Labs/RabbitMQ-Support-Files) | Not a direct FarmBot software component. Source code for the supporting infrastructure RabbitMQ message broker used by FarmBot. | 2017-10-23 | **18** | ZAYIF | 0 | | — |
 | [FarmbotSimulator/farmbotProxy](https://github.com/FarmbotSimulator/farmbotProxy) | An mqtt proxy broker for farmbot | 2022-11-27 | **18** | ZAYIF | 0 | | — |
-| [aofwittawat/Dashboard_farmbot_heroku](https://github.com/aofwittawat/Dashboard_farmbot_heroku) |  | 2024-04-04 | **18** | ZAYIF | 0 | | — |
 | [klvfn/rox-fishing-bot](https://github.com/klvfn/rox-fishing-bot) | Fishing bot for Ragnarok x Next Generation | 2021-10-08 | **17** | ZAYIF | 0 | | — |
 
 ## TERİM:trainer|indie
@@ -1656,19 +1519,10 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Kiy0w0/owomizu](https://github.com/Kiy0w0/owomizu) | OwO Mizu: Advanced Auto-Farming Bot with Web Dashboard. Featuring automation, multi-account support, and real-time analytics to maximize your OwO econ | 2026-08-21 | **36** | ORTA | 71 | | — |
 | [myjumperlp-byte/wow-farmbot](https://github.com/myjumperlp-byte/wow-farmbot) | Headless World of Warcraft 3.3.5a farming bot - walks, fights, loots, heals and recovers from death, with a WoW-style control panel. | 2026-11-01 | **36** | ZAYIF | 0 | | — |
 | [pacmanxvoid/Path-of-Exile-Automation](https://github.com/pacmanxvoid/Path-of-Exile-Automation) | Path of Exile Automation Hack 2025 \| Currency Auto-Farm Bot \| Map Runner Script \| Trade Automation \| Boss Farming Bot \| Leveling Automation \| 24 | 2025-12-05 | **32** | ZAYIF | 3 | | — |
-| [Cweamy/Anime-Squadron-Creams-Macro](https://github.com/Cweamy/Anime-Squadron-Creams-Macro) | Cream's Macro \| Anime Squadron - Auto farming bot for Roblox Anime Squadron | 2026-07-20 | **28** | ZAYIF | 1 | | — |
-| [Infer2/autofarmbot](https://github.com/Infer2/autofarmbot) | A barebone auto farming bot for the Virtual Farmer Discord bot | 2024-10-07 | **24** | ZAYIF | 4 | | — |
 | [Tchocapik/khronos-bot-releases](https://github.com/Tchocapik/khronos-bot-releases) | ⚔️ Clash of Clans farming bot (CoC bot) – auto farm gold, elixir & walls 24/7 on MuMu Player. Free plan: 10 attacks a day. | 2026-12-07 | **21** | ZAYIF | 0 | | — |
-| [santisukkarin-cmyk/ragnarok-auto-bot-ui](https://github.com/santisukkarin-cmyk/ragnarok-auto-bot-ui) | Ragnarok Online Auto Farming Bot with PyQt5 UI - Pathfinding, Monster Detection, Auto Loot, Potion System | 2026-08-23 | **21** | ZAYIF | 0 | | — |
 | [AmbiWS/Publicrepo-WoW-AI-Farmbot](https://github.com/AmbiWS/Publicrepo-WoW-AI-Farmbot) | WoW mob-farming bot with a custom-trained YOLO model, screen analysis and overlay. Public partial version. | 2026-12-07 | **19** | ZAYIF | 0 | | — |
-| [maxmurr/sugarcane-autobot](https://github.com/maxmurr/sugarcane-autobot) | A Minecraft auto farming bot for sugarcane farm | 2022-11-19 | **19** | ZAYIF | 1 | | — |
-| [salbrandi/bigg](https://github.com/salbrandi/bigg) | A gold farming bot which abuses Brawlhalla's poor development process to mitigate the profits of Blue Mammoth Games. Experimental branch is much more  | 2020-01-03 | **19** | ZAYIF | 1 | | — |
-| [Anthymooz/BasicFarmBot](https://github.com/Anthymooz/BasicFarmBot) | literally the most basic xp farming bot ever lmao | 2019-10-03 | **17** | ZAYIF | 0 | | — |
-| [david-joker-of-usa/coc-farming-bot](https://github.com/david-joker-of-usa/coc-farming-bot) | Clash of Clans Auto Farming Bot with Desktop Dashboard & Cloud Phone Termux support | 2026-10-14 | **17** | ZAYIF | 0 | | — |
-| [luxuryhg/AutoBot](https://github.com/luxuryhg/AutoBot) | FiveM Auto Farming Bot \| 파이브엠 자동 파밍 스크립트 | 2024-05-30 | **17** | ZAYIF | 0 | | — |
 
 ## TERİM:internal|indie
 
@@ -1685,7 +1539,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Symb1OS/blackdesert-fishbot](https://github.com/Symb1OS/blackdesert-fishbot) | Fishing bot for Black Desert Online | 2026-06-30 | **36** | ORTA | 67 | | — |
-| [mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu](https://github.com/mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu) | Metin2 otomatik balık tutma botu otomatik kasılma enerji parçası. (Metin2 AutoFishing Bot, level bot) | 2026-04-12 | **31** | ZAYIF | 8 | | — |
 | [CapochDev/FishbotKEKW](https://github.com/CapochDev/FishbotKEKW) | A simple fishing bot for Albion Online | 2023-08-20 | **30** | ORTA | 37 | | — |
 | [Bidon47/fishBot](https://github.com/Bidon47/fishBot) | Fishing bot for Metin2 | 2020-07-27 | **29** | ZAYIF | 1 | | — |
 | [HeavenBDOBot/Blackdesert-Bot-Heaven](https://github.com/HeavenBDOBot/Blackdesert-Bot-Heaven) | Fishing bot for Black Desert Online | 2019-11-09 | **25** | ZAYIF | 0 | | — |
@@ -1722,7 +1575,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Deimos-Wizard101/Deimos-Wizard101](https://github.com/Deimos-Wizard101/Deimos-Wizard101) | A free and open-source exploit tool, auto farmer, and quester for Wizard101. | 2026-11-17 | **52** | ORTA | 59 | | — |
 | [razy2056-cpu/roblox-power-hub-prime](https://github.com/razy2056-cpu/roblox-power-hub-prime) | Roblox Script Hub 2026: 800+ Games Auto Farm ESP Aimbot Admin Tools | 2026-12-02 | **48** | ORTA | 72 | | — |
 
 ## TERİM:topic:anticheat|indie
@@ -1740,7 +1592,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [RimachOfficial/Discord-game-bot](https://github.com/RimachOfficial/Discord-game-bot) | Bipbob — A chaotic, economy-driven Discord fishing bot with a live stock market, black market items, and idle crew management. Fish prices fluctuate i | 2026-07-24 | **22** | ZAYIF | 1 | | — |
-| [Ryzellx/coc-autofarm](https://github.com/Ryzellx/coc-autofarm) | Bot farming Clash of Clans di emulator Android - smart upgrade, auto mode, multi-emulator. BETA, belum 100% work. | 2026-11-14 | **20** | ZAYIF | 0 | | — |
 | [veinpsycoo/clash-of-clans-bot](https://github.com/veinpsycoo/clash-of-clans-bot) | Clash of Clans Bot (CoC Bot) for Android APK and PC — Türkçe/English. Auto farm, walls, upgrades, lab, Telegram. clashofclansbot.com | 2026-11-13 | **20** | ZAYIF | 0 | | — |
 
 ## ML:G:flyff
@@ -1798,7 +1649,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [levk1ng/HACK-PET-SIMULATOR-99-](https://github.com/levk1ng/HACK-PET-SIMULATOR-99-) | auto farm, skin animation, teleport, speedhack and more | 2024-01-21 | **32** | ZAYIF | 0 | | — |
-| [vaultarchitectcram/Ignite-Rust-2026](https://github.com/vaultarchitectcram/Ignite-Rust-2026) | ⭐️ Discover Ignite Rust Aimbot ESP WH the powerful solution featuring Triggerbot NoRecoil Glow, Speedhack BunnyHop AntiAFK, Auto Farm Heal, Script Hub | 2026-12-07 | **31** | ORTA | 1 | | — |
 
 ## Star Wars Galaxies
 
@@ -1843,9 +1693,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [rdga1afk/rdga1bot](https://github.com/rdga1afk/rdga1bot) | Lineage II farm bot (C++17): BehaviorTree VM, Q-Learning (IRLS+Huber), KnownList region scan, 2-hop HP read (render_node→game_obj), NavMesh Recast/Det | 2026-06-03 | **26** | ZAYIF | 4 | | — |
 | [SebastianTutorials/ETHEREUM-Yield-farming-bot-with-USDC-Stoploss](https://github.com/SebastianTutorials/ETHEREUM-Yield-farming-bot-with-USDC-Stoploss) | This is a simple but highly effective JavaScript local web browser ran high yield farmbot that has a built-in stop loss function the second volatility | 2022-05-24 | **25** | ZAYIF | 3 | | — |
 | [lfathh/OwO](https://github.com/lfathh/OwO) | Auto Farm Owo Bot Discord | 2026-01-01 | **24** | ZAYIF | 6 | | — |
-| [zyz-airdrops/tomarket-claimer](https://github.com/zyz-airdrops/tomarket-claimer) | A python script with proxy that auto plays, auto claims, auto farms coins from the telegram airdrop bot TOMARKET. | 2024-10-22 | **24** | ZAYIF | 4 | | — |
 | [roman-kulish/ingress-farmbot](https://github.com/roman-kulish/ingress-farmbot) | Ingress Farm Bot | 2015-07-14 | **23** | ZAYIF | 4 | | — |
-| [Makaveli1O/RFO_farmbot](https://github.com/Makaveli1O/RFO_farmbot) | Farming bot for RF Online | 2025-03-03 | **22** | ZAYIF | 3 | | — |
 | [SirValecekLuis/Metin2Bot-OpenCV](https://github.com/SirValecekLuis/Metin2Bot-OpenCV) | Uses Python+OpenCV and other libraries to auto farm metins, fishing and mining + exping | 2024-08-29 | **22** | ZAYIF | 2 | | — |
 | [mykolamysak/BlumBot](https://github.com/mykolamysak/BlumBot) | Blum Points Farm Bot | 2024-07-03 | **22** | ZAYIF | 2 | | — |
 | [RickCarlino/FarmBot](https://github.com/RickCarlino/FarmBot) | All things FarmBot, from the backend to the frontend to the microcontroller firmware | 2013-10-30 | **21** | ZAYIF | 3 | | — |
@@ -1854,9 +1702,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [fish-scr/fisch-script-no-key](https://github.com/fish-scr/fisch-script-no-key) | Fisch Script Bot / INFINITE Money / AFK Auto-Fish / Dupe Auto Farm Roblox Fisch [🦈 FREE OP SCRIPT] | 2025-01-31 | **21** | ZAYIF | 2 | | — |
 | [leonielovesya/discord-member-farm](https://github.com/leonielovesya/discord-member-farm) | a discord member farm bot by me and Diego with a express api | 2024-10-02 | **21** | ZAYIF | 4 | | — |
 | [osmancitci/GrandRp-Farm](https://github.com/osmancitci/GrandRp-Farm) | GrandRP Auto Farm Bot 2.3 | 2023-12-31 | **21** | ZAYIF | 5 | | — |
-| [Flejs/BrawlStarsFarmBot](https://github.com/Flejs/BrawlStarsFarmBot) |  | 2024-03-23 | **19** | ZAYIF | 3 | | — |
 | [Mid0aria/mudaefarmbot](https://github.com/Mid0aria/mudaefarmbot) | Discord Mudae farm bot | 2025-05-12 | **19** | ZAYIF | 3 | | — |
-| [liamrosenfeld/AnimalFarmBot](https://github.com/liamrosenfeld/AnimalFarmBot) | A Discord bot that generates ascii of animals saying custom messages | 2023-04-13 | **19** | ZAYIF | 2 | | — |
 
 ## ML:脱机|s0..1
 
@@ -1887,8 +1733,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Deimos-Wizard101/Deimos-Wizard101](https://github.com/Deimos-Wizard101/Deimos-Wizard101) | A free and open-source exploit tool, auto farmer, and quester for Wizard101. | 2026-11-17 | **52** | ORTA | 59 | | — |
-| [macfeder/Deimos-Wiki](https://github.com/macfeder/Deimos-Wiki) | A free and open-source exploit tool, auto farmer, and quester for Wizard101. | 2026-04-27 | **33** | ZAYIF | 0 | | — |
 
 ## ML:G:knight online
 
@@ -1918,8 +1762,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu](https://github.com/mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu) | Metin2 otomatik balık tutma botu otomatik kasılma enerji parçası. (Metin2 AutoFishing Bot, level bot) | 2026-04-12 | **31** | ZAYIF | 8 | | — |
-| [metecicek/Metin2-Farm-Bot](https://github.com/metecicek/Metin2-Farm-Bot) | Metin2 Farm Botu 2026 | 2026-04-19 | **30** | ORTA | 21 | | — |
 
 ## TERİM:topic:anti-cheat|indie
 
@@ -1969,7 +1811,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [goblinjj/mir](https://github.com/goblinjj/mir) | 热血传奇（Legend of Mir）法师自动挂机Bot — 基于截图分析+模拟键鼠，FSM驱动策略引擎 | 2026-03-01 | **39** | ZAYIF | 2 | | — |
 | [APRme/MULTIBOT](https://github.com/APRme/MULTIBOT) | 基于 mineflayer 的 Minecraft 多 bot 管理后端：HTTP / whisper / SSE 控制、挂机行为与实例管理。 | 2026-12-01 | **26** | ZAYIF | 3 | | — |
 | [Ajiuwu101213/fortnite-auto-helper](https://github.com/Ajiuwu101213/fortnite-auto-helper) | 基于 Windows OCR 的《堡垒之夜》自动挂机助手：自动开局、自动跳伞、反挂机、结算循环。只截屏+OCR+模拟键鼠，不读内存。 | 2026-11-07 | **26** | ZAYIF | 2 | | — |
-| [Autyism/AutoOmen](https://github.com/Autyism/AutoOmen) | Keeps your raid farm running while you are AFK: drinks the next Ominous Bottle at the right moment (Fabric, MC 26.2 / 26.3). / 袭击塔挂机自动喝不祥之瓶，袭击一场接一场不停（ | 2026-10-04 | **26** | ZAYIF | 3 | | — |
 | [YatsukiRenka/tl-idle-helper](https://github.com/YatsukiRenka/tl-idle-helper) | TL挂机助手：网页游戏「天龙八部挂机版」的托管脚本（Tampermonkey）及命令行版 | 2026-12-06 | **25** | ZAYIF | 5 | | — |
 | [mikustojk/yys-bot](https://github.com/mikustojk/yys-bot) | 一个阴阳师挂机脚本 | 2026-09-09 | **25** | ZAYIF | 4 | | — |
 | [xhuz/yys-robot](https://github.com/xhuz/yys-robot) | 网易阴阳师自动挂机脚本 | 2022-12-10 | **25** | ZAYIF | 8 | | — |
@@ -2026,19 +1867,13 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Tchocapik/khronos-bot-releases](https://github.com/Tchocapik/khronos-bot-releases) | ⚔️ Clash of Clans farming bot (CoC bot) – auto farm gold, elixir & walls 24/7 on MuMu Player. Free plan: 10 attacks a day. | 2026-12-07 | **21** | ZAYIF | 0 | | — |
 | [remotelogin/goldenfields](https://github.com/remotelogin/goldenfields) | the most efficient and modern open source full auto coin farm bot for roblox murder mystery 2 | 2026-03-20 | **19** | ZAYIF | 1 | | — |
-| [DismasAU/Farmer_Joe](https://github.com/DismasAU/Farmer_Joe) | Gold farming guide addon for WoW Classic Era / WoW Forever: best farms per level, live Auctionator prices, map pins, and a session tracker with vendor | 2026-11-22 | **16** | ZAYIF | 0 | | — |
 | [eduedp/gold-info](https://github.com/eduedp/gold-info) | Periodic gold farm info | 2020-03-03 | **16** | ZAYIF | 0 | | — |
 | [Furusiyyaa/wow-forever-market-terminal](https://github.com/Furusiyyaa/wow-forever-market-terminal) | TradingView-style desktop Auction House tracker and open-world gold farm ranker for WoW Forever | 2026-12-01 | **15** | ZAYIF | 1 | | — |
 | [1Qlua-RBXscript/auto-farm-build-a-boat-for-treasure](https://github.com/1Qlua-RBXscript/auto-farm-build-a-boat-for-treasure) | auto farm build a boat for treasure 6m = 1,000 gold | 2025-05-02 | **13** | ZAYIF | 0 | | — |
-| [AsgerCode/goldmepls](https://github.com/AsgerCode/goldmepls) | Gold farms for WoW: Forever, in the Polestar window. A separate addon that requires Polestar. | 2026-11-28 | **13** | ZAYIF | 0 | | — |
 | [Cromie-Labs/goldmind-plugin](https://github.com/Cromie-Labs/goldmind-plugin) | Goldmind for Claude: WoW Forever auction-house data and gold farm planning. | 2026-11-12 | **13** | ZAYIF | 0 | | — |
 | [JFeatherman/wow-forever-gold-farm](https://github.com/JFeatherman/wow-forever-gold-farm) | Interactive WoW Forever passive gold farm guide | 2026-12-07 | **13** | ZAYIF | 0 | | — |
-| [Schommer475/Farming-Calculator-Project](https://github.com/Schommer475/Farming-Calculator-Project) | Calculator for World of Warcraft gold farmers. Designed to help them optimize their routes using probability to figure out the yield of a gold farming | 2020-02-20 | **13** | ZAYIF | 0 | | — |
-| [elijahjoshuaturner-wq/forever-farm-finder](https://github.com/elijahjoshuaturner-wq/forever-farm-finder) | Ranks WoW Forever gold farms for my character using ive auction house prices | 2026-12-08 | **13** | ZAYIF | 0 | | — |
-| [ghostalsgit/Minecraft-Sword-AFK](https://github.com/ghostalsgit/Minecraft-Sword-AFK) | Simply an extremely light auto-clicker timed perfectly with Minecraft swords in 1.9+ for gold farms, etc. | 2026-09-03 | **13** | ZAYIF | 0 | | — |
 | [nutjob4life/gold-farm-clicker](https://github.com/nutjob4life/gold-farm-clicker) | A macOS app to run your Minecraft gold farm or other routine-click + eating system | 2026-10-10 | **13** | ZAYIF | 0 | | — |
 | [robomohit/BoatHub](https://github.com/robomohit/BoatHub) | Boat Hub - keyless auto gold farm for Build a Boat fr Treasure (Roblox) | 2026-10-11 | **13** | ZAYIF | 0 | | — |
-| [uposum/headwow](https://github.com/uposum/headwow) | Wowhead's WoW Forever database in game: items, NPCs, drop chances, where to farm, gold farming and a wishlist. Daily releases with fresh data. | 2026-12-08 | **13** | ZAYIF | 0 | | — |
 
 ## RuneScape Classic
 
@@ -2047,7 +1882,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [1423980405/tempermonkey](https://github.com/1423980405/tempermonkey) | 国家智慧教育 师学通 奥鹏 2024中小学幼儿园 河北继续教育 重庆专技 广东双融双创 赤峰、包头、宁夏专技 吉林继续教育 等平台 自动刷课 寒假研修 职业教育 秒刷 自动化挂机脚本 | 2025-08-11 | **28** | ZAYIF | 19 | | — |
 | [YatsukiRenka/tl-idle-helper](https://github.com/YatsukiRenka/tl-idle-helper) | TL挂机助手：网页游戏「天龙八部挂机版」的托管脚本（Tampermonkey）及命令行版 | 2026-12-06 | **25** | ZAYIF | 5 | | — |
 | [Holylaw7/changjiang-yuketang-auto](https://github.com/Holylaw7/changjiang-yuketang-auto) | 长江雨课堂自动刷课用户脚本（篡改猴/油猴）：自动跳转下一节、锁定 2 倍速、切换页面或最小化后台仍继续播放（防暂停/防降速/防挂机弹窗），自动跳过测验与作业。通用适配任意课程，教室号自动识别，无需配置。 | 2026-10-03 | **24** | ZAYIF | 4 | | — |
-| [VictorSCosta/LostArkAutoFishing](https://github.com/VictorSCosta/LostArkAutoFishing) | Autofishing bot for Lost Ark using python | 2022-02-21 | **23** | ZAYIF | 11 | | — |
 | [buerka/nuist-sakt-auto](https://github.com/buerka/nuist-sakt-auto) | 南京信息工程大学（NUIST / 南信大）实验室安全准入与教育平台（sakt.nuist.edu.cn）自动连续学习油猴脚本：自动逐节播放未学课时、防挂机续播、自动处理弹窗习题、播完自动切课，支持断点续跑。视频真实播放，不伪造进度。 | 2026-11-28 | **22** | ZAYIF | 2 | | — |
 | [MarSchroft314/lotm-farmbot](https://github.com/MarSchroft314/lotm-farmbot) | LOTM AFK farm bot | 2026-11-25 | **19** | ZAYIF | 0 | | — |
 | [connectedGraph/chaoxing-plus](https://github.com/connectedGraph/chaoxing-plus) | 某著名圣诞帽软件 网页端userscript 看课RPA脚本，可选自动跳过练习。允许视频失焦和最小化后台挂机，2026年5月可用。 | 2026-11-02 | **19** | ZAYIF | 2 | | — |
@@ -2105,15 +1939,12 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [levk1ng/HACK-PET-SIMULATOR-99-](https://github.com/levk1ng/HACK-PET-SIMULATOR-99-) | auto farm, skin animation, teleport, speedhack and more | 2024-01-21 | **32** | ZAYIF | 0 | | — |
-| [vaultarchitectcram/Ignite-Rust-2026](https://github.com/vaultarchitectcram/Ignite-Rust-2026) | ⭐️ Discover Ignite Rust Aimbot ESP WH the powerful solution featuring Triggerbot NoRecoil Glow, Speedhack BunnyHop AntiAFK, Auto Farm Heal, Script Hub | 2026-12-07 | **31** | ORTA | 1 | | — |
 
 ## ML:P:dofus+bot
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [QuentinXq/DofusFarmBot](https://github.com/QuentinXq/DofusFarmBot) |  | 2026-03-31 | **33** | ZAYIF | 1 | | — |
-| [Jadersonfv/botfarm](https://github.com/Jadersonfv/botfarm) | bot farm dofus | 2026-06-07 | **18** | ZAYIF | 0 | | — |
-| [gregogroll/DoFarm](https://github.com/gregogroll/DoFarm) | DoFarm Bot Dofus | 2026-05-16 | **18** | ZAYIF | 0 | | — |
 
 ## Online Soccer Manager
 
@@ -2249,13 +2080,8 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [colonyguardianawak/RUNAWAYSs](https://github.com/colonyguardianawak/RUNAWAYSs) | 🚔 RUNAWAYS Script Hack 2026 - undetected cheat for Windows 10/11 & Mobile. Auto farm, loot ESP, money ESP, aimbot, silent aim, kill aura, teleport to  | 2026-11-17 | **33** | ZAYIF | 0 | | — |
 | [pursuerbathold73/Albion-Online-Helper](https://github.com/pursuerbathold73/Albion-Online-Helper) | 🏹 Albion Online Hack 2026 — undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Auto Farm, Auto Combat, God Mode, | 2026-10-14 | **33** | ZAYIF | 0 | | — |
 | [roblox-bs/toh-tower-climb-helper](https://github.com/roblox-bs/toh-tower-climb-helper) | 🗼 Tower of Hell Hack Script 2026 - undetected cheat for Windows 10/11 and mobile. Fly, Noclip, Infinite Jump, Jump Power, Speed, Float, God Mode, Fall | 2026-10-30 | **33** | ZAYIF | 0 | | — |
-| [roblox-bs/tsb-strongest-helper](https://github.com/roblox-bs/tsb-strongest-helper) | 🥊 The Strongest Battlegrounds Hack Script 2026 - undetected cheat for Windows 10/11 and mobile. Auto Counter, Auto Block, True DownSlam, No Dash Endla | 2026-10-30 | **32** | ORTA | 0 | | — |
 | [Monsterglomanors/jujutsu-zero-helper](https://github.com/Monsterglomanors/jujutsu-zero-helper) | ⛩️ Jujutsu Zero Script Hack 2026 - undetected cheat for Windows 10/11 & Mobile. Auto farm, auto raid, kill aura, auto skill, auto roll clan, auto open | 2026-11-17 | **31** | ZAYIF | 0 | | — |
-| [cityeggchasmee/Diablo-IV-Helper-AI](https://github.com/cityeggchasmee/Diablo-IV-Helper-AI) | 🔥 Diablo IV Hack 2026 - undetected cheat for Steam on Windows x64 with Enemy ESP, Loot ESP, a full map, minimap, and radar. Set dungeon routes and ski | 2026-12-07 | **28** | ZAYIF | 0 | | — |
-| [Nucleusbetweenshroudee/Adopt-Me-Helper](https://github.com/Nucleusbetweenshroudee/Adopt-Me-Helper) | 🐾 Adopt Me Script 2026 - undetected cheat for Windows 10/11. Pet Spawner, Tradable Pet Spawner, Auto Hatch Eggs, Auto Farm Bucks, Auto Farm Candy, Clo | 2026-12-07 | **27** | ZAYIF | 10 | | — |
 | [moatgovernorarbore/blox-fruits-helper-2026](https://github.com/moatgovernorarbore/blox-fruits-helper-2026) | 🏴‍☠️ Blox Fruits Script 2026 - undetected cheat for Windows 10/11. Auto Farm Level, Auto Farm Chest, Auto Farm Fruit, Auto Farm Money, Auto Farm Maste | 2026-12-07 | **27** | ZAYIF | 10 | | — |
-| [moatgovernorarbore/brookhaven-rp-helper-rbx](https://github.com/moatgovernorarbore/brookhaven-rp-helper-rbx) | 🏡 Brookhaven RP Script 2026 - undetected cheat for Windows 10/11. Kick All, Kill All, Fling All, Teleport All, Troll Commands, Admin Panel, Player ESP | 2026-12-07 | **27** | ZAYIF | 10 | | — |
-| [watashi333/Albion-Radar-free](https://github.com/watashi333/Albion-Radar-free) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Dungeon Scanner, Mist Radar, Aut | 2026-12-07 | **26** | ZAYIF | 1 | | — |
 | [FlashBeetleSilos/bss-honey-helper](https://github.com/FlashBeetleSilos/bss-honey-helper) | 🐝 Bee Swarm Simulator Hack Script 2026 - undetected cheat for Windows 10/11 and mobile. Auto Farm, Auto Dig, Auto Sprinkler, Auto Quest, Auto Convert, | 2026-10-30 | **25** | ZAYIF | 0 | | — |
 | [FlashBeetleSilos/ps99-huge-hatch-helper](https://github.com/FlashBeetleSilos/ps99-huge-hatch-helper) | 🐾 Pet Simulator 99 Hack Script 2026 - undetected cheat for Windows 10/11 and mobile. Auto Farm, Auto Hatch, Auto Rebirth, Auto Rank, Auto Eggs, Auto U | 2026-10-30 | **24** | ZAYIF | 0 | | — |
 | [mirulkal/Wuthering-Waves-Dominate-bosses](https://github.com/mirulkal/Wuthering-Waves-Dominate-bosses) | ⭐️ Wuthering Waves Hack 2026 - undetected cheat with ESP wallhack, teleport, god mode, auto farm, speed hack, fly hack, damage multiplier, and all cha | 2026-07-16 | **21** | ZAYIF | 0 | | — |
@@ -2280,7 +2106,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [DamienShahan/LostArkFishingBot](https://github.com/DamienShahan/LostArkFishingBot) | Lost Ark Fishing bot | 2023-01-24 | **31** | ORTA | 58 | | — |
 | [0xNic11/LostArk-Fishing-Bot](https://github.com/0xNic11/LostArk-Fishing-Bot) | Simple fishing bot for Lost Ark | 2022-03-21 | **26** | ZAYIF | 11 | | — |
 | [Minish144/lost-ark-fishing-bot](https://github.com/Minish144/lost-ark-fishing-bot) | OpenCV based Lost Ark fishing bot | 2019-12-03 | **24** | ZAYIF | 8 | | — |
-| [VictorSCosta/LostArkAutoFishing](https://github.com/VictorSCosta/LostArkAutoFishing) | Autofishing bot for Lost Ark using python | 2022-02-21 | **23** | ZAYIF | 11 | | — |
 | [GetUsernameFromDatabase/Lost-Ark-Fishing-Bot](https://github.com/GetUsernameFromDatabase/Lost-Ark-Fishing-Bot) | Lost Ark Fishing Bot | 2022-04-30 | **22** | ZAYIF | 2 | | — |
 | [Bonfire/Lost-Ark-Fishing-Bot](https://github.com/Bonfire/Lost-Ark-Fishing-Bot) | A simple Lost Ark fishing bot using Python and OpenCV | 2022-02-26 | **21** | ZAYIF | 5 | | — |
 | [Kapwiing/fishybot](https://github.com/Kapwiing/fishybot) | Automatic fishing bot for Lost-Ark | 2022-02-18 | **17** | ZAYIF | 0 | | — |
@@ -2310,17 +2135,12 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [majesty17/lua_OAC2Card](https://github.com/majesty17/lua_OAC2Card) | 混沌与秩序2(oac2)挂机脚本 | 2017-02-23 | **19** | ZAYIF | 1 | | — |
-| [DGCoach/FarmbotChain-Demo](https://github.com/DGCoach/FarmbotChain-Demo) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/e32644b3-1332-4830-96ce-fdee5af374ea?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/FarmbotChain-Demo-4711](https://github.com/DGCoach/FarmbotChain-Demo-4711) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/517fb942-c7a5-4557-8781-27591215d175?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/farmbotChain](https://github.com/DGCoach/farmbotChain) | Created for toolchain: https://console.eu-gb.bluemix.net/devops/toolchains/7c26d79c-7e6b-4656-a0de-49e82db7d26d?env_id=ibm%3Ayp%3Aeu-gb | 2018-09-09 | **18** | ZAYIF | 0 | | — |
-| [DGCoach/farmbotchain-starter-kit-20180909200621434](https://github.com/DGCoach/farmbotchain-starter-kit-20180909200621434) | Created for toolchain: https://console.ng.bluemix.net/devops/toolchains/6b40b0ca-a49a-425a-9dd2-445b38b42bda?env_id=ibm%3Ayp%3Aus-south | 2018-09-09 | **18** | ZAYIF | 0 | | — |
 
 ## TERİM
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [GrowTax/METIN2-FARMBOT](https://github.com/GrowTax/METIN2-FARMBOT) | Metin2 Farm Bot | 2024-01-04 | **33** | ZAYIF | 1 | | — |
-| [Makaveli1O/RFO_farmbot](https://github.com/Makaveli1O/RFO_farmbot) | Farming bot for RF Online | 2025-03-03 | **22** | ZAYIF | 3 | | — |
 | [davida209/Dabot-FarmBot](https://github.com/davida209/Dabot-FarmBot) | Bot Farm and leveling for Metin2 | 2026-12-07 | **21** | ZAYIF | 0 | | — |
 
 ## TR Sahnesi
@@ -2351,14 +2171,12 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [chenxin010/autogame](https://github.com/chenxin010/autogame) | 向僵尸开炮PC端微信小程序挂机辅助，目前仅有自动循环刷普通关/精英关的功能 | 2025-05-29 | **21** | ZAYIF | 8 | | — |
 | [AutoGameMachine/AutoCrazyFlasher](https://github.com/AutoGameMachine/AutoCrazyFlasher) | 闪客快打7自动挂机脚本。 | 2023-01-14 | **19** | ZAYIF | 1 | | — |
 | [Flz233/QQTPVE_AutoGameController](https://github.com/Flz233/QQTPVE_AutoGameController) | QQTPVE 抓蜗牛模式，前台、后台自动挂机脚本 (QQTPVE's snail catching mode, foreground and background automatic hang-up scripts) | 2025-07-01 | **17** | ZAYIF | 0 | | — |
-| [RockyWharf-REAL/VideoGameFarmBots](https://github.com/RockyWharf-REAL/VideoGameFarmBots) | These are bots I made to farm a game cause I got bored and Insta360 software keeps crashing on me. | 2026-10-26 | **17** | ZAYIF | 0 | | — |
 | [pany8125/2moons_script](https://github.com/pany8125/2moons_script) | ogame 2moons挂机脚本 | 2019-06-01 | **17** | ZAYIF | 0 | | — |
 
 ## TERİM:aimbot|s10..49
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [CivilFlashKindlee/murder-mystery-2-helper-2026](https://github.com/CivilFlashKindlee/murder-mystery-2-helper-2026) | 🔪 Murder Mystery 2 Script 2026 - undetected cheat for Windows 10/11. Role ESP, Name ESP, Gun Drop ESP, Aimbot, Silent Aim, Knife Aura, Auto Farm Coins | 2026-12-07 | **41** | ORTA | 10 | | — |
 
 ## TERİM:gamehack|indie
 
@@ -2565,7 +2383,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [mykolamysak/BlumBot](https://github.com/mykolamysak/BlumBot) | Blum Points Farm Bot | 2024-07-03 | **22** | ZAYIF | 2 | | — |
-| [Katekola/farmboterh](https://github.com/Katekola/farmboterh) | Farm eth | 2024-11-03 | **18** | ZAYIF | 0 | | — |
 
 ## TERİM:maphack|s0..1
 
@@ -2631,7 +2448,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Cweamy/Anime-Squadron-Creams-Macro](https://github.com/Cweamy/Anime-Squadron-Creams-Macro) | Cream's Macro \| Anime Squadron - Auto farming bot for Roblox Anime Squadron | 2026-07-20 | **28** | ZAYIF | 1 | | — |
 | [yuuuukkk/idle-squad](https://github.com/yuuuukkk/idle-squad) | 放置卡牌玩法测试（挂机小队） | 2026-10-15 | **17** | ZAYIF | 0 | | — |
 
 ## CODE:多开
@@ -2785,9 +2601,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [GrowTax/METIN2-FARMBOT](https://github.com/GrowTax/METIN2-FARMBOT) | Metin2 Farm Bot | 2024-01-04 | **33** | ZAYIF | 1 | | — |
 | [Mustafalarcaa/Metin2FarmBot](https://github.com/Mustafalarcaa/Metin2FarmBot) |  | 2025-06-14 | **33** | ZAYIF | 0 | | — |
 | [mehmetdursuntek-netizen/Metin2OpenCVFarmBot](https://github.com/mehmetdursuntek-netizen/Metin2OpenCVFarmBot) |  | 2025-09-20 | **33** | ZAYIF | 0 | | — |
-| [mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu](https://github.com/mmtcoder/Metin2-FishBot-AutoFish-Balikbotu-otomatik-balik-botu-metin2-level-botu-metin2-enerji-botu) | Metin2 otomatik balık tutma botu otomatik kasılma enerji parçası. (Metin2 AutoFishing Bot, level bot) | 2026-04-12 | **31** | ZAYIF | 8 | | — |
 | [nicoladarius/Metin2-Automatic-Farming-Bot](https://github.com/nicoladarius/Metin2-Automatic-Farming-Bot) | This Metin2 Farm Bot is an automated tool designed to help you efficiently farm in Metin2 without manual intervention. Built using Python and a variet | 2025-01-31 | **31** | ORTA | 10 | | — |
-| [metecicek/Metin2-Farm-Bot](https://github.com/metecicek/Metin2-Farm-Bot) | Metin2 Farm Botu 2026 | 2026-04-19 | **30** | ORTA | 21 | | — |
 | [Bidon47/fishBot](https://github.com/Bidon47/fishBot) | Fishing bot for Metin2 | 2020-07-27 | **29** | ZAYIF | 1 | | — |
 | [Autarch-s/metin2-bot](https://github.com/Autarch-s/metin2-bot) | Metin2 Farm Bot \| Perfomant EventHandler \| Module finder & dumper | 2020-09-10 | **27** | ZAYIF | 2 | | — |
 | [senseless-sage/metin2-bot](https://github.com/senseless-sage/metin2-bot) | Metin2 Farm Bot \| Perfomant EventHandler \| Module finder & dumper | 2024-09-04 | **27** | ZAYIF | 1 | | — |
@@ -2882,9 +2696,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [nicoladarius/Metin2-Automatic-Farming-Bot](https://github.com/nicoladarius/Metin2-Automatic-Farming-Bot) | This Metin2 Farm Bot is an automated tool designed to help you efficiently farm in Metin2 without manual intervention. Built using Python and a variet | 2025-01-31 | **31** | ORTA | 10 | | — |
 | [MeoMunDep/WonTon](https://github.com/MeoMunDep/WonTon) | Auto farm, play game, do tasks, claim referral points, use best dumpling, claim rewards, claim badges, log total tons, sell bowls and dumplings. | 2025-11-16 | **30** | ORTA | 26 | | — |
 | [Mid0aria/EpicRPGFarmBot](https://github.com/Mid0aria/EpicRPGFarmBot) | Discord Epic RPG farm bot with CAPTCHA(BAN) protection 🗿 | 2024-09-04 | **30** | ORTA | 26 | | — |
-| [metecicek/Metin2-Farm-Bot](https://github.com/metecicek/Metin2-Farm-Bot) | Metin2 Farm Botu 2026 | 2026-04-19 | **30** | ORTA | 21 | | — |
 | [Suinotceyed/the-last-meadow-autofarmer](https://github.com/Suinotceyed/the-last-meadow-autofarmer) | A highly advanced, priority-driven GUI auto farm / bot for Discord's "The Last Meadow". DDR auto crafting, auto battling, and auto error dismissal. | 2026-04-05 | **28** | ZAYIF | 18 | | — |
-| [TalismanOnline/AutoFarmBot](https://github.com/TalismanOnline/AutoFarmBot) | Talisman Online AutoFarm Bot project | 2020-12-11 | **23** | ZAYIF | 10 | | — |
 
 ## ML:hack game|s50..199
 
@@ -3327,7 +3139,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 |------|----------|----------------|-----------|-------|--------|--------|
 | [ziki929/autoKards](https://github.com/ziki929/autoKards) | Kards1939自动挂机升级脚本 | 2024-09-24 | **27** | ZAYIF | 25 | | — |
 | [Emonli/autoKardsAFK](https://github.com/Emonli/autoKardsAFK) | 改进版Kards1939自动挂机升级脚本 | 2026-04-11 | **21** | ZAYIF | 5 | | — |
-| [Cods1/farmbot_cryptobomb](https://github.com/Cods1/farmbot_cryptobomb) |  | 2022-02-11 | **18** | ZAYIF | 0 | | — |
 
 ## TERİM:dll inject|s50..199
 
@@ -3444,11 +3255,9 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Tchocapik/khronos-bot-releases](https://github.com/Tchocapik/khronos-bot-releases) | ⚔️ Clash of Clans farming bot (CoC bot) – auto farm gold, elixir & walls 24/7 on MuMu Player. Free plan: 10 attacks a day. | 2026-12-07 | **21** | ZAYIF | 0 | | — |
-| [Ryzellx/coc-autofarm](https://github.com/Ryzellx/coc-autofarm) | Bot farming Clash of Clans di emulator Android - smart upgrade, auto mode, multi-emulator. BETA, belum 100% work. | 2026-11-14 | **20** | ZAYIF | 0 | | — |
 | [veinpsycoo/clash-of-clans-bot](https://github.com/veinpsycoo/clash-of-clans-bot) | Clash of Clans Bot (CoC Bot) for Android APK and PC — Türkçe/English. Auto farm, walls, upgrades, lab, Telegram. clashofclansbot.com | 2026-11-13 | **20** | ZAYIF | 0 | | — |
 | [CamTavaresDev/CoCBot](https://github.com/CamTavaresDev/CoCBot) | Clash of Clans Farm Bot | 2026-05-24 | **19** | ZAYIF | 1 | | — |
 | [txsty-arch/FarmBot](https://github.com/txsty-arch/FarmBot) | Bildbasierte Prozessautomatisierung mit Python & OpenCV: Template-Matching auf Screenshots, ereignisbasiertes Warten statt fester Pausen, Tkinter-GUI  | 2026-12-07 | **19** | ZAYIF | 0 | | — |
-| [david-joker-of-usa/coc-farming-bot](https://github.com/david-joker-of-usa/coc-farming-bot) | Clash of Clans Auto Farming Bot with Desktop Dashboard & Cloud Phone Termux support | 2026-10-14 | **17** | ZAYIF | 0 | | — |
 | [minhtran83/ClAsHbOt](https://github.com/minhtran83/ClAsHbOt) | Clash of Clans Farm Bot | 2015-03-20 | **17** | ZAYIF | 0 | | — |
 | [rfkokt/coc-bot](https://github.com/rfkokt/coc-bot) | Clash of Clans Auto-Farm Bot | 2026-11-09 | **17** | ZAYIF | 0 | | — |
 
@@ -3470,12 +3279,9 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 | [JagritThukral/mineflayer-farmbot](https://github.com/JagritThukral/mineflayer-farmbot) | This project is a Minecraft bot that automates wheat farming using mineflayer library | 2025-04-18 | **26** | ZAYIF | 7 | | — |
 | [ScheiSpieler/farmbot-v1](https://github.com/ScheiSpieler/farmbot-v1) | Potato farm turtle bot inspired by Michael Reeves | 2021-06-07 | **26** | ZAYIF | 5 | | — |
 | [SebastianTutorials/ETHEREUM-Yield-farming-bot-with-USDC-Stoploss](https://github.com/SebastianTutorials/ETHEREUM-Yield-farming-bot-with-USDC-Stoploss) | This is a simple but highly effective JavaScript local web browser ran high yield farmbot that has a built-in stop loss function the second volatility | 2022-05-24 | **25** | ZAYIF | 3 | | — |
-| [Vasile2k/SteamAuthenticatorCmd](https://github.com/Vasile2k/SteamAuthenticatorCmd) | Steam authenticator that can be used from command line | 2017-01-04 | **25** | ZAYIF | 5 | | — |
 | [amerkay/water-doser](https://github.com/amerkay/water-doser) | [FARMWARE] Smart Water Doser for Farmbot: Checks the weather and calculates how much water to dose each plant. Adjust water dose based on rain fall fr | 2019-09-17 | **25** | ZAYIF | 6 | | — |
-| [henriquepw/twitch-farm](https://github.com/henriquepw/twitch-farm) | Chrome extension for auto claim channel point on Twitch | 2020-03-30 | **23** | ZAYIF | 2 | | — |
 | [roman-kulish/ingress-farmbot](https://github.com/roman-kulish/ingress-farmbot) | Ingress Farm Bot | 2015-07-14 | **23** | ZAYIF | 4 | | — |
 | [K1mpl0s/16-farmbot](https://github.com/K1mpl0s/16-farmbot) | Version control, Wiki, Android installation scripts for the Dokkanbattle Farmbot 16 | 2024-12-27 | **22** | ZAYIF | 7 | | — |
-| [Makaveli1O/RFO_farmbot](https://github.com/Makaveli1O/RFO_farmbot) | Farming bot for RF Online | 2025-03-03 | **22** | ZAYIF | 3 | | — |
 | [RickCarlino/FarmBot](https://github.com/RickCarlino/FarmBot) | All things FarmBot, from the backend to the frontend to the microcontroller firmware | 2013-10-30 | **21** | ZAYIF | 3 | | — |
 | [Uni-tato/FarmBot](https://github.com/Uni-tato/FarmBot) | a discord bot that we're definitely never going to get finished. | 2019-04-21 | **21** | ZAYIF | 2 | | — |
 | [Meekergj/Senior_Design_2025-2026_Enhanced-Low-Cost-Indoor-Gardening-System-for-Urban-Food-Sustainability](https://github.com/Meekergj/Senior_Design_2025-2026_Enhanced-Low-Cost-Indoor-Gardening-System-for-Urban-Food-Sustainability) | Contains the code for interaction with FarmBot and image processing. | 2026-05-08 | **20** | ZAYIF | 2 | | — |
@@ -3662,9 +3468,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 |------|----------|----------------|-----------|-------|--------|--------|
 | [rdga1afk/rdga1bot](https://github.com/rdga1afk/rdga1bot) | Lineage II farm bot (C++17): BehaviorTree VM, Q-Learning (IRLS+Huber), KnownList region scan, 2-hop HP read (render_node→game_obj), NavMesh Recast/Det | 2026-06-03 | **26** | ZAYIF | 4 | | — |
 | [Parthi3990/Arena-Auto-Pilot](https://github.com/Parthi3990/Arena-Auto-Pilot) | Arena Auto-Farm Bot 2026 🚀 \| Free Game Tasks & Rewards Script | 2026-12-07 | **20** | ZAYIF | 0 | | — |
-| [MikeThomas-Dev/SwRuneFarmBot](https://github.com/MikeThomas-Dev/SwRuneFarmBot) | Bot to automate the farming process of the mobile game Summoners War | 2020-09-18 | **17** | ZAYIF | 0 | | — |
-| [RockyWharf-REAL/VideoGameFarmBots](https://github.com/RockyWharf-REAL/VideoGameFarmBots) | These are bots I made to farm a game cause I got bored and Insta360 software keeps crashing on me. | 2026-10-26 | **17** | ZAYIF | 0 | | — |
-| [c-Aliana-Scott1997/BananaFarmBot](https://github.com/c-Aliana-Scott1997/BananaFarmBot) | Software farms banana on your accounts. You need accounts with mafiles! Game: https://store.steampowered.com/app/2923300/Banana/ | 2024-07-01 | **17** | ZAYIF | 0 | | — |
 
 ## Anarchy Online
 
@@ -4217,10 +4020,7 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [BreezeJaguars/albion-online-helper-2026](https://github.com/BreezeJaguars/albion-online-helper-2026) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player Radar, Resource Radar, Mob Radar, Chest Radar, Mist Radar, Dungeon Radar, Obst | 2026-12-04 | **31** | ORTA | 10 | | — |
-| [Nucleusbetweenshroudee/Adopt-Me-Helper](https://github.com/Nucleusbetweenshroudee/Adopt-Me-Helper) | 🐾 Adopt Me Script 2026 - undetected cheat for Windows 10/11. Pet Spawner, Tradable Pet Spawner, Auto Hatch Eggs, Auto Farm Bucks, Auto Farm Candy, Clo | 2026-12-07 | **27** | ZAYIF | 10 | | — |
 | [moatgovernorarbore/blox-fruits-helper-2026](https://github.com/moatgovernorarbore/blox-fruits-helper-2026) | 🏴‍☠️ Blox Fruits Script 2026 - undetected cheat for Windows 10/11. Auto Farm Level, Auto Farm Chest, Auto Farm Fruit, Auto Farm Money, Auto Farm Maste | 2026-12-07 | **27** | ZAYIF | 10 | | — |
-| [moatgovernorarbore/brookhaven-rp-helper-rbx](https://github.com/moatgovernorarbore/brookhaven-rp-helper-rbx) | 🏡 Brookhaven RP Script 2026 - undetected cheat for Windows 10/11. Kick All, Kill All, Fling All, Teleport All, Troll Commands, Admin Panel, Player ESP | 2026-12-07 | **27** | ZAYIF | 10 | | — |
 
 ## ML:hile|s2..9
 
@@ -4276,7 +4076,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [BreezeJaguars/aniimo-helper-2026](https://github.com/BreezeJaguars/aniimo-helper-2026) | 🐾 Aniimo Hack 2026 - undetected cheat for Windows 10/11. Instant Tame, One-Hit Tame, Unlimited Capture Orbs, Max Bond, God Mode, Super Damage, Aniimo  | 2026-12-04 | **34** | ORTA | 10 | | — |
 
 ## TERİM:speedhack|s2..9
 
@@ -4600,7 +4399,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [watashi333/Albion-Radar-free](https://github.com/watashi333/Albion-Radar-free) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Dungeon Scanner, Mist Radar, Aut | 2026-12-07 | **26** | ZAYIF | 1 | | — |
 | [Parthi3990/Arena-Auto-Pilot](https://github.com/Parthi3990/Arena-Auto-Pilot) | Arena Auto-Farm Bot 2026 🚀 \| Free Game Tasks & Rewards Script | 2026-12-07 | **20** | ZAYIF | 0 | | — |
 | [xizhi3002/deepseek-who-eats-plain-white-rice--](https://github.com/xizhi3002/deepseek-who-eats-plain-white-rice--) | 污染仓库的ai挂机游戏 | 2026-09-24 | **19** | ZAYIF | 1 | | — |
 
@@ -5087,7 +4885,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Makaveli1O/RFO_farmbot](https://github.com/Makaveli1O/RFO_farmbot) | Farming bot for RF Online | 2025-03-03 | **22** | ZAYIF | 3 | | — |
 
 ## Solo Leveling Arise
 
@@ -5198,9 +4995,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [swarauto/swarauto-desktop](https://github.com/swarauto/swarauto-desktop) | Desktop app for SWarAuto - Auto farming tool for Summoners War: Sky Arena | 2018-06-14 | **20** | ZAYIF | 12 | | — |
-| [MikeThomas-Dev/SwRuneFarmBot](https://github.com/MikeThomas-Dev/SwRuneFarmBot) | Bot to automate the farming process of the mobile game Summoners War | 2020-09-18 | **17** | ZAYIF | 0 | | — |
-| [swarauto/swarauto-base](https://github.com/swarauto/swarauto-base) | Base library for SWarAuto - Auto farming tool for Summoners War: Sky Arena | 2018-05-25 | **16** | ZAYIF | 1 | | — |
 
 ## TERİM:game-
 
@@ -6526,7 +6320,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [screesnipe87/build-a-boat-autochest-script](https://github.com/screesnipe87/build-a-boat-autochest-script) | Build A Boat For Treasure (BABFT) Auto-Gold & Schematic Builder Roblox Cheat, Script, Keyless Executor & Hack Hub (v2.5.4 Windows 10/11 x64) — Auto Fa | 2026-12-08 | **50** | GÜÇLÜ | 90 | | — |
 
 ## ML:hile|s10..49
 
@@ -7670,7 +7463,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [BreezeJaguars/albion-online-helper-2026](https://github.com/BreezeJaguars/albion-online-helper-2026) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player Radar, Resource Radar, Mob Radar, Chest Radar, Mist Radar, Dungeon Radar, Obst | 2026-12-04 | **31** | ORTA | 10 | | — |
 
 ## TERİM:undetecte
 
@@ -7686,7 +7478,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [CivilFlashKindlee/murder-mystery-2-helper-2026](https://github.com/CivilFlashKindlee/murder-mystery-2-helper-2026) | 🔪 Murder Mystery 2 Script 2026 - undetected cheat for Windows 10/11. Role ESP, Name ESP, Gun Drop ESP, Aimbot, Silent Aim, Knife Aura, Auto Farm Coins | 2026-12-07 | **41** | ORTA | 10 | | — |
 
 ## TERİM:undetected cheat|s200..799
 
@@ -8888,7 +8679,6 @@ Oyun bölümü: 1725 · Depo satırı: 4941
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [BreezeJaguars/aniimo-helper-2026](https://github.com/BreezeJaguars/aniimo-helper-2026) | 🐾 Aniimo Hack 2026 - undetected cheat for Windows 10/11. Instant Tame, One-Hit Tame, Unlimited Capture Orbs, Max Bond, God Mode, Super Damage, Aniimo  | 2026-12-04 | **34** | ORTA | 10 | | — |
 
 ## TERİM:imgui-c
 

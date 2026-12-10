@@ -3,7 +3,7 @@
 Anti-cheat devre dışı bırakma (HackShield, XignCode, bypass).
 
 Kaynak: MMORPG_Clientless_Cheat_Source_Catalog.md — oturum-27d otomatik sınıflandırma.
-Oyun bölümü: 1725 · Depo satırı: 7857
+Oyun bölümü: 1725 · Depo satırı: 6494
 
 ## Genel / Çoklu Oyun
 
@@ -19,7 +19,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [khshaikh123/gtag-anti-enhancement](https://github.com/khshaikh123/gtag-anti-enhancement) | Server-authoritative anti-cheat for Unity VR with Gorilla locomotion, /gtagac | 2026-12-01 | **57** | ORTA | 165 | | — |
 | [allogic/KSU](https://github.com/allogic/KSU) | The Kernel Script Utility is an x64 Kernel-Mode rootkit written in C. It was designed to intercept process memory flow featuring a full TCP/IP network | 2026-04-06 | **56** | ORTA | 14 | | — |
 | [guidedhacking/GH_AntiDebug_Bypass_Practice_Tool](https://github.com/guidedhacking/GH_AntiDebug_Bypass_Practice_Tool) | Guided Hacking's official tool to practice bypassing anti-debug techniques. | 2025-05-16 | **56** | GÜÇLÜ | 342 | | — |
-| [DErDYAST1R/64KernelDriverCleaner](https://github.com/DErDYAST1R/64KernelDriverCleaner) | A Kernel Driver that can be used for a cheat or malware base to circumvent common cache & structure table checks. PsLoadedModuleList however requires  | 2026-04-23 | **54** | GÜÇLÜ | 235 | | — |
 | [b1gnout/VAC-Bypass](https://github.com/b1gnout/VAC-Bypass) | (NO LONGER WORKS) | 2025-02-02 | **54** | GÜÇLÜ | 190 | | — |
 | [Photon-GitHub/AntiCheatAddition](https://github.com/Photon-GitHub/AntiCheatAddition) | An anticheat with nieche checks to cover cheats usually not covered by anticheats. | 2026-11-17 | **52** | ORTA | 185 | | — |
 | [danielkrupinski/VAC-Bypass](https://github.com/danielkrupinski/VAC-Bypass) | Valve Anti-Cheat bypass written in C. | 2021-09-23 | **52** | GÜÇLÜ | 660 | | — |
@@ -64,7 +63,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [FarisHijazi/10FastFingers_BotAntiAntiCheat](https://github.com/FarisHijazi/10FastFingers_BotAntiAntiCheat) | 10fastfingers.com auto-typer bot, can also bypass anticheat using OCR | 2022-01-08 | **37** | ZAYIF | 9 | | — |
 | [NCPUser/YesCheatPlus](https://github.com/NCPUser/YesCheatPlus) | Top Anticheat No Bypass!!! | 2023-01-26 | **37** | ZAYIF | 3 | | — |
 | [b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail](https://github.com/b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail) | Redacted research on Thunderbolt PCIe DMA bypass via firmware spoofing and commodity adapters. Privately disclosed to Riot Games (HackerOne #35330606) | 2026-04-11 | **37** | ORTA | 36 | | — |
-| [pyturtle/Overwatch2-colorbot-Cheats](https://github.com/pyturtle/Overwatch2-colorbot-Cheats) | Triggerbot and aimbot made for overwatch two. Set your enemy outline to purple. Code was partially taken from Unknown cheats then greatly modified.  U | 2022-10-13 | **37** | ORTA | 19 | | — |
 | [1atharvad/DBD-ESP-Wallhack-2026-GitHub](https://github.com/1atharvad/DBD-ESP-Wallhack-2026-GitHub) | Unlock the full potential with Dbd Esp. This cheat provides ESP, aimbot, and more, all while remaining completely invisible to anti-cheat systems. Dow | 2026-07-15 | **36** | ORTA | 5 | | — |
 | [Astralfn460/OGFN-AntiCheat-Bypass](https://github.com/Astralfn460/OGFN-AntiCheat-Bypass) | Credit me pls | 2024-05-15 | **36** | ZAYIF | 0 | | — |
 | [Blobby-Boi/Blobwifi](https://github.com/Blobby-Boi/Blobwifi) | Blobwifi is an exploit that allows Chromebook users to bypass Wi-Fi restrictions | 2024-09-19 | **36** | ORTA | 88 | | — |
@@ -93,7 +91,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [DebuggedHVH/DEX-Explorer-Open-Source](https://github.com/DebuggedHVH/DEX-Explorer-Open-Source) | This is a improved version of Dex++ explorer to be able to bypass anticheats and be ready for Roblox Hypirion Anticheat  updates | 2026-06-21 | **33** | ZAYIF | 0 | | — |
 | [DolfeLive/KernelBypass](https://github.com/DolfeLive/KernelBypass) | A project aimed at learning the shortcomings of Kernel Anticheats and programs by developing a Kernel Target Program and a Kernel "Cheat" to modfy tha | 2025-08-18 | **33** | ZAYIF | 0 | | — |
 | [DrNseven/dipOverlay](https://github.com/DrNseven/dipOverlay) | dip hook with overlay, can bypass old anticheats | 2019-01-20 | **33** | ZAYIF | 16 | | — |
-| [FirmwareAntiCheat/Inspire.](https://api.github.com/repos/FirmwareAntiCheat/Inspire.) | - [Hacking into Kernel Anti-Cheats: How cheaters bypass Faceit, ESEA and Vanguard anti-cheats](https://youtu.be/RwzIq04vd0M) | 2026-04-02 | **33** | ZAYIF | 1 | | — |
 | [Fuzetea888/skyforge-enhance](https://github.com/Fuzetea888/skyforge-enhance) | Skyforge hack menu 2025 - free trainer, fly, godmode, and bypass anticheat for Windows! | 2025-06-16 | **33** | ZAYIF | 0 | | — |
 | [Gavpherk/BypassMeAnticheatInstaller](https://github.com/Gavpherk/BypassMeAnticheatInstaller) | This is the source for program that installs and enables the anticheat functionality of my BypassMe program. The BypassMe will not run without this be | 2022-12-19 | **33** | ZAYIF | 4 | | — |
 | [GiveID/Injecter](https://github.com/GiveID/Injecter) | Uhh the injector is not very good tbh no anticheat bypass yet | 2024-02-01 | **33** | ZAYIF | 0 | | — |
@@ -178,7 +175,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [SammieLetgo/ioctl-driver](https://github.com/SammieLetgo/ioctl-driver) | IOCTL Driver designed to bypass modern anticheat checks, | 2025-08-07 | **32** | ZAYIF | 1 | | — |
 | [SideEaglePortray/cheat-injector-all-games](https://github.com/SideEaglePortray/cheat-injector-all-games) | Cheat Injector For all games injects cheats and includes an undetected bypass. | 2026-04-11 | **32** | ZAYIF | 0 | | — |
 | [StarsDoors/Doors-Anticheat-Bypass](https://github.com/StarsDoors/Doors-Anticheat-Bypass) |  | 2023-03-18 | **32** | ZAYIF | 0 | | — |
-| [Sutaigne/alibi](https://github.com/Sutaigne/alibi) | Accused of cheating? One read-only scan, four report files on your Desktop, nothing installed or changed. PowerShell, open source. Finds software chea | 2026-11-28 | **32** | ORTA | 1 | | — |
 | [TT0-0wiZZ/Mfixer](https://github.com/TT0-0wiZZ/Mfixer) | Byfron Anticheat Ban Bypasser By Moderka Scripts & Anywes. | 2023-02-21 | **32** | ZAYIF | 0 | | — |
 | [The-coder-bot/Proxy](https://github.com/The-coder-bot/Proxy) | Bypass game blocks | 2025-04-16 | **32** | ZAYIF | 0 | | — |
 | [TheToxicDog/adonisbypass](https://github.com/TheToxicDog/adonisbypass) | bypass adonis namecall anticheat | 2025-06-24 | **32** | ZAYIF | 0 | | — |
@@ -255,17 +251,14 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [NinjAyeAC/NinjAye](https://github.com/NinjAyeAC/NinjAye) | NinjAye Anti-Cheat to Metin2! | 2026-11-10 | **31** | ORTA | 9 | | — |
 | [Tezzy12/Unblocked-games-proxy](https://github.com/Tezzy12/Unblocked-games-proxy) | website that will auto update new gaming websites and ways to bypass stupid securly extensions, please star and any issues report it on the Google for | 2024-12-02 | **31** | ZAYIF | 2 | | — |
 | [arohner/clj-wallhack](https://github.com/arohner/clj-wallhack) | A clojure library for bypassing java protected fields | 2013-05-25 | **31** | ZAYIF | 47 | | — |
-| [Define-Raphael/Discord-Nitro-Sniper-2026-Open-Source](https://github.com/Define-Raphael/Discord-Nitro-Sniper-2026-Open-Source) | Dominate Discord in 2026 using our free Discord Nitro Sniper. Features advanced aimbot, triggerbot, radar hack and ESP. Completely external and VAC/an | 2026-07-15 | **30** | ORTA | 0 | | — |
 | [ozanbalci/VAC-Bypass-Yukleyici](https://github.com/ozanbalci/VAC-Bypass-Yukleyici) | Merhabalar bu benim ilk özelleştirdiğim bir projedir "Valve Anti Cheat" sisteminin kalıtsal dosyalarını siler | 2021-08-20 | **30** | ORTA | 2 | | — |
 | [rammerhq/RammerHQ-Unblocker](https://github.com/rammerhq/RammerHQ-Unblocker) | Welcome to the Ultimate Web Proxy site- Updated with the top proxies everyday -Powered By Rammerhead and Rammerhq.github.io | 2023-03-21 | **30** | ZAYIF | 31 | | — |
-| [smuvcf/VAC_Bypass_Loader](https://github.com/smuvcf/VAC_Bypass_Loader) | Loader for VAC Bypass written in C. | 2021-05-11 | **30** | ORTA | 2 | | — |
 | [rust-eac-bypass-qv53/.github](https://api.github.com/repos/rust-eac-bypass-qv53/.github) | Rust EAC bypass: fly hack with gravity control & loot ESP through walls — Best Rust cheat with fly hack with gravity control and | 2026-09-06 | **29** | ZAYIF | 0 | | — |
 | [rust-eac-bypass-tx26/.github](https://api.github.com/repos/rust-eac-bypass-tx26/.github) | Rust EAC bypass: auto loot nearby items & player ESP with glow — Best Rust aimbot with auto loot nearby items and player ESP with | 2026-09-06 | **29** | ZAYIF | 0 | | — |
 | [rust-eac-bypass-xq89/.github](https://api.github.com/repos/rust-eac-bypass-xq89/.github) | Rust EAC bypass: fly hack with gravity control & player ESP with glow — Best Rust cheats with fly hack with gravity control and | 2026-09-06 | **29** | ZAYIF | 0 | | — |
 | [rust-eac-bypass-zu01/.github](https://api.github.com/repos/rust-eac-bypass-zu01/.github) | Rust EAC bypass \| aimbot with smooth tracking + loot ESP through walls — Best Rust radar with aimbot with smooth tracking and | 2026-09-06 | **29** | ZAYIF | 0 | | — |
 | [Ptechgithub/NginxReverseProxy](https://github.com/Ptechgithub/NginxReverseProxy) | Nginx Reverse Proxy ws grpc protocol support( vless vmess torjan) Auto SSL - Fake website | 2024-02-14 | **28** | ZAYIF | 153 | | — |
 | [xueying2013/Kristen-s-Minecraft-easy-AntiCheat-source-code](https://github.com/xueying2013/Kristen-s-Minecraft-easy-AntiCheat-source-code) |  | ? | **28** | ZAYIF | 0 | | — |
-| [PeteZah-Games/PeteZahGames](https://github.com/PeteZah-Games/PeteZahGames) | Official repo for PeteZah Games. Please star if you fork! | 2026-11-17 | **27** | ZAYIF | 123 | | — |
 | [rust-eac-bypass-kg96/.github](https://api.github.com/repos/rust-eac-bypass-kg96/.github) | Rust EAC bypass \| fly hack with gravity control + player ESP with glow — Best Rust ESP with fly hack with gravity control and | 2026-09-05 | **27** | ZAYIF | 0 | | — |
 | [whospotted/cs1.6-BypassDLLSmoke](https://github.com/whospotted/cs1.6-BypassDLLSmoke) | Lightweight C++ DLL patcher with PE parsing, RVA resolution, opcode validation, and a simple CLI interface. | 2026-10-09 | **27** | ZAYIF | 0 | | — |
 | [RioCorp/ShrimpGame-Bypass](https://github.com/RioCorp/ShrimpGame-Bypass) | A simple roblox luau script that demonstrates how you can disable the anticheat in Shrimp Game. | 2025-02-07 | **26** | ZAYIF | 0 | | — |
@@ -277,38 +270,26 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [konpep-dev/Aether-ac-for-fivem](https://github.com/konpep-dev/Aether-ac-for-fivem) | 🛡️ Advanced FiveM Anticheat & Admin Panel - Noclip, Godmode, Aimbot detection with screenshot evidence & Discord integration | 2026-03-06 | **25** | ZAYIF | 0 | | — |
 | [Lmq0/Game-Protocol-Reversing-and-Engine-Fingerprinting](https://github.com/Lmq0/Game-Protocol-Reversing-and-Engine-Fingerprinting) | 🛡️ Reverse engineering an Android game: Anti-debugging bypass, UE3 engine fingerprinting, private protocol analysis, and custom binary magic number pa | 2026-11-18 | **24** | ZAYIF | 1 | | — |
 | [MarkAndrew123/Headlesscdp](https://github.com/MarkAndrew123/Headlesscdp) | Headless Google Meet bot that successfully bypasses BotGuard detection using a raw Chrome subprocess, CDP, and Playwright stealth telemetry | 2026-06-15 | **24** | ZAYIF | 1 | | — |
-| [smuvcf/VAC_Bypass](https://github.com/smuvcf/VAC_Bypass) | Valve Anti-Cheat bypass written in C. | 2021-05-11 | **24** | ZAYIF | 2 | | — |
 | [Arty3/Vanguard-Exploit-Analysis](https://github.com/Arty3/Vanguard-Exploit-Analysis) | Overview of an exploit used to bypass Vanguard (Valorant's Anticheat) | 2025-03-10 | **23** | ZAYIF | 9 | | — |
 | [Boyu-712/anticheat-research](https://github.com/Boyu-712/anticheat-research) |  | ? | **23** | ZAYIF | 0 | | — |
-| [Nirmini/NirminiAntiCheat-Roblox](https://github.com/Nirmini/NirminiAntiCheat-Roblox) |  | ? | **23** | ZAYIF | 0 | | — |
-| [Rammelkast/OpenAntiCheat](https://github.com/Rammelkast/OpenAntiCheat) |  | ? | **23** | ZAYIF | 0 | | — |
-| [Santiagovargas32/MiddlewareAnticheatv2](https://github.com/Santiagovargas32/MiddlewareAnticheatv2) |  | ? | **23** | ZAYIF | 0 | | — |
 | [Tox1cP4nd4/anticheat-research](https://github.com/Tox1cP4nd4/anticheat-research) |  | ? | **23** | ZAYIF | 0 | | — |
 | [anticheatdv/mc-dupe-anticheat](https://github.com/anticheatdv/mc-dupe-anticheat) | This plugin prevents an Allay duplication glitch in Minecraft version 1.19 ~ 1.21.x . The exact mechanism is as follows: A dispenser drops an item tow | 2026-07-20 | **23** | ZAYIF | 2 | | — |
 | [ironclad-studios/anticheat-research](https://github.com/ironclad-studios/anticheat-research) |  | ? | **23** | ZAYIF | 0 | | — |
 | [lstrsrt/anticheat](https://github.com/lstrsrt/anticheat) |  | ? | **23** | ZAYIF | 0 | | — |
 | [masterpastaa/BE-Emulator](https://github.com/masterpastaa/BE-Emulator) | tags: Anticheat bypass, BE Emulator, BE Bypass, Fortnite Cheat, BattlEye Emulator, | 2022-04-02 | **23** | ZAYIF | 4 | | — |
-| [mgmgprndev/SentryAntiCheat](https://github.com/mgmgprndev/SentryAntiCheat) |  | ? | **23** | ZAYIF | 0 | | — |
 | [nilo1221/open-anticheat-research](https://github.com/nilo1221/open-anticheat-research) |  | ? | **23** | ZAYIF | 0 | | — |
 | [randheimer/anticheat-mechanisms-explained](https://github.com/randheimer/anticheat-mechanisms-explained) |  | ? | **23** | ZAYIF | 0 | | — |
-| [sahiloj/Anticheatcode](https://github.com/sahiloj/Anticheatcode) |  | ? | **23** | ZAYIF | 0 | | — |
-| [shiank98/pwanticheat](https://github.com/shiank98/pwanticheat) |  | ? | **23** | ZAYIF | 0 | | — |
 | [DanielProCode/VanSucksCheet](https://github.com/DanielProCode/VanSucksCheet) | Vanguard anticheat bypass for valorant that didnt take me a week and a half to complete. | 2024-11-22 | **21** | ZAYIF | 1 | | — |
 | [QuiteAFancyEmerald/Donglalu-Proxy-The-Second-Coming](https://github.com/QuiteAFancyEmerald/Donglalu-Proxy-The-Second-Coming) | DLPCC is a TURN relay that hides WebRTC behind your web proxy. This project shares the same port, so game streaming, voice and video calls keep runnin | 2026-10-31 | **21** | ZAYIF | 22 | | — |
 | [SLIXKI/test-bypass](https://github.com/SLIXKI/test-bypass) | ACE anticheat bypass - PUBG Mobile | 2026-07-27 | **21** | ZAYIF | 1 | | — |
-| [lrq3000/oacs](https://github.com/lrq3000/oacs) | Open Anti Cheat System - An opensource machine learning framework for the development of server-side anti-cheating systems in Python | 2017-03-10 | **21** | ZAYIF | 35 | | — |
 | [askovpen/NoCheatZ-4](https://github.com/askovpen/NoCheatZ-4) | Source Engine serverside anti-cheat plugin. (CS:S, CS:GO). | 2016-07-05 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [rust-eac-bypass-ah79/.github](https://api.github.com/repos/rust-eac-bypass-ah79/.github) | Rust EAC bypass \| auto loot nearby items + fly hack with gravity control — Best Rust mod menu with auto loot nearby items and fly | 2026-09-07 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [rust-eac-bypass-lu78/.github](https://api.github.com/repos/rust-eac-bypass-lu78/.github) | Rust EAC bypass: fly hack with gravity control & speed hack for faster movement — Best Rust EAC bypass with fly hack with gravity | 2026-09-06 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [satyamisme/Netlimiter-AC-Bypass](https://github.com/satyamisme/Netlimiter-AC-Bypass) | Allows NetLimiter to be used on games with an AntiCheat, even if blocked & abuses NetLimiter trial to have it free forever. (Includes BE, EAC. Tested  | 2024-08-25 | **19** | ZAYIF | 1 | | — |
-| [silentX2001/PUBGM_BYPASS_SCRIPT](https://github.com/silentX2001/PUBGM_BYPASS_SCRIPT) | Hey Guys This is SilentX. Here I am releasing anticheat disabling script for pubg Mobile 32 bit for public use. | 2020-12-17 | **17** | ZAYIF | 0 | | — |
 | [rust-eac-bypass-is88/.github](https://api.github.com/repos/rust-eac-bypass-is88/.github) | Rust EAC bypass: instant crafting & auto loot nearby items — Best Rust ESP with instant crafting and auto loot nearby items. Safe | 2026-09-05 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [rust-eac-bypass-kq23/.github](https://api.github.com/repos/rust-eac-bypass-kq23/.github) | Rust EAC bypass \| loot ESP through walls + instant crafting — Best Rust EAC bypass with loot ESP through walls and instant | 2026-09-05 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [abidarwish/silkroad](https://github.com/abidarwish/silkroad) | An autoscript to setup xray server to run vmess/vless/trojan to bypass certain restriction. | 2023-11-05 | **15** | GÜRÜLTÜ/İLGİSİZ | 11 | | — |
 | [3L33tmakersUnited/Black-Market-School-List](https://github.com/3L33tmakersUnited/Black-Market-School-List) | Find practically any game, proxy, or random things to bypass the school. Please give star before forking! | 2023-01-31 | **14** | GÜRÜLTÜ/İLGİSİZ | 3 | | — |
-| [BYpasser6793/DrivingEmpireDupe](https://api.github.com/repos/BYpasser6793/DrivingEmpireDupe) | use before patch,my own method | 2023-01-09 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [BypasserYT/Bypass](https://api.github.com/repos/BypasserYT/Bypass) | EAC Bypass for Rec Room | 2022-10-03 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [PeteZah-Games/PeteZahNext](https://github.com/PeteZah-Games/PeteZahNext) | PeteZah Games' next evolution | 2026-10-31 | **9** | ZAYIF | 7 | | — |
 | [neroun-Squad-Bypass-EAC/.github](https://api.github.com/repos/neroun-Squad-Bypass-EAC/.github) | Squad Bypass EAC: Undetected Elite Access 🛡️ Secure Your Dominance | 2025-07-28 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
 ## Roblox genel
@@ -348,8 +329,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [debugasync/FogWar](https://github.com/debugasync/FogWar) | server-authoritative visibility replication for roblox shooters. clients only receive positions they can actually see, so wallhacks have nothing to re | 2026-07-16 | **31** | ZAYIF | 0 | | — |
 | [AnnaRoblox/AnnaUploader](https://github.com/AnnaRoblox/AnnaUploader) | AnnaUploader is a open source roblox multi file uploader works for both t-shirts and decals | 2026-08-29 | **29** | ZAYIF | 2 | | — |
 | [Cracko298/Sharkbite-2-Farmer](https://github.com/Cracko298/Sharkbite-2-Farmer) | Bypasses the AFK-Detection, this simple python script allows players of Sharkbite 2. (A Roblox Game) to go AFK. (Can be used to farm Teeth). | 2025-01-05 | **29** | ZAYIF | 8 | | — |
-| [dynex-studios/Anti-Cheat_exploiter-Ids](https://github.com/dynex-studios/Anti-Cheat_exploiter-Ids) | An open-source database of verified Roblox exploiter IDs for game security and moderation. | 2026-12-02 | **29** | ZAYIF | 0 | | — |
-| [efoh/Roblox-multi-tool](https://github.com/efoh/Roblox-multi-tool) | Favorite Assets Botter, Group Joiner, Friend Request Spammer, Decal Botter | 2026-04-05 | **29** | ZAYIF | 18 | | — |
 | [luvmad/VANITY-ANTICHEAT-Discontinued-](https://github.com/luvmad/VANITY-ANTICHEAT-Discontinued-) | ℹ️ About VANITY-ANTICHEAT  /  - Real-Time Cheat Detection / Optimized Performance /Comprehensive Logging / Constant Updates / For ROBLOX | 2025-06-28 | **29** | ZAYIF | 11 | | — |
 | [Jupiter-Development-Revamp/Armed-Vortex](https://github.com/Jupiter-Development-Revamp/Armed-Vortex) | An open-source serversided anti-cheat for Roblox games. | 2025-05-13 | **28** | ZAYIF | 4 | | — |
 | [Brew-Softworks/RejectRobloxPatches](https://github.com/Brew-Softworks/RejectRobloxPatches) | A Repo designed to cram in several different bypasses to counteract many updates Roblox has pushed | 2024-02-19 | **27** | ZAYIF | 0 | | — |
@@ -364,7 +343,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [KKAKSUUWH/Xtools-ROBLOX-MULTI-TOOL](https://github.com/KKAKSUUWH/Xtools-ROBLOX-MULTI-TOOL) | Xtools is a roblox multi tool built on commercial grade software and unflagged keeping you and your assets safe with over 25+ special tools | 2026-07-28 | **25** | ZAYIF | 7 | | — |
 | [Rerokron/Rerokron](https://github.com/Rerokron/Rerokron) | Rerokron is Roblox Game Client AntiCheat that ban hacker in your game, wanna try it? | 2026-09-20 | **24** | ZAYIF | 0 | | — |
 | [ParadoxicalV/ROBLOX-Cheat-Engine-Bypass](https://github.com/ParadoxicalV/ROBLOX-Cheat-Engine-Bypass) | One of my first ever hack-related projects. | 2018-02-04 | **23** | ZAYIF | 2 | | — |
-| [PhillRblx/RobloxAnti-Cheat](https://github.com/PhillRblx/RobloxAnti-Cheat) | This plugin allows your roblox game to be protected from any hackers with a number of different configurations, It is easy to setup and is Open-Source | 2022-07-18 | **23** | ZAYIF | 1 | | — |
 | [Rebassed/vagaria-anticheat](https://github.com/Rebassed/vagaria-anticheat) | An open-source Roblox Anti-Cheat made in LuaU. | 2026-05-29 | **23** | ZAYIF | 0 | | — |
 | [dodisteigmeier807-coder/RollbackNet](https://github.com/dodisteigmeier807-coder/RollbackNet) | Zero-GC Server Authoritative Lag Compensation & Anti-Cheat framework for Roblox. RollbackNet uses native Luau buffers to perfectly sync client shots w | 2026-05-16 | **23** | ZAYIF | 2 | | — |
 | [9oika/Roblox](https://github.com/9oika/Roblox) |  | 2024-04-06 | **22** | ZAYIF | 2 | | — |
@@ -379,7 +357,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [VyperGroup/nowgg-bypass](https://github.com/VyperGroup/nowgg-bypass) | now.gg proxy detection bypass | 2025-02-21 | **22** | ZAYIF | 20 | | — |
 | [dtb-bullet/Roblox-3rd-Party-Software-Scanner](https://github.com/dtb-bullet/Roblox-3rd-Party-Software-Scanner) | A simple windows batch file to scan the user's computer for any 3rd party exploitation software. | 2023-04-03 | **22** | ZAYIF | 2 | | — |
 | [geartt01/bonk-blocks](https://github.com/geartt01/bonk-blocks) | Multiplayer physics party game for Roblox (Luau + Rojo): server-authoritative economy, anti-exploit checks, saving, unit tests | 2026-10-29 | **22** | ZAYIF | 0 | | — |
-| [jh2g/ArcHive-Inc](https://github.com/jh2g/ArcHive-Inc) | Official repository for ArcHive Inc - a game studio building polished multiplayer experiences. Currently focused on our flagship Roblox title with cus | 2026-12-04 | **22** | ZAYIF | 1 | | — |
 | [omolijd/Roblox](https://github.com/omolijd/Roblox) |  | 2024-04-07 | **22** | ZAYIF | 2 | | — |
 | [pOKAI21/Roblox](https://github.com/pOKAI21/Roblox) |  | 2024-04-08 | **22** | ZAYIF | 2 | | — |
 | [romeo1653/Roblox-Anti-Cheat-Bypass](https://github.com/romeo1653/Roblox-Anti-Cheat-Bypass) | Universal Client-Side Bypass for Roblox Exploits | 2025-05-26 | **22** | ZAYIF | 1 | | — |
@@ -391,7 +368,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [computersecurityonline/hackware](https://github.com/computersecurityonline/hackware) | An anti-cheat for your ROBLOX game! | 2020-06-06 | **21** | ZAYIF | 0 | | — |
 | [misteorecandy/New-anti-cheat-for-Roblox-games](https://github.com/misteorecandy/New-anti-cheat-for-Roblox-games) | This repository contains a new anti-cheat that disrupts Roblox exploiters. | 2026-11-22 | **21** | ZAYIF | 0 | | — |
 | [mixoesquire766/PhantomEvadeBot](https://github.com/mixoesquire766/PhantomEvadeBot) | Roblox Evade Script 2025 – No Ban & Anti-Cheat Bypass | 2025-04-08 | **21** | ZAYIF | 0 | | — |
-| [nguyentandung123/Proximity-Fusion-Hub](https://github.com/nguyentandung123/Proximity-Fusion-Hub) | Proximity 2026: Unified Next-Gen Proxy Stack Merging Happ, TG Proxy, Cloudflare WARP, and ZPRTX | 2026-12-02 | **21** | ZAYIF | 70 | | — |
 | [JuancaK20/Roblox-QuickLauncher](https://github.com/JuancaK20/Roblox-QuickLauncher) | AccessBlox 2026: Streamline Roblox Launch Automation and Bypass Network Limits | 2026-12-02 | **20** | ZAYIF | 68 | | — |
 | [KiUserExceptionDispatcher/Roblox-Esp-Preview](https://github.com/KiUserExceptionDispatcher/Roblox-Esp-Preview) | Demonstration of bypassing Roblox's API request blocks to create a 3D ESP preview | 2026-08-26 | **20** | ZAYIF | 4 | | — |
 | [LCSOGthb/RACS](https://github.com/LCSOGthb/RACS) | RACS is shorten word for Rivals (a Roblox game) Anti-Cheat System, a website for showing known cheater and how many has found and resolved. | 2026-07-26 | **20** | ZAYIF | 1 | | — |
@@ -401,9 +377,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [kasapdev/kasap-roblox-godot-tools](https://github.com/kasapdev/kasap-roblox-godot-tools) | 9 tools for Roblox (Luau) & Godot (GDScript) game dev: formatter, save inspector, DataStore backup, anti-cheat heuristics, analytics SDK, dialogue edi | 2026-09-08 | **20** | ZAYIF | 0 | | — |
 | [lukeygithub/Anti-Cheat-Engine-Public-Edition](https://github.com/lukeygithub/Anti-Cheat-Engine-Public-Edition) | An Anticheat Engine for any Roblox game. | 2024-09-01 | **20** | ZAYIF | 0 | | — |
 | [peakyvin/resilient-player-sync](https://github.com/peakyvin/resilient-player-sync) | Resilient player data sync for Roblox: session-safe inventory mutations, anti-duplication locking, and reliable external sync with retry/backoff and d | 2026-07-18 | **20** | ZAYIF | 0 | | — |
-| [pranav-bt/Systems](https://github.com/pranav-bt/Systems) | Gameplay and AI systems for Roblox, written in Luau: an NPC AI suite (utility AI, HTN planning, perception, pathfinding, tactical queries), server-aut | 2026-10-14 | **20** | ZAYIF | 0 | | — |
 | [r5ibrahim/roblox-exploit-auditor](https://github.com/r5ibrahim/roblox-exploit-auditor) | Roblox Studio plugin that audits your own game for anti-cheat gaps, insecure remotes and backdoors | 2026-11-11 | **20** | ZAYIF | 1 | | — |
-| [sh4den/Hawkish-Eyes-NoDualHook](https://github.com/sh4den/Hawkish-Eyes-NoDualHook) | Ethical Hacking Tool \| Powerfull Tokens Grabber / Stealer Discord, Steal: Browsers Passwords & Cookies, Window Info, Files Sniper, Wallet, Minecraft  | 2026-07-06 | **20** | ZAYIF | 36 | | — |
 | [sorrelhub/shprotect-ac](https://github.com/sorrelhub/shprotect-ac) | Server-first Roblox anti-cheat foundation by Sorrel Hub | 2026-08-03 | **20** | ZAYIF | 0 | | — |
 | [ConelDonisar/Rainbow-Friends-PhantomStrike](https://github.com/ConelDonisar/Rainbow-Friends-PhantomStrike) | Download Rainbow Friends Cheat 2025: ESP, Auto Complete Obbys, Teleport, Speed Adjust & Anti-Cheat Bypass. Roblox | 2025-06-10 | **19** | ZAYIF | 1 | | — |
 | [Gaxia-XP/gaxia-packages](https://github.com/Gaxia-XP/gaxia-packages) | GaxiaPackages — Roblox game services framework (DataManager, AntiCheat, EconomyService, …) | 2026-11-28 | **19** | ZAYIF | 1 | | — |
@@ -411,7 +385,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [SovarLomusar/Block-Tales-Aether](https://github.com/SovarLomusar/Block-Tales-Aether) | Download Block Tales Cheat 2025: Auto Farm, Auto Craft, Auto Sell, Dungeon Teleport & Anti-Cheat Bypass. Roblox | 2025-06-10 | **19** | ZAYIF | 1 | | — |
 | [VoiseruWapazop/PLS-DONATE-NovaX](https://github.com/VoiseruWapazop/PLS-DONATE-NovaX) | Download PLS DONATE Cheat 2025: Auto Donate, Auto Collect, Custom Amounts, Leaderboard Viewer & Anti-Cheat Bypass. Roblox | 2025-06-10 | **19** | ZAYIF | 2 | | — |
 | [XOTRXONY/Adonis-Bypass-Framework](https://github.com/XOTRXONY/Adonis-Bypass-Framework) | A comprehensive multi-layered anti-cheat bypass framework for AdonisAC in Roblox | 2025-10-31 | **19** | ZAYIF | 1 | | — |
-| [aauuzy/XenoDLLRE](https://github.com/aauuzy/XenoDLLRE) | Static reverse engineering of the Xeno Roblox executor (v1.3.65): attach and execution architecture, resource decryption, localhost protocol, and dete | 2026-11-10 | **19** | ZAYIF | 1 | | — |
 | [bozorboyevimron-dotcom/NeuralParry](https://github.com/bozorboyevimron-dotcom/NeuralParry) | Universal Neural Parry AI for Roblox - Anti-Cheat Bypass | 2026-08-25 | **19** | ZAYIF | 1 | | — |
 | [gmh5225/Prison-Life-V3](https://github.com/gmh5225/Prison-Life-V3) | Scripts I have created for the Roblox game: Prison Life V3. The Anti-cheat methods used are the best I've ever seen Abd 🫡 | 2023-12-03 | **19** | ZAYIF | 1 | | — |
 | [iDepivafGefunz/Jailbreak-BlazeCore](https://github.com/iDepivafGefunz/Jailbreak-BlazeCore) | Download Jailbreak Cheat 2025: Auto Money Farm, Auto Arrest, Vehicle Spawner, Teleport Anywhere & Anti-Cheat Bypass. Roblox | 2025-06-10 | **19** | ZAYIF | 1 | | — |
@@ -424,7 +397,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [mpredstone/Meclipse-s-Bypass](https://github.com/mpredstone/Meclipse-s-Bypass) | This is an anti-cheat bypass made by Meclipse of the game on Roblox called "Steal An Egg" made in Luau | 2026-09-13 | **18** | ZAYIF | 0 | | — |
 | [nev833/Simple-AntiCheat](https://github.com/nev833/Simple-AntiCheat) | A roblox script that will give your game a anti cheat system (btw a new one will be out soon) | 2023-06-23 | **18** | ZAYIF | 0 | | — |
 | [shuttlenetwork/old-ngg-bypass](https://github.com/shuttlenetwork/old-ngg-bypass) | Now.gg bypass for education purposes. | 2024-12-06 | **18** | ZAYIF | 61 | | — |
-| [Akatsume-Dev/Akatsume-Dev.github.io](https://github.com/Akatsume-Dev/Akatsume-Dev.github.io) | Roblox developer specialized in scalable, high-performance gameplay systems: FPS frameworks (client prediction, server validation), combat systems, AI | 2026-04-21 | **17** | ZAYIF | 0 | | — |
 | [Brembo19/-Anti-Cheat-Bypass](https://github.com/Brembo19/-Anti-Cheat-Bypass) | Roblox | 2024-11-29 | **17** | ZAYIF | 0 | | — |
 | [DreadzHubYT/Anti-Cheat-Bypasses](https://github.com/DreadzHubYT/Anti-Cheat-Bypasses) | Some Anti-Cheat Bypasses I Made For Roblox Games | 2023-11-04 | **17** | ZAYIF | 0 | | — |
 | [MafuSaku/robloxbadwordfilter](https://github.com/MafuSaku/robloxbadwordfilter) | This repository resides known bypassed and unfiltered Roblox words that developers can use for custom in-experience chat systems to detect inappropria | 2025-10-11 | **17** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
@@ -436,12 +408,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [betsejogos-commits/Anti-Cheat-Remover-Roblox-Script](https://github.com/betsejogos-commits/Anti-Cheat-Remover-Roblox-Script) | I don't think there's a risk of getting banned, but use it carefully, If you want to avoid getting banned in any game—yes, this script works across al | 2026-07-26 | **17** | ZAYIF | 0 | | — |
 | [hightoweriuhgbuh/Tower-Of-Hell-Meteor](https://github.com/hightoweriuhgbuh/Tower-Of-Hell-Meteor) | Download Tower of Hell Cheat 2025: Auto Jump, Speed Boost, Infinite Jump, Teleport & Anti-Cheat Bypass. Roblox | 2025-06-15 | **17** | ZAYIF | 0 | | — |
 | [kwinthxinthabutr-maker/roblox-esp-tutorial](https://github.com/kwinthxinthabutr-maker/roblox-esp-tutorial) | Educational guide: Understanding ESP concepts, Roblox rendering, anti-cheat, and secure game development | 2026-08-30 | **17** | ZAYIF | 0 | | — |
-| [mrmonke183-code/nbtfanticheat](https://github.com/mrmonke183-code/nbtfanticheat) | a roblox anti cheat for the game nbtf | 2026-02-22 | **17** | ZAYIF | 0 | | — |
-| [povkitten21/OPAntiCheat](https://github.com/povkitten21/OPAntiCheat) | a great anti cheat for your roblox game | 2022-07-12 | **17** | ZAYIF | 0 | | — |
 | [rex-rbx/My-Shit](https://github.com/rex-rbx/My-Shit) | contains stuff like reversed anticheat code, game client code (such as rolve's cl_... script, or tsb's User Error Interface) | 2026-03-16 | **17** | ZAYIF | 0 | | — |
 | [tahs1nkkk/TasuScriptHub](https://github.com/tahs1nkkk/TasuScriptHub) | A modular Roblox testing hub for authorized game development and anti-cheat validation. | 2026-10-22 | **17** | ZAYIF | 0 | | — |
-| [waterbottlewhale/NebulaX-Bypassi](https://github.com/waterbottlewhale/NebulaX-Bypassi) | NebulaX Bypassi is a cool extenstion that you guessed it works with my roblox executor NebulaX this finds any instance of you executing and removes it | 2024-12-18 | **17** | ZAYIF | 0 | | — |
-| [yenil140/RobloxDaHoodAntiCheatBypass](https://github.com/yenil140/RobloxDaHoodAntiCheatBypass) |  | 2022-02-25 | **17** | ZAYIF | 0 | | — |
 | [MrMe0ws/zapret-vietnam](https://github.com/MrMe0ws/zapret-vietnam) | Обход блокировок Steam, Roblox и др. во Вьетнаме без VPN — программа для Windows в трее на базе zapret (winws) | 2026-10-25 | **14** | GÜRÜLTÜ/İLGİSİZ | 4 | | — |
 | [2dsboy/exploit-template](https://github.com/2dsboy/exploit-template) | This is a exploit template for a game called ROBLOX, it includes console bypass and retcheck bypass, the code is pretty clean | 2018-06-20 | **13** | ZAYIF | 0 | | — |
 | [AnnaRoblox/bypass-creator](https://github.com/AnnaRoblox/bypass-creator) | simple to use roblox image bypass creator for decals and t-shirts | 2026-03-22 | **13** | GÜRÜLTÜ/İLGİSİZ | 3 | | — |
@@ -458,13 +426,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [mov-ebx/Image2Lua](https://github.com/mov-ebx/Image2Lua) | An image to Roblox Lua converter, allowing for decal-less images in games! | 2024-03-08 | **12** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
 | [rockerroblox/superlight](https://github.com/rockerroblox/superlight) | SUPERLIGHT is a bypass for Lightspeed Filter Agent and Impero for Windows. | 2026-06-21 | **12** | GÜRÜLTÜ/İLGİSİZ | 11 | | — |
 | [v60x/Boombox-Hangout-List-2436-Audios-](https://github.com/v60x/Boombox-Hangout-List-2436-Audios-) | A compile of bypassed audios me and some friends have collected over the years, with some special additions like asset permission lists from hangouts  | 2026-06-25 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [shprttx/Proximity](https://github.com/shprttx/Proximity) | Объединяет под одним капотом технологии Happ, TG Proxy, Cloudflare WARP и ZPRTX. | 2026-11-23 | **11** | ZAYIF | 11 | | — |
 | [Deccatron/RMMInject](https://github.com/Deccatron/RMMInject) | Roblox Manual Map Injector (RMM) is a robust manual-mapping injection method for Roblox, developed to bypass the AMDXX64.dll patch. It provides a seam | 2025-04-28 | **7** | ZAYIF | 14 | | — |
-| [Clypus/ByeRTE](https://github.com/Clypus/ByeRTE) | Linux için GoodbyeDPI tarzı DPI engel aşıcı — Discord & Roblox (Türkiye). zapret2 + DoH, kapatınca sistem eski haline döner. | 2026-10-20 | **6** | ZAYIF | 2 | | — |
 | [Solo-Central/v7](https://github.com/Solo-Central/v7) | Solo Central is a web based unblocked gaming site, designed to bypass school censorship, Solo Central is powered by Scramjet. | 2026-09-13 | **6** | ZAYIF | 3 | | — |
-| [JinjaGames/GinDPI](https://github.com/JinjaGames/GinDPI) | Discord, Roblox ve Wattpad için sürücüsüz, yalnızca seçili siteleri etkileyen Windows DPI aşma aracı | 2026-10-27 | **4** | ZAYIF | 0 | | — |
-| [B1Nii/Roblox-DACInjector](https://github.com/B1Nii/Roblox-DACInjector) | Roblox DAC bypassed DLL injector. C# and C++. | 2022-02-25 | **3** | ZAYIF | 3 | | — |
-| [mocasus/morvo](https://github.com/mocasus/morvo) | ⚡ Morvo — Custom Android Roblox Executor built from scratch. ARM64 native injection, Luau VM manipulation, Hyperion bypass. | 2026-07-20 | **3** | ZAYIF | 3 | | — |
 
 ## Ragnarok Mobile
 
@@ -484,13 +447,10 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Lagrossa/DFSC4317-Obfuscating-Game-Hacking-Through-Hardware](https://github.com/Lagrossa/DFSC4317-Obfuscating-Game-Hacking-Through-Hardware) | Exploring the usage of DMA FPGA boards for externally reading memory from videogames to bypass anti-cheats and avoid detection. | 2026-10-25 | **38** | ZAYIF | 0 | | — |
 | [Shurtug/Lucid](https://github.com/Shurtug/Lucid) | Lucid Tarkov — full PvE cheat suite for Escape from Tarkov. ESP, silent aimbot, god mode, fly hack, item spawner, loot teleport, speed hack, AI spawne | 2026-11-17 | **38** | ORTA | 1 | | — |
 | [SnepCnep/FiveM-AntiCheat](https://github.com/SnepCnep/FiveM-AntiCheat) | OpenSource AntiCheat for FiveM (GTA Roleplay)  We're currently in beta! If you find any bugs or have feature requests, please create an issue, and we' | 2024-09-15 | **38** | ZAYIF | 11 | | — |
-| [pyturtle/Overwatch2-colorbot-Cheats](https://github.com/pyturtle/Overwatch2-colorbot-Cheats) | Triggerbot and aimbot made for overwatch two. Set your enemy outline to purple. Code was partially taken from Unknown cheats then greatly modified.  U | 2022-10-13 | **37** | ORTA | 19 | | — |
 | [Blobby-Boi/Blobwifi](https://github.com/Blobby-Boi/Blobwifi) | Blobwifi is an exploit that allows Chromebook users to bypass Wi-Fi restrictions | 2024-09-19 | **36** | ORTA | 88 | | — |
 | [Lixense/ff-ace-anticheat-analysis](https://github.com/Lixense/ff-ace-anticheat-analysis) | Reverse engineering post-mortem on Tencent ACE (Anti-Cheat Expert) in Free Fire. Byte-proven notes on libanogs + libanort. Why non-root Unity + ACE by | 2026-09-03 | **36** | ZAYIF | 37 | | — |
-| [baiXfeng/against-cheating-value](https://github.com/baiXfeng/against-cheating-value) | Anti-cheating-value is a plugin that prevents cheat tools from modifying sensitive data in the game memory. | 2025-02-08 | **36** | ORTA | 91 | | — |
 | [herobrine99dan/NESS-Reloaded](https://github.com/herobrine99dan/NESS-Reloaded) | NESS Reloaded is an anticheat that aims to support lots of minecraft versions (from 1.8 to 1.17.1) without losing the advantage of having powerful che | 2022-03-15 | **36** | ZAYIF | 49 | | — |
 | [buggerlogger/arkose-solver](https://github.com/buggerlogger/arkose-solver) | Arkose Labs / FunCaptcha solver for Go, Python and Node — produces sup=1 suppressed tokens. The site RSA key is derived from api.js on every solve: no | 2026-09-14 | **34** | ORTA | 59 | | — |
-| [fcancelog/Escape-from-Tarkov-External-Esp-Aimbot-Hack-Cheat-1](https://github.com/fcancelog/Escape-from-Tarkov-External-Esp-Aimbot-Hack-Cheat-1) | Escape From Tarkov Unity Files. The textures from the .manifest and .bundle files were edited. There are some methods that allow the user to bypass th | 2022-08-27 | **34** | ORTA | 8 | | — |
 | [thisisnzed/Anywhere](https://github.com/thisisnzed/Anywhere) | Anywhere is a powerful botnet that allows for the remote control of compromised devices | 2023-01-19 | **34** | ORTA | 29 | | — |
 | [xaitax/Chrome-App-Bound-Encryption-Decryption](https://github.com/xaitax/Chrome-App-Bound-Encryption-Decryption) | Bypass Chromium's App-Bound Encryption via Direct Syscall-based Reflective Process Hollowing. Extract cookies, passwords, payment methods & tokens fro | 2026-02-09 | **34** | ORTA | 1877 | | — |
 | [Shurtug/LucidTarkovDMA](https://github.com/Shurtug/LucidTarkovDMA) | Lucid Tarkov DMA — hardware DMA aimbot, ESP, loot radar and memory-write cheats for Escape from Tarkov via PCIe DMA card. Zero footprint on your game  | 2026-11-17 | **33** | ZAYIF | 1 | | — |
@@ -501,31 +461,19 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [shoseiakacihan/Critical-Ops-AntiCheat-Bypass-iOS](https://github.com/shoseiakacihan/Critical-Ops-AntiCheat-Bypass-iOS) | Cracked from EzWin's dylib. Detected. | 2026-07-12 | **32** | ZAYIF | 2 | | — |
 | [xcoderarmy-maker/python-multilayer-bypass-DDoS-brute-force-AsyncRAT-malware-attack-scripts](https://github.com/xcoderarmy-maker/python-multilayer-bypass-DDoS-brute-force-AsyncRAT-malware-attack-scripts) | Python Scripts for Ddos Attacks and brute force attacks . DDoS (Distributed Denial-of-Service) Attacks: These attacks aim to make a service unavailabl | 2026-03-31 | **29** | ZAYIF | 0 | | — |
 | [xidenlz/Screenshot-Detection-Bypass](https://github.com/xidenlz/Screenshot-Detection-Bypass) | This repository provides a simple project demonstrating how to hook BitBlt from gdi32.dll to capture clean screenshots of game windows. BitBlt is cruc | 2026-06-23 | **29** | ZAYIF | 45 | | — |
-| [Comiclyy/AmethystClient](https://github.com/Comiclyy/AmethystClient) | Minecraft hacked client for Hypixel, Mineplex, Minemen and other servers Built in configs for Hypixel Bedwars, Hypixel Skywars And anything from Cakew | 2023-02-04 | **28** | ZAYIF | 5 | | — |
-| [Gasvonproduces/lol-cosmetic-swapper-helper](https://github.com/Gasvonproduces/lol-cosmetic-swapper-helper) | ⚔️ League of Legends Skin Changer 2026 - client-side cosmetic swapper for Windows 10/11. Champion Skins, Chromas, Custom Skin Import, Ward Skins, Emot | 2026-11-05 | **28** | ZAYIF | 8 | | — |
-| [ImKrishana/Poster-Scraper-Bot](https://github.com/ImKrishana/Poster-Scraper-Bot) | Powerful Telegram bot that fetches posters from TMDB/IMDb and multiple OTT platforms, and bypasses direct links from cloud sites. | 2026-11-29 | **28** | ZAYIF | 17 | | — |
 | [Lihfdgjr/Glacier](https://github.com/Lihfdgjr/Glacier) | Open-source Bukkit/Spigot/Paper anticheat. 29 detections, transaction-based lag compensation, single jar runs on every    server version from 1.8 to 1 | 2026-04-25 | **28** | ZAYIF | 1 | | — |
 | [Blobby-Boi/uBlobeBM](https://github.com/Blobby-Boi/uBlobeBM) | Modified BlobeBM that utilizes the uBlock Run method to execute bookmarklets on (almost) every page. Inspired by uRun. | 2025-04-04 | **26** | ZAYIF | 33 | | — |
-| [MartinDawgor/VacNet-Toolkit-Extension](https://github.com/MartinDawgor/VacNet-Toolkit-Extension) | A browser extension for an enhanced user experience within the VACNET patrol system. | 2026-10-18 | **26** | ZAYIF | 9 | | — |
 | [iamjaved026/kofitype-security-research](https://github.com/iamjaved026/kofitype-security-research) | Javed Hussain (@iamjaved026) — Developer & security researcher. Authorized audit of KofiType by Amar: 7+ anti-cheat bypasses, AES-GCM forge, Chrome ex | 2026-10-14 | **26** | ZAYIF | 1 | | — |
 | [landenpls/EQU8_BYEBYE](https://github.com/landenpls/EQU8_BYEBYE) | Bypassing the EQU8 anticheat from usermode. | 2021-08-12 | **26** | ZAYIF | 0 | | — |
 | [managedcode/playwright_stealth](https://github.com/managedcode/playwright_stealth) | Stealth evasion library for Microsoft.Playwright (.NET). Applies 31 init-script patches that mask headless Chrome fingerprints — navigator properties, | 2026-10-28 | **26** | ZAYIF | 12 | | — |
-| [rishi058/TeraBox-Video-Downloader](https://github.com/rishi058/TeraBox-Video-Downloader) | Telegram Bot to download Terabox video from URL. No need of Terabox Premium. Only need cookies from ordinary accounts | 2026-11-28 | **26** | ZAYIF | 14 | | — |
 | [vectrixdevelops/elderguardian](https://github.com/vectrixdevelops/elderguardian) | :trident: ElderGuardian - An optional Mixin Mod for Guardian that adds extra utilities otherwise inaccessible from the API. | 2017-12-14 | **26** | ZAYIF | 2 | | — |
 | [0xmortuex/roblox-anticheat-the-hard-way](https://github.com/0xmortuex/roblox-anticheat-the-hard-way) | Build a production-grade, server-side anticheat for Roblox from scratch. Every line explained. | 2026-04-05 | **25** | ZAYIF | 4 | | — |
 | [3r4y/la-fenshen](https://github.com/3r4y/la-fenshen) | Lost Ark multi-instance launcher, reverse-engineered from a 分身/多开器 clone tool. NT hooks, kernel driver DLL injection, D3D11 throttling. Research only. | 2026-11-05 | **24** | ZAYIF | 7 | | — |
-| [BlackOverride/gmsv_commandmanager](https://github.com/BlackOverride/gmsv_commandmanager) | a gmod binary module that gives you full control over engine commands - block them from players, remove them completely, or even bypass cheat restrict | 2026-04-21 | **24** | ZAYIF | 6 | | — |
-| [GianniBart/BanMod](https://github.com/GianniBart/BanMod) | An Among Us mod that prevents disruptive players from rejoining and adds several features, including a discreet anti-cheat system, new roles, and new  | 2026-11-26 | **24** | ZAYIF | 8 | | — |
 | [MarkAndrew123/Headlesscdp](https://github.com/MarkAndrew123/Headlesscdp) | Headless Google Meet bot that successfully bypasses BotGuard detection using a raw Chrome subprocess, CDP, and Playwright stealth telemetry | 2026-06-15 | **24** | ZAYIF | 1 | | — |
-| [X-3306/Project-Onyx](https://github.com/X-3306/Project-Onyx) | Advanced EDR Evasion via AI Telemetry Spoofing & WASM Sandboxing. Project Onyx is a PoC Red Team pipeline designed to demonstrate advanced evasion tec | 2026-09-17 | **24** | ZAYIF | 119 | | — |
 | [s2c52/CrosTem](https://github.com/s2c52/CrosTem) | See if a Steam game runs on your Mac — CrossOver ratings, AppleGamingWiki status and anti-cheat info, right on the store. Chromium MV3 extension, 30 l | 2026-08-13 | **24** | ZAYIF | 6 | | — |
 | [troubledcalib/apex-legends-eac-bypass](https://github.com/troubledcalib/apex-legends-eac-bypass) | Bypass Easy Anti-Cheat in Apex Legends and get unbanned from hardware bans. Spoof HWID before creating new EA account. | 2026-08-26 | **24** | ZAYIF | 1 | | — |
-| [velyndev/vacnet-labeling-plus](https://github.com/velyndev/vacnet-labeling-plus) | Quality of life extension for Valve's CS2 VACNet clip labeling portal. Seek the whole replay instead of a twelve second window, a player built for rev | 2026-08-23 | **24** | ZAYIF | 7 | | — |
-| [PhillRblx/RobloxAnti-Cheat](https://github.com/PhillRblx/RobloxAnti-Cheat) | This plugin allows your roblox game to be protected from any hackers with a number of different configurations, It is easy to setup and is Open-Source | 2022-07-18 | **23** | ZAYIF | 1 | | — |
-| [Galiyatiever/Optima-Private-ESP-for-SCUM](https://github.com/Galiyatiever/Optima-Private-ESP-for-SCUM) | Private SCUM ESP solution from Optima with focus on security and long-term undetected gameplay. Features unique anti-cheat bypass technology and advan | 2025-04-28 | **22** | ZAYIF | 1 | | — |
 | [GyroGamesCom/HaloTheMasterChiefCollection_DualInput](https://github.com/GyroGamesCom/HaloTheMasterChiefCollection_DualInput) | Gyro + gamepad at the same time in Halo: The Master Chief Collection. Gyro as native linear mouse look, gamepad prompts stay. OFFLINE ONLY - do not us | 2026-11-01 | **22** | ZAYIF | 1 | | — |
 | [HackerTyper2311/dino-game-anticheat](https://github.com/HackerTyper2311/dino-game-anticheat) | Chrome dino game with Node backend and per-request randomized anti-cheat | 2026-07-23 | **22** | ZAYIF | 0 | | — |
-| [Shadow-46/adaptive-boss-arena](https://github.com/Shadow-46/adaptive-boss-arena) | A single-encounter Unity 6 action game: one boss that statistically profiles your habits and counter-adapts — without ever cheating. Built entirely fr | 2026-11-24 | **22** | ZAYIF | 1 | | — |
 | [Tristangci/baobab-redm-anticheat](https://github.com/Tristangci/baobab-redm-anticheat) | Baobab AC is a server-side anticheat for RedM. Detection runs on your server, not on the player's game, so it cannot be disabled by whoever you are tr | 2026-08-25 | **22** | ZAYIF | 1 | | — |
 | [romeo1653/Roblox-Anti-Cheat-Bypass](https://github.com/romeo1653/Roblox-Anti-Cheat-Bypass) | Universal Client-Side Bypass for Roblox Exploits | 2025-05-26 | **22** | ZAYIF | 1 | | — |
 | [xthalach/CVE-2024-11318](https://github.com/xthalach/CVE-2024-11318) | This repository details an IDOR vulnerability in AbsysNet 2.3.1, which allows a remote attacker to brute-force session IDs via the /cgi-bin/ocap/ endp | 2024-11-24 | **22** | ZAYIF | 1 | | — |
@@ -533,26 +481,16 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Myrhex-x/cyrannus-vigil](https://github.com/Myrhex-x/cyrannus-vigil) | Vigil: a server-authoritative anti-cheat for Roblox. Movement, remotes, prompts, combat, props and a client tripwire, scored, with setbacks, staff ale | 2026-11-30 | **21** | ZAYIF | 0 | | — |
 | [jakub-charkiewicz/anti-cheat-ban-report-2026](https://github.com/jakub-charkiewicz/anti-cheat-ban-report-2026) | Official 2026 anti-cheat ban figures from 10 game publishers (Apex, Battlefield 6, Tarkov, Rust...), each linked to its source. CSV + JSON, CC BY 4.0. | 2026-12-03 | **21** | ZAYIF | 0 | | — |
 | [Im-Tim-mI/skript-contraband-item-scanner](https://github.com/Im-Tim-mI/skript-contraband-item-scanner) | Skript: confiscates creative-only items (barrier, bedrock, command blocks, spawners...) from inventories on join, with a log file. English + 繁體中文 edit | 2026-10-03 | **20** | ZAYIF | 0 | | — |
-| [PrinceBad/APEX-ATS](https://github.com/PrinceBad/APEX-ATS) | Audit-grade dual-layer resume screening engine with adversarial prompt-injection defense, BM25 + dense semantic matching, and EEOC bias audit ledger. | 2026-09-08 | **20** | ZAYIF | 0 | | — |
 | [SysWOW64UwU/PeekUwU](https://github.com/SysWOW64UwU/PeekUwU) | PeekUwU removes Reddit's login walls, NSFW blur and blocking popups. View NSFW on Reddit without logging in. Works as a Chrome extension, Firefox exte | 2026-11-27 | **20** | ZAYIF | 4 | | — |
-| [bunnyyxtan/Fraud-IQ](https://github.com/bunnyyxtan/Fraud-IQ) | A fast daily scam-spotting game that trains users to distinguish real messages from fraud under time pressure, with anti-cheat scoring and replayable  | 2026-08-13 | **20** | ZAYIF | 0 | | — |
-| [phimhp7/Hypeddit-Extension](https://github.com/phimhp7/Hypeddit-Extension) |  | 2023-04-30 | **20** | ZAYIF | 0 | | — |
-| [sh4den/Hawkish-Eyes-NoDualHook](https://github.com/sh4den/Hawkish-Eyes-NoDualHook) | Ethical Hacking Tool \| Powerfull Tokens Grabber / Stealer Discord, Steal: Browsers Passwords & Cookies, Window Info, Files Sniper, Wallet, Minecraft  | 2026-07-06 | **20** | ZAYIF | 36 | | — |
-| [sorakazeart/Keyboard-Mouse-Emulator-](https://github.com/sorakazeart/Keyboard-Mouse-Emulator-) | A driver-free AutoHotkey v2 script that turns arrow keys from keyboard into a mouse and game camera that runs on most games even if it has anti-cheat  | 2026-07-05 | **20** | ZAYIF | 1 | | — |
 | [Frankfurt525414/Anti-Cheat-Removers](https://github.com/Frankfurt525414/Anti-Cheat-Removers) | Bat file to remove specific anti-cheats in case it's not removed from the game uninstall. | 2026-03-26 | **19** | ZAYIF | 3 | | — |
 | [Kalagious/Freebooter](https://github.com/Kalagious/Freebooter) | Internal Cheat for The Legend of Pirates Online. Hooks into the cPython interpreter to bypass a "transpiler" step that prevents the binaries from bein | 2025-05-10 | **19** | ZAYIF | 1 | | — |
 | [Lovuwer/FluffyApp-RE](https://github.com/Lovuwer/FluffyApp-RE) | FluffyApp-RE is a project fully made by agents to test if they can develop a full c++ based usermode anticheat from scratch | 2026-02-12 | **19** | ZAYIF | 3 | | — |
 | [Tek465B/UT-ACE-log-import-to-DB](https://github.com/Tek465B/UT-ACE-log-import-to-DB) | Import log from ACE anticheat for the game unreal tournament into a database and allow search by ip, hash, hardware id. | 2023-12-05 | **19** | ZAYIF | 1 | | — |
-| [antonckoenig/BuildnShoot](https://github.com/antonckoenig/BuildnShoot) | Play in an open arena with a modifiable game world. Web socket based client-server synchronization allows for continuous player joining/leaving, low l | 2021-12-01 | **19** | ZAYIF | 1 | | — |
 | [iraushanx/Terabox-Bypass](https://github.com/iraushanx/Terabox-Bypass) | The TeraBox Link Bypass Bot is a sophisticated Telegram bot crafted to seamlessly bypass download links from the TeraBox file hosting service. Users c | 2024-05-14 | **19** | ZAYIF | 3 | | — |
 | [kashwtv/anti-cheat](https://github.com/kashwtv/anti-cheat) | Antivirus for gamers, not against them. Context-aware malware scanner that tells real threats (stealers, RATs, miners, clippers) apart from the cheat  | 2026-04-10 | **19** | ZAYIF | 1 | | — |
 | [nwordexe/Helldivers-2-GameGaurd-Bypass-Leaked-Igromanru-Cheats](https://github.com/nwordexe/Helldivers-2-GameGaurd-Bypass-Leaked-Igromanru-Cheats) | this leak is by pure hatred because Igromanru treating people like shit and he deserve what he deserve you need to crack it because this is link to a  | 2025-12-04 | **19** | ZAYIF | 1 | | — |
 | [nwvh/wx_anticheat_adminmenu](https://github.com/nwvh/wx_anticheat_adminmenu) | Open Source of removed admin menu from WX AntiCheat V3. | 2023-09-27 | **19** | ZAYIF | 2 | | — |
 | [saitoasura/Unity-Anti-Cheat-System](https://github.com/saitoasura/Unity-Anti-Cheat-System) | to protect your game from cheaters a little bit more. i have developed a simple anti cheat that could support you. | 2021-12-07 | **19** | ZAYIF | 1 | | — |
-| [cynergic/cyn-grabber](https://github.com/cynergic/cyn-grabber) | 🌟 [New Chrome Cookies ] AVM-Tools - Advanced Browser Forensics & Data Recovery Framework. Features: Credential Extraction (Passwords, Cookies, Autofil | 2026-09-18 | **18** | ZAYIF | 56 | | — |
-| [0xNB/RevAntiCheat](https://github.com/0xNB/RevAntiCheat) | Reverse Engineered Anti Cheat Engine from multiple Projets | 2022-07-11 | **17** | ZAYIF | 0 | | — |
-| [ArtemCyberLab/Project-Name-GameZone-From-SQLi-to-Root](https://github.com/ArtemCyberLab/Project-Name-GameZone-From-SQLi-to-Root) | To practice exploiting SQL injection, cracking password hashes, bypassing restrictions with reverse SSH tunneling, and escalating privileges to root i | 2025-04-23 | **17** | ZAYIF | 0 | | — |
-| [CrossOver-Game-Runner/.github](https://github.com/CrossOver-Game-Runner/.github) | CrossOver Game Runner launches Windows games on Apple Silicon and Intel Macs without dual-booting or virtual machines. Wine-based translation layer fo | 2026-05-12 | **17** | ZAYIF | 0 | | — |
 | [Lovuwer/App-Shield](https://github.com/Lovuwer/App-Shield) | Attemp #2, trying to make a c++ based anticheat from scratch, but with the help of open source usermode anticheats | 2026-02-03 | **17** | ZAYIF | 0 | | — |
 | [MafuSaku/robloxbadwordfilter](https://github.com/MafuSaku/robloxbadwordfilter) | This repository resides known bypassed and unfiltered Roblox words that developers can use for custom in-experience chat systems to detect inappropria | 2025-10-11 | **17** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [Mrtrubin/ACEOptimizer](https://github.com/Mrtrubin/ACEOptimizer) | Limit ACE anti-cheat processes (SGuard64) to idle priority & single CPU core — reclaim gaming performance from background overhead将 ACE 反作弊进程 (SGuard6 | 2026-07-30 | **17** | ZAYIF | 0 | | — |
@@ -562,11 +500,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [carved4/gobound](https://github.com/carved4/gobound) | remote dll injection into chrome to extract cookies and passwords of V20 format via the chrome elevator com interface. | 2026-04-29 | **17** | GÜRÜLTÜ/İLGİSİZ | 6 | | — |
 | [colinheskins/Project-Argus-Backend](https://github.com/colinheskins/Project-Argus-Backend) | Statistical Anticheat for DayZ. Uses Tensorflow Sequential Model to identify and classify potentially malicious users and removes users from game. Cur | 2024-06-07 | **17** | ZAYIF | 0 | | — |
 | [rickport/FC25---Fullscreen-Launch](https://github.com/rickport/FC25---Fullscreen-Launch) | For EA FC25: Hide the splash from Anti-cheat, show a fullscreen splash of FC25, making a seamless fullscreen game launch | 2025-08-26 | **17** | ZAYIF | 0 | | — |
-| [sudo-rm-rf2023/sudo-rm-rf](https://github.com/sudo-rm-rf2023/sudo-rm-rf) | An online rendition of the classic Chrome Dino game, enhanced with a competitive leaderboard. Built on an open-source foundation, our adaptation inclu | 2023-11-03 | **17** | ZAYIF | 0 | | — |
 | [Bbalduzz/Valorant-Account-Creator](https://github.com/Bbalduzz/Valorant-Account-Creator) | ValoGen, python script and exeguible able to generate valorant accounts in a matter of seconds with hCaptcha bypass. Works with Firefox and Chrome | 2023-08-05 | **16** | ZAYIF | 36 | | — |
-| [Sam-Richard-007/Hamster-Kombat-Key-Generator](https://github.com/Sam-Richard-007/Hamster-Kombat-Key-Generator) | Welcome to the Hamster Kombat Key Generator! This tool allows you to generate promo codes for the Hamster Kombat game without having to play the Bike  | 2024-10-14 | **15** | ZAYIF | 53 | | — |
 | [Aureliustics/UWP-Detection-Bypass](https://github.com/Aureliustics/UWP-Detection-Bypass) | Used during the time Deepwoken blocked the UWP version of Roblox from joining the game to prevent exploiters. Obfuscated for security reasons. | 2023-10-09 | **13** | ZAYIF | 0 | | — |
-| [Direnta/TFAVBypass](https://github.com/Direnta/TFAVBypass) | Created by 3dsboy08. This script essentially bypasses the anti-exploit on the RBLX game: "Tales from the Valley". | 2018-06-30 | **13** | ZAYIF | 0 | | — |
 | [DarkEden-coding/flashcard_conversion](https://github.com/DarkEden-coding/flashcard_conversion) | Python api script that can read flashcards from online websites bypassing pay/sine in walls | 2023-02-14 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [FebVeg/AdminRightsUserHelper](https://github.com/FebVeg/AdminRightsUserHelper) | Run as a file administrator from the remote computer during a screen share via Microsoft Teams | 2024-01-11 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [imedadel/arkiv](https://github.com/imedadel/arkiv) | 🗃️ Find an archived version of the current page | 2019-06-13 | **12** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
@@ -574,27 +509,10 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [pricklytoast/capcut-pc-no-watermark](https://github.com/pricklytoast/capcut-pc-no-watermark) | Remove CapCut watermark from exported videos without a Pro subscription. Processes the exported MP4 and strips the watermark in seconds. | 2026-08-25 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [v60x/Boombox-Hangout-List-2436-Audios-](https://github.com/v60x/Boombox-Hangout-List-2436-Audios-) | A compile of bypassed audios me and some friends have collected over the years, with some special additions like asset permission lists from hangouts  | 2026-06-25 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [keowu/Minecraft-Windows-10-Trial-Bypass](https://github.com/keowu/Minecraft-Windows-10-Trial-Bypass) | A tool that allows you to bypass the trial of Minecraft for Windows 10 from the Microsoft Store. | 2021-02-07 | **10** | ZAYIF | 12 | | — |
-| [joseignaciob16/BypassExtension](https://github.com/joseignaciob16/BypassExtension) |  | 2022-09-17 | **8** | ZAYIF | 0 | | — |
 | [mriot/bypass-uac-for-trusted-apps](https://github.com/mriot/bypass-uac-for-trusted-apps) | A script that allows trusted applications on your Windows PC to bypass the UAC prompt | 2024-11-03 | **8** | ZAYIF | 5 | | — |
-| [raulpe7eira/course-rocketseat-elixir](https://github.com/raulpe7eira/course-rocketseat-elixir) | ignite - trilha elixir from rocketseat by Rafael Camarda | 2024-02-18 | **8** | ZAYIF | 4 | | — |
-| [propellerhead410/Intercept53](https://github.com/propellerhead410/Intercept53) | Intercept53 is a Burp Suite extension that runs a built-in DNS spoofing server, redirecting all DNS queries to a user-defined IP. It’s especially usef | 2025-09-08 | **7** | ZAYIF | 10 | | — |
-| [4lph4shell/AlphaShell-Terminal-bash](https://github.com/4lph4shell/AlphaShell-Terminal-bash) | AlphaShell Host Terminal bash v7.4.7 grom | 2024-11-27 | **6** | ZAYIF | 2 | | — |
-| [Ocherokee/semantic-intent-scanner](https://github.com/Ocherokee/semantic-intent-scanner) | Semantic intent evaluation for agentic systems. Detects instruction-layer risks including authority laundering, consent bypass, concealed execution, a | 2026-10-10 | **6** | ZAYIF | 1 | | — |
 | [Solo-Central/v7](https://github.com/Solo-Central/v7) | Solo Central is a web based unblocked gaming site, designed to bypass school censorship, Solo Central is powered by Scramjet. | 2026-09-13 | **6** | ZAYIF | 3 | | — |
-| [transicle/discord-unblocked](https://github.com/transicle/discord-unblocked) | Entirely unblocked Discord access for managed or enrolled devices, like school Chromebooks. Using a headless ScramJet proxy server. | 2026-05-12 | **6** | ZAYIF | 3 | | — |
-| [calmaeromancerextol/DiscordFix](https://github.com/calmaeromancerextol/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [calmaeromancerextol/DiscordFix-Download](https://github.com/calmaeromancerextol/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [calmaeromancerextol/DiscordFix-Github](https://github.com/calmaeromancerextol/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-New](https://github.com/middlepyromancertrim/DiscordFix-New) | Версия 1.10.2 для Windows с настройками и стратегиями zapret для работы Discord и YouTube. В состав входят ручной запуск через BAT-скрипты и работа со | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-Update](https://github.com/middlepyromancertrim/DiscordFix-Update) | Обновлённая сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Доступны стратегии для ручного запуска и служебный сценарий `servic | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-Windows](https://github.com/middlepyromancertrim/DiscordFix-Windows) | DiscordFix для Windows на основе проекта zapret-discord-youtube 1.10.2. В релизе обновлены стратегии, IPSet и служебный сценарий; фактический результа | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordZapret-New](https://github.com/middlepyromancertrim/DiscordZapret-New) | Сборка DiscordZapret для Windows на основе zapret-discord-youtube 1.10.2. Проект содержит стратегии для Discord и YouTube, ручной запуск через `genera | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordZapret-Update](https://github.com/middlepyromancertrim/DiscordZapret-Update) | Версия 1.10.2 с конфигурациями zapret для ограниченного доступа к Discord и YouTube в Windows. Используйте подходящую стратегию из `general*.bat` или  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/zapret-discord-youtube](https://github.com/middlepyromancertrim/zapret-discord-youtube) | zapret-discord-youtube 1.10.2 для Windows — набор стратегий и BAT-скриптов для работы Discord и YouTube при ограничениях сетевого доступа. Предусмотре | 2026-09-16 | **4** | ZAYIF | 0 | | — |
 | [skynetcap/defi-geoblock-bypass](https://github.com/skynetcap/defi-geoblock-bypass) | A Chrome extension that helps you access Solana DeFi platforms from geo-blocked regions. | 2026-05-20 | **4** | ZAYIF | 0 | | — |
-| [Neaxic/VAC-INJECTOR](https://github.com/Neaxic/VAC-INJECTOR) | A cpp program that loads and injects DLL's downloaded from the web.. Bypasses VAC | 2021-09-04 | **3** | ZAYIF | 3 | | — |
 | [lustershoguncrypt/escape-from-tarkov-antisystem](https://github.com/lustershoguncrypt/escape-from-tarkov-antisystem) | Bypass hardware bans and safeguard your PC with a 100% free Escape from Tarkov HWID spoofer designed to override BattleEye detection. Safely disguise  | 2026-11-30 | **3** | ZAYIF | 2 | | — |
-| [mocasus/morvo](https://github.com/mocasus/morvo) | ⚡ Morvo — Custom Android Roblox Executor built from scratch. ARM64 native injection, Luau VM manipulation, Hyperion bypass. | 2026-07-20 | **3** | ZAYIF | 3 | | — |
 | [sumitverma02/BetterRenderDragon-v26.3x](https://github.com/sumitverma02/BetterRenderDragon-v26.3x) | # BetterRenderDragon - MC 1.26.45 🚀 Bypass RenderDragon to use custom shaders on Minecraft Bedrock 1.26.45! Manually compiled from source for 100% saf | 2026-09-04 | **3** | ZAYIF | 3 | | — |
 | [tdaron/Seby](https://github.com/tdaron/Seby) | Seby is a browser mod-menu to inject js scripts. Used to bypass chromebook protections | 2022-06-01 | **3** | ZAYIF | 1 | | — |
 
@@ -611,7 +529,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Raymon9/wow-raid-support](https://github.com/Raymon9/wow-raid-support) | WoW 2025 Hack Script Engine Teleport Bypass AntiCheat | 2025-06-16 | **33** | ZAYIF | 0 | | — |
 | [Rimovals2/openProjects](https://github.com/Rimovals2/openProjects) | Open Projects – World of Warcraft Server Development Hub  This repository contains a structured collection of projects focused on WoW server developme | 2025-11-09 | **33** | ZAYIF | 0 | | — |
 | [resl1337/wow-faction-bypass-bot](https://github.com/resl1337/wow-faction-bypass-bot) |  | ? | **24** | ZAYIF | 0 | | — |
-| [3ndos/AnticheatModule](https://github.com/3ndos/AnticheatModule) |  | ? | **23** | ZAYIF | 0 | | — |
 
 ## Space Cowboy Online
 
@@ -626,43 +543,23 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [anticheatsdev/-AntiHack----Anticheat-for-Minecraft](https://github.com/anticheatsdev/-AntiHack----Anticheat-for-Minecraft) | AntiHack is a fork of the very popular anti-hacking plugin, AntiCheat. After its discontinuation, many server administrators wished to have this plugi | 2021-06-20 | **42** | ORTA | 0 | | — |
 | [zZan54/BananaDropFarm](https://github.com/zZan54/BananaDropFarm) | Banana Drop Farm is a game cheat for game Banana. This mod menu can change the score in the game and bypass the idle bot check. | 2025-08-30 | **41** | ORTA | 40 | | — |
 | [SpyTYX/lint.ac](https://github.com/SpyTYX/lint.ac) | [DISCONTINUED] Lint - Advanced Roblox Anticheat designed to stop cheaters for free | 2023-07-25 | **37** | ZAYIF | 2 | | — |
-| [JDiscordBots/Me-e--bypasser](https://github.com/JDiscordBots/Me-e--bypasser) | This Discord Bot bypasses a premium feature of the Bot Mee6, so that you can use it for free. | 2026-11-10 | **36** | ORTA | 77 | | — |
-| [clementwzk/Mee6-Bypasser](https://github.com/clementwzk/Mee6-Bypasser) | A Discord Bot that allows you to use for free premium mee6's level role rewards. | 2023-11-10 | **36** | ORTA | 68 | | — |
 | [jasonlaubb/Matrix-AntiCheat](https://github.com/jasonlaubb/Matrix-AntiCheat) | The best minecraft bedrock anti cheat with strongest detection. It's a realm anticheat mainly. Discord:  https://discord.gg/CqZGXeRKPJ | 2026-03-05 | **36** | ORTA | 45 | | — |
-| [cagritaskn/SplitWire-Turkey](https://github.com/cagritaskn/SplitWire-Turkey) | SplitWire-Turkey, çeşitli yöntemlerle kısıt aşma aracı. | 2026-09-14 | **34** | ORTA | 739 | | — |
 | [chndlrx/vulnerability-disclosures](https://github.com/chndlrx/vulnerability-disclosures) | Public disclosures of software vulnerabilities discovered and responsibly reported by Chandler Johnson. Includes CVEs, technical writeups, and proof-o | 2026-08-10 | **34** | ZAYIF | 1 | | — |
-| [racpast/SNIBypassGUI](https://github.com/racpast/SNIBypassGUI) | 无需魔法，直连 GitHub、Pixiv、Telegram、Discord、GreasyFork 和 YouTube 等常用网站 \| 一个通过 Nginx 反向代理等实现绕过 SNI 阻断的工具 | 2026-11-01 | **34** | ORTA | 742 | | — |
 | [Nekx86/ExWDIT](https://github.com/Nekx86/ExWDIT) | Open-source C++20 / Dear ImGui digital forensics toolkit for static PE analysis, runtime behavior monitoring, explainable risk scoring and investigati | 2026-10-06 | **33** | ZAYIF | 2 | | — |
 | [firstordercorrelationsolartelescope713/HORNET-RAT](https://github.com/firstordercorrelationsolartelescope713/HORNET-RAT) | 🔍 Discover and analyze HORNET-RAT, a .NET-based remote access Trojan designed for educational purposes in cyber espionage and malware research. | 2025-11-14 | **33** | ZAYIF | 1 | | — |
 | [taps100/minecraft-cheat2025](https://github.com/taps100/minecraft-cheat2025) | This repository contains cheat codes and hacks for the popular game Minecraft. Explore various cheats to enhance your gameplay experience and discover | 2025-01-04 | **33** | ZAYIF | 0 | | — |
 | [waris123451/minecraft-cheat2025](https://github.com/waris123451/minecraft-cheat2025) | This repository contains cheat codes and hacks for the popular game Minecraft. Explore various cheats to enhance your gameplay experience and discover | 2024-12-30 | **33** | ZAYIF | 0 | | — |
 | [yaahooiri/minecraft-cheat2025](https://github.com/yaahooiri/minecraft-cheat2025) | This repository contains cheat codes and hacks for the popular game Minecraft. Explore various cheats to enhance your gameplay experience and discover | 2025-01-04 | **33** | ZAYIF | 0 | | — |
-| [Define-Raphael/Discord-Nitro-Sniper-2026-Open-Source](https://github.com/Define-Raphael/Discord-Nitro-Sniper-2026-Open-Source) | Dominate Discord in 2026 using our free Discord Nitro Sniper. Features advanced aimbot, triggerbot, radar hack and ESP. Completely external and VAC/an | 2026-07-15 | **30** | ORTA | 0 | | — |
-| [imAETHER/AI-CaptchaSolver](https://github.com/imAETHER/AI-CaptchaSolver) | Mainly for use against Wickbot's visual captchas | 2023-06-16 | **30** | ORTA | 29 | | — |
 | [snirdahan/sdr-anticheat-fivem](https://github.com/snirdahan/sdr-anticheat-fivem) | Advanced FiveM anti-cheat resource. Detects speed hacks, god mode, teleport, aimbot, mod menus, resource injection, damage hacks, entity spam and more | 2026-03-23 | **30** | ORTA | 0 | | — |
-| [efoh/Roblox-multi-tool](https://github.com/efoh/Roblox-multi-tool) | Favorite Assets Botter, Group Joiner, Friend Request Spammer, Decal Botter | 2026-04-05 | **29** | ZAYIF | 18 | | — |
 | [luvmad/VANITY-ANTICHEAT-Discontinued-](https://github.com/luvmad/VANITY-ANTICHEAT-Discontinued-) | ℹ️ About VANITY-ANTICHEAT  /  - Real-Time Cheat Detection / Optimized Performance /Comprehensive Logging / Constant Updates / For ROBLOX | 2025-06-28 | **29** | ZAYIF | 11 | | — |
-| [mmarting/unwaf](https://github.com/mmarting/unwaf) | Unwaf is a Go tool designed to help identify WAF bypasses using passive techniques. It automates the process of discovering the real origin IP behind  | 2026-02-22 | **29** | ZAYIF | 197 | | — |
-| [Comiclyy/AmethystClient](https://github.com/Comiclyy/AmethystClient) | Minecraft hacked client for Hypixel, Mineplex, Minemen and other servers Built in configs for Hypixel Bedwars, Hypixel Skywars And anything from Cakew | 2023-02-04 | **28** | ZAYIF | 5 | | — |
-| [FatSwedishCoding/MakkieDiscordBot](https://github.com/FatSwedishCoding/MakkieDiscordBot) | a Discord bot that monitor Fivem servers. | 2021-10-17 | **28** | ZAYIF | 5 | | — |
 | [Nyu-x/valorant-injector-2026](https://github.com/Nyu-x/valorant-injector-2026) | Inject undetected cheat DLLs into Valorant with kernel-level bypass for Vanguard protection. | 2026-10-14 | **28** | ZAYIF | 2 | | — |
-| [oSumAtrIX/BetterDiscordPlugins](https://github.com/oSumAtrIX/BetterDiscordPlugins) | 🔥 My collection of Discord plugins for BetterDiscord, the Discord enhancement project | 2024-05-18 | **28** | ZAYIF | 163 | | — |
 | [realTristan/Versa](https://github.com/realTristan/Versa) | Tournament Anti-Cheat as an Alternative to MOSS | 2022-12-28 | **28** | ZAYIF | 7 | | — |
 | [sevcator/zapret-pocket](https://github.com/sevcator/zapret-pocket) | ⚡ Bypass censorship via zapret on rooted Android devices | 2026-11-21 | **28** | ZAYIF | 161 | | — |
-| [EndermanPC/Noi-Tu](https://github.com/EndermanPC/Noi-Tu) | Discord bot for Vietnamese Word Connect game. | 2025-11-05 | **27** | ZAYIF | 3 | | — |
-| [PeteZah-Games/PeteZahGames](https://github.com/PeteZah-Games/PeteZahGames) | Official repo for PeteZah Games. Please star if you fork! | 2026-11-17 | **27** | ZAYIF | 123 | | — |
 | [danik4985/bd-chatfilterbypass](https://github.com/danik4985/bd-chatfilterbypass) | Bypass discord chat filter bots with ease and elegance! | 2021-10-21 | **27** | ZAYIF | 3 | | — |
 | [wcd6/RiskEngine-JS](https://github.com/wcd6/RiskEngine-JS) | RiskEngine-JS is a behavior-based anti-abuse and anti-cheat engine for JavaScript. It analyzes user activity patterns using statistical and anomaly de | 2026-01-03 | **27** | ZAYIF | 27 | | — |
-| [Rismose/shortlink-bot](https://github.com/Rismose/shortlink-bot) | A discord bot to reveal what's behind the shortlink. | 2021-04-12 | **26** | ZAYIF | 14 | | — |
-| [SirWorldBanYT/Bot-Crash](https://github.com/SirWorldBanYT/Bot-Crash) | Bot para probar la protección de tu servidor de minecraft | 2022-03-20 | **26** | ZAYIF | 9 | | — |
 | [baum1810/file-upload-bypass](https://github.com/baum1810/file-upload-bypass) | a simple bypass for the file upload limit for discord | 2021-11-08 | **26** | ZAYIF | 14 | | — |
-| [kaelyx-dev/BlacklistedWordsBot](https://github.com/kaelyx-dev/BlacklistedWordsBot) | BWB is a Discord bot for handling auto moderation of words in a blacklist and then deleting them. Now with Machine Learning to understand message inte | 2023-03-13 | **26** | ZAYIF | 11 | | — |
-| [polexss/xionshield-bot](https://github.com/polexss/xionshield-bot) | Fast, dependency-free Discord bot for XionShield AC running inside your FiveM server: bans, screenshots, player panel, permissions, ban feed, role syn | 2026-11-18 | **26** | ZAYIF | 1 | | — |
-| [rishi058/TeraBox-Video-Downloader](https://github.com/rishi058/TeraBox-Video-Downloader) | Telegram Bot to download Terabox video from URL. No need of Terabox Premium. Only need cookies from ordinary accounts | 2026-11-28 | **26** | ZAYIF | 14 | | — |
 | [Telegram-Bypass/amazon-otp](https://github.com/Telegram-Bypass/amazon-otp) | https://t.me/Man22643 | 2023-05-30 | **25** | ZAYIF | 5 | | — |
 | [konpep-dev/Aether-ac-for-fivem](https://github.com/konpep-dev/Aether-ac-for-fivem) | 🛡️ Advanced FiveM Anticheat & Admin Panel - Noclip, Godmode, Aimbot detection with screenshot evidence & Discord integration | 2026-03-06 | **25** | ZAYIF | 0 | | — |
-| [michaels429/Discord-IP-Resolver-2026](https://github.com/michaels429/Discord-IP-Resolver-2026) | Unlock the full potential with Discord Ip Resolver. This cheat provides ESP, aimbot, and more, all while remaining completely invisible to anti-cheat  | 2026-07-15 | **25** | ZAYIF | 0 | | — |
-| [FiveBot-ai/fivem-bridge-examples](https://github.com/FiveBot-ai/fivem-bridge-examples) | Lua examples that plug your own framework, inventory, store, dispatch and admin menu into FiveBot on FiveM. Works alongside ESX, QBCore, Qbox, ox_core | 2026-11-13 | **24** | ZAYIF | 0 | | — |
 | [Telegram-Bypass/bot-otp](https://github.com/Telegram-Bypass/bot-otp) | https://t.me/Man22643 | 2023-05-30 | **24** | ZAYIF | 5 | | — |
 | [Telegram-Bypass/bypassbot](https://github.com/Telegram-Bypass/bypassbot) | https://t.me/Man22643 | 2023-05-30 | **24** | ZAYIF | 4 | | — |
 | [bartekl1/discord-wordle-anticheat](https://github.com/bartekl1/discord-wordle-anticheat) | 🤖 Anti-cheat bot for Wordle activity in Discord | 2025-11-30 | **24** | ZAYIF | 0 | | — |
@@ -676,18 +573,14 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Alaqmar-morawala/Vulnerability-Analysis-of-a-Mobile-Monetization-Platform](https://github.com/Alaqmar-morawala/Vulnerability-Analysis-of-a-Mobile-Monetization-Platform) | Security analysis of a mobile offerwall app, resulting in the discovery of two chained IDORs. The primary exploit forges reward events to Tenjin's att | 2025-09-16 | **22** | ZAYIF | 2 | | — |
 | [GyroGamesCom/HaloTheMasterChiefCollection_DualInput](https://github.com/GyroGamesCom/HaloTheMasterChiefCollection_DualInput) | Gyro + gamepad at the same time in Halo: The Master Chief Collection. Gyro as native linear mouse look, gamepad prompts stay. OFFLINE ONLY - do not us | 2026-11-01 | **22** | ZAYIF | 1 | | — |
 | [LegendXD221/BypassX-Api-Bot](https://github.com/LegendXD221/BypassX-Api-Bot) | The official BypassX Discord bot — bypass gated links with one command. Components V2 · auto-bypass channels · Mobile/PC copy buttons. | 2026-11-14 | **22** | ZAYIF | 1 | | — |
-| [SnepCnep/ikcheatniet](https://github.com/SnepCnep/ikcheatniet) | FiveM Cheater Lookup using discord ids. | 2025-08-19 | **22** | ZAYIF | 2 | | — |
 | [Telegram-Bypass/bank-otp](https://github.com/Telegram-Bypass/bank-otp) | https://t.me/Man22643 | 2023-05-30 | **22** | ZAYIF | 2 | | — |
 | [Telegram-Bypass/sms-bot](https://github.com/Telegram-Bypass/sms-bot) | https://t.me/Man22643 | 2023-05-30 | **22** | ZAYIF | 1 | | — |
 | [Telegram-Bypass/telgram-otp](https://github.com/Telegram-Bypass/telgram-otp) | https://t.me/Man22643 | 2023-05-30 | **22** | ZAYIF | 1 | | — |
 | [candied-apple/screenshot-anticheat](https://github.com/candied-apple/screenshot-anticheat) | This is a sample anti cheat script that takes screenshot every 30 seconds and sent it to a discord channel. | 2023-04-23 | **22** | ZAYIF | 1 | | — |
 | [impumpy123/gameing-anti-cheat](https://github.com/impumpy123/gameing-anti-cheat) | gaming anti cheat is the best anti cheat out their | 2022-10-13 | **22** | ZAYIF | 1 | | — |
-| [matiaspalmac/dei_security_scanner](https://github.com/matiaspalmac/dei_security_scanner) | Runtime backdoor and malware scanner for FiveM servers. Live detection, file integrity and resource blocking. | 2026-09-04 | **22** | ZAYIF | 2 | | — |
 | [nbsrre/Bot-bypass-otp](https://github.com/nbsrre/Bot-bypass-otp) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 2 | | — |
-| [nbsrre/OTP-](https://github.com/nbsrre/OTP-) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 1 | | — |
 | [nbsrre/bot-otp-bypass](https://github.com/nbsrre/bot-otp-bypass) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 1 | | — |
 | [nbsrre/bypass-otp](https://github.com/nbsrre/bypass-otp) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 3 | | — |
-| [nbsrre/otp-bot](https://github.com/nbsrre/otp-bot) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 1 | | — |
 | [oiupoyt/AntiOpAbuse](https://github.com/oiupoyt/AntiOpAbuse) | minecraft server anticheat that streams your console to a discord webhook in real time. masks pm contents and join ips, flags creative-mode inventory  | 2026-03-21 | **22** | ZAYIF | 2 | | — |
 | [quardianwolf/PunchThrough-MacOS](https://github.com/quardianwolf/PunchThrough-MacOS) | A native macOS menu bar application for managing DPI (Deep Packet Inspection) bypass tools. | 2026-11-18 | **22** | ZAYIF | 11 | | — |
 | [rpiledefrance0-arch/MTX-AC-V.1](https://github.com/rpiledefrance0-arch/MTX-AC-V.1) | 🛡️ MTX AC – Anti-Cheat FiveM  Protégez votre serveur avec 12 systèmes de détection : Anti GodMode, NoClip, Teleport, SpeedHack, Injecteurs, Spoofer, a | 2026-10-23 | **22** | ZAYIF | 0 | | — |
@@ -696,11 +589,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [SinanCakar/asa-log-agent](https://github.com/SinanCakar/asa-log-agent) | Anti-cheat-safe screen-OCR agent that reads the ARK: Survival Ascended in-game tribe log and forwards events to a Discord bot over HTTPS. | 2026-06-20 | **21** | ZAYIF | 0 | | — |
 | [adityamastwal/Anti-Cheat-Game-Monitor](https://github.com/adityamastwal/Anti-Cheat-Game-Monitor) | A real-time anti-cheat detection system with a Java backend game engine, REST API, and live browser dashboard — featuring manual and bot players, phys | 2026-05-12 | **21** | ZAYIF | 0 | | — |
 | [aymanreda56/Cisco-PT-login-bypass](https://github.com/aymanreda56/Cisco-PT-login-bypass) | This is a patch script that bypasses Cisco Packet Tracer login screen. Run the script once and open Cisco PT then simply close the login window withou | 2026-10-22 | **21** | ZAYIF | 0 | | — |
-| [nguyentandung123/Proximity-Fusion-Hub](https://github.com/nguyentandung123/Proximity-Fusion-Hub) | Proximity 2026: Unified Next-Gen Proxy Stack Merging Happ, TG Proxy, Cloudflare WARP, and ZPRTX | 2026-12-02 | **21** | ZAYIF | 70 | | — |
-| [shubaomi/timehacker](https://github.com/shubaomi/timehacker) | Time Hacker is a mobile-first timing game: stop the chamber at exactly `10.000` seconds, or discover one of 20 hidden rituals that transparently slow  | 2026-10-10 | **21** | ZAYIF | 0 | | — |
 | [Abdelhamid04/Anti-Cheat-Custom-GTA](https://github.com/Abdelhamid04/Anti-Cheat-Custom-GTA) | WinForms (.NET Framework 4.8.1) moderation and anti-cheat utility for SAMP/NewLife RP with Discord-based authorization and update workflows. | 2026-03-05 | **20** | ZAYIF | 0 | | — |
 | [CostinCJ/TunesLayer](https://github.com/CostinCJ/TunesLayer) | Gaming music overlay for Windows — anti-cheat-safe, zero-login media control (Spotify, Apple Music, YouTube Music & more) with global hotkeys, themes, | 2026-09-28 | **20** | ZAYIF | 0 | | — |
-| [DougTrier/Trier_Fantasy_Football](https://github.com/DougTrier/Trier_Fantasy_Football) | Local-first, peer-to-peer fantasy football for Windows. No cloud, no accounts, no subscriptions. LAN discovery, signed peers and game-day anti-cheat. | 2026-12-07 | **20** | ZAYIF | 0 | | — |
 | [Miiraak/CiscoPacketTracerLoginBypass](https://github.com/Miiraak/CiscoPacketTracerLoginBypass) | Batch file for permanent bypass Cisco Packet Tracer login. | 2026-11-14 | **20** | ZAYIF | 8 | | — |
 | [NetVar1337/apex-anticheat-lab](https://github.com/NetVar1337/apex-anticheat-lab) | FPS anti-cheat lab: runnable synthetic fixture, explainable aim scoring, match-integrity SQL. Not a live detection system. | 2026-11-18 | **20** | ZAYIF | 0 | | — |
 | [RevolutionTR/keenetic-zapret2-manager](https://github.com/RevolutionTR/keenetic-zapret2-manager) | Advanced Zapret2 manager for Keenetic routers (OpenWrt/Entware). Bypass DPI restrictions (Discord, Roblox, Kick, Wattpad, Mullvad and more) with smart | 2026-11-19 | **20** | ZAYIF | 78 | | — |
@@ -708,363 +598,46 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [SakuraKoi/CPSCounter](https://github.com/SakuraKoi/CPSCounter) | CPS counter with overage warning | 2021-01-26 | **20** | ZAYIF | 0 | | — |
 | [Telegram-Bypass/discord-otp](https://github.com/Telegram-Bypass/discord-otp) | https://bot-otp.com | 2023-05-30 | **20** | ZAYIF | 0 | | — |
 | [banyourself/CSGO-KevAC](https://github.com/banyourself/CSGO-KevAC) | Server-side anti-cheat for CS:GO. ~45 detectors, reviewable ban queue, scoped whitelist. SourceMod plugin. | 2026-08-20 | **20** | ZAYIF | 0 | | — |
-| [bunnyyxtan/Fraud-IQ](https://github.com/bunnyyxtan/Fraud-IQ) | A fast daily scam-spotting game that trains users to distinguish real messages from fraud under time pressure, with anti-cheat scoring and replayable  | 2026-08-13 | **20** | ZAYIF | 0 | | — |
 | [cognis-digital/cheatsense](https://github.com/cognis-digital/cheatsense) | Anti-cheat telemetry analyzer that ingests game session logs and flags statistically anomalous input/aim/movement signatures with explainable per-flag | 2026-06-30 | **20** | ZAYIF | 0 | | — |
 | [deblauwemeldkamer/DBMK-Anticheat](https://github.com/deblauwemeldkamer/DBMK-Anticheat) | FiveM anti-cheat platform: webdashboard met live detecties, bans, resource-updates, Stripe-licenties, Supabase (multi-tenant RLS) en Discord-login — d | 2026-06-04 | **20** | ZAYIF | 0 | | — |
-| [hugsband/BearKingdomGuard](https://github.com/hugsband/BearKingdomGuard) | Server-side integrity checks for Valheim dedicated servers: catches imported characters, cheated or off-server gear, and non-admin world-rule changes, | 2026-09-14 | **20** | ZAYIF | 0 | | — |
 | [infiSTAR/Versa-Anti-Cheat](https://github.com/infiSTAR/Versa-Anti-Cheat) | Versa Anti Cheat is an advanced gaming anti cheat that makes your life easier by integrating discord Web Hooks into the program. The program tracks ke | 2021-07-31 | **20** | ZAYIF | 1 | | — |
 | [injectionmethod/A.L.A.N](https://github.com/injectionmethod/A.L.A.N) | A OpenAI Chatbot for discord, allows for character customization and NRAF bypass | 2024-08-16 | **20** | ZAYIF | 0 | | — |
-| [klaymm/zapret-guide](https://github.com/klaymm/zapret-guide) | Полный гайд по zapret: обход блокировок Discord, YouTube, игр и сервисов. Установка, стратегии, решение частых проблем. | 2026-12-01 | **20** | ZAYIF | 71 | | — |
-| [nanasjsjs216-glitch/daily-sleuth-id](https://github.com/nanasjsjs216-glitch/daily-sleuth-id) | Daily Sleuth — a new mystery every day. A daily deduction game for Reddit (Devvit Web): 14 hand-written cases, server-side anti-cheat judging, scoring | 2026-12-07 | **20** | ZAYIF | 0 | | — |
-| [nbsrre/BOT](https://github.com/nbsrre/BOT) | https://t.me/bypassbot_help_bot | 2022-08-01 | **20** | ZAYIF | 0 | | — |
-| [nbsrre/Otp](https://github.com/nbsrre/Otp) | https://t.me/bypassbot_help_bot | 2022-08-01 | **20** | ZAYIF | 0 | | — |
-| [nbsrre/bypassbot](https://github.com/nbsrre/bypassbot) | https://t.me/bypassbot_help_bot | 2022-08-01 | **20** | ZAYIF | 0 | | — |
-| [securox-inspect/.github](https://github.com/securox-inspect/.github) | SecuroX Inspect – offizielle Profilseite und Produktübersicht. | 2026-11-16 | **20** | ZAYIF | 0 | | — |
-| [securox-inspect/inspect-fivem-security-discord-integration](https://github.com/securox-inspect/inspect-fivem-security-discord-integration) | Modulares FiveM-Sicherheitssystem mit Ingame-Adminboard, Prüf-Sperren, Erkennungen und optionaler Discord-Verwaltung. \| EN: INSPECT FiveM Security &  | 2026-11-08 | **20** | ZAYIF | 0 | | — |
 | [serhiomaserati/base-blast](https://github.com/serhiomaserati/base-blast) | Neon twin-stick arena survival shooter as a Base mini app - onchain leaderboard with server-verified, anti-cheat scores (EIP-712) and gasless submissi | 2026-11-18 | **20** | ZAYIF | 0 | | — |
-| [sh4den/Hawkish-Eyes-NoDualHook](https://github.com/sh4den/Hawkish-Eyes-NoDualHook) | Ethical Hacking Tool \| Powerfull Tokens Grabber / Stealer Discord, Steal: Browsers Passwords & Cookies, Window Info, Files Sniper, Wallet, Minecraft  | 2026-07-06 | **20** | ZAYIF | 36 | | — |
-| [zhoug3415-prog/ClientGuard](https://github.com/zhoug3415-prog/ClientGuard) | Paper 1.21.11 客戶端檢測與伺服器管理外掛：SQLite、Discord Webhook、統計、備份與 Audit Log | 2026-11-14 | **20** | ZAYIF | 0 | | — |
-| [Darcolosse/mcdasnake](https://github.com/Darcolosse/mcdasnake) | McDaSnake is a real-time multiplayer Snake game with live scoring. Built with Node.js/Express (backend) and Vue 3 (frontend), it uses WebSocket for sm | 2025-12-20 | **19** | ZAYIF | 3 | | — |
-| [PuneetkumarHegde/Bubbleshooter](https://github.com/PuneetkumarHegde/Bubbleshooter) | Bubble Blast Adventure — Full-Stack Bubble Shooter Game with React 19, Phaser 3, Node.js, Express, MongoDB, and Anti-Cheat Score Verification | 2026-11-06 | **19** | ZAYIF | 1 | | — |
 | [dxkku/twitch-drop-farm-v1](https://github.com/dxkku/twitch-drop-farm-v1) | Twitch drop farming bot v1 (legacy) — Discord-controlled, multi-account, Kasada bypass. Built by dxkku and Claude :3. | 2026-09-25 | **19** | ZAYIF | 1 | | — |
 | [sunnysharma4002/bgmi-bypass](https://github.com/sunnysharma4002/bgmi-bypass) | 🎮 BGMI Bypass — A C++-based BGMI utility featuring ImGui UI, ADB integration, memory utilities, KeyAuth authentication, Discord RPC, and configurable  | 2024-02-14 | **19** | ZAYIF | 3 | | — |
 | [GabinCleaver/Block_ByPass](https://github.com/GabinCleaver/Block_ByPass) | ✨ Un court code qui permet ByPass quand on a bloqué quelqu'un sur discord en Python par moi, et en français. | 2021-06-09 | **18** | ZAYIF | 3 | | — |
-| [I-Skid/web-stealer](https://github.com/I-Skid/web-stealer) | javascript discord token logger (web) | 2024-02-17 | **18** | ZAYIF | 62 | | — |
-| [cynergic/cyn-grabber](https://github.com/cynergic/cyn-grabber) | 🌟 [New Chrome Cookies ] AVM-Tools - Advanced Browser Forensics & Data Recovery Framework. Features: Credential Extraction (Passwords, Cookies, Autofil | 2026-09-18 | **18** | ZAYIF | 56 | | — |
 | [daddymai22/Meccha-Chameleon-Cheats](https://github.com/daddymai22/Meccha-Chameleon-Cheats) | i made my own cheats because i hate people who make humans pay for cheats for a game with no anticheat. therefore this cheat will be free and free-use | 2026-06-21 | **18** | ZAYIF | 0 | | — |
 | [oSumAtrIX/nitro-bypass](https://github.com/oSumAtrIX/nitro-bypass) | 🔋  Powercord plugin to send any emote and screen share in high quality without Discord Nitro | 2022-06-29 | **18** | ZAYIF | 50 | | — |
-| [3mirzenci/replay-recorder](https://github.com/3mirzenci/replay-recorder) | Lightweight instant-replay recorder for Windows: separate game/mic tracks, one-click Discord export under the size limit, anti-cheat safe, in-app upda | 2026-11-19 | **17** | ZAYIF | 0 | | — |
 | [AVauraTech/Jungle-Jumble-Arena](https://github.com/AVauraTech/Jungle-Jumble-Arena) | Real-time multiplayer memory card game with server-authoritative anti-cheat, adaptive AI opponents using the Ebbinghaus forgetting curve, Elo-ranked P | 2026-10-04 | **17** | ZAYIF | 0 | | — |
 | [Anjaya-PureFrame/project-alpha-gamemode](https://github.com/Anjaya-PureFrame/project-alpha-gamemode) | A SA-MP roleplay gamemode developed in Pawn, featuring Discord UCP integration, dynamic world systems, anti-cheat, custom mapping, and interactive gam | 2026-11-17 | **17** | ZAYIF | 0 | | — |
 | [Hector-Santos/Desafio-eKaizen](https://github.com/Hector-Santos/Desafio-eKaizen) | Full-stack eKaizen Clicker game with React/Vite frontend, NestJS backend, real-time metrics, ranking, and anti-cheat score validation. | 2026-04-30 | **17** | ZAYIF | 0 | | — |
 | [MountainV/wireguard](https://github.com/MountainV/wireguard) | WireGuard is a self-contained FiveM anticheat inspired by FiveGuard. It bundles real-time client detections, server-side enforcement, a trust-score sy | 2026-10-31 | **17** | ZAYIF | 0 | | — |
-| [Pixiter7/TypeRace_Multiplayer](https://github.com/Pixiter7/TypeRace_Multiplayer) | A typing multiplayer game, with matchmaking lobbies, live progress bars and WPM tracks for every racer, server-side WPM/accuracy scoring, anti-cheat v | 2026-10-04 | **17** | ZAYIF | 0 | | — |
 | [ProtonExp/Anti-cheat](https://github.com/ProtonExp/Anti-cheat) | An anti-cheat for Typing Game with scoreboard | 2022-11-11 | **17** | ZAYIF | 0 | | — |
-| [QshieldPad/Reflexa](https://github.com/QshieldPad/Reflexa) | **Reflexa** is a skill-based Web3 Play-to-Earn game engine where players earn rewards by proving real abilities, not grinding or chance. It uses a Nod | 2026-02-01 | **17** | ZAYIF | 0 | | — |
-| [ShaheemJ/MTTypeTestingGame](https://github.com/ShaheemJ/MTTypeTestingGame) | Real-time terminal typing-speed game in C: a multithreaded sockets server handles dozens of players concurrently, streams keystrokes for live WPM/accu | 2025-05-17 | **17** | ZAYIF | 0 | | — |
-| [SkyAlumny/fortnite-launcher-for-og-servers](https://github.com/SkyAlumny/fortnite-launcher-for-og-servers) | A Fortnite Launcher that is made to Launch any Fortnite Version and connect to lobby backend server with Account Login, Build Download, Injector, UI,  | 2026-08-19 | **17** | ZAYIF | 44 | | — |
-| [SuperSonnix71/Xnake](https://github.com/SuperSonnix71/Xnake) | A modern browser-based Snake game with player registration, persistent scores, global leaderboards, and a comprehensive anti-cheat system powered by a | 2026-02-17 | **17** | ZAYIF | 0 | | — |
 | [TeuzinhoWDDC/CODM-English-Patch](https://github.com/TeuzinhoWDDC/CODM-English-Patch) | DISCONTINUED — final unofficial CODM China English UI patch v0.3. It modifies game files and may trigger anti-cheat sanctions, including an account ba | 2026-10-17 | **17** | ZAYIF | 0 | | — |
 | [WNZX1/VACErrorInstaFixer](https://github.com/WNZX1/VACErrorInstaFixer) | A very simple batch file which helps fix the Valve Anti-Cheat error message, "Disconnected by VAC: You cannot play on secured servers". Which can be c | 2023-04-11 | **17** | ZAYIF | 0 | | — |
-| [adahra/swarm-battle-royale](https://github.com/adahra/swarm-battle-royale) | A single-file UDP P2P multiplayer game with pygame rendering. Features host migration, STUN public IP discovery, anti-cheat movement validation, and a | 2026-10-08 | **17** | ZAYIF | 0 | | — |
 | [ascogo/Ai-detector-in-go-game](https://github.com/ascogo/Ai-detector-in-go-game) | i am a student trying to create an anti-cheat for go game using leela zero and i need help. | 2021-04-08 | **17** | ZAYIF | 0 | | — |
 | [codestudiogames/DemonWarden](https://github.com/codestudiogames/DemonWarden) | Real-time anti-cheat and anti-tampering system for DemonEngine — protecting game integrity through runtime memory monitoring, process validation, and  | 2026-07-19 | **17** | ZAYIF | 0 | | — |
 | [debojyoti-dev/Reflexa](https://github.com/debojyoti-dev/Reflexa) | Skill-based Web3 play-to-earn game engine with deterministic scoring, anti-cheat validation, and cryptographically verified rewards on Avalanche. | 2026-07-06 | **17** | ZAYIF | 0 | | — |
-| [dindi00/dialed-color-autosolver](https://github.com/dindi00/dialed-color-autosolver) | A JavaScript automation script for the Dialed color memory game. Achieves a perfect 50.0 score by injecting target HSB values directly into the game s | 2026-02-21 | **17** | ZAYIF | 0 | | — |
-| [furiouscommentary/TypeBrawl](https://github.com/furiouscommentary/TypeBrawl) | A real-time multiplayer typing battle game inspired by MonkeyType, featuring low-latency WebSocket synchronization, a live leaderboard, and anti-cheat | 2025-03-28 | **17** | ZAYIF | 0 | | — |
-| [gigbh/d-process](https://github.com/gigbh/d-process) | d-process (Decoy-Process) is a very simple and lightweight tool for creating fake processes in Linux with any extension and name. It allows you to byp | 2026-08-05 | **17** | ZAYIF | 0 | | — |
 | [ginjaninja78/holiday-bingo-react](https://github.com/ginjaninja78/holiday-bingo-react) | React based holiday bingo game with card generation, auto-scoring, anti-cheat | 2025-12-21 | **17** | ZAYIF | 0 | | — |
-| [gmh5225/PUBG_Data_analysis](https://github.com/gmh5225/PUBG_Data_analysis) | PUBG, a popular online game, is a goldmine for data analysis. Players' actions provide insights into strategies, trends, and esports talent scouting.  | 2023-09-22 | **17** | ZAYIF | 0 | | — |
 | [keganscott/Crosshair-Forge](https://github.com/keganscott/Crosshair-Forge) | Gaming Crosshair (Bypass Anti-Cheat) | 2026-10-17 | **17** | ZAYIF | 0 | | — |
 | [malafeevdima/stop-windivert](https://github.com/malafeevdima/stop-windivert) | Tool to unload WinDivert.sys, close Discord, DiscordFix and zapret. Resolves Ricochet anti-cheat conflict in Call of Duty. Portable, no install, run a | 2026-04-12 | **17** | ZAYIF | 0 | | — |
-| [matorverse/QuizzAttacc](https://github.com/matorverse/QuizzAttacc) | QuizzAttacc - Real-Time 1v1 Quiz Battle Platform  Production-grade multiplayer trivia game built with Supabase, React & TypeScript. Features server-au | 2026-12-05 | **17** | ZAYIF | 0 | | — |
 | [mursilmateen/FPS-Games-Anti-Cheat-System](https://github.com/mursilmateen/FPS-Games-Anti-Cheat-System) | Anti-Cheat system for FPS Games which basically analyze the player profile and its stats on which it gives their Legit Score. | 2025-09-17 | **17** | ZAYIF | 0 | | — |
 | [petrochen/azul-score](https://github.com/petrochen/azul-score) | Azul board game companion: round-by-round score keeping and anti-cheat verification via exact min/max combinatorics — azul.petrochenko.info | 2026-07-22 | **17** | ZAYIF | 0 | | — |
-| [ratnesh2507/typing-app-backend](https://github.com/ratnesh2507/typing-app-backend) | The backend for a real-time multiplayer typing game, powered by Node.js, Express, and Socket.IO. Handles room management, random text generation, race | 2026-01-21 | **17** | ZAYIF | 0 | | — |
-| [sudo-rm-rf2023/sudo-rm-rf](https://github.com/sudo-rm-rf2023/sudo-rm-rf) | An online rendition of the classic Chrome Dino game, enhanced with a competitive leaderboard. Built on an open-source foundation, our adaptation inclu | 2023-11-03 | **17** | ZAYIF | 0 | | — |
-| [InertiaInvestor/zapret-discord-youtube](https://github.com/InertiaInvestor/zapret-discord-youtube) | Версия 1.10.2 zapret-discord-youtube для Windows с ручным запуском стратегий и режимом работы через службу. Используйте инструкции проекта и учитывайт | 2026-09-16 | **16** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/zapret-discord-youtube-2026](https://github.com/ViceDemolisherRegard/zapret-discord-youtube-2026) | Версия 1.10.2 проекта zapret-discord-youtube для Windows. Скачайте архив, распакуйте его и запустите `DiscordFix.exe` от имени администратора; перед и | 2026-09-17 | **16** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-Update](https://github.com/endbisonappraise/DiscordFix-Update) | Обновлённые конфигурации и стратегии для Discord и YouTube в Windows. Используйте подходящий `general*.bat`, учитывая зависимость результата от сети и | 2026-09-15 | **16** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordObhod-New](https://github.com/portalconductorvault/DiscordObhod-New) | Инструменты для работы Discord и YouTube в Windows при ограничениях доступа. Версия 1.10.2 содержит обновления стратегий, IPSet и `service.bat`; перед | 2026-09-17 | **16** | ZAYIF | 0 | | — |
 | [Xprogrammer777/DISCORD-BAD-WORD-BYPASS-2022](https://github.com/Xprogrammer777/DISCORD-BAD-WORD-BYPASS-2022) | (EDUCATIONAL PURPOSES ONLY) bypass discord blacklisted words. | 2023-04-27 | **14** | ZAYIF | 10 | | — |
 | [lavalo-hub/RBY-ZAPRET](https://github.com/lavalo-hub/RBY-ZAPRET) | RBY Bypass — скрипт для обхода DPI (Deep Packet Inspection) на основе zapret.     Работает с YouTube, Discord, Twitch, Reddit, X (Twitter), Roblox и д | 2026-03-27 | **13** | ZAYIF | 0 | | — |
 | [lavalo-hub/ryb-zapret-1.1.1.1](https://github.com/lavalo-hub/ryb-zapret-1.1.1.1) | RBY Bypass — скрипт для обхода DPI (Deep Packet Inspection) на основе zapret. Работает с YouTube, Discord, Twitch, Reddit, X (Twitter), Roblox и други | 2026-03-27 | **13** | ZAYIF | 0 | | — |
-| [PeteZah-Games/PeteZahStatic](https://github.com/PeteZah-Games/PeteZahStatic) | Official repo for PeteZah Games Static.  Please star if you fork! | 2025-08-31 | **12** | ZAYIF | 17 | | — |
 | [mbadanoiu/CVE-2023-49964](https://github.com/mbadanoiu/CVE-2023-49964) | CVE-2023-49964: FreeMarker Server-Side Template Injection in Alfresco | 2023-12-09 | **12** | GÜRÜLTÜ/İLGİSİZ | 6 | | — |
-| [shprttx/Proximity](https://github.com/shprttx/Proximity) | Объединяет под одним капотом технологии Happ, TG Proxy, Cloudflare WARP и ZPRTX. | 2026-11-23 | **11** | ZAYIF | 11 | | — |
-| [Altify-Development/Premium-Spotify-Account-Generator-Python-2023](https://github.com/Altify-Development/Premium-Spotify-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-19 | **10** | ZAYIF | 3 | | — |
-| [DEX-1101/discord-game-spoofer](https://github.com/DEX-1101/discord-game-spoofer) | A tool to change the discord game activity to any game you want without needing to download or play it directly. Can be used to completed discord ques | 2025-12-05 | **10** | ZAYIF | 4 | | — |
-| [Eld3rly/BetterNSFWBypass](https://github.com/Eld3rly/BetterNSFWBypass) | Plugin that bypasses age verification for NSFW channels. | 2022-02-16 | **10** | ZAYIF | 14 | | — |
 | [ardabada/telegram-passcode-bypass](https://github.com/ardabada/telegram-passcode-bypass) | Passcode widget bypass for Telegram Desktop | 2022-09-21 | **10** | ZAYIF | 13 | | — |
 | [bunsen69/discordTokenLogin](https://github.com/bunsen69/discordTokenLogin) | Bypass discord USER:PASS with or without MFA at login using the account owners account token. | 2020-08-14 | **10** | ZAYIF | 11 | | — |
-| [maxheilmann/discord-alt-token-generator](https://github.com/maxheilmann/discord-alt-token-generator) | Alt-token generator for discord (slow) | 2020-05-24 | **10** | ZAYIF | 15 | | — |
-| [pikalovguessfor/Discord-zapret-Executor](https://github.com/pikalovguessfor/Discord-zapret-Executor) | Автозапуск Запрет+Дискорд | 2025-07-24 | **10** | ZAYIF | 10 | | — |
-| [pxdxx/ZPRT-Connection-MAC-OS-Zapret-Discord](https://github.com/pxdxx/ZPRT-Connection-MAC-OS-Zapret-Discord) | Zapret Discord для macOS - обход блокировки Discord и YouTube (zapret-discord Mac). Готовый .app / DMG | 2026-12-01 | **10** | ZAYIF | 12 | | — |
-| [PeteZah-Games/PeteZahNext](https://github.com/PeteZah-Games/PeteZahNext) | PeteZah Games' next evolution | 2026-10-31 | **9** | ZAYIF | 7 | | — |
-| [AikoSimidzu/HiDPI](https://github.com/AikoSimidzu/HiDPI) | Анти DPI с zapret2 | 2026-04-12 | **8** | ZAYIF | 5 | | — |
-| [Altify-Development/Discord-Account-Generator-Python-2023](https://github.com/Altify-Development/Discord-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-24 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/DiscordFix](https://github.com/CounselorHack/DiscordFix) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/DiscordObhod](https://github.com/CounselorHack/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/DiscordZapret](https://github.com/CounselorHack/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/FixDiscord](https://github.com/CounselorHack/FixDiscord) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/ZapretDiscord](https://github.com/CounselorHack/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/zapret-discord-youtube](https://github.com/CounselorHack/zapret-discord-youtube) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/DiscordFix-1.10.2](https://github.com/HackQualityDart/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/DiscordObhod](https://github.com/HackQualityDart/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/DiscordZapret](https://github.com/HackQualityDart/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/FixDiscord](https://github.com/HackQualityDart/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/ZapretDiscord](https://github.com/HackQualityDart/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/zapret-discord-youtube-main](https://github.com/HackQualityDart/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [IceBearTHz/Token-Discord-Gennarator](https://github.com/IceBearTHz/Token-Discord-Gennarator) | Verify Email and Number Free api Hcaptcha! Free proxies premium 10 tokens / 1 min | 2022-02-10 | **8** | ZAYIF | 4 | | — |
-| [Implex-ltd/Implex-generator](https://github.com/Implex-ltd/Implex-generator) | 🤖 Implex discord token generator. | 2023-11-12 | **8** | ZAYIF | 7 | | — |
 | [Sudimell/discord-age-bypass-vencordplugin](https://github.com/Sudimell/discord-age-bypass-vencordplugin) | Bypasses forced age verification by using vencord plugin | 2026-11-30 | **8** | ZAYIF | 5 | | — |
-| [User319183/discord-account-gen-and-assistor](https://github.com/User319183/discord-account-gen-and-assistor) | This project is a Discord account generator and assistant, designed to automate the process of creating and managing Discord accounts. It is a bypass  | 2024-02-25 | **8** | ZAYIF | 8 | | — |
-| [krinix1337/lantern-zapret](https://github.com/krinix1337/lantern-zapret) | WPF-приложение для управления обходом блокировок Discord и YouTube через zapret (winws) | 2026-11-28 | **8** | ZAYIF | 6 | | — |
 | [sevcator/zapret-ps1](https://github.com/sevcator/zapret-ps1) | 📡 Install DPI internet-censorship bypass via Windows PowerShell | 2025-03-25 | **8** | ZAYIF | 4 | | — |
-| [ANPDown/ANPDown-Discord-Proxifier](https://github.com/ANPDown/ANPDown-Discord-Proxifier) | ANPDown Discord Plugin Equicord/Vencord que devolve Go Live e câmera a contas brasileiras. Sobe o Discord atrás de uma proxy fora do Brasil, esconde o | 2026-08-19 | **6** | ZAYIF | 2 | | — |
-| [Clypus/ByeRTE](https://github.com/Clypus/ByeRTE) | Linux için GoodbyeDPI tarzı DPI engel aşıcı — Discord & Roblox (Türkiye). zapret2 + DoH, kapatınca sistem eski haline döner. | 2026-10-20 | **6** | ZAYIF | 2 | | — |
 | [Eg0rkabit/zapret-ultimate](https://github.com/Eg0rkabit/zapret-ultimate) | Self-tuning zapret for Windows: auto-selects a DPI-bypass profile, validates YouTube/Discord, ships a watchdog and rollback | 2026-11-24 | **6** | ZAYIF | 1 | | — |
-| [Evinthelost/zapret-gui-](https://github.com/Evinthelost/zapret-gui-) | Zapret Control (Запрет) — GUI для zapret на Windows: YouTube, Discord, Steam, Dota 2 без терминала. Готовый EXE, Python не нужен. Обход DPI / DPI bypa | 2026-11-26 | **6** | ZAYIF | 1 | | — |
-| [FailouN/WebHub_Desktop](https://github.com/FailouN/WebHub_Desktop) | Персональный дашборд на Electron с поддержкой прокси и YouTube/Discord | 2026-11-03 | **6** | ZAYIF | 1 | | — |
-| [HuntezWOTB/ZapretExtra](https://github.com/HuntezWOTB/ZapretExtra) | ZapretExtra — усиленная Windows-сборка обхода DPI: 59 пресетов (Flowseal + StressOzz), русскоязычный менеджер, профильные тесты и конструктор персонал | 2026-09-21 | **6** | ZAYIF | 2 | | — |
 | [NotUserName1337/RDG.Zapret](https://github.com/NotUserName1337/RDG.Zapret) | DPI bypass manager for Windows built on zapret: per-service checks, autotuning, YouTube diagnostics and a self-hosted update server | 2026-11-21 | **6** | ZAYIF | 1 | | — |
 | [SebaLPZS/AV1-Fluent-Uploader](https://github.com/SebaLPZS/AV1-Fluent-Uploader) | Lightweight uploader for large videos and files. Bypass Discord's file limit by uploading to external hosts. | 2025-12-09 | **6** | ZAYIF | 2 | | — |
-| [Tacosheel/AeroProxy-OLD](https://github.com/Tacosheel/AeroProxy-OLD) | Website Unblocker based off the AlloyProxy! | 2020-12-23 | **6** | ZAYIF | 3 | | — |
-| [Therealwh/ZapretYoutubeDiscordPanel](https://github.com/Therealwh/ZapretYoutubeDiscordPanel) | Панель управления zapret в один клик: обход блокировок и замедлений Discord и YouTube на Windows — автоподбор стратегии, диагностика, исправление DNS, | 2026-11-09 | **6** | ZAYIF | 3 | | — |
-| [artuasova/zapret-discord](https://github.com/artuasova/zapret-discord) | Локальный обход DPI только для Discord на Windows. Без VPN: фрагментация TLS + fake-пакеты через WinDivert. | 2026-11-03 | **6** | ZAYIF | 2 | | — |
 | [commajon/WebhookSpammer](https://github.com/commajon/WebhookSpammer) | A Discord Webhook Spammer bypass any know Webhook Protector with a OTP Based, IP Ratelimited Auth. | 2022-06-23 | **6** | ZAYIF | 1 | | — |
 | [eojonathanoliveira/bypass-janja-discord-screenshare](https://github.com/eojonathanoliveira/bypass-janja-discord-screenshare) | 🛡️ Roteador WireGuard dedicado de voz e vídeo para Discord (Vencord). Corrige tela preta e transmissões com ping zero na LAN. | 2026-11-22 | **6** | ZAYIF | 1 | | — |
 | [ichrasit/Pastil-DPI](https://github.com/ichrasit/Pastil-DPI) | Native Windows DPI bypass and Discord connectivity utility built with Qt 6 and C++20. | 2026-10-27 | **6** | ZAYIF | 3 | | — |
-| [krwg/zapp](https://github.com/krwg/zapp) | Soft-minimal Windows client for YouTube & Discord access via the Flowseal zapret engine. Smart check, tray, and independent App/Engine/Strategies upda | 2026-11-21 | **6** | ZAYIF | 2 | | — |
-| [marinVPN/MarinByPass](https://github.com/marinVPN/MarinByPass) | MarinByPass — обход DPI-блокировок в Windows: zapret, zapret2 и GoodbyeDPI в одном приложении | 2026-11-20 | **6** | ZAYIF | 1 | | — |
-| [transicle/discord-unblocked](https://github.com/transicle/discord-unblocked) | Entirely unblocked Discord access for managed or enrolled devices, like school Chromebooks. Using a headless ScramJet proxy server. | 2026-05-12 | **6** | ZAYIF | 3 | | — |
-| [AbsoluteSkid/unicodespoofer](https://github.com/AbsoluteSkid/unicodespoofer) | Spoof text to similar unicodes | 2025-02-15 | **4** | ZAYIF | 0 | | — |
-| [AhmedSherifH/Discord-Picture-Uploader](https://github.com/AhmedSherifH/Discord-Picture-Uploader) | Easy to use nitro spoof for discord. | 2024-03-20 | **4** | ZAYIF | 0 | | — |
-| [BuntingFringe/DiscordFix-New](https://github.com/BuntingFringe/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows на основе версии 1.10.2. Включает обновлённые стратегии подключения и средства запуска для работы Discord и  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [BuntingFringe/DiscordFix-Stable](https://github.com/BuntingFringe/DiscordFix-Stable) | Обновлённая версия DiscordFix на основе zapret-discord-youtube 1.10.2. Добавлены новые фиксы, обновлены стратегии и предусмотрена диагностика через `s | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [BuntingFringe/zapret-discord-youtube](https://github.com/BuntingFringe/zapret-discord-youtube) | zapret-discord-youtube 1.10.2 для Windows — набор средств и стратегий для работы с ограничениями доступа к Discord и YouTube. Архив содержит BAT-скрип | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordFix-2026](https://github.com/CapitalChairman/DiscordFix-2026) | Сборка для Windows с настройками и стратегиями zapret для работы с ограничениями подключения Discord. Результат зависит от сети, провайдера и выбранно | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordFix-New](https://github.com/CapitalChairman/DiscordFix-New) | Версия для Windows на основе zapret-discord-youtube с ручным запуском стратегий через BAT-скрипты. Подходит для проверки разных вариантов подключения  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordObhod-2026](https://github.com/CapitalChairman/DiscordObhod-2026) | Инструменты для запуска стратегий zapret в Windows при ограничениях доступа к Discord и YouTube. Конкретный результат зависит от используемой стратеги | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordZapret-2026](https://github.com/CapitalChairman/DiscordZapret-2026) | Сборка DiscordZapret для Windows с поддержкой стратегий zapret для Discord и YouTube. Доступность сервисов зависит от провайдера, сети и выбранной кон | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordZapret-New](https://github.com/CapitalChairman/DiscordZapret-New) | Обновлённые файлы zapret-discord-youtube для Windows на основе версии 1.10.2. В проекте используются BAT-скрипты для ручного запуска и работы со служб | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/zapret-discord-youtube-2026](https://github.com/CapitalChairman/zapret-discord-youtube-2026) | zapret-discord-youtube для Windows на основе версии 1.10.2: стратегии для Discord и YouTube, ручной запуск через general*.bat и работа со службой чере | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordFix-2026](https://github.com/Capitalbinrestore/DiscordFix-2026) | Сборка на основе zapret-discord-youtube 1.10.2 для Windows. Включает стратегии для Discord и YouTube, ручной запуск через BAT-скрипты и работу со служ | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordObhod-2026](https://github.com/Capitalbinrestore/DiscordObhod-2026) | zapret-discord-youtube 1.10.2 для Windows с набором стратегий подключения Discord и YouTube. Выбор подходящего варианта выполняется по инструкции прое | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordZapret-2026](https://github.com/Capitalbinrestore/DiscordZapret-2026) | Версия zapret-discord-youtube 1.10.2 для работы с ограничениями доступа к Discord и YouTube в Windows. Результат зависит от провайдера, сети и выбранн | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/FixDiscord-Update](https://github.com/Capitalbinrestore/FixDiscord-Update) | Вариант сборки zapret-discord-youtube 1.10.2 для Windows с обновлёнными стратегиями подключения и дополнительными исправлениями. Для запуска использую | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/ZapretDiscord-Update](https://github.com/Capitalbinrestore/ZapretDiscord-Update) | Обновлённая сборка для Windows на базе zapret-discord-youtube 1.10.2. Доступны ручной запуск стратегий через `general*.bat`, а также установка и диагн | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/zapret-discord-youtube-1.10.2](https://github.com/Capitalbinrestore/zapret-discord-youtube-1.10.2) | Сборка zapret-discord-youtube 1.10.2 для Windows: обновлённые стратегии, исправления и актуальный IPSet из указанного релиза. Поддерживаются ручной за | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-2026](https://github.com/ClipCarpenter/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-2026-New](https://github.com/ClipCarpenter/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-New](https://github.com/ClipCarpenter/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-Stable](https://github.com/ClipCarpenter/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-Update](https://github.com/ClipCarpenter/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-Windows](https://github.com/ClipCarpenter/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Clipzecrater/DiscordFix](https://github.com/Clipzecrater/DiscordFix) | Сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Использует BAT-стратегии для ручного запуска и подключения Discord с учётом осо | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/DiscordFix-New](https://github.com/ColossusRaja/DiscordFix-New) | Сборка zapret-discord-youtube 1.10.2 для Windows с обновлёнными стратегиями и настройками подключения Discord и YouTube. Используются BAT-скрипты прое | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/DiscordZapret-2026](https://github.com/ColossusRaja/DiscordZapret-2026) | Версия zapret-discord-youtube 1.10.2 для Windows с набором стратегий обхода ограничений сетевого доступа. Поддерживаются ручной запуск через `general* | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/DiscordZapret-New](https://github.com/ColossusRaja/DiscordZapret-New) | Обновлённая сборка zapret-discord-youtube для подключения к Discord и YouTube в Windows. В выпуске добавлены изменения для GameFilter TCP и обновлена  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/ZapretDiscord-Update](https://github.com/ColossusRaja/ZapretDiscord-Update) | Сборка для Windows на основе zapret-discord-youtube 1.10.2: обновлены стратегии и IPSet, добавлены новые фиксы. Выбор подходящего варианта зависит от  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/zapret-discord-youtube-2026](https://github.com/ColossusRaja/zapret-discord-youtube-2026) | zapret-discord-youtube 1.10.2 — средства и стратегии для работы Discord и YouTube в Windows. В комплекте используется RAR-архив с BAT-скриптами проект | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/DiscordFix-1.10.2](https://github.com/Companyoetrowel/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/DiscordObhod](https://github.com/Companyoetrowel/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/DiscordZapret](https://github.com/Companyoetrowel/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/FixDiscord](https://github.com/Companyoetrowel/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/ZapretDiscord](https://github.com/Companyoetrowel/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/zapret-discord-youtube-main](https://github.com/Companyoetrowel/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/DiscordFix-1.10.2](https://github.com/CrewmanDemolish/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/DiscordObhod](https://github.com/CrewmanDemolish/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/DiscordZapret](https://github.com/CrewmanDemolish/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/FixDiscord](https://github.com/CrewmanDemolish/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/ZapretDiscord](https://github.com/CrewmanDemolish/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/zapret-discord-youtube-main](https://github.com/CrewmanDemolish/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/DiscordFix-2026](https://github.com/CrushSwallow/DiscordFix-2026) | Сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2: стратегии и настройки для работы Discord и YouTube при ограничениях сети. | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/DiscordFix-Update](https://github.com/CrushSwallow/DiscordFix-Update) | Обновлённая сборка DiscordFix для Windows с актуализированными стратегиями подключения Discord и YouTube. Результат зависит от провайдера и выбранной  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/DiscordObhod-2026](https://github.com/CrushSwallow/DiscordObhod-2026) | DiscordObhod для Windows — набор средств zapret для работы Discord и YouTube при сетевых ограничениях. Доступный результат зависит от выбранной страте | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/DiscordZapret-2026](https://github.com/CrushSwallow/DiscordZapret-2026) | DiscordZapret для Windows на основе версии zapret-discord-youtube 1.10.2 с обновлёнными стратегиями и исправлениями из сопроводительного changelog. | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/ZapretDiscord-Update](https://github.com/CrushSwallow/ZapretDiscord-Update) | Сборка ZapretDiscord для Windows с поддержкой ручного запуска стратегий через BAT-скрипты и работы со службой. Основана на zapret-discord-youtube 1.10 | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/zapret-discord-youtube-1.10.2](https://github.com/CrushSwallow/zapret-discord-youtube-1.10.2) | zapret-discord-youtube 1.10.2 для Windows: обновлённые стратегии, IPSet и настройки запуска Discord и YouTube. В комплекте используются BAT-скрипты пр | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-Ds](https://github.com/DestroyerIdolize/DiscordFix-Ds) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-Network](https://github.com/DestroyerIdolize/DiscordFix-Network) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-New](https://github.com/DestroyerIdolize/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-Win](https://github.com/DestroyerIdolize/DiscordFix-Win) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-YouTube](https://github.com/DestroyerIdolize/DiscordFix-YouTube) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/DiscordFix-1.10.2](https://github.com/Enamelfohearth/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/DiscordObhod](https://github.com/Enamelfohearth/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/DiscordZapret](https://github.com/Enamelfohearth/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/FixDiscord](https://github.com/Enamelfohearth/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/ZapretDiscord](https://github.com/Enamelfohearth/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/zapret-discord-youtube-main](https://github.com/Enamelfohearth/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Fr1ix/zapret-x](https://github.com/Fr1ix/zapret-x) | Zapret X — обход DPI на Windows: YouTube, Discord, Telegram | 2026-11-30 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix](https://github.com/FreewaySalamander/DiscordFix) | Сборка на основе zapret-discord-youtube 1.10.2 для Windows с BAT-стратегиями обхода ограничений доступа к Discord и YouTube. Поддерживаются ручной зап | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-2026](https://github.com/FreewaySalamander/DiscordFix-2026) | Windows-версия проекта zapret-discord-youtube на основе релиза 1.10.2. В составе доступны стратегии для ручного запуска и сценарий service.bat для раб | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-New](https://github.com/FreewaySalamander/DiscordFix-New) | Сборка zapret-discord-youtube 1.10.2 для Windows с набором стратегий подключения к Discord и YouTube. Конкретный результат зависит от сети, провайдера | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-Stable](https://github.com/FreewaySalamander/DiscordFix-Stable) | Сборка zapret-discord-youtube 1.10.2 для Discord и YouTube в Windows. Используются BAT-скрипты проекта, а доступность сервисов зависит от провайдера,  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-Update](https://github.com/FreewaySalamander/DiscordFix-Update) | Обновлённая публикация файлов zapret-discord-youtube 1.10.2 для Windows. Проект предназначен для работы с ограничениями доступа к Discord и YouTube; в | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-Windows](https://github.com/FreewaySalamander/DiscordFix-Windows) | zapret-discord-youtube 1.10.2 для Windows с ручными стратегиями general*.bat и сценарием service.bat. Архив содержит файлы проекта для запуска и диагн | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-2026](https://github.com/Gravityoindicate/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-2026-New](https://github.com/Gravityoindicate/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-New](https://github.com/Gravityoindicate/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-Stable](https://github.com/Gravityoindicate/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-Update](https://github.com/Gravityoindicate/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-Windows](https://github.com/Gravityoindicate/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordFix-New](https://github.com/HighVolunteerSucceed/DiscordFix-New) | Сборка zapret-discord-youtube 1.10.2 для Windows с ручным запуском стратегий через BAT-скрипты и поддержкой работы через службу. Результат зависит от  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordFix-Update](https://github.com/HighVolunteerSucceed/DiscordFix-Update) | Обновлённая публикация zapret-discord-youtube 1.10.2 для Discord и YouTube в Windows. Стратегии запускаются через `general*.bat`, а управление службой | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordObhod-Windows](https://github.com/HighVolunteerSucceed/DiscordObhod-Windows) | zapret-discord-youtube 1.10.2 с набором стратегий для Discord и YouTube в Windows. Для ручного запуска используются `general*.bat`, а `service.bat` пр | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordZapret-New](https://github.com/HighVolunteerSucceed/DiscordZapret-New) | Версия 1.10.2 проекта zapret-discord-youtube для работы с ограничениями доступа к Discord и YouTube в Windows. Доступны ручной запуск стратегий и режи | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordZapret-Update](https://github.com/HighVolunteerSucceed/DiscordZapret-Update) | Сборка для Windows на основе zapret-discord-youtube 1.10.2. Поддерживает запуск сетевых стратегий через BAT-файлы; эффективность зависит от выбранной  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/zapret-discord-youtube-1.10.2](https://github.com/HighVolunteerSucceed/zapret-discord-youtube-1.10.2) | Публикация файлов zapret-discord-youtube 1.10.2 для Windows. Проект помогает работать с ограничениями сетевого доступа к Discord и YouTube, но результ | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/DiscordFix-2026](https://github.com/InertiaInvestor/DiscordFix-2026) | Версия 1.10.2 для Windows с BAT-скриптами и стратегиями zapret для работы с ограничениями подключения к Discord и YouTube. Результат зависит от сети,  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/DiscordObhod-Windows](https://github.com/InertiaInvestor/DiscordObhod-Windows) | Инструменты и стратегии zapret для Discord и YouTube в Windows. Совместимость и результат подключения зависят от провайдера, сети и выбранной стратеги | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/DiscordZapret-2026](https://github.com/InertiaInvestor/DiscordZapret-2026) | Сборка zapret для Windows, предназначенная для работы с ограничениями доступа к Discord и YouTube. В комплекте используются BAT-скрипты для ручного за | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/FixDiscord-Update](https://github.com/InertiaInvestor/FixDiscord-Update) | Версия 1.10.2 для Windows с настройками и стратегиями для Discord. Ручной запуск выполняется через скрипты `general*.bat`, а работа со службой и диагн | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/ZapretDiscord-Update](https://github.com/InertiaInvestor/ZapretDiscord-Update) | Обновление на основе версии 1.10.2 проекта zapret-discord-youtube для Windows. Поддерживаются ручной запуск стратегий через `general*.bat` и управлени | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [IronPrinceIntrigue/DiscordFix](https://github.com/IronPrinceIntrigue/DiscordFix) | Сборка на основе zapret-discord-youtube 1.10.2 для Windows. Использует BAT-скрипты и стратегии проекта для работы с ограничениями доступа к Discord и  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [JinjaGames/GinDPI](https://github.com/JinjaGames/GinDPI) | Discord, Roblox ve Wattpad için sürücüsüz, yalnızca seçili siteleri etkileyen Windows DPI aşma aracı | 2026-10-27 | **4** | ZAYIF | 0 | | — |
-| [Liristik/ZapretAutostart](https://github.com/Liristik/ZapretAutostart) | Autostart helper for zapret: finds the build, checks YouTube/Discord, starts winws and picks a working strategy automatically. | 2026-11-08 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/DiscordFix-2026](https://github.com/MilliBladeSupply/DiscordFix-2026) | Сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Используйте general*.bat для ручного запуска стратегий, а service.bat — для раб | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/DiscordFix-New](https://github.com/MilliBladeSupply/DiscordFix-New) | Версия 1.10.2 для Windows с настройками и стратегиями zapret для Discord и YouTube. В релизе обновлены стратегии и IPSet, добавлены новые фиксы и очис | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/DiscordObhod-New](https://github.com/MilliBladeSupply/DiscordObhod-New) | Сборка для Discord и YouTube на основе проекта Flowseal/zapret-discord-youtube версии 1.10.2. Включает обновлённые стратегии, новые фиксы и обновлённы | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/DiscordZapret-New](https://github.com/MilliBladeSupply/DiscordZapret-New) | DiscordZapret 1.10.2 для работы с ограничениями доступа к Discord и YouTube в Windows. Обновлены стратегии SIMPLE FAKE, EXP и ALT1, а также добавлены  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/zapret-discord-youtube-2026](https://github.com/MilliBladeSupply/zapret-discord-youtube-2026) | Версия 1.10.2 для Windows: средства и стратегии zapret для Discord и YouTube. В архиве используется `DiscordFix.exe`, запуск которого выполняется от и | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MountainHauler/DiscordFix-1.10.2](https://github.com/MountainHauler/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MountainHauler/FixDiscord](https://github.com/MountainHauler/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MountainHauler/ZapretDiscord](https://github.com/MountainHauler/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MountainHauler/zapret-discord-youtube-main](https://github.com/MountainHauler/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/DiscordFix-1.10.2](https://github.com/MudIndustrialSculpt/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/DiscordObhod](https://github.com/MudIndustrialSculpt/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/DiscordZapret](https://github.com/MudIndustrialSculpt/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/FixDiscord](https://github.com/MudIndustrialSculpt/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/ZapretDiscord](https://github.com/MudIndustrialSculpt/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/zapret-discord-youtube-main](https://github.com/MudIndustrialSculpt/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordFix-2026](https://github.com/NetworkKiwiFurnish/DiscordFix-2026) | Версия DiscordFix для Windows с обновлёнными стратегиями подключения из zapret-discord-youtube 1.10.2. Доступны ручной запуск через `general*.bat` и р | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordFix-New](https://github.com/NetworkKiwiFurnish/DiscordFix-New) | Сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Включает BAT-стратегии для ручного запуска и настройки подключения Discord с уч | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordObhod-New](https://github.com/NetworkKiwiFurnish/DiscordObhod-New) | DiscordObhod для Windows с набором стратегий zapret и служебным скриптом `service.bat`. Предназначен для проверки вариантов подключения к Discord и Yo | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordZapret-2026](https://github.com/NetworkKiwiFurnish/DiscordZapret-2026) | Обновлённая сборка DiscordZapret с BAT-скриптами для ручного запуска и управления службой. Подходит для Windows и использует стратегии zapret для Disc | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordZapret-New](https://github.com/NetworkKiwiFurnish/DiscordZapret-New) | DiscordZapret для Windows на основе версии 1.10.2. Проект содержит стратегии для работы с ограничениями доступа к Discord и YouTube; результат зависит | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/zapret-discord-youtube-1.10.2](https://github.com/NetworkKiwiFurnish/zapret-discord-youtube-1.10.2) | Сборка zapret-discord-youtube 1.10.2 для Windows: стратегии `general*.bat`, запуск через `DiscordFix.exe` и настройка службы через `service.bat`. Совм | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/DiscordFix-New](https://github.com/OutpostRegain/DiscordFix-New) | Обновлённая сборка для Windows на основе zapret-discord-youtube 1.10.2. Включает стратегии для работы с ограничениями Discord и YouTube; результат зав | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/DiscordFix-Update](https://github.com/OutpostRegain/DiscordFix-Update) | Свежая версия DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Доступны ручной запуск стратегий и работа со службой через BAT-скрипты п | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/DiscordObhod-New](https://github.com/OutpostRegain/DiscordObhod-New) | DiscordObhod — сборка для Windows с инструментами zapret и набором стратегий подключения к Discord и YouTube. Перед запуском требуется распаковать арх | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/DiscordZapret-Update](https://github.com/OutpostRegain/DiscordZapret-Update) | ZapretDiscord для Windows на основе версии 1.10.2 проекта zapret-discord-youtube. Используются BAT-скрипты для выбора стратегии и запуска средств обхо | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/zapret-discord-youtube-Update](https://github.com/OutpostRegain/zapret-discord-youtube-Update) | zapret-discord-youtube 1.10.2 для Windows с обновлёнными стратегиями и настройками подключения Discord и YouTube. В архиве используется запуск через ` | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/DiscordFix-1.10.2](https://github.com/PassBoatwrightFence/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/DiscordObhod](https://github.com/PassBoatwrightFence/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/DiscordZapret](https://github.com/PassBoatwrightFence/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/FixDiscord](https://github.com/PassBoatwrightFence/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/ZapretDiscord](https://github.com/PassBoatwrightFence/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/zapret-discord-youtube-main](https://github.com/PassBoatwrightFence/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/DiscordFix-1.10.2](https://github.com/Plasterchismash/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/DiscordObhod](https://github.com/Plasterchismash/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/DiscordZapret](https://github.com/Plasterchismash/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/FixDiscord](https://github.com/Plasterchismash/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/ZapretDiscord](https://github.com/Plasterchismash/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/zapret-discord-youtube-main](https://github.com/Plasterchismash/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Primechocorridor/DiscordFix-New](https://github.com/Primechocorridor/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows на базе zapret-discord-youtube 1.10.2. Использует стратегии для подключения к Discord и зависит от сети, про | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Primechocorridor/DiscordObhod-New](https://github.com/Primechocorridor/DiscordObhod-New) | DiscordObhod для Windows на базе zapret-discord-youtube 1.10.2. В проекте используются BAT-скрипты для запуска стратегий Discord и YouTube и отдельный | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-2026](https://github.com/PurserValley/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-2026-New](https://github.com/PurserValley/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-New](https://github.com/PurserValley/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-Stable](https://github.com/PurserValley/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-Update](https://github.com/PurserValley/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-Windows](https://github.com/PurserValley/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/DiscordFix-2026](https://github.com/Regimentdruknife/DiscordFix-2026) | DiscordFix для Windows с набором стратегий и настроек подключения из версии 1.10.2. Предназначен для работы Discord при сетевых ограничениях; совмести | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/DiscordFix-New](https://github.com/Regimentdruknife/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows на основе версии 1.10.2. Использует стратегии zapret для подключения к Discord; результат зависит от сети, п | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/DiscordObhod-New](https://github.com/Regimentdruknife/DiscordObhod-New) | DiscordObhod — сборка средств zapret для работы с ограничениями Discord и YouTube в Windows. В комплекте используются `general*.bat` для ручного запус | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/DiscordZapret-New](https://github.com/Regimentdruknife/DiscordZapret-New) | Свежая версия DiscordZapret для Windows на основе zapret-discord-youtube 1.10.2. Включает ручной запуск стратегий через BAT-скрипты и работу со службо | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/zapret-discord-youtube-2026](https://github.com/Regimentdruknife/zapret-discord-youtube-2026) | zapret-discord-youtube 1.10.2 для Windows: архив с инструментами и стратегиями подключения к Discord и YouTube. Для запуска используется `DiscordFix.e | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [SandstoneCrewman33/DiscordFix](https://github.com/SandstoneCrewman33/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SandstoneCrewman33/DiscordFix-Download](https://github.com/SandstoneCrewman33/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SandstoneCrewman33/DiscordFix-Github](https://github.com/SandstoneCrewman33/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-2026](https://github.com/SealTechnicianSpell/zapret-discord-youtube-2026) | Сборка zapret-discord-youtube 1.10.2 для Windows с BAT-скриптами ручного запуска стратегий и работы со службой. Поддержка Discord и YouTube зависит от | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-2026-New](https://github.com/SealTechnicianSpell/zapret-discord-youtube-2026-New) | zapret-discord-youtube 1.10.2 — Windows-сборка со стратегиями для Discord и YouTube, ручным запуском через `general*.bat` и режимом службы через `serv | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-New](https://github.com/SealTechnicianSpell/zapret-discord-youtube-New) | Версия 1.10.2 для Windows со стратегиями и настройками zapret для работы с ограничениями доступа к Discord и YouTube. Результат зависит от сети, прова | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-Stable](https://github.com/SealTechnicianSpell/zapret-discord-youtube-Stable) | Сборка zapret-discord-youtube 1.10.2 для Windows для работы с ограничениями доступа к Discord и YouTube. В архиве используются BAT-скрипты проекта, а  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-Update](https://github.com/SealTechnicianSpell/zapret-discord-youtube-Update) | Обновлённая версия zapret-discord-youtube 1.10.2 для Windows. В проекте доступны стратегии `general*.bat` для ручного запуска и `service.bat` для рабо | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-Windows](https://github.com/SealTechnicianSpell/zapret-discord-youtube-Windows) | Версия 1.10.2 для Windows с набором стратегий zapret для Discord и YouTube. Перед использованием необходимо выбрать подходящую конфигурацию по инструк | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-2026](https://github.com/ShardPlannerCorrect/DiscordFix-2026) | Обновлённая сборка zapret-discord-youtube для Windows на основе версии 1.10.2. Включает стратегии для Discord и YouTube, а также запуск через `general | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-2026-New](https://github.com/ShardPlannerCorrect/DiscordFix-2026-New) | Версия 1.10.2 для работы с ограничениями доступа к Discord и YouTube в Windows. Перед запуском распакуйте архив и следуйте инструкции, выбирая стратег | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-New](https://github.com/ShardPlannerCorrect/DiscordFix-New) | Сборка zapret-discord-youtube для Windows с ручным запуском стратегий через BAT-скрипты. Предназначена для работы с ограничениями доступа к Discord и  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-Stable](https://github.com/ShardPlannerCorrect/DiscordFix-Stable) | Обновлённые файлы zapret-discord-youtube версии 1.10.2 для Windows. В архиве доступны средства ручного запуска стратегий и работы со службой; использу | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-Windows](https://github.com/ShardPlannerCorrect/DiscordFix-Windows) | Сборка zapret-discord-youtube для Windows с обновлёнными стратегиями `SIMPLE FAKE`, `EXP` и `ALT1`. Назначение и результат работы зависят от используе | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SouthTechnicianKnot/DiscordFix](https://github.com/SouthTechnicianKnot/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SouthTechnicianKnot/DiscordFix-Download](https://github.com/SouthTechnicianKnot/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SouthTechnicianKnot/DiscordFix-Github](https://github.com/SouthTechnicianKnot/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SurgeonGuard/DiscordFix](https://github.com/SurgeonGuard/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SurgeonGuard/DiscordFix-Download](https://github.com/SurgeonGuard/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SurgeonGuard/DiscordFix-Github](https://github.com/SurgeonGuard/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/DiscordFix-New](https://github.com/ViceDemolisherRegard/DiscordFix-New) | Версия 1.10.2 для Windows с обновлёнными стратегиями подключения Discord и YouTube. В сборке используются BAT-скрипты для ручного запуска и работы чер | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/DiscordObhod-New](https://github.com/ViceDemolisherRegard/DiscordObhod-New) | Windows-сборка zapret для Discord и YouTube на основе версии 1.10.2. Она включает обновлённые стратегии, новые фиксы и актуализированный IPSet; совмес | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/DiscordZapret-2026](https://github.com/ViceDemolisherRegard/DiscordZapret-2026) | Версия 1.10.2 для Windows с набором стратегий Discord и YouTube. Обновлены конфигурации SIMPLE FAKE, EXP и ALT1, а в `service.bat` добавлена очистка к | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/DiscordZapret-New](https://github.com/ViceDemolisherRegard/DiscordZapret-New) | Сборка DiscordZapret для Windows на основе zapret-discord-youtube 1.10.2. Проект предназначен для работы с ограничениями доступа к Discord и YouTube и | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Vladimir-0001/PasscodePluginBruteforce](https://github.com/Vladimir-0001/PasscodePluginBruteforce) | better discord passcode plugin password brute forcer | 2022-06-08 | **4** | ZAYIF | 0 | | — |
-| [antilagg/discord-server-copy](https://github.com/antilagg/discord-server-copy) |  | 2022-11-13 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-2026](https://github.com/atomtrackkiln/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-2026-New](https://github.com/atomtrackkiln/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-New](https://github.com/atomtrackkiln/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-Stable](https://github.com/atomtrackkiln/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-Update](https://github.com/atomtrackkiln/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-Windows](https://github.com/atomtrackkiln/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-2026](https://github.com/breaksectorshanty/zapret-discord-youtube-2026) | Сборка zapret-discord-youtube 1.10.2 для Windows. Поддерживает ручной запуск стратегий через BAT-скрипты и работу со службой через `service.bat`. | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-2026-New](https://github.com/breaksectorshanty/zapret-discord-youtube-2026-New) | zapret-discord-youtube 1.10.2 — набор средств и стратегий для Discord и YouTube в Windows с поддержкой BAT-скриптов `general*.bat` и `service.bat`. | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-New](https://github.com/breaksectorshanty/zapret-discord-youtube-New) | Версия 1.10.2 для Windows с набором стратегий zapret для работы с ограничениями доступа к Discord и YouTube. Результат зависит от провайдера, сети и в | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-Stable](https://github.com/breaksectorshanty/zapret-discord-youtube-Stable) | Сборка zapret-discord-youtube для Windows с ручным запуском стратегий и режимом через службу. Конкретные действия зависят от опубликованных файлов и и | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-Update](https://github.com/breaksectorshanty/zapret-discord-youtube-Update) | Обновлённые конфигурации zapret для Discord и YouTube в Windows. В состав входят стратегии `general*.bat`; подходящий вариант выбирается с учётом усло | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-Windows](https://github.com/breaksectorshanty/zapret-discord-youtube-Windows) | Версия 1.10.2 для запуска zapret в Windows. Проект предназначен для работы с ограничениями доступа к Discord и YouTube, но выбранная стратегия может р | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [calmaeromancerextol/DiscordFix](https://github.com/calmaeromancerextol/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [calmaeromancerextol/DiscordFix-Download](https://github.com/calmaeromancerextol/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [calmaeromancerextol/DiscordFix-Github](https://github.com/calmaeromancerextol/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [claspnightingalemuse/discord-fix-2026](https://github.com/claspnightingalemuse/discord-fix-2026) | Discord 2026: голос, звонки и чаты без лагов и блокировок — запуск в один клик для Windows · #discord #discordfix #dpi #bypass #voice · #discord #disc | 2026-06-06 | **4** | ZAYIF | 0 | | — |
-| [discordmod400pounds/Hydrogen-1.12.2-ghost-client](https://github.com/discordmod400pounds/Hydrogen-1.12.2-ghost-client) | This is an open-source 1.12.2 ghost client for Minecraft. It's a reliable client with good bypasses for servers like Cubecraft, Minemalia, and HylexMC | 2023-03-06 | **4** | ZAYIF | 1 | | — |
-| [discordmod400pounds/Nullclient-minecraft-](https://github.com/discordmod400pounds/Nullclient-minecraft-) | The MC ghost client is very good as it bypasses many screen shares and is not detectable. | 2023-03-12 | **4** | ZAYIF | 1 | | — |
-| [dxxxxy/VanitySniper](https://github.com/dxxxxy/VanitySniper) | A really simple and efficient Vanity URL for Discord. | 2023-03-25 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-2026](https://github.com/earthkomodoscheme/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-2026-New](https://github.com/earthkomodoscheme/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-New](https://github.com/earthkomodoscheme/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-Stable](https://github.com/earthkomodoscheme/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-Update](https://github.com/earthkomodoscheme/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-Windows](https://github.com/earthkomodoscheme/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [egftmixmkur/zapret-discord-youtube](https://github.com/egftmixmkur/zapret-discord-youtube) | zapret 1.10.4 + LAN-прокси и GUI ZAPRET CONTROL для обхода DPI-блокировок (YouTube, Discord) | 2026-11-21 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-2026](https://github.com/endbisonappraise/DiscordFix-2026) | Сборка на основе zapret-discord-youtube 1.10.2 для подключения к Discord и YouTube в Windows. Доступны ручной запуск стратегий через BAT-скрипты и раб | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-New](https://github.com/endbisonappraise/DiscordFix-New) | Версия 1.10.2 для Windows с набором стратегий zapret для работы Discord и YouTube при ограничениях сетевого доступа. Результат зависит от провайдера,  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-Stable](https://github.com/endbisonappraise/DiscordFix-Stable) | Сборка zapret для Discord и YouTube с ручным запуском стратегий и режимом службы в Windows. Перед запуском выберите стратегию по инструкции проекта. | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-Windows](https://github.com/endbisonappraise/DiscordFix-Windows) | Версия 1.10.2 проекта zapret-discord-youtube для Windows. В выпуске обновлены стратегии, IPSet и настройки `service.bat`; запуск выполняется через опу | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/zapret-discord-youtube](https://github.com/endbisonappraise/zapret-discord-youtube) | Средства и стратегии для работы с ограничениями доступа к Discord и YouTube в Windows на основе релиза 1.10.2. Поддерживаются `general*.bat` для ручно | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-2026](https://github.com/giantrhymeshanty/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-2026-New](https://github.com/giantrhymeshanty/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-New](https://github.com/giantrhymeshanty/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-Stable](https://github.com/giantrhymeshanty/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-Update](https://github.com/giantrhymeshanty/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-Windows](https://github.com/giantrhymeshanty/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-2026](https://github.com/magentakiwitrail/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-2026-New](https://github.com/magentakiwitrail/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-New](https://github.com/magentakiwitrail/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-Stable](https://github.com/magentakiwitrail/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-Update](https://github.com/magentakiwitrail/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-Windows](https://github.com/magentakiwitrail/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
 | [magnum357i/dpibypass](https://github.com/magnum357i/dpibypass) | DPI bypass for Windows | 2024-10-10 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-2026](https://github.com/masterbackerslash/ZapretDiscord-2026) | Версия zapret-discord-youtube для Windows на основе файлов 1.10.2. Для ручного запуска используются BAT-скрипты стратегий, а результат зависит от усло | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-2026-New](https://github.com/masterbackerslash/ZapretDiscord-2026-New) | Обновлённая версия zapret-discord-youtube для Windows с набором сетевых стратегий и поддержкой ручного запуска или работы через службу. Совместимость  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-New](https://github.com/masterbackerslash/ZapretDiscord-New) | Сборка zapret-discord-youtube для Windows с набором стратегий и настроек подключения Discord и YouTube. Результат зависит от провайдера и выбранной ст | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-Stable](https://github.com/masterbackerslash/ZapretDiscord-Stable) | Версия zapret-discord-youtube на основе релиза 1.10.2. В состав входят BAT-скрипты для выбора стратегии, запуска через службу и диагностики. | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-Update](https://github.com/masterbackerslash/ZapretDiscord-Update) | Обновлённая сборка zapret-discord-youtube с настройками для работы Discord и YouTube в Windows. В проекте предусмотрены ручной запуск стратегий и рабо | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-Windows](https://github.com/masterbackerslash/ZapretDiscord-Windows) | Сборка zapret-discord-youtube для Windows с обновлёнными стратегиями SIMPLE FAKE, EXP и ALT1, а также настройками для подключения к Discord и YouTube. | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-New](https://github.com/middlepyromancertrim/DiscordFix-New) | Версия 1.10.2 для Windows с настройками и стратегиями zapret для работы Discord и YouTube. В состав входят ручной запуск через BAT-скрипты и работа со | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-Update](https://github.com/middlepyromancertrim/DiscordFix-Update) | Обновлённая сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Доступны стратегии для ручного запуска и служебный сценарий `servic | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-Windows](https://github.com/middlepyromancertrim/DiscordFix-Windows) | DiscordFix для Windows на основе проекта zapret-discord-youtube 1.10.2. В релизе обновлены стратегии, IPSet и служебный сценарий; фактический результа | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordZapret-New](https://github.com/middlepyromancertrim/DiscordZapret-New) | Сборка DiscordZapret для Windows на основе zapret-discord-youtube 1.10.2. Проект содержит стратегии для Discord и YouTube, ручной запуск через `genera | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordZapret-Update](https://github.com/middlepyromancertrim/DiscordZapret-Update) | Версия 1.10.2 с конфигурациями zapret для ограниченного доступа к Discord и YouTube в Windows. Используйте подходящую стратегию из `general*.bat` или  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/zapret-discord-youtube](https://github.com/middlepyromancertrim/zapret-discord-youtube) | zapret-discord-youtube 1.10.2 для Windows — набор стратегий и BAT-скриптов для работы Discord и YouTube при ограничениях сетевого доступа. Предусмотре | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordFix-New](https://github.com/portalconductorvault/DiscordFix-New) | Версия 1.10.2 для Windows с набором стратегий для работы Discord и YouTube при ограничениях сетевого доступа. Доступны ручной запуск через BAT-скрипты | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordFix-Update](https://github.com/portalconductorvault/DiscordFix-Update) | Обновлённая сборка Discord для Windows на основе zapret-discord-youtube 1.10.2. В проекте используются стратегии ручного запуска и служебный сценарий  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordZapret-New](https://github.com/portalconductorvault/DiscordZapret-New) | Версия 1.10.2 для Windows с настройками zapret для Discord и YouTube. Стратегии запускаются через `general*.bat`, а `service.bat` предназначен для раб | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordZapret-Update](https://github.com/portalconductorvault/DiscordZapret-Update) | Сборка zapret-discord-youtube 1.10.2 для Windows. Включает обновлённые стратегии `SIMPLE FAKE`, `EXP` и `ALT1`, новые фиксы и обновлённый IPSet; резул | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/zapret-discord-youtube-1.10.2](https://github.com/portalconductorvault/zapret-discord-youtube-1.10.2) | Версия 1.10.2 проекта zapret-discord-youtube для Windows с ручным запуском стратегий через BAT-скрипты и поддержкой работы со службой. Для запуска исп | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/DiscordFix-New](https://github.com/primedeckhandcast/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows на базе zapret-discord-youtube 1.10.2. Используются доработанные стратегии подключения и ручной запуск через | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/DiscordFix-Update](https://github.com/primedeckhandcast/DiscordFix-Update) | Свежая версия DiscordFix для Windows с обновлёнными конфигурациями zapret-discord-youtube 1.10.2. Поддерживаются стратегии `general*.bat` и работа чер | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/DiscordObhod-New](https://github.com/primedeckhandcast/DiscordObhod-New) | DiscordObhod для Windows на базе zapret-discord-youtube 1.10.2. В составе проекта есть BAT-скрипты для выбора стратегии, запуска и диагностики службы; | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/DiscordZapret-New](https://github.com/primedeckhandcast/DiscordZapret-New) | DiscordZapret для Windows на базе zapret-discord-youtube 1.10.2 — набор стратегий для работы с ограничениями доступа к Discord и YouTube. Запуск выпол | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/zapret-discord-youtube-1.10.2](https://github.com/primedeckhandcast/zapret-discord-youtube-1.10.2) | zapret-discord-youtube 1.10.2 для Windows — средства и стратегии для работы с ограничениями доступа к Discord и YouTube. В архиве доступны ручной запу | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [rtCarl/ultraviolet](https://github.com/rtCarl/ultraviolet) | 🛠️ Build a RISC-native architecture combining RISC-V/ARM CPUs and CUDA GPUs on OpenBSD for a streamlined, secure, and efficient computing experience. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-2026](https://github.com/symbollancertram/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-2026-New](https://github.com/symbollancertram/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-New](https://github.com/symbollancertram/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-Stable](https://github.com/symbollancertram/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-Update](https://github.com/symbollancertram/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-Windows](https://github.com/symbollancertram/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordFix-2026](https://github.com/tailhemomancerproxy/DiscordFix-2026) | DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Сборка предназначена для ручного выбора стратегий подключения Discord и YouTube через  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordFix-New](https://github.com/tailhemomancerproxy/DiscordFix-New) | Версия 1.10.2 для Windows с набором стратегий zapret для работы с ограничениями доступа к Discord и YouTube. Результат зависит от сети, провайдера и в | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordObhod-New](https://github.com/tailhemomancerproxy/DiscordObhod-New) | DiscordObhod для Windows на основе zapret-discord-youtube 1.10.2. В проекте используются BAT-скрипты для запуска стратегий вручную, работы со службой  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordZapret-2026](https://github.com/tailhemomancerproxy/DiscordZapret-2026) | ZapretDiscord — сборка средств zapret для Windows, предназначенная для подключения к Discord и YouTube при наличии ограничений сети. Доступный результ | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordZapret-New](https://github.com/tailhemomancerproxy/DiscordZapret-New) | DiscordZapret для Windows на основе версии 1.10.2 с настройками и стратегиями для Discord и YouTube. Поддерживаются ручной запуск через general*.bat и | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/zapret-discord-youtube-Update](https://github.com/tailhemomancerproxy/zapret-discord-youtube-Update) | Версия 1.10.2 проекта zapret-discord-youtube для Windows. Содержит стратегии и скрипты подключения к Discord и YouTube; универсальная работа не гарант | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/DiscordFix](https://github.com/wharfattorneyobserve/DiscordFix) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/DiscordObhod](https://github.com/wharfattorneyobserve/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/DiscordZapret](https://github.com/wharfattorneyobserve/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/FixDiscord](https://github.com/wharfattorneyobserve/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/ZapretDiscord](https://github.com/wharfattorneyobserve/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/zapret-discord-youtube-1.13.1](https://github.com/wharfattorneyobserve/zapret-discord-youtube-1.13.1) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
 
 ## TERİM:aimbot|indie
 
@@ -1076,17 +649,12 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [BINM7MD/PUBGM-Open-sources](https://github.com/BINM7MD/PUBGM-Open-sources) | This repo provides you: -LD Player bypass (Based on game guardian) -SmartGaGa ESP (AIMBOT) (C#) -GameLoop ESP (AIMBOT) (C#) -Lua Bypass (PUBGM) (LUA)  | 2021-06-06 | **46** | ORTA | 29 | | — |
 | [Gabriel1231n2j3n/hacks-para-krunker](https://github.com/Gabriel1231n2j3n/hacks-para-krunker) | // ==UserScript== // @name          aimbot gratis para krunker.io // @description   Este es el mejor aimbot mod menuq puedas obtener // @version       | 2021-01-30 | **40** | ORTA | 32 | | — |
 | [ttwizz/Open-Aimbot](https://github.com/ttwizz/Open-Aimbot) | ✨Universal Aim Assist Framework✨ | 2024-11-14 | **39** | ORTA | 48 | | — |
-| [jsonmeister/color-aimbot](https://github.com/jsonmeister/color-aimbot) | High-performance hybrid computer vision color aim assistant with Electron control plane and C++ backend for kernel-based anticheats like Vanguard etc. | 2025-12-26 | **38** | ORTA | 8 | | — |
 | [tjshtqwq/TTKDAAClient](https://github.com/tjshtqwq/TTKDAAClient) | Tatako deep-learning anti aimbot project anticheat-system, open-source. | 2026-08-08 | **38** | ZAYIF | 7 | | — |
 | [McDaived/BFV-EPS-WITH-INJECTOR](https://github.com/McDaived/BFV-EPS-WITH-INJECTOR) | just i improved this overlay i'm not change copyright the programmer, with new feature , Super AntiBan , FairFight screenshot bypass | 2023-08-26 | **37** | ORTA | 3 | | — |
-| [pyturtle/Overwatch2-colorbot-Cheats](https://github.com/pyturtle/Overwatch2-colorbot-Cheats) | Triggerbot and aimbot made for overwatch two. Set your enemy outline to purple. Code was partially taken from Unknown cheats then greatly modified.  U | 2022-10-13 | **37** | ORTA | 19 | | — |
 | [Master-Dream404/Cidia-Rust-Cheat](https://github.com/Master-Dream404/Cidia-Rust-Cheat) | External Rust cheat with aimbot, ESP, and much more. kernel-level bypass. Uses driver communication and ImGui overlay for stealth and performance. | 2025-06-21 | **35** | ZAYIF | 5 | | — |
-| [fcancelog/Escape-from-Tarkov-External-Esp-Aimbot-Hack-Cheat-1](https://github.com/fcancelog/Escape-from-Tarkov-External-Esp-Aimbot-Hack-Cheat-1) | Escape From Tarkov Unity Files. The textures from the .manifest and .bundle files were edited. There are some methods that allow the user to bypass th | 2022-08-27 | **34** | ORTA | 8 | | — |
 | [Mineralized/Krunker-Aimbot](https://github.com/Mineralized/Krunker-Aimbot) | // ==UserScript== // @name         Krunker Powered WheelChair // @namespace    https://github.com/hrt // @version      1.8.8 // @description  WheelCha | 2019-11-10 | **33** | ZAYIF | 2 | | — |
 | [nshtg/ExtCSGO](https://github.com/nshtg/ExtCSGO) | EAC Bypassing ring3 external aimbot | 2017-05-16 | **33** | ZAYIF | 14 | | — |
 | [Foxtrott7/Foxbot-AI-Aimbot](https://github.com/Foxtrott7/Foxbot-AI-Aimbot) | Experimental YOLOv5 AI Aimbot using an Arduino Leonardo as a hardware HID bridge. Demonstrates how to bypass software-based input restrictions for edu | 2026-11-19 | **32** | ORTA | 15 | | — |
-| [m1nestakkl/TIAGO-EXECUTOR-FIVEM](https://github.com/m1nestakkl/TIAGO-EXECUTOR-FIVEM) | Lua isolated and Select Resource \| Esp \| AimBot \| Blocker Resources and Events \| Dumper \| Trigger Finder \| | 2025-10-12 | **31** | ORTA | 3 | | — |
-| [Podiatry30259/FortniteAimbot](https://github.com/Podiatry30259/FortniteAimbot) | Fortnite Aimbot UD EasyAntiCheat | 2026-04-12 | **27** | ZAYIF | 1 | | — |
 | [SpookySec/open-valorant](https://github.com/SpookySec/open-valorant) | An AI based valorant aimbot meant to defeat the "kernel level anti-cheat". | 2021-07-16 | **27** | ZAYIF | 1 | | — |
 | [aditya0x77/Color-Based-Aimbot](https://github.com/aditya0x77/Color-Based-Aimbot) | An OpenCV based Aimbot for Valorant, uses Arduino Leonardo to bypass Vanguard, Use at your own risk. | 2026-08-27 | **26** | ZAYIF | 4 | | — |
 | [AimbotPvP/anti-aimbot](https://github.com/AimbotPvP/anti-aimbot) | Minecraft pvp anti-cheat | 2018-09-07 | **25** | ZAYIF | 0 | | — |
@@ -1113,15 +681,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [liz403/splat2-test-mod-menu](https://github.com/liz403/splat2-test-mod-menu) | Basic mod menu for Splatoon 2. This doesn't bypass anticheat or do anything special, basically a runtime pchtxt. Thanks Shadow and Haxxie | 2026-10-19 | **34** | ZAYIF | 8 | | — |
 | [HelixIndustrialMotors/hytale-helper](https://github.com/HelixIndustrialMotors/hytale-helper) | 🔥 Hytale Hack 2026 – Sandbox RPG Trainer & Mod Menu featuring Mob ESP, Player ESP, Ore ESP, X-Ray, Chest Finder, Fullbright, Fly, Speed, Combat Tools, | 2026-11-24 | **33** | ZAYIF | 1 | | — |
 | [welrshaa/FiveM-Mod-Menu](https://github.com/welrshaa/FiveM-Mod-Menu) | Lua Executor + Spoofer (2024) | 2024-12-06 | **32** | ZAYIF | 2 | | — |
-| [retrenscall3/FiveM-Mod-Menu](https://github.com/retrenscall3/FiveM-Mod-Menu) |  | 2026-04-27 | **30** | ORTA | 2 | | — |
 | [magdytarek11/world-war-3-menu](https://github.com/magdytarek11/world-war-3-menu) | Dominate legacy World War 3 with a full-featured mod menu, EAC bypass, and reliable Steam cheat modules for Windows 10/11. | 2026-11-03 | **28** | ZAYIF | 6 | | — |
-| [himmles/FiveM-Mod-Menu-2024](https://github.com/himmles/FiveM-Mod-Menu-2024) |  | 2025-09-02 | **26** | ZAYIF | 1 | | — |
-| [il3sh3n/FiveM-Mod-Menu-2024](https://github.com/il3sh3n/FiveM-Mod-Menu-2024) |  | 2024-06-08 | **26** | ZAYIF | 1 | | — |
-| [blestoff/FiveM-Mod-Menu](https://github.com/blestoff/FiveM-Mod-Menu) | LunacyDLL | 2026-05-26 | **22** | ZAYIF | 1 | | — |
-| [feedmytrikc/FiveM-Mod-Menu](https://github.com/feedmytrikc/FiveM-Mod-Menu) |  | 2024-12-22 | **22** | ZAYIF | 1 | | — |
-| [h1nkai/FiveM-Mod-Menu-2024](https://github.com/h1nkai/FiveM-Mod-Menu-2024) |  | 2024-07-16 | **22** | ZAYIF | 1 | | — |
 | [SimpleMarcel/Fivem-Legit-Modmenu-Convert-to-Resource](https://github.com/SimpleMarcel/Fivem-Legit-Modmenu-Convert-to-Resource) | This is a Fivem mod menu converted as a resource so you can legitimately test your anticheat. | 2024-04-28 | **19** | ZAYIF | 1 | | — |
-| [ellfect1ve/FiveM-Mod-Menu-2024](https://github.com/ellfect1ve/FiveM-Mod-Menu-2024) |  | 2024-06-15 | **10** | ZAYIF | 1 | | — |
 | [tdaron/Seby](https://github.com/tdaron/Seby) | Seby is a browser mod-menu to inject js scripts. Used to bypass chromebook protections | 2022-06-01 | **3** | ZAYIF | 1 | | — |
 
 ## Throne and Liberty
@@ -1143,96 +704,50 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [RonTheRentalCop/Battle-Eye-Bypass](https://github.com/RonTheRentalCop/Battle-Eye-Bypass) | User Level Bypass for Easy and Battle Eye Anticheat | 2026-04-15 | **32** | ZAYIF | 4 | | — |
 | [stoshelabs/antixray](https://github.com/stoshelabs/antixray) | Packet-level X-ray protection for Hytale — per-player ore obfuscation, fake-ore honeypots, suspect panel and live spectate. | 2026-11-12 | **32** | ZAYIF | 0 | | — |
 | [vintalta/bypass](https://github.com/vintalta/bypass) | bypasses sbs anticheat lol | 2024-04-15 | **32** | ZAYIF | 0 | | — |
-| [01101010110/MODWIN](https://github.com/01101010110/MODWIN) | A tool to customize your Windows Installation ISOs to make them as tiny or as large as you like. Able to add new apps, packages, drivers, files, folde | 2026-03-19 | **31** | ORTA | 187 | | — |
 | [BishopTopG/all-about-eac](https://github.com/BishopTopG/all-about-eac) | All about EAC: an in-depth memflow-only reverse engineering dossier for one exact EasyAntiCheat_EOS.sys build | 2026-09-14 | **31** | ZAYIF | 4 | | — |
-| [KeeperRegard/Aim-Assist-Battlefield-6](https://github.com/KeeperRegard/Aim-Assist-Battlefield-6) | Experience a competitive advantage with Battlefield 6 Cheat Menu, which integrates advanced features such as triggerbot and aim assist. The undetected | 2026-11-27 | **26** | ZAYIF | 1 | | — |
-| [MartinDawgor/VacNet-Toolkit-Extension](https://github.com/MartinDawgor/VacNet-Toolkit-Extension) | A browser extension for an enhanced user experience within the VACNET patrol system. | 2026-10-18 | **26** | ZAYIF | 9 | | — |
 | [gobgolaxi/OculusAI](https://github.com/gobgolaxi/OculusAI) | Machine learning anti-cheat for Minecraft Java. Aim and Crystal PvP monitoring and browser replays for Paper and Folia. | 2026-11-29 | **25** | ZAYIF | 0 | | — |
 | [nuriofernandez/minecraft-anti-xray-experiment](https://github.com/nuriofernandez/minecraft-anti-xray-experiment) | Minecraft plugin to detect Xray players. | 2021-04-12 | **25** | ZAYIF | 1 | | — |
-| [Htonitalin/SQUAD-SUMMONER-CHEAT](https://github.com/Htonitalin/SQUAD-SUMMONER-CHEAT) | Summoner Cheat for Squad is a powerful and reliable private tool for players looking to gain an advantage in tactical battles. Designed with security  | 2025-04-25 | **24** | ZAYIF | 0 | | — |
 | [Nioney1277/Navro](https://github.com/Nioney1277/Navro) | Free and open-source predictive anticheat proxy for Minecraft: Bedrock Edition. Supports versions 1.7–26.65, with experimental physics calculations. | 2026-12-06 | **24** | ZAYIF | 5 | | — |
-| [velyndev/vacnet-labeling-plus](https://github.com/velyndev/vacnet-labeling-plus) | Quality of life extension for Valve's CS2 VACNet clip labeling portal. Seek the whole replay instead of a twelve second window, a player built for rev | 2026-08-23 | **24** | ZAYIF | 7 | | — |
 | [ScaanSs/SSTool](https://github.com/ScaanSs/SSTool) | Más de 100 herramientas de ScreenShare (Minecraft SS) y análisis forense digital en una sola ventana. Por Scaan. | 2026-11-30 | **23** | ZAYIF | 0 | | — |
 | [Scaratech/Breaking-Bark](https://github.com/Scaratech/Breaking-Bark) | The Absolute Stupidity That Is Bark Parental Controls | 2025-05-20 | **23** | ZAYIF | 9 | | — |
 | [Siselea/deltaforce-cleaner](https://github.com/Siselea/deltaforce-cleaner) | Windows clean uninstaller for Delta Force and Tencent ACE (AntiCheatExpert) anti-cheat - removes services, drivers, files, registry and WeGame remnant | 2026-12-01 | **23** | ZAYIF | 1 | | — |
 | [justdoai7080/ai-rock-paper-scissors](https://github.com/justdoai7080/ai-rock-paper-scissors) | AI Rock Paper Scissors with anti-cheat protection, supporting Claude Code, OpenClaw Hermes, and skills installation. How to Play? 1,Tell Openclaw Or H | 2026-04-29 | **23** | ZAYIF | 1 | | — |
 | [Andrea-Filice/DependenciesInstaller](https://github.com/Andrea-Filice/DependenciesInstaller) | Installer for Easy AntiCheat in your game. | 2026-11-26 | **22** | ZAYIF | 1 | | — |
-| [OctavioPB/Trust_Signal_AI](https://github.com/OctavioPB/Trust_Signal_AI) | hybrid analytics platform (Streaming + Batch) that evaluates the authenticity of job interviews without being invasive. By analyzing live audio stream | 2026-11-27 | **22** | ZAYIF | 1 | | — |
-| [api-evangelist/epic](https://github.com/api-evangelist/epic) | Epic Games — independent third-party profile of a public API surface, by API Evangelist. Epic Games operates the Epic Games Store digital storefront a | 2026-09-04 | **22** | ZAYIF | 2 | | — |
 | [b3tar00t/joomsday](https://github.com/b3tar00t/joomsday) | Joomsday : PoC for CVE-2026-123214, a Joomla! web installer authentication bypass leading to unauthenticated Super User creation and remote code execu | 2026-11-25 | **22** | ZAYIF | 6 | | — |
 | [cdryzun/pads-rdp-bypass](https://github.com/cdryzun/pads-rdp-bypass) | Bypass PADS FlexNet remote desktop detection via API Hook (GetSystemMetrics SM_REMOTESESSION). One-click install for RDP/RDS environments. 通过 AppInit_ | 2026-04-09 | **22** | ZAYIF | 1 | | — |
 | [davidfirdaus08/df-links-games](https://github.com/davidfirdaus08/df-links-games) | Free online game portal playable directly in the browser. No download, no login. Features Color Rush, Tap Rush, Aetherun (fantasy RPG), and Veyndao (3 | 2026-08-20 | **22** | ZAYIF | 1 | | — |
-| [lexa1337/immortalv1](https://github.com/lexa1337/immortalv1) | An internal cheat for Counter-Strike: Global Offensive | 2022-07-09 | **22** | ZAYIF | 2 | | — |
-| [CrimsonCrystal13/hwid-reset-tool](https://github.com/CrimsonCrystal13/hwid-reset-tool) | HWID spoofer + TempSpoofer loader: resets hardware IDs, clears trace logs, bypasses HWID bans for game anti-cheats. | 2026-11-10 | **21** | ZAYIF | 0 | | — |
 | [7dsol3/konaet-sentinel](https://github.com/7dsol3/konaet-sentinel) | Konaet Sentinel — anti-cheat comportamental com escudo, evidência e banimento manual por máquina. Site e teste de 30 dias. | 2026-10-29 | **20** | ZAYIF | 0 | | — |
-| [Alierkn/vanguard-trust-lab](https://github.com/Alierkn/vanguard-trust-lab) | Evidence-bounded system security research on Vanguard host trust, privilege, platform integrity, and availability. | 2026-10-12 | **20** | ZAYIF | 0 | | — |
 | [Luiss156/link-gate-jumper](https://github.com/Luiss156/link-gate-jumper) | 2026 Ad-Link Gate Bypass Userscript for Linkvertise LootLabs Work.ink Lockr and 40 Plus Redirect Portals | 2026-11-14 | **20** | ZAYIF | 69 | | — |
 | [Puqiyuan/Mutt_Getmail_Msmtp](https://github.com/Puqiyuan/Mutt_Getmail_Msmtp) | Install and Configure mutt, getmail and msmtp, proxy socks5, bypasss GFW. | 2017-09-25 | **20** | ZAYIF | 1 | | — |
 | [cognis-digital/cheatsense](https://github.com/cognis-digital/cheatsense) | Anti-cheat telemetry analyzer that ingests game session logs and flags statistically anomalous input/aim/movement signatures with explainable per-flag | 2026-06-30 | **20** | ZAYIF | 0 | | — |
 | [eg000by/samara-go](https://github.com/eg000by/samara-go) | оГород — location-based farm game on the real map of St. Petersburg: PostGIS anti-cheat, event log → DataLens BI. React + FastAPI + Supabase | 2026-06-15 | **20** | ZAYIF | 0 | | — |
-| [hugsband/BearKingdomGuard](https://github.com/hugsband/BearKingdomGuard) | Server-side integrity checks for Valheim dedicated servers: catches imported characters, cheated or off-server gear, and non-admin world-rule changes, | 2026-09-14 | **20** | ZAYIF | 0 | | — |
-| [shumelyak69/Open-source-dota-skin-changer](https://github.com/shumelyak69/Open-source-dota-skin-changer) | This project is for educational and experimental purposes only. Using third-party software to modify game files or inject code into Dota 2 may violate | 2026-07-18 | **20** | ZAYIF | 1 | | — |
 | [Frankfurt525414/Anti-Cheat-Removers](https://github.com/Frankfurt525414/Anti-Cheat-Removers) | Bat file to remove specific anti-cheats in case it's not removed from the game uninstall. | 2026-03-26 | **19** | ZAYIF | 3 | | — |
 | [GabriWar/win11-autounattend](https://github.com/GabriWar/win11-autounattend) | Windows 11 autounattend mesclado (Schneegans base + UnattendedWinstall tweaks) - gaming/anti-cheat ready | 2026-06-11 | **19** | ZAYIF | 1 | | — |
 | [HEEAAP/Sentinel-Anti-Cheat](https://github.com/HEEAAP/Sentinel-Anti-Cheat) | Sentinel is a lightweight anti-cheat solution designed for learning the fundamentals of memory protection, hook detection, and game security engineeri | 2026-09-17 | **19** | ZAYIF | 1 | | — |
 | [SovarLomusar/Block-Tales-Aether](https://github.com/SovarLomusar/Block-Tales-Aether) | Download Block Tales Cheat 2025: Auto Farm, Auto Craft, Auto Sell, Dungeon Teleport & Anti-Cheat Bypass. Roblox | 2025-06-10 | **19** | ZAYIF | 1 | | — |
 | [acoyfellow/kiln](https://github.com/acoyfellow/kiln) | Spec-gated shadow execution firewall (Edge-Speed Tether), Anti-Cheat Layer 1.5, and immortal evolution engine fusing Sundog, Spore, Amber, Assay, and  | 2026-12-07 | **19** | ZAYIF | 2 | | — |
-| [adityashr/Quiz-Game-](https://github.com/adityashr/Quiz-Game-) | An interactive Quiz Application built using HTML, CSS, and JavaScript. The app includes a per-question timer (30 seconds), a total quiz timer (15 minu | 2026-04-15 | **19** | ZAYIF | 1 | | — |
-| [Noizy227/New-Launcher](https://github.com/Noizy227/New-Launcher) | 🚀 Full Description (Полное описание)Maximize your gaming potential with our premium All-In-One Mod & Cheat Launcher. Designed for gamers who want tota | 2026-08-27 | **18** | ZAYIF | 0 | | — |
 | [gagaltotal/cve-2026-24858](https://github.com/gagaltotal/cve-2026-24858) | CVE-2026-24858 - Administrative FortiCloud SSO authentication bypass | 2026-02-10 | **18** | ZAYIF | 1 | | — |
 | [ulas-demr/zapret-turkey](https://github.com/ulas-demr/zapret-turkey) | DPI bypass for Turkey Multi platform \| zapret-turkey: A robust, community-driven fork of bol-van/zapret tailored for Turkish ISPs. Circumvents Deep P | 2026-05-20 | **18** | ZAYIF | 2 | | — |
 | [Armanishefu123/gummy-anticheat](https://github.com/Armanishefu123/gummy-anticheat) | an open source cs 1.6 scanner totally free | 2026-12-04 | **17** | ZAYIF | 0 | | — |
-| [CrossOver-Game-Runner/.github](https://github.com/CrossOver-Game-Runner/.github) | CrossOver Game Runner launches Windows games on Apple Silicon and Intel Macs without dual-booting or virtual machines. Wine-based translation layer fo | 2026-05-12 | **17** | ZAYIF | 0 | | — |
 | [Neui1802/Easy-Anti-Cheat-Fix](https://github.com/Neui1802/Easy-Anti-Cheat-Fix) | Fixes Easy Anti-Cheat (EOS) service issues if a game with EOS says Easy Anti Cheat is not installed | 2026-03-22 | **17** | ZAYIF | 0 | | — |
 | [NezuFR/GameDico](https://github.com/NezuFR/GameDico) | Learn what gamers are talking about: 90+ gaming and anti-cheat terms explained with illustrations. EN / FR. No cheats provided. | 2026-11-20 | **17** | ZAYIF | 0 | | — |
 | [Niyonne/NAC-Niyonne-Anti-Cheat](https://github.com/Niyonne/NAC-Niyonne-Anti-Cheat) | NAC is an anti-cheat system based on real-time game data. It analyzes player behavior and prevents bypass of NAC flags and NAC bans (temporary or perm | 2026-05-05 | **17** | ZAYIF | 0 | | — |
-| [RblxDevofficial/SteamAchievement](https://github.com/RblxDevofficial/SteamAchievement) | # SteamUnlocker PRO A lightweight WPF utility for managing Steam achievements cleanly. ### Features - Auto-detects installed Steam games - Batch unloc | 2026-07-23 | **17** | ZAYIF | 0 | | — |
-| [Tias-GorillaTag/Introduction](https://github.com/Tias-GorillaTag/Introduction) | Tias \| Developer specializing in cybersecurity, OSINT, digital forensics, and game modifications. Known for Gorilla Tag mod menus, FiveM PC checking, | 2026-11-13 | **17** | ZAYIF | 0 | | — |
 | [byrehaan/tictactoeonline.in](https://github.com/byrehaan/tictactoeonline.in) | Real-time multiplayer tic-tac-toe with leaderboards, offline mode, and anti-cheat. Built for nostalgic gaming without toxicity. | 2026-03-07 | **17** | ZAYIF | 0 | | — |
-| [gmh5225/PUBG_Data_analysis](https://github.com/gmh5225/PUBG_Data_analysis) | PUBG, a popular online game, is a goldmine for data analysis. Players' actions provide insights into strategies, trends, and esports talent scouting.  | 2023-09-22 | **17** | ZAYIF | 0 | | — |
-| [joyy28879-netizen/orbitlock-daily-game](https://github.com/joyy28879-netizen/orbitlock-daily-game) | OrbitLock Daily: Bite-sized daily orbital slingshot puzzle game for Reddit Devvit Web with deterministic UTC seeds & anti-cheat replay verification | 2026-12-03 | **17** | ZAYIF | 0 | | — |
 | [krishnamittal0409-commits/GhostTrace-Release](https://github.com/krishnamittal0409-commits/GhostTrace-Release) | GhostTrace Public Distribution - Client Mod & Payload Inspector Anti-Cheat for Minecraft 1.20 - 26.x (Multi-Java Releases) | 2026-11-20 | **17** | ZAYIF | 0 | | — |
-| [system32-os/system32](https://github.com/system32-os/system32) | System32: OS & 3D Simulator (v4.1 Beta) — Official game portal & standalone Windows (.EXE) release featuring Windows 11 simulation, 3D city, 3D CS2 wi | 2026-11-21 | **17** | ZAYIF | 0 | | — |
-| [tasminkhan/tic-tac-toe-hardware-gaming-interface-2023](https://github.com/tasminkhan/tic-tac-toe-hardware-gaming-interface-2023) | Hardware-based Tic Tac Toe game implemented using digital logic circuits with flip-flops, logic gates, and bicolor LEDs. Features anti-cheat mechanism | 2025-09-09 | **17** | ZAYIF | 0 | | — |
 | [tavaressxmateus-dotcom/Sync-Spoofer-Anti-Cheat](https://github.com/tavaressxmateus-dotcom/Sync-Spoofer-Anti-Cheat) | Best Free One-Click HWID Spoofer Solution \| Works with 28+ Games \| No Windows Reinstall Needed | 2026-11-25 | **17** | ZAYIF | 0 | | — |
-| [theantipopau/epic-games-steam-setup](https://github.com/theantipopau/epic-games-steam-setup) | Interactive wizard that sets up any installed Epic Games Store title to launch correctly as a Steam non-Steam game via OSOL (works around entitlement/ | 2026-07-06 | **17** | ZAYIF | 0 | | — |
-| [worstpoetGIT/Crystal-Hunt](https://github.com/worstpoetGIT/Crystal-Hunt) | A real-time multiplayer mobile crystal collection game built with Unity, featuring host-authoritative networking, GPS integration, and comprehensive a | 2026-10-18 | **17** | ZAYIF | 0 | | — |
 | [zerothefallen/atac](https://github.com/zerothefallen/atac) | An open-source, whitelist-based anticheat for Garry's Mod. Read installation info in wiki | 2014-09-25 | **17** | ZAYIF | 0 | | — |
 | [mbadanoiu/MAL-001](https://github.com/mbadanoiu/MAL-001) | MAL-001: FreeMarker Server-Side Template Injection in Liferay Portal | 2024-01-02 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [portalconductorvault/DiscordObhod-New](https://github.com/portalconductorvault/DiscordObhod-New) | Инструменты для работы Discord и YouTube в Windows при ограничениях доступа. Версия 1.10.2 содержит обновления стратегий, IPSet и `service.bat`; перед | 2026-09-17 | **16** | ZAYIF | 0 | | — |
-| [BullaTalina/ip-stresser](https://github.com/BullaTalina/ip-stresser) | Elite Python Tool - A cutting-edge network ip stresser by https://elitestresser.club 🚀. Unleash 11 game-specific floods, 4 UDP, 4 TCP, and 3 HTTP meth | 2025-03-26 | **14** | ZAYIF | 31 | | — |
-| [Direnta/TFAVBypass](https://github.com/Direnta/TFAVBypass) | Created by 3dsboy08. This script essentially bypasses the anti-exploit on the RBLX game: "Tales from the Valley". | 2018-06-30 | **13** | ZAYIF | 0 | | — |
 | [ApourtArtt/NtHkBypass](https://github.com/ApourtArtt/NtHkBypass) | Bypass Xigncode verification on Nostale HK server | 2022-05-27 | **12** | GÜRÜLTÜ/İLGİSİZ | 3 | | — |
 | [FebVeg/AdminRightsUserHelper](https://github.com/FebVeg/AdminRightsUserHelper) | Run as a file administrator from the remote computer during a screen share via Microsoft Teams | 2024-01-11 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [Khotyz/RemotePlayForEveryone](https://github.com/Khotyz/RemotePlayForEveryone) | Unlock Steam Remote Play Together for any game or launcher. A tiny, lightweight spoofer that bypasses the "unsupported game" limitation. No installati | 2026-11-29 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [YTxFSGAMERz/WinAurex](https://github.com/YTxFSGAMERz/WinAurex) | Comprehensive collection of scripts, registry tweaks, and tools to optimize Windows 10/11 for peak performance,   gaming, and privacy. Features automa | 2026-12-01 | **12** | ZAYIF | 18 | | — |
 | [YellowNoteAura/Coolmuster-Android-Unlocker-2026](https://github.com/YellowNoteAura/Coolmuster-Android-Unlocker-2026) | coolmuster android unlocker download — Coolmuster Android Unlocker for Windows 11 & 10. Direct download, install steps and setup guide. | 2026-08-14 | **12** | GÜRÜLTÜ/İLGİSİZ | 6 | | — |
 | [Yuyuko-sama/Xigncode-bypass](https://github.com/Yuyuko-sama/Xigncode-bypass) | This mod requires latest version of toolbox! it can be installed just like any other mod(๑•̀ㅂ•́)و✧ | 2020-03-08 | **12** | GÜRÜLTÜ/İLGİSİZ | 5 | | — |
 | [ismael-miguel/xcb-installer](https://github.com/ismael-miguel/xcb-installer) | XignCode Bypasser installer for Blade & Soul | 2018-05-14 | **10** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
 | [sevcator/zapret-ps1](https://github.com/sevcator/zapret-ps1) | 📡 Install DPI internet-censorship bypass via Windows PowerShell | 2025-03-25 | **8** | ZAYIF | 4 | | — |
-| [TotallyNotAHaxxer/VAC-Bypasser-Windows](https://github.com/TotallyNotAHaxxer/VAC-Bypasser-Windows) | A simple plain DLL injector for windows written in C++ using ImGui | 2022-09-24 | **7** | ZAYIF | 10 | | — |
 | [Palmtree890/pipass-zerotrace](https://github.com/Palmtree890/pipass-zerotrace) | bypass restriction software on most school/work devices by streaming firefox over vnc  on a raspberry pi and accessing it with the browser with no sof | 2026-02-27 | **6** | ZAYIF | 2 | | — |
 | [Mortarlunafigure/hwid-spoofer](https://github.com/Mortarlunafigure/hwid-spoofer) | Hardware ID Spoofer Free for Windows 11 - Local workstation deployment package with pre-configured environment to bypass hardware... | 2026-06-22 | **5** | ZAYIF | 0 | | — |
 | [SinaAboutalebi/Afaq-Fucker](https://github.com/SinaAboutalebi/Afaq-Fucker) | Bypass(SpooF Or Disable) VisibilityChange Api Listener on sites | 2022-04-08 | **5** | ZAYIF | 5 | | — |
 | [ssd39/apk-burpsuit-support-injector](https://github.com/ssd39/apk-burpsuit-support-injector) | Utility to  add network config file in apk. Which bypass the proxy intercept restriction for user installed burpsuit CA certificate. | 2021-05-06 | **5** | ZAYIF | 6 | | — |
-| [CapitalChairman/DiscordFix-2026](https://github.com/CapitalChairman/DiscordFix-2026) | Сборка для Windows с настройками и стратегиями zapret для работы с ограничениями подключения Discord. Результат зависит от сети, провайдера и выбранно | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordFix-New](https://github.com/CapitalChairman/DiscordFix-New) | Версия для Windows на основе zapret-discord-youtube с ручным запуском стратегий через BAT-скрипты. Подходит для проверки разных вариантов подключения  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordObhod-2026](https://github.com/CapitalChairman/DiscordObhod-2026) | Инструменты для запуска стратегий zapret в Windows при ограничениях доступа к Discord и YouTube. Конкретный результат зависит от используемой стратеги | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordZapret-2026](https://github.com/CapitalChairman/DiscordZapret-2026) | Сборка DiscordZapret для Windows с поддержкой стратегий zapret для Discord и YouTube. Доступность сервисов зависит от провайдера, сети и выбранной кон | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordZapret-New](https://github.com/CapitalChairman/DiscordZapret-New) | Обновлённые файлы zapret-discord-youtube для Windows на основе версии 1.10.2. В проекте используются BAT-скрипты для ручного запуска и работы со служб | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/zapret-discord-youtube-2026](https://github.com/CapitalChairman/zapret-discord-youtube-2026) | zapret-discord-youtube для Windows на основе версии 1.10.2: стратегии для Discord и YouTube, ручной запуск через general*.bat и работа со службой чере | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordFix-2026](https://github.com/Capitalbinrestore/DiscordFix-2026) | Сборка на основе zapret-discord-youtube 1.10.2 для Windows. Включает стратегии для Discord и YouTube, ручной запуск через BAT-скрипты и работу со служ | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordObhod-2026](https://github.com/Capitalbinrestore/DiscordObhod-2026) | zapret-discord-youtube 1.10.2 для Windows с набором стратегий подключения Discord и YouTube. Выбор подходящего варианта выполняется по инструкции прое | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordZapret-2026](https://github.com/Capitalbinrestore/DiscordZapret-2026) | Версия zapret-discord-youtube 1.10.2 для работы с ограничениями доступа к Discord и YouTube в Windows. Результат зависит от провайдера, сети и выбранн | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/FixDiscord-Update](https://github.com/Capitalbinrestore/FixDiscord-Update) | Вариант сборки zapret-discord-youtube 1.10.2 для Windows с обновлёнными стратегиями подключения и дополнительными исправлениями. Для запуска использую | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/ZapretDiscord-Update](https://github.com/Capitalbinrestore/ZapretDiscord-Update) | Обновлённая сборка для Windows на базе zapret-discord-youtube 1.10.2. Доступны ручной запуск стратегий через `general*.bat`, а также установка и диагн | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/zapret-discord-youtube-1.10.2](https://github.com/Capitalbinrestore/zapret-discord-youtube-1.10.2) | Сборка zapret-discord-youtube 1.10.2 для Windows: обновлённые стратегии, исправления и актуальный IPSet из указанного релиза. Поддерживаются ручной за | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordFix-New](https://github.com/portalconductorvault/DiscordFix-New) | Версия 1.10.2 для Windows с набором стратегий для работы Discord и YouTube при ограничениях сетевого доступа. Доступны ручной запуск через BAT-скрипты | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordFix-Update](https://github.com/portalconductorvault/DiscordFix-Update) | Обновлённая сборка Discord для Windows на основе zapret-discord-youtube 1.10.2. В проекте используются стратегии ручного запуска и служебный сценарий  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordZapret-New](https://github.com/portalconductorvault/DiscordZapret-New) | Версия 1.10.2 для Windows с настройками zapret для Discord и YouTube. Стратегии запускаются через `general*.bat`, а `service.bat` предназначен для раб | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordZapret-Update](https://github.com/portalconductorvault/DiscordZapret-Update) | Сборка zapret-discord-youtube 1.10.2 для Windows. Включает обновлённые стратегии `SIMPLE FAKE`, `EXP` и `ALT1`, новые фиксы и обновлённый IPSet; резул | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/zapret-discord-youtube-1.10.2](https://github.com/portalconductorvault/zapret-discord-youtube-1.10.2) | Версия 1.10.2 проекта zapret-discord-youtube для Windows с ручным запуском стратегий через BAT-скрипты и поддержкой работы со службой. Для запуска исп | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [GrandWindWedge/Vape-V4-Client-Release](https://github.com/GrandWindWedge/Vape-V4-Client-Release) | Honestly, vape V4 is the next-gen Minecraft PvP utility client built for crystal, bedwars, and practice servers — featuring the Spectre injection core | 2026-06-27 | **1** | ZAYIF | 0 | | — |
 
 ## TERİM:topic:roblox|indie
 
@@ -1282,7 +797,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [bypasslinks5-del/bypass-linkvertise-lootlabs-lockr](https://github.com/bypasslinks5-del/bypass-linkvertise-lootlabs-lockr) | Auto link bypasser userscript — BypassLinkvertise, LootLabs, Work.ink, Lockr & 40+ ad-link gates. Free, no surveys. Powered by bypass-links.com | 2026-09-16 | **12** | GÜRÜLTÜ/İLGİSİZ | 9 | | — |
 | [mov-ebx/Image2Lua](https://github.com/mov-ebx/Image2Lua) | An image to Roblox Lua converter, allowing for decal-less images in games! | 2024-03-08 | **12** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
 | [v60x/Boombox-Hangout-List-2436-Audios-](https://github.com/v60x/Boombox-Hangout-List-2436-Audios-) | A compile of bypassed audios me and some friends have collected over the years, with some special additions like asset permission lists from hangouts  | 2026-06-25 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Clypus/ByeRTE](https://github.com/Clypus/ByeRTE) | Linux için GoodbyeDPI tarzı DPI engel aşıcı — Discord & Roblox (Türkiye). zapret2 + DoH, kapatınca sistem eski haline döner. | 2026-10-20 | **6** | ZAYIF | 2 | | — |
 | [Solo-Central/v7](https://github.com/Solo-Central/v7) | Solo Central is a web based unblocked gaming site, designed to bypass school censorship, Solo Central is powered by Scramjet. | 2026-09-13 | **6** | ZAYIF | 3 | | — |
 
 ## TERİM:topic:exploit|indie
@@ -1305,7 +819,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [madfxr/Twenty-Three-Scanner](https://github.com/madfxr/Twenty-Three-Scanner) | CVE-2026-24061 - GNU InetUtils Telnetd Remote Authentication Bypass | 2026-01-31 | **33** | ZAYIF | 4 | | — |
 | [nikannafas04-sketch/slowloris](https://github.com/nikannafas04-sketch/slowloris) | https://slowloris.netlify.app/ | 2026-01-28 | **33** | ZAYIF | 4 | | — |
 | [GB102/VirtualEXploiter](https://github.com/GB102/VirtualEXploiter) | VFGadget locator to facilitate Counterfeit Object-Oriented Programming (COOP) and Loop-Oriented Programming (LOP) attacks to bypass advanced security  | 2025-03-16 | **24** | ZAYIF | 23 | | — |
-| [geniuszly/GenDecryptAuthme](https://github.com/geniuszly/GenDecryptAuthme) | A Python tool for decrypting passwords hashed with the AuthMe SHA256 algorithm. Ideal for penetration testing and security audits on Minecraft servers | 2024-08-09 | **24** | ZAYIF | 6 | | — |
 | [heraldist-requiredcourse4681/RAT](https://github.com/heraldist-requiredcourse4681/RAT) | Build powerful Remote Access Trojans with RAT's intuitive builder, featuring anti-VM bypass, Discord webhooks, and one-click EXE generation. | 2026-10-14 | **24** | ZAYIF | 4 | | — |
 | [Scaratech/Breaking-Bark](https://github.com/Scaratech/Breaking-Bark) | The Absolute Stupidity That Is Bark Parental Controls | 2025-05-20 | **23** | ZAYIF | 9 | | — |
 | [B4l3rI0n/CVE-2023-42793](https://github.com/B4l3rI0n/CVE-2023-42793) | Proof-of-concept exploit for CVE-2023-42793 - JetBrains TeamCity authentication bypass leading to unauthenticated remote code execution (CVSS 9.8, CIS | 2026-11-22 | **22** | ZAYIF | 11 | | — |
@@ -1320,7 +833,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [sh4den/CVE-2026-24061](https://github.com/sh4den/CVE-2026-24061) | Proof of Concept: CVE-2026-24061 is a critical authentication bypass vulnerability in GNU inetutils-telnetd allowing unauthenticated remote attackers  | 2026-07-06 | **22** | ZAYIF | 6 | | — |
 | [xthalach/CVE-2024-11318](https://github.com/xthalach/CVE-2024-11318) | This repository details an IDOR vulnerability in AbsysNet 2.3.1, which allows a remote attacker to brute-force session IDs via the /cgi-bin/ocap/ endp | 2024-11-24 | **22** | ZAYIF | 1 | | — |
 | [GabinCleaver/Block_ByPass](https://github.com/GabinCleaver/Block_ByPass) | ✨ Un court code qui permet ByPass quand on a bloqué quelqu'un sur discord en Python par moi, et en français. | 2021-06-09 | **18** | ZAYIF | 3 | | — |
-| [fixedbyreboot/CVE-2026-11800-POC](https://github.com/fixedbyreboot/CVE-2026-11800-POC) | POC for CVE-2026-11800 - JWT algorithm confusion in Keycloak identity brokering: the IdP RSA public key DER bytes are accepted as an HMAC secret, mint | 2026-11-10 | **18** | ZAYIF | 1 | | — |
 | [gagaltotal/cve-2026-24858](https://github.com/gagaltotal/cve-2026-24858) | CVE-2026-24858 - Administrative FortiCloud SSO authentication bypass | 2026-02-10 | **18** | ZAYIF | 1 | | — |
 
 ## RuneScape / OSRS
@@ -1348,7 +860,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [opencollab-incubator/Boar](https://github.com/opencollab-incubator/Boar) | FOSS Minecraft: Bedrock Edition predictive anticheat | 2026-12-02 | **51** | ORTA | 116 | | — |
 | [At87668/MinerTrack](https://github.com/At87668/MinerTrack) | The Powerful Anti-Xray, help you auto catch X-rayers and punish them according to your configuration. | 2026-11-14 | **50** | ORTA | 27 | | — |
 | [ManInMyVan/Minecraft-Anticheat-List](https://github.com/ManInMyVan/Minecraft-Anticheat-List) | A List of Minecraft Anticheats | 2026-12-02 | **50** | ORTA | 48 | | — |
-| [NoCheatPlus/NoCheatPlus](https://github.com/NoCheatPlus/NoCheatPlus) | Anti cheating plugin for Minecraft (Bukkit/Spigot). | 2021-06-04 | **50** | GÜÇLÜ | 400 | | — |
 | [Yeregorix/Mirage](https://github.com/Yeregorix/Mirage) | The best solution against xray users | 2026-08-18 | **50** | ORTA | 20 | | — |
 | [g4vrk/React](https://github.com/g4vrk/React) | AI-powered Minecraft anti-cheat focused on aim assistance detection using deterministic heuristics and cloud-based behavioral inference. Supports cust | 2026-11-12 | **50** | ORTA | 4 | | — |
 | [RiseShieldDev/AntiXrayViewer](https://github.com/RiseShieldDev/AntiXrayViewer) | AntiXrayViewer - Minecraft anti-cheat plugin for Paper 1.21.11. Detects and records X-Ray cheaters \| Античит плагин для защиты от X-Ray читов | 2026-08-15 | **49** | ORTA | 2 | | — |
@@ -1468,7 +979,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [MSWS/NOPE](https://github.com/MSWS/NOPE) | 1.16 Minecraft AntiCheat | 2022-08-06 | **30** | ORTA | 30 | | — |
 | [vectrixdevelops/guardiansponge](https://github.com/vectrixdevelops/guardiansponge) | :trident: Guardian - An extensive AntiCheat plugin for Sponge. | 2018-10-12 | **30** | ZAYIF | 18 | | — |
 | [dilmuratovv/SentinelAC](https://github.com/dilmuratovv/SentinelAC) | Prediction-based anticheat for Paper 1.21–26.3 (GrimAC engine). Sentinel suite by azicoo. | 2026-12-01 | **29** | ZAYIF | 0 | | — |
-| [Comiclyy/AmethystClient](https://github.com/Comiclyy/AmethystClient) | Minecraft hacked client for Hypixel, Mineplex, Minemen and other servers Built in configs for Hypixel Bedwars, Hypixel Skywars And anything from Cakew | 2023-02-04 | **28** | ZAYIF | 5 | | — |
 | [Dushelow/TotemCraft-Docs](https://github.com/Dushelow/TotemCraft-Docs) | Ванильный Minecraft сервер - техническая документация | 2026-11-29 | **28** | ZAYIF | 1 | | — |
 | [Elomcraft/autoss](https://github.com/Elomcraft/autoss) | Automatic Minecraft screenshare scanner: one PowerShell command finds cheat clients, modified/deleted mods, injected DLLs, Faker and more | 2026-11-11 | **28** | ZAYIF | 0 | | — |
 | [Imrglop/GCD-AntiCheat-Old](https://github.com/Imrglop/GCD-AntiCheat-Old) | This anti cheat uses the Scripting API to fight some weaknesses in Minecraft: Bedrock Edition | 2021-02-14 | **28** | ZAYIF | 13 | | — |
@@ -1483,7 +993,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Asintotoo/GrimLogger](https://github.com/Asintotoo/GrimLogger) | Store GrimAC's logs into a Database with GrimLogger | 2024-11-16 | **26** | ZAYIF | 0 | | — |
 | [NanoBotAgent/NomadSMP-Core](https://github.com/NanoBotAgent/NomadSMP-Core) | PaperMC plugin for NomadSMP — weekly house migration, 51 daily buffs, progression locks, anti-cheat, and social features | 2026-05-12 | **26** | ZAYIF | 0 | | — |
 | [Ramixy/RamixyCheaker](https://github.com/Ramixy/RamixyCheaker) | Проверка ПК на читы для Minecraft одной кнопкой: скрытые и открытые читы, память javaw, следы, моды | 2026-11-20 | **26** | ZAYIF | 1 | | — |
-| [SirWorldBanYT/Bot-Crash](https://github.com/SirWorldBanYT/Bot-Crash) | Bot para probar la protección de tu servidor de minecraft | 2022-03-20 | **26** | ZAYIF | 9 | | — |
 | [TypeThe0ry/MCAce](https://github.com/TypeThe0ry/MCAce) | MCAce: privacy-first Fabric client inventory, resource-pack telemetry, server correlation, and signed current-connection anti-cheat policy for Minecra | 2026-09-30 | **26** | ZAYIF | 1 | | — |
 | [enis1enis2/Windfall-AntiCheat](https://github.com/enis1enis2/Windfall-AntiCheat) | Free, open-source Minecraft anti-cheat plugin (1.7–26.2). Detects movement, combat, and inventory exploits. Paper/Spigot compatible. | 2026-12-07 | **26** | ZAYIF | 9 | | — |
 | [vectrixdevelops/elderguardian](https://github.com/vectrixdevelops/elderguardian) | :trident: ElderGuardian - An optional Mixin Mod for Guardian that adds extra utilities otherwise inaccessible from the API. | 2017-12-14 | **26** | ZAYIF | 2 | | — |
@@ -1498,13 +1007,9 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [nuriofernandez/minecraft-anti-xray-experiment](https://github.com/nuriofernandez/minecraft-anti-xray-experiment) | Minecraft plugin to detect Xray players. | 2021-04-12 | **25** | ZAYIF | 1 | | — |
 | [MuNET-OSS/SeedShield](https://github.com/MuNET-OSS/SeedShield) | Paper/Spigot 服务器加密结构种子保护插件 —— 使用 SHA-256 防止 chunkbase、SeedCrackerX 等工具定位结构。支持 Paper 1.20.5+ 及其 fork（Leaves、Purpur 等） | 2026-03-18 | **24** | ZAYIF | 7 | | — |
 | [Nioney1277/Navro](https://github.com/Nioney1277/Navro) | Free and open-source predictive anticheat proxy for Minecraft: Bedrock Edition. Supports versions 1.7–26.65, with experimental physics calculations. | 2026-12-06 | **24** | ZAYIF | 5 | | — |
-| [bsommerfeld/antiac](https://github.com/bsommerfeld/antiac) | An anti-autoclicker plugin for minecraft | 2025-08-10 | **24** | ZAYIF | 7 | | — |
-| [geniuszly/GenDecryptAuthme](https://github.com/geniuszly/GenDecryptAuthme) | A Python tool for decrypting passwords hashed with the AuthMe SHA256 algorithm. Ideal for penetration testing and security audits on Minecraft servers | 2024-08-09 | **24** | ZAYIF | 6 | | — |
 | [niqumu/Knave](https://github.com/niqumu/Knave) | Open-source barebones anticheat for Minecraft 1.8 | 2024-04-11 | **24** | ZAYIF | 4 | | — |
 | [redraskal/Aperture](https://github.com/redraskal/Aperture) | A plugin utilizing an exploit in Minecraft 1.8 to check for illegal Minecraft versions. | 2019-01-16 | **24** | ZAYIF | 2 | | — |
 | [7byLoper/Gloom](https://github.com/7byLoper/Gloom) |  | 2026-10-24 | **23** | ZAYIF | 0 | | — |
-| [ALEeMAYAyt/BananaAntiCheat](https://github.com/ALEeMAYAyt/BananaAntiCheat) | 🍌 Anticheat basilare per Minecraft 1.8+ \| Leggero, affidabile, performante, open-source. | 2026-07-26 | **23** | ZAYIF | 1 | | — |
-| [ArdianDest/Javaw-scanner-](https://github.com/ArdianDest/Javaw-scanner-) | Minecraft Screenshare & RAM Scanner  Detect hidden cheats instantly. This tool finds deep memory inspection on javaw.exe and RAM to catch injected Gho | 2026-10-29 | **23** | ZAYIF | 1 | | — |
 | [D3AD-E/minecraft-mod-replacer](https://github.com/D3AD-E/minecraft-mod-replacer) | Bypass hashsum checks with minecraft mod replacer | 2025-07-28 | **23** | ZAYIF | 0 | | — |
 | [DeMaxi1337/FTBLimit](https://github.com/DeMaxi1337/FTBLimit) | paper 1.21.1 plugin to restrict FTB Ultimine mod | 2026-09-09 | **23** | ZAYIF | 1 | | — |
 | [K0itoyuu/Castorice](https://github.com/K0itoyuu/Castorice) | A cheat detection program for Minecraft (like Paladin) | 2025-07-05 | **23** | ZAYIF | 1 | | — |
@@ -1538,14 +1043,12 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [N0thyTVOff/ACM](https://github.com/N0thyTVOff/ACM) | Plugin anti-triche c?t? serveur pour Paper 26.x | 2026-08-09 | **22** | ZAYIF | 1 | | — |
 | [Nyaannn/MCProtocol](https://github.com/Nyaannn/MCProtocol) | based server utility | 2022-10-21 | **22** | ZAYIF | 1 | | — |
 | [S3lfuve/ayakalc](https://github.com/S3lfuve/ayakalc) | AyakaLC is a tool to help you clean your pc after use cheat clients for minecraft. | 2025-08-29 | **22** | ZAYIF | 2 | | — |
-| [SzdzZAX/NoCheatPlus](https://github.com/SzdzZAX/NoCheatPlus) | Anti cheating plugin for Minecraft (Bukkit/Spigot). | 2023-08-24 | **22** | ZAYIF | 2 | | — |
 | [aurickk/Spectator-Attack](https://github.com/aurickk/Spectator-Attack) | Fabric client-side mod that lets you actually hit things while you're in spectator mode. | 2026-04-14 | **22** | ZAYIF | 1 | | — |
 | [dwgx/strict](https://github.com/dwgx/strict) | Fabric server access-control and mod verification experiment for Minecraft 1.21.x | 2026-07-10 | **22** | ZAYIF | 2 | | — |
 | [nelpats/Sleuth](https://github.com/nelpats/Sleuth) | An open-source Minecraft Anti-fraud detection through statistical analysis. | 2023-11-11 | **22** | ZAYIF | 2 | | — |
 | [noahonfyre/RelayAC](https://github.com/noahonfyre/RelayAC) | Moved. See: https://github.com/noahonfyre/trustedclients | 2025-06-03 | **22** | ZAYIF | 2 | | — |
 | [ohto-ai/illegal-scanner](https://github.com/ohto-ai/illegal-scanner) | Scan illegal, unobtainable or modified items | 2026-07-21 | **22** | ZAYIF | 2 | | — |
 | [oiupoyt/AntiOpAbuse](https://github.com/oiupoyt/AntiOpAbuse) | minecraft server anticheat that streams your console to a discord webhook in real time. masks pm contents and join ips, flags creative-mode inventory  | 2026-03-21 | **22** | ZAYIF | 2 | | — |
-| [prooflineac/prooflineac](https://github.com/prooflineac/prooflineac) | Every hit replayed. Every flag proven. Good game. | 2026-12-06 | **22** | ZAYIF | 2 | | — |
 | [saturnus25/EZCatch](https://github.com/saturnus25/EZCatch) | Portable Windows scanner for Minecraft Java JARs, running instances, and module evidence. | 2026-11-30 | **22** | ZAYIF | 1 | | — |
 | [KuryCat/GhostJoin](https://github.com/KuryCat/GhostJoin) | Minimal Python Minecraft (Java Edition) protocol client for testing anti-bot/anti-cheat systems on servers you own or are authorized to test. | 2026-07-28 | **21** | ZAYIF | 0 | | — |
 | [7dsol3/konaet-sentinel](https://github.com/7dsol3/konaet-sentinel) | Konaet Sentinel — anti-cheat comportamental com escudo, evidência e banimento manual por máquina. Site e teste de 30 dias. | 2026-10-29 | **20** | ZAYIF | 0 | | — |
@@ -1559,8 +1062,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [SakuraKoi/CPSCounter](https://github.com/SakuraKoi/CPSCounter) | CPS counter with overage warning | 2021-01-26 | **20** | ZAYIF | 0 | | — |
 | [brendanwang/CreativeGuardMC](https://github.com/brendanwang/CreativeGuardMC) | Server-side Creative provenance and audit mod for Minecraft Forge 1.20.1 | 2026-09-14 | **20** | ZAYIF | 0 | | — |
 | [joshes14/yayhorsie](https://github.com/joshes14/yayhorsie) | horse mod for yayserver2 | 2026-08-20 | **20** | ZAYIF | 0 | | — |
-| [sh4den/Hawkish-Eyes-NoDualHook](https://github.com/sh4den/Hawkish-Eyes-NoDualHook) | Ethical Hacking Tool \| Powerfull Tokens Grabber / Stealer Discord, Steal: Browsers Passwords & Cookies, Window Info, Files Sniper, Wallet, Minecraft  | 2026-07-06 | **20** | ZAYIF | 36 | | — |
-| [zhoug3415-prog/ClientGuard](https://github.com/zhoug3415-prog/ClientGuard) | Paper 1.21.11 客戶端檢測與伺服器管理外掛：SQLite、Discord Webhook、統計、備份與 Audit Log | 2026-11-14 | **20** | ZAYIF | 0 | | — |
 | [9m113konkors/AntiGamingMouse](https://github.com/9m113konkors/AntiGamingMouse) | An Open-Source anticheat for minecraft paper 26.2. | 2026-11-07 | **19** | ZAYIF | 1 | | — |
 | [LIWKK/Hades](https://github.com/LIWKK/Hades) | An advanced, open-sourced minecraft anticheat. | 2020-06-25 | **19** | ZAYIF | 3 | | — |
 | [PillarLocust/Borion-Client-Release](https://github.com/PillarLocust/Borion-Client-Release) | Borion Client is a high-performance Minecraft utility client with a ghost-mode anticheat bypass and 90+ elite modules. Built for ranked PvP, crystal f | 2026-06-27 | **19** | ZAYIF | 0 | | — |
@@ -1568,11 +1069,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [SrInsano/NoMoreCheat](https://github.com/SrInsano/NoMoreCheat) | NoMoreCheat is a powerful anti-cheat plugin specifically designed for Minecraft servers. It serves as an essential tool in maintaining a fair and chea | 2023-05-17 | **18** | ZAYIF | 0 | | — |
 | [Jonathha/minecraft-bedwars-1v1](https://github.com/Jonathha/minecraft-bedwars-1v1) | 3D Minecraft-inspired 1v1 BedWars game with server-authoritative WebSocket multiplayer and anticheat | 2026-12-01 | **17** | ZAYIF | 0 | | — |
 | [Klaxosaur002/Strelitzia](https://github.com/Klaxosaur002/Strelitzia) | 'Strelitzia' Includes the commands for 'Strelitzia Anti-Cheat'. It is for use on Minecraft Bedrock Worlds & Realms that require basic, command-block o | 2026-03-04 | **17** | ZAYIF | 0 | | — |
-| [LabelManager/DoomsDay-Client-Premium](https://github.com/LabelManager/DoomsDay-Client-Premium) | DoomsDay Client is a elite ghost-mode utility client for Minecraft PvP, engineered for ranked combat with adaptive bypasses and a buttery-smooth HUD.  | 2026-06-27 | **17** | ZAYIF | 0 | | — |
-| [PillarLocust/DoomsDay-Client-Premium](https://github.com/PillarLocust/DoomsDay-Client-Premium) | Just so you know, doomsDay Client is a elite ghost-mode utility client for Minecraft PvP, engineered for ranked combat with adaptive bypasses and a bu | 2026-06-27 | **17** | ZAYIF | 0 | | — |
-| [Reationura/FairPixelAntiCheat](https://github.com/Reationura/FairPixelAntiCheat) | 免费 Minecraft 反作弊插件 · 幻影诱捕系统 · AI模型检测分析 · 移动模拟 · 210+ 数据包级别检测：Killaura / AutoAim / Reach / Scaffold / Fly / Speed / NoFall / Timer / NoSlow · 支持 Paper  | 2026-12-05 | **17** | ZAYIF | 0 | | — |
 | [ReflexSoftware/VisionV2](https://github.com/ReflexSoftware/VisionV2) | Open source and advanced anticheat for 1.8.9 Minecraft Java Edition servers. | 2024-05-18 | **17** | ZAYIF | 0 | | — |
-| [RiderUncover/Rise-Client-V6](https://github.com/RiderUncover/Rise-Client-V6) | Bottom line: rise Client is a lightning-fast, ghost-mode Minecraft utility client built for legit-looking PvP and buttery 240+ FPS. 100% free, auto-up | 2026-06-27 | **17** | ZAYIF | 0 | | — |
 | [cursethelost/Hentai-Client-Minecraft-external](https://github.com/cursethelost/Hentai-Client-Minecraft-external) | New Minecraft External Cheat. Uses injections and doesnt show up in logs or mods folders. Good to bypass pc checks in minecraft smps and small servers | 2026-07-19 | **17** | ZAYIF | 0 | | — |
 | [deppless36-pixel/Cheat](https://github.com/deppless36-pixel/Cheat) | A Minecraft cheat client, version 1.21. It should have raid functions, legit anti-cheat bypasses, beautiful visuals, and a beautiful menu that can be  | 2026-01-30 | **17** | ZAYIF | 0 | | — |
 | [doksing3000-oss/minecraft-cheat-catlavan-1.16.5](https://github.com/doksing3000-oss/minecraft-cheat-catlavan-1.16.5) | Catlavan for Minecraft 1.16.5 is a solid cheat with a wide range of features and excellent anti-cheat bypass capabilities. | 2026-10-23 | **17** | ZAYIF | 0 | | — |
@@ -1580,24 +1077,17 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [vervoortkobe/MinecraftLauncherClicker](https://github.com/vervoortkobe/MinecraftLauncherClicker) | A fake copy of the Minecraft Launcher, with a hidden autoclicker, using ElectronJS. Bypasses Process Hacker, LastActivityView, Echo and other screensh | 2023-12-29 | **17** | GÜRÜLTÜ/İLGİSİZ | 3 | | — |
 | [mcrax/mcrev](https://github.com/mcrax/mcrev) | Minecraft Windows 10 License Bypasser | 2022-05-14 | **16** | ZAYIF | 37 | | — |
 | [kauri-off/mcp_tunnel](https://github.com/kauri-off/mcp_tunnel) | TCP tunnel proxy over Minecraft handshake with ChaCha20 encryption for DPI bypass | 2025-07-24 | **14** | GÜRÜLTÜ/İLGİSİZ | 4 | | — |
-| [Frostube/reconnaissance-toolkit-for-Minecraft-server](https://github.com/Frostube/reconnaissance-toolkit-for-Minecraft-server) | Automated penetration-testing and reconnaissance toolkit for Minecraft servers—designed to uncover exposed admin panels, plugin vulnerabilities, Cloud | 2025-05-11 | **13** | ZAYIF | 0 | | — |
-| [Frostube/reconnaissance-toolkit-for-Minecraft-servers](https://github.com/Frostube/reconnaissance-toolkit-for-Minecraft-servers) | Automated penetration-testing and reconnaissance toolkit for Minecraft servers—designed to uncover exposed admin panels, plugin vulnerabilities, Cloud | 2025-05-11 | **13** | ZAYIF | 0 | | — |
 | [mcrax/mcrack](https://github.com/mcrax/mcrack) | Minecraft Bedrock License Bypasser | 2022-01-14 | **13** | GÜRÜLTÜ/İLGİSİZ | 18 | | — |
 | [DataPools/BlacklistSRVBypass](https://github.com/DataPools/BlacklistSRVBypass) | Automate bypassing the Minecraft server EULA blacklist. Automatically updates SRV records when server domains get blacklisted by Mojang. | 2020-06-09 | **12** | GÜRÜLTÜ/İLGİSİZ | 12 | | — |
 | [HShiDianLu/LunarBypasser](https://github.com/HShiDianLu/LunarBypasser) | A program that can bypass Freelook, Auto Text Hot Key, and other mods disabled by Lunar Client, as well as game advertising. | 2024-12-21 | **12** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
 | [NotGeri/join-bypass](https://github.com/NotGeri/join-bypass) | A super simple plugin to bypass the player join limit using a permission | 2022-12-04 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [WMSGaming/LiveSense](https://github.com/WMSGaming/LiveSense) | Utility client aimed at the LiveOverflow server | 2022-11-20 | **12** | ZAYIF | 16 | | — |
-| [Q2x38b/silentkit](https://github.com/Q2x38b/silentkit) | Three Agent Skills for building Minecraft ghost clients with real bypasses: behaviour, interface, and loader. | 2026-11-19 | **10** | ZAYIF | 16 | | — |
 | [keowu/Minecraft-Windows-10-Trial-Bypass](https://github.com/keowu/Minecraft-Windows-10-Trial-Bypass) | A tool that allows you to bypass the trial of Minecraft for Windows 10 from the Microsoft Store. | 2021-02-07 | **10** | ZAYIF | 12 | | — |
 | [Sahil12524/Minecraft-Launch-Script-VB-WinForms](https://github.com/Sahil12524/Minecraft-Launch-Script-VB-WinForms) | Minecraft Bedrock Edition For Windows Trial Bypass | 2023-06-07 | **5** | ZAYIF | 6 | | — |
-| [discordmod400pounds/Hydrogen-1.12.2-ghost-client](https://github.com/discordmod400pounds/Hydrogen-1.12.2-ghost-client) | This is an open-source 1.12.2 ghost client for Minecraft. It's a reliable client with good bypasses for servers like Cubecraft, Minemalia, and HylexMC | 2023-03-06 | **4** | ZAYIF | 1 | | — |
-| [discordmod400pounds/Nullclient-minecraft-](https://github.com/discordmod400pounds/Nullclient-minecraft-) | The MC ghost client is very good as it bypasses many screen shares and is not detectable. | 2023-03-12 | **4** | ZAYIF | 1 | | — |
 | [margaretmilot36004115132/Voil-Client](https://github.com/margaretmilot36004115132/Voil-Client) | Voil Client - A Minecraft 1.21.1 Ghost Hybrid Grim Bypass Enhancement Tool Free in 2026 | 2026-04-18 | **4** | ZAYIF | 0 | | — |
 | [pazlomonte60469338671/Exodar-Client](https://github.com/pazlomonte60469338671/Exodar-Client) | Exodar Client - A Minecraft 1.8.9 Injectable Ghost Enhancement Polar Bypass Tool Free in 2026 | 2026-04-18 | **4** | ZAYIF | 0 | | — |
 | [sumitverma02/BetterRenderDragon-v26.3x](https://github.com/sumitverma02/BetterRenderDragon-v26.3x) | # BetterRenderDragon - MC 1.26.45 🚀 Bypass RenderDragon to use custom shaders on Minecraft Bedrock 1.26.45! Manually compiled from source for 100% saf | 2026-09-04 | **3** | ZAYIF | 3 | | — |
-| [GrandWindWedge/Vape-V4-Client-Release](https://github.com/GrandWindWedge/Vape-V4-Client-Release) | Honestly, vape V4 is the next-gen Minecraft PvP utility client built for crystal, bedwars, and practice servers — featuring the Spectre injection core | 2026-06-27 | **1** | ZAYIF | 0 | | — |
 | [kodekarex/BloodDLC-1.21.8](https://github.com/kodekarex/BloodDLC-1.21.8) | Ghost fabric visuals/client for 1.21.8 version minecraft - bypass aim ( v2 version ) | 2026-03-03 | **1** | ZAYIF | 0 | | — |
-| [urchsold126/Astro-Client-Minecraft-1.8.9-Free-Download---Legit-Ghost-PvP-Utility](https://github.com/urchsold126/Astro-Client-Minecraft-1.8.9-Free-Download---Legit-Ghost-PvP-Utility) | Astro Client Minecraft 1.8.9 Free Download - Legit ghost PvP client with smooth autoclicker, aim assist, and server bypass. | 2025-05-23 | **1** | ZAYIF | 0 | | — |
 
 ## Final Fantasy XIV
 
@@ -1609,7 +1099,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [gmh5225/awesome-game-security](https://github.com/gmh5225/awesome-game-security) | awesome game security [Welcome to PR] | 2026-12-07 | **59** | GÜÇLÜ | 3810 | | — |
 | [matiaspalmac/fivem-security-audit](https://github.com/matiaspalmac/fivem-security-audit) | Find the money dupe, not just the malware. A Claude Code skill that reviews FiveM and RedM resources for dupes, backdoors, crash vectors and supply-ch | 2026-09-04 | **58** | ORTA | 5 | | — |
 | [ZeroTrust-Studio/ZeroTrust](https://github.com/ZeroTrust-Studio/ZeroTrust) | ZeroTrust is a professional FiveM anticheat software with advanced cheat detection, real-time monitoring, and comprehensive security for FiveM servers | 2026-05-24 | **57** | ORTA | 1 | | — |
 | [kole07139/defixus-public](https://github.com/kole07139/defixus-public) | Defixus: Anticheat & Resource inspector - Blocks cheated clients from the root and brings more control on your server. Also a QoL Admin Tool. Public v | 2026-11-10 | **55** | ORTA | 1 | | — |
@@ -1622,11 +1111,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [lateidev/XirLoader](https://github.com/lateidev/XirLoader) | An advanced, secure, and streamproof byp4$$ loader system for FiveM. Developed in Python using CustomTkinter with active memory encryption and anti-de | 2026-06-21 | **43** | ORTA | 2 | | — |
 | [peleg-development/SecureServe-AC](https://github.com/peleg-development/SecureServe-AC) | A FiveM Free Anticheat | 2026-12-01 | **42** | ORTA | 141 | | — |
 | [ThymonA/TigoAntiCheat](https://github.com/ThymonA/TigoAntiCheat) | A resource that detects different types of cheating | 2020-05-08 | **39** | ORTA | 50 | | — |
-| [B3nac/Android-Reports-and-Resources](https://github.com/B3nac/Android-Reports-and-Resources) | A big list of Android Hackerone disclosed reports and other resources. | 2026-10-21 | **38** | ORTA | 1720 | | — |
-| [alphaSeclab/anti-av](https://github.com/alphaSeclab/anti-av) | Resources About Anti-Virus and Anti-Anti-Virus, including 200+ tools and 1300+ posts | 2020-05-25 | **38** | ORTA | 470 | | — |
 | [InsideExploit/phoenix-ac](https://github.com/InsideExploit/phoenix-ac) | fivem anti-cheat sources (windows agent, optional kernel driver, node backend, next.js site, lua resource) v1 through latest | 2026-11-01 | **37** | ZAYIF | 1 | | — |
 | [IntellectSavage/pc-resp-gaming-windows-compatibility](https://github.com/IntellectSavage/pc-resp-gaming-windows-compatibility) | PC gaming compatibility resources for Windows 10 and Windows 11, including TPM 2.0, Secure Boot, anti-cheat compatibility, and troubleshooting guides. | 2026-12-02 | **34** | ORTA | 52 | | — |
-| [Voorivex/pentest-guide](https://github.com/Voorivex/pentest-guide) | Penetration tests guide based on OWASP including test cases, resources and examples. | 2022-03-23 | **34** | ORTA | 2854 | | — |
 | [sleeyax/burp-awesome-tls](https://github.com/sleeyax/burp-awesome-tls) | Burp extension to evade TLS fingerprinting. Bypass WAF, spoof any browser. | 2026-11-27 | **34** | ORTA | 1921 | | — |
 | [HelixIndustrialMotors/hytale-helper](https://github.com/HelixIndustrialMotors/hytale-helper) | 🔥 Hytale Hack 2026 – Sandbox RPG Trainer & Mod Menu featuring Mob ESP, Player ESP, Ore ESP, X-Ray, Chest Finder, Fullbright, Fly, Speed, Combat Tools, | 2026-11-24 | **33** | ZAYIF | 1 | | — |
 | [Szpachlan/Anti-Eulen-Lua-Injection-FiveM](https://github.com/Szpachlan/Anti-Eulen-Lua-Injection-FiveM) | Detects the Lua Injection of EulenCheats that creates a new resource. | 2023-04-09 | **33** | ZAYIF | 6 | | — |
@@ -1636,8 +1122,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [pursuerbathold73/Albion-Online-Helper](https://github.com/pursuerbathold73/Albion-Online-Helper) | 🏹 Albion Online Hack 2026 — undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Auto Farm, Auto Combat, God Mode, | 2026-10-14 | **33** | ZAYIF | 0 | | — |
 | [sha3lan1608/STALCRAFT-X](https://github.com/sha3lan1608/STALCRAFT-X) | STALCRAFT: X Hack 2025  \| ESP Player Mutant Detection \| Perfect Aimbot No Recoil \| Unlimited Rubles Resources \| Artifact Loot ESP \| Anti-Cheat By | 2025-12-05 | **33** | ORTA | 2 | | — |
 | [ullamua/limit-break](https://github.com/ullamua/limit-break) | Self-hosted scraping gateway that defeats Cloudflare and other anti-bot protections using browser-grade TLS impersonation, proxy rotation, smart retri | 2026-05-01 | **32** | ZAYIF | 4 | | — |
-| [m1nestakkl/TIAGO-EXECUTOR-FIVEM](https://github.com/m1nestakkl/TIAGO-EXECUTOR-FIVEM) | Lua isolated and Select Resource \| Esp \| AimBot \| Blocker Resources and Events \| Dumper \| Trigger Finder \| | 2025-10-12 | **31** | ORTA | 3 | | — |
-| [zainabidin3559-max/Active-Matter-Phoenix-v3-7](https://github.com/zainabidin3559-max/Active-Matter-Phoenix-v3-7) | Active Matter Dominator — Best Undetected External Cheat 2025 \| Silent Aimbot, ESP, Resource Radar, Speed Hack \| Fully undetected Active Matter hack | 2025-12-25 | **31** | ORTA | 1 | | — |
 | [ankorio/metin2-uriel-patcher](https://github.com/ankorio/metin2-uriel-patcher) | Offline unpacker, structural offset resolver, replacement DLL and Python mod framework for the Uriel Anti-Cheat on a Metin2 client — written as a reve | 2026-09-05 | **30** | ZAYIF | 2 | | — |
 | [snirdahan/sdr-anticheat-fivem](https://github.com/snirdahan/sdr-anticheat-fivem) | Advanced FiveM anti-cheat resource. Detects speed hacks, god mode, teleport, aimbot, mod menus, resource injection, damage hacks, entity spam and more | 2026-03-23 | **30** | ORTA | 0 | | — |
 | [1amZach/warden](https://github.com/1amZach/warden) | Server-side FiveM anticheat: game event checks, spawn and explosion limits, honeypots, heartbeat, client checks and token bans. | 2026-10-31 | **28** | ZAYIF | 1 | | — |
@@ -1649,30 +1133,19 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [whospotted/cs1.6-BypassDLLSmoke](https://github.com/whospotted/cs1.6-BypassDLLSmoke) | Lightweight C++ DLL patcher with PE parsing, RVA resolution, opcode validation, and a simple CLI interface. | 2026-10-09 | **27** | ZAYIF | 0 | | — |
 | [S0Ho0/eden-eternal-horizon-vfs-tools](https://github.com/S0Ho0/eden-eternal-horizon-vfs-tools) | Eden Eternal: Horizon (X-Legend) reverse engineering & asset extraction toolkit — Frida runtime VFS master key dumper with .pdata PE auto-resolver, an | 2026-12-02 | **26** | ZAYIF | 0 | | — |
 | [TypeThe0ry/MCAce](https://github.com/TypeThe0ry/MCAce) | MCAce: privacy-first Fabric client inventory, resource-pack telemetry, server correlation, and signed current-connection anti-cheat policy for Minecra | 2026-09-30 | **26** | ZAYIF | 1 | | — |
-| [polexss/xionshield-bot](https://github.com/polexss/xionshield-bot) | Fast, dependency-free Discord bot for XionShield AC running inside your FiveM server: bans, screenshots, player panel, permissions, ban feed, role syn | 2026-11-18 | **26** | ZAYIF | 1 | | — |
-| [michaels429/Discord-IP-Resolver-2026](https://github.com/michaels429/Discord-IP-Resolver-2026) | Unlock the full potential with Discord Ip Resolver. This cheat provides ESP, aimbot, and more, all while remaining completely invisible to anti-cheat  | 2026-07-15 | **25** | ZAYIF | 0 | | — |
-| [FiveBot-ai/fivem-bridge-examples](https://github.com/FiveBot-ai/fivem-bridge-examples) | Lua examples that plug your own framework, inventory, store, dispatch and admin menu into FiveBot on FiveM. Works alongside ESX, QBCore, Qbox, ox_core | 2026-11-13 | **24** | ZAYIF | 0 | | — |
 | [ZionAtopRain/pc-resp-gaming-windows-compatibility](https://github.com/ZionAtopRain/pc-resp-gaming-windows-compatibility) | PC gaming compatibility resources for Windows 10 and Windows 11, including TPM 2.0, Secure Boot, anti-cheat compatibility, and troubleshooting guides. | 2026-11-05 | **24** | ZAYIF | 5 | | — |
-| [adrc4-ua/Fortnite-Chest-Tracker](https://github.com/adrc4-ua/Fortnite-Chest-Tracker) | Free open-source Windows tracker & in-game overlay for Fortnite. Tracks chests, weekly treasures & stats via local replays. 100% anti-cheat safe. · Tr | 2026-11-25 | **22** | ZAYIF | 1 | | — |
-| [matiaspalmac/dei_security_scanner](https://github.com/matiaspalmac/dei_security_scanner) | Runtime backdoor and malware scanner for FiveM servers. Live detection, file integrity and resource blocking. | 2026-09-04 | **22** | ZAYIF | 2 | | — |
 | [LCSOGthb/RACS](https://github.com/LCSOGthb/RACS) | RACS is shorten word for Rivals (a Roblox game) Anti-Cheat System, a website for showing known cheater and how many has found and resolved. | 2026-07-26 | **20** | ZAYIF | 1 | | — |
 | [deblauwemeldkamer/DBMK-Anticheat](https://github.com/deblauwemeldkamer/DBMK-Anticheat) | FiveM anti-cheat platform: webdashboard met live detecties, bans, resource-updates, Stripe-licenties, Supabase (multi-tenant RLS) en Discord-login — d | 2026-06-04 | **20** | ZAYIF | 0 | | — |
 | [perlyer/apex-core](https://github.com/perlyer/apex-core) | Anti-cheat-safe Windows 10/11 gaming & FPS optimizer (Zero Ring-0) — lower input lag, 0.5ms timer resolution, CPU affinity & 1% Low FPS boost | 2026-12-06 | **20** | ZAYIF | 0 | | — |
 | [SimpleMarcel/Fivem-Legit-Modmenu-Convert-to-Resource](https://github.com/SimpleMarcel/Fivem-Legit-Modmenu-Convert-to-Resource) | This is a Fivem mod menu converted as a resource so you can legitimately test your anticheat. | 2024-04-28 | **19** | ZAYIF | 1 | | — |
-| [YesDeat/GamePerfBooster](https://github.com/YesDeat/GamePerfBooster) | 一个常驻系统托盘的游戏性能优化器（Win32 / C++）。在不改动任何反作弊进程的前提下，把 CPU 资源尽量让给游戏 / A game performance optimizer that sits in the system tray (Win32 / C). It tries to give | 2026-10-19 | **19** | ZAYIF | 1 | | — |
-| [aauuzy/XenoDLLRE](https://github.com/aauuzy/XenoDLLRE) | Static reverse engineering of the Xeno Roblox executor (v1.3.65): attach and execution architecture, resource decryption, localhost protocol, and dete | 2026-11-10 | **19** | ZAYIF | 1 | | — |
 | [rahulkumar8150/Anticheat_script_game](https://github.com/rahulkumar8150/Anticheat_script_game) | These scripts resolve SYSTEM-LEVEL anti-cheat errors, not Game bug | 2025-12-19 | **19** | ZAYIF | 0 | | — |
-| [Somka-Bax/SomkaBax](https://github.com/Somka-Bax/SomkaBax) | • Free MTA Skin🍷    • Free MTA Vehicle🍷    • Free MTA Resource🍷    • Free MTA Game mod🍷    • Free Cheats🍷    • Free DLL🍷    • Free Tolls🍷   • Free Spo | 2026-09-08 | **18** | ZAYIF | 0 | | — |
-| [EclipseSoftworks/PrisonLifeAntiCheatBypass](https://github.com/EclipseSoftworks/PrisonLifeAntiCheatBypass) |  | 2025-11-30 | **17** | ZAYIF | 0 | | — |
 | [MemoryView/Awesome-Anti-Cheat-Bypass](https://github.com/MemoryView/Awesome-Anti-Cheat-Bypass) | UC | 2021-02-02 | **17** | ZAYIF | 0 | | — |
 | [Musthit/Vanguard-OnDemand](https://github.com/Musthit/Vanguard-OnDemand) | This script manages the activation and deactivation of the Vanguard anti-cheat service. It ensures that Vanguard runs only when the game is active and | 2024-06-14 | **17** | ZAYIF | 0 | | — |
 | [deityxox/deityQRU](https://github.com/deityxox/deityQRU) | deityQRU (deity's Quick Resolution Utility) A high-performance, native, and 100% Anti-Cheat Safe Windows resolution switcher and display management ut | 2026-09-01 | **17** | ZAYIF | 0 | | — |
 | [gmh5225/Bubbles-Ai](https://github.com/gmh5225/Bubbles-Ai) | Welcome to Bubbles-AI! 👋 We develop advanced AI for everyday use and support game developers with anti-cheat solutions. Find resources and collaborati | 2024-06-26 | **17** | ZAYIF | 0 | | — |
-| [gmh5225/Spacegame](https://github.com/gmh5225/Spacegame) | Spacegame is a space strategy game with a React frontend and an Express/Node.js backend. Players manage resources, upgrade buildings, and engage in fl | 2024-07-01 | **17** | ZAYIF | 0 | | — |
 | [malafeevdima/stop-windivert](https://github.com/malafeevdima/stop-windivert) | Tool to unload WinDivert.sys, close Discord, DiscordFix and zapret. Resolves Ricochet anti-cheat conflict in Call of Duty. Portable, no install, run a | 2026-04-12 | **17** | ZAYIF | 0 | | — |
 | [niral3300/mmo-resource-ticker](https://github.com/niral3300/mmo-resource-ticker) | server-side game logic and anti-cheat approach before the full MMO project. | 2026-02-03 | **17** | ZAYIF | 0 | | — |
 | [CodeStartUp/KernelResearchKit](https://github.com/CodeStartUp/KernelResearchKit) | Advanced DSE bypass tool for Windows 11 Build 26200+. Features symbol-less kernel resolution via dynamic pattern scanning, KDP bypass via 32-bit split | 2026-06-29 | **11** | ZAYIF | 25 | | — |
-| [mobbtc/inject-earlybird](https://github.com/mobbtc/inject-earlybird) | Windows DLL implementing Early Bird APC shellcode injection with indirect syscalls, runtime API resolution, and x64 assembly. | 2026-11-21 | **6** | ZAYIF | 3 | | — |
 
 ## RuneScape
 
@@ -1710,12 +1183,10 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [BasinMantisChain/Valorant-Hack-Undetected](https://github.com/BasinMantisChain/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
 | [Photonchesnare73/Valorant-External-Undetected](https://github.com/Photonchesnare73/Valorant-External-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
 | [Plankaomarvel/Valorant-Hack-Undetected](https://github.com/Plankaomarvel/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
-| [ironcladfar/Fortnite-ESP-Wallhack](https://github.com/ironcladfar/Fortnite-ESP-Wallhack) |  | 2026-12-02 | **33** | ORTA | 0 | | — |
 | [Analogouboard/Val-Menu](https://github.com/Analogouboard/Val-Menu) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
 | [PondKomodoGallery/flmlplst](https://github.com/PondKomodoGallery/flmlplst) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
 | [Sentinelgroshelter/Valorant-Menu-UD](https://github.com/Sentinelgroshelter/Valorant-Menu-UD) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
 | [Watereuworkshop/Valorant-Hack-External](https://github.com/Watereuworkshop/Valorant-Hack-External) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
-| [dfx-sama/valorant-wallhack](https://github.com/dfx-sama/valorant-wallhack) | The powerful and undetected Valorant cheat — full pack  Made the most advanced Valorant wallhack and aimbot. Stealth for any anticheat | 2026-10-01 | **32** | ORTA | 1 | | — |
 | [Passiontreregenerate/Valorant-External-Cheat](https://github.com/Passiontreregenerate/Valorant-External-Cheat) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **31** | ORTA | 0 | | — |
 | [arohner/clj-wallhack](https://github.com/arohner/clj-wallhack) | A clojure library for bypassing java protected fields | 2013-05-25 | **31** | ZAYIF | 47 | | — |
 | [badgeprincipalpanel/Valorant-External-Cheat](https://github.com/badgeprincipalpanel/Valorant-External-Cheat) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **31** | ORTA | 0 | | — |
@@ -1724,8 +1195,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [updateemissarymodify/ugiumbnv](https://github.com/updateemissarymodify/ugiumbnv) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **30** | ORTA | 0 | | — |
 | [teamindustrialcupola/crossout-boost-kit](https://github.com/teamindustrialcupola/crossout-boost-kit) | Crossout Boost Kit: aimbot, ESP wallhack, part farm bot, instant reload and injector loader for Crossout PC. | 2026-11-10 | **29** | ZAYIF | 0 | | — |
 | [iVazavexComer/Among-Us-NovaX](https://github.com/iVazavexComer/Among-Us-NovaX) | Among Us Cheat 2025 - ESP, Wallhack, Task Bypass & Force Win Hack! Among Us Hack Download | 2025-06-21 | **23** | ZAYIF | 1 | | — |
-| [Ultraneeliminate/Ultraneeliminate](https://github.com/Ultraneeliminate/Ultraneeliminate) | valorant external esp cheat — undetected wallhack overlay with skeleton esp, radar, and glow. zero driver. vanguard bypass 2026. | 2026-10-19 | **22** | ZAYIF | 0 | | — |
-| [christia2304/r6s-helper-script-loader](https://github.com/christia2304/r6s-helper-script-loader) | Enhance Rainbow Six Siege with ESP overlays, target tracking, and wallhack visuals using an open-source HTML web package. | 2026-10-14 | **8** | ZAYIF | 0 | | — |
 
 ## Tera
 
@@ -1733,31 +1202,17 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [SolarionInteractive/spectre](https://github.com/SolarionInteractive/spectre) | A server sided anticheat for Hytale, to combat exploits and exploiters. | 2026-02-15 | **55** | ORTA | 18 | | — |
 | [Kaludii/vulcan-anticheat-analysis](https://github.com/Kaludii/vulcan-anticheat-analysis) | Interactive web dashboard for analyzing Minecraft server anticheat data from Vulcan plugin, offering insights into player behavior. | 2024-08-22 | **38** | ZAYIF | 2 | | — |
-| [rebeeh/TeraboxedBot](https://github.com/rebeeh/TeraboxedBot) | Python Telegram Bot for Bypassing Terabox Links | 2024-08-25 | **34** | ORTA | 60 | | — |
 | [zc149352394/xigncode-bypass-standalone](https://github.com/zc149352394/xigncode-bypass-standalone) | Tera Online 绕过系统反外挂(xigncode3)检测 - 独立运行版 | 2020-05-08 | **29** | ZAYIF | 22 | | — |
-| [Mujeeb555/warzone-2-spoofer](https://github.com/Mujeeb555/warzone-2-spoofer) | Warzone 2 Spoofer: Hardware Identity Alteration Consistent Play | 2026-12-07 | **28** | ZAYIF | 164 | | — |
 | [Brew-Softworks/RejectRobloxPatches](https://github.com/Brew-Softworks/RejectRobloxPatches) | A Repo designed to cram in several different bypasses to counteract many updates Roblox has pushed | 2024-02-19 | **27** | ZAYIF | 0 | | — |
 | [bakamono12/Terabox-Bypass](https://github.com/bakamono12/Terabox-Bypass) | Terabox Link Bypass Telegram bot in python | 2026-04-27 | **27** | ZAYIF | 33 | | — |
-| [rishi058/TeraBox-Video-Downloader](https://github.com/rishi058/TeraBox-Video-Downloader) | Telegram Bot to download Terabox video from URL. No need of Terabox Premium. Only need cookies from ordinary accounts | 2026-11-28 | **26** | ZAYIF | 14 | | — |
-| [thopDB/teraboxdownloader](https://github.com/thopDB/teraboxdownloader) | terabox links downloader bot for telegram App : https://t.me/Teraboxlinkzdownloader_bot | 2025-03-23 | **24** | ZAYIF | 5 | | — |
-| [UrchinControl/terabox-downloader-telegram-bot](https://github.com/UrchinControl/terabox-downloader-telegram-bot) | Terabox Downloader Telegram Bot is an automated cloud retrieval service designed to fetch and mirror hosted files directly inside messaging chats. Use | 2026-11-30 | **22** | ZAYIF | 2 | | — |
 | [CelestialVeteran/hwid-swap-tool](https://github.com/CelestialVeteran/hwid-swap-tool) | HWID spoofer for Serial Spoofer Pro: disk serial, SMBIOS, MAC, GPU UUID swap, registry trace cleaner, anti-cheat bypass persistence | 2026-11-10 | **21** | ZAYIF | 0 | | — |
-| [Eabusham2/game-mode](https://github.com/Eabusham2/game-mode) | Flip one switch, kill the background junk. Native C/Win32 Windows optimizer with four modes, presets and whitelist/blacklist — temporary by design, ne | 2026-12-05 | **20** | ZAYIF | 0 | | — |
-| [aaron09aa/cody-game](https://github.com/aaron09aa/cody-game) | Interactive 3D educational coding & HTTP arena built with Ionic 8, Angular 18, Three.js, Capacitor 6, and a TypeScript + SQLite anti-cheat API. | 2026-12-04 | **20** | ZAYIF | 0 | | — |
-| [bunnyyxtan/Fraud-IQ](https://github.com/bunnyyxtan/Fraud-IQ) | A fast daily scam-spotting game that trains users to distinguish real messages from fraud under time pressure, with anti-cheat scoring and replayable  | 2026-08-13 | **20** | ZAYIF | 0 | | — |
-| [adityashr/Quiz-Game-](https://github.com/adityashr/Quiz-Game-) | An interactive Quiz Application built using HTML, CSS, and JavaScript. The app includes a per-question timer (30 seconds), a total quiz timer (15 minu | 2026-04-15 | **19** | ZAYIF | 1 | | — |
 | [iraushanx/Terabox-Bypass](https://github.com/iraushanx/Terabox-Bypass) | The TeraBox Link Bypass Bot is a sophisticated Telegram bot crafted to seamlessly bypass download links from the TeraBox file hosting service. Users c | 2024-05-14 | **19** | ZAYIF | 3 | | — |
 | [xbuu/SpecterHaxx](https://github.com/xbuu/SpecterHaxx) | literally so simple to exploit this game has no anticheat at all either :joy: | 2021-12-22 | **18** | ZAYIF | 0 | | — |
-| [AmbiguousInteractive/GameCoreParker](https://github.com/AmbiguousInteractive/GameCoreParker) | Manage CPU cores automatically with hotkeys on specific applications (if the window is focused) without the need of drivers, game mode and game bar. G | 2026-10-05 | **17** | ZAYIF | 0 | | — |
 | [Anjaya-PureFrame/project-alpha-gamemode](https://github.com/Anjaya-PureFrame/project-alpha-gamemode) | A SA-MP roleplay gamemode developed in Pawn, featuring Discord UCP integration, dynamic world systems, anti-cheat, custom mapping, and interactive gam | 2026-11-17 | **17** | ZAYIF | 0 | | — |
 | [HemanthMuthyala7/Behaviour_analysis_of_player](https://github.com/HemanthMuthyala7/Behaviour_analysis_of_player) | A full-stack Anti-Cheat SQL Dashboard built with React and Flask that lets users manage player data, run SQL scripts, and monitor behavior metrics. It | 2026-06-08 | **17** | ZAYIF | 0 | | — |
 | [Trimman-25/Behaviour-analysis-of-player-](https://github.com/Trimman-25/Behaviour-analysis-of-player-) | A full-stack Anti-Cheat SQL Dashboard built with React and Flask that lets users manage player data, run SQL scripts, and monitor behavior metrics. It | 2026-05-04 | **17** | ZAYIF | 0 | | — |
-| [dhanish0711/Number-Prediction-Game-AI-Guessing-](https://github.com/dhanish0711/Number-Prediction-Game-AI-Guessing-) | An interactive web-based mind-reading game where the computer guesses the user's secret number (1–100) in under 7 attempts using a binary search algor | 2026-06-30 | **17** | ZAYIF | 0 | | — |
-| [tasminkhan/tic-tac-toe-hardware-gaming-interface-2023](https://github.com/tasminkhan/tic-tac-toe-hardware-gaming-interface-2023) | Hardware-based Tic Tac Toe game implemented using digital logic circuits with flip-flops, logic gates, and bicolor LEDs. Features anti-cheat mechanism | 2025-09-09 | **17** | ZAYIF | 0 | | — |
-| [theantipopau/epic-games-steam-setup](https://github.com/theantipopau/epic-games-steam-setup) | Interactive wizard that sets up any installed Epic Games Store title to launch correctly as a Steam non-Steam game via OSOL (works around entitlement/ | 2026-07-06 | **17** | ZAYIF | 0 | | — |
 | [daurencd01/hackshield-play-nexus](https://github.com/daurencd01/hackshield-play-nexus) | HackShield - gamified cybersecurity training platform (diploma project) with interactive missions and a 2D game | 2026-09-26 | **8** | ZAYIF | 0 | | — |
 | [hilmiaziz98/BYPASS-WIFI-ITERA](https://github.com/hilmiaziz98/BYPASS-WIFI-ITERA) | ardiGunakan script ini jika anda memiliki project yang dapat terhubung dengan WiFi ITERA. Dalam implementasi saya menggunakan Modul CH340 USB to ESP82 | 2020-08-12 | **6** | ZAYIF | 1 | | — |
-| [nxtcoreee3/BlueNova-Arcade](https://github.com/nxtcoreee3/BlueNova-Arcade) | BlueNova Arcade is a modern, web-based mini-arcade featuring a full suite of fun games, AI opponents, interactive clicker games with pets, Flappy Bird | 2026-02-05 | **4** | ZAYIF | 0 | | — |
 
 ## FiveM / GTA Online RP
 
@@ -1806,11 +1261,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [EZ-AntiCheat/EZ-Anti-Cheat](https://github.com/EZ-AntiCheat/EZ-Anti-Cheat) | Free Anti Cheat For FiveM With A Premium Optional Upgrade! | 2026-05-12 | **36** | ZAYIF | 2 | | — |
 | [Szpachlan/antiCL-NUI](https://github.com/Szpachlan/antiCL-NUI) |  | 2024-03-29 | **36** | ZAYIF | 10 | | — |
 | [KKonaNN/EagleAc-Panel](https://github.com/KKonaNN/EagleAc-Panel) | Eagle Anticheat Panel Rework | 2023-04-23 | **35** | ZAYIF | 4 | | — |
-| [canterls/FiveM-External-Cheat](https://github.com/canterls/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2026-01-02 | **34** | ORTA | 1 | | — |
-| [ecce1yh/FiveM-External-Cheat](https://github.com/ecce1yh/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2026-01-04 | **34** | ORTA | 1 | | — |
-| [m1ramme/FiveM-External-Cheat](https://github.com/m1ramme/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2025-12-23 | **34** | ORTA | 1 | | — |
-| [markendows/FiveM-External-Cheat](https://github.com/markendows/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2025-12-28 | **34** | ORTA | 1 | | — |
-| [nelccie/FiveM-External-Cheat](https://github.com/nelccie/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2025-12-18 | **34** | ORTA | 1 | | — |
 | [EinsPommes/SentinelX-FiveM-AntiCheat](https://github.com/EinsPommes/SentinelX-FiveM-AntiCheat) | SentinelX is a comprehensive anti-cheat system designed for FiveM servers. It provides robust protection against various types of cheats and exploits  | 2025-12-12 | **33** | ZAYIF | 2 | | — |
 | [Johanes10/Fivem-Hack-undetected](https://github.com/Johanes10/Fivem-Hack-undetected) |  | ? | **33** | ZAYIF | 0 | | — |
 | [N0rmie/Fivem-Trigger-Protector-V2](https://github.com/N0rmie/Fivem-Trigger-Protector-V2) | !N0rmie FiveM trigger executor detector - Advanced | 2023-02-07 | **33** | ZAYIF | 24 | | — |
@@ -1832,36 +1282,27 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [georgemos940/PegasusAC](https://github.com/georgemos940/PegasusAC) | The Most Secure and Reliable Anticheat Solution for FiveM in 2026 | 2026-11-07 | **32** | ORTA | 45 | | — |
 | [hasanatmaca000/GRANDRP-EN-SERVER-PACK](https://github.com/hasanatmaca000/GRANDRP-EN-SERVER-PACK) | i take it grandrp server packet clothes and car pack all of anticheat in fivem | 2026-11-21 | **32** | ZAYIF | 0 | | — |
 | [kinobau/fivem-file-existance-oracle](https://github.com/kinobau/fivem-file-existance-oracle) | Probe the real host filesystem from inside FiveM's C#/Mono sandbox via Assembly.LoadFrom exception types bypasses System.IO.File virtualization. | 2026-05-09 | **32** | ZAYIF | 8 | | — |
-| [lesperrd/FiveM-External-Cheat](https://github.com/lesperrd/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2025-12-31 | **32** | ORTA | 0 | | — |
 | [rdopaa/Battle-AntiCheat](https://github.com/rdopaa/Battle-AntiCheat) | Battle Anti-Cheat FiveM | 2023-06-08 | **32** | ZAYIF | 2 | | — |
 | [welrshaa/FiveM-Mod-Menu](https://github.com/welrshaa/FiveM-Mod-Menu) | Lua Executor + Spoofer (2024) | 2024-12-06 | **32** | ZAYIF | 2 | | — |
 | [Equalizer1992/Fivem-Anticheat-2026-HUNK-AC](https://github.com/Equalizer1992/Fivem-Anticheat-2026-HUNK-AC) | ☑️ HUNK-AC is an advanced Fivem Anticheat to protect the servers against cheaters | 2026-05-07 | **31** | ZAYIF | 1 | | — |
 | [KKonaNN/pac-AntiWeaponSpawn](https://github.com/KKonaNN/pac-AntiWeaponSpawn) | we check every player weapon if selected and log him once the weapon, he is holding is not on his inventory | 2024-05-09 | **31** | ZAYIF | 10 | | — |
 | [lxnte/fivem-rpc](https://github.com/lxnte/fivem-rpc) | Typed, rate limited request/response for FiveM. The server decides. | 2026-11-07 | **31** | ZAYIF | 0 | | — |
-| [m1nestakkl/TIAGO-EXECUTOR-FIVEM](https://github.com/m1nestakkl/TIAGO-EXECUTOR-FIVEM) | Lua isolated and Select Resource \| Esp \| AimBot \| Blocker Resources and Events \| Dumper \| Trigger Finder \| | 2025-10-12 | **31** | ORTA | 3 | | — |
 | [noppharat0th/Centrix](https://github.com/noppharat0th/Centrix) | Anti Cheat Fivem - Detect: Executor,  Cheat Menu, Ohter | 2026-10-18 | **31** | ZAYIF | 0 | | — |
 | [Triscuit2311/GoblinAC](https://github.com/Triscuit2311/GoblinAC) | FiveM Anti-Cheat Module to protect your server triggers. | 2023-04-12 | **30** | ORTA | 25 | | — |
-| [retrenscall3/FiveM-Mod-Menu](https://github.com/retrenscall3/FiveM-Mod-Menu) |  | 2026-04-27 | **30** | ORTA | 2 | | — |
 | [snirdahan/sdr-anticheat-fivem](https://github.com/snirdahan/sdr-anticheat-fivem) | Advanced FiveM anti-cheat resource. Detects speed hacks, god mode, teleport, aimbot, mod menus, resource injection, damage hacks, entity spam and more | 2026-03-23 | **30** | ORTA | 0 | | — |
 | [Szpachlan/Anti-Eulen](https://github.com/Szpachlan/Anti-Eulen) | fiveguard.net the best anticheat software available in fivem, including not only anticheat but also admin management panel. With a freecam you can eas | 2023-10-12 | **29** | ZAYIF | 10 | | — |
 | [Szpachlan/CipherScanner](https://github.com/Szpachlan/CipherScanner) |  | 2023-07-18 | **29** | ZAYIF | 15 | | — |
 | [1amZach/warden](https://github.com/1amZach/warden) | Server-side FiveM anticheat: game event checks, spawn and explosion limits, honeypots, heartbeat, client checks and token bans. | 2026-10-31 | **28** | ZAYIF | 1 | | — |
 | [Bltiz/LucidGuard-Core](https://github.com/Bltiz/LucidGuard-Core) | The modular open-source engine for LucidGuard. Featuring high-performance violation management, state-aware false-positive prevention, and advanced co | 2026-07-18 | **28** | ZAYIF | 1 | | — |
 | [CodeMeAPixel/pxSentinel](https://github.com/CodeMeAPixel/pxSentinel) | Real time backdoor and malware scanner for FiveM servers. Detects known signatures across all loaded resources and takes immediate, configurable actio | 2026-03-10 | **28** | ZAYIF | 1 | | — |
-| [FatSwedishCoding/MakkieDiscordBot](https://github.com/FatSwedishCoding/MakkieDiscordBot) | a Discord bot that monitor Fivem servers. | 2021-10-17 | **28** | ZAYIF | 5 | | — |
 | [KKonaNN/pac-ItemByJob](https://github.com/KKonaNN/pac-ItemByJob) | this script log every user who use an item within a whitelisted job ( it help you catch gang members who use police & ems items ....) | 2023-10-04 | **28** | ZAYIF | 10 | | — |
 | [Szpachlan/AntiStateBagCrasher](https://github.com/Szpachlan/AntiStateBagCrasher) |  | 2023-08-21 | **28** | ZAYIF | 11 | | — |
 | [coazy/FiveProtect](https://github.com/coazy/FiveProtect) | Hardware-gestütztes Anticheat für FiveM — TPM-Remote-Attestation, serverautoritative Verdikte, Companion als Sensor statt Richter. Source-available, p | 2026-09-21 | **28** | ZAYIF | 0 | | — |
 | [xdanex5/FiveM-AntiCheat-source-code---NurixShop](https://github.com/xdanex5/FiveM-AntiCheat-source-code---NurixShop) |  | ? | **28** | ZAYIF | 0 | | — |
 | [Scripts-Fivem/Skript.gg-Anti-Fold](https://github.com/Scripts-Fivem/Skript.gg-Anti-Fold) | fiveguard.net is best paid FiveM Anticheat providing unique features such as Anti Aimbot, Objects-AI detection, Cheats-AI detection, Safe-Events and m | 2024-06-02 | **27** | ZAYIF | 1 | | — |
-| [LTSF/HWID-SPOOFER-](https://github.com/LTSF/HWID-SPOOFER-) |  | 2024-07-28 | **26** | ZAYIF | 2 | | — |
-| [himmles/FiveM-Mod-Menu-2024](https://github.com/himmles/FiveM-Mod-Menu-2024) |  | 2025-09-02 | **26** | ZAYIF | 1 | | — |
-| [il3sh3n/FiveM-Mod-Menu-2024](https://github.com/il3sh3n/FiveM-Mod-Menu-2024) |  | 2024-06-08 | **26** | ZAYIF | 1 | | — |
-| [polexss/xionshield-bot](https://github.com/polexss/xionshield-bot) | Fast, dependency-free Discord bot for XionShield AC running inside your FiveM server: bans, screenshots, player panel, permissions, ban feed, role syn | 2026-11-18 | **26** | ZAYIF | 1 | | — |
 | [aamaxxing-debug/fivem-advanced-anticheat](https://github.com/aamaxxing-debug/fivem-advanced-anticheat) | Advanced FiveM anti-cheat system with silent aim, aimbot, triggerbot, and behavioral detection | 2026-09-08 | **25** | ZAYIF | 0 | | — |
 | [konpep-dev/Aether-ac-for-fivem](https://github.com/konpep-dev/Aether-ac-for-fivem) | 🛡️ Advanced FiveM Anticheat & Admin Panel - Noclip, Godmode, Aimbot detection with screenshot evidence & Discord integration | 2026-03-06 | **25** | ZAYIF | 0 | | — |
 | [securox-inspect/inspect-entityguard](https://github.com/securox-inspect/inspect-entityguard) | Professionelles Schutzsystem für FiveM-Server gegen unerlaubte Entity-Spawns, Noclip, Freecam und weitere auffällige Spieleraktivitäten. \| EN: INSPEC | 2026-11-08 | **25** | ZAYIF | 0 | | — |
-| [FiveBot-ai/fivem-bridge-examples](https://github.com/FiveBot-ai/fivem-bridge-examples) | Lua examples that plug your own framework, inventory, store, dispatch and admin menu into FiveBot on FiveM. Works alongside ESX, QBCore, Qbox, ox_core | 2026-11-13 | **24** | ZAYIF | 0 | | — |
 | [bersek-777/FFIMap](https://github.com/bersek-777/FFIMap) | A proof of concept demonstrating fileless DLL injection using PHP (FFI). The payload is encrypted and hidden inside a benign file, then decrypted and  | 2026-04-06 | **24** | ZAYIF | 0 | | — |
 | [1amZach/fivecapture](https://github.com/1amZach/fivecapture) | Screenshots and video clips of a player's screen for FiveM. Drop-in for screenshot-basic. | 2026-10-31 | **23** | ZAYIF | 1 | | — |
 | [AktivNiklas/Elfbar-Security-FiveM-Anticheat](https://github.com/AktivNiklas/Elfbar-Security-FiveM-Anticheat) | Open Source FiveM Anticheat, Panel and Bot project! Give us a Star ;) | 2025-07-10 | **23** | ZAYIF | 1 | | — |
@@ -1870,7 +1311,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Masterfloh/Fivem-Anticheat](https://github.com/Masterfloh/Fivem-Anticheat) | Explore my free-to-use open-source FiveM anticheat. While it's not actively updated, use it as a learning template to create a robust solution against | 2023-08-09 | **23** | ZAYIF | 4 | | — |
 | [Melon-AC/Melon-AC](https://github.com/Melon-AC/Melon-AC) | FiveM Lua Anticheat | 2022-02-25 | **23** | ZAYIF | 0 | | — |
 | [Mystic212/MysticalAnticheat](https://github.com/Mystic212/MysticalAnticheat) | Best and most advanced FiveM Anticheat with AntiExecutors and Artificial Intelligence | 2023-10-19 | **23** | ZAYIF | 0 | | — |
-| [RitaChloe/Fazr-Hwid-Spoofer](https://github.com/RitaChloe/Fazr-Hwid-Spoofer) |  | 2024-09-25 | **23** | ZAYIF | 0 | | — |
 | [TasModz/TasModz-Anticheat](https://github.com/TasModz/TasModz-Anticheat) |  | ? | **23** | ZAYIF | 0 | | — |
 | [aegis0x/shield](https://github.com/aegis0x/shield) | Security and anticheat protection to keep your server clean. | 2026-09-08 | **23** | ZAYIF | 0 | | — |
 | [aspirinoo/FiveM-Anticheat-CYAC](https://github.com/aspirinoo/FiveM-Anticheat-CYAC) | Open-source release of CYAC, an anti-cheat system designed for FiveM servers. | 2026-02-19 | **23** | ZAYIF | 4 | | — |
@@ -1890,26 +1330,16 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [nwvh/wx_anticheat_locales](https://github.com/nwvh/wx_anticheat_locales) | Locales for WX AntiCheat | 2025-01-20 | **23** | ZAYIF | 0 | | — |
 | [yogeshxd/Dub-AntiCheat-FiveM](https://github.com/yogeshxd/Dub-AntiCheat-FiveM) |  | ? | **23** | ZAYIF | 0 | | — |
 | [Code-Pumba/Eterna-AntiCheat](https://github.com/Code-Pumba/Eterna-AntiCheat) |  | 2025-09-11 | **22** | ZAYIF | 1 | | — |
-| [SnepCnep/ikcheatniet](https://github.com/SnepCnep/ikcheatniet) | FiveM Cheater Lookup using discord ids. | 2025-08-19 | **22** | ZAYIF | 2 | | — |
-| [blestoff/FiveM-Mod-Menu](https://github.com/blestoff/FiveM-Mod-Menu) | LunacyDLL | 2026-05-26 | **22** | ZAYIF | 1 | | — |
 | [boaziz9/Genx-Anticheat-Open-source](https://github.com/boaziz9/Genx-Anticheat-Open-source) | Fivem vrp Anticheat Open Source | 2025-01-21 | **22** | ZAYIF | 2 | | — |
-| [feedmytrikc/FiveM-Mod-Menu](https://github.com/feedmytrikc/FiveM-Mod-Menu) |  | 2024-12-22 | **22** | ZAYIF | 1 | | — |
-| [h1nkai/FiveM-Mod-Menu-2024](https://github.com/h1nkai/FiveM-Mod-Menu-2024) |  | 2024-07-16 | **22** | ZAYIF | 1 | | — |
 | [kwy404/valkyr](https://github.com/kwy404/valkyr) | Open source anti-cheat for multiplayer games, written in Rust: server side detection, an aim model, real time client scanning, an optional kernel tier | 2026-12-04 | **22** | ZAYIF | 1 | | — |
-| [matiaspalmac/dei_security_scanner](https://github.com/matiaspalmac/dei_security_scanner) | Runtime backdoor and malware scanner for FiveM servers. Live detection, file integrity and resource blocking. | 2026-09-04 | **22** | ZAYIF | 2 | | — |
 | [rpiledefrance0-arch/MTX-AC-V.1](https://github.com/rpiledefrance0-arch/MTX-AC-V.1) | 🛡️ MTX AC – Anti-Cheat FiveM  Protégez votre serveur avec 12 systèmes de détection : Anti GodMode, NoClip, Teleport, SpeedHack, Injecteurs, Spoofer, a | 2026-10-23 | **22** | ZAYIF | 0 | | — |
 | [turangarusso/LegionLauncher](https://github.com/turangarusso/LegionLauncher) | FiveM custom launcher for GTA IV RP | 2024-04-16 | **22** | ZAYIF | 9 | | — |
 | [dekus/scanner-fivem](https://github.com/dekus/scanner-fivem) | Userland x64 memory scanner that detects known FiveM cheat framework signatures (default: EULEN) inside live FiveM processes via direct syscalls. Buil | 2026-09-14 | **21** | ZAYIF | 0 | | — |
 | [Ocean-SS-Tool/Ocean-Api-Example](https://github.com/Ocean-SS-Tool/Ocean-Api-Example) | Examples about Anticheat.ac API requests | 2024-01-18 | **20** | ZAYIF | 0 | | — |
 | [deblauwemeldkamer/DBMK-Anticheat](https://github.com/deblauwemeldkamer/DBMK-Anticheat) | FiveM anti-cheat platform: webdashboard met live detecties, bans, resource-updates, Stripe-licenties, Supabase (multi-tenant RLS) en Discord-login — d | 2026-06-04 | **20** | ZAYIF | 0 | | — |
-| [securox-inspect/.github](https://github.com/securox-inspect/.github) | SecuroX Inspect – offizielle Profilseite und Produktübersicht. | 2026-11-16 | **20** | ZAYIF | 0 | | — |
-| [securox-inspect/inspect-fivem-security-discord-integration](https://github.com/securox-inspect/inspect-fivem-security-discord-integration) | Modulares FiveM-Sicherheitssystem mit Ingame-Adminboard, Prüf-Sperren, Erkennungen und optionaler Discord-Verwaltung. \| EN: INSPECT FiveM Security &  | 2026-11-08 | **20** | ZAYIF | 0 | | — |
 | [0x90TM/Re-Trace](https://github.com/0x90TM/Re-Trace) | Re:Trace is a forensic-based anti-cheat scanner for Windows, focused on identifying execution artifacts and suspicious traces (Prefetch, Amcache, file | 2026-03-25 | **19** | ZAYIF | 2 | | — |
 | [SimpleMarcel/Fivem-Legit-Modmenu-Convert-to-Resource](https://github.com/SimpleMarcel/Fivem-Legit-Modmenu-Convert-to-Resource) | This is a Fivem mod menu converted as a resource so you can legitimately test your anticheat. | 2024-04-28 | **19** | ZAYIF | 1 | | — |
-| [h1kks/LunaireSpoof](https://github.com/h1kks/LunaireSpoof) | Configuration système requise et informations CPU pris en charge Intel, AMD Système d'exploitation pris en charge Windows 10 - Windows 11 | 2024-12-04 | **18** | ZAYIF | 1 | | — |
-| [CodeMeAPixel/ToxicAntiCheat](https://github.com/CodeMeAPixel/ToxicAntiCheat) |  | ? | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [MountainV/wireguard](https://github.com/MountainV/wireguard) | WireGuard is a self-contained FiveM anticheat inspired by FiveGuard. It bundles real-time client detections, server-side enforcement, a trust-score sy | 2026-10-31 | **17** | ZAYIF | 0 | | — |
-| [Tias-GorillaTag/Introduction](https://github.com/Tias-GorillaTag/Introduction) | Tias \| Developer specializing in cybersecurity, OSINT, digital forensics, and game modifications. Known for Gorilla Tag mod menus, FiveM PC checking, | 2026-11-13 | **17** | ZAYIF | 0 | | — |
 | [bencham1n/arixAnticheat](https://github.com/bencham1n/arixAnticheat) | Fivem Anticheat Open Source ready change and create own api maybe outdated idk | 2026-07-26 | **17** | ZAYIF | 0 | | — |
 | [eribreno/game-server-security](https://github.com/eribreno/game-server-security) | Advanced Anti-Cheat & Security Framework for multiplayer game servers. Machine learning detection + real-time mitigation. Lua/C++ integration ready fo | 2026-03-21 | **17** | ZAYIF | 0 | | — |
 | [sakukaffe/Fivem-Internal](https://github.com/sakukaffe/Fivem-Internal) | Since many people gatekeep fivem internal cheats here is one it has adhesive bypass but the current issue is that u crash after 5min joining the serve | 2026-10-21 | **17** | ZAYIF | 0 | | — |
@@ -1917,30 +1347,12 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Rubinzzz/-RB-BLACKLIST-Advanced-Anti-Cheat-Blacklist-System-FiveM-](https://github.com/Rubinzzz/-RB-BLACKLIST-Advanced-Anti-Cheat-Blacklist-System-FiveM-) |  | ? | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [ZeroDream-CN/sandbox-patches](https://github.com/ZeroDream-CN/sandbox-patches) | FiveM Lua sandbox IO and OS lib patches / bypass | 2026-07-23 | **12** | GÜRÜLTÜ/İLGİSİZ | 3 | | — |
 | [royaloakap/DDOS-WORLD](https://github.com/royaloakap/DDOS-WORLD) |  | ? | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [ellfect1ve/FiveM-Mod-Menu-2024](https://github.com/ellfect1ve/FiveM-Mod-Menu-2024) |  | 2024-06-15 | **10** | ZAYIF | 1 | | — |
 | [colleshake/FiveM-Spoofer](https://github.com/colleshake/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2025-11-30 | **7** | ZAYIF | 2 | | — |
 | [crandd1/FiveM-Spoofer](https://github.com/crandd1/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2026-05-12 | **7** | ZAYIF | 2 | | — |
 | [mixteens/FiveM-Spoofer](https://github.com/mixteens/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2026-04-24 | **7** | ZAYIF | 2 | | — |
 | [n1elcery/FiveM-Spoofer](https://github.com/n1elcery/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2025-11-30 | **7** | ZAYIF | 2 | | — |
-| [archcalls/FiveM-Server-Unban](https://github.com/archcalls/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-15 | **6** | ZAYIF | 1 | | — |
-| [archrace/FiveM-Server-Unban](https://github.com/archrace/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-23 | **6** | ZAYIF | 1 | | — |
-| [cannyelly/FiveM-Server-Unban](https://github.com/cannyelly/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-12 | **6** | ZAYIF | 1 | | — |
-| [chamysooel/FiveM-Server-Unban](https://github.com/chamysooel/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-07 | **6** | ZAYIF | 1 | | — |
-| [citystright/FiveM-Server-Unban](https://github.com/citystright/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-12-07 | **6** | ZAYIF | 1 | | — |
-| [conyessu/Silentum-Spoofer](https://github.com/conyessu/Silentum-Spoofer) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-16 | **6** | ZAYIF | 1 | | — |
-| [darnetts/FiveM-Server-Unban](https://github.com/darnetts/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-29 | **6** | ZAYIF | 1 | | — |
-| [derriyes/FiveM-Server-Unban](https://github.com/derriyes/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-19 | **6** | ZAYIF | 1 | | — |
-| [halphdss/Silentum-Spoofer](https://github.com/halphdss/Silentum-Spoofer) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-12-02 | **6** | ZAYIF | 1 | | — |
-| [hollyshame/FiveM-Server-Unban](https://github.com/hollyshame/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-05 | **6** | ZAYIF | 1 | | — |
-| [lanferry/FiveM-Server-Unban](https://github.com/lanferry/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-01 | **6** | ZAYIF | 1 | | — |
-| [magycless/FiveM-Server-Unban](https://github.com/magycless/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-14 | **6** | ZAYIF | 1 | | — |
 | [recctan1o/FiveM-Spoofer](https://github.com/recctan1o/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2025-11-30 | **6** | ZAYIF | 1 | | — |
-| [remmilye/FiveM-Server-Unban](https://github.com/remmilye/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-28 | **6** | ZAYIF | 1 | | — |
-| [roackymmly/Silentum-Spoofer](https://github.com/roackymmly/Silentum-Spoofer) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-23 | **6** | ZAYIF | 1 | | — |
-| [roverles/FiveM-Server-Unban](https://github.com/roverles/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-08 | **6** | ZAYIF | 1 | | — |
-| [selliters/FiveM-Server-Unban](https://github.com/selliters/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-21 | **6** | ZAYIF | 1 | | — |
 | [v1llenth/FiveM-Spoofer](https://github.com/v1llenth/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2025-11-23 | **6** | ZAYIF | 1 | | — |
-| [wakkaflipps/FiveM-Server-Unban](https://github.com/wakkaflipps/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-30 | **6** | ZAYIF | 1 | | — |
 | [kaykL/spoofer-fivem-bypass](https://github.com/kaykL/spoofer-fivem-bypass) |  | 2022-01-28 | **5** | ZAYIF | 6 | | — |
 | [p6lg/DDoS-Bypass-Scripts-2021](https://github.com/p6lg/DDoS-Bypass-Scripts-2021) | Lots of these scripts/methods still work great. I even added a couple of methods I made (FiveM is the best FiveM method out right now). Most of the me | 2021-06-15 | **5** | ZAYIF | 4 | | — |
 
@@ -1996,10 +1408,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [N0rmie/Old-but-Working-Fivem-Cheat-Executor](https://github.com/N0rmie/Old-but-Working-Fivem-Cheat-Executor) | My old but still working (most of it) FiveM cheat | 2023-01-27 | **53** | ORTA | 2 | | — |
 | [hrt/MouseInjectDetection](https://github.com/hrt/MouseInjectDetection) | Simple method of checking whether or not mouse movement or buttons (<windows 10) are injected | 2018-06-26 | **48** | ORTA | 47 | | — |
-| [JDiscordBots/Me-e--bypasser](https://github.com/JDiscordBots/Me-e--bypasser) | This Discord Bot bypasses a premium feature of the Bot Mee6, so that you can use it for free. | 2026-11-10 | **36** | ORTA | 77 | | — |
 | [SirYadav1/sonar-bypass](https://github.com/SirYadav1/sonar-bypass) | Minecraft Sonar verification research (educational) | 2026-10-24 | **36** | ZAYIF | 16 | | — |
 | [Snorlaxs-Cave/Snorlaxs-Cave-v2](https://github.com/Snorlaxs-Cave/Snorlaxs-Cave-v2) | Snorlax's Cave is a UV-built proxy and game site boasting an extensive collection of over 200+ unblocked games and apps, providing a seamless unblocke | 2024-02-16 | **36** | ZAYIF | 20 | | — |
-| [clementwzk/Mee6-Bypasser](https://github.com/clementwzk/Mee6-Bypasser) | A Discord Bot that allows you to use for free premium mee6's level role rewards. | 2023-11-10 | **36** | ORTA | 68 | | — |
 | [malwarekid/Nim-Backdoor](https://github.com/malwarekid/Nim-Backdoor) | The provided Python program, Nim-Backdoor.py, generates a Nim program that operates as a backdoor, allowing remote command execution via a netcat-like | 2024-07-18 | **36** | ORTA | 64 | | — |
 | [8yteWizard/Delphi-Remote-Access-Tool-Base](https://github.com/8yteWizard/Delphi-Remote-Access-Tool-Base) | Open-Source Remote Administration Tool For Windows In Delphi 12 (RAT) | 2026-03-13 | **35** | ZAYIF | 8 | | — |
 | [buggerlogger/arkose-solver](https://github.com/buggerlogger/arkose-solver) | Arkose Labs / FunCaptcha solver for Go, Python and Node — produces sup=1 suppressed tokens. The site RSA key is derived from api.js on every solve: no | 2026-09-14 | **34** | ORTA | 59 | | — |
@@ -2018,21 +1428,14 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [BoomEnjoyer/MintLoader](https://github.com/BoomEnjoyer/MintLoader) | https://t.me/mintOnTop | 2022-12-31 | **31** | ZAYIF | 24 | | — |
 | [laitoxx/Laitoxx_DDOS](https://github.com/laitoxx/Laitoxx_DDOS) | Laitoxx DDoS Tool is a powerful and user-friendly GUI application for network stress testing. It allows you to simulate various types of DDoS attacks  | 2026-04-15 | **31** | ZAYIF | 9 | | — |
 | [Dream23322/Soda-Autoclicker](https://github.com/Dream23322/Soda-Autoclicker) | Soda Autoclicker the best 1.8.9 Minecraft Java Edition Autoclicker | 2026-06-14 | **30** | ZAYIF | 16 | | — |
-| [imAETHER/AI-CaptchaSolver](https://github.com/imAETHER/AI-CaptchaSolver) | Mainly for use against Wickbot's visual captchas | 2023-06-16 | **30** | ORTA | 29 | | — |
-| [nezu-cc/NezuLoader](https://github.com/nezu-cc/NezuLoader) | CS:GO Addon | 2022-08-01 | **30** | ORTA | 21 | | — |
 | [rammerhq/RammerHQ-Unblocker](https://github.com/rammerhq/RammerHQ-Unblocker) | Welcome to the Ultimate Web Proxy site- Updated with the top proxies everyday -Powered By Rammerhead and Rammerhq.github.io | 2023-03-21 | **30** | ZAYIF | 31 | | — |
-| [violetrosedev/fortnite-undetected-cheat](https://github.com/violetrosedev/fortnite-undetected-cheat) |  | 2024-01-12 | **30** | ORTA | 6 | | — |
 | [AnnaRoblox/AnnaUploader](https://github.com/AnnaRoblox/AnnaUploader) | AnnaUploader is a open source roblox multi file uploader works for both t-shirts and decals | 2026-08-29 | **29** | ZAYIF | 2 | | — |
-| [efoh/Roblox-multi-tool](https://github.com/efoh/Roblox-multi-tool) | Favorite Assets Botter, Group Joiner, Friend Request Spammer, Decal Botter | 2026-04-05 | **29** | ZAYIF | 18 | | — |
 | [ERR0RPR0MPT/MilkNet](https://github.com/ERR0RPR0MPT/MilkNet) | Operate all machines under your control and throw milk at your target. (please abide by the user's local laws, and the developer does not take any res | 2023-02-06 | **28** | ZAYIF | 1 | | — |
-| [ImKrishana/Poster-Scraper-Bot](https://github.com/ImKrishana/Poster-Scraper-Bot) | Powerful Telegram bot that fetches posters from TMDB/IMDb and multiple OTT platforms, and bypasses direct links from cloud sites. | 2026-11-29 | **28** | ZAYIF | 17 | | — |
 | [X-ZIGZAG/X-ZIGZAG](https://github.com/X-ZIGZAG/X-ZIGZAG) | X-ZIGZAG is a lightweight RAT engineered for stealth, operating exclusively in RAM. | 2024-10-28 | **28** | ZAYIF | 66 | | — |
 | [Brew-Softworks/RejectRobloxPatches](https://github.com/Brew-Softworks/RejectRobloxPatches) | A Repo designed to cram in several different bypasses to counteract many updates Roblox has pushed | 2024-02-19 | **27** | ZAYIF | 0 | | — |
 | [danik4985/bd-chatfilterbypass](https://github.com/danik4985/bd-chatfilterbypass) | Bypass discord chat filter bots with ease and elegance! | 2021-10-21 | **27** | ZAYIF | 3 | | — |
 | [Blobby-Boi/uBlobeBM](https://github.com/Blobby-Boi/uBlobeBM) | Modified BlobeBM that utilizes the uBlock Run method to execute bookmarklets on (almost) every page. Inspired by uRun. | 2025-04-04 | **26** | ZAYIF | 33 | | — |
-| [Rismose/shortlink-bot](https://github.com/Rismose/shortlink-bot) | A discord bot to reveal what's behind the shortlink. | 2021-04-12 | **26** | ZAYIF | 14 | | — |
 | [baum1810/file-upload-bypass](https://github.com/baum1810/file-upload-bypass) | a simple bypass for the file upload limit for discord | 2021-11-08 | **26** | ZAYIF | 14 | | — |
-| [kaelyx-dev/BlacklistedWordsBot](https://github.com/kaelyx-dev/BlacklistedWordsBot) | BWB is a Discord bot for handling auto moderation of words in a blacklist and then deleting them. Now with Machine Learning to understand message inte | 2023-03-13 | **26** | ZAYIF | 11 | | — |
 | [HaxL0p4/HaxL0p4-WinDefenderBypass](https://github.com/HaxL0p4/HaxL0p4-WinDefenderBypass) | Bypass Windows Defender with a persistent staged reverse shell using C code & metasploit framework | 2026-07-05 | **25** | ZAYIF | 28 | | — |
 | [KKAKSUUWH/Xtools-ROBLOX-MULTI-TOOL](https://github.com/KKAKSUUWH/Xtools-ROBLOX-MULTI-TOOL) | Xtools is a roblox multi tool built on commercial grade software and unflagged keeping you and your assets safe with over 25+ special tools | 2026-07-28 | **25** | ZAYIF | 7 | | — |
 | [LuaxY/Dofus-Injector](https://github.com/LuaxY/Dofus-Injector) | Dofus Injector RawDataMessage | 2014-08-02 | **25** | ZAYIF | 2 | | — |
@@ -2057,33 +1460,24 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [quardianwolf/PunchThrough-MacOS](https://github.com/quardianwolf/PunchThrough-MacOS) | A native macOS menu bar application for managing DPI (Deep Packet Inspection) bypass tools. | 2026-11-18 | **22** | ZAYIF | 11 | | — |
 | [turangarusso/LegionLauncher](https://github.com/turangarusso/LegionLauncher) | FiveM custom launcher for GTA IV RP | 2024-04-16 | **22** | ZAYIF | 9 | | — |
 | [winfaredev/HTTP-BROWSER](https://github.com/winfaredev/HTTP-BROWSER) | HTTP-BROWSER layer 7 attack method bypassing Cloudflare JS Challenges and HTTP-DDOS ruleset. | 2024-01-30 | **22** | ZAYIF | 12 | | — |
-| [nguyentandung123/Proximity-Fusion-Hub](https://github.com/nguyentandung123/Proximity-Fusion-Hub) | Proximity 2026: Unified Next-Gen Proxy Stack Merging Happ, TG Proxy, Cloudflare WARP, and ZPRTX | 2026-12-02 | **21** | ZAYIF | 70 | | — |
 | [BaiJin0224/RemoteControlForHonorLock](https://github.com/BaiJin0224/RemoteControlForHonorLock) | a remote control tool to bypass honorlock | 2025-09-25 | **20** | ZAYIF | 3 | | — |
 | [Blobby-Boi/BlobbypassSPARK](https://github.com/Blobby-Boi/BlobbypassSPARK) | SPARKvue Webview that runs BlobbypassXSS | 2024-11-07 | **20** | ZAYIF | 5 | | — |
 | [Miiraak/CiscoPacketTracerLoginBypass](https://github.com/Miiraak/CiscoPacketTracerLoginBypass) | Batch file for permanent bypass Cisco Packet Tracer login. | 2026-11-14 | **20** | ZAYIF | 8 | | — |
 | [Puqiyuan/Mutt_Getmail_Msmtp](https://github.com/Puqiyuan/Mutt_Getmail_Msmtp) | Install and Configure mutt, getmail and msmtp, proxy socks5, bypasss GFW. | 2017-09-25 | **20** | ZAYIF | 1 | | — |
 | [injectionmethod/A.L.A.N](https://github.com/injectionmethod/A.L.A.N) | A OpenAI Chatbot for discord, allows for character customization and NRAF bypass | 2024-08-16 | **20** | ZAYIF | 0 | | — |
-| [klaymm/zapret-guide](https://github.com/klaymm/zapret-guide) | Полный гайд по zapret: обход блокировок Discord, YouTube, игр и сервисов. Установка, стратегии, решение частых проблем. | 2026-12-01 | **20** | ZAYIF | 71 | | — |
-| [phimhp7/Hypeddit-Extension](https://github.com/phimhp7/Hypeddit-Extension) |  | 2023-04-30 | **20** | ZAYIF | 0 | | — |
 | [Felix3322/tx-captcha-bypass](https://github.com/Felix3322/tx-captcha-bypass) | 自动处理腾讯图片验证码正确率90% | 2025-06-06 | **19** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
 | [nodejsleaks/ddos-bypass](https://github.com/nodejsleaks/ddos-bypass) | @nodejsleaks channel with leaks ddos scripts | 2023-11-30 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [I-Skid/web-stealer](https://github.com/I-Skid/web-stealer) | javascript discord token logger (web) | 2024-02-17 | **18** | ZAYIF | 62 | | — |
 | [lucthienphong1120/5xDDoS](https://github.com/lucthienphong1120/5xDDoS) | 5xDDoS is a DDoS tool with great attack power, be careful when using it | 2025-10-05 | **18** | ZAYIF | 60 | | — |
 | [mihf05/New-ps99-farm](https://github.com/mihf05/New-ps99-farm) |  | 2024-03-11 | **18** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [oSumAtrIX/nitro-bypass](https://github.com/oSumAtrIX/nitro-bypass) | 🔋  Powercord plugin to send any emote and screen share in high quality without Discord Nitro | 2022-06-29 | **18** | ZAYIF | 50 | | — |
 | [G73st/Windows-Scheduled-Tasks](https://github.com/G73st/Windows-Scheduled-Tasks) | Go 调用DLL添加计划任务维持权限 | 2022-11-13 | **17** | GÜRÜLTÜ/İLGİSİZ | 16 | | — |
 | [LuaxY/No.Ankama](https://github.com/LuaxY/No.Ankama) | No.Ankama.dll to bypass connection protection | 2017-10-11 | **17** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
-| [SkyAlumny/fortnite-launcher-for-og-servers](https://github.com/SkyAlumny/fortnite-launcher-for-og-servers) | A Fortnite Launcher that is made to Launch any Fortnite Version and connect to lobby backend server with Account Login, Build Download, Injector, UI,  | 2026-08-19 | **17** | ZAYIF | 44 | | — |
 | [vervoortkobe/MinecraftLauncherClicker](https://github.com/vervoortkobe/MinecraftLauncherClicker) | A fake copy of the Minecraft Launcher, with a hidden autoclicker, using ElectronJS. Bypasses Process Hacker, LastActivityView, Echo and other screensh | 2023-12-29 | **17** | GÜRÜLTÜ/İLGİSİZ | 3 | | — |
-| [InertiaInvestor/zapret-discord-youtube](https://github.com/InertiaInvestor/zapret-discord-youtube) | Версия 1.10.2 zapret-discord-youtube для Windows с ручным запуском стратегий и режимом работы через службу. Используйте инструкции проекта и учитывайт | 2026-09-16 | **16** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/zapret-discord-youtube-2026](https://github.com/ViceDemolisherRegard/zapret-discord-youtube-2026) | Версия 1.10.2 проекта zapret-discord-youtube для Windows. Скачайте архив, распакуйте его и запустите `DiscordFix.exe` от имени администратора; перед и | 2026-09-17 | **16** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-Update](https://github.com/endbisonappraise/DiscordFix-Update) | Обновлённые конфигурации и стратегии для Discord и YouTube в Windows. Используйте подходящий `general*.bat`, учитывая зависимость результата от сети и | 2026-09-15 | **16** | ZAYIF | 0 | | — |
 | [mbadanoiu/CVE-2019-9849](https://github.com/mbadanoiu/CVE-2019-9849) | CVE-2019-9849: Remote bullet graphics retrieved in “stealth mode” in LibreOffice | 2024-06-24 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [mbadanoiu/CVE-2022-24442](https://github.com/mbadanoiu/CVE-2022-24442) | CVE-2022-24442: FreeMarker Server-Side Template Injection in JetBrains YouTrack | 2024-01-05 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [mbadanoiu/MAGNOLIA-8281](https://github.com/mbadanoiu/MAGNOLIA-8281) | MAGNOLIA-8281: FreeMarker Restriction Bypass 2 in Magnolia CMS | 2024-03-24 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [mbadanoiu/MAL-001](https://github.com/mbadanoiu/MAL-001) | MAL-001: FreeMarker Server-Side Template Injection in Liferay Portal | 2024-01-02 | **16** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [mcrax/mcrev](https://github.com/mcrax/mcrev) | Minecraft Windows 10 License Bypasser | 2022-05-14 | **16** | ZAYIF | 37 | | — |
-| [portalconductorvault/DiscordObhod-New](https://github.com/portalconductorvault/DiscordObhod-New) | Инструменты для работы Discord и YouTube в Windows при ограничениях доступа. Версия 1.10.2 содержит обновления стратегий, IPSet и `service.bat`; перед | 2026-09-17 | **16** | ZAYIF | 0 | | — |
 | [sh4den/cloudflare-uam-bypass](https://github.com/sh4den/cloudflare-uam-bypass) | A working cloudflare uam bypass !! | 2026-07-06 | **16** | ZAYIF | 39 | | — |
 | [11AnJo/rdp-bypass](https://github.com/11AnJo/rdp-bypass) | Bypass Windows Remote Desktop detection | 2026-11-08 | **15** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [ZeroDream-CN/fx-wrapper](https://github.com/ZeroDream-CN/fx-wrapper) | FiveM server wrapper for bypass Lua and NodeJs sandbox | 2026-07-27 | **15** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
@@ -2112,7 +1506,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [KKAKSUUWH/XtoolsSolverAddon](https://github.com/KKAKSUUWH/XtoolsSolverAddon) | Wrappers to add multi solver support to xtools | 2025-07-01 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [LuaxY/D2.NoRSA.Patcher](https://github.com/LuaxY/D2.NoRSA.Patcher) | Tool for patching Dofus 2.11 client to bypass RSA encryption | 2014-03-18 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [NotGeri/join-bypass](https://github.com/NotGeri/join-bypass) | A super simple plugin to bypass the player join limit using a permission | 2022-12-04 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [PeteZah-Games/PeteZahStatic](https://github.com/PeteZah-Games/PeteZahStatic) | Official repo for PeteZah Games Static.  Please star if you fork! | 2025-08-31 | **12** | ZAYIF | 17 | | — |
 | [WMSGaming/LiveSense](https://github.com/WMSGaming/LiveSense) | Utility client aimed at the LiveOverflow server | 2022-11-20 | **12** | ZAYIF | 16 | | — |
 | [Xposed-Modules-Repo/eu.rafareborn.biometricbypass](https://github.com/Xposed-Modules-Repo/eu.rafareborn.biometricbypass) | Biometric Bypass | 2026-09-02 | **12** | ZAYIF | 17 | | — |
 | [YellowNoteAura/Coolmuster-Android-Unlocker-2026](https://github.com/YellowNoteAura/Coolmuster-Android-Unlocker-2026) | coolmuster android unlocker download — Coolmuster Android Unlocker for Windows 11 & 10. Direct download, install steps and setup guide. | 2026-08-14 | **12** | GÜRÜLTÜ/İLGİSİZ | 6 | | — |
@@ -2132,320 +1525,29 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [p6lg/Equinox-TCP-Flood](https://github.com/p6lg/Equinox-TCP-Flood) | Equinox leaked by p6/p6#1400 | 2021-07-03 | **12** | GÜRÜLTÜ/İLGİSİZ | 4 | | — |
 | [pricklytoast/capcut-pc-no-watermark](https://github.com/pricklytoast/capcut-pc-no-watermark) | Remove CapCut watermark from exported videos without a Pro subscription. Processes the exported MP4 and strips the watermark in seconds. | 2026-08-25 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [rockerroblox/superlight](https://github.com/rockerroblox/superlight) | SUPERLIGHT is a bypass for Lightspeed Filter Agent and Impero for Windows. | 2026-06-21 | **12** | GÜRÜLTÜ/İLGİSİZ | 11 | | — |
-| [CirqueiraDev/NetStorm](https://github.com/CirqueiraDev/NetStorm) | Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 55 Methods | 2025-11-13 | **11** | ZAYIF | 14 | | — |
-| [shprttx/Proximity](https://github.com/shprttx/Proximity) | Объединяет под одним капотом технологии Happ, TG Proxy, Cloudflare WARP и ZPRTX. | 2026-11-23 | **11** | ZAYIF | 11 | | — |
-| [Altify-Development/Premium-Spotify-Account-Generator-Python-2023](https://github.com/Altify-Development/Premium-Spotify-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-19 | **10** | ZAYIF | 3 | | — |
-| [Altify-Development/Valorant-Account-Generator-Python-2023](https://github.com/Altify-Development/Valorant-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-19 | **10** | ZAYIF | 1 | | — |
 | [ClarkKeyton/CERestrictionBypass_HoloEarth](https://github.com/ClarkKeyton/CERestrictionBypass_HoloEarth) | CERestrictionBypass_HoloEarth by ClarkKeyton(Simple Bypass CE Restriction for Game HoloEarth) | 2023-09-07 | **10** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [DarkSailas/luci-app-podkop-autoadd](https://github.com/DarkSailas/luci-app-podkop-autoadd) | LuCI-приложение для OpenWrt: находит сайты и адреса, которые напрямую не открываются или замедляются, и автоматически отправляет их через podkop | 2026-12-01 | **10** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [Eld3rly/BetterNSFWBypass](https://github.com/Eld3rly/BetterNSFWBypass) | Plugin that bypasses age verification for NSFW channels. | 2022-02-16 | **10** | ZAYIF | 14 | | — |
 | [Triotion/LoadTest](https://github.com/Triotion/LoadTest) | Layer7 based Advanced Website Load Test Tool with latest bypass | 2025-11-14 | **10** | ZAYIF | 14 | | — |
 | [ardabada/telegram-passcode-bypass](https://github.com/ardabada/telegram-passcode-bypass) | Passcode widget bypass for Telegram Desktop | 2022-09-21 | **10** | ZAYIF | 13 | | — |
 | [bunsen69/discordTokenLogin](https://github.com/bunsen69/discordTokenLogin) | Bypass discord USER:PASS with or without MFA at login using the account owners account token. | 2020-08-14 | **10** | ZAYIF | 11 | | — |
 | [keowu/Minecraft-Windows-10-Trial-Bypass](https://github.com/keowu/Minecraft-Windows-10-Trial-Bypass) | A tool that allows you to bypass the trial of Minecraft for Windows 10 from the Microsoft Store. | 2021-02-07 | **10** | ZAYIF | 12 | | — |
-| [kolya5544/TelegramScreenshot](https://github.com/kolya5544/TelegramScreenshot) | Ultimate screenshot freedom for Telegram Desktop on Windows. | 2026-08-24 | **10** | ZAYIF | 9 | | — |
-| [maxheilmann/discord-alt-token-generator](https://github.com/maxheilmann/discord-alt-token-generator) | Alt-token generator for discord (slow) | 2020-05-24 | **10** | ZAYIF | 15 | | — |
-| [pikalovguessfor/Discord-zapret-Executor](https://github.com/pikalovguessfor/Discord-zapret-Executor) | Автозапуск Запрет+Дискорд | 2025-07-24 | **10** | ZAYIF | 10 | | — |
-| [pxdxx/ZPRT-Connection-MAC-OS-Zapret-Discord](https://github.com/pxdxx/ZPRT-Connection-MAC-OS-Zapret-Discord) | Zapret Discord для macOS - обход блокировки Discord и YouTube (zapret-discord Mac). Готовый .app / DMG | 2026-12-01 | **10** | ZAYIF | 12 | | — |
-| [PeteZah-Games/PeteZahNext](https://github.com/PeteZah-Games/PeteZahNext) | PeteZah Games' next evolution | 2026-10-31 | **9** | ZAYIF | 7 | | — |
-| [AikoSimidzu/HiDPI](https://github.com/AikoSimidzu/HiDPI) | Анти DPI с zapret2 | 2026-04-12 | **8** | ZAYIF | 5 | | — |
-| [Altify-Development/Discord-Account-Generator-Python-2023](https://github.com/Altify-Development/Discord-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-24 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/DiscordFix](https://github.com/CounselorHack/DiscordFix) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/DiscordObhod](https://github.com/CounselorHack/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/DiscordZapret](https://github.com/CounselorHack/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/FixDiscord](https://github.com/CounselorHack/FixDiscord) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/ZapretDiscord](https://github.com/CounselorHack/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [CounselorHack/zapret-discord-youtube](https://github.com/CounselorHack/zapret-discord-youtube) | Новая версия для Discord с улучшенной стабильностью, более быстрой работой и повышенной совместимостью. Оптимизированы ключевые процессы и устранены н | 2026-09-08 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/DiscordFix-1.10.2](https://github.com/HackQualityDart/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/DiscordObhod](https://github.com/HackQualityDart/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/DiscordZapret](https://github.com/HackQualityDart/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/FixDiscord](https://github.com/HackQualityDart/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/ZapretDiscord](https://github.com/HackQualityDart/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
-| [HackQualityDart/zapret-discord-youtube-main](https://github.com/HackQualityDart/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **8** | ZAYIF | 0 | | — |
 | [I2rys/fswcbypasser](https://github.com/I2rys/fswcbypasser) | IP UDP stresser using FreeStresser with captcha bypasser. | 2022-07-17 | **8** | ZAYIF | 6 | | — |
-| [IceBearTHz/Token-Discord-Gennarator](https://github.com/IceBearTHz/Token-Discord-Gennarator) | Verify Email and Number Free api Hcaptcha! Free proxies premium 10 tokens / 1 min | 2022-02-10 | **8** | ZAYIF | 4 | | — |
-| [Implex-ltd/Implex-generator](https://github.com/Implex-ltd/Implex-generator) | 🤖 Implex discord token generator. | 2023-11-12 | **8** | ZAYIF | 7 | | — |
 | [Sudimell/discord-age-bypass-vencordplugin](https://github.com/Sudimell/discord-age-bypass-vencordplugin) | Bypasses forced age verification by using vencord plugin | 2026-11-30 | **8** | ZAYIF | 5 | | — |
-| [User319183/discord-account-gen-and-assistor](https://github.com/User319183/discord-account-gen-and-assistor) | This project is a Discord account generator and assistant, designed to automate the process of creating and managing Discord accounts. It is a bypass  | 2024-02-25 | **8** | ZAYIF | 8 | | — |
-| [joseignaciob16/BypassExtension](https://github.com/joseignaciob16/BypassExtension) |  | 2022-09-17 | **8** | ZAYIF | 0 | | — |
-| [krinix1337/lantern-zapret](https://github.com/krinix1337/lantern-zapret) | WPF-приложение для управления обходом блокировок Discord и YouTube через zapret (winws) | 2026-11-28 | **8** | ZAYIF | 6 | | — |
 | [mriot/bypass-uac-for-trusted-apps](https://github.com/mriot/bypass-uac-for-trusted-apps) | A script that allows trusted applications on your Windows PC to bypass the UAC prompt | 2024-11-03 | **8** | ZAYIF | 5 | | — |
-| [raulpe7eira/course-rocketseat-elixir](https://github.com/raulpe7eira/course-rocketseat-elixir) | ignite - trilha elixir from rocketseat by Rafael Camarda | 2024-02-18 | **8** | ZAYIF | 4 | | — |
 | [sevcator/zapret-ps1](https://github.com/sevcator/zapret-ps1) | 📡 Install DPI internet-censorship bypass via Windows PowerShell | 2025-03-25 | **8** | ZAYIF | 4 | | — |
-| [sway56664/ddos-tool](https://github.com/sway56664/ddos-tool) |  | 2026-04-18 | **8** | ZAYIF | 0 | | — |
-| [vfgd2grevc125/s](https://github.com/vfgd2grevc125/s) | Description:Containing a collection of code snippets and functions leveraging the power of Python, "s" is a versatile utility library focusing on simp | 2026-02-23 | **8** | ZAYIF | 0 | | — |
-| [4lph4shell/AlphaShell-Terminal-bash](https://github.com/4lph4shell/AlphaShell-Terminal-bash) | AlphaShell Host Terminal bash v7.4.7 grom | 2024-11-27 | **6** | ZAYIF | 2 | | — |
-| [ANPDown/ANPDown-Discord-Proxifier](https://github.com/ANPDown/ANPDown-Discord-Proxifier) | ANPDown Discord Plugin Equicord/Vencord que devolve Go Live e câmera a contas brasileiras. Sobe o Discord atrás de uma proxy fora do Brasil, esconde o | 2026-08-19 | **6** | ZAYIF | 2 | | — |
 | [Eg0rkabit/zapret-ultimate](https://github.com/Eg0rkabit/zapret-ultimate) | Self-tuning zapret for Windows: auto-selects a DPI-bypass profile, validates YouTube/Discord, ships a watchdog and rollback | 2026-11-24 | **6** | ZAYIF | 1 | | — |
-| [Evinthelost/zapret-gui-](https://github.com/Evinthelost/zapret-gui-) | Zapret Control (Запрет) — GUI для zapret на Windows: YouTube, Discord, Steam, Dota 2 без терминала. Готовый EXE, Python не нужен. Обход DPI / DPI bypa | 2026-11-26 | **6** | ZAYIF | 1 | | — |
-| [FailouN/WebHub_Desktop](https://github.com/FailouN/WebHub_Desktop) | Персональный дашборд на Electron с поддержкой прокси и YouTube/Discord | 2026-11-03 | **6** | ZAYIF | 1 | | — |
-| [HuntezWOTB/ZapretExtra](https://github.com/HuntezWOTB/ZapretExtra) | ZapretExtra — усиленная Windows-сборка обхода DPI: 59 пресетов (Flowseal + StressOzz), русскоязычный менеджер, профильные тесты и конструктор персонал | 2026-09-21 | **6** | ZAYIF | 2 | | — |
 | [NotUserName1337/RDG.Zapret](https://github.com/NotUserName1337/RDG.Zapret) | DPI bypass manager for Windows built on zapret: per-service checks, autotuning, YouTube diagnostics and a self-hosted update server | 2026-11-21 | **6** | ZAYIF | 1 | | — |
 | [Palmtree890/pipass-zerotrace](https://github.com/Palmtree890/pipass-zerotrace) | bypass restriction software on most school/work devices by streaming firefox over vnc  on a raspberry pi and accessing it with the browser with no sof | 2026-02-27 | **6** | ZAYIF | 2 | | — |
 | [SebaLPZS/AV1-Fluent-Uploader](https://github.com/SebaLPZS/AV1-Fluent-Uploader) | Lightweight uploader for large videos and files. Bypass Discord's file limit by uploading to external hosts. | 2025-12-09 | **6** | ZAYIF | 2 | | — |
-| [Tacosheel/AeroProxy-OLD](https://github.com/Tacosheel/AeroProxy-OLD) | Website Unblocker based off the AlloyProxy! | 2020-12-23 | **6** | ZAYIF | 3 | | — |
-| [Therealwh/ZapretYoutubeDiscordPanel](https://github.com/Therealwh/ZapretYoutubeDiscordPanel) | Панель управления zapret в один клик: обход блокировок и замедлений Discord и YouTube на Windows — автоподбор стратегии, диагностика, исправление DNS, | 2026-11-09 | **6** | ZAYIF | 3 | | — |
-| [Triotion/AL4](https://github.com/Triotion/AL4) | AL4 - Advanced Layer 4 Network Load Testing Tool | 2025-11-17 | **6** | ZAYIF | 1 | | — |
-| [artuasova/zapret-discord](https://github.com/artuasova/zapret-discord) | Локальный обход DPI только для Discord на Windows. Без VPN: фрагментация TLS + fake-пакеты через WinDivert. | 2026-11-03 | **6** | ZAYIF | 2 | | — |
 | [commajon/WebhookSpammer](https://github.com/commajon/WebhookSpammer) | A Discord Webhook Spammer bypass any know Webhook Protector with a OTP Based, IP Ratelimited Auth. | 2022-06-23 | **6** | ZAYIF | 1 | | — |
 | [eojonathanoliveira/bypass-janja-discord-screenshare](https://github.com/eojonathanoliveira/bypass-janja-discord-screenshare) | 🛡️ Roteador WireGuard dedicado de voz e vídeo para Discord (Vencord). Corrige tela preta e transmissões com ping zero na LAN. | 2026-11-22 | **6** | ZAYIF | 1 | | — |
 | [hilmiaziz98/BYPASS-WIFI-ITERA](https://github.com/hilmiaziz98/BYPASS-WIFI-ITERA) | ardiGunakan script ini jika anda memiliki project yang dapat terhubung dengan WiFi ITERA. Dalam implementasi saya menggunakan Modul CH340 USB to ESP82 | 2020-08-12 | **6** | ZAYIF | 1 | | — |
 | [ichrasit/Pastil-DPI](https://github.com/ichrasit/Pastil-DPI) | Native Windows DPI bypass and Discord connectivity utility built with Qt 6 and C++20. | 2026-10-27 | **6** | ZAYIF | 3 | | — |
-| [krwg/zapp](https://github.com/krwg/zapp) | Soft-minimal Windows client for YouTube & Discord access via the Flowseal zapret engine. Smart check, tray, and independent App/Engine/Strategies upda | 2026-11-21 | **6** | ZAYIF | 2 | | — |
-| [marinVPN/MarinByPass](https://github.com/marinVPN/MarinByPass) | MarinByPass — обход DPI-блокировок в Windows: zapret, zapret2 и GoodbyeDPI в одном приложении | 2026-11-20 | **6** | ZAYIF | 1 | | — |
-| [rushiranpise/telegramunblocker](https://github.com/rushiranpise/telegramunblocker) |  | 2023-07-08 | **6** | ZAYIF | 1 | | — |
 | [soldrift/bubblemap-bypass-engine-solana](https://github.com/soldrift/bubblemap-bypass-engine-solana) | Bubblemap bypass tool to mitigate Bubblemaps clustering & bundler detection. No smart contracts, RPC + scripts only. | 2026-02-11 | **6** | ZAYIF | 1 | | — |
 | [spooferfun/Ioctl-Driver](https://github.com/spooferfun/Ioctl-Driver) | Kernel Driver KM  for Fortnite EAC BE Games with CR3 bypass | 2025-07-27 | **6** | ZAYIF | 3 | | — |
-| [transicle/discord-unblocked](https://github.com/transicle/discord-unblocked) | Entirely unblocked Discord access for managed or enrolled devices, like school Chromebooks. Using a headless ScramJet proxy server. | 2026-05-12 | **6** | ZAYIF | 3 | | — |
-| [AbsoluteSkid/unicodespoofer](https://github.com/AbsoluteSkid/unicodespoofer) | Spoof text to similar unicodes | 2025-02-15 | **4** | ZAYIF | 0 | | — |
-| [AhmedSherifH/Discord-Picture-Uploader](https://github.com/AhmedSherifH/Discord-Picture-Uploader) | Easy to use nitro spoof for discord. | 2024-03-20 | **4** | ZAYIF | 0 | | — |
-| [Amirka938741/project-uploader-2025](https://github.com/Amirka938741/project-uploader-2025) |  | 2025-05-23 | **4** | ZAYIF | 0 | | — |
-| [BuntingFringe/DiscordFix-New](https://github.com/BuntingFringe/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows на основе версии 1.10.2. Включает обновлённые стратегии подключения и средства запуска для работы Discord и  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [BuntingFringe/DiscordFix-Stable](https://github.com/BuntingFringe/DiscordFix-Stable) | Обновлённая версия DiscordFix на основе zapret-discord-youtube 1.10.2. Добавлены новые фиксы, обновлены стратегии и предусмотрена диагностика через `s | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [BuntingFringe/zapret-discord-youtube](https://github.com/BuntingFringe/zapret-discord-youtube) | zapret-discord-youtube 1.10.2 для Windows — набор средств и стратегий для работы с ограничениями доступа к Discord и YouTube. Архив содержит BAT-скрип | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordFix-2026](https://github.com/CapitalChairman/DiscordFix-2026) | Сборка для Windows с настройками и стратегиями zapret для работы с ограничениями подключения Discord. Результат зависит от сети, провайдера и выбранно | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordFix-New](https://github.com/CapitalChairman/DiscordFix-New) | Версия для Windows на основе zapret-discord-youtube с ручным запуском стратегий через BAT-скрипты. Подходит для проверки разных вариантов подключения  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordObhod-2026](https://github.com/CapitalChairman/DiscordObhod-2026) | Инструменты для запуска стратегий zapret в Windows при ограничениях доступа к Discord и YouTube. Конкретный результат зависит от используемой стратеги | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordZapret-2026](https://github.com/CapitalChairman/DiscordZapret-2026) | Сборка DiscordZapret для Windows с поддержкой стратегий zapret для Discord и YouTube. Доступность сервисов зависит от провайдера, сети и выбранной кон | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/DiscordZapret-New](https://github.com/CapitalChairman/DiscordZapret-New) | Обновлённые файлы zapret-discord-youtube для Windows на основе версии 1.10.2. В проекте используются BAT-скрипты для ручного запуска и работы со служб | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CapitalChairman/zapret-discord-youtube-2026](https://github.com/CapitalChairman/zapret-discord-youtube-2026) | zapret-discord-youtube для Windows на основе версии 1.10.2: стратегии для Discord и YouTube, ручной запуск через general*.bat и работа со службой чере | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordFix-2026](https://github.com/Capitalbinrestore/DiscordFix-2026) | Сборка на основе zapret-discord-youtube 1.10.2 для Windows. Включает стратегии для Discord и YouTube, ручной запуск через BAT-скрипты и работу со служ | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordObhod-2026](https://github.com/Capitalbinrestore/DiscordObhod-2026) | zapret-discord-youtube 1.10.2 для Windows с набором стратегий подключения Discord и YouTube. Выбор подходящего варианта выполняется по инструкции прое | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/DiscordZapret-2026](https://github.com/Capitalbinrestore/DiscordZapret-2026) | Версия zapret-discord-youtube 1.10.2 для работы с ограничениями доступа к Discord и YouTube в Windows. Результат зависит от провайдера, сети и выбранн | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/FixDiscord-Update](https://github.com/Capitalbinrestore/FixDiscord-Update) | Вариант сборки zapret-discord-youtube 1.10.2 для Windows с обновлёнными стратегиями подключения и дополнительными исправлениями. Для запуска использую | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/ZapretDiscord-Update](https://github.com/Capitalbinrestore/ZapretDiscord-Update) | Обновлённая сборка для Windows на базе zapret-discord-youtube 1.10.2. Доступны ручной запуск стратегий через `general*.bat`, а также установка и диагн | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Capitalbinrestore/zapret-discord-youtube-1.10.2](https://github.com/Capitalbinrestore/zapret-discord-youtube-1.10.2) | Сборка zapret-discord-youtube 1.10.2 для Windows: обновлённые стратегии, исправления и актуальный IPSet из указанного релиза. Поддерживаются ручной за | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-2026](https://github.com/ClipCarpenter/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-2026-New](https://github.com/ClipCarpenter/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-New](https://github.com/ClipCarpenter/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-Stable](https://github.com/ClipCarpenter/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-Update](https://github.com/ClipCarpenter/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [ClipCarpenter/DiscordFix-Windows](https://github.com/ClipCarpenter/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Clipzecrater/DiscordFix](https://github.com/Clipzecrater/DiscordFix) | Сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Использует BAT-стратегии для ручного запуска и подключения Discord с учётом осо | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/DiscordFix-New](https://github.com/ColossusRaja/DiscordFix-New) | Сборка zapret-discord-youtube 1.10.2 для Windows с обновлёнными стратегиями и настройками подключения Discord и YouTube. Используются BAT-скрипты прое | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/DiscordZapret-2026](https://github.com/ColossusRaja/DiscordZapret-2026) | Версия zapret-discord-youtube 1.10.2 для Windows с набором стратегий обхода ограничений сетевого доступа. Поддерживаются ручной запуск через `general* | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/DiscordZapret-New](https://github.com/ColossusRaja/DiscordZapret-New) | Обновлённая сборка zapret-discord-youtube для подключения к Discord и YouTube в Windows. В выпуске добавлены изменения для GameFilter TCP и обновлена  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/ZapretDiscord-Update](https://github.com/ColossusRaja/ZapretDiscord-Update) | Сборка для Windows на основе zapret-discord-youtube 1.10.2: обновлены стратегии и IPSet, добавлены новые фиксы. Выбор подходящего варианта зависит от  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [ColossusRaja/zapret-discord-youtube-2026](https://github.com/ColossusRaja/zapret-discord-youtube-2026) | zapret-discord-youtube 1.10.2 — средства и стратегии для работы Discord и YouTube в Windows. В комплекте используется RAR-архив с BAT-скриптами проект | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/DiscordFix-1.10.2](https://github.com/Companyoetrowel/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/DiscordObhod](https://github.com/Companyoetrowel/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/DiscordZapret](https://github.com/Companyoetrowel/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/FixDiscord](https://github.com/Companyoetrowel/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/ZapretDiscord](https://github.com/Companyoetrowel/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Companyoetrowel/zapret-discord-youtube-main](https://github.com/Companyoetrowel/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/DiscordFix-1.10.2](https://github.com/CrewmanDemolish/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/DiscordObhod](https://github.com/CrewmanDemolish/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/DiscordZapret](https://github.com/CrewmanDemolish/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/FixDiscord](https://github.com/CrewmanDemolish/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/ZapretDiscord](https://github.com/CrewmanDemolish/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrewmanDemolish/zapret-discord-youtube-main](https://github.com/CrewmanDemolish/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/DiscordFix-2026](https://github.com/CrushSwallow/DiscordFix-2026) | Сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2: стратегии и настройки для работы Discord и YouTube при ограничениях сети. | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/DiscordFix-Update](https://github.com/CrushSwallow/DiscordFix-Update) | Обновлённая сборка DiscordFix для Windows с актуализированными стратегиями подключения Discord и YouTube. Результат зависит от провайдера и выбранной  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/DiscordObhod-2026](https://github.com/CrushSwallow/DiscordObhod-2026) | DiscordObhod для Windows — набор средств zapret для работы Discord и YouTube при сетевых ограничениях. Доступный результат зависит от выбранной страте | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/DiscordZapret-2026](https://github.com/CrushSwallow/DiscordZapret-2026) | DiscordZapret для Windows на основе версии zapret-discord-youtube 1.10.2 с обновлёнными стратегиями и исправлениями из сопроводительного changelog. | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/ZapretDiscord-Update](https://github.com/CrushSwallow/ZapretDiscord-Update) | Сборка ZapretDiscord для Windows с поддержкой ручного запуска стратегий через BAT-скрипты и работы со службой. Основана на zapret-discord-youtube 1.10 | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [CrushSwallow/zapret-discord-youtube-1.10.2](https://github.com/CrushSwallow/zapret-discord-youtube-1.10.2) | zapret-discord-youtube 1.10.2 для Windows: обновлённые стратегии, IPSet и настройки запуска Discord и YouTube. В комплекте используются BAT-скрипты пр | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-Ds](https://github.com/DestroyerIdolize/DiscordFix-Ds) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-Network](https://github.com/DestroyerIdolize/DiscordFix-Network) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-New](https://github.com/DestroyerIdolize/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-Win](https://github.com/DestroyerIdolize/DiscordFix-Win) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [DestroyerIdolize/DiscordFix-YouTube](https://github.com/DestroyerIdolize/DiscordFix-YouTube) | Обновлённая сборка DiscordFix для Windows с настройками подключения Discord и доработанными конфигурациями. | 2026-09-29 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/DiscordFix-1.10.2](https://github.com/Enamelfohearth/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/DiscordObhod](https://github.com/Enamelfohearth/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/DiscordZapret](https://github.com/Enamelfohearth/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/FixDiscord](https://github.com/Enamelfohearth/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/ZapretDiscord](https://github.com/Enamelfohearth/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Enamelfohearth/zapret-discord-youtube-main](https://github.com/Enamelfohearth/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Fr1ix/zapret-x](https://github.com/Fr1ix/zapret-x) | Zapret X — обход DPI на Windows: YouTube, Discord, Telegram | 2026-11-30 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix](https://github.com/FreewaySalamander/DiscordFix) | Сборка на основе zapret-discord-youtube 1.10.2 для Windows с BAT-стратегиями обхода ограничений доступа к Discord и YouTube. Поддерживаются ручной зап | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-2026](https://github.com/FreewaySalamander/DiscordFix-2026) | Windows-версия проекта zapret-discord-youtube на основе релиза 1.10.2. В составе доступны стратегии для ручного запуска и сценарий service.bat для раб | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-New](https://github.com/FreewaySalamander/DiscordFix-New) | Сборка zapret-discord-youtube 1.10.2 для Windows с набором стратегий подключения к Discord и YouTube. Конкретный результат зависит от сети, провайдера | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-Stable](https://github.com/FreewaySalamander/DiscordFix-Stable) | Сборка zapret-discord-youtube 1.10.2 для Discord и YouTube в Windows. Используются BAT-скрипты проекта, а доступность сервисов зависит от провайдера,  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-Update](https://github.com/FreewaySalamander/DiscordFix-Update) | Обновлённая публикация файлов zapret-discord-youtube 1.10.2 для Windows. Проект предназначен для работы с ограничениями доступа к Discord и YouTube; в | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [FreewaySalamander/DiscordFix-Windows](https://github.com/FreewaySalamander/DiscordFix-Windows) | zapret-discord-youtube 1.10.2 для Windows с ручными стратегиями general*.bat и сценарием service.bat. Архив содержит файлы проекта для запуска и диагн | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-2026](https://github.com/Gravityoindicate/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-2026-New](https://github.com/Gravityoindicate/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-New](https://github.com/Gravityoindicate/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-Stable](https://github.com/Gravityoindicate/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-Update](https://github.com/Gravityoindicate/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [Gravityoindicate/DiscordFix-Windows](https://github.com/Gravityoindicate/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-14 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordFix-New](https://github.com/HighVolunteerSucceed/DiscordFix-New) | Сборка zapret-discord-youtube 1.10.2 для Windows с ручным запуском стратегий через BAT-скрипты и поддержкой работы через службу. Результат зависит от  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordFix-Update](https://github.com/HighVolunteerSucceed/DiscordFix-Update) | Обновлённая публикация zapret-discord-youtube 1.10.2 для Discord и YouTube в Windows. Стратегии запускаются через `general*.bat`, а управление службой | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordObhod-Windows](https://github.com/HighVolunteerSucceed/DiscordObhod-Windows) | zapret-discord-youtube 1.10.2 с набором стратегий для Discord и YouTube в Windows. Для ручного запуска используются `general*.bat`, а `service.bat` пр | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordZapret-New](https://github.com/HighVolunteerSucceed/DiscordZapret-New) | Версия 1.10.2 проекта zapret-discord-youtube для работы с ограничениями доступа к Discord и YouTube в Windows. Доступны ручной запуск стратегий и режи | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/DiscordZapret-Update](https://github.com/HighVolunteerSucceed/DiscordZapret-Update) | Сборка для Windows на основе zapret-discord-youtube 1.10.2. Поддерживает запуск сетевых стратегий через BAT-файлы; эффективность зависит от выбранной  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [HighVolunteerSucceed/zapret-discord-youtube-1.10.2](https://github.com/HighVolunteerSucceed/zapret-discord-youtube-1.10.2) | Публикация файлов zapret-discord-youtube 1.10.2 для Windows. Проект помогает работать с ограничениями сетевого доступа к Discord и YouTube, но результ | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/DiscordFix-2026](https://github.com/InertiaInvestor/DiscordFix-2026) | Версия 1.10.2 для Windows с BAT-скриптами и стратегиями zapret для работы с ограничениями подключения к Discord и YouTube. Результат зависит от сети,  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/DiscordObhod-Windows](https://github.com/InertiaInvestor/DiscordObhod-Windows) | Инструменты и стратегии zapret для Discord и YouTube в Windows. Совместимость и результат подключения зависят от провайдера, сети и выбранной стратеги | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/DiscordZapret-2026](https://github.com/InertiaInvestor/DiscordZapret-2026) | Сборка zapret для Windows, предназначенная для работы с ограничениями доступа к Discord и YouTube. В комплекте используются BAT-скрипты для ручного за | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/FixDiscord-Update](https://github.com/InertiaInvestor/FixDiscord-Update) | Версия 1.10.2 для Windows с настройками и стратегиями для Discord. Ручной запуск выполняется через скрипты `general*.bat`, а работа со службой и диагн | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [InertiaInvestor/ZapretDiscord-Update](https://github.com/InertiaInvestor/ZapretDiscord-Update) | Обновление на основе версии 1.10.2 проекта zapret-discord-youtube для Windows. Поддерживаются ручной запуск стратегий через `general*.bat` и управлени | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [IronPrinceIntrigue/DiscordFix](https://github.com/IronPrinceIntrigue/DiscordFix) | Сборка на основе zapret-discord-youtube 1.10.2 для Windows. Использует BAT-скрипты и стратегии проекта для работы с ограничениями доступа к Discord и  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [JinjaGames/GinDPI](https://github.com/JinjaGames/GinDPI) | Discord, Roblox ve Wattpad için sürücüsüz, yalnızca seçili siteleri etkileyen Windows DPI aşma aracı | 2026-10-27 | **4** | ZAYIF | 0 | | — |
-| [Liristik/ZapretAutostart](https://github.com/Liristik/ZapretAutostart) | Autostart helper for zapret: finds the build, checks YouTube/Discord, starts winws and picks a working strategy automatically. | 2026-11-08 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/DiscordFix-2026](https://github.com/MilliBladeSupply/DiscordFix-2026) | Сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Используйте general*.bat для ручного запуска стратегий, а service.bat — для раб | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/DiscordFix-New](https://github.com/MilliBladeSupply/DiscordFix-New) | Версия 1.10.2 для Windows с настройками и стратегиями zapret для Discord и YouTube. В релизе обновлены стратегии и IPSet, добавлены новые фиксы и очис | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/DiscordObhod-New](https://github.com/MilliBladeSupply/DiscordObhod-New) | Сборка для Discord и YouTube на основе проекта Flowseal/zapret-discord-youtube версии 1.10.2. Включает обновлённые стратегии, новые фиксы и обновлённы | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/DiscordZapret-New](https://github.com/MilliBladeSupply/DiscordZapret-New) | DiscordZapret 1.10.2 для работы с ограничениями доступа к Discord и YouTube в Windows. Обновлены стратегии SIMPLE FAKE, EXP и ALT1, а также добавлены  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MilliBladeSupply/zapret-discord-youtube-2026](https://github.com/MilliBladeSupply/zapret-discord-youtube-2026) | Версия 1.10.2 для Windows: средства и стратегии zapret для Discord и YouTube. В архиве используется `DiscordFix.exe`, запуск которого выполняется от и | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [MountainHauler/DiscordFix-1.10.2](https://github.com/MountainHauler/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MountainHauler/FixDiscord](https://github.com/MountainHauler/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MountainHauler/ZapretDiscord](https://github.com/MountainHauler/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MountainHauler/zapret-discord-youtube-main](https://github.com/MountainHauler/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/DiscordFix-1.10.2](https://github.com/MudIndustrialSculpt/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/DiscordObhod](https://github.com/MudIndustrialSculpt/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/DiscordZapret](https://github.com/MudIndustrialSculpt/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/FixDiscord](https://github.com/MudIndustrialSculpt/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/ZapretDiscord](https://github.com/MudIndustrialSculpt/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [MudIndustrialSculpt/zapret-discord-youtube-main](https://github.com/MudIndustrialSculpt/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordFix-2026](https://github.com/NetworkKiwiFurnish/DiscordFix-2026) | Версия DiscordFix для Windows с обновлёнными стратегиями подключения из zapret-discord-youtube 1.10.2. Доступны ручной запуск через `general*.bat` и р | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordFix-New](https://github.com/NetworkKiwiFurnish/DiscordFix-New) | Сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Включает BAT-стратегии для ручного запуска и настройки подключения Discord с уч | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordObhod-New](https://github.com/NetworkKiwiFurnish/DiscordObhod-New) | DiscordObhod для Windows с набором стратегий zapret и служебным скриптом `service.bat`. Предназначен для проверки вариантов подключения к Discord и Yo | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordZapret-2026](https://github.com/NetworkKiwiFurnish/DiscordZapret-2026) | Обновлённая сборка DiscordZapret с BAT-скриптами для ручного запуска и управления службой. Подходит для Windows и использует стратегии zapret для Disc | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/DiscordZapret-New](https://github.com/NetworkKiwiFurnish/DiscordZapret-New) | DiscordZapret для Windows на основе версии 1.10.2. Проект содержит стратегии для работы с ограничениями доступа к Discord и YouTube; результат зависит | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [NetworkKiwiFurnish/zapret-discord-youtube-1.10.2](https://github.com/NetworkKiwiFurnish/zapret-discord-youtube-1.10.2) | Сборка zapret-discord-youtube 1.10.2 для Windows: стратегии `general*.bat`, запуск через `DiscordFix.exe` и настройка службы через `service.bat`. Совм | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/DiscordFix-New](https://github.com/OutpostRegain/DiscordFix-New) | Обновлённая сборка для Windows на основе zapret-discord-youtube 1.10.2. Включает стратегии для работы с ограничениями Discord и YouTube; результат зав | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/DiscordFix-Update](https://github.com/OutpostRegain/DiscordFix-Update) | Свежая версия DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Доступны ручной запуск стратегий и работа со службой через BAT-скрипты п | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/DiscordObhod-New](https://github.com/OutpostRegain/DiscordObhod-New) | DiscordObhod — сборка для Windows с инструментами zapret и набором стратегий подключения к Discord и YouTube. Перед запуском требуется распаковать арх | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/DiscordZapret-Update](https://github.com/OutpostRegain/DiscordZapret-Update) | ZapretDiscord для Windows на основе версии 1.10.2 проекта zapret-discord-youtube. Используются BAT-скрипты для выбора стратегии и запуска средств обхо | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [OutpostRegain/zapret-discord-youtube-Update](https://github.com/OutpostRegain/zapret-discord-youtube-Update) | zapret-discord-youtube 1.10.2 для Windows с обновлёнными стратегиями и настройками подключения Discord и YouTube. В архиве используется запуск через ` | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/DiscordFix-1.10.2](https://github.com/PassBoatwrightFence/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/DiscordObhod](https://github.com/PassBoatwrightFence/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/DiscordZapret](https://github.com/PassBoatwrightFence/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/FixDiscord](https://github.com/PassBoatwrightFence/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/ZapretDiscord](https://github.com/PassBoatwrightFence/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PassBoatwrightFence/zapret-discord-youtube-main](https://github.com/PassBoatwrightFence/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/DiscordFix-1.10.2](https://github.com/Plasterchismash/DiscordFix-1.10.2) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/DiscordObhod](https://github.com/Plasterchismash/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/DiscordZapret](https://github.com/Plasterchismash/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/FixDiscord](https://github.com/Plasterchismash/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/ZapretDiscord](https://github.com/Plasterchismash/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Plasterchismash/zapret-discord-youtube-main](https://github.com/Plasterchismash/zapret-discord-youtube-main) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [Primechocorridor/DiscordFix-New](https://github.com/Primechocorridor/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows на базе zapret-discord-youtube 1.10.2. Использует стратегии для подключения к Discord и зависит от сети, про | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Primechocorridor/DiscordObhod-New](https://github.com/Primechocorridor/DiscordObhod-New) | DiscordObhod для Windows на базе zapret-discord-youtube 1.10.2. В проекте используются BAT-скрипты для запуска стратегий Discord и YouTube и отдельный | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-2026](https://github.com/PurserValley/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-2026-New](https://github.com/PurserValley/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-New](https://github.com/PurserValley/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-Stable](https://github.com/PurserValley/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-Update](https://github.com/PurserValley/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [PurserValley/DiscordFix-Windows](https://github.com/PurserValley/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/DiscordFix-2026](https://github.com/Regimentdruknife/DiscordFix-2026) | DiscordFix для Windows с набором стратегий и настроек подключения из версии 1.10.2. Предназначен для работы Discord при сетевых ограничениях; совмести | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/DiscordFix-New](https://github.com/Regimentdruknife/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows на основе версии 1.10.2. Использует стратегии zapret для подключения к Discord; результат зависит от сети, п | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/DiscordObhod-New](https://github.com/Regimentdruknife/DiscordObhod-New) | DiscordObhod — сборка средств zapret для работы с ограничениями Discord и YouTube в Windows. В комплекте используются `general*.bat` для ручного запус | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/DiscordZapret-New](https://github.com/Regimentdruknife/DiscordZapret-New) | Свежая версия DiscordZapret для Windows на основе zapret-discord-youtube 1.10.2. Включает ручной запуск стратегий через BAT-скрипты и работу со службо | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [Regimentdruknife/zapret-discord-youtube-2026](https://github.com/Regimentdruknife/zapret-discord-youtube-2026) | zapret-discord-youtube 1.10.2 для Windows: архив с инструментами и стратегиями подключения к Discord и YouTube. Для запуска используется `DiscordFix.e | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [SandstoneCrewman33/DiscordFix](https://github.com/SandstoneCrewman33/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SandstoneCrewman33/DiscordFix-Download](https://github.com/SandstoneCrewman33/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SandstoneCrewman33/DiscordFix-Github](https://github.com/SandstoneCrewman33/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-2026](https://github.com/SealTechnicianSpell/zapret-discord-youtube-2026) | Сборка zapret-discord-youtube 1.10.2 для Windows с BAT-скриптами ручного запуска стратегий и работы со службой. Поддержка Discord и YouTube зависит от | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-2026-New](https://github.com/SealTechnicianSpell/zapret-discord-youtube-2026-New) | zapret-discord-youtube 1.10.2 — Windows-сборка со стратегиями для Discord и YouTube, ручным запуском через `general*.bat` и режимом службы через `serv | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-New](https://github.com/SealTechnicianSpell/zapret-discord-youtube-New) | Версия 1.10.2 для Windows со стратегиями и настройками zapret для работы с ограничениями доступа к Discord и YouTube. Результат зависит от сети, прова | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-Stable](https://github.com/SealTechnicianSpell/zapret-discord-youtube-Stable) | Сборка zapret-discord-youtube 1.10.2 для Windows для работы с ограничениями доступа к Discord и YouTube. В архиве используются BAT-скрипты проекта, а  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-Update](https://github.com/SealTechnicianSpell/zapret-discord-youtube-Update) | Обновлённая версия zapret-discord-youtube 1.10.2 для Windows. В проекте доступны стратегии `general*.bat` для ручного запуска и `service.bat` для рабо | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SealTechnicianSpell/zapret-discord-youtube-Windows](https://github.com/SealTechnicianSpell/zapret-discord-youtube-Windows) | Версия 1.10.2 для Windows с набором стратегий zapret для Discord и YouTube. Перед использованием необходимо выбрать подходящую конфигурацию по инструк | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-2026](https://github.com/ShardPlannerCorrect/DiscordFix-2026) | Обновлённая сборка zapret-discord-youtube для Windows на основе версии 1.10.2. Включает стратегии для Discord и YouTube, а также запуск через `general | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-2026-New](https://github.com/ShardPlannerCorrect/DiscordFix-2026-New) | Версия 1.10.2 для работы с ограничениями доступа к Discord и YouTube в Windows. Перед запуском распакуйте архив и следуйте инструкции, выбирая стратег | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-New](https://github.com/ShardPlannerCorrect/DiscordFix-New) | Сборка zapret-discord-youtube для Windows с ручным запуском стратегий через BAT-скрипты. Предназначена для работы с ограничениями доступа к Discord и  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-Stable](https://github.com/ShardPlannerCorrect/DiscordFix-Stable) | Обновлённые файлы zapret-discord-youtube версии 1.10.2 для Windows. В архиве доступны средства ручного запуска стратегий и работы со службой; использу | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ShardPlannerCorrect/DiscordFix-Windows](https://github.com/ShardPlannerCorrect/DiscordFix-Windows) | Сборка zapret-discord-youtube для Windows с обновлёнными стратегиями `SIMPLE FAKE`, `EXP` и `ALT1`. Назначение и результат работы зависят от используе | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [SouthTechnicianKnot/DiscordFix](https://github.com/SouthTechnicianKnot/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SouthTechnicianKnot/DiscordFix-Download](https://github.com/SouthTechnicianKnot/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SouthTechnicianKnot/DiscordFix-Github](https://github.com/SouthTechnicianKnot/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SurgeonGuard/DiscordFix](https://github.com/SurgeonGuard/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SurgeonGuard/DiscordFix-Download](https://github.com/SurgeonGuard/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [SurgeonGuard/DiscordFix-Github](https://github.com/SurgeonGuard/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/DiscordFix-New](https://github.com/ViceDemolisherRegard/DiscordFix-New) | Версия 1.10.2 для Windows с обновлёнными стратегиями подключения Discord и YouTube. В сборке используются BAT-скрипты для ручного запуска и работы чер | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/DiscordObhod-New](https://github.com/ViceDemolisherRegard/DiscordObhod-New) | Windows-сборка zapret для Discord и YouTube на основе версии 1.10.2. Она включает обновлённые стратегии, новые фиксы и актуализированный IPSet; совмес | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/DiscordZapret-2026](https://github.com/ViceDemolisherRegard/DiscordZapret-2026) | Версия 1.10.2 для Windows с набором стратегий Discord и YouTube. Обновлены конфигурации SIMPLE FAKE, EXP и ALT1, а в `service.bat` добавлена очистка к | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [ViceDemolisherRegard/DiscordZapret-New](https://github.com/ViceDemolisherRegard/DiscordZapret-New) | Сборка DiscordZapret для Windows на основе zapret-discord-youtube 1.10.2. Проект предназначен для работы с ограничениями доступа к Discord и YouTube и | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [Vladimir-0001/PasscodePluginBruteforce](https://github.com/Vladimir-0001/PasscodePluginBruteforce) | better discord passcode plugin password brute forcer | 2022-06-08 | **4** | ZAYIF | 0 | | — |
-| [antilagg/discord-server-copy](https://github.com/antilagg/discord-server-copy) |  | 2022-11-13 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-2026](https://github.com/atomtrackkiln/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-2026-New](https://github.com/atomtrackkiln/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-New](https://github.com/atomtrackkiln/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-Stable](https://github.com/atomtrackkiln/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-Update](https://github.com/atomtrackkiln/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [atomtrackkiln/DiscordFix-Windows](https://github.com/atomtrackkiln/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-2026](https://github.com/breaksectorshanty/zapret-discord-youtube-2026) | Сборка zapret-discord-youtube 1.10.2 для Windows. Поддерживает ручной запуск стратегий через BAT-скрипты и работу со службой через `service.bat`. | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-2026-New](https://github.com/breaksectorshanty/zapret-discord-youtube-2026-New) | zapret-discord-youtube 1.10.2 — набор средств и стратегий для Discord и YouTube в Windows с поддержкой BAT-скриптов `general*.bat` и `service.bat`. | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-New](https://github.com/breaksectorshanty/zapret-discord-youtube-New) | Версия 1.10.2 для Windows с набором стратегий zapret для работы с ограничениями доступа к Discord и YouTube. Результат зависит от провайдера, сети и в | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-Stable](https://github.com/breaksectorshanty/zapret-discord-youtube-Stable) | Сборка zapret-discord-youtube для Windows с ручным запуском стратегий и режимом через службу. Конкретные действия зависят от опубликованных файлов и и | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-Update](https://github.com/breaksectorshanty/zapret-discord-youtube-Update) | Обновлённые конфигурации zapret для Discord и YouTube в Windows. В состав входят стратегии `general*.bat`; подходящий вариант выбирается с учётом усло | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [breaksectorshanty/zapret-discord-youtube-Windows](https://github.com/breaksectorshanty/zapret-discord-youtube-Windows) | Версия 1.10.2 для запуска zapret в Windows. Проект предназначен для работы с ограничениями доступа к Discord и YouTube, но выбранная стратегия может р | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [calmaeromancerextol/DiscordFix](https://github.com/calmaeromancerextol/DiscordFix) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [calmaeromancerextol/DiscordFix-Download](https://github.com/calmaeromancerextol/DiscordFix-Download) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [calmaeromancerextol/DiscordFix-Github](https://github.com/calmaeromancerextol/DiscordFix-Github) | Универсальное решение для восстановления стабильной работы Discord и обхода блокировок голосовых каналов. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
-| [claspnightingalemuse/discord-fix-2026](https://github.com/claspnightingalemuse/discord-fix-2026) | Discord 2026: голос, звонки и чаты без лагов и блокировок — запуск в один клик для Windows · #discord #discordfix #dpi #bypass #voice · #discord #disc | 2026-06-06 | **4** | ZAYIF | 0 | | — |
-| [dxxxxy/VanitySniper](https://github.com/dxxxxy/VanitySniper) | A really simple and efficient Vanity URL for Discord. | 2023-03-25 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-2026](https://github.com/earthkomodoscheme/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-2026-New](https://github.com/earthkomodoscheme/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-New](https://github.com/earthkomodoscheme/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-Stable](https://github.com/earthkomodoscheme/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-Update](https://github.com/earthkomodoscheme/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [earthkomodoscheme/DiscordFix-Windows](https://github.com/earthkomodoscheme/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [egftmixmkur/zapret-discord-youtube](https://github.com/egftmixmkur/zapret-discord-youtube) | zapret 1.10.4 + LAN-прокси и GUI ZAPRET CONTROL для обхода DPI-блокировок (YouTube, Discord) | 2026-11-21 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-2026](https://github.com/endbisonappraise/DiscordFix-2026) | Сборка на основе zapret-discord-youtube 1.10.2 для подключения к Discord и YouTube в Windows. Доступны ручной запуск стратегий через BAT-скрипты и раб | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-New](https://github.com/endbisonappraise/DiscordFix-New) | Версия 1.10.2 для Windows с набором стратегий zapret для работы Discord и YouTube при ограничениях сетевого доступа. Результат зависит от провайдера,  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-Stable](https://github.com/endbisonappraise/DiscordFix-Stable) | Сборка zapret для Discord и YouTube с ручным запуском стратегий и режимом службы в Windows. Перед запуском выберите стратегию по инструкции проекта. | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/DiscordFix-Windows](https://github.com/endbisonappraise/DiscordFix-Windows) | Версия 1.10.2 проекта zapret-discord-youtube для Windows. В выпуске обновлены стратегии, IPSet и настройки `service.bat`; запуск выполняется через опу | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [endbisonappraise/zapret-discord-youtube](https://github.com/endbisonappraise/zapret-discord-youtube) | Средства и стратегии для работы с ограничениями доступа к Discord и YouTube в Windows на основе релиза 1.10.2. Поддерживаются `general*.bat` для ручно | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-2026](https://github.com/giantrhymeshanty/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-2026-New](https://github.com/giantrhymeshanty/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-New](https://github.com/giantrhymeshanty/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-Stable](https://github.com/giantrhymeshanty/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-Update](https://github.com/giantrhymeshanty/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [giantrhymeshanty/DiscordFix-Windows](https://github.com/giantrhymeshanty/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
 | [hassan030817/stealth-override-engine](https://github.com/hassan030817/stealth-override-engine) | Elite BattlEye Bypass Tools 2026 for PUBG, DayZ & Tarkov | 2026-11-14 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-2026](https://github.com/magentakiwitrail/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-2026-New](https://github.com/magentakiwitrail/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-New](https://github.com/magentakiwitrail/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-Stable](https://github.com/magentakiwitrail/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-Update](https://github.com/magentakiwitrail/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [magentakiwitrail/DiscordFix-Windows](https://github.com/magentakiwitrail/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
 | [magnum357i/dpibypass](https://github.com/magnum357i/dpibypass) | DPI bypass for Windows | 2024-10-10 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-2026](https://github.com/masterbackerslash/ZapretDiscord-2026) | Версия zapret-discord-youtube для Windows на основе файлов 1.10.2. Для ручного запуска используются BAT-скрипты стратегий, а результат зависит от усло | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-2026-New](https://github.com/masterbackerslash/ZapretDiscord-2026-New) | Обновлённая версия zapret-discord-youtube для Windows с набором сетевых стратегий и поддержкой ручного запуска или работы через службу. Совместимость  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-New](https://github.com/masterbackerslash/ZapretDiscord-New) | Сборка zapret-discord-youtube для Windows с набором стратегий и настроек подключения Discord и YouTube. Результат зависит от провайдера и выбранной ст | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-Stable](https://github.com/masterbackerslash/ZapretDiscord-Stable) | Версия zapret-discord-youtube на основе релиза 1.10.2. В состав входят BAT-скрипты для выбора стратегии, запуска через службу и диагностики. | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-Update](https://github.com/masterbackerslash/ZapretDiscord-Update) | Обновлённая сборка zapret-discord-youtube с настройками для работы Discord и YouTube в Windows. В проекте предусмотрены ручной запуск стратегий и рабо | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [masterbackerslash/ZapretDiscord-Windows](https://github.com/masterbackerslash/ZapretDiscord-Windows) | Сборка zapret-discord-youtube для Windows с обновлёнными стратегиями SIMPLE FAKE, EXP и ALT1, а также настройками для подключения к Discord и YouTube. | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-New](https://github.com/middlepyromancertrim/DiscordFix-New) | Версия 1.10.2 для Windows с настройками и стратегиями zapret для работы Discord и YouTube. В состав входят ручной запуск через BAT-скрипты и работа со | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-Update](https://github.com/middlepyromancertrim/DiscordFix-Update) | Обновлённая сборка DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Доступны стратегии для ручного запуска и служебный сценарий `servic | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordFix-Windows](https://github.com/middlepyromancertrim/DiscordFix-Windows) | DiscordFix для Windows на основе проекта zapret-discord-youtube 1.10.2. В релизе обновлены стратегии, IPSet и служебный сценарий; фактический результа | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordZapret-New](https://github.com/middlepyromancertrim/DiscordZapret-New) | Сборка DiscordZapret для Windows на основе zapret-discord-youtube 1.10.2. Проект содержит стратегии для Discord и YouTube, ручной запуск через `genera | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/DiscordZapret-Update](https://github.com/middlepyromancertrim/DiscordZapret-Update) | Версия 1.10.2 с конфигурациями zapret для ограниченного доступа к Discord и YouTube в Windows. Используйте подходящую стратегию из `general*.bat` или  | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [middlepyromancertrim/zapret-discord-youtube](https://github.com/middlepyromancertrim/zapret-discord-youtube) | zapret-discord-youtube 1.10.2 для Windows — набор стратегий и BAT-скриптов для работы Discord и YouTube при ограничениях сетевого доступа. Предусмотре | 2026-09-16 | **4** | ZAYIF | 0 | | — |
-| [nxtcoreee3/BlueNova-Arcade](https://github.com/nxtcoreee3/BlueNova-Arcade) | BlueNova Arcade is a modern, web-based mini-arcade featuring a full suite of fun games, AI opponents, interactive clicker games with pets, Flappy Bird | 2026-02-05 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordFix-New](https://github.com/portalconductorvault/DiscordFix-New) | Версия 1.10.2 для Windows с набором стратегий для работы Discord и YouTube при ограничениях сетевого доступа. Доступны ручной запуск через BAT-скрипты | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordFix-Update](https://github.com/portalconductorvault/DiscordFix-Update) | Обновлённая сборка Discord для Windows на основе zapret-discord-youtube 1.10.2. В проекте используются стратегии ручного запуска и служебный сценарий  | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordZapret-New](https://github.com/portalconductorvault/DiscordZapret-New) | Версия 1.10.2 для Windows с настройками zapret для Discord и YouTube. Стратегии запускаются через `general*.bat`, а `service.bat` предназначен для раб | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/DiscordZapret-Update](https://github.com/portalconductorvault/DiscordZapret-Update) | Сборка zapret-discord-youtube 1.10.2 для Windows. Включает обновлённые стратегии `SIMPLE FAKE`, `EXP` и `ALT1`, новые фиксы и обновлённый IPSet; резул | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [portalconductorvault/zapret-discord-youtube-1.10.2](https://github.com/portalconductorvault/zapret-discord-youtube-1.10.2) | Версия 1.10.2 проекта zapret-discord-youtube для Windows с ручным запуском стратегий через BAT-скрипты и поддержкой работы со службой. Для запуска исп | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/DiscordFix-New](https://github.com/primedeckhandcast/DiscordFix-New) | Обновлённая сборка DiscordFix для Windows на базе zapret-discord-youtube 1.10.2. Используются доработанные стратегии подключения и ручной запуск через | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/DiscordFix-Update](https://github.com/primedeckhandcast/DiscordFix-Update) | Свежая версия DiscordFix для Windows с обновлёнными конфигурациями zapret-discord-youtube 1.10.2. Поддерживаются стратегии `general*.bat` и работа чер | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/DiscordObhod-New](https://github.com/primedeckhandcast/DiscordObhod-New) | DiscordObhod для Windows на базе zapret-discord-youtube 1.10.2. В составе проекта есть BAT-скрипты для выбора стратегии, запуска и диагностики службы; | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/DiscordZapret-New](https://github.com/primedeckhandcast/DiscordZapret-New) | DiscordZapret для Windows на базе zapret-discord-youtube 1.10.2 — набор стратегий для работы с ограничениями доступа к Discord и YouTube. Запуск выпол | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [primedeckhandcast/zapret-discord-youtube-1.10.2](https://github.com/primedeckhandcast/zapret-discord-youtube-1.10.2) | zapret-discord-youtube 1.10.2 для Windows — средства и стратегии для работы с ограничениями доступа к Discord и YouTube. В архиве доступны ручной запу | 2026-09-17 | **4** | ZAYIF | 0 | | — |
-| [rtCarl/ultraviolet](https://github.com/rtCarl/ultraviolet) | 🛠️ Build a RISC-native architecture combining RISC-V/ARM CPUs and CUDA GPUs on OpenBSD for a streamlined, secure, and efficient computing experience. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
 | [skynetcap/defi-geoblock-bypass](https://github.com/skynetcap/defi-geoblock-bypass) | A Chrome extension that helps you access Solana DeFi platforms from geo-blocked regions. | 2026-05-20 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-2026](https://github.com/symbollancertram/DiscordFix-2026) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-2026-New](https://github.com/symbollancertram/DiscordFix-2026-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-New](https://github.com/symbollancertram/DiscordFix-New) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-Stable](https://github.com/symbollancertram/DiscordFix-Stable) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-Update](https://github.com/symbollancertram/DiscordFix-Update) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [symbollancertram/DiscordFix-Windows](https://github.com/symbollancertram/DiscordFix-Windows) | Свежая версия для Discord с улучшенной стабильностью и оптимизированной работой. Исправлены небольшие ошибки и недочёты. | 2026-09-09 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordFix-2026](https://github.com/tailhemomancerproxy/DiscordFix-2026) | DiscordFix для Windows на основе zapret-discord-youtube 1.10.2. Сборка предназначена для ручного выбора стратегий подключения Discord и YouTube через  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordFix-New](https://github.com/tailhemomancerproxy/DiscordFix-New) | Версия 1.10.2 для Windows с набором стратегий zapret для работы с ограничениями доступа к Discord и YouTube. Результат зависит от сети, провайдера и в | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordObhod-New](https://github.com/tailhemomancerproxy/DiscordObhod-New) | DiscordObhod для Windows на основе zapret-discord-youtube 1.10.2. В проекте используются BAT-скрипты для запуска стратегий вручную, работы со службой  | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordZapret-2026](https://github.com/tailhemomancerproxy/DiscordZapret-2026) | ZapretDiscord — сборка средств zapret для Windows, предназначенная для подключения к Discord и YouTube при наличии ограничений сети. Доступный результ | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/DiscordZapret-New](https://github.com/tailhemomancerproxy/DiscordZapret-New) | DiscordZapret для Windows на основе версии 1.10.2 с настройками и стратегиями для Discord и YouTube. Поддерживаются ручной запуск через general*.bat и | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [tailhemomancerproxy/zapret-discord-youtube-Update](https://github.com/tailhemomancerproxy/zapret-discord-youtube-Update) | Версия 1.10.2 проекта zapret-discord-youtube для Windows. Содержит стратегии и скрипты подключения к Discord и YouTube; универсальная работа не гарант | 2026-09-15 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/DiscordFix](https://github.com/wharfattorneyobserve/DiscordFix) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/DiscordObhod](https://github.com/wharfattorneyobserve/DiscordObhod) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/DiscordZapret](https://github.com/wharfattorneyobserve/DiscordZapret) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/FixDiscord](https://github.com/wharfattorneyobserve/FixDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/ZapretDiscord](https://github.com/wharfattorneyobserve/ZapretDiscord) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
-| [wharfattorneyobserve/zapret-discord-youtube-1.13.1](https://github.com/wharfattorneyobserve/zapret-discord-youtube-1.13.1) | Новая версия для Discord с улучшенной стабильностью. Оптимизированы ключевые процессы и устранены небольшие недочёты. | 2026-09-08 | **4** | ZAYIF | 0 | | — |
 
 ## TERİM:topic:esp|indie
 
@@ -2454,23 +1556,9 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Babanrteller/rochess](https://github.com/Babanrteller/rochess) | RoChess Script — aimbot, ESP, wallhack and injector for Roblox chess, with Lua executor and anti-cheat bypass. | 2026-12-06 | **36** | ORTA | 1 | | — |
 | [Djems208/wot-reticle-overlay](https://github.com/Djems208/wot-reticle-overlay) | World of Tanks cheat overlay: aimbot, ESP wallhack, penetration indicator, enemy reload timer, and spoofer bypass for clean injection. | 2026-12-01 | **36** | ORTA | 1 | | — |
 | [dekkaaa9/pb-loader-toolkit](https://github.com/dekkaaa9/pb-loader-toolkit) | Toolkit for analyzing and patching Windows PE loaders — PowerShell + C++ tooling | 2026-10-31 | **36** | ZAYIF | 0 | | — |
-| [spellyrims/VisioN-Rage-Fortnite-PrivateCheat](https://github.com/spellyrims/VisioN-Rage-Fortnite-PrivateCheat) | Fortnite Vision Rage Private Cheat - AimBot + SoftAim + ESP + 50 MORE FEATURES! | 2026-10-19 | **31** | ORTA | 1 | | — |
 | [Outpostzajam37/wt-aim-assist](https://github.com/Outpostzajam37/wt-aim-assist) | War Thunder aimbot with ESP, wallhack, projectile lead prediction and injector bypass for arcade and realistic battles. | 2026-11-10 | **30** | ORTA | 0 | | — |
 | [teamindustrialcupola/crossout-boost-kit](https://github.com/teamindustrialcupola/crossout-boost-kit) | Crossout Boost Kit: aimbot, ESP wallhack, part farm bot, instant reload and injector loader for Crossout PC. | 2026-11-10 | **29** | ZAYIF | 0 | | — |
-| [cuttencold/FortniteExternalCheat](https://github.com/cuttencold/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-17 | **24** | ZAYIF | 1 | | — |
-| [ennelsyf/FortniteExternalCheat](https://github.com/ennelsyf/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-02 | **24** | ZAYIF | 2 | | — |
-| [facelifes/FortniteExternalCheat](https://github.com/facelifes/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-13 | **24** | ZAYIF | 1 | | — |
-| [hanalteryy/FortniteExternalCheat](https://github.com/hanalteryy/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-07 | **24** | ZAYIF | 1 | | — |
-| [jaylehans/FortniteExternalCheat](https://github.com/jaylehans/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-21 | **24** | ZAYIF | 2 | | — |
-| [lerrdyss/FortniteExternalCheat](https://github.com/lerrdyss/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-16 | **24** | ZAYIF | 1 | | — |
-| [linodress/FortniteExternalCheat](https://github.com/linodress/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-07-17 | **24** | ZAYIF | 1 | | — |
-| [scallendot/ValorantExternalCheat](https://github.com/scallendot/ValorantExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Valorant | 2026-11-28 | **24** | ZAYIF | 1 | | — |
-| [sharrely/FortniteExternalCheat](https://github.com/sharrely/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-09-22 | **24** | ZAYIF | 1 | | — |
-| [skannyery/FortniteExternalCheat](https://github.com/skannyery/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-24 | **24** | ZAYIF | 1 | | — |
 | [subdued-pastel4710/valorant-vanguard-bypass-2026](https://github.com/subdued-pastel4710/valorant-vanguard-bypass-2026) | Bypass Valorant's Vanguard anti-cheat to load unsigned drivers and DLLs, with a module whitelist manager and HVCI-compatible mode. | 2026-10-12 | **22** | ZAYIF | 0 | | — |
-| [MAZlearner/FortniteSpoofer](https://github.com/MAZlearner/FortniteSpoofer) | Avertissement : Un spoofer est un logiciel qui modifie (randomise) les numéros de série et les adresses physiques, physiquement attribués à votre maté | 2025-05-07 | **4** | ZAYIF | 0 | | — |
-| [idgeo9/FortniteSpoofer](https://github.com/idgeo9/FortniteSpoofer) |  | 2025-06-11 | **4** | ZAYIF | 0 | | — |
-| [wardaddy299/FortniteSpoofer](https://github.com/wardaddy299/FortniteSpoofer) | Avertissement : Un spoofer est un logiciel qui modifie (randomise) les numéros de série et les adresses physiques, physiquement attribués à votre maté | 2025-03-29 | **4** | ZAYIF | 0 | | — |
 
 ## TERİM:topic:game-mod|indie
 
@@ -2501,27 +1589,18 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [AxthonyV/RepoHunter](https://github.com/AxthonyV/RepoHunter) | An automated stealth bot that hunts daily GitHub trending repositories. Bypasses anti-bot detections using a Rust headless browser to curate viral dev | 2026-06-07 | **31** | ZAYIF | 8 | | — |
 | [6lGRUSHAl6/DaynAC](https://github.com/6lGRUSHAl6/DaynAC) | Neural-network anticheat for Minecraft PvP servers. Detects AimBot / KillAura by behavioral hit patterns using a dependency-free MLP written in pure K | 2026-11-28 | **30** | ORTA | 3 | | — |
 | [Edgeterneedle/ctuhitfd](https://github.com/Edgeterneedle/ctuhitfd) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **30** | ORTA | 0 | | — |
-| [novoak887q/overwatch-2-triggerbot-2026](https://github.com/novoak887q/overwatch-2-triggerbot-2026) | Auto-fire when your crosshair locks onto an enemy hitbox in Overwatch 2, with configurable delay, hero whitelist, and team-check protection. | 2026-10-14 | **29** | ZAYIF | 0 | | — |
 | [KKonaNN/pac-ItemByJob](https://github.com/KKonaNN/pac-ItemByJob) | this script log every user who use an item within a whitelisted job ( it help you catch gang members who use police & ems items ....) | 2023-10-04 | **28** | ZAYIF | 10 | | — |
 | [Altify-Development/Steam-Account-Generator-Python-2023](https://github.com/Altify-Development/Steam-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-24 | **23** | ZAYIF | 4 | | — |
 | [dodisteigmeier807-coder/RollbackNet](https://github.com/dodisteigmeier807-coder/RollbackNet) | Zero-GC Server Authoritative Lag Compensation & Anti-Cheat framework for Roblox. RollbackNet uses native Luau buffers to perfectly sync client shots w | 2026-05-16 | **23** | ZAYIF | 2 | | — |
 | [zhangyuhexht/ACEforDRS](https://github.com/zhangyuhexht/ACEforDRS) | Paper anti-cheat: 255 enchant downgrade + illegal item / abnormal NBT detection with Slimefun & Infinity Expansion whitelist | 2026-11-09 | **23** | ZAYIF | 0 | | — |
 | [aurickk/Spectator-Attack](https://github.com/aurickk/Spectator-Attack) | Fabric client-side mod that lets you actually hit things while you're in spectator mode. | 2026-04-14 | **22** | ZAYIF | 1 | | — |
-| [prooflineac/prooflineac](https://github.com/prooflineac/prooflineac) | Every hit replayed. Every flag proven. Good game. | 2026-12-06 | **22** | ZAYIF | 2 | | — |
 | [subdued-pastel4710/valorant-vanguard-bypass-2026](https://github.com/subdued-pastel4710/valorant-vanguard-bypass-2026) | Bypass Valorant's Vanguard anti-cheat to load unsigned drivers and DLLs, with a module whitelist manager and HVCI-compatible mode. | 2026-10-12 | **22** | ZAYIF | 0 | | — |
-| [Eabusham2/game-mode](https://github.com/Eabusham2/game-mode) | Flip one switch, kill the background junk. Native C/Win32 Windows optimizer with four modes, presets and whitelist/blacklist — temporary by design, ne | 2026-12-05 | **20** | ZAYIF | 0 | | — |
 | [banyourself/CSGO-KevAC](https://github.com/banyourself/CSGO-KevAC) | Server-side anti-cheat for CS:GO. ~45 detectors, reviewable ban queue, scoped whitelist. SourceMod plugin. | 2026-08-20 | **20** | ZAYIF | 0 | | — |
-| [aauuzy/XenoDLLRE](https://github.com/aauuzy/XenoDLLRE) | Static reverse engineering of the Xeno Roblox executor (v1.3.65): attach and execution architecture, resource decryption, localhost protocol, and dete | 2026-11-10 | **19** | ZAYIF | 1 | | — |
 | [nwordexe/Helldivers-2-GameGaurd-Bypass-Leaked-Igromanru-Cheats](https://github.com/nwordexe/Helldivers-2-GameGaurd-Bypass-Leaked-Igromanru-Cheats) | this leak is by pure hatred because Igromanru treating people like shit and he deserve what he deserve you need to crack it because this is link to a  | 2025-12-04 | **19** | ZAYIF | 1 | | — |
-| [Akatsume-Dev/Akatsume-Dev.github.io](https://github.com/Akatsume-Dev/Akatsume-Dev.github.io) | Roblox developer specialized in scalable, high-performance gameplay systems: FPS frameworks (client prediction, server validation), combat systems, AI | 2026-04-21 | **17** | ZAYIF | 0 | | — |
 | [Musthit/Vanguard-OnDemand](https://github.com/Musthit/Vanguard-OnDemand) | This script manages the activation and deactivation of the Vanguard anti-cheat service. It ensures that Vanguard runs only when the game is active and | 2024-06-14 | **17** | ZAYIF | 0 | | — |
 | [rex-rbx/My-Shit](https://github.com/rex-rbx/My-Shit) | contains stuff like reversed anticheat code, game client code (such as rolve's cl_... script, or tsb's User Error Interface) | 2026-03-16 | **17** | ZAYIF | 0 | | — |
 | [zerothefallen/atac](https://github.com/zerothefallen/atac) | An open-source, whitelist-based anticheat for Garry's Mod. Read installation info in wiki | 2014-09-25 | **17** | ZAYIF | 0 | | — |
 | [look-007/Mingchao_Change-programming-language](https://github.com/look-007/Mingchao_Change-programming-language) | 鸣潮更换编程语言，强制绕过官方灰度白名单，直接启用C#脚本运行环境、关闭Puerts JS虚拟机。 Mingchao changes the programming language, forcibly bypasses the official graylist whitelist, direct | 2026-08-22 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Altify-Development/Premium-Spotify-Account-Generator-Python-2023](https://github.com/Altify-Development/Premium-Spotify-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-19 | **10** | ZAYIF | 3 | | — |
-| [Altify-Development/Valorant-Account-Generator-Python-2023](https://github.com/Altify-Development/Valorant-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-19 | **10** | ZAYIF | 1 | | — |
-| [Altify-Development/Discord-Account-Generator-Python-2023](https://github.com/Altify-Development/Discord-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-24 | **8** | ZAYIF | 0 | | — |
-| [rtCarl/ultraviolet](https://github.com/rtCarl/ultraviolet) | 🛠️ Build a RISC-native architecture combining RISC-V/ARM CPUs and CUDA GPUs on OpenBSD for a streamlined, secure, and efficient computing experience. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
 
 ## TERİM:rbx-hub|indie
 
@@ -2547,20 +1626,15 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [N0rmie/Fivem-Trigger-Protector-V2](https://github.com/N0rmie/Fivem-Trigger-Protector-V2) | !N0rmie FiveM trigger executor detector - Advanced | 2023-02-07 | **33** | ZAYIF | 24 | | — |
 | [goodluke1/reverse-anticheat](https://github.com/goodluke1/reverse-anticheat) |  | 2026-02-24 | **33** | ZAYIF | 0 | | — |
 | [rajeshkdevops456/minecraft-cheat2025](https://github.com/rajeshkdevops456/minecraft-cheat2025) |  | 2024-12-14 | **33** | ZAYIF | 0 | | — |
-| [nezu-cc/NezuLoader](https://github.com/nezu-cc/NezuLoader) | CS:GO Addon | 2022-08-01 | **30** | ORTA | 21 | | — |
-| [Comiclyy/AmethystClient](https://github.com/Comiclyy/AmethystClient) | Minecraft hacked client for Hypixel, Mineplex, Minemen and other servers Built in configs for Hypixel Bedwars, Hypixel Skywars And anything from Cakew | 2023-02-04 | **28** | ZAYIF | 5 | | — |
 | [danik4985/bd-chatfilterbypass](https://github.com/danik4985/bd-chatfilterbypass) | Bypass discord chat filter bots with ease and elegance! | 2021-10-21 | **27** | ZAYIF | 3 | | — |
 | [erLCoder/RCCKillerService](https://github.com/erLCoder/RCCKillerService) | RCCKillerService — это служба Windows, разработанная на C#, предназначенная для помощи пользователям, использующим чит-программы в играх, таких как Ru | 2025-05-23 | **24** | ZAYIF | 1 | | — |
 | [troubledcalib/apex-legends-eac-bypass](https://github.com/troubledcalib/apex-legends-eac-bypass) | Bypass Easy Anti-Cheat in Apex Legends and get unbanned from hardware bans. Spoof HWID before creating new EA account. | 2026-08-26 | **24** | ZAYIF | 1 | | — |
-| [TerraSNG/Femida](https://github.com/TerraSNG/Femida) | 📦 Femida - это античит для игры террария предназначенный для администраторов серверов. | 2022-04-14 | **23** | ZAYIF | 2 | | — |
-| [SzdzZAX/NoCheatPlus](https://github.com/SzdzZAX/NoCheatPlus) | Anti cheating plugin for Minecraft (Bukkit/Spigot). | 2023-08-24 | **22** | ZAYIF | 2 | | — |
 
 ## Silkroad Online
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [tediousmamao/anticheatbypassroblox](https://github.com/tediousmamao/anticheatbypassroblox) | my roblox anticheat bypass | 2022-04-25 | **32** | ZAYIF | 0 | | — |
-| [srohub-Typhoon-hue/SRO-Hub-Typhoon](https://github.com/srohub-Typhoon-hue/SRO-Hub-Typhoon) | Typhoon \| Lead Silkroad Developer & Founder of SRO-Hub Development. 10+ yrs exp in core engine engineering, C++/C# filters, SQL databases, anti-cheat | 2026-10-04 | **17** | ZAYIF | 0 | | — |
 | [abidarwish/silkroad](https://github.com/abidarwish/silkroad) | An autoscript to setup xray server to run vmess/vless/trojan to bypass certain restriction. | 2023-11-05 | **15** | GÜRÜLTÜ/İLGİSİZ | 11 | | — |
 
 ## Metin2
@@ -2598,7 +1672,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [d0do47/fortnite-external](https://github.com/d0do47/fortnite-external) |  | 2026-05-19 | **48** | ORTA | 109 | | — |
 | [sr2echa/Monotone-HWID-Spoofer](https://github.com/sr2echa/Monotone-HWID-Spoofer) | Custom Created Hardware ID Spoofer to Bypass Hardware or IP Bans | 2022-09-30 | **42** | ORTA | 412 | | — |
 | [h2ass3l/memenite](https://github.com/h2ass3l/memenite) | memenite - Fortnite Anti-cheat Bruteforcer, HWID Spoofer, Cleaner, Hardware Serials checker, Aimbot/ESP Cheat, FOV Changer | 2024-03-28 | **36** | ORTA | 2 | | — |
 | [barrhp1na/FortniteExternalCheat](https://github.com/barrhp1na/FortniteExternalCheat) | EAC Bypass [+] | 2025-04-05 | **34** | ORTA | 2 | | — |
@@ -2608,54 +1681,21 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [lezz1on/FortniteExternalCheat](https://github.com/lezz1on/FortniteExternalCheat) | EAC Bypass [+] | 2025-03-17 | **34** | ORTA | 2 | | — |
 | [li1aarh/FortniteExternalCheat](https://github.com/li1aarh/FortniteExternalCheat) | EAC Bypass [+] | 2025-06-14 | **34** | ORTA | 2 | | — |
 | [sverr1nado/FortniteExternalCheat](https://github.com/sverr1nado/FortniteExternalCheat) | EAC Bypass [+] | 2025-04-06 | **34** | ORTA | 2 | | — |
-| [ironcladfar/Fortnite-ESP-Wallhack](https://github.com/ironcladfar/Fortnite-ESP-Wallhack) |  | 2026-12-02 | **33** | ORTA | 0 | | — |
-| [thinincande/Valorant-No-Recoil-Script-Tool](https://github.com/thinincande/Valorant-No-Recoil-Script-Tool) | ValNoRecoil — Valorant No Recoil Script 2026 | 2026-08-25 | **33** | ORTA | 0 | | — |
 | [CashierScissors/HWID-Spoofer-robrun-rust-tarkov-fortnite](https://github.com/CashierScissors/HWID-Spoofer-robrun-rust-tarkov-fortnite) | Premium kernel-driver HWID spoofer with seed-based spoofing. Bypasses BattlEye (BE), Xenuine, and Easy Anti-Cheat (EAC) for Robrun, Rust, Fortnite, PU | 2026-12-05 | **32** | ORTA | 31 | | — |
 | [fortniteego/arsenal-fucker](https://github.com/fortniteego/arsenal-fucker) | uhh fuck arsenal up bypasses anticheat! | 2021-01-16 | **32** | ZAYIF | 0 | | — |
-| [spellyrims/VisioN-Rage-Fortnite-PrivateCheat](https://github.com/spellyrims/VisioN-Rage-Fortnite-PrivateCheat) | Fortnite Vision Rage Private Cheat - AimBot + SoftAim + ESP + 50 MORE FEATURES! | 2026-10-19 | **31** | ORTA | 1 | | — |
-| [violetrosedev/fortnite-undetected-cheat](https://github.com/violetrosedev/fortnite-undetected-cheat) |  | 2024-01-12 | **30** | ORTA | 6 | | — |
-| [lilyhernandez-570/Valorant-Triggerbot-Auto-Fire-2026](https://github.com/lilyhernandez-570/Valorant-Triggerbot-Auto-Fire-2026) | ValTrigger — Valorant Triggerbot 2026 | 2026-09-02 | **29** | ZAYIF | 0 | | — |
-| [geraldcoleman307/fortnite-hack-scanner](https://github.com/geraldcoleman307/fortnite-hack-scanner) | Fortnite Hack Scanner — a research-style gameplay analytics toolkit for studying performance patterns, match statistics and player behavior. | 2026-09-02 | **28** | ZAYIF | 0 | | — |
-| [grubbybedroc/Fortnite-Bhop-Script](https://github.com/grubbybedroc/Fortnite-Bhop-Script) |  | 2026-09-05 | **28** | ZAYIF | 0 | | — |
-| [Podiatry30259/FortniteAimbot](https://github.com/Podiatry30259/FortniteAimbot) | Fortnite Aimbot UD EasyAntiCheat | 2026-04-12 | **27** | ZAYIF | 1 | | — |
-| [pierchuninbolt37/fortnite-2026](https://github.com/pierchuninbolt37/fortnite-2026) | Dominate every match with a fully secure Fortnite cheat featuring smooth aimbot, customizable FOV, and real-time ESP for players and loot. Designed wi | 2026-11-30 | **27** | ZAYIF | 1 | | — |
 | [MasterDev-Student/New-Spoofer-BE-EAC](https://github.com/MasterDev-Student/New-Spoofer-BE-EAC) | Spoofer Fortnite, Apex Legends, BloodHunt (All Games with Battle Eyes and Easy Anti-Cheat) | 2023-02-07 | **26** | ZAYIF | 7 | | — |
-| [conspiracyrip/VixenFreeFortnite](https://github.com/conspiracyrip/VixenFreeFortnite) | vixen fortnite internal source | 2025-03-25 | **26** | ZAYIF | 11 | | — |
 | [AkishinAleksandr/memenite](https://github.com/AkishinAleksandr/memenite) | memenite - Fortnite Anti-cheat Bruteforcer, HWID Spoofer, Cleaner, Hardware Serials checker, Aimbot/ESP Cheat, FOV Changer - GitHub - disrupt-epic/mem | 2023-12-07 | **25** | ZAYIF | 0 | | — |
-| [cuttencold/FortniteExternalCheat](https://github.com/cuttencold/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-17 | **24** | ZAYIF | 1 | | — |
-| [ennelsyf/FortniteExternalCheat](https://github.com/ennelsyf/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-02 | **24** | ZAYIF | 2 | | — |
-| [facelifes/FortniteExternalCheat](https://github.com/facelifes/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-13 | **24** | ZAYIF | 1 | | — |
-| [hanalteryy/FortniteExternalCheat](https://github.com/hanalteryy/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-07 | **24** | ZAYIF | 1 | | — |
-| [jaylehans/FortniteExternalCheat](https://github.com/jaylehans/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-21 | **24** | ZAYIF | 2 | | — |
-| [lerrdyss/FortniteExternalCheat](https://github.com/lerrdyss/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-16 | **24** | ZAYIF | 1 | | — |
-| [linodress/FortniteExternalCheat](https://github.com/linodress/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-07-17 | **24** | ZAYIF | 1 | | — |
-| [sharrely/FortniteExternalCheat](https://github.com/sharrely/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-09-22 | **24** | ZAYIF | 1 | | — |
-| [skannyery/FortniteExternalCheat](https://github.com/skannyery/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-24 | **24** | ZAYIF | 1 | | — |
 | [xyrxw/sme-bypass-fortnite](https://github.com/xyrxw/sme-bypass-fortnite) | tags: fortnite cheat, fortnite driver, fortnite offsets, valorant offsets, valorant cheat, data pointer, data ptr, ioctl, offsets, driver, valorant dr | 2024-03-02 | **24** | ZAYIF | 1 | | — |
-| [AFort4Objects/Fortnite-Offsets-Always-Updated-](https://github.com/AFort4Objects/Fortnite-Offsets-Always-Updated-) | Current Fortnite Build: ++Fortnite+Release-41.30-CL-56430492-Windows | 2026-08-14 | **23** | ZAYIF | 2 | | — |
 | [binx-ux/Aperture-source](https://github.com/binx-ux/Aperture-source) | Fortnite and FiveM cheat source. DLL only. No injector/bypass. kyn keeps FN offsets updated. | 2026-10-04 | **23** | ZAYIF | 1 | | — |
 | [masterpastaa/BE-Emulator](https://github.com/masterpastaa/BE-Emulator) | tags: Anticheat bypass, BE Emulator, BE Bypass, Fortnite Cheat, BattlEye Emulator, | 2022-04-02 | **23** | ZAYIF | 4 | | — |
-| [adrc4-ua/Fortnite-Chest-Tracker](https://github.com/adrc4-ua/Fortnite-Chest-Tracker) | Free open-source Windows tracker & in-game overlay for Fortnite. Tracks chests, weekly treasures & stats via local replays. 100% anti-cheat safe. · Tr | 2026-11-25 | **22** | ZAYIF | 1 | | — |
-| [crowlysides/FortniteExternalCheat](https://github.com/crowlysides/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-12-04 | **22** | ZAYIF | 1 | | — |
-| [dean6609/arch-gpu-vm-setup](https://github.com/dean6609/arch-gpu-vm-setup) | GPU passthrough setup for QEMU/KVM on Arch Linux — VFIO, patched QEMU/EDK2, and zero-reboot GPU switching | 2026-04-04 | **22** | ZAYIF | 2 | | — |
-| [api-evangelist/epic-games](https://github.com/api-evangelist/epic-games) | Epic Games — independent third-party profile of a public API surface, by API Evangelist. Epic Games is the studio behind Fortnite, the Unreal Engine,  | 2026-10-29 | **20** | ZAYIF | 0 | | — |
-| [isb812000-bot/hwid-reset-toolkit](https://github.com/isb812000-bot/hwid-reset-toolkit) | HWID spoofer for Fortnite, Valorant, CS2, Apex Legends: serial, MAC, disk and SMBIOS reset, registry cleaner, per-game unban bypass. | 2026-12-01 | **20** | ZAYIF | 0 | | — |
 | [legendarylolo318-cloud/lootline](https://github.com/legendarylolo318-cloud/lootline) | Fortnite chest tracker: audio chest detection, P2P party, odds and luck stats. Anti-cheat safe (never touches the game process). | 2026-11-11 | **20** | ZAYIF | 0 | | — |
 | [DikeParakeetRafter/fortnite-journey](https://github.com/DikeParakeetRafter/fortnite-journey) | Unban your hardware and protect your PC with a safe Fortnite HWID spoofer engineered to completely bypass Easy Anti-Cheat and BattEye. Disguise your i | 2026-11-30 | **19** | ZAYIF | 2 | | — |
 | [Ezofficial09/HWID-Spoofy-full-V-2-](https://github.com/Ezofficial09/HWID-Spoofy-full-V-2-) | Fortnite Anti-cheat Bruteforcer, HWID Spoofer, Cleaner, Hardware Serials checker, Cheat x2, FOV Changer | 2024-03-31 | **19** | ZAYIF | 1 | | — |
-| [STheGospel/No-Recoil-Script---Global](https://github.com/STheGospel/No-Recoil-Script---Global) | Es un no-recoil que lo que hace es cambiar la posición del mouse bajando al disparar con cada click, ajustable según tu DPI e intensidad que necesites | 2025-05-10 | **19** | ZAYIF | 0 | | — |
 | [lukasi12138/EpicGameImport](https://github.com/lukasi12138/EpicGameImport) | 让 Epic 游戏启动器识别已有的 Fortnite 安装，校验基础游戏文件并恢复组件选择。附 Easy Anti-Cheat 修复脚本及 Epic Games Library Importer 1.2 源码。 | 2026-11-30 | **19** | ZAYIF | 1 | | — |
 | [satyamisme/Netlimiter-AC-Bypass](https://github.com/satyamisme/Netlimiter-AC-Bypass) | Allows NetLimiter to be used on games with an AntiCheat, even if blocked & abuses NetLimiter trial to have it free forever. (Includes BE, EAC. Tested  | 2024-08-25 | **19** | ZAYIF | 1 | | — |
 | [gagaltotal/cve-2026-24858](https://github.com/gagaltotal/cve-2026-24858) | CVE-2026-24858 - Administrative FortiCloud SSO authentication bypass | 2026-02-10 | **18** | ZAYIF | 1 | | — |
-| [tutsTV/KyaiHardwareSpoofer](https://github.com/tutsTV/KyaiHardwareSpoofer) | This hardware spoofer Is THE BEST spoofer for a fulltime unban on fortnite, Apex Legends, Warzone etc. Any game using EOC Anti-cheat this will spoof, | 2023-06-15 | **18** | ZAYIF | 0 | | — |
-| [SkyAlumny/fortnite-launcher-for-og-servers](https://github.com/SkyAlumny/fortnite-launcher-for-og-servers) | A Fortnite Launcher that is made to Launch any Fortnite Version and connect to lobby backend server with Account Login, Build Download, Injector, UI,  | 2026-08-19 | **17** | ZAYIF | 44 | | — |
-| [atrixfv/ATRIX_BLOOM.bat](https://github.com/atrixfv/ATRIX_BLOOM.bat) | ATRIX BLOOM REDUCER – LEGIT Shrink Fortnite’s reticle cone & remove camera-shake without touching game files = zero anti-cheat risk. One-click config  | 2025-12-04 | **17** | ZAYIF | 0 | | — |
-| [PRIMEAungHtetKyaw/Hwid-Spoofer-For-Fortnite](https://github.com/PRIMEAungHtetKyaw/Hwid-Spoofer-For-Fortnite) |  | 2024-08-28 | **6** | ZAYIF | 1 | | — |
 | [Solo-Central/v7](https://github.com/Solo-Central/v7) | Solo Central is a web based unblocked gaming site, designed to bypass school censorship, Solo Central is powered by Scramjet. | 2026-09-13 | **6** | ZAYIF | 3 | | — |
 | [spooferfun/Ioctl-Driver](https://github.com/spooferfun/Ioctl-Driver) | Kernel Driver KM  for Fortnite EAC BE Games with CR3 bypass | 2025-07-27 | **6** | ZAYIF | 3 | | — |
-| [MAZlearner/FortniteSpoofer](https://github.com/MAZlearner/FortniteSpoofer) | Avertissement : Un spoofer est un logiciel qui modifie (randomise) les numéros de série et les adresses physiques, physiquement attribués à votre maté | 2025-05-07 | **4** | ZAYIF | 0 | | — |
-| [idgeo9/FortniteSpoofer](https://github.com/idgeo9/FortniteSpoofer) |  | 2025-06-11 | **4** | ZAYIF | 0 | | — |
-| [wardaddy299/FortniteSpoofer](https://github.com/wardaddy299/FortniteSpoofer) | Avertissement : Un spoofer est un logiciel qui modifie (randomise) les numéros de série et les adresses physiques, physiquement attribués à votre maté | 2025-03-29 | **4** | ZAYIF | 0 | | — |
 
 ## Cabal Online
 
@@ -2669,8 +1709,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [BeforeVenomquasar/mls-network-plugin-rpocket-team](https://github.com/BeforeVenomquasar/mls-network-plugin-rpocket-team) | AI anticheat for Minecraft servers: neural networks catch KillAura, aim assist, triggerbot and reach. Paper, Spigot, Folia 1.16.5–1.21. | 2026-11-20 | **37** | ORTA | 40 | | — |
 | [pondcuttlefishhelixs/Hell-Let-Loose-HC](https://github.com/pondcuttlefishhelixs/Hell-Let-Loose-HC) | 🎯 Hell Let Loose Hack 2026 — undetected cheat for Windows 10/11. Player ESP, Class ESP, Vehicle ESP, Garrison ESP, Artillery ESP, Aimbot, Silent Aim,  | 2026-10-13 | **37** | ORTA | 1 | | — |
 | [blackhades00/PareidoliaTriggerbot](https://github.com/blackhades00/PareidoliaTriggerbot) | PareidoliaTriggerbot is a hypervisor-based, external Widowmaker triggerbot which uses the VivienneVMM and MouClassInputInjection projects to bypass th | 2019-11-03 | **33** | ORTA | 32 | | — |
-| [lilyhernandez-570/Valorant-Triggerbot-Auto-Fire-2026](https://github.com/lilyhernandez-570/Valorant-Triggerbot-Auto-Fire-2026) | ValTrigger — Valorant Triggerbot 2026 | 2026-09-02 | **29** | ZAYIF | 0 | | — |
-| [novoak887q/overwatch-2-triggerbot-2026](https://github.com/novoak887q/overwatch-2-triggerbot-2026) | Auto-fire when your crosshair locks onto an enemy hitbox in Overwatch 2, with configurable delay, hero whitelist, and team-check protection. | 2026-10-14 | **29** | ZAYIF | 0 | | — |
 
 ## TERİM:cheat-menu|indie
 
@@ -2681,7 +1719,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [TETEUAIMBY/aim-bypass-private](https://github.com/TETEUAIMBY/aim-bypass-private) | Aim Bypass Private - FiveM Cheat Menu com Aimbot e ESP \| C++ DLL Injection | 2026-09-05 | **33** | ZAYIF | 1 | | — |
 | [candrawidnya23/aion-2-menu-esp](https://github.com/candrawidnya23/aion-2-menu-esp) | Aion 2 cheat menu with ESP wallhack, aimbot, and injector loader — a hobbyist cheat menu for Aion 2 testers exploring bypass and memory dumper researc | 2026-12-01 | **31** | ORTA | 0 | | — |
 | [noppharat0th/Centrix](https://github.com/noppharat0th/Centrix) | Anti Cheat Fivem - Detect: Executor,  Cheat Menu, Ohter | 2026-10-18 | **31** | ZAYIF | 0 | | — |
-| [KeeperRegard/Aim-Assist-Battlefield-6](https://github.com/KeeperRegard/Aim-Assist-Battlefield-6) | Experience a competitive advantage with Battlefield 6 Cheat Menu, which integrates advanced features such as triggerbot and aim assist. The undetected | 2026-11-27 | **26** | ZAYIF | 1 | | — |
 
 ## Trove
 
@@ -2693,7 +1730,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [worstpoetGIT/Crystal-Hunt](https://github.com/worstpoetGIT/Crystal-Hunt) | A real-time multiplayer mobile crystal collection game built with Unity, featuring host-authoritative networking, GPS integration, and comprehensive a | 2026-10-18 | **17** | ZAYIF | 0 | | — |
 
 ## ML:G:cabal
 
@@ -2809,8 +1845,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Team-YuTeam/YuEzTools](https://github.com/Team-YuTeam/YuEzTools) | An Easy Tools for Among Us Game | 2026-07-04 | **50** | ORTA | 17 | | — |
 | [jamius19/anti-cheat-tool](https://github.com/jamius19/anti-cheat-tool) | A script for protection from memory hackers like GameCIH, Game Guardian, Cheat Engine and so on.... | 2016-02-02 | **43** | ORTA | 25 | | — |
-| [BullaTalina/ip-stresser](https://github.com/BullaTalina/ip-stresser) | Elite Python Tool - A cutting-edge network ip stresser by https://elitestresser.club 🚀. Unleash 11 game-specific floods, 4 UDP, 4 TCP, and 3 HTTP meth | 2025-03-26 | **14** | ZAYIF | 31 | | — |
-| [YTxFSGAMERz/WinAurex](https://github.com/YTxFSGAMERz/WinAurex) | Comprehensive collection of scripts, registry tweaks, and tools to optimize Windows 10/11 for peak performance,   gaming, and privacy. Features automa | 2026-12-01 | **12** | ZAYIF | 18 | | — |
 
 ## TERİM:injector|s0..1
 
@@ -2823,15 +1857,11 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Edgeterneedle/ctuhitfd](https://github.com/Edgeterneedle/ctuhitfd) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **30** | ORTA | 0 | | — |
 | [updateemissarymodify/ugiumbnv](https://github.com/updateemissarymodify/ugiumbnv) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **30** | ORTA | 0 | | — |
-| [shumelyak69/Open-source-dota-skin-changer](https://github.com/shumelyak69/Open-source-dota-skin-changer) | This project is for educational and experimental purposes only. Using third-party software to modify game files or inject code into Dota 2 may violate | 2026-07-18 | **20** | ZAYIF | 1 | | — |
-| [eewenkajw/ValorantSkinChanger](https://github.com/eewenkajw/ValorantSkinChanger) | Never been detected by Vanguard | 2024-06-16 | **7** | ZAYIF | 1 | | — |
 
 ## TERİM:pattern scan|s0..1
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [geraldcoleman307/fortnite-hack-scanner](https://github.com/geraldcoleman307/fortnite-hack-scanner) | Fortnite Hack Scanner — a research-style gameplay analytics toolkit for studying performance patterns, match statistics and player behavior. | 2026-09-02 | **28** | ZAYIF | 0 | | — |
-| [Ocherokee/semantic-intent-scanner](https://github.com/Ocherokee/semantic-intent-scanner) | Semantic intent evaluation for agentic systems. Detects instruction-layer risks including authority laundering, consent bypass, concealed execution, a | 2026-10-10 | **6** | ZAYIF | 1 | | — |
 
 ## TERİM:aimbot|s0..1
 
@@ -2865,13 +1895,10 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [BheemKiGoli/CMV-STRESSOR](https://github.com/BheemKiGoli/CMV-STRESSOR) | a layer 7 / http 1 ddos tool | 2025-01-13 | **31** | ZAYIF | 3 | | — |
 | [intave/proxy](https://github.com/intave/proxy) | Connect your bungeecord proxy | 2022-03-30 | **31** | ZAYIF | 0 | | — |
 | [laitoxx/Laitoxx_DDOS](https://github.com/laitoxx/Laitoxx_DDOS) | Laitoxx DDoS Tool is a powerful and user-friendly GUI application for network stress testing. It allows you to simulate various types of DDoS attacks  | 2026-04-15 | **31** | ZAYIF | 9 | | — |
-| [nezu-cc/NezuLoader](https://github.com/nezu-cc/NezuLoader) | CS:GO Addon | 2022-08-01 | **30** | ORTA | 21 | | — |
 | [xcoderarmy-maker/python-multilayer-bypass-DDoS-brute-force-AsyncRAT-malware-attack-scripts](https://github.com/xcoderarmy-maker/python-multilayer-bypass-DDoS-brute-force-AsyncRAT-malware-attack-scripts) | Python Scripts for Ddos Attacks and brute force attacks . DDoS (Distributed Denial-of-Service) Attacks: These attacks aim to make a service unavailabl | 2026-03-31 | **29** | ZAYIF | 0 | | — |
 | [ERR0RPR0MPT/MilkNet](https://github.com/ERR0RPR0MPT/MilkNet) | Operate all machines under your control and throw milk at your target. (please abide by the user's local laws, and the developer does not take any res | 2023-02-06 | **28** | ZAYIF | 1 | | — |
 | [Imrglop/GCD-AntiCheat-Old](https://github.com/Imrglop/GCD-AntiCheat-Old) | This anti cheat uses the Scripting API to fight some weaknesses in Minecraft: Bedrock Edition | 2021-02-14 | **28** | ZAYIF | 13 | | — |
-| [SirWorldBanYT/Bot-Crash](https://github.com/SirWorldBanYT/Bot-Crash) | Bot para probar la protección de tu servidor de minecraft | 2022-03-20 | **26** | ZAYIF | 9 | | — |
 | [kadinkatilii/multi-layer7](https://github.com/kadinkatilii/multi-layer7) | Multi Layer7 DDoS Script | 2023-06-23 | **26** | ZAYIF | 10 | | — |
-| [Adiru3/BlackOut-DDoS-Script](https://github.com/Adiru3/BlackOut-DDoS-Script) | Legacy educational code for L3/L4/L7 DDoS research, IoT/SOCKS5 proxy scanning, BitTorrent/DHT, QUIC & vulnerability scanners. Published AS-IS for secu | 2026-01-28 | **24** | ZAYIF | 4 | | — |
 | [R00tS3c/Layer7-MultiBypass](https://github.com/R00tS3c/Layer7-MultiBypass) | Powerful NodeJS Web Request Flooder: Sends high-volume requests to any URL with advanced customization, including bypassing JavaScript challenges and  | 2024-08-09 | **24** | ZAYIF | 116 | | — |
 | [minatsukix86/UDP-BYPASS](https://github.com/minatsukix86/UDP-BYPASS) | Udp-Bypasser Rewritted | 2024-12-05 | **24** | ZAYIF | 1 | | — |
 | [xPloits3c/vortex](https://github.com/xPloits3c/vortex) | VORTEX — DDoS Tool . A modular tool combining raw L4 packet saturation, L7 HTTP/S request flooding, high-concurrency spam modules, and adaptive protec | 2026-12-01 | **24** | ZAYIF | 20 | | — |
@@ -2889,10 +1916,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [kasapdev/kasap-roblox-godot-tools](https://github.com/kasapdev/kasap-roblox-godot-tools) | 9 tools for Roblox (Luau) & Godot (GDScript) game dev: formatter, save inspector, DataStore backup, anti-cheat heuristics, analytics SDK, dialogue edi | 2026-09-08 | **20** | ZAYIF | 0 | | — |
 | [Felix3322/tx-captcha-bypass](https://github.com/Felix3322/tx-captcha-bypass) | 自动处理腾讯图片验证码正确率90% | 2025-06-06 | **19** | GÜRÜLTÜ/İLGİSİZ | 7 | | — |
 | [nodejsleaks/ddos-bypass](https://github.com/nodejsleaks/ddos-bypass) | @nodejsleaks channel with leaks ddos scripts | 2023-11-30 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [Hazzz895/FckCensor](https://github.com/Hazzz895/FckCensor) | Автоматически убирает цензуру с Яндекс.Музыки и позволяет делать это вручную. | 2026-11-03 | **18** | ZAYIF | 56 | | — |
 | [lucthienphong1120/5xDDoS](https://github.com/lucthienphong1120/5xDDoS) | 5xDDoS is a DDoS tool with great attack power, be careful when using it | 2025-10-05 | **18** | ZAYIF | 60 | | — |
 | [sh4den/cloudflare-uam-bypass](https://github.com/sh4den/cloudflare-uam-bypass) | A working cloudflare uam bypass !! | 2026-07-06 | **16** | ZAYIF | 39 | | — |
-| [BullaTalina/ip-stresser](https://github.com/BullaTalina/ip-stresser) | Elite Python Tool - A cutting-edge network ip stresser by https://elitestresser.club 🚀. Unleash 11 game-specific floods, 4 UDP, 4 TCP, and 3 HTTP meth | 2025-03-26 | **14** | ZAYIF | 31 | | — |
 | [0x204/bypass-reactlabs](https://github.com/0x204/bypass-reactlabs) | The Basic scheme how bypass ddos protection by ReactLabs (react.su) Educational purposes only! | 2025-07-17 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [0xFreddox/X-Forwarded-for-Bypass-403-Page](https://github.com/0xFreddox/X-Forwarded-for-Bypass-403-Page) | simple script in python for bypass limit access page using X-Forwarded-For. | 2024-03-17 | **12** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
 | [1337tr/DDos-Guard-Bypass](https://github.com/1337tr/DDos-Guard-Bypass) | Bypassing russian protection | 2023-08-29 | **12** | GÜRÜLTÜ/İLGİSİZ | 8 | | — |
@@ -2904,14 +1929,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [lucthienphong1120/EagleEye](https://github.com/lucthienphong1120/EagleEye) | EagleEye DDoS Tool version 2.1 | 2022-08-21 | **12** | ZAYIF | 20 | | — |
 | [minatsukix86/tlsv2](https://github.com/minatsukix86/tlsv2) | TLS-Flooder-V2 🦊 | 2024-12-06 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [p6lg/Equinox-TCP-Flood](https://github.com/p6lg/Equinox-TCP-Flood) | Equinox leaked by p6/p6#1400 | 2021-07-03 | **12** | GÜRÜLTÜ/İLGİSİZ | 4 | | — |
-| [CirqueiraDev/NetStorm](https://github.com/CirqueiraDev/NetStorm) | Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 55 Methods | 2025-11-13 | **11** | ZAYIF | 14 | | — |
 | [Triotion/LoadTest](https://github.com/Triotion/LoadTest) | Layer7 based Advanced Website Load Test Tool with latest bypass | 2025-11-14 | **10** | ZAYIF | 14 | | — |
 | [I2rys/fswcbypasser](https://github.com/I2rys/fswcbypasser) | IP UDP stresser using FreeStresser with captcha bypasser. | 2022-07-17 | **8** | ZAYIF | 6 | | — |
-| [christia2304/r6s-helper-script-loader](https://github.com/christia2304/r6s-helper-script-loader) | Enhance Rainbow Six Siege with ESP overlays, target tracking, and wallhack visuals using an open-source HTML web package. | 2026-10-14 | **8** | ZAYIF | 0 | | — |
-| [sway56664/ddos-tool](https://github.com/sway56664/ddos-tool) |  | 2026-04-18 | **8** | ZAYIF | 0 | | — |
-| [vfgd2grevc125/s](https://github.com/vfgd2grevc125/s) | Description:Containing a collection of code snippets and functions leveraging the power of Python, "s" is a versatile utility library focusing on simp | 2026-02-23 | **8** | ZAYIF | 0 | | — |
-| [4lph4shell/AlphaShell-Terminal-bash](https://github.com/4lph4shell/AlphaShell-Terminal-bash) | AlphaShell Host Terminal bash v7.4.7 grom | 2024-11-27 | **6** | ZAYIF | 2 | | — |
-| [Triotion/AL4](https://github.com/Triotion/AL4) | AL4 - Advanced Layer 4 Network Load Testing Tool | 2025-11-17 | **6** | ZAYIF | 1 | | — |
 | [p6lg/DDoS-Bypass-Scripts-2021](https://github.com/p6lg/DDoS-Bypass-Scripts-2021) | Lots of these scripts/methods still work great. I even added a couple of methods I made (FiveM is the best FiveM method out right now). Most of the me | 2021-06-15 | **5** | ZAYIF | 4 | | — |
 
 ## ML:辅助工具|s2..9
@@ -2926,7 +1945,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [hax0r31337/NEPKernel_Bypass](https://github.com/hax0r31337/NEPKernel_Bypass) | NetEase QSec anticheat anti-inject driver bypass for Marvel Rivals | 2026-11-15 | **32** | ZAYIF | 8 | | — |
 | [LuaxY/Dofus-Injector](https://github.com/LuaxY/Dofus-Injector) | Dofus Injector RawDataMessage | 2014-08-02 | **25** | ZAYIF | 2 | | — |
 | [ssd39/apk-burpsuit-support-injector](https://github.com/ssd39/apk-burpsuit-support-injector) | Utility to  add network config file in apk. Which bypass the proxy intercept restriction for user installed burpsuit CA certificate. | 2021-05-06 | **5** | ZAYIF | 6 | | — |
-| [66hh/ChecksumBypass-Genshin](https://github.com/66hh/ChecksumBypass-Genshin) | Injectable DLL of https://github.com/Taiga74164/ChecksumBypass-GenshinImpact | 2022-09-16 | **4** | ZAYIF | 3 | | — |
 
 ## Legend of Mir (传奇)
 
@@ -2939,91 +1957,51 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [DiskShoutBoil/Valorant-External-Cheat](https://github.com/DiskShoutBoil/Valorant-External-Cheat) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **34** | ORTA | 0 | | — |
 | [barrhp1na/FortniteExternalCheat](https://github.com/barrhp1na/FortniteExternalCheat) | EAC Bypass [+] | 2025-04-05 | **34** | ORTA | 2 | | — |
-| [canterls/FiveM-External-Cheat](https://github.com/canterls/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2026-01-02 | **34** | ORTA | 1 | | — |
-| [ecce1yh/FiveM-External-Cheat](https://github.com/ecce1yh/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2026-01-04 | **34** | ORTA | 1 | | — |
 | [fatzw1984/FortniteExternalCheat](https://github.com/fatzw1984/FortniteExternalCheat) | EAC Bypass [+] | 2025-04-05 | **34** | ORTA | 1 | | — |
 | [k1ndarrshe/FortniteExternalCheat](https://github.com/k1ndarrshe/FortniteExternalCheat) | EAC Bypass [+] | 2025-03-17 | **34** | ORTA | 2 | | — |
 | [lezz1on/FortniteExternalCheat](https://github.com/lezz1on/FortniteExternalCheat) | EAC Bypass [+] | 2025-03-17 | **34** | ORTA | 2 | | — |
 | [li1aarh/FortniteExternalCheat](https://github.com/li1aarh/FortniteExternalCheat) | EAC Bypass [+] | 2025-06-14 | **34** | ORTA | 2 | | — |
-| [m1ramme/FiveM-External-Cheat](https://github.com/m1ramme/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2025-12-23 | **34** | ORTA | 1 | | — |
-| [markendows/FiveM-External-Cheat](https://github.com/markendows/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2025-12-28 | **34** | ORTA | 1 | | — |
-| [nelccie/FiveM-External-Cheat](https://github.com/nelccie/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2025-12-18 | **34** | ORTA | 1 | | — |
 | [sverr1nado/FortniteExternalCheat](https://github.com/sverr1nado/FortniteExternalCheat) | EAC Bypass [+] | 2025-04-06 | **34** | ORTA | 2 | | — |
 | [hinshev23/rust-external-cheat](https://github.com/hinshev23/rust-external-cheat) | An advanced external Rust cheat developed with the assistance of AI (Claude). Features a stealthy Kernel-mode driver for memory reading/writing, bypas | 2026-06-13 | **33** | ZAYIF | 0 | | — |
 | [stupendouswin/delta-force-hawk-ops-hack-2025](https://github.com/stupendouswin/delta-force-hawk-ops-hack-2025) | Aimbot, ESP and no-recoil hack for Delta Force: Hawk Ops. External cheat with fast updates after anti-cheat patches. | 2026-12-03 | **33** | ZAYIF | 0 | | — |
-| [ChanWens/CyberValorant-Valorant-Cheat-Aimbot-ESP](https://github.com/ChanWens/CyberValorant-Valorant-Cheat-Aimbot-ESP) | Valorant is a comprehensive external cheat used in the game. It is carefully coded in C++ and provides a wide range of functions to enhance your Valor | 2026-12-07 | **32** | ORTA | 0 | | — |
-| [lesperrd/FiveM-External-Cheat](https://github.com/lesperrd/FiveM-External-Cheat) | offre diverses fonctionnalités telles que aimbot, triggerbot, exploits et paramètres personnalisables, améliorant l'expérience de jeu. | 2025-12-31 | **32** | ORTA | 0 | | — |
 | [Passiontreregenerate/Valorant-External-Cheat](https://github.com/Passiontreregenerate/Valorant-External-Cheat) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **31** | ORTA | 0 | | — |
 | [badgeprincipalpanel/Valorant-External-Cheat](https://github.com/badgeprincipalpanel/Valorant-External-Cheat) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **31** | ORTA | 0 | | — |
-| [zainabidin3559-max/Active-Matter-Phoenix-v3-7](https://github.com/zainabidin3559-max/Active-Matter-Phoenix-v3-7) | Active Matter Dominator — Best Undetected External Cheat 2025 \| Silent Aimbot, ESP, Resource Radar, Speed Hack \| Fully undetected Active Matter hack | 2025-12-25 | **31** | ORTA | 1 | | — |
-| [cuttencold/FortniteExternalCheat](https://github.com/cuttencold/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-17 | **24** | ZAYIF | 1 | | — |
-| [ennelsyf/FortniteExternalCheat](https://github.com/ennelsyf/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-02 | **24** | ZAYIF | 2 | | — |
-| [facelifes/FortniteExternalCheat](https://github.com/facelifes/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-13 | **24** | ZAYIF | 1 | | — |
-| [hanalteryy/FortniteExternalCheat](https://github.com/hanalteryy/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-07 | **24** | ZAYIF | 1 | | — |
-| [jaylehans/FortniteExternalCheat](https://github.com/jaylehans/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-21 | **24** | ZAYIF | 2 | | — |
-| [lerrdyss/FortniteExternalCheat](https://github.com/lerrdyss/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-16 | **24** | ZAYIF | 1 | | — |
-| [linodress/FortniteExternalCheat](https://github.com/linodress/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-07-17 | **24** | ZAYIF | 1 | | — |
-| [scallendot/ValorantExternalCheat](https://github.com/scallendot/ValorantExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Valorant | 2026-11-28 | **24** | ZAYIF | 1 | | — |
-| [sharrely/FortniteExternalCheat](https://github.com/sharrely/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-09-22 | **24** | ZAYIF | 1 | | — |
-| [skannyery/FortniteExternalCheat](https://github.com/skannyery/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-24 | **24** | ZAYIF | 1 | | — |
-| [crowlysides/FortniteExternalCheat](https://github.com/crowlysides/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-12-04 | **22** | ZAYIF | 1 | | — |
 | [cursethelost/Hentai-Client-Minecraft-external](https://github.com/cursethelost/Hentai-Client-Minecraft-external) | New Minecraft External Cheat. Uses injections and doesnt show up in logs or mods folders. Good to bypass pc checks in minecraft smps and small servers | 2026-07-19 | **17** | ZAYIF | 0 | | — |
 
 ## ML:G:silkroad
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [srohub-Typhoon-hue/SRO-Hub-Typhoon](https://github.com/srohub-Typhoon-hue/SRO-Hub-Typhoon) | Typhoon \| Lead Silkroad Developer & Founder of SRO-Hub Development. 10+ yrs exp in core engine engineering, C++/C# filters, SQL databases, anti-cheat | 2026-10-04 | **17** | ZAYIF | 0 | | — |
 | [abidarwish/silkroad](https://github.com/abidarwish/silkroad) | An autoscript to setup xray server to run vmess/vless/trojan to bypass certain restriction. | 2023-11-05 | **15** | GÜRÜLTÜ/İLGİSİZ | 11 | | — |
 
 ## Valorant
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [87andrewh/CornerCulling](https://github.com/87andrewh/CornerCulling) | Fast and Maximally Accurate Occlusion Culling | 2020-10-24 | **43** | ORTA | 142 | | — |
-| [jsonmeister/color-aimbot](https://github.com/jsonmeister/color-aimbot) | High-performance hybrid computer vision color aim assistant with Electron control plane and C++ backend for kernel-based anticheats like Vanguard etc. | 2025-12-26 | **38** | ORTA | 8 | | — |
 | [BasinMantisChain/Valorant-Hack-Undetected](https://github.com/BasinMantisChain/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
 | [Photonchesnare73/Valorant-External-Undetected](https://github.com/Photonchesnare73/Valorant-External-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
 | [Plankaomarvel/Valorant-Hack-Undetected](https://github.com/Plankaomarvel/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
-| [thinincande/Valorant-No-Recoil-Script-Tool](https://github.com/thinincande/Valorant-No-Recoil-Script-Tool) | ValNoRecoil — Valorant No Recoil Script 2026 | 2026-08-25 | **33** | ORTA | 0 | | — |
 | [Analogouboard/Val-Menu](https://github.com/Analogouboard/Val-Menu) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
-| [ChanWens/CyberValorant-Valorant-Cheat-Aimbot-ESP](https://github.com/ChanWens/CyberValorant-Valorant-Cheat-Aimbot-ESP) | Valorant is a comprehensive external cheat used in the game. It is carefully coded in C++ and provides a wide range of functions to enhance your Valor | 2026-12-07 | **32** | ORTA | 0 | | — |
 | [PondKomodoGallery/flmlplst](https://github.com/PondKomodoGallery/flmlplst) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
 | [Sentinelgroshelter/Valorant-Menu-UD](https://github.com/Sentinelgroshelter/Valorant-Menu-UD) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
 | [Watereuworkshop/Valorant-Hack-External](https://github.com/Watereuworkshop/Valorant-Hack-External) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
-| [dfx-sama/valorant-wallhack](https://github.com/dfx-sama/valorant-wallhack) | The powerful and undetected Valorant cheat — full pack  Made the most advanced Valorant wallhack and aimbot. Stealth for any anticheat | 2026-10-01 | **32** | ORTA | 1 | | — |
 | [secretcollaps/valorant-spoofer-2026](https://github.com/secretcollaps/valorant-spoofer-2026) | Valorant HWID spoofer — bypass hardware ban and play on any banned machine. | 2026-12-03 | **32** | ORTA | 0 | | — |
 | [Vudgekek/NoMoreVanguard](https://github.com/Vudgekek/NoMoreVanguard) | A simple script to completely disable (and re-enable) Riot's kernel-level Vanguard Anti-Cheat when it is not in use. | 2025-02-24 | **31** | ORTA | 30 | | — |
 | [Edgeterneedle/ctuhitfd](https://github.com/Edgeterneedle/ctuhitfd) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-08-15 | **30** | ORTA | 0 | | — |
 | [updateemissarymodify/ugiumbnv](https://github.com/updateemissarymodify/ugiumbnv) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **30** | ORTA | 0 | | — |
-| [lilyhernandez-570/Valorant-Triggerbot-Auto-Fire-2026](https://github.com/lilyhernandez-570/Valorant-Triggerbot-Auto-Fire-2026) | ValTrigger — Valorant Triggerbot 2026 | 2026-09-02 | **29** | ZAYIF | 0 | | — |
-| [syedaalee/VALORANT-HACK-MENU](https://github.com/syedaalee/VALORANT-HACK-MENU) |  | 2024-05-12 | **28** | ZAYIF | 0 | | — |
 | [SpookySec/open-valorant](https://github.com/SpookySec/open-valorant) | An AI based valorant aimbot meant to defeat the "kernel level anti-cheat". | 2021-07-16 | **27** | ZAYIF | 1 | | — |
-| [macroanbuflourish/license](https://github.com/macroanbuflourish/license) | Elevate your gameplay with a high-performance Valorant client featuring humanized aimbot precision and real-time enemy ESP tracking. Engineered with a | 2026-11-30 | **27** | ZAYIF | 1 | | — |
-| [uroviceul-ai/New-local-ai-aimbot-compatible-with-any-game-CS2-Valorant-etc.-RecorderX](https://github.com/uroviceul-ai/New-local-ai-aimbot-compatible-with-any-game-CS2-Valorant-etc.-RecorderX) | Revolutionary cybernetic module for all shooters. The neural network detects targets in real-time, self-learns, and auto-aims with zero latency. The R | 2026-07-26 | **27** | ZAYIF | 1 | | — |
 | [aditya0x77/Color-Based-Aimbot](https://github.com/aditya0x77/Color-Based-Aimbot) | An OpenCV based Aimbot for Valorant, uses Arduino Leonardo to bypass Vanguard, Use at your own risk. | 2026-08-27 | **26** | ZAYIF | 4 | | — |
 | [samgeorg777/nahimic-game-crash-fix](https://github.com/samgeorg777/nahimic-game-crash-fix) | One-click fix for Valorant and Anti-Cheat game crashes (0xc0000005) caused by Nahimic Audio DLL injection. | 2026-09-25 | **24** | ZAYIF | 12 | | — |
 | [xyrxw/sme-bypass-fortnite](https://github.com/xyrxw/sme-bypass-fortnite) | tags: fortnite cheat, fortnite driver, fortnite offsets, valorant offsets, valorant cheat, data pointer, data ptr, ioctl, offsets, driver, valorant dr | 2024-03-02 | **24** | ZAYIF | 1 | | — |
 | [Arty3/Vanguard-Exploit-Analysis](https://github.com/Arty3/Vanguard-Exploit-Analysis) | Overview of an exploit used to bypass Vanguard (Valorant's Anticheat) | 2025-03-10 | **23** | ZAYIF | 9 | | — |
-| [thrzl/antivanguard](https://github.com/thrzl/antivanguard) | simple tray application to kill valorant vanguard automatically when it's not needed | 2024-04-14 | **23** | ZAYIF | 2 | | — |
-| [Ultraneeliminate/Ultraneeliminate](https://github.com/Ultraneeliminate/Ultraneeliminate) | valorant external esp cheat — undetected wallhack overlay with skeleton esp, radar, and glow. zero driver. vanguard bypass 2026. | 2026-10-19 | **22** | ZAYIF | 0 | | — |
-| [shinishiz/VanguardSwitch](https://github.com/shinishiz/VanguardSwitch) | Turn Riot Vanguard off when you're not playing, and back on without rebooting. For PCs without Vanguard On-Demand. | 2026-11-01 | **22** | ZAYIF | 1 | | — |
 | [MurkyYT/VanSwitch](https://github.com/MurkyYT/VanSwitch) | VALORANT Anticheat Switcher | 2023-07-16 | **20** | ZAYIF | 0 | | — |
 | [dmunasingha/lingo-overlay](https://github.com/dmunasingha/lingo-overlay) | Free, open-source, fully local real-time translation of in-game voice chat - subtitles + voice, anti-cheat safe | 2026-12-02 | **20** | ZAYIF | 0 | | — |
 | [gmrdudn/anti-cheat-detector](https://github.com/gmrdudn/anti-cheat-detector) | AI-powered anti-cheat detection system for FPS player telemetry | 2026-04-17 | **20** | ZAYIF | 0 | | — |
-| [isb812000-bot/hwid-reset-toolkit](https://github.com/isb812000-bot/hwid-reset-toolkit) | HWID spoofer for Fortnite, Valorant, CS2, Apex Legends: serial, MAC, disk and SMBIOS reset, registry cleaner, per-game unban bypass. | 2026-12-01 | **20** | ZAYIF | 0 | | — |
 | [martmarshall193/valorant-spoofer-2026](https://github.com/martmarshall193/valorant-spoofer-2026) | Valorant HWID spoofer — bypass hardware ban and play on any banned machine. | 2026-09-02 | **20** | ZAYIF | 0 | | — |
 | [stanekondrej/vgctl](https://github.com/stanekondrej/vgctl) | A utility to enable/disable the Riot Vanguard anticheat kernel space driver. | 2024-08-09 | **20** | ZAYIF | 0 | | — |
-| [STheGospel/No-Recoil-Script---Global](https://github.com/STheGospel/No-Recoil-Script---Global) | Es un no-recoil que lo que hace es cambiar la posición del mouse bajando al disparar con cada click, ajustable según tu DPI e intensidad que necesites | 2025-05-10 | **19** | ZAYIF | 0 | | — |
-| [htoklu/UltraPingAI](https://github.com/htoklu/UltraPingAI) | Windows latency optimizer for gaming. Safe system & network tweaks for Valorant, CS2, FPS games. One-click optimize/restore, backup, benchmark. No che | 2026-07-25 | **19** | ZAYIF | 1 | | — |
 | [reptoralabs/Vanguard-Toggler](https://github.com/reptoralabs/Vanguard-Toggler) | Riot's new game, VALORANT, uses an anti-cheat that is always on unless you disable it. This tool provides an easy way to enable and disable Vanguard ( | 2020-05-08 | **19** | ZAYIF | 2 | | — |
 | [deityxox/deityQRU](https://github.com/deityxox/deityQRU) | deityQRU (deity's Quick Resolution Utility) A high-performance, native, and 100% Anti-Cheat Safe Windows resolution switcher and display management ut | 2026-09-01 | **17** | ZAYIF | 0 | | — |
 | [Bbalduzz/Valorant-Account-Creator](https://github.com/Bbalduzz/Valorant-Account-Creator) | ValoGen, python script and exeguible able to generate valorant accounts in a matter of seconds with hCaptcha bypass. Works with Firefox and Chrome | 2023-08-05 | **16** | ZAYIF | 36 | | — |
-| [1mal3n/ValorantSkinChanger](https://github.com/1mal3n/ValorantSkinChanger) | Nevert detected by Vanguard | 2024-06-07 | **11** | ZAYIF | 2 | | — |
-| [Altify-Development/Valorant-Account-Generator-Python-2023](https://github.com/Altify-Development/Valorant-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-19 | **10** | ZAYIF | 1 | | — |
-| [JackavalancheSwift/valorant-skin-changer-2026-resp](https://github.com/JackavalancheSwift/valorant-skin-changer-2026-resp) | Unlock every Valorant skin, buddy, spray, card, and title locally with zero ban risk—client-side only, visible just to you. | 2026-10-31 | **7** | ZAYIF | 2 | | — |
-| [eewenkajw/ValorantSkinChanger](https://github.com/eewenkajw/ValorantSkinChanger) | Never been detected by Vanguard | 2024-06-16 | **7** | ZAYIF | 1 | | — |
-| [Amirka938741/project-uploader-2025](https://github.com/Amirka938741/project-uploader-2025) |  | 2025-05-23 | **4** | ZAYIF | 0 | | — |
 | [VarnishTrader/valorant-no-ban](https://github.com/VarnishTrader/valorant-no-ban) | Bypass HWID bans effortlessly with this free, open-source Valorant spoofer available directly on GitHub. Mask your system components, clear tracking f | 2026-11-30 | **3** | ZAYIF | 1 | | — |
 | [vip432/valorant-skinchanger-9758](https://github.com/vip432/valorant-skinchanger-9758) | Valorant skinchanger: unlock any weapon skin, knife, and gun buddy client-side, swap skins in-game via injector, bypass Vanguard detection, preview al | 2026-12-01 | **1** | ZAYIF | 0 | | — |
 
@@ -3031,7 +2009,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [xybr-dev/cfph-launcher-wrapper](https://github.com/xybr-dev/cfph-launcher-wrapper) | A lightweight Windows executable that detects running Riot Vanguard processes/vgk driver and launches CrossFire PH — designed for xygelcafe.net comput | 2026-06-15 | **20** | ZAYIF | 0 | | — |
 
 ## TERİM:spoofer|s2..9
 
@@ -3041,8 +2018,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [NelsonAh7/FiveM-Mod-Menu](https://github.com/NelsonAh7/FiveM-Mod-Menu) | LUA EXECUTOR + SPOOFER INCLUDED (2024) | 2024-10-11 | **49** | ORTA | 2 | | — |
 | [welrshaa/FiveM-Mod-Menu](https://github.com/welrshaa/FiveM-Mod-Menu) | Lua Executor + Spoofer (2024) | 2024-12-06 | **32** | ZAYIF | 2 | | — |
 | [MasterDev-Student/New-Spoofer-BE-EAC](https://github.com/MasterDev-Student/New-Spoofer-BE-EAC) | Spoofer Fortnite, Apex Legends, BloodHunt (All Games with Battle Eyes and Easy Anti-Cheat) | 2023-02-07 | **26** | ZAYIF | 7 | | — |
-| [DEX-1101/discord-game-spoofer](https://github.com/DEX-1101/discord-game-spoofer) | A tool to change the discord game activity to any game you want without needing to download or play it directly. Can be used to completed discord ques | 2025-12-05 | **10** | ZAYIF | 4 | | — |
-| [elsserrdg/The-Void](https://github.com/elsserrdg/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-11-22 | **8** | ZAYIF | 2 | | — |
 | [colleshake/FiveM-Spoofer](https://github.com/colleshake/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2025-11-30 | **7** | ZAYIF | 2 | | — |
 | [crandd1/FiveM-Spoofer](https://github.com/crandd1/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2026-05-12 | **7** | ZAYIF | 2 | | — |
 | [mixteens/FiveM-Spoofer](https://github.com/mixteens/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2026-04-24 | **7** | ZAYIF | 2 | | — |
@@ -3054,16 +2029,12 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [ironcladfar/Fortnite-ESP-Wallhack](https://github.com/ironcladfar/Fortnite-ESP-Wallhack) |  | 2026-12-02 | **33** | ORTA | 0 | | — |
-| [dfx-sama/valorant-wallhack](https://github.com/dfx-sama/valorant-wallhack) | The powerful and undetected Valorant cheat — full pack  Made the most advanced Valorant wallhack and aimbot. Stealth for any anticheat | 2026-10-01 | **32** | ORTA | 1 | | — |
 
 ## TERİM:triggerbot|s0..1
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [pondcuttlefishhelixs/Hell-Let-Loose-HC](https://github.com/pondcuttlefishhelixs/Hell-Let-Loose-HC) | 🎯 Hell Let Loose Hack 2026 — undetected cheat for Windows 10/11. Player ESP, Class ESP, Vehicle ESP, Garrison ESP, Artillery ESP, Aimbot, Silent Aim,  | 2026-10-13 | **37** | ORTA | 1 | | — |
-| [lilyhernandez-570/Valorant-Triggerbot-Auto-Fire-2026](https://github.com/lilyhernandez-570/Valorant-Triggerbot-Auto-Fire-2026) | ValTrigger — Valorant Triggerbot 2026 | 2026-09-02 | **29** | ZAYIF | 0 | | — |
-| [novoak887q/overwatch-2-triggerbot-2026](https://github.com/novoak887q/overwatch-2-triggerbot-2026) | Auto-fire when your crosshair locks onto an enemy hitbox in Overwatch 2, with configurable delay, hero whitelist, and team-check protection. | 2026-10-14 | **29** | ZAYIF | 0 | | — |
 | [aamaxxing-debug/fivem-advanced-anticheat](https://github.com/aamaxxing-debug/fivem-advanced-anticheat) | Advanced FiveM anti-cheat system with silent aim, aimbot, triggerbot, and behavioral detection | 2026-09-08 | **25** | ZAYIF | 0 | | — |
 
 ## Ultima Online
@@ -3104,7 +2075,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [gmh5225/HI3-ACE-B](https://github.com/gmh5225/HI3-ACE-B) | This repository provides code for bypassing the anti-cheat system in Honkai Impact 3rd game, allowing players to open Cheat Engine. For informational  | 2023-05-12 | **19** | ZAYIF | 0 | | — |
-| [0xNB/RevAntiCheat](https://github.com/0xNB/RevAntiCheat) | Reverse Engineered Anti Cheat Engine from multiple Projets | 2022-07-11 | **17** | ZAYIF | 0 | | — |
 
 ## TERİM:game-exploit|indie
 
@@ -3112,21 +2082,15 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [sudo-DC404/Home-Darksec](https://github.com/sudo-DC404/Home-Darksec) | HOME/DARKSEC is an immersive terminal-based hacking game where you play as a skilled hacker navigating the digital underground. Complete missions, cra | 2025-10-10 | **37** | ZAYIF | 2 | | — |
 | [LogoDruidWatch/cyber-hunter-anticheat](https://github.com/LogoDruidWatch/cyber-hunter-anticheat) | Cyber Hunter Anticheat is a dedicated gaming security utility designed to detect unauthorized memory modifications, aimbots, and third-party exploits  | 2026-11-30 | **31** | ORTA | 1 | | — |
-| [dynex-studios/Anti-Cheat_exploiter-Ids](https://github.com/dynex-studios/Anti-Cheat_exploiter-Ids) | An open-source database of verified Roblox exploiter IDs for game security and moderation. | 2026-12-02 | **29** | ZAYIF | 0 | | — |
 | [Alaqmar-morawala/Vulnerability-Analysis-of-a-Mobile-Monetization-Platform](https://github.com/Alaqmar-morawala/Vulnerability-Analysis-of-a-Mobile-Monetization-Platform) | Security analysis of a mobile offerwall app, resulting in the discovery of two chained IDORs. The primary exploit forges reward events to Tenjin's att | 2025-09-16 | **22** | ZAYIF | 2 | | — |
 | [geartt01/bonk-blocks](https://github.com/geartt01/bonk-blocks) | Multiplayer physics party game for Roblox (Luau + Rojo): server-authoritative economy, anti-exploit checks, saving, unit tests | 2026-10-29 | **22** | ZAYIF | 0 | | — |
 | [misteorecandy/New-anti-cheat-for-Roblox-games](https://github.com/misteorecandy/New-anti-cheat-for-Roblox-games) | This repository contains a new anti-cheat that disrupts Roblox exploiters. | 2026-11-22 | **21** | ZAYIF | 0 | | — |
 | [r5ibrahim/roblox-exploit-auditor](https://github.com/r5ibrahim/roblox-exploit-auditor) | Roblox Studio plugin that audits your own game for anti-cheat gaps, insecure remotes and backdoors | 2026-11-11 | **20** | ZAYIF | 1 | | — |
-| [Noizy227/New-Launcher](https://github.com/Noizy227/New-Launcher) | 🚀 Full Description (Полное описание)Maximize your gaming potential with our premium All-In-One Mod & Cheat Launcher. Designed for gamers who want tota | 2026-08-27 | **18** | ZAYIF | 0 | | — |
 | [SrInsano/NoMoreCheat](https://github.com/SrInsano/NoMoreCheat) | NoMoreCheat is a powerful anti-cheat plugin specifically designed for Minecraft servers. It serves as an essential tool in maintaining a fair and chea | 2023-05-17 | **18** | ZAYIF | 0 | | — |
 | [daddymai22/Meccha-Chameleon-Cheats](https://github.com/daddymai22/Meccha-Chameleon-Cheats) | i made my own cheats because i hate people who make humans pay for cheats for a game with no anticheat. therefore this cheat will be free and free-use | 2026-06-21 | **18** | ZAYIF | 0 | | — |
 | [xbuu/SpecterHaxx](https://github.com/xbuu/SpecterHaxx) | literally so simple to exploit this game has no anticheat at all either :joy: | 2021-12-22 | **18** | ZAYIF | 0 | | — |
-| [ArtemCyberLab/Project-Name-GameZone-From-SQLi-to-Root](https://github.com/ArtemCyberLab/Project-Name-GameZone-From-SQLi-to-Root) | To practice exploiting SQL injection, cracking password hashes, bypassing restrictions with reverse SSH tunneling, and escalating privileges to root i | 2025-04-23 | **17** | ZAYIF | 0 | | — |
 | [2dsboy/exploit-template](https://github.com/2dsboy/exploit-template) | This is a exploit template for a game called ROBLOX, it includes console bypass and retcheck bypass, the code is pretty clean | 2018-06-20 | **13** | ZAYIF | 0 | | — |
 | [Aureliustics/UWP-Detection-Bypass](https://github.com/Aureliustics/UWP-Detection-Bypass) | Used during the time Deepwoken blocked the UWP version of Roblox from joining the game to prevent exploiters. Obfuscated for security reasons. | 2023-10-09 | **13** | ZAYIF | 0 | | — |
-| [Direnta/TFAVBypass](https://github.com/Direnta/TFAVBypass) | Created by 3dsboy08. This script essentially bypasses the anti-exploit on the RBLX game: "Tales from the Valley". | 2018-06-30 | **13** | ZAYIF | 0 | | — |
-| [Frostube/reconnaissance-toolkit-for-Minecraft-server](https://github.com/Frostube/reconnaissance-toolkit-for-Minecraft-server) | Automated penetration-testing and reconnaissance toolkit for Minecraft servers—designed to uncover exposed admin panels, plugin vulnerabilities, Cloud | 2025-05-11 | **13** | ZAYIF | 0 | | — |
-| [Frostube/reconnaissance-toolkit-for-Minecraft-servers](https://github.com/Frostube/reconnaissance-toolkit-for-Minecraft-servers) | Automated penetration-testing and reconnaissance toolkit for Minecraft servers—designed to uncover exposed admin panels, plugin vulnerabilities, Cloud | 2025-05-11 | **13** | ZAYIF | 0 | | — |
 
 ## Toontown
 
@@ -3147,9 +2111,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [1mal3n/ValorantSkinChanger](https://github.com/1mal3n/ValorantSkinChanger) | Nevert detected by Vanguard | 2024-06-07 | **11** | ZAYIF | 2 | | — |
-| [JackavalancheSwift/valorant-skin-changer-2026-resp](https://github.com/JackavalancheSwift/valorant-skin-changer-2026-resp) | Unlock every Valorant skin, buddy, spray, card, and title locally with zero ban risk—client-side only, visible just to you. | 2026-10-31 | **7** | ZAYIF | 2 | | — |
-| [eewenkajw/ValorantSkinChanger](https://github.com/eewenkajw/ValorantSkinChanger) | Never been detected by Vanguard | 2024-06-16 | **7** | ZAYIF | 1 | | — |
 
 ## EverQuest
 
@@ -3230,33 +2191,21 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [hugsband/BearKingdomGuard](https://github.com/hugsband/BearKingdomGuard) | Server-side integrity checks for Valheim dedicated servers: catches imported characters, cheated or off-server gear, and non-admin world-rule changes, | 2026-09-14 | **20** | ZAYIF | 0 | | — |
 
 ## TERİM:ghost client|s0..1
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [ArdianDest/Javaw-scanner-](https://github.com/ArdianDest/Javaw-scanner-) | Minecraft Screenshare & RAM Scanner  Detect hidden cheats instantly. This tool finds deep memory inspection on javaw.exe and RAM to catch injected Gho | 2026-10-29 | **23** | ZAYIF | 1 | | — |
 | [KuryCat/GhostJoin](https://github.com/KuryCat/GhostJoin) | Minimal Python Minecraft (Java Edition) protocol client for testing anti-bot/anti-cheat systems on servers you own or are authorized to test. | 2026-07-28 | **21** | ZAYIF | 0 | | — |
-| [LabelManager/DoomsDay-Client-Premium](https://github.com/LabelManager/DoomsDay-Client-Premium) | DoomsDay Client is a elite ghost-mode utility client for Minecraft PvP, engineered for ranked combat with adaptive bypasses and a buttery-smooth HUD.  | 2026-06-27 | **17** | ZAYIF | 0 | | — |
-| [PillarLocust/DoomsDay-Client-Premium](https://github.com/PillarLocust/DoomsDay-Client-Premium) | Just so you know, doomsDay Client is a elite ghost-mode utility client for Minecraft PvP, engineered for ranked combat with adaptive bypasses and a bu | 2026-06-27 | **17** | ZAYIF | 0 | | — |
-| [RiderUncover/Rise-Client-V6](https://github.com/RiderUncover/Rise-Client-V6) | Bottom line: rise Client is a lightning-fast, ghost-mode Minecraft utility client built for legit-looking PvP and buttery 240+ FPS. 100% free, auto-up | 2026-06-27 | **17** | ZAYIF | 0 | | — |
 | [krishnamittal0409-commits/GhostTrace-Release](https://github.com/krishnamittal0409-commits/GhostTrace-Release) | GhostTrace Public Distribution - Client Mod & Payload Inspector Anti-Cheat for Minecraft 1.20 - 26.x (Multi-Java Releases) | 2026-11-20 | **17** | ZAYIF | 0 | | — |
-| [discordmod400pounds/Hydrogen-1.12.2-ghost-client](https://github.com/discordmod400pounds/Hydrogen-1.12.2-ghost-client) | This is an open-source 1.12.2 ghost client for Minecraft. It's a reliable client with good bypasses for servers like Cubecraft, Minemalia, and HylexMC | 2023-03-06 | **4** | ZAYIF | 1 | | — |
-| [discordmod400pounds/Nullclient-minecraft-](https://github.com/discordmod400pounds/Nullclient-minecraft-) | The MC ghost client is very good as it bypasses many screen shares and is not detectable. | 2023-03-12 | **4** | ZAYIF | 1 | | — |
 | [margaretmilot36004115132/Voil-Client](https://github.com/margaretmilot36004115132/Voil-Client) | Voil Client - A Minecraft 1.21.1 Ghost Hybrid Grim Bypass Enhancement Tool Free in 2026 | 2026-04-18 | **4** | ZAYIF | 0 | | — |
 | [pazlomonte60469338671/Exodar-Client](https://github.com/pazlomonte60469338671/Exodar-Client) | Exodar Client - A Minecraft 1.8.9 Injectable Ghost Enhancement Polar Bypass Tool Free in 2026 | 2026-04-18 | **4** | ZAYIF | 0 | | — |
-| [GrandWindWedge/Vape-V4-Client-Release](https://github.com/GrandWindWedge/Vape-V4-Client-Release) | Honestly, vape V4 is the next-gen Minecraft PvP utility client built for crystal, bedwars, and practice servers — featuring the Spectre injection core | 2026-06-27 | **1** | ZAYIF | 0 | | — |
 | [kodekarex/BloodDLC-1.21.8](https://github.com/kodekarex/BloodDLC-1.21.8) | Ghost fabric visuals/client for 1.21.8 version minecraft - bypass aim ( v2 version ) | 2026-03-03 | **1** | ZAYIF | 0 | | — |
-| [urchsold126/Astro-Client-Minecraft-1.8.9-Free-Download---Legit-Ghost-PvP-Utility](https://github.com/urchsold126/Astro-Client-Minecraft-1.8.9-Free-Download---Legit-Ghost-PvP-Utility) | Astro Client Minecraft 1.8.9 Free Download - Legit ghost PvP client with smooth autoclicker, aim assist, and server bypass. | 2025-05-23 | **1** | ZAYIF | 0 | | — |
 
 ## TERİM:rbx-executor|indie
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [aauuzy/XenoDLLRE](https://github.com/aauuzy/XenoDLLRE) | Static reverse engineering of the Xeno Roblox executor (v1.3.65): attach and execution architecture, resource decryption, localhost protocol, and dete | 2026-11-10 | **19** | ZAYIF | 1 | | — |
-| [waterbottlewhale/NebulaX-Bypassi](https://github.com/waterbottlewhale/NebulaX-Bypassi) | NebulaX Bypassi is a cool extenstion that you guessed it works with my roblox executor NebulaX this finds any instance of you executing and removes it | 2024-12-18 | **17** | ZAYIF | 0 | | — |
-| [mocasus/morvo](https://github.com/mocasus/morvo) | ⚡ Morvo — Custom Android Roblox Executor built from scratch. ARM64 native injection, Luau VM manipulation, Hyperion bypass. | 2026-07-20 | **3** | ZAYIF | 3 | | — |
 
 ## Warframe
 
@@ -3275,7 +2224,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [CheatoOfficial/mutanterainbow](https://github.com/CheatoOfficial/mutanterainbow) | meme hwid spoofer driver. If you need an undetected HWID spoofer use Cheato Spoofer @ https://chea.to | 2024-11-23 | **38** | ORTA | 48 | | — |
 | [b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail](https://github.com/b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail) | Redacted research on Thunderbolt PCIe DMA bypass via firmware spoofing and commodity adapters. Privately disclosed to Riot Games (HackerOne #35330606) | 2026-04-11 | **37** | ORTA | 36 | | — |
 | [thankfultrai/Zenless-Zone-Zero-Mod-Stamina-Bypass](https://github.com/thankfultrai/Zenless-Zone-Zero-Mod-Stamina-Bypass) | Zenless Zone Zero Stamina Bypass and Master Tape Spoof - never run out of battery and spoof tape count for unlimited pulls on Windows. | 2026-10-15 | **14** | ZAYIF | 10 | | — |
-| [propellerhead410/Intercept53](https://github.com/propellerhead410/Intercept53) | Intercept53 is a Burp Suite extension that runs a built-in DNS spoofing server, redirecting all DNS queries to a user-defined IP. It’s especially usef | 2025-09-08 | **7** | ZAYIF | 10 | | — |
 
 ## ML:farmbot|s0..1
 
@@ -3289,35 +2237,10 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [CheatoOfficial/mutanterainbow](https://github.com/CheatoOfficial/mutanterainbow) | meme hwid spoofer driver. If you need an undetected HWID spoofer use Cheato Spoofer @ https://chea.to | 2024-11-23 | **38** | ORTA | 48 | | — |
 | [secretcollaps/valorant-spoofer-2026](https://github.com/secretcollaps/valorant-spoofer-2026) | Valorant HWID spoofer — bypass hardware ban and play on any banned machine. | 2026-12-03 | **32** | ORTA | 0 | | — |
 | [ferristotle/hwid-spoofer](https://github.com/ferristotle/hwid-spoofer) | HWID Spoofer initially built for the popular client-side minecraft anticheat BAC (Badlion Anti-Cheat) | 2023-05-09 | **28** | ZAYIF | 11 | | — |
-| [LTSF/HWID-SPOOFER-](https://github.com/LTSF/HWID-SPOOFER-) |  | 2024-07-28 | **26** | ZAYIF | 2 | | — |
-| [RitaChloe/Fazr-Hwid-Spoofer](https://github.com/RitaChloe/Fazr-Hwid-Spoofer) |  | 2024-09-25 | **23** | ZAYIF | 0 | | — |
 | [martmarshall193/valorant-spoofer-2026](https://github.com/martmarshall193/valorant-spoofer-2026) | Valorant HWID spoofer — bypass hardware ban and play on any banned machine. | 2026-09-02 | **20** | ZAYIF | 0 | | — |
 | [Ezofficial09/HWID-Spoofy-full-V-2-](https://github.com/Ezofficial09/HWID-Spoofy-full-V-2-) | Fortnite Anti-cheat Bruteforcer, HWID Spoofer, Cleaner, Hardware Serials checker, Cheat x2, FOV Changer | 2024-03-31 | **19** | ZAYIF | 1 | | — |
-| [BytePalace11/hwid-spoofer-unban](https://github.com/BytePalace11/hwid-spoofer-unban) | hwid-spoofer-unban ( EasyAntiCheat / BattlEye / ACE / Riot Vanguard) | 2026-12-02 | **18** | ZAYIF | 0 | | — |
 | [tavaressxmateus-dotcom/Sync-Spoofer-Anti-Cheat](https://github.com/tavaressxmateus-dotcom/Sync-Spoofer-Anti-Cheat) | Best Free One-Click HWID Spoofer Solution \| Works with 28+ Games \| No Windows Reinstall Needed | 2026-11-25 | **17** | ZAYIF | 0 | | — |
-| [elsserrdg/The-Void](https://github.com/elsserrdg/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-11-22 | **8** | ZAYIF | 2 | | — |
-| [PRIMEAungHtetKyaw/Hwid-Spoofer-For-Fortnite](https://github.com/PRIMEAungHtetKyaw/Hwid-Spoofer-For-Fortnite) |  | 2024-08-28 | **6** | ZAYIF | 1 | | — |
-| [ainterrys/The-Void](https://github.com/ainterrys/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-11-15 | **6** | ZAYIF | 1 | | — |
-| [archcalls/FiveM-Server-Unban](https://github.com/archcalls/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-15 | **6** | ZAYIF | 1 | | — |
-| [archrace/FiveM-Server-Unban](https://github.com/archrace/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-23 | **6** | ZAYIF | 1 | | — |
-| [cannyelly/FiveM-Server-Unban](https://github.com/cannyelly/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-12 | **6** | ZAYIF | 1 | | — |
-| [chamysooel/FiveM-Server-Unban](https://github.com/chamysooel/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-07 | **6** | ZAYIF | 1 | | — |
-| [citystright/FiveM-Server-Unban](https://github.com/citystright/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-12-07 | **6** | ZAYIF | 1 | | — |
-| [conyessu/Silentum-Spoofer](https://github.com/conyessu/Silentum-Spoofer) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-16 | **6** | ZAYIF | 1 | | — |
-| [darnetts/FiveM-Server-Unban](https://github.com/darnetts/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-29 | **6** | ZAYIF | 1 | | — |
-| [derriyes/FiveM-Server-Unban](https://github.com/derriyes/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-19 | **6** | ZAYIF | 1 | | — |
-| [halphdss/Silentum-Spoofer](https://github.com/halphdss/Silentum-Spoofer) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-12-02 | **6** | ZAYIF | 1 | | — |
-| [hollyshame/FiveM-Server-Unban](https://github.com/hollyshame/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-05 | **6** | ZAYIF | 1 | | — |
-| [lanferry/FiveM-Server-Unban](https://github.com/lanferry/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-01 | **6** | ZAYIF | 1 | | — |
-| [magycless/FiveM-Server-Unban](https://github.com/magycless/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-14 | **6** | ZAYIF | 1 | | — |
-| [minnelss/The-Void](https://github.com/minnelss/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-12-01 | **6** | ZAYIF | 1 | | — |
-| [remmilye/FiveM-Server-Unban](https://github.com/remmilye/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-28 | **6** | ZAYIF | 1 | | — |
-| [roackymmly/Silentum-Spoofer](https://github.com/roackymmly/Silentum-Spoofer) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-23 | **6** | ZAYIF | 1 | | — |
-| [roverles/FiveM-Server-Unban](https://github.com/roverles/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-08 | **6** | ZAYIF | 1 | | — |
-| [selliters/FiveM-Server-Unban](https://github.com/selliters/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-10-21 | **6** | ZAYIF | 1 | | — |
-| [wakkaflipps/FiveM-Server-Unban](https://github.com/wakkaflipps/FiveM-Server-Unban) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-09-30 | **6** | ZAYIF | 1 | | — |
 | [Mortarlunafigure/hwid-spoofer](https://github.com/Mortarlunafigure/hwid-spoofer) | Hardware ID Spoofer Free for Windows 11 - Local workstation deployment package with pre-configured environment to bypass hardware... | 2026-06-22 | **5** | ZAYIF | 0 | | — |
-| [BoyKisserCentral/TarkovLauncherBypass](https://github.com/BoyKisserCentral/TarkovLauncherBypass) | Tarkov launcher hwid spoofer, ac disabler and injector. | 2026-04-08 | **1** | ZAYIF | 0 | | — |
 
 ## ML:打金|s0..1
 
@@ -3337,10 +2260,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [McDaived/BFV-EPS-WITH-INJECTOR](https://github.com/McDaived/BFV-EPS-WITH-INJECTOR) | just i improved this overlay i'm not change copyright the programmer, with new feature , Super AntiBan , FairFight screenshot bypass | 2023-08-26 | **37** | ORTA | 3 | | — |
 | [Nyu-x/valorant-injector-2026](https://github.com/Nyu-x/valorant-injector-2026) | Inject undetected cheat DLLs into Valorant with kernel-level bypass for Vanguard protection. | 2026-10-14 | **28** | ZAYIF | 2 | | — |
 | [Thorioum/Charon](https://github.com/Thorioum/Charon) | A Manual Map DLL Injector for Roblox. Most probably detected. Features absolutely no smart bypasses and your dll threads will probably cease to functi | 2025-06-01 | **26** | ZAYIF | 4 | | — |
-| [mobbtc/inject-earlybird](https://github.com/mobbtc/inject-earlybird) | Windows DLL implementing Early Bird APC shellcode injection with indirect syscalls, runtime API resolution, and x64 assembly. | 2026-11-21 | **6** | ZAYIF | 3 | | — |
-| [66hh/ChecksumBypass-Genshin](https://github.com/66hh/ChecksumBypass-Genshin) | Injectable DLL of https://github.com/Taiga74164/ChecksumBypass-GenshinImpact | 2022-09-16 | **4** | ZAYIF | 3 | | — |
-| [B1Nii/Roblox-DACInjector](https://github.com/B1Nii/Roblox-DACInjector) | Roblox DAC bypassed DLL injector. C# and C++. | 2022-02-25 | **3** | ZAYIF | 3 | | — |
-| [Neaxic/VAC-INJECTOR](https://github.com/Neaxic/VAC-INJECTOR) | A cpp program that loads and injects DLL's downloaded from the web.. Bypasses VAC | 2021-09-04 | **3** | ZAYIF | 3 | | — |
 | [sumitverma02/BetterRenderDragon-v26.3x](https://github.com/sumitverma02/BetterRenderDragon-v26.3x) | # BetterRenderDragon - MC 1.26.45 🚀 Bypass RenderDragon to use custom shaders on Minecraft Bedrock 1.26.45! Manually compiled from source for 100% saf | 2026-09-04 | **3** | ZAYIF | 3 | | — |
 
 ## Legend of Mir
@@ -3361,19 +2280,13 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [kxdrsrt/OdinGuard](https://github.com/kxdrsrt/OdinGuard) | Open-source, modular anti-cheat for Ragnarok Online servers (rAthena): guard DLL, server module, Studio (Rust/Tauri) for signed per-server releases | 2026-11-30 | **40** | ORTA | 1 | | — |
 | [LRAQI70/-slowloris](https://github.com/LRAQI70/-slowloris) | #!/usr/bin/perl -w use strict; use IO::Socket::INET; use IO::Socket::SSL; use Getopt::Long; use Config;  $SIG{'PIPE'} = 'IGNORE';    #Ignore broken pi | 2016-07-28 | **33** | ZAYIF | 4 | | — |
 | [RhyzN/killers.cc-private-legitbot-fix-ragebotbroken-](https://github.com/RhyzN/killers.cc-private-legitbot-fix-ragebotbroken-) | this is what has already been leaked in the past, a paste that is messy and very unorganised that i decided to work on and couldn't take no as an answ | 2020-01-06 | **33** | ZAYIF | 2 | | — |
-| [Adiru3/BlackOut-DDoS-Script](https://github.com/Adiru3/BlackOut-DDoS-Script) | Legacy educational code for L3/L4/L7 DDoS research, IoT/SOCKS5 proxy scanning, BitTorrent/DHT, QUIC & vulnerability scanners. Published AS-IS for secu | 2026-01-28 | **24** | ZAYIF | 4 | | — |
 | [Rerokron/Rerokron](https://github.com/Rerokron/Rerokron) | Rerokron is Roblox Game Client AntiCheat that ban hacker in your game, wanna try it? | 2026-09-20 | **24** | ZAYIF | 0 | | — |
 | [ROkfia/Roblox](https://github.com/ROkfia/Roblox) |  | 2024-04-07 | **22** | ZAYIF | 2 | | — |
 | [itzarchy/Rokarate-Anti-Cheat-Bypass](https://github.com/itzarchy/Rokarate-Anti-Cheat-Bypass) | Script hub | 2026-03-13 | **19** | ZAYIF | 1 | | — |
 | [zbdpay/anticheat-example-server](https://github.com/zbdpay/anticheat-example-server) | A node js server to host on heroku for use with the game dev security tutorial | 2023-09-08 | **19** | ZAYIF | 1 | | — |
-| [fixedbyreboot/CVE-2026-11800-POC](https://github.com/fixedbyreboot/CVE-2026-11800-POC) | POC for CVE-2026-11800 - JWT algorithm confusion in Keycloak identity brokering: the IdP RSA public key DER bytes are accepted as an HMAC secret, mint | 2026-11-10 | **18** | ZAYIF | 1 | | — |
-| [FariNoveri/flappy-bird-adventure](https://github.com/FariNoveri/flappy-bird-adventure) | Game Flappy Bird klasik dengan UI modern berbahasa Indonesia. Fitur: 4 karakter pilihan (burung, pesawat, roket, lebah), sistem skor terenkripsi, peng | 2025-06-11 | **17** | ZAYIF | 0 | | — |
 | [Nikhil3505/multiplayer-pictionary-game](https://github.com/Nikhil3505/multiplayer-pictionary-game) | Real-time multiplayer drawing & guessing game with instant vector sync, turns, anti-cheat, audio synthesis, stroke replay, and collaborative music str | 2026-10-11 | **17** | ZAYIF | 0 | | — |
-| [ShaheemJ/MTTypeTestingGame](https://github.com/ShaheemJ/MTTypeTestingGame) | Real-time terminal typing-speed game in C: a multithreaded sockets server handles dozens of players concurrently, streams keystrokes for live WPM/accu | 2025-05-17 | **17** | ZAYIF | 0 | | — |
 | [roketteere/dominocontranpas](https://github.com/roketteere/dominocontranpas) | Puerto Rican online dominó game with a Tanpas (steal) anti-cheat mechanic. Mobile-first PWA, shared TypeScript rule engine, server-authoritative gamep | 2026-05-22 | **17** | ZAYIF | 0 | | — |
 | [DoingFedTime/PyTyper](https://github.com/DoingFedTime/PyTyper) | Pastes clipboard content as keystrokes. Bypasses paste blocks on forms, remote desktops, and locked inputs. | 2026-11-23 | **14** | GÜRÜLTÜ/İLGİSİZ | 19 | | — |
-| [Ocherokee/semantic-intent-scanner](https://github.com/Ocherokee/semantic-intent-scanner) | Semantic intent evaluation for agentic systems. Detects instruction-layer risks including authority laundering, consent bypass, concealed execution, a | 2026-10-10 | **6** | ZAYIF | 1 | | — |
-| [rtCarl/ultraviolet](https://github.com/rtCarl/ultraviolet) | 🛠️ Build a RISC-native architecture combining RISC-V/ARM CPUs and CUDA GPUs on OpenBSD for a streamlined, secure, and efficient computing experience. | 2026-10-13 | **4** | ZAYIF | 0 | | — |
 
 ## TERİM:trainer|indie
 
@@ -3401,7 +2314,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [ParakeetSilos/dbd-fog-helper](https://github.com/ParakeetSilos/dbd-fog-helper) | 🎭 Dead by Daylight Hack 2026 - undetected cheat for Windows 10/11. Survivor/Killer ESP, Aimbot, Auto Skillcheck, Infinite Bloodpoints, Perk & Skin Unl | 2026-11-12 | **42** | ORTA | 5 | | — |
 | [ParakeetSilos/eft-tarkov-raid-helper](https://github.com/ParakeetSilos/eft-tarkov-raid-helper) | 🎯 Escape from Tarkov Hack 2026 - undetected cheat for Windows 10/11. Player/Skeleton/Loot/Extraction/Container ESP, Aimbot, No Recoil, BattlEye Bypass | 2026-11-12 | **42** | ORTA | 5 | | — |
-| [jsonmeister/color-aimbot](https://github.com/jsonmeister/color-aimbot) | High-performance hybrid computer vision color aim assistant with Electron control plane and C++ backend for kernel-based anticheats like Vanguard etc. | 2025-12-26 | **38** | ORTA | 8 | | — |
 | [tjshtqwq/TTKDAAClient](https://github.com/tjshtqwq/TTKDAAClient) | Tatako deep-learning anti aimbot project anticheat-system, open-source. | 2026-08-08 | **38** | ZAYIF | 7 | | — |
 | [McDaived/BFV-EPS-WITH-INJECTOR](https://github.com/McDaived/BFV-EPS-WITH-INJECTOR) | just i improved this overlay i'm not change copyright the programmer, with new feature , Super AntiBan , FairFight screenshot bypass | 2023-08-26 | **37** | ORTA | 3 | | — |
 | [MetalBudgieSparks/IdentityV](https://github.com/MetalBudgieSparks/IdentityV) | 🌙 Identity V Hack 2026 — undetected Identity V cheat for Windows 10/11. Survivor ESP, Hunter ESP with terror radius, Cipher Machine ESP, Aimbot, Silen | 2026-09-28 | **37** | ORTA | 5 | | — |
@@ -3409,7 +2321,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [1atharvad/DBD-ESP-Wallhack-2026-GitHub](https://github.com/1atharvad/DBD-ESP-Wallhack-2026-GitHub) | Unlock the full potential with Dbd Esp. This cheat provides ESP, aimbot, and more, all while remaining completely invisible to anti-cheat systems. Dow | 2026-07-15 | **36** | ORTA | 5 | | — |
 | [h2ass3l/memenite](https://github.com/h2ass3l/memenite) | memenite - Fortnite Anti-cheat Bruteforcer, HWID Spoofer, Cleaner, Hardware Serials checker, Aimbot/ESP Cheat, FOV Changer | 2024-03-28 | **36** | ORTA | 2 | | — |
 | [Master-Dream404/Cidia-Rust-Cheat](https://github.com/Master-Dream404/Cidia-Rust-Cheat) | External Rust cheat with aimbot, ESP, and much more. kernel-level bypass. Uses driver communication and ImGui overlay for stealth and performance. | 2025-06-21 | **35** | ZAYIF | 5 | | — |
-| [fcancelog/Escape-from-Tarkov-External-Esp-Aimbot-Hack-Cheat-1](https://github.com/fcancelog/Escape-from-Tarkov-External-Esp-Aimbot-Hack-Cheat-1) | Escape From Tarkov Unity Files. The textures from the .manifest and .bundle files were edited. There are some methods that allow the user to bypass th | 2022-08-27 | **34** | ORTA | 8 | | — |
 | [Jahsehonfroy12/World-of-Warships-Full](https://github.com/Jahsehonfroy12/World-of-Warships-Full) | World of Warships Hack 2025  v12.05 \| Aimbot ESP Torpedo Prediction Radar Silent Aim No Dispersion \| WoWS Cheat PC Undetected Wargaming Bypass Decem | 2025-12-05 | **33** | ZAYIF | 3 | | — |
 | [Mineralized/Krunker-Aimbot](https://github.com/Mineralized/Krunker-Aimbot) | // ==UserScript== // @name         Krunker Powered WheelChair // @namespace    https://github.com/hrt // @version      1.8.8 // @description  WheelCha | 2019-11-10 | **33** | ZAYIF | 2 | | — |
 | [sha3lan1608/STALCRAFT-X](https://github.com/sha3lan1608/STALCRAFT-X) | STALCRAFT: X Hack 2025  \| ESP Player Mutant Detection \| Perfect Aimbot No Recoil \| Unlimited Rubles Resources \| Artifact Loot ESP \| Anti-Cheat By | 2025-12-05 | **33** | ORTA | 2 | | — |
@@ -3449,47 +2360,34 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [TryHackX/Basic-Extended](https://github.com/TryHackX/Basic-Extended) | All-in-one ScriptCore 3 script for Soldat 2.8.2 servers (Soldat 1.7.1): health HUD, BF3 regeneration, damage numbers, limited ammo, radar, admin tools | 2026-10-19 | **36** | ZAYIF | 0 | | — |
 | [0xP1ckles/Game-Hacking-and-AntiCheat-Research](https://github.com/0xP1ckles/Game-Hacking-and-AntiCheat-Research) | Personal research and learning project focused on Game Hacking, Reverse Engineering, Memory Analysis, and Anti-Cheat Security. Projeto pessoal de inve | 2026-11-22 | **35** | ZAYIF | 0 | | — |
 | [IntellectSavage/pc-resp-gaming-windows-compatibility](https://github.com/IntellectSavage/pc-resp-gaming-windows-compatibility) | PC gaming compatibility resources for Windows 10 and Windows 11, including TPM 2.0, Secure Boot, anti-cheat compatibility, and troubleshooting guides. | 2026-12-02 | **34** | ORTA | 52 | | — |
-| [Quantumkrakengrid/WarDogs-Optimizer-respocket](https://github.com/Quantumkrakengrid/WarDogs-Optimizer-respocket) | Windows-level FPS optimizer tuned for War Dogs — process priority tuning, background service management, GPU power profile adjustment, and real-time f | 2026-12-02 | **34** | ORTA | 40 | | — |
 | [EinsPommes/SentinelX-FiveM-AntiCheat](https://github.com/EinsPommes/SentinelX-FiveM-AntiCheat) | SentinelX is a comprehensive anti-cheat system designed for FiveM servers. It provides robust protection against various types of cheats and exploits  | 2025-12-12 | **33** | ZAYIF | 2 | | — |
 | [SFRDevelopment/sot-eac-kernel-bypass](https://github.com/SFRDevelopment/sot-eac-kernel-bypass) | Kernel-mode driver for Sea of Thieves that manually maps DLLs into the game process while fully bypassing Easy Anti-Cheat. Uses PTE NX-bit manipulatio | 2026-02-21 | **33** | ZAYIF | 13 | | — |
 | [hieu9955/fafasfasasf](https://github.com/hieu9955/fafasfasasf) | local ScreenGui = Instance.new("ScreenGui") local Frame = Instance.new("Frame") local Frame_2 = Instance.new("Frame") local TextLabel = Instance.new(" | 2021-05-09 | **33** | ZAYIF | 0 | | — |
 | [tosonjennyu1/GenshinImpactCheats](https://github.com/tosonjennyu1/GenshinImpactCheats) | Welcome to the official repository for Genshin Impact hacks and modifications. This repository contains the latest tools and scripts to enhance your g | 2025-02-20 | **33** | ZAYIF | 4 | | — |
 | [fa899/AntiCheat-Bypass-Da-Games](https://github.com/fa899/AntiCheat-Bypass-Da-Games) |  | 2022-01-18 | **32** | ZAYIF | 0 | | — |
 | [yenil140/AntiCheatBypassForPopularGames](https://github.com/yenil140/AntiCheatBypassForPopularGames) |  | 2022-06-19 | **32** | ZAYIF | 0 | | — |
-| [JornadFinks/PUBG-HACK-2025](https://github.com/JornadFinks/PUBG-HACK-2025) | PUBG Hack 2025 is a powerful cheat featuring Aimbot, ESP, No Recoil, and more for complete domination in the game. It includes anti-cheat bypass, a cu | 2025-02-12 | **31** | ORTA | 0 | | — |
-| [dynex-studios/Anti-Cheat_exploiter-Ids](https://github.com/dynex-studios/Anti-Cheat_exploiter-Ids) | An open-source database of verified Roblox exploiter IDs for game security and moderation. | 2026-12-02 | **29** | ZAYIF | 0 | | — |
 | [xidenlz/Screenshot-Detection-Bypass](https://github.com/xidenlz/Screenshot-Detection-Bypass) | This repository provides a simple project demonstrating how to hook BitBlt from gdi32.dll to capture clean screenshots of game windows. BitBlt is cruc | 2026-06-23 | **29** | ZAYIF | 45 | | — |
 | [Electrochemical-fightingcock8323/multi-theft-auto-menu](https://github.com/Electrochemical-fightingcock8323/multi-theft-auto-menu) | Elevate your MTA server with custom vehicles, weapons, maps, game modes, admin tools, and anti-cheat – free and updated for 2026. | 2026-10-13 | **28** | ZAYIF | 0 | | — |
 | [NexusAKM/Genshin-Lite-Launcher](https://github.com/NexusAKM/Genshin-Lite-Launcher) | Genshin-Lite-Launcher is an open-source, Windows-only launcher that helps low-end and budget PCs run Genshin Impact more smoothly by managing resoluti | 2025-12-20 | **28** | ZAYIF | 1 | | — |
-| [d3adwolf/rustlegacy](https://github.com/d3adwolf/rustlegacy) | A site for downloading the legacy version of the Rust game, as well as additional files for games, such as anti-cheats and other things. | 2024-05-29 | **28** | ZAYIF | 18 | | — |
 | [MatheusSw/GamersClub-Allow-handle](https://github.com/MatheusSw/GamersClub-Allow-handle) | With this you can open handles to Counter-Strike: Global Offensive with the GamersClub anti-cheat running. | 2019-02-12 | **27** | ZAYIF | 2 | | — |
-| [uroviceul-ai/New-local-ai-aimbot-compatible-with-any-game-CS2-Valorant-etc.-RecorderX](https://github.com/uroviceul-ai/New-local-ai-aimbot-compatible-with-any-game-CS2-Valorant-etc.-RecorderX) | Revolutionary cybernetic module for all shooters. The neural network detects targets in real-time, self-learns, and auto-aims with zero latency. The R | 2026-07-26 | **27** | ZAYIF | 1 | | — |
 | [Ev3nt/EasyPeasy-Bypass](https://github.com/Ev3nt/EasyPeasy-Bypass) | A simple bypass of Genshin anti-cheat. Just run it after starting the game. | 2023-02-21 | **26** | ZAYIF | 13 | | — |
-| [Team-Ikigami/Ascendance](https://github.com/Team-Ikigami/Ascendance) | Developed by DuckEater54 and their team. Skills, gameplay, game length, achievements, anti-cheats and more. | 2022-07-14 | **26** | ZAYIF | 1 | | — |
 | [KBzzi/HoYoKBreaker](https://github.com/KBzzi/HoYoKBreaker) | HoYoKBreaker Simply bypass Genshin Impact game anti cheating, so that you can use CE 、3dmigoto and other software | 2023-12-24 | **25** | ZAYIF | 7 | | — |
 | [bad-antics/rce-shield](https://github.com/bad-antics/rce-shield) | 🛡️ RCE Shield — Remote Code Execution hardening toolkit for PC gamers. Scans game launchers, anti-cheat, mods, overlays, peripherals & network for vul | 2026-02-22 | **25** | ZAYIF | 6 | | — |
 | [elliott-diy/DontTrustTitles](https://github.com/elliott-diy/DontTrustTitles) | POC showing how browser tab titles can trigger game anti-cheat detections by spoofing debugger names via document.title | 2026-05-05 | **25** | ZAYIF | 5 | | — |
-| [GianniBart/BanMod](https://github.com/GianniBart/BanMod) | An Among Us mod that prevents disruptive players from rejoining and adds several features, including a discreet anti-cheat system, new roles, and new  | 2026-11-26 | **24** | ZAYIF | 8 | | — |
 | [ZionAtopRain/pc-resp-gaming-windows-compatibility](https://github.com/ZionAtopRain/pc-resp-gaming-windows-compatibility) | PC gaming compatibility resources for Windows 10 and Windows 11, including TPM 2.0, Secure Boot, anti-cheat compatibility, and troubleshooting guides. | 2026-11-05 | **24** | ZAYIF | 5 | | — |
 | [gmh5225/Honkai-StarRail-ACE-B](https://github.com/gmh5225/Honkai-StarRail-ACE-B) | This repository provides code and instructions for bypassing the anti-cheat system in Honkai Star Rail game, allowing players to access previously res | 2023-04-27 | **24** | ZAYIF | 13 | | — |
 | [rvoidex7/CrawlCipher](https://github.com/rvoidex7/CrawlCipher) | A terminal-based game with provably fair mechanics — trustless sessions, on-chain stats, and anti-cheat via Stellar block hash entropy. Built with Rus | 2026-08-28 | **24** | ZAYIF | 5 | | — |
 | [s2c52/CrosTem](https://github.com/s2c52/CrosTem) | See if a Steam game runs on your Mac — CrossOver ratings, AppleGamingWiki status and anti-cheat info, right on the store. Chromium MV3 extension, 30 l | 2026-08-13 | **24** | ZAYIF | 6 | | — |
 | [samgeorg777/nahimic-game-crash-fix](https://github.com/samgeorg777/nahimic-game-crash-fix) | One-click fix for Valorant and Anti-Cheat game crashes (0xc0000005) caused by Nahimic Audio DLL injection. | 2026-09-25 | **24** | ZAYIF | 12 | | — |
-| [PhillRblx/RobloxAnti-Cheat](https://github.com/PhillRblx/RobloxAnti-Cheat) | This plugin allows your roblox game to be protected from any hackers with a number of different configurations, It is easy to setup and is Open-Source | 2022-07-18 | **23** | ZAYIF | 1 | | — |
-| [Rydersel/StudyOnAnticheats](https://github.com/Rydersel/StudyOnAnticheats) | A Study of Video Game Anti-cheats focusing mainly on the game Rust | 2021-03-25 | **23** | ZAYIF | 3 | | — |
 | [Sophia-Thickums/anticheat-cost](https://github.com/Sophia-Thickums/anticheat-cost) | Measure what an anti-cheat service costs a Linux gaming box — and prove the instrument before you believe its numbers. Rust, zero dependencies. | 2026-10-23 | **23** | ZAYIF | 0 | | — |
 | [htoklu/oyunPerformans](https://github.com/htoklu/oyunPerformans) | AI-powered Windows optimizer that reduces system, input, and network latency using only supported OS settings. Analyzes hardware first, rates each twe | 2026-07-26 | **23** | ZAYIF | 1 | | — |
 | [justdoai7080/ai-rock-paper-scissors](https://github.com/justdoai7080/ai-rock-paper-scissors) | AI Rock Paper Scissors with anti-cheat protection, supporting Claude Code, OpenClaw Hermes, and skills installation. How to Play? 1,Tell Openclaw Or H | 2026-04-29 | **23** | ZAYIF | 1 | | — |
 | [maumoya/boredom-blaster-v2](https://github.com/maumoya/boredom-blaster-v2) | A fast, neon space shooter for the browser: bosses, power-ups and anti-cheat global scores. Plain JavaScript and canvas, no engine. | 2026-12-05 | **23** | ZAYIF | 2 | | — |
 | [Glory42/RigCheck](https://github.com/Glory42/RigCheck) | Is your Linux rig a gusher or a dry well? Drill-tests your PC against every Steam game: specs, Proton, anti-cheat, the lot. Local-first: no telemetry, | 2026-11-26 | **22** | ZAYIF | 1 | | — |
 | [HackerTyper2311/dino-game-anticheat](https://github.com/HackerTyper2311/dino-game-anticheat) | Chrome dino game with Node backend and per-request randomized anti-cheat | 2026-07-23 | **22** | ZAYIF | 0 | | — |
-| [Shadow-46/adaptive-boss-arena](https://github.com/Shadow-46/adaptive-boss-arena) | A single-encounter Unity 6 action game: one boss that statistically profiles your habits and counter-adapts — without ever cheating. Built entirely fr | 2026-11-24 | **22** | ZAYIF | 1 | | — |
-| [adrc4-ua/Fortnite-Chest-Tracker](https://github.com/adrc4-ua/Fortnite-Chest-Tracker) | Free open-source Windows tracker & in-game overlay for Fortnite. Tracks chests, weekly treasures & stats via local replays. 100% anti-cheat safe. · Tr | 2026-11-25 | **22** | ZAYIF | 1 | | — |
 | [davidfirdaus08/df-links-games](https://github.com/davidfirdaus08/df-links-games) | Free online game portal playable directly in the browser. No download, no login. Features Color Rush, Tap Rush, Aetherun (fantasy RPG), and Veyndao (3 | 2026-08-20 | **22** | ZAYIF | 1 | | — |
 | [impumpy123/gameing-anti-cheat](https://github.com/impumpy123/gameing-anti-cheat) | gaming anti cheat is the best anti cheat out their | 2022-10-13 | **22** | ZAYIF | 1 | | — |
-| [jh2g/ArcHive-Inc](https://github.com/jh2g/ArcHive-Inc) | Official repository for ArcHive Inc - a game studio building polished multiplayer experiences. Currently focused on our flagship Roblox title with cus | 2026-12-04 | **22** | ZAYIF | 1 | | — |
 | [subdued-pastel4710/valorant-vanguard-bypass-2026](https://github.com/subdued-pastel4710/valorant-vanguard-bypass-2026) | Bypass Valorant's Vanguard anti-cheat to load unsigned drivers and DLLs, with a module whitelist manager and HVCI-compatible mode. | 2026-10-12 | **22** | ZAYIF | 0 | | — |
-| [CrimsonCrystal13/hwid-reset-tool](https://github.com/CrimsonCrystal13/hwid-reset-tool) | HWID spoofer + TempSpoofer loader: resets hardware IDs, clears trace logs, bypasses HWID bans for game anti-cheats. | 2026-11-10 | **21** | ZAYIF | 0 | | — |
 | [DaiViet-vn2/Roblox-Anti-Cheat-Dai-Viet](https://github.com/DaiViet-vn2/Roblox-Anti-Cheat-Dai-Viet) | A lua code to detect fly, tp, speed,... hacks in your game | 2025-06-29 | **21** | ZAYIF | 0 | | — |
 | [ExamV1/Sandhurst-Military-Academy-Script](https://github.com/ExamV1/Sandhurst-Military-Academy-Script) | This is a script for the roblox game Sandhurst Military Academy By \|BA\| British Army, with a bypass anti cheat! | 2024-06-30 | **21** | ZAYIF | 5 | | — |
 | [SinanCakar/asa-log-agent](https://github.com/SinanCakar/asa-log-agent) | Anti-cheat-safe screen-OCR agent that reads the ARK: Survival Ascended in-game tribe log and forwards events to a Discord bot over HTTPS. | 2026-06-20 | **21** | ZAYIF | 0 | | — |
@@ -3499,52 +2397,34 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [misteorecandy/New-anti-cheat-for-Roblox-games](https://github.com/misteorecandy/New-anti-cheat-for-Roblox-games) | This repository contains a new anti-cheat that disrupts Roblox exploiters. | 2026-11-22 | **21** | ZAYIF | 0 | | — |
 | [multiplayeragent/chompchomp-io](https://github.com/multiplayeragent/chompchomp-io) | Multiplayer snake .io browser game with guns, server-authoritative anti-cheat, logins, saved stats and leaderboards. Built with Claude Code + Multipla | 2026-11-04 | **21** | ZAYIF | 0 | | — |
 | [nulli83/Mj-lnir](https://github.com/nulli83/Mj-lnir) | Built in Rust and C++, Mjölnir is a powerful anti-cheat system designed with robust memory monitoring and lightning-fast detection to instantly crush  | 2026-08-10 | **21** | ZAYIF | 0 | | — |
-| [shubaomi/timehacker](https://github.com/shubaomi/timehacker) | Time Hacker is a mobile-first timing game: stop the chamber at exactly `10.000` seconds, or discover one of 20 hidden rituals that transparently slow  | 2026-10-10 | **21** | ZAYIF | 0 | | — |
 | [CostinCJ/TunesLayer](https://github.com/CostinCJ/TunesLayer) | Gaming music overlay for Windows — anti-cheat-safe, zero-login media control (Spotify, Apple Music, YouTube Music & more) with global hotkeys, themes, | 2026-09-28 | **20** | ZAYIF | 0 | | — |
 | [Demian1621/ZeroCrosshair-HUD](https://github.com/Demian1621/ZeroCrosshair-HUD) | Ultra-lightweight native Windows tactical crosshair overlay & real-time ETW FPS HUD in Rust + C++/WinRT (Win32 + Xbox Game Bar, 0% CPU idle, 100% anti | 2026-12-01 | **20** | ZAYIF | 0 | | — |
-| [DougTrier/Trier_Fantasy_Football](https://github.com/DougTrier/Trier_Fantasy_Football) | Local-first, peer-to-peer fantasy football for Windows. No cloud, no accounts, no subscriptions. LAN discovery, signed peers and game-day anti-cheat. | 2026-12-07 | **20** | ZAYIF | 0 | | — |
-| [Eabusham2/game-mode](https://github.com/Eabusham2/game-mode) | Flip one switch, kill the background junk. Native C/Win32 Windows optimizer with four modes, presets and whitelist/blacklist — temporary by design, ne | 2026-12-05 | **20** | ZAYIF | 0 | | — |
 | [GoGameGod/game-chat-translator](https://github.com/GoGameGod/game-chat-translator) | Lightweight Windows tray app that translates your chat messages for online games: anti-cheat-safe mode, Google / DeepL / AI (Claude, OpenAI-compatible | 2026-11-15 | **20** | ZAYIF | 0 | | — |
 | [LCSOGthb/RACS](https://github.com/LCSOGthb/RACS) | RACS is shorten word for Rivals (a Roblox game) Anti-Cheat System, a website for showing known cheater and how many has found and resolved. | 2026-07-26 | **20** | ZAYIF | 1 | | — |
-| [aaron09aa/cody-game](https://github.com/aaron09aa/cody-game) | Interactive 3D educational coding & HTTP arena built with Ionic 8, Angular 18, Three.js, Capacitor 6, and a TypeScript + SQLite anti-cheat API. | 2026-12-04 | **20** | ZAYIF | 0 | | — |
-| [bunnyyxtan/Fraud-IQ](https://github.com/bunnyyxtan/Fraud-IQ) | A fast daily scam-spotting game that trains users to distinguish real messages from fraud under time pressure, with anti-cheat scoring and replayable  | 2026-08-13 | **20** | ZAYIF | 0 | | — |
 | [cognis-digital/cheatsense](https://github.com/cognis-digital/cheatsense) | Anti-cheat telemetry analyzer that ingests game session logs and flags statistically anomalous input/aim/movement signatures with explainable per-flag | 2026-06-30 | **20** | ZAYIF | 0 | | — |
 | [dmunasingha/lingo-overlay](https://github.com/dmunasingha/lingo-overlay) | Free, open-source, fully local real-time translation of in-game voice chat - subtitles + voice, anti-cheat safe | 2026-12-02 | **20** | ZAYIF | 0 | | — |
 | [eg000by/samara-go](https://github.com/eg000by/samara-go) | оГород — location-based farm game on the real map of St. Petersburg: PostGIS anti-cheat, event log → DataLens BI. React + FastAPI + Supabase | 2026-06-15 | **20** | ZAYIF | 0 | | — |
 | [infiSTAR/Versa-Anti-Cheat](https://github.com/infiSTAR/Versa-Anti-Cheat) | Versa Anti Cheat is an advanced gaming anti cheat that makes your life easier by integrating discord Web Hooks into the program. The program tracks ke | 2021-07-31 | **20** | ZAYIF | 1 | | — |
 | [kasapdev/kasap-roblox-godot-tools](https://github.com/kasapdev/kasap-roblox-godot-tools) | 9 tools for Roblox (Luau) & Godot (GDScript) game dev: formatter, save inspector, DataStore backup, anti-cheat heuristics, analytics SDK, dialogue edi | 2026-09-08 | **20** | ZAYIF | 0 | | — |
-| [krishbansalofficial/fundforge](https://github.com/krishbansalofficial/fundforge) | FundForge Arena: a browser co-op hedge-fund crisis game. Next.js + FastAPI, server-authoritative WebSockets, deterministic hash-chained journal with r | 2026-11-29 | **20** | ZAYIF | 0 | | — |
 | [legendarylolo318-cloud/lootline](https://github.com/legendarylolo318-cloud/lootline) | Fortnite chest tracker: audio chest detection, P2P party, odds and luck stats. Anti-cheat safe (never touches the game process). | 2026-11-11 | **20** | ZAYIF | 0 | | — |
 | [lukeygithub/Anti-Cheat-Engine-Public-Edition](https://github.com/lukeygithub/Anti-Cheat-Engine-Public-Edition) | An Anticheat Engine for any Roblox game. | 2024-09-01 | **20** | ZAYIF | 0 | | — |
-| [nanasjsjs216-glitch/daily-sleuth-id](https://github.com/nanasjsjs216-glitch/daily-sleuth-id) | Daily Sleuth — a new mystery every day. A daily deduction game for Reddit (Devvit Web): 14 hand-written cases, server-side anti-cheat judging, scoring | 2026-12-07 | **20** | ZAYIF | 0 | | — |
 | [perlyer/apex-core](https://github.com/perlyer/apex-core) | Anti-cheat-safe Windows 10/11 gaming & FPS optimizer (Zero Ring-0) — lower input lag, 0.5ms timer resolution, CPU affinity & 1% Low FPS boost | 2026-12-06 | **20** | ZAYIF | 0 | | — |
 | [r5ibrahim/roblox-exploit-auditor](https://github.com/r5ibrahim/roblox-exploit-auditor) | Roblox Studio plugin that audits your own game for anti-cheat gaps, insecure remotes and backdoors | 2026-11-11 | **20** | ZAYIF | 1 | | — |
 | [riantosee/HGA---HDD-Game-Accelerator](https://github.com/riantosee/HGA---HDD-Game-Accelerator) | Lightweight 2.3 MB Windows 10/11 Rust + Tauri 2 app that preloads HDD game files into Windows Standby RAM to reduce stutter (read-only, anti-cheat saf | 2026-11-28 | **20** | ZAYIF | 0 | | — |
 | [serhiomaserati/base-blast](https://github.com/serhiomaserati/base-blast) | Neon twin-stick arena survival shooter as a Base mini app - onchain leaderboard with server-verified, anti-cheat scores (EIP-712) and gasless submissi | 2026-11-18 | **20** | ZAYIF | 0 | | — |
-| [shumelyak69/Open-source-dota-skin-changer](https://github.com/shumelyak69/Open-source-dota-skin-changer) | This project is for educational and experimental purposes only. Using third-party software to modify game files or inject code into Dota 2 may violate | 2026-07-18 | **20** | ZAYIF | 1 | | — |
-| [sorakazeart/Keyboard-Mouse-Emulator-](https://github.com/sorakazeart/Keyboard-Mouse-Emulator-) | A driver-free AutoHotkey v2 script that turns arrow keys from keyboard into a mouse and game camera that runs on most games even if it has anti-cheat  | 2026-07-05 | **20** | ZAYIF | 1 | | — |
-| [wodnik069/orph-clean](https://github.com/wodnik069/orph-clean) | Safe, macOS-style leftover & cache cleaner for Steam, PC game launchers (Epic, EA, Ubisoft, GOG), and anti-cheats on Windows. | 2026-12-04 | **20** | ZAYIF | 0 | | — |
 | [CamiloMH/framehud](https://github.com/CamiloMH/framehud) | Overlay de FPS ligero y siempre-encima para gamers en Windows. Mide el FPS real del juego vía ETW, sin inyección de DLL (anti-cheat safe). Hecho en Ru | 2026-06-23 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [Darcolosse/mcdasnake](https://github.com/Darcolosse/mcdasnake) | McDaSnake is a real-time multiplayer Snake game with live scoring. Built with Node.js/Express (backend) and Vue 3 (frontend), it uses WebSocket for sm | 2025-12-20 | **19** | ZAYIF | 3 | | — |
 | [Frankfurt525414/Anti-Cheat-Removers](https://github.com/Frankfurt525414/Anti-Cheat-Removers) | Bat file to remove specific anti-cheats in case it's not removed from the game uninstall. | 2026-03-26 | **19** | ZAYIF | 3 | | — |
 | [GabriWar/win11-autounattend](https://github.com/GabriWar/win11-autounattend) | Windows 11 autounattend mesclado (Schneegans base + UnattendedWinstall tweaks) - gaming/anti-cheat ready | 2026-06-11 | **19** | ZAYIF | 1 | | — |
 | [HEEAAP/Sentinel-Anti-Cheat](https://github.com/HEEAAP/Sentinel-Anti-Cheat) | Sentinel is a lightweight anti-cheat solution designed for learning the fundamentals of memory protection, hook detection, and game security engineeri | 2026-09-17 | **19** | ZAYIF | 1 | | — |
-| [JusticeRox98577/Vanguard-for-Macos](https://github.com/JusticeRox98577/Vanguard-for-Macos) | macOS Apple Silicon security monitor PoC — exploring hardware attestation  as a viable alternative to kernel-level anti-cheat for game developers. | 2026-06-11 | **19** | ZAYIF | 2 | | — |
-| [PuneetkumarHegde/Bubbleshooter](https://github.com/PuneetkumarHegde/Bubbleshooter) | Bubble Blast Adventure — Full-Stack Bubble Shooter Game with React 19, Phaser 3, Node.js, Express, MongoDB, and Anti-Cheat Score Verification | 2026-11-06 | **19** | ZAYIF | 1 | | — |
-| [YesDeat/GamePerfBooster](https://github.com/YesDeat/GamePerfBooster) | 一个常驻系统托盘的游戏性能优化器（Win32 / C++）。在不改动任何反作弊进程的前提下，把 CPU 资源尽量让给游戏 / A game performance optimizer that sits in the system tray (Win32 / C). It tries to give | 2026-10-19 | **19** | ZAYIF | 1 | | — |
-| [adityashr/Quiz-Game-](https://github.com/adityashr/Quiz-Game-) | An interactive Quiz Application built using HTML, CSS, and JavaScript. The app includes a per-question timer (30 seconds), a total quiz timer (15 minu | 2026-04-15 | **19** | ZAYIF | 1 | | — |
 | [agipson404/Old-Unfinished-Anti-Cheat](https://github.com/agipson404/Old-Unfinished-Anti-Cheat) | In 2019, I was contracted to lead development of a fully custom anti-cheat solution for a PC game in production. The game was ultimately cancelled, bu | 2025-05-23 | **19** | ZAYIF | 1 | | — |
-| [antonckoenig/BuildnShoot](https://github.com/antonckoenig/BuildnShoot) | Play in an open arena with a modifiable game world. Web socket based client-server synchronization allows for continuous player joining/leaving, low l | 2021-12-01 | **19** | ZAYIF | 1 | | — |
 | [gmh5225/HI3-ACE-B](https://github.com/gmh5225/HI3-ACE-B) | This repository provides code for bypassing the anti-cheat system in Honkai Impact 3rd game, allowing players to open Cheat Engine. For informational  | 2023-05-12 | **19** | ZAYIF | 0 | | — |
 | [gmh5225/Prison-Life-V3](https://github.com/gmh5225/Prison-Life-V3) | Scripts I have created for the Roblox game: Prison Life V3. The Anti-cheat methods used are the best I've ever seen Abd 🫡 | 2023-12-03 | **19** | ZAYIF | 1 | | — |
-| [htoklu/UltraPingAI](https://github.com/htoklu/UltraPingAI) | Windows latency optimizer for gaming. Safe system & network tweaks for Valorant, CS2, FPS games. One-click optimize/restore, backup, benchmark. No che | 2026-07-25 | **19** | ZAYIF | 1 | | — |
 | [kashwtv/anti-cheat](https://github.com/kashwtv/anti-cheat) | Antivirus for gamers, not against them. Context-aware malware scanner that tells real threats (stealers, RATs, miners, clippers) apart from the cheat  | 2026-04-10 | **19** | ZAYIF | 1 | | — |
 | [lukasi12138/EpicGameImport](https://github.com/lukasi12138/EpicGameImport) | 让 Epic 游戏启动器识别已有的 Fortnite 安装，校验基础游戏文件并恢复组件选择。附 Easy Anti-Cheat 修复脚本及 Epic Games Library Importer 1.2 源码。 | 2026-11-30 | **19** | ZAYIF | 1 | | — |
 | [rahulkumar8150/Anticheat_script_game](https://github.com/rahulkumar8150/Anticheat_script_game) | These scripts resolve SYSTEM-LEVEL anti-cheat errors, not Game bug | 2025-12-19 | **19** | ZAYIF | 0 | | — |
 | [reptoralabs/Vanguard-Toggler](https://github.com/reptoralabs/Vanguard-Toggler) | Riot's new game, VALORANT, uses an anti-cheat that is always on unless you disable it. This tool provides an easy way to enable and disable Vanguard ( | 2020-05-08 | **19** | ZAYIF | 2 | | — |
 | [saitoasura/Unity-Anti-Cheat-System](https://github.com/saitoasura/Unity-Anti-Cheat-System) | to protect your game from cheaters a little bit more. i have developed a simple anti cheat that could support you. | 2021-12-07 | **19** | ZAYIF | 1 | | — |
 | [saltedfishstudio/Sigma](https://github.com/saltedfishstudio/Sigma) | PoC Among Us(or Any .NET Game) Anti-Cheat Implementation (WIP) - Spin-Off of Goodwitch | 2020-09-15 | **19** | ZAYIF | 1 | | — |
-| [trznx/Rocket_League-Alpha_Boost](https://github.com/trznx/Rocket_League-Alpha_Boost) | An alternative solution for BakkesMod and the iconic Alpha Boost, which became inaccessible following Rocket League's integration of Easy Anti-Cheat ( | 2026-05-08 | **19** | ZAYIF | 2 | | — |
 | [Daenk021/Advenced-AntiCheat-Roblox](https://github.com/Daenk021/Advenced-AntiCheat-Roblox) | ✅ Auto-update system ✅ Mobile admin panel ✅ Multi-language support ✅ Advanced analytics ✅ In-game commands ✅ Plus FPS/Ping monitor bonus! | 2025-11-11 | **18** | ZAYIF | 0 | | — |
 | [DevNamedKay/Roblox-Anti-Cheat-for-pvp-games](https://github.com/DevNamedKay/Roblox-Anti-Cheat-for-pvp-games) | This repo will be the scripts (FREE TO USE!) of a anticheat system for pvp games. | 2026-10-05 | **18** | ZAYIF | 0 | | — |
 | [Kiiiih/SR-ACE](https://github.com/Kiiiih/SR-ACE) | Repositori ini menyediakan kode untuk melewati sistem anti-cheat di game Honkai Star Rail, sehingga pemain dapat membuka Cheat Engine. Untuk tujuan in | 2024-10-22 | **18** | ZAYIF | 0 | | — |
@@ -3555,18 +2435,10 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [dbdsite/AntiCheat_InDBD_site](https://github.com/dbdsite/AntiCheat_InDBD_site) | A website with the program and its updates. Anti-cheat for the game Dead by Daylight. | 2026-01-28 | **18** | ZAYIF | 0 | | — |
 | [mpredstone/Meclipse-s-Bypass](https://github.com/mpredstone/Meclipse-s-Bypass) | This is an anti-cheat bypass made by Meclipse of the game on Roblox called "Steal An Egg" made in Luau | 2026-09-13 | **18** | ZAYIF | 0 | | — |
 | [nev833/Simple-AntiCheat](https://github.com/nev833/Simple-AntiCheat) | A roblox script that will give your game a anti cheat system (btw a new one will be out soon) | 2023-06-23 | **18** | ZAYIF | 0 | | — |
-| [tutsTV/KyaiHardwareSpoofer](https://github.com/tutsTV/KyaiHardwareSpoofer) | This hardware spoofer Is THE BEST spoofer for a fulltime unban on fortnite, Apex Legends, Warzone etc. Any game using EOC Anti-cheat this will spoof, | 2023-06-15 | **18** | ZAYIF | 0 | | — |
 | [xjurkas/game-anticheat-analysis](https://github.com/xjurkas/game-anticheat-analysis) | Educational Python project analyzing game anti-cheat systems through screen-based automation, process-memory experiments, and controlled testing of VA | 2026-06-14 | **18** | ZAYIF | 0 | | — |
-| [3mirzenci/replay-recorder](https://github.com/3mirzenci/replay-recorder) | Lightweight instant-replay recorder for Windows: separate game/mic tracks, one-click Discord export under the size limit, anti-cheat safe, in-app upda | 2026-11-19 | **17** | ZAYIF | 0 | | — |
 | [AVauraTech/Jungle-Jumble-Arena](https://github.com/AVauraTech/Jungle-Jumble-Arena) | Real-time multiplayer memory card game with server-authoritative anti-cheat, adaptive AI opponents using the Ebbinghaus forgetting curve, Elo-ranked P | 2026-10-04 | **17** | ZAYIF | 0 | | — |
-| [Akatsume-Dev/Akatsume-Dev.github.io](https://github.com/Akatsume-Dev/Akatsume-Dev.github.io) | Roblox developer specialized in scalable, high-performance gameplay systems: FPS frameworks (client prediction, server validation), combat systems, AI | 2026-04-21 | **17** | ZAYIF | 0 | | — |
-| [AmbiguousInteractive/GameCoreParker](https://github.com/AmbiguousInteractive/GameCoreParker) | Manage CPU cores automatically with hotkeys on specific applications (if the window is focused) without the need of drivers, game mode and game bar. G | 2026-10-05 | **17** | ZAYIF | 0 | | — |
 | [Anjaya-PureFrame/project-alpha-gamemode](https://github.com/Anjaya-PureFrame/project-alpha-gamemode) | A SA-MP roleplay gamemode developed in Pawn, featuring Discord UCP integration, dynamic world systems, anti-cheat, custom mapping, and interactive gam | 2026-11-17 | **17** | ZAYIF | 0 | | — |
-| [CoinBR/cs2-lobby-share](https://github.com/CoinBR/cs2-lobby-share) | Automates the process of initiating the GamersClub anti-cheater, launching Counter-Strike, setting up a game lobby, and sharing the lobby link with fr | 2024-04-19 | **17** | ZAYIF | 0 | | — |
-| [CrossOver-Game-Runner/.github](https://github.com/CrossOver-Game-Runner/.github) | CrossOver Game Runner launches Windows games on Apple Silicon and Intel Macs without dual-booting or virtual machines. Wine-based translation layer fo | 2026-05-12 | **17** | ZAYIF | 0 | | — |
 | [Dangchill3609/Cosmic-Anti-Cheat-Remover](https://github.com/Dangchill3609/Cosmic-Anti-Cheat-Remover) | Made by Goofy/Goofy Maner (c92.k) \\\ Delete Anti Cheats off of a gtag fan game. | 2026-09-12 | **17** | ZAYIF | 0 | | — |
-| [FariNoveri/flappy-bird-adventure](https://github.com/FariNoveri/flappy-bird-adventure) | Game Flappy Bird klasik dengan UI modern berbahasa Indonesia. Fitur: 4 karakter pilihan (burung, pesawat, roket, lebah), sistem skor terenkripsi, peng | 2025-06-11 | **17** | ZAYIF | 0 | | — |
-| [GiaNTizmO/AmongUs-EasyAntiCheat](https://github.com/GiaNTizmO/AmongUs-EasyAntiCheat) | UNOFFICIAL PORT EasyAntiCheat for Among us - Online Multiplayer Game | 2020-10-02 | **17** | ZAYIF | 0 | | — |
 | [Hector-Santos/Desafio-eKaizen](https://github.com/Hector-Santos/Desafio-eKaizen) | Full-stack eKaizen Clicker game with React/Vite frontend, NestJS backend, real-time metrics, ranking, and anti-cheat score validation. | 2026-04-30 | **17** | ZAYIF | 0 | | — |
 | [HemanthMuthyala7/Behaviour_analysis_of_player](https://github.com/HemanthMuthyala7/Behaviour_analysis_of_player) | A full-stack Anti-Cheat SQL Dashboard built with React and Flask that lets users manage player data, run SQL scripts, and monitor behavior metrics. It | 2026-06-08 | **17** | ZAYIF | 0 | | — |
 | [J1gno/-UPDATED-Anti-cheat-toggler-and-offline-launcher](https://github.com/J1gno/-UPDATED-Anti-cheat-toggler-and-offline-launcher) | UPDATED Anti-Cheat Toggler A simple, lightweight updated alternative to the popular Anti-cheat toggler and offline launcher by TechieW (huge credit to | 2026-09-06 | **17** | ZAYIF | 0 | | — |
@@ -3577,66 +2449,40 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [NezuFR/GameDico](https://github.com/NezuFR/GameDico) | Learn what gamers are talking about: 90+ gaming and anti-cheat terms explained with illustrations. EN / FR. No cheats provided. | 2026-11-20 | **17** | ZAYIF | 0 | | — |
 | [Nikhil3505/multiplayer-pictionary-game](https://github.com/Nikhil3505/multiplayer-pictionary-game) | Real-time multiplayer drawing & guessing game with instant vector sync, turns, anti-cheat, audio synthesis, stroke replay, and collaborative music str | 2026-10-11 | **17** | ZAYIF | 0 | | — |
 | [Niyonne/NAC-Niyonne-Anti-Cheat](https://github.com/Niyonne/NAC-Niyonne-Anti-Cheat) | NAC is an anti-cheat system based on real-time game data. It analyzes player behavior and prevents bypass of NAC flags and NAC bans (temporary or perm | 2026-05-05 | **17** | ZAYIF | 0 | | — |
-| [Pixiter7/TypeRace_Multiplayer](https://github.com/Pixiter7/TypeRace_Multiplayer) | A typing multiplayer game, with matchmaking lobbies, live progress bars and WPM tracks for every racer, server-side WPM/accuracy scoring, anti-cheat v | 2026-10-04 | **17** | ZAYIF | 0 | | — |
 | [ProtonExp/Anti-cheat](https://github.com/ProtonExp/Anti-cheat) | An anti-cheat for Typing Game with scoreboard | 2022-11-11 | **17** | ZAYIF | 0 | | — |
-| [QshieldPad/Reflexa](https://github.com/QshieldPad/Reflexa) | **Reflexa** is a skill-based Web3 Play-to-Earn game engine where players earn rewards by proving real abilities, not grinding or chance. It uses a Nod | 2026-02-01 | **17** | ZAYIF | 0 | | — |
-| [RblxDevofficial/SteamAchievement](https://github.com/RblxDevofficial/SteamAchievement) | # SteamUnlocker PRO A lightweight WPF utility for managing Steam achievements cleanly. ### Features - Auto-detects installed Steam games - Batch unloc | 2026-07-23 | **17** | ZAYIF | 0 | | — |
-| [ShaheemJ/MTTypeTestingGame](https://github.com/ShaheemJ/MTTypeTestingGame) | Real-time terminal typing-speed game in C: a multithreaded sockets server handles dozens of players concurrently, streams keystrokes for live WPM/accu | 2025-05-17 | **17** | ZAYIF | 0 | | — |
 | [SticiP/NeonDefense-RustAPI](https://github.com/SticiP/NeonDefense-RustAPI) | High-performance backend API for Neon Defense. Handles game logic validation, user progress synchronization, and anti-cheat systems. Built with Rust. | 2026-05-25 | **17** | ZAYIF | 0 | | — |
-| [SuperSonnix71/Xnake](https://github.com/SuperSonnix71/Xnake) | A modern browser-based Snake game with player registration, persistent scores, global leaderboards, and a comprehensive anti-cheat system powered by a | 2026-02-17 | **17** | ZAYIF | 0 | | — |
 | [TeuzinhoWDDC/CODM-English-Patch](https://github.com/TeuzinhoWDDC/CODM-English-Patch) | DISCONTINUED — final unofficial CODM China English UI patch v0.3. It modifies game files and may trigger anti-cheat sanctions, including an account ba | 2026-10-17 | **17** | ZAYIF | 0 | | — |
-| [Tias-GorillaTag/Introduction](https://github.com/Tias-GorillaTag/Introduction) | Tias \| Developer specializing in cybersecurity, OSINT, digital forensics, and game modifications. Known for Gorilla Tag mod menus, FiveM PC checking, | 2026-11-13 | **17** | ZAYIF | 0 | | — |
 | [Trimman-25/Behaviour-analysis-of-player-](https://github.com/Trimman-25/Behaviour-analysis-of-player-) | A full-stack Anti-Cheat SQL Dashboard built with React and Flask that lets users manage player data, run SQL scripts, and monitor behavior metrics. It | 2026-05-04 | **17** | ZAYIF | 0 | | — |
 | [WNZX1/VACErrorInstaFixer](https://github.com/WNZX1/VACErrorInstaFixer) | A very simple batch file which helps fix the Valve Anti-Cheat error message, "Disconnected by VAC: You cannot play on secured servers". Which can be c | 2023-04-11 | **17** | ZAYIF | 0 | | — |
 | [ZeroXinvictus/roblox-egg-steal-full](https://github.com/ZeroXinvictus/roblox-egg-steal-full) | Steal an Egg - full Roblox game with anti-cheat and dark UI | 2026-12-02 | **17** | ZAYIF | 0 | | — |
 | [ab1bas0/Ab1BaS-GameCheck](https://github.com/ab1bas0/Ab1BaS-GameCheck) | Game crash and anti-cheat diagnostics for Windows (FACEIT, Vanguard, EAC). Read-only, no admin rights, no downloads. by Ab1BaS | 2026-12-02 | **17** | ZAYIF | 0 | | — |
-| [adahra/swarm-battle-royale](https://github.com/adahra/swarm-battle-royale) | A single-file UDP P2P multiplayer game with pygame rendering. Features host migration, STUN public IP discovery, anti-cheat movement validation, and a | 2026-10-08 | **17** | ZAYIF | 0 | | — |
 | [ascogo/Ai-detector-in-go-game](https://github.com/ascogo/Ai-detector-in-go-game) | i am a student trying to create an anti-cheat for go game using leela zero and i need help. | 2021-04-08 | **17** | ZAYIF | 0 | | — |
-| [atrixfv/ATRIX_BLOOM.bat](https://github.com/atrixfv/ATRIX_BLOOM.bat) | ATRIX BLOOM REDUCER – LEGIT Shrink Fortnite’s reticle cone & remove camera-shake without touching game files = zero anti-cheat risk. One-click config  | 2025-12-04 | **17** | ZAYIF | 0 | | — |
 | [betsejogos-commits/Anti-Cheat-Remover-Roblox-Script](https://github.com/betsejogos-commits/Anti-Cheat-Remover-Roblox-Script) | I don't think there's a risk of getting banned, but use it carefully, If you want to avoid getting banned in any game—yes, this script works across al | 2026-07-26 | **17** | ZAYIF | 0 | | — |
 | [bienpx224/Unity-Anti-Cheat-System](https://github.com/bienpx224/Unity-Anti-Cheat-System) | to protect your game from cheaters a little bit more. i have developed a simple anti cheat that could support you. | 2021-12-07 | **17** | ZAYIF | 0 | | — |
 | [byrehaan/tictactoeonline.in](https://github.com/byrehaan/tictactoeonline.in) | Real-time multiplayer tic-tac-toe with leaderboards, offline mode, and anti-cheat. Built for nostalgic gaming without toxicity. | 2026-03-07 | **17** | ZAYIF | 0 | | — |
 | [codestudiogames/DemonWarden](https://github.com/codestudiogames/DemonWarden) | Real-time anti-cheat and anti-tampering system for DemonEngine — protecting game integrity through runtime memory monitoring, process validation, and  | 2026-07-19 | **17** | ZAYIF | 0 | | — |
 | [debojyoti-dev/Reflexa](https://github.com/debojyoti-dev/Reflexa) | Skill-based Web3 play-to-earn game engine with deterministic scoring, anti-cheat validation, and cryptographically verified rewards on Avalanche. | 2026-07-06 | **17** | ZAYIF | 0 | | — |
 | [deityxox/deityQRU](https://github.com/deityxox/deityQRU) | deityQRU (deity's Quick Resolution Utility) A high-performance, native, and 100% Anti-Cheat Safe Windows resolution switcher and display management ut | 2026-09-01 | **17** | ZAYIF | 0 | | — |
-| [dhanish0711/Number-Prediction-Game-AI-Guessing-](https://github.com/dhanish0711/Number-Prediction-Game-AI-Guessing-) | An interactive web-based mind-reading game where the computer guesses the user's secret number (1–100) in under 7 attempts using a binary search algor | 2026-06-30 | **17** | ZAYIF | 0 | | — |
-| [dindi00/dialed-color-autosolver](https://github.com/dindi00/dialed-color-autosolver) | A JavaScript automation script for the Dialed color memory game. Achieves a perfect 50.0 score by injecting target HSB values directly into the game s | 2026-02-21 | **17** | ZAYIF | 0 | | — |
 | [djjrip/vanguard-sentinel](https://github.com/djjrip/vanguard-sentinel) | Real-time game telemetry & anti-cheat SDK — 60fps event ingestion, anomaly detection, and AI-assisted incident triage for esports platforms. | 2026-10-01 | **17** | ZAYIF | 0 | | — |
 | [ecollose850-crypto/Drift-game-anti-cheat-](https://github.com/ecollose850-crypto/Drift-game-anti-cheat-) | dfdffff r t t t t5 | 2026-10-08 | **17** | ZAYIF | 0 | | — |
 | [eribreno/game-server-security](https://github.com/eribreno/game-server-security) | Advanced Anti-Cheat & Security Framework for multiplayer game servers. Machine learning detection + real-time mitigation. Lua/C++ integration ready fo | 2026-03-21 | **17** | ZAYIF | 0 | | — |
-| [furiouscommentary/TypeBrawl](https://github.com/furiouscommentary/TypeBrawl) | A real-time multiplayer typing battle game inspired by MonkeyType, featuring low-latency WebSocket synchronization, a live leaderboard, and anti-cheat | 2025-03-28 | **17** | ZAYIF | 0 | | — |
-| [gigbh/d-process](https://github.com/gigbh/d-process) | d-process (Decoy-Process) is a very simple and lightweight tool for creating fake processes in Linux with any extension and name. It allows you to byp | 2026-08-05 | **17** | ZAYIF | 0 | | — |
 | [ginjaninja78/holiday-bingo-react](https://github.com/ginjaninja78/holiday-bingo-react) | React based holiday bingo game with card generation, auto-scoring, anti-cheat | 2025-12-21 | **17** | ZAYIF | 0 | | — |
 | [gmh5225/Bubbles-Ai](https://github.com/gmh5225/Bubbles-Ai) | Welcome to Bubbles-AI! 👋 We develop advanced AI for everyday use and support game developers with anti-cheat solutions. Find resources and collaborati | 2024-06-26 | **17** | ZAYIF | 0 | | — |
-| [gmh5225/PUBG_Data_analysis](https://github.com/gmh5225/PUBG_Data_analysis) | PUBG, a popular online game, is a goldmine for data analysis. Players' actions provide insights into strategies, trends, and esports talent scouting.  | 2023-09-22 | **17** | ZAYIF | 0 | | — |
-| [gmh5225/Spacegame](https://github.com/gmh5225/Spacegame) | Spacegame is a space strategy game with a React frontend and an Express/Node.js backend. Players manage resources, upgrade buildings, and engage in fl | 2024-07-01 | **17** | ZAYIF | 0 | | — |
-| [joyy28879-netizen/orbitlock-daily-game](https://github.com/joyy28879-netizen/orbitlock-daily-game) | OrbitLock Daily: Bite-sized daily orbital slingshot puzzle game for Reddit Devvit Web with deterministic UTC seeds & anti-cheat replay verification | 2026-12-03 | **17** | ZAYIF | 0 | | — |
 | [keganscott/Crosshair-Forge](https://github.com/keganscott/Crosshair-Forge) | Gaming Crosshair (Bypass Anti-Cheat) | 2026-10-17 | **17** | ZAYIF | 0 | | — |
 | [kwinthxinthabutr-maker/roblox-esp-tutorial](https://github.com/kwinthxinthabutr-maker/roblox-esp-tutorial) | Educational guide: Understanding ESP concepts, Roblox rendering, anti-cheat, and secure game development | 2026-08-30 | **17** | ZAYIF | 0 | | — |
-| [matorverse/QuizzAttacc](https://github.com/matorverse/QuizzAttacc) | QuizzAttacc - Real-Time 1v1 Quiz Battle Platform  Production-grade multiplayer trivia game built with Supabase, React & TypeScript. Features server-au | 2026-12-05 | **17** | ZAYIF | 0 | | — |
-| [mrmonke183-code/nbtfanticheat](https://github.com/mrmonke183-code/nbtfanticheat) | a roblox anti cheat for the game nbtf | 2026-02-22 | **17** | ZAYIF | 0 | | — |
 | [mursilmateen/FPS-Games-Anti-Cheat-System](https://github.com/mursilmateen/FPS-Games-Anti-Cheat-System) | Anti-Cheat system for FPS Games which basically analyze the player profile and its stats on which it gives their Legit Score. | 2025-09-17 | **17** | ZAYIF | 0 | | — |
 | [niral3300/mmo-resource-ticker](https://github.com/niral3300/mmo-resource-ticker) | server-side game logic and anti-cheat approach before the full MMO project. | 2026-02-03 | **17** | ZAYIF | 0 | | — |
 | [petrochen/azul-score](https://github.com/petrochen/azul-score) | Azul board game companion: round-by-round score keeping and anti-cheat verification via exact min/max combinatorics — azul.petrochenko.info | 2026-07-22 | **17** | ZAYIF | 0 | | — |
-| [povkitten21/OPAntiCheat](https://github.com/povkitten21/OPAntiCheat) | a great anti cheat for your roblox game | 2022-07-12 | **17** | ZAYIF | 0 | | — |
-| [ratnesh2507/typing-app-backend](https://github.com/ratnesh2507/typing-app-backend) | The backend for a real-time multiplayer typing game, powered by Node.js, Express, and Socket.IO. Handles room management, random text generation, race | 2026-01-21 | **17** | ZAYIF | 0 | | — |
 | [rickport/FC25---Fullscreen-Launch](https://github.com/rickport/FC25---Fullscreen-Launch) | For EA FC25: Hide the splash from Anti-cheat, show a fullscreen splash of FC25, making a seamless fullscreen game launch | 2025-08-26 | **17** | ZAYIF | 0 | | — |
 | [roketteere/dominocontranpas](https://github.com/roketteere/dominocontranpas) | Puerto Rican online dominó game with a Tanpas (steal) anti-cheat mechanic. Mobile-first PWA, shared TypeScript rule engine, server-authoritative gamep | 2026-05-22 | **17** | ZAYIF | 0 | | — |
-| [sudo-rm-rf2023/sudo-rm-rf](https://github.com/sudo-rm-rf2023/sudo-rm-rf) | An online rendition of the classic Chrome Dino game, enhanced with a competitive leaderboard. Built on an open-source foundation, our adaptation inclu | 2023-11-03 | **17** | ZAYIF | 0 | | — |
-| [system32-os/system32](https://github.com/system32-os/system32) | System32: OS & 3D Simulator (v4.1 Beta) — Official game portal & standalone Windows (.EXE) release featuring Windows 11 simulation, 3D city, 3D CS2 wi | 2026-11-21 | **17** | ZAYIF | 0 | | — |
 | [tahs1nkkk/TasuScriptHub](https://github.com/tahs1nkkk/TasuScriptHub) | A modular Roblox testing hub for authorized game development and anti-cheat validation. | 2026-10-22 | **17** | ZAYIF | 0 | | — |
-| [tasminkhan/tic-tac-toe-hardware-gaming-interface-2023](https://github.com/tasminkhan/tic-tac-toe-hardware-gaming-interface-2023) | Hardware-based Tic Tac Toe game implemented using digital logic circuits with flip-flops, logic gates, and bicolor LEDs. Features anti-cheat mechanism | 2025-09-09 | **17** | ZAYIF | 0 | | — |
-| [theantipopau/epic-games-steam-setup](https://github.com/theantipopau/epic-games-steam-setup) | Interactive wizard that sets up any installed Epic Games Store title to launch correctly as a Steam non-Steam game via OSOL (works around entitlement/ | 2026-07-06 | **17** | ZAYIF | 0 | | — |
 | [wikas-ss/project-by-me-nwn-games-x-linux-compativility-anti-cheat-not-level-kermel-](https://github.com/wikas-ss/project-by-me-nwn-games-x-linux-compativility-anti-cheat-not-level-kermel-) |  | 2026-09-26 | **17** | ZAYIF | 0 | | — |
-| [worstpoetGIT/Crystal-Hunt](https://github.com/worstpoetGIT/Crystal-Hunt) | A real-time multiplayer mobile crystal collection game built with Unity, featuring host-authoritative networking, GPS integration, and comprehensive a | 2026-10-18 | **17** | ZAYIF | 0 | | — |
 
 ## TERİM:topic:external|indie
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [firstordercorrelationsolartelescope713/HORNET-RAT](https://github.com/firstordercorrelationsolartelescope713/HORNET-RAT) | 🔍 Discover and analyze HORNET-RAT, a .NET-based remote access Trojan designed for educational purposes in cyber espionage and malware research. | 2025-11-14 | **33** | ZAYIF | 1 | | — |
-| [spellyrims/VisioN-Rage-Fortnite-PrivateCheat](https://github.com/spellyrims/VisioN-Rage-Fortnite-PrivateCheat) | Fortnite Vision Rage Private Cheat - AimBot + SoftAim + ESP + 50 MORE FEATURES! | 2026-10-19 | **31** | ORTA | 1 | | — |
-| [scallendot/ValorantExternalCheat](https://github.com/scallendot/ValorantExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Valorant | 2026-11-28 | **24** | ZAYIF | 1 | | — |
 | [subdued-pastel4710/valorant-vanguard-bypass-2026](https://github.com/subdued-pastel4710/valorant-vanguard-bypass-2026) | Bypass Valorant's Vanguard anti-cheat to load unsigned drivers and DLLs, with a module whitelist manager and HVCI-compatible mode. | 2026-10-12 | **22** | ZAYIF | 0 | | — |
 
 ## TERİM:topic:trainer|indie
@@ -3683,7 +2529,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [2PacOfWoW/AimSharpWoW](https://github.com/2PacOfWoW/AimSharpWoW) | Aimsharp Leaked Aimsharp Cracked CORE FEATURES   Advanced development Our development team is consisted of true active gamers providing you daily upda | 2020-04-13 | **40** | ORTA | 9 | | — |
-| [lexa1337/immortalv1](https://github.com/lexa1337/immortalv1) | An internal cheat for Counter-Strike: Global Offensive | 2022-07-09 | **22** | ZAYIF | 2 | | — |
 | [Kalagious/Freebooter](https://github.com/Kalagious/Freebooter) | Internal Cheat for The Legend of Pirates Online. Hooks into the cPython interpreter to bypass a "transpiler" step that prevents the binaries from bein | 2025-05-10 | **19** | ZAYIF | 1 | | — |
 | [gmh5225/SuxoAU](https://github.com/gmh5225/SuxoAU) | Among Us internal Cheat, Anti-Cheat, & Cheat Protection | 2024-09-19 | **17** | ZAYIF | 0 | | — |
 | [sakukaffe/Fivem-Internal](https://github.com/sakukaffe/Fivem-Internal) | Since many people gatekeep fivem internal cheats here is one it has adhesive bypass but the current issue is that u crash after 5min joining the serve | 2026-10-21 | **17** | ZAYIF | 0 | | — |
@@ -3723,7 +2568,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [01101010110/MODWIN](https://github.com/01101010110/MODWIN) | A tool to customize your Windows Installation ISOs to make them as tiny or as large as you like. Able to add new apps, packages, drivers, files, folde | 2026-03-19 | **31** | ORTA | 187 | | — |
 
 ## TERİM:topic:anticheat|indie
 
@@ -3888,15 +2732,12 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [InkoHX/AntiFly-AutoBan](https://github.com/InkoHX/AntiFly-AutoBan) | FlyHackを検出し自動でBanします。 | 2018-04-30 | **27** | ZAYIF | 2 | | — |
 | [Minecraft-Java-Edition-Speedrunning/serversiderng](https://github.com/Minecraft-Java-Edition-Speedrunning/serversiderng) | ServerSideRNG is an open-source, lightweight Minecraft Fabric mod that helps to ensure the legitimacy of Minecraft Speedruns. | 2023-12-22 | **27** | ZAYIF | 12 | | — |
 | [Asintotoo/GrimLogger](https://github.com/Asintotoo/GrimLogger) | Store GrimAC's logs into a Database with GrimLogger | 2024-11-16 | **26** | ZAYIF | 0 | | — |
-| [MartinDawgor/VacNet-Toolkit-Extension](https://github.com/MartinDawgor/VacNet-Toolkit-Extension) | A browser extension for an enhanced user experience within the VACNET patrol system. | 2026-10-18 | **26** | ZAYIF | 9 | | — |
 | [Ramixy/RamixyCheaker](https://github.com/Ramixy/RamixyCheaker) | Проверка ПК на читы для Minecraft одной кнопкой: скрытые и открытые читы, память javaw, следы, моды | 2026-11-20 | **26** | ZAYIF | 1 | | — |
 | [bartico6/Phantasm](https://github.com/bartico6/Phantasm) | The Terraria AntiCheat solution | 2020-08-03 | **26** | ZAYIF | 12 | | — |
-| [conspiracyrip/VixenFreeFortnite](https://github.com/conspiracyrip/VixenFreeFortnite) | vixen fortnite internal source | 2025-03-25 | **26** | ZAYIF | 11 | | — |
 | [kerogenesis/InputRedirect](https://github.com/kerogenesis/InputRedirect) | Redirect keyboard, touchpad and mouse input through a real signed driver | 2026-10-15 | **26** | ZAYIF | 13 | | — |
 | [theo926/VolcanoAC](https://github.com/theo926/VolcanoAC) | An open-sourced Anti cheat for Roblox games. | 2026-09-17 | **26** | ZAYIF | 0 | | — |
 | [vectrixdevelops/elderguardian](https://github.com/vectrixdevelops/elderguardian) | :trident: ElderGuardian - An optional Mixin Mod for Guardian that adds extra utilities otherwise inaccessible from the API. | 2017-12-14 | **26** | ZAYIF | 2 | | — |
 | [0xmortuex/roblox-anticheat-the-hard-way](https://github.com/0xmortuex/roblox-anticheat-the-hard-way) | Build a production-grade, server-side anticheat for Roblox from scratch. Every line explained. | 2026-04-05 | **25** | ZAYIF | 4 | | — |
-| [ClaudiuHKS/SMCSGOAntiCheatCheatingConVarsChecker](https://github.com/ClaudiuHKS/SMCSGOAntiCheatCheatingConVarsChecker) | https://forums.alliedmods.net/showthread.php?p=2701311 | 2023-01-05 | **25** | ZAYIF | 6 | | — |
 | [FalkRaft/FalkRaft-BP](https://github.com/FalkRaft/FalkRaft-BP) | This is the BP that builds the features of FalkRaft - it is what defines FalkRaft. It includes the anticheat, optimisations and more. | 2025-05-16 | **25** | ZAYIF | 1 | | — |
 | [OxfordOranage/Vangaurd-Anti-Cheat-Bypass](https://github.com/OxfordOranage/Vangaurd-Anti-Cheat-Bypass) | Vangaurd Anti Cheat Bypass | 2022-12-30 | **25** | ZAYIF | 2 | | — |
 | [Rainnny7/Anticheat-Framework](https://github.com/Rainnny7/Anticheat-Framework) | ✨ An advanced anticheat framework | 2021-03-20 | **25** | ZAYIF | 7 | | — |
@@ -3906,11 +2747,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [nuriofernandez/minecraft-anti-xray-experiment](https://github.com/nuriofernandez/minecraft-anti-xray-experiment) | Minecraft plugin to detect Xray players. | 2021-04-12 | **25** | ZAYIF | 1 | | — |
 | [securox-inspect/inspect-entityguard](https://github.com/securox-inspect/inspect-entityguard) | Professionelles Schutzsystem für FiveM-Server gegen unerlaubte Entity-Spawns, Noclip, Freecam und weitere auffällige Spieleraktivitäten. \| EN: INSPEC | 2026-11-08 | **25** | ZAYIF | 0 | | — |
 | [bartekl1/discord-wordle-anticheat](https://github.com/bartekl1/discord-wordle-anticheat) | 🤖 Anti-cheat bot for Wordle activity in Discord | 2025-11-30 | **24** | ZAYIF | 0 | | — |
-| [bsommerfeld/antiac](https://github.com/bsommerfeld/antiac) | An anti-autoclicker plugin for minecraft | 2025-08-10 | **24** | ZAYIF | 7 | | — |
-| [kira-xc/anti-steamid-changer](https://github.com/kira-xc/anti-steamid-changer) | A plugin for servers that does not allow clients to change their SteamID. | 2025-07-08 | **24** | ZAYIF | 0 | | — |
 | [shall0e/ShallowAC](https://github.com/shall0e/ShallowAC) | Shallow (MCBE) Anti-Cheat, a very lightweight anticheat. | 2023-04-11 | **24** | ZAYIF | 0 | | — |
-| [smuvcf/VAC_Bypass](https://github.com/smuvcf/VAC_Bypass) | Valve Anti-Cheat bypass written in C. | 2021-05-11 | **24** | ZAYIF | 2 | | — |
-| [velyndev/vacnet-labeling-plus](https://github.com/velyndev/vacnet-labeling-plus) | Quality of life extension for Valve's CS2 VACNet clip labeling portal. Seek the whole replay instead of a twelve second window, a player built for rev | 2026-08-23 | **24** | ZAYIF | 7 | | — |
 | [1amZach/fivecapture](https://github.com/1amZach/fivecapture) | Screenshots and video clips of a player's screen for FiveM. Drop-in for screenshot-basic. | 2026-10-31 | **23** | ZAYIF | 1 | | — |
 | [7byLoper/Gloom](https://github.com/7byLoper/Gloom) |  | 2026-10-24 | **23** | ZAYIF | 0 | | — |
 | [AradAshkan/FiveM-Anti-Spoofer](https://github.com/AradAshkan/FiveM-Anti-Spoofer) | 🚨 FiveM Warn & Anti-Cheat 🛡️ | 2025-06-18 | **23** | ZAYIF | 1 | | — |
@@ -3926,7 +2763,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Mystic212/MysticalAnticheat](https://github.com/Mystic212/MysticalAnticheat) | Best and most advanced FiveM Anticheat with AntiExecutors and Artificial Intelligence | 2023-10-19 | **23** | ZAYIF | 0 | | — |
 | [RpYTMc/ClientInspector](https://github.com/RpYTMc/ClientInspector) | Server-side Fabric mod for Minecraft 1.21.11 that fingerprints joining clients (brand, plugin channels, translation-key probe) and alerts, kicks or ba | 2026-11-03 | **23** | ZAYIF | 0 | | — |
 | [ScaanSs/SSTool](https://github.com/ScaanSs/SSTool) | Más de 100 herramientas de ScreenShare (Minecraft SS) y análisis forense digital en una sola ventana. Por Scaan. | 2026-11-30 | **23** | ZAYIF | 0 | | — |
-| [TerraSNG/Femida](https://github.com/TerraSNG/Femida) | 📦 Femida - это античит для игры террария предназначенный для администраторов серверов. | 2022-04-14 | **23** | ZAYIF | 2 | | — |
 | [aegis0x/shield](https://github.com/aegis0x/shield) | Security and anticheat protection to keep your server clean. | 2026-09-08 | **23** | ZAYIF | 0 | | — |
 | [aerys-ex/AerionScanner](https://github.com/aerys-ex/AerionScanner) | Free, read-only Windows tool that collects Minecraft logs and flags cheat keywords for screenshares (SS). | 2026-12-02 | **23** | ZAYIF | 0 | | — |
 | [cardinalanticheat/mysql-dialect](https://github.com/cardinalanticheat/mysql-dialect) | MySQL Dialect | 2024-02-08 | **23** | ZAYIF | 0 | | — |
@@ -3950,15 +2786,12 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [react-minecraft/example-addon](https://github.com/react-minecraft/example-addon) | Template addon for React: tells staff in chat when a player fails a check. | 2026-11-25 | **23** | ZAYIF | 1 | | — |
 | [react-minecraft/example-rcp](https://github.com/react-minecraft/example-rcp) | Template RCP for React: your own model, a check result and a /react subcommand, built against react-api only. | 2026-11-25 | **23** | ZAYIF | 1 | | — |
 | [react-minecraft/rcp](https://github.com/react-minecraft/rcp) | React RCP: the Flower and Vector aim models and the link between your server and react-ac.space. Downloaded and verified by the React plugin. | 2026-12-02 | **23** | ZAYIF | 2 | | — |
-| [thrzl/antivanguard](https://github.com/thrzl/antivanguard) | simple tray application to kill valorant vanguard automatically when it's not needed | 2024-04-14 | **23** | ZAYIF | 2 | | — |
 | [vndel/sentinel-guard-anticheat-heuristics](https://github.com/vndel/sentinel-guard-anticheat-heuristics) | Movement and combat telemetry with latency and TPS compensation | 2026-10-02 | **23** | ZAYIF | 0 | | — |
 | [yrotak/lyrania-ac](https://github.com/yrotak/lyrania-ac) | A very bad server side anticheat, that is making the server drop to 18 tps with 1 player. It was just a test. | 2021-10-27 | **23** | ZAYIF | 0 | | — |
 | [zhangyuhexht/ACEforDRS](https://github.com/zhangyuhexht/ACEforDRS) | Paper anti-cheat: 255 enchant downgrade + illegal item / abnormal NBT detection with Slimefun & Infinity Expansion whitelist | 2026-11-09 | **23** | ZAYIF | 0 | | — |
 | [Code-Pumba/Eterna-AntiCheat](https://github.com/Code-Pumba/Eterna-AntiCheat) |  | 2025-09-11 | **22** | ZAYIF | 1 | | — |
 | [Nyaannn/MCProtocol](https://github.com/Nyaannn/MCProtocol) | based server utility | 2022-10-21 | **22** | ZAYIF | 1 | | — |
-| [OctavioPB/Trust_Signal_AI](https://github.com/OctavioPB/Trust_Signal_AI) | hybrid analytics platform (Streaming + Batch) that evaluates the authenticity of job interviews without being invasive. By analyzing live audio stream | 2026-11-27 | **22** | ZAYIF | 1 | | — |
 | [S3lfuve/ayakalc](https://github.com/S3lfuve/ayakalc) | AyakaLC is a tool to help you clean your pc after use cheat clients for minecraft. | 2025-08-29 | **22** | ZAYIF | 2 | | — |
-| [SnepCnep/ikcheatniet](https://github.com/SnepCnep/ikcheatniet) | FiveM Cheater Lookup using discord ids. | 2025-08-19 | **22** | ZAYIF | 2 | | — |
 | [candied-apple/screenshot-anticheat](https://github.com/candied-apple/screenshot-anticheat) | This is a sample anti cheat script that takes screenshot every 30 seconds and sent it to a discord channel. | 2023-04-23 | **22** | ZAYIF | 1 | | — |
 | [noahonfyre/RelayAC](https://github.com/noahonfyre/RelayAC) | Moved. See: https://github.com/noahonfyre/trustedclients | 2025-06-03 | **22** | ZAYIF | 2 | | — |
 | [oiupoyt/AntiOpAbuse](https://github.com/oiupoyt/AntiOpAbuse) | minecraft server anticheat that streams your console to a discord webhook in real time. masks pm contents and join ips, flags creative-mode inventory  | 2026-03-21 | **22** | ZAYIF | 2 | | — |
@@ -3966,10 +2799,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [MurkyYT/VanSwitch](https://github.com/MurkyYT/VanSwitch) | VALORANT Anticheat Switcher | 2023-07-16 | **20** | ZAYIF | 0 | | — |
 | [Ocean-SS-Tool/Ocean-Api-Example](https://github.com/Ocean-SS-Tool/Ocean-Api-Example) | Examples about Anticheat.ac API requests | 2024-01-18 | **20** | ZAYIF | 0 | | — |
 | [SakuraKoi/CPSCounter](https://github.com/SakuraKoi/CPSCounter) | CPS counter with overage warning | 2021-01-26 | **20** | ZAYIF | 0 | | — |
-| [securox-inspect/.github](https://github.com/securox-inspect/.github) | SecuroX Inspect – offizielle Profilseite und Produktübersicht. | 2026-11-16 | **20** | ZAYIF | 0 | | — |
-| [securox-inspect/inspect-fivem-security-discord-integration](https://github.com/securox-inspect/inspect-fivem-security-discord-integration) | Modulares FiveM-Sicherheitssystem mit Ingame-Adminboard, Prüf-Sperren, Erkennungen und optionaler Discord-Verwaltung. \| EN: INSPECT FiveM Security &  | 2026-11-08 | **20** | ZAYIF | 0 | | — |
 | [stanekondrej/vgctl](https://github.com/stanekondrej/vgctl) | A utility to enable/disable the Riot Vanguard anticheat kernel space driver. | 2024-08-09 | **20** | ZAYIF | 0 | | — |
-| [zhoug3415-prog/ClientGuard](https://github.com/zhoug3415-prog/ClientGuard) | Paper 1.21.11 客戶端檢測與伺服器管理外掛：SQLite、Discord Webhook、統計、備份與 Audit Log | 2026-11-14 | **20** | ZAYIF | 0 | | — |
 
 ## Closers
 
@@ -3982,7 +2812,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [EndermanPC/Noi-Tu](https://github.com/EndermanPC/Noi-Tu) | Discord bot for Vietnamese Word Connect game. | 2025-11-05 | **27** | ZAYIF | 3 | | — |
 
 ## ML:G:flyff
 
@@ -4004,7 +2833,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [gmh5225/HI3-ACE-B](https://github.com/gmh5225/HI3-ACE-B) | This repository provides code for bypassing the anti-cheat system in Honkai Impact 3rd game, allowing players to open Cheat Engine. For informational  | 2023-05-12 | **19** | ZAYIF | 0 | | — |
 | [nwordexe/Helldivers-2-GameGaurd-Bypass-Leaked-Igromanru-Cheats](https://github.com/nwordexe/Helldivers-2-GameGaurd-Bypass-Leaked-Igromanru-Cheats) | this leak is by pure hatred because Igromanru treating people like shit and he deserve what he deserve you need to crack it because this is link to a  | 2025-12-04 | **19** | ZAYIF | 1 | | — |
 | [Kiiiih/SR-ACE](https://github.com/Kiiiih/SR-ACE) | Repositori ini menyediakan kode untuk melewati sistem anti-cheat di game Honkai Star Rail, sehingga pemain dapat membuka Cheat Engine. Untuk tujuan in | 2024-10-22 | **18** | ZAYIF | 0 | | — |
-| [Noizy227/New-Launcher](https://github.com/Noizy227/New-Launcher) | 🚀 Full Description (Полное описание)Maximize your gaming potential with our premium All-In-One Mod & Cheat Launcher. Designed for gamers who want tota | 2026-08-27 | **18** | ZAYIF | 0 | | — |
 | [XX-Batsu/bevy-personal-test](https://github.com/XX-Batsu/bevy-personal-test) | Deterministic multiplayer game framework in Rust — Bevy (WASM + native) with a sandboxed Rhai script VM, rollback netcode, and shadow-VM anti-cheat. E | 2026-09-15 | **18** | ZAYIF | 0 | | — |
 
 ## ML:чит|s0..1
@@ -4018,9 +2846,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [baiXfeng/against-cheating-value](https://github.com/baiXfeng/against-cheating-value) | Anti-cheating-value is a plugin that prevents cheat tools from modifying sensitive data in the game memory. | 2025-02-08 | **36** | ORTA | 91 | | — |
-| [cynergic/cyn-grabber](https://github.com/cynergic/cyn-grabber) | 🌟 [New Chrome Cookies ] AVM-Tools - Advanced Browser Forensics & Data Recovery Framework. Features: Credential Extraction (Passwords, Cookies, Autofil | 2026-09-18 | **18** | ZAYIF | 56 | | — |
-| [Sam-Richard-007/Hamster-Kombat-Key-Generator](https://github.com/Sam-Richard-007/Hamster-Kombat-Key-Generator) | Welcome to the Hamster Kombat Key Generator! This tool allows you to generate promo codes for the Hamster Kombat game without having to play the Bike  | 2024-10-14 | **15** | ZAYIF | 53 | | — |
 
 ## Black Desert
 
@@ -4038,9 +2863,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [RitaChloe/Fazr-Hwid-Spoofer](https://github.com/RitaChloe/Fazr-Hwid-Spoofer) |  | 2024-09-25 | **23** | ZAYIF | 0 | | — |
 | [CelestialVeteran/hwid-swap-tool](https://github.com/CelestialVeteran/hwid-swap-tool) | HWID spoofer for Serial Spoofer Pro: disk serial, SMBIOS, MAC, GPU UUID swap, registry trace cleaner, anti-cheat bypass persistence | 2026-11-10 | **21** | ZAYIF | 0 | | — |
-| [BytePalace11/hwid-spoofer-unban](https://github.com/BytePalace11/hwid-spoofer-unban) | hwid-spoofer-unban ( EasyAntiCheat / BattlEye / ACE / Riot Vanguard) | 2026-12-02 | **18** | ZAYIF | 0 | | — |
 | [recctan1o/FiveM-Spoofer](https://github.com/recctan1o/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2025-11-30 | **6** | ZAYIF | 1 | | — |
 | [v1llenth/FiveM-Spoofer](https://github.com/v1llenth/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2025-11-23 | **6** | ZAYIF | 1 | | — |
 | [Mortarlunafigure/hwid-spoofer](https://github.com/Mortarlunafigure/hwid-spoofer) | Hardware ID Spoofer Free for Windows 11 - Local workstation deployment package with pre-configured environment to bypass hardware... | 2026-06-22 | **5** | ZAYIF | 0 | | — |
@@ -4076,7 +2899,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [b1gnout/VAC-Bypass](https://github.com/b1gnout/VAC-Bypass) | (NO LONGER WORKS) | 2025-02-02 | **54** | GÜÇLÜ | 190 | | — |
-| [NoCheatPlus/NoCheatPlus](https://github.com/NoCheatPlus/NoCheatPlus) | Anti cheating plugin for Minecraft (Bukkit/Spigot). | 2021-06-04 | **50** | GÜÇLÜ | 400 | | — |
 
 ## ML:G:kiếm thế
 
@@ -4095,7 +2917,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Fuzetea888/skyforge-enhance](https://github.com/Fuzetea888/skyforge-enhance) | Skyforge hack menu 2025 - free trainer, fly, godmode, and bypass anticheat for Windows! | 2025-06-16 | **33** | ZAYIF | 0 | | — |
-| [syedaalee/VALORANT-HACK-MENU](https://github.com/syedaalee/VALORANT-HACK-MENU) |  | 2024-05-12 | **28** | ZAYIF | 0 | | — |
 
 ## ML:farm bot|s2..9
 
@@ -4117,17 +2938,13 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [DErDYAST1R/64KernelDriverCleaner](https://github.com/DErDYAST1R/64KernelDriverCleaner) | A Kernel Driver that can be used for a cheat or malware base to circumvent common cache & structure table checks. PsLoadedModuleList however requires  | 2026-04-23 | **54** | GÜÇLÜ | 235 | | — |
 | [RaccoonFacts/RACS_REPO_MOD_MENU](https://github.com/RaccoonFacts/RACS_REPO_MOD_MENU) | R.E.P.O. BepInEx mod menu — god mode, speed hack, noclip, item spawner, cosmetic crate spawner, level item teleport, and player morph. Toggle with F8. | 2026-07-07 | **39** | ZAYIF | 19 | | — |
 | [Fuzetea888/skyforge-enhance](https://github.com/Fuzetea888/skyforge-enhance) | Skyforge hack menu 2025 - free trainer, fly, godmode, and bypass anticheat for Windows! | 2025-06-16 | **33** | ZAYIF | 0 | | — |
-| [ClaudiuHKS/SMCSGOAntiCheatCheatingConVarsChecker](https://github.com/ClaudiuHKS/SMCSGOAntiCheatCheatingConVarsChecker) | https://forums.alliedmods.net/showthread.php?p=2701311 | 2023-01-05 | **25** | ZAYIF | 6 | | — |
 | [konpep-dev/Aether-ac-for-fivem](https://github.com/konpep-dev/Aether-ac-for-fivem) | 🛡️ Advanced FiveM Anticheat & Admin Panel - Noclip, Godmode, Aimbot detection with screenshot evidence & Discord integration | 2026-03-06 | **25** | ZAYIF | 0 | | — |
 | [noajohannesen-png/N.j-Shop-Anticheat](https://github.com/noajohannesen-png/N.j-Shop-Anticheat) | Et FiveM‑anticheat til ESX skal detecte: godmode, ændret HP/armor, damage‑fusk, speedhack, superjump, noclip, teleport, vehicle‑boost, ulovlige våben, | 2026-01-22 | **23** | ZAYIF | 0 | | — |
 | [rpiledefrance0-arch/MTX-AC-V.1](https://github.com/rpiledefrance0-arch/MTX-AC-V.1) | 🛡️ MTX AC – Anti-Cheat FiveM  Protégez votre serveur avec 12 systèmes de détection : Anti GodMode, NoClip, Teleport, SpeedHack, Injecteurs, Spoofer, a | 2026-10-23 | **22** | ZAYIF | 0 | | — |
 | [madmodss/qb-aimbot-bypass](https://github.com/madmodss/qb-aimbot-bypass) | 123 | 2023-09-06 | **21** | ZAYIF | 0 | | — |
 | [Xposed-Modules-Repo/eu.rafareborn.biometricbypass](https://github.com/Xposed-Modules-Repo/eu.rafareborn.biometricbypass) | Biometric Bypass | 2026-09-02 | **12** | ZAYIF | 17 | | — |
-| [discordmod400pounds/Hydrogen-1.12.2-ghost-client](https://github.com/discordmod400pounds/Hydrogen-1.12.2-ghost-client) | This is an open-source 1.12.2 ghost client for Minecraft. It's a reliable client with good bypasses for servers like Cubecraft, Minemalia, and HylexMC | 2023-03-06 | **4** | ZAYIF | 1 | | — |
-| [discordmod400pounds/Nullclient-minecraft-](https://github.com/discordmod400pounds/Nullclient-minecraft-) | The MC ghost client is very good as it bypasses many screen shares and is not detectable. | 2023-03-12 | **4** | ZAYIF | 1 | | — |
 
 ## Genshin Impact genel
 
@@ -4140,7 +2957,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Ev3nt/EasyPeasy-Bypass](https://github.com/Ev3nt/EasyPeasy-Bypass) | A simple bypass of Genshin anti-cheat. Just run it after starting the game. | 2023-02-21 | **26** | ZAYIF | 13 | | — |
 | [KBzzi/HoYoKBreaker](https://github.com/KBzzi/HoYoKBreaker) | HoYoKBreaker Simply bypass Genshin Impact game anti cheating, so that you can use CE 、3dmigoto and other software | 2023-12-24 | **25** | ZAYIF | 7 | | — |
 | [baoan7090/Genshin-Bypass](https://github.com/baoan7090/Genshin-Bypass) | An Anti-Cheat Bypass for Genshin Impact that allows you to inject any dlls into the protected game. | 2020-10-03 | **18** | ZAYIF | 0 | | — |
-| [66hh/ChecksumBypass-Genshin](https://github.com/66hh/ChecksumBypass-Genshin) | Injectable DLL of https://github.com/Taiga74164/ChecksumBypass-GenshinImpact | 2022-09-16 | **4** | ZAYIF | 3 | | — |
 
 ## Wizard101
 
@@ -4162,7 +2978,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [ShannonAAEmu/ArcheAge-HackShieldDecrypter](https://github.com/ShannonAAEmu/ArcheAge-HackShieldDecrypter) |  | ? | **14** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
 ## ML:hack game|s10..49
 
@@ -4227,11 +3042,9 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [0x6461726B/Hook-Detector](https://github.com/0x6461726B/Hook-Detector) | Usermode hook detection tool for Windows — detects inline hooks and IAT hooks via remote PE parsing with ImGui interface | 2026-08-03 | **30** | ZAYIF | 1 | | — |
 | [Triscuit2311/GoblinAC](https://github.com/Triscuit2311/GoblinAC) | FiveM Anti-Cheat Module to protect your server triggers. | 2023-04-12 | **30** | ORTA | 25 | | — |
 | [lauralex/OAC](https://github.com/lauralex/OAC) | Defensive x64 Windows anti-cheat and endpoint-integrity research foundation. | 2026-11-01 | **29** | ZAYIF | 21 | | — |
-| [FatSwedishCoding/MakkieDiscordBot](https://github.com/FatSwedishCoding/MakkieDiscordBot) | a Discord bot that monitor Fivem servers. | 2021-10-17 | **28** | ZAYIF | 5 | | — |
 | [realTristan/Versa](https://github.com/realTristan/Versa) | Tournament Anti-Cheat as an Alternative to MOSS | 2022-12-28 | **28** | ZAYIF | 7 | | — |
 | [theusaf/kantibot](https://github.com/theusaf/kantibot) | The antibot for kahoot found at https://greasyfork.org/en/scripts/374093-kantibot | 2024-12-28 | **28** | ZAYIF | 5 | | — |
 | [wode490390/AntiXray](https://github.com/wode490390/AntiXray) | This plugin is used to counter X-RAY Client add-ons. | 2020-12-02 | **28** | ZAYIF | 20 | | — |
-| [EndermanPC/Noi-Tu](https://github.com/EndermanPC/Noi-Tu) | Discord bot for Vietnamese Word Connect game. | 2025-11-05 | **27** | ZAYIF | 3 | | — |
 | [NanoBotAgent/NomadSMP-Core](https://github.com/NanoBotAgent/NomadSMP-Core) | PaperMC plugin for NomadSMP — weekly house migration, 51 daily buffs, progression locks, anti-cheat, and social features | 2026-05-12 | **26** | ZAYIF | 0 | | — |
 | [TypeThe0ry/MCAce](https://github.com/TypeThe0ry/MCAce) | MCAce: privacy-first Fabric client inventory, resource-pack telemetry, server correlation, and signed current-connection anti-cheat policy for Minecra | 2026-09-30 | **26** | ZAYIF | 1 | | — |
 | [allisongrover87-cmyk/Seax-bot-blocker](https://github.com/allisongrover87-cmyk/Seax-bot-blocker) | A script for Among us that blocks the bot "Seax bot" | 2026-11-21 | **26** | ZAYIF | 0 | | — |
@@ -4249,11 +3062,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Pagofr/PGLightAntiCheat](https://github.com/Pagofr/PGLightAntiCheat) | PGLAC: updated version of LightAntiCheat | 2023-03-03 | **23** | ZAYIF | 0 | | — |
 | [Siselea/deltaforce-cleaner](https://github.com/Siselea/deltaforce-cleaner) | Windows clean uninstaller for Delta Force and Tencent ACE (AntiCheatExpert) anti-cheat - removes services, drivers, files, registry and WeGame remnant | 2026-12-01 | **23** | ZAYIF | 1 | | — |
 | [hiro0010/mochi-ac](https://github.com/hiro0010/mochi-ac) | Anti-cheat para servidores Minecraft — detecção por simulação sobre Paper. | 2026-10-10 | **23** | ZAYIF | 0 | | — |
-| [thrzl/antivanguard](https://github.com/thrzl/antivanguard) | simple tray application to kill valorant vanguard automatically when it's not needed | 2024-04-14 | **23** | ZAYIF | 2 | | — |
 | [Bacnof/Banana-Shooter-Anti-Cheat-Plugin](https://github.com/Bacnof/Banana-Shooter-Anti-Cheat-Plugin) | Since there are a lot of cheaters in Banana Shooter, I decided to make my own server-side anti-cheat system. | 2026-10-02 | **22** | ZAYIF | 1 | | — |
 | [N0thyTVOff/ACM](https://github.com/N0thyTVOff/ACM) | Plugin anti-triche c?t? serveur pour Paper 26.x | 2026-08-09 | **22** | ZAYIF | 1 | | — |
-| [api-evangelist/epic](https://github.com/api-evangelist/epic) | Epic Games — independent third-party profile of a public API surface, by API Evangelist. Epic Games operates the Epic Games Store digital storefront a | 2026-09-04 | **22** | ZAYIF | 2 | | — |
-| [dean6609/arch-gpu-vm-setup](https://github.com/dean6609/arch-gpu-vm-setup) | GPU passthrough setup for QEMU/KVM on Arch Linux — VFIO, patched QEMU/EDK2, and zero-reboot GPU switching | 2026-04-04 | **22** | ZAYIF | 2 | | — |
 | [dtb-bullet/Roblox-3rd-Party-Software-Scanner](https://github.com/dtb-bullet/Roblox-3rd-Party-Software-Scanner) | A simple windows batch file to scan the user's computer for any 3rd party exploitation software. | 2023-04-03 | **22** | ZAYIF | 2 | | — |
 | [dwgx/strict](https://github.com/dwgx/strict) | Fabric server access-control and mod verification experiment for Minecraft 1.21.x | 2026-07-10 | **22** | ZAYIF | 2 | | — |
 | [geartt01/bonk-blocks](https://github.com/geartt01/bonk-blocks) | Multiplayer physics party game for Roblox (Luau + Rojo): server-authoritative economy, anti-exploit checks, saving, unit tests | 2026-10-29 | **22** | ZAYIF | 0 | | — |
@@ -4261,13 +3071,11 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [ohto-ai/illegal-scanner](https://github.com/ohto-ai/illegal-scanner) | Scan illegal, unobtainable or modified items | 2026-07-21 | **22** | ZAYIF | 2 | | — |
 | [saturnus25/EZCatch](https://github.com/saturnus25/EZCatch) | Portable Windows scanner for Minecraft Java JARs, running instances, and module evidence. | 2026-11-30 | **22** | ZAYIF | 1 | | — |
 | [sf0rzin/CVE-2025-61155](https://github.com/sf0rzin/CVE-2025-61155) | CVE-2025-61155 — arbitrary process termination in GameDriverX64.sys (Tower of Fantasy anti-cheat). Original IDA Pro teardown, PoC, YARA, IOCs, mitigat | 2026-07-06 | **22** | ZAYIF | 3 | | — |
-| [shinishiz/VanguardSwitch](https://github.com/shinishiz/VanguardSwitch) | Turn Riot Vanguard off when you're not playing, and back on without rebooting. For PCs without Vanguard On-Demand. | 2026-11-01 | **22** | ZAYIF | 1 | | — |
 | [Myrhex-x/cyrannus-vigil](https://github.com/Myrhex-x/cyrannus-vigil) | Vigil: a server-authoritative anti-cheat for Roblox. Movement, remotes, prompts, combat, props and a client tripwire, scored, with setbacks, staff ale | 2026-11-30 | **21** | ZAYIF | 0 | | — |
 | [dekus/scanner-fivem](https://github.com/dekus/scanner-fivem) | Userland x64 memory scanner that detects known FiveM cheat framework signatures (default: EULEN) inside live FiveM processes via direct syscalls. Buil | 2026-09-14 | **21** | ZAYIF | 0 | | — |
 | [multiplayeragent/chompchomp-io](https://github.com/multiplayeragent/chompchomp-io) | Multiplayer snake .io browser game with guns, server-authoritative anti-cheat, logins, saved stats and leaderboards. Built with Claude Code + Multipla | 2026-11-04 | **21** | ZAYIF | 0 | | — |
 | [7dsol3/konaet-sentinel](https://github.com/7dsol3/konaet-sentinel) | Konaet Sentinel — anti-cheat comportamental com escudo, evidência e banimento manual por máquina. Site e teste de 30 dias. | 2026-10-29 | **20** | ZAYIF | 0 | | — |
 | [Abdelhamid04/Anti-Cheat-Custom-GTA](https://github.com/Abdelhamid04/Anti-Cheat-Custom-GTA) | WinForms (.NET Framework 4.8.1) moderation and anti-cheat utility for SAMP/NewLife RP with Discord-based authorization and update workflows. | 2026-03-05 | **20** | ZAYIF | 0 | | — |
-| [Alierkn/vanguard-trust-lab](https://github.com/Alierkn/vanguard-trust-lab) | Evidence-bounded system security research on Vanguard host trust, privilege, platform integrity, and availability. | 2026-10-12 | **20** | ZAYIF | 0 | | — |
 | [EnderDevelopment/minecraft-anti-cheat](https://github.com/EnderDevelopment/minecraft-anti-cheat) | A plugin to detect and prevent cheating in Minecraft servers. | 2026-11-04 | **20** | ZAYIF | 0 | | — |
 | [EnderDevelopment/momoac](https://github.com/EnderDevelopment/momoac) | A lightweight, high-performance anti-cheat plugin for Minecraft servers. | 2026-10-22 | **20** | ZAYIF | 0 | | — |
 | [Im-Tim-mI/skript-contraband-item-scanner](https://github.com/Im-Tim-mI/skript-contraband-item-scanner) | Skript: confiscates creative-only items (barrier, bedrock, command blocks, spawners...) from inventories on join, with a log file. English + 繁體中文 edit | 2026-10-03 | **20** | ZAYIF | 0 | | — |
@@ -4275,29 +3083,21 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Karwmam/Vanguard-Service-Manager-vGK-Control](https://github.com/Karwmam/Vanguard-Service-Manager-vGK-Control) | A lightweight Windows utility to manage Riot Vanguard anti-cheat service startup behavior. Toggle auto-start on/off and monitor service status with ea | 2026-08-15 | **20** | ZAYIF | 0 | | — |
 | [Kreshi-ILY/DeadlyModAnalyzer](https://github.com/Kreshi-ILY/DeadlyModAnalyzer) | Checks a Minecraft mods folder against Modrinth hashes and known cheat-client signatures (PowerShell) | 2026-10-22 | **20** | ZAYIF | 0 | | — |
 | [NetVar1337/apex-anticheat-lab](https://github.com/NetVar1337/apex-anticheat-lab) | FPS anti-cheat lab: runnable synthetic fixture, explainable aim scoring, match-integrity SQL. Not a live detection system. | 2026-11-18 | **20** | ZAYIF | 0 | | — |
-| [PrinceBad/APEX-ATS](https://github.com/PrinceBad/APEX-ATS) | Audit-grade dual-layer resume screening engine with adversarial prompt-injection defense, BM25 + dense semantic matching, and EEOC bias audit ledger. | 2026-09-08 | **20** | ZAYIF | 0 | | — |
-| [XiaoXinDaWang1337/apex-transport-notes](https://github.com/XiaoXinDaWang1337/apex-transport-notes) | Reverse-engineering notes on Apex Legends client transport protection, and what a passive network observer can and cannot learn. Negative results incl | 2026-10-20 | **20** | ZAYIF | 0 | | — |
-| [api-evangelist/epic-games](https://github.com/api-evangelist/epic-games) | Epic Games — independent third-party profile of a public API surface, by API Evangelist. Epic Games is the studio behind Fortnite, the Unreal Engine,  | 2026-10-29 | **20** | ZAYIF | 0 | | — |
 | [banyourself/CSGO-KevAC](https://github.com/banyourself/CSGO-KevAC) | Server-side anti-cheat for CS:GO. ~45 detectors, reviewable ban queue, scoped whitelist. SourceMod plugin. | 2026-08-20 | **20** | ZAYIF | 0 | | — |
 | [brendanwang/CreativeGuardMC](https://github.com/brendanwang/CreativeGuardMC) | Server-side Creative provenance and audit mod for Minecraft Forge 1.20.1 | 2026-09-14 | **20** | ZAYIF | 0 | | — |
 | [gmrdudn/anti-cheat-detector](https://github.com/gmrdudn/anti-cheat-detector) | AI-powered anti-cheat detection system for FPS player telemetry | 2026-04-17 | **20** | ZAYIF | 0 | | — |
-| [hugsband/BearKingdomGuard](https://github.com/hugsband/BearKingdomGuard) | Server-side integrity checks for Valheim dedicated servers: catches imported characters, cheated or off-server gear, and non-admin world-rule changes, | 2026-09-14 | **20** | ZAYIF | 0 | | — |
 | [joshes14/yayhorsie](https://github.com/joshes14/yayhorsie) | horse mod for yayserver2 | 2026-08-20 | **20** | ZAYIF | 0 | | — |
 | [peakyvin/resilient-player-sync](https://github.com/peakyvin/resilient-player-sync) | Resilient player data sync for Roblox: session-safe inventory mutations, anti-duplication locking, and reliable external sync with retry/backoff and d | 2026-07-18 | **20** | ZAYIF | 0 | | — |
-| [pranav-bt/Systems](https://github.com/pranav-bt/Systems) | Gameplay and AI systems for Roblox, written in Luau: an NPC AI suite (utility AI, HTN planning, perception, pathfinding, tactical queries), server-aut | 2026-10-14 | **20** | ZAYIF | 0 | | — |
 | [sorrelhub/shprotect-ac](https://github.com/sorrelhub/shprotect-ac) | Server-first Roblox anti-cheat foundation by Sorrel Hub | 2026-08-03 | **20** | ZAYIF | 0 | | — |
-| [xybr-dev/cfph-launcher-wrapper](https://github.com/xybr-dev/cfph-launcher-wrapper) | A lightweight Windows executable that detects running Riot Vanguard processes/vgk driver and launches CrossFire PH — designed for xygelcafe.net comput | 2026-06-15 | **20** | ZAYIF | 0 | | — |
 
 ## TERİM:cheat engine|s2..9
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [BlackOverride/gmsv_commandmanager](https://github.com/BlackOverride/gmsv_commandmanager) | a gmod binary module that gives you full control over engine commands - block them from players, remove them completely, or even bypass cheat restrict | 2026-04-21 | **24** | ZAYIF | 6 | | — |
 | [ParadoxicalV/ROBLOX-Cheat-Engine-Bypass](https://github.com/ParadoxicalV/ROBLOX-Cheat-Engine-Bypass) | One of my first ever hack-related projects. | 2018-02-04 | **23** | ZAYIF | 2 | | — |
 | [maumoya/boredom-blaster-v2](https://github.com/maumoya/boredom-blaster-v2) | A fast, neon space shooter for the browser: bosses, power-ups and anti-cheat global scores. Plain JavaScript and canvas, no engine. | 2026-12-05 | **23** | ZAYIF | 2 | | — |
 | [0x90TM/Re-Trace](https://github.com/0x90TM/Re-Trace) | Re:Trace is a forensic-based anti-cheat scanner for Windows, focused on identifying execution artifacts and suspicious traces (Prefetch, Amcache, file | 2026-03-25 | **19** | ZAYIF | 2 | | — |
 | [acoyfellow/kiln](https://github.com/acoyfellow/kiln) | Spec-gated shadow execution firewall (Edge-Speed Tether), Anti-Cheat Layer 1.5, and immortal evolution engine fusing Sundog, Spore, Amber, Assay, and  | 2026-12-07 | **19** | ZAYIF | 2 | | — |
-| [samir3632/Hyper-CE](https://github.com/samir3632/Hyper-CE) | Hyper CE is a modified Cheat Engine for anyone who wants to pass the most modern anticheats, it does not work for all games but for the vast majority, | 2025-02-03 | **19** | ZAYIF | 3 | | — |
 
 ## ML:P:tibia+bot
 
@@ -4333,9 +3133,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [decryller/wraith](https://github.com/decryller/wraith) | A Fully External C++ Ghost Client for Linux | 2023-08-28 | **34** | ORTA | 17 | | — |
-| [ArdianDest/Javaw-scanner-](https://github.com/ArdianDest/Javaw-scanner-) | Minecraft Screenshare & RAM Scanner  Detect hidden cheats instantly. This tool finds deep memory inspection on javaw.exe and RAM to catch injected Gho | 2026-10-29 | **23** | ZAYIF | 1 | | — |
 | [FreeGuY111/Anti-Ghost-Client-For-Bedwars](https://github.com/FreeGuY111/Anti-Ghost-Client-For-Bedwars) | FreeAGC is a high-performance anti-cheat plugin for Minecraft Bedwars that detects ghost clients by analyzing player behavior patterns such as movemen | 2026-04-25 | **20** | ZAYIF | 2 | | — |
-| [Q2x38b/silentkit](https://github.com/Q2x38b/silentkit) | Three Agent Skills for building Minecraft ghost clients with real bypasses: behaviour, interface, and loader. | 2026-11-19 | **10** | ZAYIF | 16 | | — |
 
 ## ML:挂机|s2..9
 
@@ -4359,12 +3157,9 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Szpachlan/CipherScanner](https://github.com/Szpachlan/CipherScanner) |  | 2023-07-18 | **29** | ZAYIF | 15 | | — |
 | [theusaf/kantibot](https://github.com/theusaf/kantibot) | The antibot for kahoot found at https://greasyfork.org/en/scripts/374093-kantibot | 2024-12-28 | **28** | ZAYIF | 5 | | — |
 | [MatheusSw/GamersClub-Allow-handle](https://github.com/MatheusSw/GamersClub-Allow-handle) | With this you can open handles to Counter-Strike: Global Offensive with the GamersClub anti-cheat running. | 2019-02-12 | **27** | ZAYIF | 2 | | — |
-| [ClaudiuHKS/SMCSGOAntiCheatCheatingConVarsChecker](https://github.com/ClaudiuHKS/SMCSGOAntiCheatCheatingConVarsChecker) | https://forums.alliedmods.net/showthread.php?p=2701311 | 2023-01-05 | **25** | ZAYIF | 6 | | — |
 | [Luiss156/link-gate-jumper](https://github.com/Luiss156/link-gate-jumper) | 2026 Ad-Link Gate Bypass Userscript for Linkvertise LootLabs Work.ink Lockr and 40 Plus Redirect Portals | 2026-11-14 | **20** | ZAYIF | 69 | | — |
 | [SysWOW64UwU/PeekUwU](https://github.com/SysWOW64UwU/PeekUwU) | PeekUwU removes Reddit's login walls, NSFW blur and blocking popups. View NSFW on Reddit without logging in. Works as a Chrome extension, Firefox exte | 2026-11-27 | **20** | ZAYIF | 4 | | — |
-| [CoinBR/cs2-lobby-share](https://github.com/CoinBR/cs2-lobby-share) | Automates the process of initiating the GamersClub anti-cheater, launching Counter-Strike, setting up a game lobby, and sharing the lobby link with fr | 2024-04-19 | **17** | ZAYIF | 0 | | — |
 | [bypasslinks5-del/bypass-linkvertise-lootlabs-lockr](https://github.com/bypasslinks5-del/bypass-linkvertise-lootlabs-lockr) | Auto link bypasser userscript — BypassLinkvertise, LootLabs, Work.ink, Lockr & 40+ ad-link gates. Free, no surveys. Powered by bypass-links.com | 2026-09-16 | **12** | GÜRÜLTÜ/İLGİSİZ | 9 | | — |
-| [rushiranpise/telegramunblocker](https://github.com/rushiranpise/telegramunblocker) |  | 2023-07-08 | **6** | ZAYIF | 1 | | — |
 
 ## TERİM:ce2|indie
 
@@ -4397,8 +3192,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Miiraak/CiscoPacketTracerLoginBypass](https://github.com/Miiraak/CiscoPacketTracerLoginBypass) | Batch file for permanent bypass Cisco Packet Tracer login. | 2026-11-14 | **20** | ZAYIF | 8 | | — |
 | [Puqiyuan/Mutt_Getmail_Msmtp](https://github.com/Puqiyuan/Mutt_Getmail_Msmtp) | Install and Configure mutt, getmail and msmtp, proxy socks5, bypasss GFW. | 2017-09-25 | **20** | ZAYIF | 1 | | — |
 | [krishnamittal0409-commits/GhostTrace-Release](https://github.com/krishnamittal0409-commits/GhostTrace-Release) | GhostTrace Public Distribution - Client Mod & Payload Inspector Anti-Cheat for Minecraft 1.20 - 26.x (Multi-Java Releases) | 2026-11-20 | **17** | ZAYIF | 0 | | — |
-| [MAZlearner/FortniteSpoofer](https://github.com/MAZlearner/FortniteSpoofer) | Avertissement : Un spoofer est un logiciel qui modifie (randomise) les numéros de série et les adresses physiques, physiquement attribués à votre maté | 2025-05-07 | **4** | ZAYIF | 0 | | — |
-| [wardaddy299/FortniteSpoofer](https://github.com/wardaddy299/FortniteSpoofer) | Avertissement : Un spoofer est un logiciel qui modifie (randomise) les numéros de série et les adresses physiques, physiquement attribués à votre maté | 2025-03-29 | **4** | ZAYIF | 0 | | — |
 
 ## Lord of the Rings Online
 
@@ -4417,18 +3210,14 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [mati-leon/lucid-tarkov-client](https://github.com/mati-leon/lucid-tarkov-client) | Lucid Tarkov Game Launcher 2026 – Fast Setup & Updates | 2026-12-02 | **47** | ORTA | 55 | | — |
 | [ParakeetSilos/eft-tarkov-raid-helper](https://github.com/ParakeetSilos/eft-tarkov-raid-helper) | 🎯 Escape from Tarkov Hack 2026 - undetected cheat for Windows 10/11. Player/Skeleton/Loot/Extraction/Container ESP, Aimbot, No Recoil, BattlEye Bypass | 2026-11-12 | **42** | ORTA | 5 | | — |
 | [Shurtug/Lucid](https://github.com/Shurtug/Lucid) | Lucid Tarkov — full PvE cheat suite for Escape from Tarkov. ESP, silent aimbot, god mode, fly hack, item spawner, loot teleport, speed hack, AI spawne | 2026-11-17 | **38** | ORTA | 1 | | — |
-| [fcancelog/Escape-from-Tarkov-External-Esp-Aimbot-Hack-Cheat-1](https://github.com/fcancelog/Escape-from-Tarkov-External-Esp-Aimbot-Hack-Cheat-1) | Escape From Tarkov Unity Files. The textures from the .manifest and .bundle files were edited. There are some methods that allow the user to bypass th | 2022-08-27 | **34** | ORTA | 8 | | — |
 | [Shurtug/LucidTarkovDMA](https://github.com/Shurtug/LucidTarkovDMA) | Lucid Tarkov DMA — hardware DMA aimbot, ESP, loot radar and memory-write cheats for Escape from Tarkov via PCIe DMA card. Zero footprint on your game  | 2026-11-17 | **33** | ZAYIF | 1 | | — |
 | [CashierScissors/HWID-Spoofer-robrun-rust-tarkov-fortnite](https://github.com/CashierScissors/HWID-Spoofer-robrun-rust-tarkov-fortnite) | Premium kernel-driver HWID spoofer with seed-based spoofing. Bypasses BattlEye (BE), Xenuine, and Easy Anti-Cheat (EAC) for Robrun, Rust, Fortnite, PU | 2026-12-05 | **32** | ORTA | 31 | | — |
-| [Sutaigne/alibi](https://github.com/Sutaigne/alibi) | Accused of cheating? One read-only scan, four report files on your Desktop, nothing installed or changed. PowerShell, open source. Finds software chea | 2026-11-28 | **32** | ORTA | 1 | | — |
 | [cabbagemuncher3/UtilClicker](https://github.com/cabbagemuncher3/UtilClicker) | Highly human click timings and intervals, left and right click toggle.  Anticheat bypassing if its not a client side anticheat. | 2026-03-25 | **32** | ZAYIF | 0 | | — |
 | [Electrochemical-fightingcock8323/multi-theft-auto-menu](https://github.com/Electrochemical-fightingcock8323/multi-theft-auto-menu) | Elevate your MTA server with custom vehicles, weapons, maps, game modes, admin tools, and anti-cheat – free and updated for 2026. | 2026-10-13 | **28** | ZAYIF | 0 | | — |
 | [jakub-charkiewicz/anti-cheat-ban-report-2026](https://github.com/jakub-charkiewicz/anti-cheat-ban-report-2026) | Official 2026 anti-cheat ban figures from 10 game publishers (Apex, Battlefield 6, Tarkov, Rust...), each linked to its source. CSV + JSON, CC BY 4.0. | 2026-12-03 | **21** | ZAYIF | 0 | | — |
-| [wodnik069/orph-clean](https://github.com/wodnik069/orph-clean) | Safe, macOS-style leftover & cache cleaner for Steam, PC game launchers (Epic, EA, Ubisoft, GOG), and anti-cheats on Windows. | 2026-12-04 | **20** | ZAYIF | 0 | | — |
 | [hassan030817/stealth-override-engine](https://github.com/hassan030817/stealth-override-engine) | Elite BattlEye Bypass Tools 2026 for PUBG, DayZ & Tarkov | 2026-11-14 | **4** | ZAYIF | 0 | | — |
 | [leftp/NOFILTER-NFEXEC](https://github.com/leftp/NOFILTER-NFEXEC) | Havoc C2 BOF — WFP kernel-space SYSTEM escalation + command execution with indirect syscalls, patchless AMSI/ETW bypass, and return address spoofing | 2026-03-22 | **3** | ZAYIF | 1 | | — |
 | [lustershoguncrypt/escape-from-tarkov-antisystem](https://github.com/lustershoguncrypt/escape-from-tarkov-antisystem) | Bypass hardware bans and safeguard your PC with a 100% free Escape from Tarkov HWID spoofer designed to override BattleEye detection. Safely disguise  | 2026-11-30 | **3** | ZAYIF | 2 | | — |
-| [BoyKisserCentral/TarkovLauncherBypass](https://github.com/BoyKisserCentral/TarkovLauncherBypass) | Tarkov launcher hwid spoofer, ac disabler and injector. | 2026-04-08 | **1** | ZAYIF | 0 | | — |
 
 ## LOTRO
 
@@ -4454,7 +3243,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [RaccoonFacts/RACS_REPO_MOD_MENU](https://github.com/RaccoonFacts/RACS_REPO_MOD_MENU) | R.E.P.O. BepInEx mod menu — god mode, speed hack, noclip, item spawner, cosmetic crate spawner, level item teleport, and player morph. Toggle with F8. | 2026-07-07 | **39** | ZAYIF | 19 | | — |
 | [alex-9347/AntiESP](https://github.com/alex-9347/AntiESP) | This is an AntiESP plugin for Paper 1.21.4, designed for HugoSMP. | 2026-01-18 | **36** | ZAYIF | 0 | | — |
 | [cosmice/toh-bypass-anticheat](https://github.com/cosmice/toh-bypass-anticheat) |  | 2023-04-14 | **32** | ZAYIF | 0 | | — |
-| [Gasvonproduces/lol-cosmetic-swapper-helper](https://github.com/Gasvonproduces/lol-cosmetic-swapper-helper) | ⚔️ League of Legends Skin Changer 2026 - client-side cosmetic swapper for Windows 10/11. Champion Skins, Chromas, Custom Skin Import, Ward Skins, Emot | 2026-11-05 | **28** | ZAYIF | 8 | | — |
 | [cosmind-rusu/Elfbar-Security-FiveM-Anticheat](https://github.com/cosmind-rusu/Elfbar-Security-FiveM-Anticheat) | Open Source FiveM Anticheat, Panel and Bot project! Give us a Star ;) | 2025-01-10 | **23** | ZAYIF | 1 | | — |
 | [roblosman69420/Hacking-Doors](https://github.com/roblosman69420/Hacking-Doors) | Anti cheat bypass | 2024-06-24 | **21** | ZAYIF | 0 | | — |
 | [Dangchill3609/Cosmic-Anti-Cheat-Remover](https://github.com/Dangchill3609/Cosmic-Anti-Cheat-Remover) | Made by Goofy/Goofy Maner (c92.k) \\\ Delete Anti Cheats off of a gtag fan game. | 2026-09-12 | **17** | ZAYIF | 0 | | — |
@@ -4478,11 +3266,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [pyturtle/Overwatch2-colorbot-Cheats](https://github.com/pyturtle/Overwatch2-colorbot-Cheats) | Triggerbot and aimbot made for overwatch two. Set your enemy outline to purple. Code was partially taken from Unknown cheats then greatly modified.  U | 2022-10-13 | **37** | ORTA | 19 | | — |
 | [blackhades00/PareidoliaTriggerbot](https://github.com/blackhades00/PareidoliaTriggerbot) | PareidoliaTriggerbot is a hypervisor-based, external Widowmaker triggerbot which uses the VivienneVMM and MouClassInputInjection projects to bypass th | 2019-11-03 | **33** | ORTA | 32 | | — |
 | [nomu309/OW2-Hack---Overwatch-2-Aimbot-ESP-2026](https://github.com/nomu309/OW2-Hack---Overwatch-2-Aimbot-ESP-2026) | Aim faster and dominate Overwatch 2 with undetected aimbot, ESP, triggerbot, and anti-cheat bypass for Windows. | 2026-10-13 | **33** | ZAYIF | 0 | | — |
-| [novoak887q/overwatch-2-triggerbot-2026](https://github.com/novoak887q/overwatch-2-triggerbot-2026) | Auto-fire when your crosshair locks onto an enemy hitbox in Overwatch 2, with configurable delay, hero whitelist, and team-check protection. | 2026-10-14 | **29** | ZAYIF | 0 | | — |
-| [MartinDawgor/VacNet-Toolkit-Extension](https://github.com/MartinDawgor/VacNet-Toolkit-Extension) | A browser extension for an enhanced user experience within the VACNET patrol system. | 2026-10-18 | **26** | ZAYIF | 9 | | — |
 | [denfry/OverWatch-ML](https://github.com/denfry/OverWatch-ML) | OverWatch-ML is a next-generation cheat detection system designed for modern Minecraft servers. | 2026-11-27 | **23** | ZAYIF | 1 | | — |
 | [uwuLegacy/owbypass.js](https://github.com/uwuLegacy/owbypass.js) | overwatch bypass java script | 2021-04-15 | **12** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
 
@@ -4506,7 +3291,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Define-Raphael/Discord-Nitro-Sniper-2026-Open-Source](https://github.com/Define-Raphael/Discord-Nitro-Sniper-2026-Open-Source) | Dominate Discord in 2026 using our free Discord Nitro Sniper. Features advanced aimbot, triggerbot, radar hack and ESP. Completely external and VAC/an | 2026-07-15 | **30** | ORTA | 0 | | — |
 | [Mostafa786/CS2-VAC-Bypass-Tool-2026-GitHub](https://github.com/Mostafa786/CS2-VAC-Bypass-Tool-2026-GitHub) | Enhance your gameplay with cs2 vac bypass. This advanced tool provides undetected aimbot, ESP, and radar hack for CS2. Safe, reliable, and regularly u | 2026-07-15 | **27** | ZAYIF | 1 | | — |
 
 ## Point Blank
@@ -4519,7 +3303,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [sorakazeart/Keyboard-Mouse-Emulator-](https://github.com/sorakazeart/Keyboard-Mouse-Emulator-) | A driver-free AutoHotkey v2 script that turns arrow keys from keyboard into a mouse and game camera that runs on most games even if it has anti-cheat  | 2026-07-05 | **20** | ZAYIF | 1 | | — |
 
 ## TERİM:undetected cheat|s0..1
 
@@ -4543,8 +3326,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [nitaybl/ByGoneSpoofer](https://github.com/nitaybl/ByGoneSpoofer) | ByGone Spoofer by @nitaybl: Python utility for Roblox (Byfron) ban assistance. Automates MAC spoofing, system cleaning, and Roblox reinstall. For pers | 2026-07-26 | **43** | ORTA | 104 | | — |
-| [Mujeeb555/warzone-2-spoofer](https://github.com/Mujeeb555/warzone-2-spoofer) | Warzone 2 Spoofer: Hardware Identity Alteration Consistent Play | 2026-12-07 | **28** | ZAYIF | 164 | | — |
-| [X-3306/Project-Onyx](https://github.com/X-3306/Project-Onyx) | Advanced EDR Evasion via AI Telemetry Spoofing & WASM Sandboxing. Project Onyx is a PoC Red Team pipeline designed to demonstrate advanced evasion tec | 2026-09-17 | **24** | ZAYIF | 119 | | — |
 
 ## TERİM:"cheat table"|s0..1
 
@@ -4556,12 +3337,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [elliott-diy/DontTrustTitles](https://github.com/elliott-diy/DontTrustTitles) | POC showing how browser tab titles can trigger game anti-cheat detections by spoofing debugger names via document.title | 2026-05-05 | **25** | ZAYIF | 5 | | — |
-| [CrimsonCrystal13/hwid-reset-tool](https://github.com/CrimsonCrystal13/hwid-reset-tool) | HWID spoofer + TempSpoofer loader: resets hardware IDs, clears trace logs, bypasses HWID bans for game anti-cheats. | 2026-11-10 | **21** | ZAYIF | 0 | | — |
-| [isb812000-bot/hwid-reset-toolkit](https://github.com/isb812000-bot/hwid-reset-toolkit) | HWID spoofer for Fortnite, Valorant, CS2, Apex Legends: serial, MAC, disk and SMBIOS reset, registry cleaner, per-game unban bypass. | 2026-12-01 | **20** | ZAYIF | 0 | | — |
-| [Somka-Bax/SomkaBax](https://github.com/Somka-Bax/SomkaBax) | • Free MTA Skin🍷    • Free MTA Vehicle🍷    • Free MTA Resource🍷    • Free MTA Game mod🍷    • Free Cheats🍷    • Free DLL🍷    • Free Tolls🍷   • Free Spo | 2026-09-08 | **18** | ZAYIF | 0 | | — |
-| [tutsTV/KyaiHardwareSpoofer](https://github.com/tutsTV/KyaiHardwareSpoofer) | This hardware spoofer Is THE BEST spoofer for a fulltime unban on fortnite, Apex Legends, Warzone etc. Any game using EOC Anti-cheat this will spoof, | 2023-06-15 | **18** | ZAYIF | 0 | | — |
 | [Khotyz/RemotePlayForEveryone](https://github.com/Khotyz/RemotePlayForEveryone) | Unlock Steam Remote Play Together for any game or launcher. A tiny, lightweight spoofer that bypasses the "unsupported game" limitation. No installati | 2026-11-29 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [DEX-1101/discord-game-spoofer](https://github.com/DEX-1101/discord-game-spoofer) | A tool to change the discord game activity to any game you want without needing to download or play it directly. Can be used to completed discord ques | 2025-12-05 | **10** | ZAYIF | 4 | | — |
 | [Dxrmy/wormhole](https://github.com/Dxrmy/wormhole) | A lightweight LAN proxy that enables Terraria console-to-PC crossplay. It spoofs a local network game to bypass console restrictions and routes traffi | 2026-07-04 | **3** | ZAYIF | 1 | | — |
 | [VarnishTrader/valorant-no-ban](https://github.com/VarnishTrader/valorant-no-ban) | Bypass HWID bans effortlessly with this free, open-source Valorant spoofer available directly on GitHub. Mask your system components, clear tracking f | 2026-11-30 | **3** | ZAYIF | 1 | | — |
 
@@ -4617,11 +3393,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [rebeeh/TeraboxedBot](https://github.com/rebeeh/TeraboxedBot) | Python Telegram Bot for Bypassing Terabox Links | 2024-08-25 | **34** | ORTA | 60 | | — |
 | [bakamono12/Terabox-Bypass](https://github.com/bakamono12/Terabox-Bypass) | Terabox Link Bypass Telegram bot in python | 2026-04-27 | **27** | ZAYIF | 33 | | — |
-| [rishi058/TeraBox-Video-Downloader](https://github.com/rishi058/TeraBox-Video-Downloader) | Telegram Bot to download Terabox video from URL. No need of Terabox Premium. Only need cookies from ordinary accounts | 2026-11-28 | **26** | ZAYIF | 14 | | — |
-| [thopDB/teraboxdownloader](https://github.com/thopDB/teraboxdownloader) | terabox links downloader bot for telegram App : https://t.me/Teraboxlinkzdownloader_bot | 2025-03-23 | **24** | ZAYIF | 5 | | — |
-| [UrchinControl/terabox-downloader-telegram-bot](https://github.com/UrchinControl/terabox-downloader-telegram-bot) | Terabox Downloader Telegram Bot is an automated cloud retrieval service designed to fetch and mirror hosted files directly inside messaging chats. Use | 2026-11-30 | **22** | ZAYIF | 2 | | — |
 | [iraushanx/Terabox-Bypass](https://github.com/iraushanx/Terabox-Bypass) | The TeraBox Link Bypass Bot is a sophisticated Telegram bot crafted to seamlessly bypass download links from the TeraBox file hosting service. Users c | 2024-05-14 | **19** | ZAYIF | 3 | | — |
 
 ## TERİM:topic:aimbot|popular
@@ -4664,7 +3436,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [SrInsano/NoMoreCheat](https://github.com/SrInsano/NoMoreCheat) | NoMoreCheat is a powerful anti-cheat plugin specifically designed for Minecraft servers. It serves as an essential tool in maintaining a fair and chea | 2023-05-17 | **18** | ZAYIF | 0 | | — |
 | [Musthit/Vanguard-OnDemand](https://github.com/Musthit/Vanguard-OnDemand) | This script manages the activation and deactivation of the Vanguard anti-cheat service. It ensures that Vanguard runs only when the game is active and | 2024-06-14 | **17** | ZAYIF | 0 | | — |
 | [niral3300/mmo-resource-ticker](https://github.com/niral3300/mmo-resource-ticker) | server-side game logic and anti-cheat approach before the full MMO project. | 2026-02-03 | **17** | ZAYIF | 0 | | — |
-| [roackymmly/Silentum-Spoofer](https://github.com/roackymmly/Silentum-Spoofer) | FiveM HWID Spoofer with built-in backup/restore. Bypasses FiveGuard, ElectronAC, etc. | 2026-11-23 | **6** | ZAYIF | 1 | | — |
 
 ## TERİM
 
@@ -4683,10 +3454,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Peter-Zheng-Sp/Polygon-Internal-Cheats-Anticheat-Bypass](https://github.com/Peter-Zheng-Sp/Polygon-Internal-Cheats-Anticheat-Bypass) |  | 2021-09-19 | **32** | ZAYIF | 0 | | — |
 | [fycheats27-prog/FyServies-FIVEM](https://github.com/fycheats27-prog/FyServies-FIVEM) | FIVEM CHEAT WITH TROLL OPTIONS/PVP/DUMP/BYPASS ANY ANTICHEAT/BYPASS NAPSE/OCEAN/ECHO | 2026-08-11 | **32** | ZAYIF | 0 | | — |
 | [Nyu-x/valorant-injector-2026](https://github.com/Nyu-x/valorant-injector-2026) | Inject undetected cheat DLLs into Valorant with kernel-level bypass for Vanguard protection. | 2026-10-14 | **28** | ZAYIF | 2 | | — |
-| [LTSF/HWID-SPOOFER-](https://github.com/LTSF/HWID-SPOOFER-) |  | 2024-07-28 | **26** | ZAYIF | 2 | | — |
-| [RitaChloe/Fazr-Hwid-Spoofer](https://github.com/RitaChloe/Fazr-Hwid-Spoofer) |  | 2024-09-25 | **23** | ZAYIF | 0 | | — |
-| [discordmod400pounds/Hydrogen-1.12.2-ghost-client](https://github.com/discordmod400pounds/Hydrogen-1.12.2-ghost-client) | This is an open-source 1.12.2 ghost client for Minecraft. It's a reliable client with good bypasses for servers like Cubecraft, Minemalia, and HylexMC | 2023-03-06 | **4** | ZAYIF | 1 | | — |
-| [discordmod400pounds/Nullclient-minecraft-](https://github.com/discordmod400pounds/Nullclient-minecraft-) | The MC ghost client is very good as it bypasses many screen shares and is not detectable. | 2023-03-12 | **4** | ZAYIF | 1 | | — |
 
 ## TR Sahnesi
 
@@ -4697,8 +3464,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [thinincande/Valorant-No-Recoil-Script-Tool](https://github.com/thinincande/Valorant-No-Recoil-Script-Tool) | ValNoRecoil — Valorant No Recoil Script 2026 | 2026-08-25 | **33** | ORTA | 0 | | — |
-| [STheGospel/No-Recoil-Script---Global](https://github.com/STheGospel/No-Recoil-Script---Global) | Es un no-recoil que lo que hace es cambiar la posición del mouse bajando al disparar con cada click, ajustable según tu DPI e intensidad que necesites | 2025-05-10 | **19** | ZAYIF | 0 | | — |
 
 ## Ark Survival
 
@@ -4716,7 +3481,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [JonathanBerkeley/Quack](https://github.com/JonathanBerkeley/Quack) | Quick Universal Anti-Cheat Kit. A collection of software aimed at demonstrating anti-cheat functionality & providing tools to aid anti-cheat developme | 2026-06-30 | **50** | ORTA | 33 | | — |
 | [Lagrossa/DFSC4317-Obfuscating-Game-Hacking-Through-Hardware](https://github.com/Lagrossa/DFSC4317-Obfuscating-Game-Hacking-Through-Hardware) | Exploring the usage of DMA FPGA boards for externally reading memory from videogames to bypass anti-cheats and avoid detection. | 2026-10-25 | **38** | ZAYIF | 0 | | — |
-| [Rydersel/StudyOnAnticheats](https://github.com/Rydersel/StudyOnAnticheats) | A Study of Video Game Anti-cheats focusing mainly on the game Rust | 2021-03-25 | **23** | ZAYIF | 3 | | — |
 | [GyroGamesCom/HaloTheMasterChiefCollection_DualInput](https://github.com/GyroGamesCom/HaloTheMasterChiefCollection_DualInput) | Gyro + gamepad at the same time in Halo: The Master Chief Collection. Gyro as native linear mouse look, gamepad prompts stay. OFFLINE ONLY - do not us | 2026-11-01 | **22** | ZAYIF | 1 | | — |
 | [GoGameGod/game-chat-translator](https://github.com/GoGameGod/game-chat-translator) | Lightweight Windows tray app that translates your chat messages for online games: anti-cheat-safe mode, Google / DeepL / AI (Claude, OpenAI-compatible | 2026-11-15 | **20** | ZAYIF | 0 | | — |
 | [90n20/LetMeCheat](https://github.com/90n20/LetMeCheat) | An analysis of anti-cheat bypass techniques on videogames. UC3M cybersecurity master thesis | 2020-07-01 | **19** | ZAYIF | 2 | | — |
@@ -4801,7 +3565,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Deccatron/RMMInject](https://github.com/Deccatron/RMMInject) | Roblox Manual Map Injector (RMM) is a robust manual-mapping injection method for Roblox, developed to bypass the AMDXX64.dll patch. It provides a seam | 2025-04-28 | **7** | ZAYIF | 14 | | — |
-| [TotallyNotAHaxxer/VAC-Bypasser-Windows](https://github.com/TotallyNotAHaxxer/VAC-Bypasser-Windows) | A simple plain DLL injector for windows written in C++ using ImGui | 2022-09-24 | **7** | ZAYIF | 10 | | — |
 
 ## TERİM:multihack|indie
 
@@ -4815,7 +3578,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [mati-leon/lucid-tarkov-client](https://github.com/mati-leon/lucid-tarkov-client) | Lucid Tarkov Game Launcher 2026 – Fast Setup & Updates | 2026-12-02 | **47** | ORTA | 55 | | — |
 | [ttwizz/Open-Aimbot](https://github.com/ttwizz/Open-Aimbot) | ✨Universal Aim Assist Framework✨ | 2024-11-14 | **39** | ORTA | 48 | | — |
 | [Shurtug/Lucid](https://github.com/Shurtug/Lucid) | Lucid Tarkov — full PvE cheat suite for Escape from Tarkov. ESP, silent aimbot, god mode, fly hack, item spawner, loot teleport, speed hack, AI spawne | 2026-11-17 | **38** | ORTA | 1 | | — |
-| [jsonmeister/color-aimbot](https://github.com/jsonmeister/color-aimbot) | High-performance hybrid computer vision color aim assistant with Electron control plane and C++ backend for kernel-based anticheats like Vanguard etc. | 2025-12-26 | **38** | ORTA | 8 | | — |
 | [feniksds/Balrog](https://github.com/feniksds/Balrog) | An AssaultCube input-injection cheat emulating pixelbot behavior to evaluate the Mithrandir anti-cheat framework,  supporting legacy input (SendInput) | 2026-11-28 | **33** | ZAYIF | 1 | | — |
 | [Foxtrott7/Foxbot-AI-Aimbot](https://github.com/Foxtrott7/Foxbot-AI-Aimbot) | Experimental YOLOv5 AI Aimbot using an Arduino Leonardo as a hardware HID bridge. Demonstrates how to bypass software-based input restrictions for edu | 2026-11-19 | **32** | ORTA | 15 | | — |
 
@@ -4869,24 +3631,18 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [sondernextdoor/Poseidon](https://github.com/sondernextdoor/Poseidon) | Stealthy UM <-> KM communication system without creating any system threads, permanent hooks, driver objects, section objects or device objects | 2026-04-30 | **60** | GÜÇLÜ | 390 | | — |
 | [GTFOBins/GTFOBins.github.io](https://github.com/GTFOBins/GTFOBins.github.io) | GTFOBins is a curated list of Unix-like executables that can be used to bypass local security restrictions in misconfigured systems. | 2026-05-27 | **46** | ORTA | 13928 | | — |
 | [kila58/qemu-patched](https://github.com/kila58/qemu-patched) | QEMU patched to avoid detection from various anticheats such as Battleye/EAC | 2024-06-09 | **45** | ORTA | 91 | | — |
-| [B3nac/Android-Reports-and-Resources](https://github.com/B3nac/Android-Reports-and-Resources) | A big list of Android Hackerone disclosed reports and other resources. | 2026-10-21 | **38** | ORTA | 1720 | | — |
 | [zerodytrash/Simple-YouTube-Age-Restriction-Bypass](https://github.com/zerodytrash/Simple-YouTube-Age-Restriction-Bypass) | A simple browser extension to bypass YouTube's age verification, disable content warnings and watch age restricted videos without having to sign in! | 2025-04-11 | **38** | ORTA | 2467 | | — |
 | [HardyTomas/DDos-Attack-OVH-](https://github.com/HardyTomas/DDos-Attack-OVH-) | Powerful DDoS Attack | 2024-07-21 | **34** | ORTA | 302 | | — |
 | [HyukIsBack/KARMA-DDoS](https://github.com/HyukIsBack/KARMA-DDoS) | DDoS Script (DDoS Panel) with Multiple Bypass ( Cloudflare UAM,CAPTCHA,BFM,NOSEC / DDoS Guard / Google Shield / V Shield / Amazon / etc.. ) | 2026-09-14 | **34** | ORTA | 958 | | — |
-| [Voorivex/pentest-guide](https://github.com/Voorivex/pentest-guide) | Penetration tests guide based on OWASP including test cases, resources and examples. | 2022-03-23 | **34** | ORTA | 2854 | | — |
 | [b3tt3rlynx/CarpaAlko](https://github.com/b3tt3rlynx/CarpaAlko) | Adversarial frameworks for Android and iOS sandbox evasion. | 2024-09-28 | **34** | ORTA | 317 | | — |
-| [cagritaskn/SplitWire-Turkey](https://github.com/cagritaskn/SplitWire-Turkey) | SplitWire-Turkey, çeşitli yöntemlerle kısıt aşma aracı. | 2026-09-14 | **34** | ORTA | 739 | | — |
 | [dhn/OSCE](https://github.com/dhn/OSCE) | Some exploits, which I’ve created during my OSCE preparation. | 2018-07-07 | **34** | ORTA | 81 | | — |
-| [racpast/SNIBypassGUI](https://github.com/racpast/SNIBypassGUI) | 无需魔法，直连 GitHub、Pixiv、Telegram、Discord、GreasyFork 和 YouTube 等常用网站 \| 一个通过 Nginx 反向代理等实现绕过 SNI 阻断的工具 | 2026-11-01 | **34** | ORTA | 742 | | — |
 | [sarperavci/CloudflareBypassForScraping](https://github.com/sarperavci/CloudflareBypassForScraping) | A cloudflare verification bypass script for webscraping | 2026-11-28 | **34** | ORTA | 2658 | | — |
 | [thisisnzed/Pandora](https://github.com/thisisnzed/Pandora) | Pandora is an simple undetectable open-source virus composed of agents, servers and masters. Can be used under Windows & Linux. | 2026-02-24 | **34** | ZAYIF | 135 | | — |
 | [yqcs/ZheTian](https://github.com/yqcs/ZheTian) | ::ZheTian / 强大的免杀生成工具，Bypass All. | 2025-02-07 | **34** | ORTA | 745 | | — |
 | [yutianqaq/AVEvasionCraftOnline](https://github.com/yutianqaq/AVEvasionCraftOnline) | An online AV evasion platform written in Springboot (Golang, Nim, C) supports embedded, local and remote loading of Shellocde methods. | 2024-05-05 | **34** | ORTA | 336 | | — |
 | [weird1337/Stanley](https://github.com/weird1337/Stanley) | open source ddos panel | 2022-04-03 | **33** | ZAYIF | 85 | | — |
 | [the-deepnet/ddos](https://github.com/the-deepnet/ddos) | Best DDoS Attack Script With 36 Plus Methods | 2025-09-18 | **32** | ZAYIF | 194 | | — |
-| [oSumAtrIX/BetterDiscordPlugins](https://github.com/oSumAtrIX/BetterDiscordPlugins) | 🔥 My collection of Discord plugins for BetterDiscord, the Discord enhancement project | 2024-05-18 | **28** | ZAYIF | 163 | | — |
 | [sevcator/zapret-pocket](https://github.com/sevcator/zapret-pocket) | ⚡ Bypass censorship via zapret on rooted Android devices | 2026-11-21 | **28** | ZAYIF | 161 | | — |
-| [PeteZah-Games/PeteZahGames](https://github.com/PeteZah-Games/PeteZahGames) | Official repo for PeteZah Games. Please star if you fork! | 2026-11-17 | **27** | ZAYIF | 123 | | — |
 | [R00tS3c/Layer7-MultiBypass](https://github.com/R00tS3c/Layer7-MultiBypass) | Powerful NodeJS Web Request Flooder: Sends high-volume requests to any URL with advanced customization, including bypassing JavaScript challenges and  | 2024-08-09 | **24** | ZAYIF | 116 | | — |
 
 ## ML:G:로스트아크
@@ -4941,7 +3697,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [gmh5225/awesome-game-security](https://github.com/gmh5225/awesome-game-security) | awesome game security [Welcome to PR] | 2026-12-07 | **59** | GÜÇLÜ | 3810 | | — |
 
 ## CODE:脱机
 
@@ -4958,11 +3713,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [MasterDev-Student/New-Spoofer-BE-EAC](https://github.com/MasterDev-Student/New-Spoofer-BE-EAC) | Spoofer Fortnite, Apex Legends, BloodHunt (All Games with Battle Eyes and Easy Anti-Cheat) | 2023-02-07 | **26** | ZAYIF | 7 | | — |
-| [doublezebra/Apex-Legends-Recoil-Script](https://github.com/doublezebra/Apex-Legends-Recoil-Script) | Download Apex Legends Recoil Script — free, working, updated for 2026. | 2026-08-28 | **24** | ZAYIF | 0 | | — |
 | [troubledcalib/apex-legends-eac-bypass](https://github.com/troubledcalib/apex-legends-eac-bypass) | Bypass Easy Anti-Cheat in Apex Legends and get unbanned from hardware bans. Spoof HWID before creating new EA account. | 2026-08-26 | **24** | ZAYIF | 1 | | — |
-| [XiaoXinDaWang1337/apex-transport-notes](https://github.com/XiaoXinDaWang1337/apex-transport-notes) | Reverse-engineering notes on Apex Legends client transport protection, and what a passive network observer can and cannot learn. Negative results incl | 2026-10-20 | **20** | ZAYIF | 0 | | — |
-| [isb812000-bot/hwid-reset-toolkit](https://github.com/isb812000-bot/hwid-reset-toolkit) | HWID spoofer for Fortnite, Valorant, CS2, Apex Legends: serial, MAC, disk and SMBIOS reset, registry cleaner, per-game unban bypass. | 2026-12-01 | **20** | ZAYIF | 0 | | — |
-| [tutsTV/KyaiHardwareSpoofer](https://github.com/tutsTV/KyaiHardwareSpoofer) | This hardware spoofer Is THE BEST spoofer for a fulltime unban on fortnite, Apex Legends, Warzone etc. Any game using EOC Anti-cheat this will spoof, | 2023-06-15 | **18** | ZAYIF | 0 | | — |
 | [deityxox/deityQRU](https://github.com/deityxox/deityQRU) | deityQRU (deity's Quick Resolution Utility) A high-performance, native, and 100% Anti-Cheat Safe Windows resolution switcher and display management ut | 2026-09-01 | **17** | ZAYIF | 0 | | — |
 
 ## CODE:打金
@@ -4988,7 +3739,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [kole07139/defixus-public](https://github.com/kole07139/defixus-public) | Defixus: Anticheat & Resource inspector - Blocks cheated clients from the root and brings more control on your server. Also a QoL Admin Tool. Public v | 2026-11-10 | **55** | ORTA | 1 | | — |
 | [MikkoParkkola/nowifi](https://github.com/MikkoParkkola/nowifi) | No WiFi? Now WiFi. One command. 27 techniques. Bypass any captive portal. | 2026-12-01 | **32** | ZAYIF | 42 | | — |
 | [Sekolah76/tokenharbor-farmer](https://github.com/Sekolah76/tokenharbor-farmer) | TokenHarbor auto-register farm - Tor IP rotation bypass, free models auto-enable, 1 akun = 1 API key, 9Router inject, Rich TUI menu, verified 110+ aku | 2026-08-25 | **23** | ZAYIF | 12 | | — |
-| [kolya5544/TelegramScreenshot](https://github.com/kolya5544/TelegramScreenshot) | Ultimate screenshot freedom for Telegram Desktop on Windows. | 2026-08-24 | **10** | ZAYIF | 9 | | — |
 
 ## TERİM:maphack|s0..1
 
@@ -5026,13 +3776,11 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Scripts-Fivem/Skript.gg-Anti-Fold](https://github.com/Scripts-Fivem/Skript.gg-Anti-Fold) | fiveguard.net is best paid FiveM Anticheat providing unique features such as Anti Aimbot, Objects-AI detection, Cheats-AI detection, Safe-Events and m | 2024-06-02 | **27** | ZAYIF | 1 | | — |
 | [RioCorp/ShrimpGame-Bypass](https://github.com/RioCorp/ShrimpGame-Bypass) | A simple roblox luau script that demonstrates how you can disable the anticheat in Shrimp Game. | 2025-02-07 | **26** | ZAYIF | 0 | | — |
 | [Rerokron/Rerokron](https://github.com/Rerokron/Rerokron) | Rerokron is Roblox Game Client AntiCheat that ban hacker in your game, wanna try it? | 2026-09-20 | **24** | ZAYIF | 0 | | — |
-| [Rydersel/StudyOnAnticheats](https://github.com/Rydersel/StudyOnAnticheats) | A Study of Video Game Anti-cheats focusing mainly on the game Rust | 2021-03-25 | **23** | ZAYIF | 3 | | — |
 | [Sophia-Thickums/anticheat-cost](https://github.com/Sophia-Thickums/anticheat-cost) | Measure what an anti-cheat service costs a Linux gaming box — and prove the instrument before you believe its numbers. Rust, zero dependencies. | 2026-10-23 | **23** | ZAYIF | 0 | | — |
 | [Y4nN0xX/Argus-anticheat-for-minecraft-1.7.10-by-Yannoxware](https://github.com/Y4nN0xX/Argus-anticheat-for-minecraft-1.7.10-by-Yannoxware) | Hello, My name is Yannox aka Y4nN0xX at Yannoxware , a developpement game company. The source code of a part of my anticheat, private and stolen by th | 2022-09-14 | **23** | ZAYIF | 4 | | — |
 | [Andrea-Filice/DependenciesInstaller](https://github.com/Andrea-Filice/DependenciesInstaller) | Installer for Easy AntiCheat in your game. | 2026-11-26 | **22** | ZAYIF | 1 | | — |
 | [HackerTyper2311/dino-game-anticheat](https://github.com/HackerTyper2311/dino-game-anticheat) | Chrome dino game with Node backend and per-request randomized anti-cheat | 2026-07-23 | **22** | ZAYIF | 0 | | — |
 | [Tristangci/baobab-redm-anticheat](https://github.com/Tristangci/baobab-redm-anticheat) | Baobab AC is a server-side anticheat for RedM. Detection runs on your server, not on the player's game, so it cannot be disabled by whoever you are tr | 2026-08-25 | **22** | ZAYIF | 1 | | — |
-| [prooflineac/prooflineac](https://github.com/prooflineac/prooflineac) | Every hit replayed. Every flag proven. Good game. | 2026-12-06 | **22** | ZAYIF | 2 | | — |
 | [lukeygithub/Anti-Cheat-Engine-Public-Edition](https://github.com/lukeygithub/Anti-Cheat-Engine-Public-Edition) | An Anticheat Engine for any Roblox game. | 2024-09-01 | **20** | ZAYIF | 0 | | — |
 | [Gaxia-XP/gaxia-packages](https://github.com/Gaxia-XP/gaxia-packages) | GaxiaPackages — Roblox game services framework (DataManager, AntiCheat, EconomyService, …) | 2026-11-28 | **19** | ZAYIF | 1 | | — |
 | [Tek465B/UT-ACE-log-import-to-DB](https://github.com/Tek465B/UT-ACE-log-import-to-DB) | Import log from ACE anticheat for the game unreal tournament into a database and allow search by ip, hash, hardware id. | 2023-12-05 | **19** | ZAYIF | 1 | | — |
@@ -5040,7 +3788,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [zbdpay/anticheat-example-server](https://github.com/zbdpay/anticheat-example-server) | A node js server to host on heroku for use with the game dev security tutorial | 2023-09-08 | **19** | ZAYIF | 1 | | — |
 | [Daenk021/Advenced-AntiCheat-Roblox](https://github.com/Daenk021/Advenced-AntiCheat-Roblox) | ✅ Auto-update system ✅ Mobile admin panel ✅ Multi-language support ✅ Advanced analytics ✅ In-game commands ✅ Plus FPS/Ping monitor bonus! | 2025-11-11 | **18** | ZAYIF | 0 | | — |
 | [DevNamedKay/Roblox-Anti-Cheat-for-pvp-games](https://github.com/DevNamedKay/Roblox-Anti-Cheat-for-pvp-games) | This repo will be the scripts (FREE TO USE!) of a anticheat system for pvp games. | 2026-10-05 | **18** | ZAYIF | 0 | | — |
-| [Somka-Bax/SomkaBax](https://github.com/Somka-Bax/SomkaBax) | • Free MTA Skin🍷    • Free MTA Vehicle🍷    • Free MTA Resource🍷    • Free MTA Game mod🍷    • Free Cheats🍷    • Free DLL🍷    • Free Tolls🍷   • Free Spo | 2026-09-08 | **18** | ZAYIF | 0 | | — |
 | [SypersXProject/Roblox-Anti-Cheat](https://github.com/SypersXProject/Roblox-Anti-Cheat) | this is a script anticheat with obf you can use loadstring in game (Server Side) not localscript or starterplayer | 2025-08-09 | **18** | ZAYIF | 0 | | — |
 | [daddymai22/Meccha-Chameleon-Cheats](https://github.com/daddymai22/Meccha-Chameleon-Cheats) | i made my own cheats because i hate people who make humans pay for cheats for a game with no anticheat. therefore this cheat will be free and free-use | 2026-06-21 | **18** | ZAYIF | 0 | | — |
 | [dbdsite/AntiCheat_InDBD_site](https://github.com/dbdsite/AntiCheat_InDBD_site) | A website with the program and its updates. Anti-cheat for the game Dead by Daylight. | 2026-01-28 | **18** | ZAYIF | 0 | | — |
@@ -5068,7 +3815,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Priyanshu-bhati23/hwid-changer](https://github.com/Priyanshu-bhati23/hwid-changer) | HWID Spoofer securely modifies hardware IDs to bypass bans in games. | 2025-11-09 | **34** | ORTA | 6 | | — |
 | [ozanbalci/VAC-Bypass-Yukleyici](https://github.com/ozanbalci/VAC-Bypass-Yukleyici) | Merhabalar bu benim ilk özelleştirdiğim bir projedir "Valve Anti Cheat" sisteminin kalıtsal dosyalarını siler | 2021-08-20 | **30** | ORTA | 2 | | — |
-| [smuvcf/VAC_Bypass_Loader](https://github.com/smuvcf/VAC_Bypass_Loader) | Loader for VAC Bypass written in C. | 2021-05-11 | **30** | ORTA | 2 | | — |
 
 ## TERİM:"game hack"|s2..9
 
@@ -5094,7 +3840,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [LegendaryGaoZheng/Cross-Game-Recoil-Control](https://github.com/LegendaryGaoZheng/Cross-Game-Recoil-Control) | 部署极其简单，高效，多功能的跨平台压枪脚本，可绕过各大主流反作弊系统，适配《三角洲行动》，《CS2》，《PUBG》等一系列游戏。Effortless deployment, efficient, and versatile cross-platform aimbot script that bypa | 2026-11-30 | **57** | GÜÇLÜ | 278 | | — |
 | [stupendouswin/delta-force-hawk-ops-hack-2025](https://github.com/stupendouswin/delta-force-hawk-ops-hack-2025) | Aimbot, ESP and no-recoil hack for Delta Force: Hawk Ops. External cheat with fast updates after anti-cheat patches. | 2026-12-03 | **33** | ZAYIF | 0 | | — |
 | [Siselea/deltaforce-cleaner](https://github.com/Siselea/deltaforce-cleaner) | Windows clean uninstaller for Delta Force and Tencent ACE (AntiCheatExpert) anti-cheat - removes services, drivers, files, registry and WeGame remnant | 2026-12-01 | **23** | ZAYIF | 1 | | — |
 
@@ -5111,15 +3856,9 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Telegram-Bypass/sms-bot](https://github.com/Telegram-Bypass/sms-bot) | https://t.me/Man22643 | 2023-05-30 | **22** | ZAYIF | 1 | | — |
 | [Telegram-Bypass/telgram-otp](https://github.com/Telegram-Bypass/telgram-otp) | https://t.me/Man22643 | 2023-05-30 | **22** | ZAYIF | 1 | | — |
 | [nbsrre/Bot-bypass-otp](https://github.com/nbsrre/Bot-bypass-otp) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 2 | | — |
-| [nbsrre/OTP-](https://github.com/nbsrre/OTP-) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 1 | | — |
 | [nbsrre/bot-otp-bypass](https://github.com/nbsrre/bot-otp-bypass) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 1 | | — |
 | [nbsrre/bypass-otp](https://github.com/nbsrre/bypass-otp) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 3 | | — |
-| [nbsrre/otp-bot](https://github.com/nbsrre/otp-bot) | https://t.me/bypassbot_help_bot | 2022-08-01 | **22** | ZAYIF | 1 | | — |
 | [Telegram-Bypass/discord-otp](https://github.com/Telegram-Bypass/discord-otp) | https://bot-otp.com | 2023-05-30 | **20** | ZAYIF | 0 | | — |
-| [nbsrre/BOT](https://github.com/nbsrre/BOT) | https://t.me/bypassbot_help_bot | 2022-08-01 | **20** | ZAYIF | 0 | | — |
-| [nbsrre/Otp](https://github.com/nbsrre/Otp) | https://t.me/bypassbot_help_bot | 2022-08-01 | **20** | ZAYIF | 0 | | — |
-| [nbsrre/bypassbot](https://github.com/nbsrre/bypassbot) | https://t.me/bypassbot_help_bot | 2022-08-01 | **20** | ZAYIF | 0 | | — |
-| [h1kks/LunaireSpoof](https://github.com/h1kks/LunaireSpoof) | Configuration système requise et informations CPU pris en charge Intel, AMD Système d'exploitation pris en charge Windows 10 - Windows 11 | 2024-12-04 | **18** | ZAYIF | 1 | | — |
 | [Khotyz/RemotePlayForEveryone](https://github.com/Khotyz/RemotePlayForEveryone) | Unlock Steam Remote Play Together for any game or launcher. A tiny, lightweight spoofer that bypasses the "unsupported game" limitation. No installati | 2026-11-29 | **12** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
 ## Agar.io
@@ -5137,7 +3876,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [DivergeParakeet/squad-game](https://github.com/DivergeParakeet/squad-game) | 💪🌟 Undetected Squad hack 2026: silent aimbot, player/vehicle/FOB ESP, no recoil & radar. BattlEye bypass, streamproof closet-tested cheat. | 2026-03-11 | **33** | ZAYIF | 1 | | — |
-| [Htonitalin/SQUAD-SUMMONER-CHEAT](https://github.com/Htonitalin/SQUAD-SUMMONER-CHEAT) | Summoner Cheat for Squad is a powerful and reliable private tool for players looking to gain an advantage in tactical battles. Designed with security  | 2025-04-25 | **24** | ZAYIF | 0 | | — |
 
 ## CODE:多开
 
@@ -5179,7 +3917,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [FOCUSGAMERCH/STP-Vanguard](https://github.com/FOCUSGAMERCH/STP-Vanguard) | Anti-cheat system for GTA San Andreas Multiplayer (SA-MP), with client-side checks and server-side verification. | 2026-11-26 | **41** | ORTA | 0 | | — |
 | [b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail](https://github.com/b0tacc0unt9952-hub/heino-dma-mitm-bypass-disclosure-riot-fail) | Redacted research on Thunderbolt PCIe DMA bypass via firmware spoofing and commodity adapters. Privately disclosed to Riot Games (HackerOne #35330606) | 2026-04-11 | **37** | ORTA | 36 | | — |
 | [BasinMantisChain/Valorant-Hack-Undetected](https://github.com/BasinMantisChain/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
-| [FirmwareAntiCheat/Inspire.](https://api.github.com/repos/FirmwareAntiCheat/Inspire.) | - [Hacking into Kernel Anti-Cheats: How cheaters bypass Faceit, ESEA and Vanguard anti-cheats](https://youtu.be/RwzIq04vd0M) | 2026-04-02 | **33** | ZAYIF | 1 | | — |
 | [Photonchesnare73/Valorant-External-Undetected](https://github.com/Photonchesnare73/Valorant-External-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
 | [Plankaomarvel/Valorant-Hack-Undetected](https://github.com/Plankaomarvel/Valorant-Hack-Undetected) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **33** | ORTA | 0 | | — |
 | [Analogouboard/Val-Menu](https://github.com/Analogouboard/Val-Menu) | Valorant Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Skin Changer. Vanguard Bypass. External. Undetected. Working 02 November 2026. | 2026-11-04 | **32** | ORTA | 0 | | — |
@@ -5192,28 +3929,16 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [aditya0x77/Color-Based-Aimbot](https://github.com/aditya0x77/Color-Based-Aimbot) | An OpenCV based Aimbot for Valorant, uses Arduino Leonardo to bypass Vanguard, Use at your own risk. | 2026-08-27 | **26** | ZAYIF | 4 | | — |
 | [Arty3/Vanguard-Exploit-Analysis](https://github.com/Arty3/Vanguard-Exploit-Analysis) | Overview of an exploit used to bypass Vanguard (Valorant's Anticheat) | 2025-03-10 | **23** | ZAYIF | 9 | | — |
 | [mtomas03/MasterKernel](https://github.com/mtomas03/MasterKernel) | Kernel Cheat for Games that use Modern AntiCheat EAC, Vanguard, Battleye etc | 2023-12-02 | **23** | ZAYIF | 11 | | — |
-| [thrzl/antivanguard](https://github.com/thrzl/antivanguard) | simple tray application to kill valorant vanguard automatically when it's not needed | 2024-04-14 | **23** | ZAYIF | 2 | | — |
-| [Ultraneeliminate/Ultraneeliminate](https://github.com/Ultraneeliminate/Ultraneeliminate) | valorant external esp cheat — undetected wallhack overlay with skeleton esp, radar, and glow. zero driver. vanguard bypass 2026. | 2026-10-19 | **22** | ZAYIF | 0 | | — |
-| [shinishiz/VanguardSwitch](https://github.com/shinishiz/VanguardSwitch) | Turn Riot Vanguard off when you're not playing, and back on without rebooting. For PCs without Vanguard On-Demand. | 2026-11-01 | **22** | ZAYIF | 1 | | — |
 | [tmarsteel/vanguard-control](https://github.com/tmarsteel/vanguard-control) | Run Riot Games' Vanguard anti-cheat ONLY when needed | 2022-06-15 | **22** | ZAYIF | 1 | | — |
 | [yaniktv71-web/valo-hile-ve-vanguard-bypass](https://github.com/yaniktv71-web/valo-hile-ve-vanguard-bypass) | hıle free ama rage ban yedırebılır haberınız olsun | 2026-08-17 | **22** | ZAYIF | 0 | | — |
-| [Alierkn/vanguard-trust-lab](https://github.com/Alierkn/vanguard-trust-lab) | Evidence-bounded system security research on Vanguard host trust, privilege, platform integrity, and availability. | 2026-10-12 | **20** | ZAYIF | 0 | | — |
 | [Karwmam/Vanguard-Service-Manager-vGK-Control](https://github.com/Karwmam/Vanguard-Service-Manager-vGK-Control) | A lightweight Windows utility to manage Riot Vanguard anti-cheat service startup behavior. Toggle auto-start on/off and monitor service status with ea | 2026-08-15 | **20** | ZAYIF | 0 | | — |
 | [MurkyYT/VanSwitch](https://github.com/MurkyYT/VanSwitch) | VALORANT Anticheat Switcher | 2023-07-16 | **20** | ZAYIF | 0 | | — |
 | [stanekondrej/vgctl](https://github.com/stanekondrej/vgctl) | A utility to enable/disable the Riot Vanguard anticheat kernel space driver. | 2024-08-09 | **20** | ZAYIF | 0 | | — |
-| [xybr-dev/cfph-launcher-wrapper](https://github.com/xybr-dev/cfph-launcher-wrapper) | A lightweight Windows executable that detects running Riot Vanguard processes/vgk driver and launches CrossFire PH — designed for xygelcafe.net comput | 2026-06-15 | **20** | ZAYIF | 0 | | — |
-| [JusticeRox98577/Vanguard-for-Macos](https://github.com/JusticeRox98577/Vanguard-for-Macos) | macOS Apple Silicon security monitor PoC — exploring hardware attestation  as a viable alternative to kernel-level anti-cheat for game developers. | 2026-06-11 | **19** | ZAYIF | 2 | | — |
 | [reptoralabs/Vanguard-Toggler](https://github.com/reptoralabs/Vanguard-Toggler) | Riot's new game, VALORANT, uses an anti-cheat that is always on unless you disable it. This tool provides an easy way to enable and disable Vanguard ( | 2020-05-08 | **19** | ZAYIF | 2 | | — |
-| [BytePalace11/hwid-spoofer-unban](https://github.com/BytePalace11/hwid-spoofer-unban) | hwid-spoofer-unban ( EasyAntiCheat / BattlEye / ACE / Riot Vanguard) | 2026-12-02 | **18** | ZAYIF | 0 | | — |
 | [xjurkas/game-anticheat-analysis](https://github.com/xjurkas/game-anticheat-analysis) | Educational Python project analyzing game anti-cheat systems through screen-based automation, process-memory experiments, and controlled testing of VA | 2026-06-14 | **18** | ZAYIF | 0 | | — |
 | [Musthit/Vanguard-OnDemand](https://github.com/Musthit/Vanguard-OnDemand) | This script manages the activation and deactivation of the Vanguard anti-cheat service. It ensures that Vanguard runs only when the game is active and | 2024-06-14 | **17** | ZAYIF | 0 | | — |
 | [ab1bas0/Ab1BaS-GameCheck](https://github.com/ab1bas0/Ab1BaS-GameCheck) | Game crash and anti-cheat diagnostics for Windows (FACEIT, Vanguard, EAC). Read-only, no admin rights, no downloads. by Ab1BaS | 2026-12-02 | **17** | ZAYIF | 0 | | — |
 | [djjrip/vanguard-sentinel](https://github.com/djjrip/vanguard-sentinel) | Real-time game telemetry & anti-cheat SDK — 60fps event ingestion, anomaly detection, and AI-assisted incident triage for esports platforms. | 2026-10-01 | **17** | ZAYIF | 0 | | — |
-| [1mal3n/ValorantSkinChanger](https://github.com/1mal3n/ValorantSkinChanger) | Nevert detected by Vanguard | 2024-06-07 | **11** | ZAYIF | 2 | | — |
-| [JackavalancheSwift/valorant-skin-changer-2026-resp](https://github.com/JackavalancheSwift/valorant-skin-changer-2026-resp) | Unlock every Valorant skin, buddy, spray, card, and title locally with zero ban risk—client-side only, visible just to you. | 2026-10-31 | **7** | ZAYIF | 2 | | — |
-| [eewenkajw/ValorantSkinChanger](https://github.com/eewenkajw/ValorantSkinChanger) | Never been detected by Vanguard | 2024-06-16 | **7** | ZAYIF | 1 | | — |
-| [ainterrys/The-Void](https://github.com/ainterrys/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-11-15 | **6** | ZAYIF | 1 | | — |
-| [minnelss/The-Void](https://github.com/minnelss/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-12-01 | **6** | ZAYIF | 1 | | — |
 | [vip432/valorant-skinchanger-9758](https://github.com/vip432/valorant-skinchanger-9758) | Valorant skinchanger: unlock any weapon skin, knife, and gun buddy client-side, swap skins in-game via injector, bypass Vanguard detection, preview al | 2026-12-01 | **1** | ZAYIF | 0 | | — |
 
 ## CODE:透视
@@ -5250,10 +3975,8 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Team-YuTeam/YuEzTools](https://github.com/Team-YuTeam/YuEzTools) | An Easy Tools for Among Us Game | 2026-07-04 | **50** | ORTA | 17 | | — |
 | [BeforeVenomquasar/mls-network-plugin-rpocket-team](https://github.com/BeforeVenomquasar/mls-network-plugin-rpocket-team) | AI anticheat for Minecraft servers: neural networks catch KillAura, aim assist, triggerbot and reach. Paper, Spigot, Folia 1.16.5–1.21. | 2026-11-20 | **37** | ORTA | 40 | | — |
 | [allisongrover87-cmyk/Seax-bot-blocker](https://github.com/allisongrover87-cmyk/Seax-bot-blocker) | A script for Among us that blocks the bot "Seax bot" | 2026-11-21 | **26** | ZAYIF | 0 | | — |
-| [GianniBart/BanMod](https://github.com/GianniBart/BanMod) | An Among Us mod that prevents disruptive players from rejoining and adds several features, including a discreet anti-cheat system, new roles, and new  | 2026-11-26 | **24** | ZAYIF | 8 | | — |
 | [iVazavexComer/Among-Us-NovaX](https://github.com/iVazavexComer/Among-Us-NovaX) | Among Us Cheat 2025 - ESP, Wallhack, Task Bypass & Force Win Hack! Among Us Hack Download | 2025-06-21 | **23** | ZAYIF | 1 | | — |
 | [saltedfishstudio/Sigma](https://github.com/saltedfishstudio/Sigma) | PoC Among Us(or Any .NET Game) Anti-Cheat Implementation (WIP) - Spin-Off of Goodwitch | 2020-09-15 | **19** | ZAYIF | 1 | | — |
-| [GiaNTizmO/AmongUs-EasyAntiCheat](https://github.com/GiaNTizmO/AmongUs-EasyAntiCheat) | UNOFFICIAL PORT EasyAntiCheat for Among us - Online Multiplayer Game | 2020-10-02 | **17** | ZAYIF | 0 | | — |
 | [gmh5225/SuxoAU](https://github.com/gmh5225/SuxoAU) | Among Us internal Cheat, Anti-Cheat, & Cheat Protection | 2024-09-19 | **17** | ZAYIF | 0 | | — |
 
 ## ML:G:完美世界
@@ -5295,7 +4018,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [krishbansalofficial/fundforge](https://github.com/krishbansalofficial/fundforge) | FundForge Arena: a browser co-op hedge-fund crisis game. Next.js + FastAPI, server-authoritative WebSockets, deterministic hash-chained journal with r | 2026-11-29 | **20** | ZAYIF | 0 | | — |
 
 ## ML:tool game|s200..799
 
@@ -5345,7 +4067,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [RioCorp/Adonis-AntiCheat-Bypass](https://github.com/RioCorp/Adonis-AntiCheat-Bypass) | A simple & undetected bypass for the Adonis "Anti" module. | 2026-05-13 | **36** | ZAYIF | 6 | | — |
 | [StormFNDev/AntiCheat-Bypass](https://github.com/StormFNDev/AntiCheat-Bypass) | StormFN's Epic Launcher Anti Cheat Bypass by Xploit Guy | 2021-08-02 | **36** | ZAYIF | 1 | | — |
 | [muhammetsimssek/Metin2-Auto-Fish-Bot-AI](https://github.com/muhammetsimssek/Metin2-Auto-Fish-Bot-AI) | Advanced Metin2(Mobile2) fishing automation using Computer Vision (OpenCV) and AutoHotkey (AHK) for anti-cheat bypass and captcha solving. | 2026-01-27 | **35** | ZAYIF | 0 | | — |
-| [Quantumkrakengrid/WarDogs-Optimizer-respocket](https://github.com/Quantumkrakengrid/WarDogs-Optimizer-respocket) | Windows-level FPS optimizer tuned for War Dogs — process priority tuning, background service management, GPU power profile adjustment, and real-time f | 2026-12-02 | **34** | ORTA | 40 | | — |
 | [LegoHacker1337/AntiCheat-bypasses](https://github.com/LegoHacker1337/AntiCheat-bypasses) |  | 2022-07-23 | **33** | ZAYIF | 0 | | — |
 | [Maxim-Ustinov/WarThunderESP](https://github.com/Maxim-Ustinov/WarThunderESP) | Educational offline/research ESP prototype for War Thunder using standard WinAPI memory reads and a transparent overlay. No anti-cheat bypass, injecti | 2026-06-18 | **33** | ZAYIF | 2 | | — |
 | [Planegloshanty/aion2-trainer](https://github.com/Planegloshanty/aion2-trainer) | AION 2 Trainer — aimbot, ESP/wallhack, speed hack, teleport, inventory editor and anti-cheat bypass for AION 2 with a DLL injector and hotkey GUI. | 2026-10-20 | **33** | ZAYIF | 1 | | — |
@@ -5366,15 +4087,9 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [shoseiakacihan/Critical-Ops-AntiCheat-Bypass-iOS](https://github.com/shoseiakacihan/Critical-Ops-AntiCheat-Bypass-iOS) | Cracked from EzWin's dylib. Detected. | 2026-07-12 | **32** | ZAYIF | 2 | | — |
 | [yenil140/AntiCheatBypassForPopularGames](https://github.com/yenil140/AntiCheatBypassForPopularGames) |  | 2022-06-19 | **32** | ZAYIF | 0 | | — |
 | [yenil140/AntiCheatBypassTest](https://github.com/yenil140/AntiCheatBypassTest) |  | 2022-04-12 | **32** | ZAYIF | 0 | | — |
-| [JornadFinks/PUBG-HACK-2025](https://github.com/JornadFinks/PUBG-HACK-2025) | PUBG Hack 2025 is a powerful cheat featuring Aimbot, ESP, No Recoil, and more for complete domination in the game. It includes anti-cheat bypass, a cu | 2025-02-12 | **31** | ORTA | 0 | | — |
-| [macroanbuflourish/license](https://github.com/macroanbuflourish/license) | Elevate your gameplay with a high-performance Valorant client featuring humanized aimbot precision and real-time enemy ESP tracking. Engineered with a | 2026-11-30 | **27** | ZAYIF | 1 | | — |
-| [pierchuninbolt37/fortnite-2026](https://github.com/pierchuninbolt37/fortnite-2026) | Dominate every match with a fully secure Fortnite cheat featuring smooth aimbot, customizable FOV, and real-time ESP for players and loot. Designed wi | 2026-11-30 | **27** | ZAYIF | 1 | | — |
 | [iamjaved026/kofitype-security-research](https://github.com/iamjaved026/kofitype-security-research) | Javed Hussain (@iamjaved026) — Developer & security researcher. Authorized audit of KofiType by Amar: 7+ anti-cheat bypasses, AES-GCM forge, Chrome ex | 2026-10-14 | **26** | ZAYIF | 1 | | — |
 | [OxfordOranage/Vangaurd-Anti-Cheat-Bypass](https://github.com/OxfordOranage/Vangaurd-Anti-Cheat-Bypass) | Vangaurd Anti Cheat Bypass | 2022-12-30 | **25** | ZAYIF | 2 | | — |
-| [Htonitalin/SQUAD-SUMMONER-CHEAT](https://github.com/Htonitalin/SQUAD-SUMMONER-CHEAT) | Summoner Cheat for Squad is a powerful and reliable private tool for players looking to gain an advantage in tactical battles. Designed with security  | 2025-04-25 | **24** | ZAYIF | 0 | | — |
-| [smuvcf/VAC_Bypass](https://github.com/smuvcf/VAC_Bypass) | Valve Anti-Cheat bypass written in C. | 2021-05-11 | **24** | ZAYIF | 2 | | — |
 | [htoklu/oyunPerformans](https://github.com/htoklu/oyunPerformans) | AI-powered Windows optimizer that reduces system, input, and network latency using only supported OS settings. Analyzes hardware first, rates each twe | 2026-07-26 | **23** | ZAYIF | 1 | | — |
-| [Galiyatiever/Optima-Private-ESP-for-SCUM](https://github.com/Galiyatiever/Optima-Private-ESP-for-SCUM) | Private SCUM ESP solution from Optima with focus on security and long-term undetected gameplay. Features unique anti-cheat bypass technology and advan | 2025-04-28 | **22** | ZAYIF | 1 | | — |
 | [romeo1653/Roblox-Anti-Cheat-Bypass](https://github.com/romeo1653/Roblox-Anti-Cheat-Bypass) | Universal Client-Side Bypass for Roblox Exploits | 2025-05-26 | **22** | ZAYIF | 1 | | — |
 | [BestCheeseR/Roblox-Best-cheetos](https://github.com/BestCheeseR/Roblox-Best-cheetos) | 🔥 UNDETECTED ROBLOX HACK – 6+ MONTHS ZERO BANS 🔥 Fully External • Tournament Safe • No Injections • Anti-Cheat Bypass | 2025-04-03 | **21** | ZAYIF | 0 | | — |
 | [ByOscarPINE/Wayground-Quizizz-Cheat](https://github.com/ByOscarPINE/Wayground-Quizizz-Cheat) | Wayground Quizizz Cheat: Show Answers & Anti-cheat Bypass | 2026-08-10 | **21** | ZAYIF | 7 | | — |
@@ -5396,13 +4111,11 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [mpredstone/Meclipse-s-Bypass](https://github.com/mpredstone/Meclipse-s-Bypass) | This is an anti-cheat bypass made by Meclipse of the game on Roblox called "Steal An Egg" made in Luau | 2026-09-13 | **18** | ZAYIF | 0 | | — |
 | [Brembo19/-Anti-Cheat-Bypass](https://github.com/Brembo19/-Anti-Cheat-Bypass) | Roblox | 2024-11-29 | **17** | ZAYIF | 0 | | — |
 | [DreadzHubYT/Anti-Cheat-Bypasses](https://github.com/DreadzHubYT/Anti-Cheat-Bypasses) | Some Anti-Cheat Bypasses I Made For Roblox Games | 2023-11-04 | **17** | ZAYIF | 0 | | — |
-| [EclipseSoftworks/PrisonLifeAntiCheatBypass](https://github.com/EclipseSoftworks/PrisonLifeAntiCheatBypass) |  | 2025-11-30 | **17** | ZAYIF | 0 | | — |
 | [Klaxosaur002/Strelitzia](https://github.com/Klaxosaur002/Strelitzia) | 'Strelitzia' Includes the commands for 'Strelitzia Anti-Cheat'. It is for use on Minecraft Bedrock Worlds & Realms that require basic, command-block o | 2026-03-04 | **17** | ZAYIF | 0 | | — |
 | [MemoryView/Awesome-Anti-Cheat-Bypass](https://github.com/MemoryView/Awesome-Anti-Cheat-Bypass) | UC | 2021-02-02 | **17** | ZAYIF | 0 | | — |
 | [deppless36-pixel/Cheat](https://github.com/deppless36-pixel/Cheat) | A Minecraft cheat client, version 1.21. It should have raid functions, legit anti-cheat bypasses, beautiful visuals, and a beautiful menu that can be  | 2026-01-30 | **17** | ZAYIF | 0 | | — |
 | [doksing3000-oss/minecraft-cheat-catlavan-1.16.5](https://github.com/doksing3000-oss/minecraft-cheat-catlavan-1.16.5) | Catlavan for Minecraft 1.16.5 is a solid cheat with a wide range of features and excellent anti-cheat bypass capabilities. | 2026-10-23 | **17** | ZAYIF | 0 | | — |
 | [hightoweriuhgbuh/Tower-Of-Hell-Meteor](https://github.com/hightoweriuhgbuh/Tower-Of-Hell-Meteor) | Download Tower of Hell Cheat 2025: Auto Jump, Speed Boost, Infinite Jump, Teleport & Anti-Cheat Bypass. Roblox | 2025-06-15 | **17** | ZAYIF | 0 | | — |
-| [yenil140/RobloxDaHoodAntiCheatBypass](https://github.com/yenil140/RobloxDaHoodAntiCheatBypass) |  | 2022-02-25 | **17** | ZAYIF | 0 | | — |
 
 ## ML:tool auto|s200..799
 
@@ -5423,7 +4136,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Sutaigne/alibi](https://github.com/Sutaigne/alibi) | Accused of cheating? One read-only scan, four report files on your Desktop, nothing installed or changed. PowerShell, open source. Finds software chea | 2026-11-28 | **32** | ORTA | 1 | | — |
 | [rust-eac-bypass-vq62/.github](https://github.com/rust-eac-bypass-vq62/.github) | Rust cheat: instant crafting & speed hack for faster movement — Best Rust DMA cheat with instant crafting and speed hack for | 2026-09-07 | **29** | ZAYIF | 0 | | — |
 
 ## NetEase genel
@@ -5479,7 +4191,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [d3adwolf/rustlegacy](https://github.com/d3adwolf/rustlegacy) | A site for downloading the legacy version of the Rust game, as well as additional files for games, such as anti-cheats and other things. | 2024-05-29 | **28** | ZAYIF | 18 | | — |
 
 ## Slither.io
 
@@ -5536,9 +4247,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [RhyzN/killers.cc-private-legitbot-fix-ragebotbroken-](https://github.com/RhyzN/killers.cc-private-legitbot-fix-ragebotbroken-) | this is what has already been leaked in the past, a paste that is messy and very unorganised that i decided to work on and couldn't take no as an answ | 2020-01-06 | **33** | ZAYIF | 2 | | — |
-| [Gasvonproduces/lol-cosmetic-swapper-helper](https://github.com/Gasvonproduces/lol-cosmetic-swapper-helper) | ⚔️ League of Legends Skin Changer 2026 - client-side cosmetic swapper for Windows 10/11. Champion Skins, Chromas, Custom Skin Import, Ward Skins, Emot | 2026-11-05 | **28** | ZAYIF | 8 | | — |
-| [1mal3n/ValorantSkinChanger](https://github.com/1mal3n/ValorantSkinChanger) | Nevert detected by Vanguard | 2024-06-07 | **11** | ZAYIF | 2 | | — |
-| [JackavalancheSwift/valorant-skin-changer-2026-resp](https://github.com/JackavalancheSwift/valorant-skin-changer-2026-resp) | Unlock every Valorant skin, buddy, spray, card, and title locally with zero ban risk—client-side only, visible just to you. | 2026-10-31 | **7** | ZAYIF | 2 | | — |
 
 ## TERİM:kernel-cheat|indie
 
@@ -5554,18 +4262,15 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Kingswow/WNC](https://github.com/Kingswow/WNC) | AzerothCore ,Complete Open Source and Modular solution for MMO With @UltraNix New Anticheat System | 2021-12-12 | **48** | ORTA | 4 | | — |
 | [Jahsehonfroy12/World-of-Warships-Full](https://github.com/Jahsehonfroy12/World-of-Warships-Full) | World of Warships Hack 2025  v12.05 \| Aimbot ESP Torpedo Prediction Radar Silent Aim No Dispersion \| WoWS Cheat PC Undetected Wargaming Bypass Decem | 2025-12-05 | **33** | ZAYIF | 3 | | — |
 | [DarckRovert/mod-anticheat](https://github.com/DarckRovert/mod-anticheat) | Passive anticheat module for JainaCore 3.3.5a with passive movement verification and warden integration | 2026-11-07 | **23** | ZAYIF | 1 | | — |
-| [HuntezWOTB/ZapretExtra](https://github.com/HuntezWOTB/ZapretExtra) | ZapretExtra — усиленная Windows-сборка обхода DPI: 59 пресетов (Flowseal + StressOzz), русскоязычный менеджер, профильные тесты и конструктор персонал | 2026-09-21 | **6** | ZAYIF | 2 | | — |
 
 ## TERİM:hwid spoofer|s2..9
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [h2ass3l/memenite](https://github.com/h2ass3l/memenite) | memenite - Fortnite Anti-cheat Bruteforcer, HWID Spoofer, Cleaner, Hardware Serials checker, Aimbot/ESP Cheat, FOV Changer | 2024-03-28 | **36** | ORTA | 2 | | — |
-| [LTSF/HWID-SPOOFER-](https://github.com/LTSF/HWID-SPOOFER-) |  | 2024-07-28 | **26** | ZAYIF | 2 | | — |
 | [MasterDev-Student/New-Spoofer-BE-EAC](https://github.com/MasterDev-Student/New-Spoofer-BE-EAC) | Spoofer Fortnite, Apex Legends, BloodHunt (All Games with Battle Eyes and Easy Anti-Cheat) | 2023-02-07 | **26** | ZAYIF | 7 | | — |
 | [DikeParakeetRafter/fortnite-journey](https://github.com/DikeParakeetRafter/fortnite-journey) | Unban your hardware and protect your PC with a safe Fortnite HWID spoofer engineered to completely bypass Easy Anti-Cheat and BattEye. Disguise your i | 2026-11-30 | **19** | ZAYIF | 2 | | — |
 | [ShadeHandcuff/dead-by-daylight-no-ban-hwid](https://github.com/ShadeHandcuff/dead-by-daylight-no-ban-hwid) | Bypass hardware bans effortlessly and stay fully protected with an advanced Dead by Daylight no-ban HWID spoofer. Safely disguise your unique system s | 2026-11-30 | **19** | ZAYIF | 2 | | — |
-| [elsserrdg/The-Void](https://github.com/elsserrdg/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-11-22 | **8** | ZAYIF | 2 | | — |
 | [colleshake/FiveM-Spoofer](https://github.com/colleshake/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2025-11-30 | **7** | ZAYIF | 2 | | — |
 | [crandd1/FiveM-Spoofer](https://github.com/crandd1/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2026-05-12 | **7** | ZAYIF | 2 | | — |
 | [mixteens/FiveM-Spoofer](https://github.com/mixteens/FiveM-Spoofer) | 🔐 CFX-Bypass - Contournement des restrictions HWID | 2026-04-24 | **7** | ZAYIF | 2 | | — |
@@ -5636,7 +4341,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [mmarting/unwaf](https://github.com/mmarting/unwaf) | Unwaf is a Go tool designed to help identify WAF bypasses using passive techniques. It automates the process of discovering the real origin IP behind  | 2026-02-22 | **29** | ZAYIF | 197 | | — |
 
 ## TERİM:clientless|s0..1
 
@@ -5648,7 +4352,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [DivergeParakeet/squad-game](https://github.com/DivergeParakeet/squad-game) | 💪🌟 Undetected Squad hack 2026: silent aimbot, player/vehicle/FOB ESP, no recoil & radar. BattlEye bypass, streamproof closet-tested cheat. | 2026-03-11 | **33** | ZAYIF | 1 | | — |
-| [JornadFinks/PUBG-HACK-2025](https://github.com/JornadFinks/PUBG-HACK-2025) | PUBG Hack 2025 is a powerful cheat featuring Aimbot, ESP, No Recoil, and more for complete domination in the game. It includes anti-cheat bypass, a cu | 2025-02-12 | **31** | ORTA | 0 | | — |
 
 ## ML:макрос|s0..1
 
@@ -5661,7 +4364,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [h2ass3l/memenite](https://github.com/h2ass3l/memenite) | memenite - Fortnite Anti-cheat Bruteforcer, HWID Spoofer, Cleaner, Hardware Serials checker, Aimbot/ESP Cheat, FOV Changer | 2024-03-28 | **36** | ORTA | 2 | | — |
 | [AkishinAleksandr/memenite](https://github.com/AkishinAleksandr/memenite) | memenite - Fortnite Anti-cheat Bruteforcer, HWID Spoofer, Cleaner, Hardware Serials checker, Aimbot/ESP Cheat, FOV Changer - GitHub - disrupt-epic/mem | 2023-12-07 | **25** | ZAYIF | 0 | | — |
-| [Ultraneeliminate/Ultraneeliminate](https://github.com/Ultraneeliminate/Ultraneeliminate) | valorant external esp cheat — undetected wallhack overlay with skeleton esp, radar, and glow. zero driver. vanguard bypass 2026. | 2026-10-19 | **22** | ZAYIF | 0 | | — |
 
 ## Risk Your Life
 
@@ -5706,7 +4408,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Jahsehonfroy12/World-of-Warships-Full](https://github.com/Jahsehonfroy12/World-of-Warships-Full) | World of Warships Hack 2025  v12.05 \| Aimbot ESP Torpedo Prediction Radar Silent Aim No Dispersion \| WoWS Cheat PC Undetected Wargaming Bypass Decem | 2025-12-05 | **33** | ZAYIF | 3 | | — |
 | [PartChronomancer/Elden-Ring-Nightreign-helperAIO](https://github.com/PartChronomancer/Elden-Ring-Nightreign-helperAIO) | 🌙 Elden Ring Nightreign Hack 2026 — undetected Nightreign cheat for Windows 10/11. God Mode, Infinite Health FP Stamina, One Hit Kill, Unlimited Runes | 2026-09-30 | **33** | ZAYIF | 6 | | — |
 | [enamelworkerwrec/Albion-Online](https://github.com/enamelworkerwrec/Albion-Online) | ⚔️ Albion Online Hack 2026 - undetected cheat for Windows 10/11. Player ESP, Resource ESP, Mob ESP, Chest ESP, Radar, Dungeon Scanner, Mist Radar, Aut | 2026-11-06 | **33** | ZAYIF | 7 | | — |
-| [violetrosedev/fortnite-undetected-cheat](https://github.com/violetrosedev/fortnite-undetected-cheat) |  | 2024-01-12 | **30** | ORTA | 6 | | — |
 | [Nyu-x/valorant-injector-2026](https://github.com/Nyu-x/valorant-injector-2026) | Inject undetected cheat DLLs into Valorant with kernel-level bypass for Vanguard protection. | 2026-10-14 | **28** | ZAYIF | 2 | | — |
 | [prexurre/MM2-Dupe-V-1.01](https://github.com/prexurre/MM2-Dupe-V-1.01) | Download the new murder mystery 2 duping exploit! easy to use and is currently undetected by the trash Roblox anti-cheat System! | 2022-06-30 | **26** | ZAYIF | 6 | | — |
 
@@ -5719,7 +4420,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Quantumkrakengrid/WarDogs-Optimizer-respocket](https://github.com/Quantumkrakengrid/WarDogs-Optimizer-respocket) | Windows-level FPS optimizer tuned for War Dogs — process priority tuning, background service management, GPU power profile adjustment, and real-time f | 2026-12-02 | **34** | ORTA | 40 | | — |
 | [TopSoftdeveloper/Bypass-SetWindowDisplayAffinity](https://github.com/TopSoftdeveloper/Bypass-SetWindowDisplayAffinity) | Bypass Window Capture Protection on Windows, Bypass SetWindowDisplayAffinity in driver level without dll injecting. | 2026-08-05 | **28** | ZAYIF | 154 | | — |
 | [agipson404/Old-Unfinished-Anti-Cheat](https://github.com/agipson404/Old-Unfinished-Anti-Cheat) | In 2019, I was contracted to lead development of a fully custom anti-cheat solution for a PC game in production. The game was ultimately cancelled, bu | 2025-05-23 | **19** | ZAYIF | 1 | | — |
 
@@ -5761,7 +4461,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [theo926/VolcanoAC](https://github.com/theo926/VolcanoAC) | An open-sourced Anti cheat for Roblox games. | 2026-09-17 | **26** | ZAYIF | 0 | | — |
 | [Nioney1277/Navro](https://github.com/Nioney1277/Navro) | Free and open-source predictive anticheat proxy for Minecraft: Bedrock Edition. Supports versions 1.7–26.65, with experimental physics calculations. | 2026-12-06 | **24** | ZAYIF | 5 | | — |
 | [niqumu/Knave](https://github.com/niqumu/Knave) | Open-source barebones anticheat for Minecraft 1.8 | 2024-04-11 | **24** | ZAYIF | 4 | | — |
-| [ALEeMAYAyt/BananaAntiCheat](https://github.com/ALEeMAYAyt/BananaAntiCheat) | 🍌 Anticheat basilare per Minecraft 1.8+ \| Leggero, affidabile, performante, open-source. | 2026-07-26 | **23** | ZAYIF | 1 | | — |
 | [AktivNiklas/Elfbar-Security-FiveM-Anticheat](https://github.com/AktivNiklas/Elfbar-Security-FiveM-Anticheat) | Open Source FiveM Anticheat, Panel and Bot project! Give us a Star ;) | 2025-07-10 | **23** | ZAYIF | 1 | | — |
 | [Masterfloh/Fivem-Anticheat](https://github.com/Masterfloh/Fivem-Anticheat) | Explore my free-to-use open-source FiveM anticheat. While it's not actively updated, use it as a learning template to create a robust solution against | 2023-08-09 | **23** | ZAYIF | 4 | | — |
 | [Rebassed/vagaria-anticheat](https://github.com/Rebassed/vagaria-anticheat) | An open-source Roblox Anti-Cheat made in LuaU. | 2026-05-29 | **23** | ZAYIF | 0 | | — |
@@ -5781,7 +4480,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [nwvh/wx_anticheat_adminmenu](https://github.com/nwvh/wx_anticheat_adminmenu) | Open Source of removed admin menu from WX AntiCheat V3. | 2023-09-27 | **19** | ZAYIF | 2 | | — |
 | [Armanishefu123/gummy-anticheat](https://github.com/Armanishefu123/gummy-anticheat) | an open source cs 1.6 scanner totally free | 2026-12-04 | **17** | ZAYIF | 0 | | — |
 | [Lovuwer/App-Shield](https://github.com/Lovuwer/App-Shield) | Attemp #2, trying to make a c++ based anticheat from scratch, but with the help of open source usermode anticheats | 2026-02-03 | **17** | ZAYIF | 0 | | — |
-| [Reationura/FairPixelAntiCheat](https://github.com/Reationura/FairPixelAntiCheat) | 免费 Minecraft 反作弊插件 · 幻影诱捕系统 · AI模型检测分析 · 移动模拟 · 210+ 数据包级别检测：Killaura / AutoAim / Reach / Scaffold / Fly / Speed / NoFall / Timer / NoSlow · 支持 Paper  | 2026-12-05 | **17** | ZAYIF | 0 | | — |
 | [ReflexSoftware/VisionV2](https://github.com/ReflexSoftware/VisionV2) | Open source and advanced anticheat for 1.8.9 Minecraft Java Edition servers. | 2024-05-18 | **17** | ZAYIF | 0 | | — |
 | [bencham1n/arixAnticheat](https://github.com/bencham1n/arixAnticheat) | Fivem Anticheat Open Source ready change and create own api maybe outdated idk | 2026-07-26 | **17** | ZAYIF | 0 | | — |
 | [danielserafimovich/blooket-anticheat](https://github.com/danielserafimovich/blooket-anticheat) | This is a open-source blooket anti-cheat. Follow instructions in README. | 2023-04-28 | **17** | ZAYIF | 0 | | — |
@@ -5792,7 +4490,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [bartico6/Phantasm](https://github.com/bartico6/Phantasm) | The Terraria AntiCheat solution | 2020-08-03 | **26** | ZAYIF | 12 | | — |
-| [TerraSNG/Femida](https://github.com/TerraSNG/Femida) | 📦 Femida - это античит для игры террария предназначенный для администраторов серверов. | 2022-04-14 | **23** | ZAYIF | 2 | | — |
 | [Dxrmy/wormhole](https://github.com/Dxrmy/wormhole) | A lightweight LAN proxy that enables Terraria console-to-PC crossplay. It spoofs a local network game to bypass console restrictions and routes traffi | 2026-07-04 | **3** | ZAYIF | 1 | | — |
 
 ## ML:G:runes of magic
@@ -5879,7 +4576,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Quantumkrakengrid/WarDogs-Optimizer-respocket](https://github.com/Quantumkrakengrid/WarDogs-Optimizer-respocket) | Windows-level FPS optimizer tuned for War Dogs — process priority tuning, background service management, GPU power profile adjustment, and real-time f | 2026-12-02 | **34** | ORTA | 40 | | — |
 | [7dsol3/konaet-sentinel](https://github.com/7dsol3/konaet-sentinel) | Konaet Sentinel — anti-cheat comportamental com escudo, evidência e banimento manual por máquina. Site e teste de 30 dias. | 2026-10-29 | **20** | ZAYIF | 0 | | — |
 | [satyamisme/Netlimiter-AC-Bypass](https://github.com/satyamisme/Netlimiter-AC-Bypass) | Allows NetLimiter to be used on games with an AntiCheat, even if blocked & abuses NetLimiter trial to have it free forever. (Includes BE, EAC. Tested  | 2024-08-25 | **19** | ZAYIF | 1 | | — |
 | [colinheskins/Project-Argus-Backend](https://github.com/colinheskins/Project-Argus-Backend) | Statistical Anticheat for DayZ. Uses Tensorflow Sequential Model to identify and classify potentially malicious users and removes users from game. Cur | 2024-06-07 | **17** | ZAYIF | 0 | | — |
@@ -5911,7 +4607,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Letomaniy/Speed-Hack](https://github.com/Letomaniy/Speed-Hack) | This repository is a speedhack for games that are not protected by driver anti-cheat. The speedhack is similar to the speedhack from Cheat Engine! | 2021-02-08 | **40** | ORTA | 20 | | — |
 | [kaelusai/shard](https://github.com/kaelusai/shard) | An AI-powered free and open-source anti-cheat for Minecraft. ML detection runs on the Shard cloud - killaura, aim-assist, triggerbot. | 2026-11-29 | **40** | ORTA | 48 | | — |
 | [1atharvad/DBD-ESP-Wallhack-2026-GitHub](https://github.com/1atharvad/DBD-ESP-Wallhack-2026-GitHub) | Unlock the full potential with Dbd Esp. This cheat provides ESP, aimbot, and more, all while remaining completely invisible to anti-cheat systems. Dow | 2026-07-15 | **36** | ORTA | 5 | | — |
-| [nezu-cc/NezuLoader](https://github.com/nezu-cc/NezuLoader) | CS:GO Addon | 2022-08-01 | **30** | ORTA | 21 | | — |
 
 ## Aion 2
 
@@ -5987,13 +4682,11 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Hazzz895/FckCensor](https://github.com/Hazzz895/FckCensor) | Автоматически убирает цензуру с Яндекс.Музыки и позволяет делать это вручную. | 2026-11-03 | **18** | ZAYIF | 56 | | — |
 
 ## TERİM:topic:offsets|indie
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [AFort4Objects/Fortnite-Offsets-Always-Updated-](https://github.com/AFort4Objects/Fortnite-Offsets-Always-Updated-) | Current Fortnite Build: ++Fortnite+Release-41.30-CL-56430492-Windows | 2026-08-14 | **23** | ZAYIF | 2 | | — |
 
 ## CODE:问道 外挂
 
@@ -6018,7 +4711,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [gmh5225/awesome-game-security](https://github.com/gmh5225/awesome-game-security) | awesome game security [Welcome to PR] | 2026-12-07 | **59** | GÜÇLÜ | 3810 | | — |
 
 ## TERİM:aimbot|s50..199
 
@@ -6398,13 +5090,11 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [LegendaryGaoZheng/Cross-Game-Recoil-Control](https://github.com/LegendaryGaoZheng/Cross-Game-Recoil-Control) | 部署极其简单，高效，多功能的跨平台压枪脚本，可绕过各大主流反作弊系统，适配《三角洲行动》，《CS2》，《PUBG》等一系列游戏。Effortless deployment, efficient, and versatile cross-platform aimbot script that bypa | 2026-11-30 | **57** | GÜÇLÜ | 278 | | — |
 
 ## CODE:hackshield bypass
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [alphaSeclab/anti-av](https://github.com/alphaSeclab/anti-av) | Resources About Anti-Virus and Anti-Anti-Virus, including 200+ tools and 1300+ posts | 2020-05-25 | **38** | ORTA | 470 | | — |
 | [PrinceFroggy/orbit](https://github.com/PrinceFroggy/orbit) | A MapleStory Legit Bot <comes with DLL launcher, bypass, trainer & console app> | 2024-01-20 | **36** | ZAYIF | 5 | | — |
 | [daurencd01/hackshield-play-nexus](https://github.com/daurencd01/hackshield-play-nexus) | HackShield - gamified cybersecurity training platform (diploma project) with interactive missions and a 2D game | 2026-09-26 | **8** | ZAYIF | 0 | | — |
 
@@ -6558,7 +5248,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [ankorio/metin2-uriel-patcher](https://github.com/ankorio/metin2-uriel-patcher) | Offline unpacker, structural offset resolver, replacement DLL and Python mod framework for the Uriel Anti-Cheat on a Metin2 client — written as a reve | 2026-09-05 | **30** | ZAYIF | 2 | | — |
-| [michaels429/Discord-IP-Resolver-2026](https://github.com/michaels429/Discord-IP-Resolver-2026) | Unlock the full potential with Discord Ip Resolver. This cheat provides ESP, aimbot, and more, all while remaining completely invisible to anti-cheat  | 2026-07-15 | **25** | ZAYIF | 0 | | — |
 | [LCSOGthb/RACS](https://github.com/LCSOGthb/RACS) | RACS is shorten word for Rivals (a Roblox game) Anti-Cheat System, a website for showing known cheater and how many has found and resolved. | 2026-07-26 | **20** | ZAYIF | 1 | | — |
 | [malafeevdima/stop-windivert](https://github.com/malafeevdima/stop-windivert) | Tool to unload WinDivert.sys, close Discord, DiscordFix and zapret. Resolves Ricochet anti-cheat conflict in Call of Duty. Portable, no install, run a | 2026-04-12 | **17** | ZAYIF | 0 | | — |
 
@@ -6602,7 +5291,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [decryller/wraith](https://github.com/decryller/wraith) | A Fully External C++ Ghost Client for Linux | 2023-08-28 | **34** | ORTA | 17 | | — |
-| [Q2x38b/silentkit](https://github.com/Q2x38b/silentkit) | Three Agent Skills for building Minecraft ghost clients with real bypasses: behaviour, interface, and loader. | 2026-11-19 | **10** | ZAYIF | 16 | | — |
 
 ## Westward Journey Online 2
 
@@ -6623,13 +5311,11 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [trznx/Rocket_League-Alpha_Boost](https://github.com/trznx/Rocket_League-Alpha_Boost) | An alternative solution for BakkesMod and the iconic Alpha Boost, which became inaccessible following Rocket League's integration of Easy Anti-Cheat ( | 2026-05-08 | **19** | ZAYIF | 2 | | — |
 
 ## TERİM:topic:
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [DErDYAST1R/64KernelDriverCleaner](https://github.com/DErDYAST1R/64KernelDriverCleaner) | A Kernel Driver that can be used for a cheat or malware base to circumvent common cache & structure table checks. PsLoadedModuleList however requires  | 2026-04-23 | **54** | GÜÇLÜ | 235 | | — |
 | [stormcoph/LuminaClient](https://github.com/stormcoph/LuminaClient) | Introducing Lumina Client - the best 1.19 open-source Minecraft ghost client / hacked client designed to boost your gameplay experience. With Lumina C | 2025-11-11 | **49** | ORTA | 128 | | — |
 | [allogic/KDBG](https://github.com/allogic/KDBG) | The windows kernel debugger consists of two parts, KMOD which is the kernel driver handling ring3 request and KCLI, the command line interface for the | 2022-09-12 | **48** | ORTA | 100 | | — |
 
@@ -6642,7 +5328,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [scallendot/ValorantExternalCheat](https://github.com/scallendot/ValorantExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Valorant | 2026-11-28 | **24** | ZAYIF | 1 | | — |
 
 ## Wuthering Waves
 
@@ -6655,7 +5340,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [alphaSeclab/anti-av](https://github.com/alphaSeclab/anti-av) | Resources About Anti-Virus and Anti-Anti-Virus, including 200+ tools and 1300+ posts | 2020-05-25 | **38** | ORTA | 470 | | — |
 
 ## Dekaron
 
@@ -6736,7 +5420,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Priyanshu-bhati23/hwid-changer](https://github.com/Priyanshu-bhati23/hwid-changer) | HWID Spoofer securely modifies hardware IDs to bypass bans in games. | 2025-11-09 | **34** | ORTA | 6 | | — |
 | [ozanbalci/VAC-Bypass-Yukleyici](https://github.com/ozanbalci/VAC-Bypass-Yukleyici) | Merhabalar bu benim ilk özelleştirdiğim bir projedir "Valve Anti Cheat" sisteminin kalıtsal dosyalarını siler | 2021-08-20 | **30** | ORTA | 2 | | — |
-| [smuvcf/VAC_Bypass_Loader](https://github.com/smuvcf/VAC_Bypass_Loader) | Loader for VAC Bypass written in C. | 2021-05-11 | **30** | ORTA | 2 | | — |
 
 ## TERİM:item-dupe|indie
 
@@ -6880,7 +5563,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [decryller/wraith](https://github.com/decryller/wraith) | A Fully External C++ Ghost Client for Linux | 2023-08-28 | **34** | ORTA | 17 | | — |
 | [taolaadminshopok1/vfesp-plugin](https://github.com/taolaadminshopok1/vfesp-plugin) | Anti-ESP packet occlusion and anti-freecam enforcement for Paper/Purpur 1.20.2-1.21.x. Removes entities and containers the client has no line of sight | 2026-11-09 | **33** | ZAYIF | 0 | | — |
 | [ozanbalci/VAC-Bypass-Yukleyici](https://github.com/ozanbalci/VAC-Bypass-Yukleyici) | Merhabalar bu benim ilk özelleştirdiğim bir projedir "Valve Anti Cheat" sisteminin kalıtsal dosyalarını siler | 2021-08-20 | **30** | ORTA | 2 | | — |
-| [smuvcf/VAC_Bypass_Loader](https://github.com/smuvcf/VAC_Bypass_Loader) | Loader for VAC Bypass written in C. | 2021-05-11 | **30** | ORTA | 2 | | — |
 
 ## CODE:天龙 挂机
 
@@ -6914,7 +5596,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [sondernextdoor/Poseidon](https://github.com/sondernextdoor/Poseidon) | Stealthy UM <-> KM communication system without creating any system threads, permanent hooks, driver objects, section objects or device objects | 2026-04-30 | **60** | GÜÇLÜ | 390 | | — |
 | [oomph-ac/oomph](https://github.com/oomph-ac/oomph) | The best Minecraft Bedrock AntiCheat: a MiTM proxy built to stop cheaters in their tracks. | 2026-09-29 | **59** | ORTA | 107 | | — |
 | [intave/intave](https://github.com/intave/intave) | Intave is an enterprise, high-performance anticheat built on years of experience protecting the world's largest Minecraft servers | 2026-12-02 | **58** | ORTA | 385 | | — |
-| [DErDYAST1R/64KernelDriverCleaner](https://github.com/DErDYAST1R/64KernelDriverCleaner) | A Kernel Driver that can be used for a cheat or malware base to circumvent common cache & structure table checks. PsLoadedModuleList however requires  | 2026-04-23 | **54** | GÜÇLÜ | 235 | | — |
 | [b1gnout/VAC-Bypass](https://github.com/b1gnout/VAC-Bypass) | (NO LONGER WORKS) | 2025-02-02 | **54** | GÜÇLÜ | 190 | | — |
 | [danielkrupinski/VAC-Bypass](https://github.com/danielkrupinski/VAC-Bypass) | Valve Anti-Cheat bypass written in C. | 2021-09-23 | **52** | GÜÇLÜ | 660 | | — |
 | [MrDiamond64/Hydra](https://github.com/MrDiamond64/Hydra) | An Among Us utility and anticheat mod to enhance the Among Us playing experience | 2026-11-29 | **51** | ORTA | 145 | | — |
@@ -6923,7 +5604,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [Scythe-Anticheat/Scythe-Anticheat](https://github.com/Scythe-Anticheat/Scythe-Anticheat) | Scythe Anticheat - The best Minecraft Bedrock anticheat designed for realms, worlds, and servers | 2026-04-19 | **48** | ORTA | 171 | | — |
 | [HawkAnticheat/Hawk](https://github.com/HawkAnticheat/Hawk) | An anticheat written for legacy versions of Spigot | 2024-11-17 | **44** | ORTA | 126 | | — |
 | [Vagdedes/Spartan-AntiCheat-Rewritten](https://github.com/Vagdedes/Spartan-AntiCheat-Rewritten) | The longest living Minecraft paid anti cheat! | 2026-12-01 | **44** | ORTA | 82 | | — |
-| [87andrewh/CornerCulling](https://github.com/87andrewh/CornerCulling) | Fast and Maximally Accurate Occlusion Culling | 2020-10-24 | **43** | ORTA | 142 | | — |
 | [Tecnio/antihaxerman](https://github.com/Tecnio/antihaxerman) | An open-sourced anti-cheat solution. | 2025-01-07 | **43** | ORTA | 129 | | — |
 | [nitaybl/ByGoneSpoofer](https://github.com/nitaybl/ByGoneSpoofer) | ByGone Spoofer by @nitaybl: Python utility for Roblox (Byfron) ban assistance. Automates MAC spoofing, system cleaning, and Roblox reinstall. For pers | 2026-07-26 | **43** | ORTA | 104 | | — |
 | [Blumlaut/anticheese-anticheat](https://github.com/Blumlaut/anticheese-anticheat) | the FiveM anticheat, actively fighting against cheaters in FiveM. | 2024-07-04 | **40** | ORTA | 104 | | — |
@@ -7210,7 +5890,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Galiyatiever/Optima-Private-ESP-for-SCUM](https://github.com/Galiyatiever/Optima-Private-ESP-for-SCUM) | Private SCUM ESP solution from Optima with focus on security and long-term undetected gameplay. Features unique anti-cheat bypass technology and advan | 2025-04-28 | **22** | ZAYIF | 1 | | — |
 
 ## TERİM:"packet bot"|s0..1
 
@@ -7221,15 +5900,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [cuttencold/FortniteExternalCheat](https://github.com/cuttencold/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-17 | **24** | ZAYIF | 1 | | — |
-| [ennelsyf/FortniteExternalCheat](https://github.com/ennelsyf/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-02 | **24** | ZAYIF | 2 | | — |
-| [facelifes/FortniteExternalCheat](https://github.com/facelifes/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-13 | **24** | ZAYIF | 1 | | — |
-| [hanalteryy/FortniteExternalCheat](https://github.com/hanalteryy/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-07 | **24** | ZAYIF | 1 | | — |
-| [jaylehans/FortniteExternalCheat](https://github.com/jaylehans/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-21 | **24** | ZAYIF | 2 | | — |
-| [lerrdyss/FortniteExternalCheat](https://github.com/lerrdyss/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-10-16 | **24** | ZAYIF | 1 | | — |
-| [linodress/FortniteExternalCheat](https://github.com/linodress/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-07-17 | **24** | ZAYIF | 1 | | — |
-| [sharrely/FortniteExternalCheat](https://github.com/sharrely/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-09-22 | **24** | ZAYIF | 1 | | — |
-| [skannyery/FortniteExternalCheat](https://github.com/skannyery/FortniteExternalCheat) | Sleek, efficient, and undetectable - The ultimate external toolkit for Fortnite | 2026-11-24 | **24** | ZAYIF | 1 | | — |
 
 ## Travian
 
@@ -7250,7 +5920,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [kira-xc/anti-steamid-changer](https://github.com/kira-xc/anti-steamid-changer) | A plugin for servers that does not allow clients to change their SteamID. | 2025-07-08 | **24** | ZAYIF | 0 | | — |
 
 ## Pirate101
 
@@ -7315,9 +5984,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Altify-Development/Steam-Account-Generator-Python-2023](https://github.com/Altify-Development/Steam-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-24 | **23** | ZAYIF | 4 | | — |
-| [Altify-Development/Premium-Spotify-Account-Generator-Python-2023](https://github.com/Altify-Development/Premium-Spotify-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-19 | **10** | ZAYIF | 3 | | — |
-| [Altify-Development/Valorant-Account-Generator-Python-2023](https://github.com/Altify-Development/Valorant-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-19 | **10** | ZAYIF | 1 | | — |
-| [Altify-Development/Discord-Account-Generator-Python-2023](https://github.com/Altify-Development/Discord-Account-Generator-Python-2023) | pre-compiled new, working, fast, generates up to 30 working premium accounts per minute, no api key, no verification, no bullshit | 2023-04-24 | **8** | ZAYIF | 0 | | — |
 
 ## Hollow Knight Silksong
 
@@ -7605,7 +6271,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Shadow-46/adaptive-boss-arena](https://github.com/Shadow-46/adaptive-boss-arena) | A single-encounter Unity 6 action game: one boss that statistically profiles your habits and counter-adapts — without ever cheating. Built entirely fr | 2026-11-24 | **22** | ZAYIF | 1 | | — |
 
 ## Spiral Knights
 
@@ -7616,9 +6281,7 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [LegendaryGaoZheng/Cross-Game-Recoil-Control](https://github.com/LegendaryGaoZheng/Cross-Game-Recoil-Control) | 部署极其简单，高效，多功能的跨平台压枪脚本，可绕过各大主流反作弊系统，适配《三角洲行动》，《CS2》，《PUBG》等一系列游戏。Effortless deployment, efficient, and versatile cross-platform aimbot script that bypa | 2026-11-30 | **57** | GÜÇLÜ | 278 | | — |
 | [notmarek/Genshin-Bypass](https://github.com/notmarek/Genshin-Bypass) | An Anti-Cheat Bypass for Genshin Impact that allows you to inject any dlls into the protected game. | 2020-10-03 | **50** | GÜÇLÜ | 285 | | — |
-| [baiXfeng/against-cheating-value](https://github.com/baiXfeng/against-cheating-value) | Anti-cheating-value is a plugin that prevents cheat tools from modifying sensitive data in the game memory. | 2025-02-08 | **36** | ORTA | 91 | | — |
 
 ## TERİM:imgui-cheat|popular
 
@@ -7742,7 +6405,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [gmh5225/awesome-game-security](https://github.com/gmh5225/awesome-game-security) | awesome game security [Welcome to PR] | 2026-12-07 | **59** | GÜÇLÜ | 3810 | | — |
 
 ## ML:ботами|s2..9
 
@@ -7849,7 +6511,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | [guidedhacking/GH_AntiDebug_Bypass_Practice_Tool](https://github.com/guidedhacking/GH_AntiDebug_Bypass_Practice_Tool) | Guided Hacking's official tool to practice bypassing anti-debug techniques. | 2025-05-16 | **56** | GÜÇLÜ | 342 | | — |
 | [AmirrezaJaberi/FIREAC](https://github.com/AmirrezaJaberi/FIREAC) | ✅ FiveM Strongest Anticheat | 2026-11-24 | **50** | GÜÇLÜ | 229 | | — |
 | [danielkrupinski/VAC](https://github.com/danielkrupinski/VAC) | Source code of Valve Anti-Cheat obtained from disassembly of compiled modules | 2020-06-12 | **50** | GÜÇLÜ | 826 | | — |
-| [87andrewh/CornerCulling](https://github.com/87andrewh/CornerCulling) | Fast and Maximally Accurate Occlusion Culling | 2020-10-24 | **43** | ORTA | 142 | | — |
 | [peleg-development/SecureServe-AC](https://github.com/peleg-development/SecureServe-AC) | A FiveM Free Anticheat | 2026-12-01 | **42** | ORTA | 141 | | — |
 
 ## TERİM:topic:mod-menu|popular
@@ -8043,7 +6704,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Foxtrott7/Foxbot-AI-Aimbot](https://github.com/Foxtrott7/Foxbot-AI-Aimbot) | Experimental YOLOv5 AI Aimbot using an Arduino Leonardo as a hardware HID bridge. Demonstrates how to bypass software-based input restrictions for edu | 2026-11-19 | **32** | ORTA | 15 | | — |
-| [JornadFinks/PUBG-HACK-2025](https://github.com/JornadFinks/PUBG-HACK-2025) | PUBG Hack 2025 is a powerful cheat featuring Aimbot, ESP, No Recoil, and more for complete domination in the game. It includes anti-cheat bypass, a cu | 2025-02-12 | **31** | ORTA | 0 | | — |
 
 ## Throne and Lib
 
@@ -8141,7 +6801,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [SkyAlumny/fortnite-launcher-for-og-servers](https://github.com/SkyAlumny/fortnite-launcher-for-og-servers) | A Fortnite Launcher that is made to Launch any Fortnite Version and connect to lobby backend server with Account Login, Build Download, Injector, UI,  | 2026-08-19 | **17** | ZAYIF | 44 | | — |
 
 ## TERİM:topic:offsets|popular
 
@@ -8317,7 +6976,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [samir3632/Hyper-CE](https://github.com/samir3632/Hyper-CE) | Hyper CE is a modified Cheat Engine for anyone who wants to pass the most modern anticheats, it does not work for all games but for the vast majority, | 2025-02-03 | **19** | ZAYIF | 3 | | — |
 
 ## ML:G:マビノギ
 
@@ -8797,9 +7455,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [polexss/xionshield-bot](https://github.com/polexss/xionshield-bot) | Fast, dependency-free Discord bot for XionShield AC running inside your FiveM server: bans, screenshots, player panel, permissions, ban feed, role syn | 2026-11-18 | **26** | ZAYIF | 1 | | — |
-| [FiveBot-ai/fivem-bridge-examples](https://github.com/FiveBot-ai/fivem-bridge-examples) | Lua examples that plug your own framework, inventory, store, dispatch and admin menu into FiveBot on FiveM. Works alongside ESX, QBCore, Qbox, ox_core | 2026-11-13 | **24** | ZAYIF | 0 | | — |
-| [matiaspalmac/dei_security_scanner](https://github.com/matiaspalmac/dei_security_scanner) | Runtime backdoor and malware scanner for FiveM servers. Live detection, file integrity and resource blocking. | 2026-09-04 | **22** | ZAYIF | 2 | | — |
 | [deblauwemeldkamer/DBMK-Anticheat](https://github.com/deblauwemeldkamer/DBMK-Anticheat) | FiveM anti-cheat platform: webdashboard met live detecties, bans, resource-updates, Stripe-licenties, Supabase (multi-tenant RLS) en Discord-login — d | 2026-06-04 | **20** | ZAYIF | 0 | | — |
 
 ## TERİM:topic:anticheat|
@@ -8816,7 +7471,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [ClaudiuHKS/SMCSGOAntiCheatCheatingConVarsChecker](https://github.com/ClaudiuHKS/SMCSGOAntiCheatCheatingConVarsChecker) | https://forums.alliedmods.net/showthread.php?p=2701311 | 2023-01-05 | **25** | ZAYIF | 6 | | — |
 
 ## TERİM:topic:dll-inje
 
@@ -8848,9 +7502,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [efoh/Roblox-multi-tool](https://github.com/efoh/Roblox-multi-tool) | Favorite Assets Botter, Group Joiner, Friend Request Spammer, Decal Botter | 2026-04-05 | **29** | ZAYIF | 18 | | — |
-| [nguyentandung123/Proximity-Fusion-Hub](https://github.com/nguyentandung123/Proximity-Fusion-Hub) | Proximity 2026: Unified Next-Gen Proxy Stack Merging Happ, TG Proxy, Cloudflare WARP, and ZPRTX | 2026-12-02 | **21** | ZAYIF | 70 | | — |
-| [shprttx/Proximity](https://github.com/shprttx/Proximity) | Объединяет под одним капотом технологии Happ, TG Proxy, Cloudflare WARP и ZPRTX. | 2026-11-23 | **11** | ZAYIF | 11 | | — |
 
 ## TERİM:topic:roblox|indi
 
@@ -9253,7 +7904,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [sha3lan1608/STALCRAFT-X](https://github.com/sha3lan1608/STALCRAFT-X) | STALCRAFT: X Hack 2025  \| ESP Player Mutant Detection \| Perfect Aimbot No Recoil \| Unlimited Rubles Resources \| Artifact Loot ESP \| Anti-Cheat By | 2025-12-05 | **33** | ORTA | 2 | | — |
-| [violetrosedev/fortnite-undetected-cheat](https://github.com/violetrosedev/fortnite-undetected-cheat) |  | 2024-01-12 | **30** | ORTA | 6 | | — |
 
 ## TERİM:undetected cheat|s0..
 
@@ -9967,7 +8617,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [pyturtle/Overwatch2-colorbot-Cheats](https://github.com/pyturtle/Overwatch2-colorbot-Cheats) | Triggerbot and aimbot made for overwatch two. Set your enemy outline to purple. Code was partially taken from Unknown cheats then greatly modified.  U | 2022-10-13 | **37** | ORTA | 19 | | — |
 
 ## TERİM:aimbot|s2..9;
 
@@ -9983,7 +8632,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [gmh5225/awesome-game-security](https://github.com/gmh5225/awesome-game-security) | awesome game security [Welcome to PR] | 2026-12-07 | **59** | GÜÇLÜ | 3810 | | — |
 | [0xP1ckles/Game-Hacking-and-AntiCheat-Research](https://github.com/0xP1ckles/Game-Hacking-and-AntiCheat-Research) | Personal research and learning project focused on Game Hacking, Reverse Engineering, Memory Analysis, and Anti-Cheat Security. Projeto pessoal de inve | 2026-11-22 | **35** | ZAYIF | 0 | | — |
 
 ## TERİM:anticheat
@@ -10049,7 +8697,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Quantumkrakengrid/WarDogs-Optimizer-respocket](https://github.com/Quantumkrakengrid/WarDogs-Optimizer-respocket) | Windows-level FPS optimizer tuned for War Dogs — process priority tuning, background service management, GPU power profile adjustment, and real-time f | 2026-12-02 | **34** | ORTA | 40 | | — |
 
 ## TERİM:dll
 
@@ -10475,7 +9122,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [d0do47/fortnite-external](https://github.com/d0do47/fortnite-external) |  | 2026-05-19 | **48** | ORTA | 109 | | — |
 
 ## TERİM:topic:ro
 
@@ -10497,7 +9143,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [sh4den/Hawkish-Eyes-NoDualHook](https://github.com/sh4den/Hawkish-Eyes-NoDualHook) | Ethical Hacking Tool \| Powerfull Tokens Grabber / Stealer Discord, Steal: Browsers Passwords & Cookies, Window Info, Files Sniper, Wallet, Minecraft  | 2026-07-06 | **20** | ZAYIF | 36 | | — |
 
 ## TERİM:topic:roblox|pop
 
@@ -10644,7 +9289,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [elsserrdg/The-Void](https://github.com/elsserrdg/The-Void) | #1 HWID Spoofer \| Permanent & Temp Spoofing \| Vanguard, EAC, BattlEye, Ricochet, Javelin | 2026-11-22 | **8** | ZAYIF | 2 | | — |
 
 ## World of Warcra
 
@@ -11350,7 +9994,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [m1nestakkl/TIAGO-EXECUTOR-FIVEM](https://github.com/m1nestakkl/TIAGO-EXECUTOR-FIVEM) | Lua isolated and Select Resource \| Esp \| AimBot \| Blocker Resources and Events \| Dumper \| Trigger Finder \| | 2025-10-12 | **31** | ORTA | 3 | | — |
 
 ## TERİM:aimbot|s2..
 
@@ -11361,7 +10004,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [LegendaryGaoZheng/Cross-Game-Recoil-Control](https://github.com/LegendaryGaoZheng/Cross-Game-Recoil-Control) | 部署极其简单，高效，多功能的跨平台压枪脚本，可绕过各大主流反作弊系统，适配《三角洲行动》，《CS2》，《PUBG》等一系列游戏。Effortless deployment, efficient, and versatile cross-platform aimbot script that bypa | 2026-11-30 | **57** | GÜÇLÜ | 278 | | — |
 
 ## TERİM:aimbot|s50
 
@@ -12176,7 +10818,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Sutaigne/alibi](https://github.com/Sutaigne/alibi) | Accused of cheating? One read-only scan, four report files on your Desktop, nothing installed or changed. PowerShell, open source. Finds software chea | 2026-11-28 | **32** | ORTA | 1 | | — |
 
 ## TERİM:topic:anti-ch
 
@@ -12236,13 +10877,11 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [DEX-1101/discord-game-spoofer](https://github.com/DEX-1101/discord-game-spoofer) | A tool to change the discord game activity to any game you want without needing to download or play it directly. Can be used to completed discord ques | 2025-12-05 | **10** | ZAYIF | 4 | | — |
 
 ## TERİM:topic:bypass|
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [SirWorldBanYT/Bot-Crash](https://github.com/SirWorldBanYT/Bot-Crash) | Bot para probar la protección de tu servidor de minecraft | 2022-03-20 | **26** | ZAYIF | 9 | | — |
 
 ## TERİM:topic:cheat-e
 
@@ -12913,7 +11552,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [FatSwedishCoding/MakkieDiscordBot](https://github.com/FatSwedishCoding/MakkieDiscordBot) | a Discord bot that monitor Fivem servers. | 2021-10-17 | **28** | ZAYIF | 5 | | — |
 
 ## Thron
 
@@ -12959,7 +11597,6 @@ Oyun bölümü: 1725 · Depo satırı: 7857
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [jsonmeister/color-aimbot](https://github.com/jsonmeister/color-aimbot) | High-performance hybrid computer vision color aim assistant with Electron control plane and C++ backend for kernel-based anticheats like Vanguard etc. | 2025-12-26 | **38** | ORTA | 8 | | — |
 
 ## Vangu
 

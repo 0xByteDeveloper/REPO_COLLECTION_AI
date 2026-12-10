@@ -3,7 +3,7 @@
 Bellek düzenleme (cheat engine, CT, pointer scan, 修改器).
 
 Kaynak: MMORPG_Clientless_Cheat_Source_Catalog.md — oturum-27d otomatik sınıflandırma.
-Oyun bölümü: 1725 · Depo satırı: 3925
+Oyun bölümü: 1725 · Depo satırı: 3906
 
 ## Genel / Çoklu Oyun
 
@@ -32,16 +32,13 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | [sandWasTaken/cheat-engine-x100](https://github.com/sandWasTaken/cheat-engine-x100) | An experimental upgraded version of Cheat Engine with extended memory hacking tools | 2025-06-09 | **32** | ZAYIF | 0 | | — |
 | [jbar/MemBot](https://github.com/jbar/MemBot) | Permit to make script to hack programs memory (beyond scanmem). Inspired from Cheat Engine. | 2015-02-19 | **31** | ZAYIF | 1 | | — |
 | [benjarogit/ytGameHax](https://github.com/benjarogit/ytGameHax) | Memory hacks for YouTube Playables games – scanmem (Linux), Cheat Engine (Windows), Bit Slicer (macOS) | 2026-11-10 | **30** | ZAYIF | 0 | | — |
-| [debamdian/PTXLink_PTX-Assembler-Linker](https://github.com/debamdian/PTXLink_PTX-Assembler-Linker) | Two-pass PTX assembler & linker in C++. Parses PTX ISA (directives, opcodes, operands), builds symbol table with forward-reference resolution, generat | 2026-04-21 | **13** | ZAYIF | 0 | | — |
 
 ## Roblox genel
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [lukeygithub/Anti-Cheat-Engine-Public-Edition](https://github.com/lukeygithub/Anti-Cheat-Engine-Public-Edition) | An Anticheat Engine for any Roblox game. | 2024-09-01 | **20** | ZAYIF | 0 | | — |
 | [kiwixcheat/HuzuniEngine](https://github.com/kiwixcheat/HuzuniEngine) | cheat engine for roblox -  2025 | 2025-01-27 | **17** | ZAYIF | 0 | | — |
 | [procheatsdev/Roblox-Cheat-Engine-2025](https://github.com/procheatsdev/Roblox-Cheat-Engine-2025) | Roblox Cheat Engine 2025 - Always Updated | 2024-12-06 | **17** | ZAYIF | 0 | | — |
-| [AptAlbatross/OpenHorizon](https://github.com/AptAlbatross/OpenHorizon) | The GitHub release of the Open Horizon VR open source project files for Roblox. | 2025-12-27 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
 ## Ragnarok Mobile
 
@@ -72,7 +69,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | [Minnowo/cheat-engine-tables](https://github.com/Minnowo/cheat-engine-tables) | Cheat engine tables from various games | 2023-11-19 | **17** | ZAYIF | 0 | | — |
 | [P1ayer4312/cheat-engine-builder](https://github.com/P1ayer4312/cheat-engine-builder) | Docker image configured for building Cheat Engine from its source | 2026-01-28 | **17** | ZAYIF | 0 | | — |
 | [adamZakiCode/Cheat-Engine-for-LLD_GB](https://github.com/adamZakiCode/Cheat-Engine-for-LLD_GB) | Something awesome project for COMP6841. This is a fork of LLD_gbemu from Rockytriton where I build a cheat engine for it. | 2025-07-29 | **17** | ZAYIF | 0 | | — |
-| [jamichaels/opout.sh](https://github.com/jamichaels/opout.sh) | Tool to auto assemble an nasm source file into an object file, dump the opcodes from .text, and convert to shell code | 2019-04-08 | **15** | ZAYIF | 3 | | — |
 | [2youg1/md2prompt](https://github.com/2youg1/md2prompt) | 本地单文件 HTML 的 Markdown/JSONL 修改器：编辑即留痕，一键导出协议精确的 Prompt.md 回传 AI | 2026-07-24 | **8** | ZAYIF | 5 | | — |
 | [seu-yolo/pokerogue-save-editor](https://github.com/seu-yolo/pokerogue-save-editor) | 洛托姆口袋（Rotom Pocket）｜宝可梦肉鸽 PokéRogue 非官方辅助工具 / 存档修改器：局内补给、初始宝可梦与闪光定制、抽奖券与传说蛋。 | 2026-10-06 | **6** | ZAYIF | 3 | | — |
 
@@ -129,13 +125,11 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | [ZeratalSky/Danganronpa-S-Cheat-Engine-Table](https://github.com/ZeratalSky/Danganronpa-S-Cheat-Engine-Table) | 《幸福枪弹辩驳S》Cheat Engine (CT) 修改表，提供抽卡资源修改及培养模式辅助功能。 | 2026-03-06 | **17** | ZAYIF | 0 | | — |
 | [abdallahTalafha/cheat-engine-enhanced](https://github.com/abdallahTalafha/cheat-engine-enhanced) | Cheat Engine with Modern Slate Dark / Mica Light themes, AMD Radeon RX 6700 XT OpenCL & AVX2 pointer scanners, and Smart AoB generator | 2026-11-04 | **17** | ZAYIF | 0 | | — |
 | [uncle-b1g/buwenfanchen-trainer](https://github.com/uncle-b1g/buwenfanchen-trainer) | 不问凡尘（WorldApart）游戏内 F8 修改器：主角属性、道途点、灵根点、物品及好感度，提供中文安装器、瘦身离线版和联网版。 In-game F8 trainer for WorldApart: player stats, path/spirit points, items and affin | 2026-10-02 | **15** | ZAYIF | 2 | | — |
-| [AptAlbatross/OpenHorizon](https://github.com/AptAlbatross/OpenHorizon) | The GitHub release of the Open Horizon VR open source project files for Roblox. | 2025-12-27 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
 ## TERİM:topic:roblox|indie
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [AptAlbatross/OpenHorizon](https://github.com/AptAlbatross/OpenHorizon) | The GitHub release of the Open Horizon VR open source project files for Roblox. | 2025-12-27 | **8** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
 ## TERİM:topic:exploit|indie
 
@@ -166,7 +160,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 |------|----------|----------------|-----------|-------|--------|--------|
 | [mrjeson-1936/Incursion-PC-Cheats-Mods](https://github.com/mrjeson-1936/Incursion-PC-Cheats-Mods) | IRR Game Hacks Trainer, IRR Experience Boost, Red River Game Set Game Speed, Unlimited Energy Incursion Game, Incursion Red River Cheat Engine, IRR Ga | 2025-05-30 | **33** | ZAYIF | 0 | | — |
 | [tailer-jachento/No-hunger-Life-Simulator-game-cheat](https://github.com/tailer-jachento/No-hunger-Life-Simulator-game-cheat) | Loot drop Trader Life cheats, No hunger Life Simulator game cheat, Skill unlocker Trader Life hacks, Infinite resources TLS trainer, Experience boost  | 2025-05-31 | **33** | ZAYIF | 0 | | — |
-| [beingserfshow/visual-boy-advance-m](https://github.com/beingserfshow/visual-boy-advance-m) | VisualBoyAdvance-M (VBA-M) is an updated, open-source Game Boy, Game Boy Color, and Game Boy Advance emulator. Enjoy features like cross-platform supp | 2026-11-30 | **30** | ZAYIF | 2 | | — |
 | [Total-War-Cheat-Engine/.github](https://github.com/Total-War-Cheat-Engine/.github) | Total War Cheat Engine reference covering Cheat Engine concepts, campaign values, army management, resources, and strategy-game modding considerations | 2026-11-22 | **26** | ZAYIF | 0 | | — |
 | [lequangnhut/DayZ-Cheat-Table-Cheat-Engine-CT-Free-Download](https://github.com/lequangnhut/DayZ-Cheat-Table-Cheat-Engine-CT-Free-Download) | Free DayZ Cheat Engine resources — ready-made .CT table with pointers for money, items and stats. | 2026-08-31 | **26** | ZAYIF | 0 | | — |
 | [qiuyang1008/Cheat-Engine-Emulator-Memory-Plugin](https://github.com/qiuyang1008/Cheat-Engine-Emulator-Memory-Plugin) | Cheat Engine Emulator Memory Mapping Plugin: auto-detects supported emulators, dynamically resolves Guest/Host addresses, maps console-native memory,  | 2026-12-07 | **25** | ZAYIF | 4 | | — |
@@ -184,7 +177,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | [shawnjohnjr/ff-RESONANCE-ct](https://github.com/shawnjohnjr/ff-RESONANCE-ct) | FINAL FANTASY RESONANCE Cheat Engine table: Gil editor and read-only inventory, tested on CrossOver. | 2026-10-31 | **19** | ZAYIF | 2 | | — |
 | [Rankless99/holoprade-cheat-engine](https://github.com/Rankless99/holoprade-cheat-engine) | tired of grinding pulls or resources? heres a cheat engine table for holoprade | 2024-04-23 | **17** | ZAYIF | 0 | | — |
 | [adamZakiCode/Cheat-Engine-for-LLD_GB](https://github.com/adamZakiCode/Cheat-Engine-for-LLD_GB) | Something awesome project for COMP6841. This is a fork of LLD_gbemu from Rockytriton where I build a cheat engine for it. | 2025-07-29 | **17** | ZAYIF | 0 | | — |
-| [debamdian/PTXLink_PTX-Assembler-Linker](https://github.com/debamdian/PTXLink_PTX-Assembler-Linker) | Two-pass PTX assembler & linker in C++. Parses PTX ISA (directives, opcodes, operands), builds symbol table with forward-reference resolution, generat | 2026-04-21 | **13** | ZAYIF | 0 | | — |
 
 ## RuneScape
 
@@ -224,7 +216,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [stringfra/coconutcs](https://github.com/stringfra/coconutcs) | Offset Extractor for GTA5/FiveM - Memory analysis and pointer scanning tool | 2026-03-11 | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 
 ## Ragnarok Online
 
@@ -340,7 +331,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [fog-hs/rotateRecombined](https://github.com/fog-hs/rotateRecombined) | attempt to replace the cabal.project file of and distributed .cabal files of rotateDistributed with one overall .cabal file. | 2019-08-02 | **1** | ZAYIF | 0 | | — |
 
 ## TERİM:triggerbot|indie
 
@@ -369,7 +359,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [fog-hs/rotateRecombined](https://github.com/fog-hs/rotateRecombined) | attempt to replace the cabal.project file of and distributed .cabal files of rotateDistributed with one overall .cabal file. | 2019-08-02 | **1** | ZAYIF | 0 | | — |
 
 ## ML:G:metin2
 
@@ -837,7 +826,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Letomaniy/Speed-Hack](https://github.com/Letomaniy/Speed-Hack) | This repository is a speedhack for games that are not protected by driver anti-cheat. The speedhack is similar to the speedhack from Cheat Engine! | 2021-02-08 | **40** | ORTA | 20 | | — |
-| [lukeygithub/Anti-Cheat-Engine-Public-Edition](https://github.com/lukeygithub/Anti-Cheat-Engine-Public-Edition) | An Anticheat Engine for any Roblox game. | 2024-09-01 | **20** | ZAYIF | 0 | | — |
 | [Kiiiih/SR-ACE](https://github.com/Kiiiih/SR-ACE) | Repositori ini menyediakan kode untuk melewati sistem anti-cheat di game Honkai Star Rail, sehingga pemain dapat membuka Cheat Engine. Untuk tujuan in | 2024-10-22 | **18** | ZAYIF | 0 | | — |
 
 ## TERİM:topic:external|indie
@@ -957,7 +945,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | [mcnarybestplays2/ZODIAC-AGE-hack-skill-points](https://github.com/mcnarybestplays2/ZODIAC-AGE-hack-skill-points) | FINAL FANTASY XII cheats unlimited health, FINAL FANTASY cheats unlimited health, Experience boost ZODIAC AGE mods, Loot drop ZODIAC AGE game, FINAL F | 2025-05-29 | **33** | ZAYIF | 0 | | — |
 | [giang-nguyentbk/memoryScan](https://github.com/giang-nguyentbk/memoryScan) | Based on a famous tool in hacking single player game, Cheat Engine. I come to an idea making an application trying to scan variables in another runnin | 2023-11-28 | **32** | ZAYIF | 0 | | — |
 | [FallenGod666/Game-Hack](https://github.com/FallenGod666/Game-Hack) | Script to break and make u gloreus in a RPG Elden Ring - Source created in Cheat Engine :) | 2025-04-11 | **30** | ZAYIF | 0 | | — |
-| [beingserfshow/visual-boy-advance-m](https://github.com/beingserfshow/visual-boy-advance-m) | VisualBoyAdvance-M (VBA-M) is an updated, open-source Game Boy, Game Boy Color, and Game Boy Advance emulator. Enjoy features like cross-platform supp | 2026-11-30 | **30** | ZAYIF | 2 | | — |
 | [benjarogit/ytGameHax](https://github.com/benjarogit/ytGameHax) | Memory hacks for YouTube Playables games – scanmem (Linux), Cheat Engine (Windows), Bit Slicer (macOS) | 2026-11-10 | **30** | ZAYIF | 0 | | — |
 | [Total-War-Cheat-Engine/.github](https://github.com/Total-War-Cheat-Engine/.github) | Total War Cheat Engine reference covering Cheat Engine concepts, campaign values, army management, resources, and strategy-game modding considerations | 2026-11-22 | **26** | ZAYIF | 0 | | — |
 | [momo47deckoficer/Internet-Cafe-game-no-theft](https://github.com/momo47deckoficer/Internet-Cafe-game-no-theft) | Simulator no hunger ICS2, ICS2 cheat engine set run speed, Simulator mod set walk speed, Cafe Simulator pc cheats, ICS2 set run speed cheat, Internet  | 2025-05-24 | **26** | ZAYIF | 1 | | — |
@@ -978,7 +965,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | [VROOM-YAY/Flare-Engine](https://github.com/VROOM-YAY/Flare-Engine) | A memory scanner and debugger inspired by Cheat Engine, except it have a bad (?) prediction tracker, the tracker can try to predict player HP, currenc | 2026-11-30 | **21** | ZAYIF | 0 | | — |
 | [LucifersCircle/Decky-Cheat-Engine-Launcher](https://github.com/LucifersCircle/Decky-Cheat-Engine-Launcher) | Download, install, and use cheat engine straight from game mode with decky. | 2026-08-29 | **20** | ZAYIF | 2 | | — |
 | [binultrascream66/OLL-cheats-for-pc](https://github.com/binultrascream66/OLL-cheats-for-pc) | OLL trainers, OLL cheat engine download, OLL one hit kills game, OLL cheats for pc, Labyrinth Life experience boost trainer, Omega Labyrinth pc cheats | 2025-05-22 | **20** | ZAYIF | 0 | | — |
-| [lukeygithub/Anti-Cheat-Engine-Public-Edition](https://github.com/lukeygithub/Anti-Cheat-Engine-Public-Edition) | An Anticheat Engine for any Roblox game. | 2024-09-01 | **20** | ZAYIF | 0 | | — |
 | [moriel294/Dune-Spice-Wars-boost-stats-cheats](https://github.com/moriel294/Dune-Spice-Wars-boost-stats-cheats) | DSW cheat engine instant kill, Dune Spice Wars unlock all trainer, Dune Spice Wars engine game speed, DSW full unlock set hegemony, Dune Wars skill po | 2025-05-30 | **20** | ZAYIF | 0 | | — |
 | [Civilization-6-Cheat-Engine/.github](https://github.com/Civilization-6-Cheat-Engine/.github) | Civilization 6 Cheat Engine reference covering Cheat Engine tables, resource editing, unit movement, research speed, production changes, and game-stat | 2026-11-22 | **19** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [PromisedStar/CheatEngine](https://github.com/PromisedStar/CheatEngine) | This is cheat engine for PC game | 2022-10-17 | **19** | ZAYIF | 0 | | — |
@@ -1022,7 +1008,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [jamichaels/opout.sh](https://github.com/jamichaels/opout.sh) | Tool to auto assemble an nasm source file into an object file, dump the opcodes from .text, and convert to shell code | 2019-04-08 | **15** | ZAYIF | 3 | | — |
 
 ## TERİM:speedhack|indie
 
@@ -1138,7 +1123,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | [DJFPaul/FFXIV-Emote-Tool](https://github.com/DJFPaul/FFXIV-Emote-Tool) | Standalone utility to add the hidden Sit/Doze emotes to HOTBAR.DAT, without the use of Cheat Engine or Mods/Launchers. | 2025-01-02 | **34** | ZAYIF | 2 | | — |
 | [Keel62155/VIctoryTrainer](https://github.com/Keel62155/VIctoryTrainer) | An experimental in-game GTA VI trainer powered by ScriptHook VI, designed for VIctory-based compatibility layers on Windows. Supports offline single-p | 2026-11-29 | **33** | ZAYIF | 5 | | — |
 | [FindMuck/SnowRunner_Noclip](https://github.com/FindMuck/SnowRunner_Noclip) | SnowRunner (Havok Physics) reverse-engineering project with a functional Cheat Engine vehicle Noclip Lua script. | 2026-04-01 | **32** | ZAYIF | 2 | | — |
-| [beingserfshow/visual-boy-advance-m](https://github.com/beingserfshow/visual-boy-advance-m) | VisualBoyAdvance-M (VBA-M) is an updated, open-source Game Boy, Game Boy Color, and Game Boy Advance emulator. Enjoy features like cross-platform supp | 2026-11-30 | **30** | ZAYIF | 2 | | — |
 | [bandw1dth/Growtopia-Device-Spoofer](https://github.com/bandw1dth/Growtopia-Device-Spoofer) | Automatic Cheat Engine Device Spoofer. | 2024-07-26 | **26** | ZAYIF | 4 | | — |
 | [Cr0mb/Minecraft-Bedrock-Cheat-Engine-Table](https://github.com/Cr0mb/Minecraft-Bedrock-Cheat-Engine-Table) | This repository contains a Cheat Engine table for Minecraft (Windows version), designed to enhance the gameplay experience by allowing players to modi | 2025-01-20 | **25** | ZAYIF | 8 | | — |
 | [qiuyang1008/Cheat-Engine-Emulator-Memory-Plugin](https://github.com/qiuyang1008/Cheat-Engine-Emulator-Memory-Plugin) | Cheat Engine Emulator Memory Mapping Plugin: auto-detects supported emulators, dynamically resolves Guest/Host addresses, maps console-native memory,  | 2026-12-07 | **25** | ZAYIF | 4 | | — |
@@ -1602,7 +1586,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [d3v1l401/ElSword-Archiver](https://github.com/d3v1l401/ElSword-Archiver) | Able to extract files from the OLD KOM Files. | 2014-04-14 | **16** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
 
 ## Pokemon GO
 
@@ -1725,7 +1708,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [lukeygithub/Anti-Cheat-Engine-Public-Edition](https://github.com/lukeygithub/Anti-Cheat-Engine-Public-Edition) | An Anticheat Engine for any Roblox game. | 2024-09-01 | **20** | ZAYIF | 0 | | — |
 
 ## TERİM:clientless|indie
 
@@ -2170,7 +2152,6 @@ Oyun bölümü: 1725 · Depo satırı: 3925
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Galactic647/Lucid-Engine](https://github.com/Galactic647/Lucid-Engine) | A Cheat Engine-like tool for TyranoBuilder games using Chrome DevTools Protocol | 2026-01-08 | **32** | ORTA | 11 | | — |
-| [lukeygithub/Anti-Cheat-Engine-Public-Edition](https://github.com/lukeygithub/Anti-Cheat-Engine-Public-Edition) | An Anticheat Engine for any Roblox game. | 2024-09-01 | **20** | ZAYIF | 0 | | — |
 
 ## V4
 

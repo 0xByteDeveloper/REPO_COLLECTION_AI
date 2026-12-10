@@ -3,7 +3,7 @@
 Sunucu protokolünü doğrudan konuşan, istemci gerektirmeyen bot mimarileri (clientless / packet bot / 脱机).
 
 Kaynak: MMORPG_Clientless_Cheat_Source_Catalog.md — oturum-27d otomatik sınıflandırma.
-Oyun bölümü: 1725 · Depo satırı: 4479
+Oyun bölümü: 1725 · Depo satırı: 4189
 
 ## Genel / Çoklu Oyun
 
@@ -39,7 +39,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [AleriyaSama/edxsilkroadloader5.0.3.2](https://github.com/AleriyaSama/edxsilkroadloader5.0.3.2) | Improve Packet Analyzer thing for Edxsilkroadloader5.0.3 | 2026-07-07 | **28** | ZAYIF | 7 | | — |
 | [noszanou/NosTale-ClientLess-NET](https://github.com/noszanou/NosTale-ClientLess-NET) | Simple ClientLess to connect in Private Nostale server who use NOS0575 Packet login | 2022-09-07 | **28** | ZAYIF | 0 | | — |
 | [Orion07/clientless](https://github.com/Orion07/clientless) |  | 2018-05-23 | **27** | ZAYIF | 5 | | — |
-| [toddw123/RotMG_Clientless](https://github.com/toddw123/RotMG_Clientless) | Compatible with version X16.0.0 | 2017-08-02 | **27** | ZAYIF | 10 | | — |
 | [whospotted/cs1.6-BypassDLLSmoke](https://github.com/whospotted/cs1.6-BypassDLLSmoke) | Lightweight C++ DLL patcher with PE parsing, RVA resolution, opcode validation, and a simple CLI interface. | 2026-10-09 | **27** | ZAYIF | 0 | | — |
 | [MorenoLand/Moreno.WowHeadless](https://github.com/MorenoLand/Moreno.WowHeadless) | WoWChat is a clientless Discord integration chat bot for old versions of World of Warcraft. | 2025-11-16 | **26** | ZAYIF | 1 | | — |
 | [gerjanvl/Quanta](https://github.com/gerjanvl/Quanta) | Guacamole clientless remote desktop service | 2026-03-16 | **26** | ZAYIF | 4 | | — |
@@ -56,8 +55,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [cbpudding/webchat](https://github.com/cbpudding/webchat) | A webchat server without a client | 2019-08-27 | **22** | ZAYIF | 0 | | — |
 | [Fawkex/Aliyun-DDNS-Clientless](https://github.com/Fawkex/Aliyun-DDNS-Clientless) | 基于阿里云解析DNS、函数计算，无需安装任何客户端的的阿里云动态域名套件。 | 2024-01-25 | **21** | ZAYIF | 0 | | — |
 | [GiladFux/Disass](https://github.com/GiladFux/Disass) | Developed a simple 32-bit ELF disassembler that parses and translates machine code into x86 assembly. Supports basic ELF header parsing, section analy | 2025-07-15 | **21** | ZAYIF | 0 | | — |
-| [PawseySC/vScheduler](https://github.com/PawseySC/vScheduler) | vScheduler is an open-source Python-based scheduler for managing remote visualization sessions in HPC environments. It offers a modular backend for ef | 2026-12-01 | **21** | ZAYIF | 3 | | — |
-| [WellMaks/mc_server_clientless_connection](https://github.com/WellMaks/mc_server_clientless_connection) |  | 2022-11-25 | **21** | ZAYIF | 1 | | — |
 | [arshma/Clientless-RotMG](https://github.com/arshma/Clientless-RotMG) | A modular Realm of the Mad God client with GUI | 2019-05-13 | **21** | ZAYIF | 1 | | — |
 | [bauxogeno/guacamole-arm64](https://github.com/bauxogeno/guacamole-arm64) | Apache Guacamole is a clientless remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH.  We call it clientless because no plug | 2022-06-07 | **21** | ZAYIF | 2 | | — |
 | [bequiet2113/Grand-Theft-Auto-Modding-Tool](https://github.com/bequiet2113/Grand-Theft-Auto-Modding-Tool) | A comprehensive, Python-based GUI modding toolkit for GTA III, Vice City, and San Andreas. Features GXT hash decoding with custom dictionaries, IMG v1 | 2026-09-12 | **21** | ZAYIF | 0 | | — |
@@ -65,7 +62,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [maggiedang-CB/AdobePass-Clientless-Reference-App](https://github.com/maggiedang-CB/AdobePass-Clientless-Reference-App) | https://nbcsports.atlassian.net/browse/LEAPP-4874 | 2019-10-08 | **21** | ZAYIF | 1 | | — |
 | [mesutd0nmez/kof-clientless.js](https://github.com/mesutd0nmez/kof-clientless.js) |  | 2023-07-20 | **21** | ZAYIF | 1 | | — |
 | [rayan-a-07/Clientless-SSL-VPN_ASA](https://github.com/rayan-a-07/Clientless-SSL-VPN_ASA) | Web VPN avec ASA sur GNS3 | 2023-03-03 | **21** | ZAYIF | 1 | | — |
-| [seemehou/Clientless_SSL_VPN](https://github.com/seemehou/Clientless_SSL_VPN) |  | 2023-01-16 | **21** | ZAYIF | 0 | | — |
 | [swrlly/clientless](https://github.com/swrlly/clientless) | headless client for RotMG Valor | 2022-07-01 | **21** | ZAYIF | 1 | | — |
 | [Nightprince/Clientless](https://github.com/Nightprince/Clientless) |  | 2024-02-10 | **20** | ZAYIF | 0 | | — |
 | [OsamaSE22/monty](https://github.com/OsamaSE22/monty) | C89 Monty 0.98 bytecode interpreter – implements stack/queue operations (LIFO/FIFO) using a doubly linked list, with opcode parsing, error handling, a | 2025-09-23 | **20** | ZAYIF | 0 | | — |
@@ -82,24 +78,18 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [Harijith-R/Apache-Guacamole](https://github.com/Harijith-R/Apache-Guacamole) | Apache Guacamole is a clientless remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH. We call it clientless because no plugi | 2022-05-24 | **19** | ZAYIF | 0 | | — |
 | [TedAlden/clientless-chat](https://github.com/TedAlden/clientless-chat) | A multi-user chat server using a custom TCP chat protocol. Connect using any generic TCP client such as Netcat. Written with Node.js. | 2024-10-19 | **19** | ZAYIF | 0 | | — |
 | [TennisRunner/DLL-Injection-Hijacker](https://github.com/TennisRunner/DLL-Injection-Hijacker) | Parses a DLL's dos and pe header. Then creates a new section called .temp and writes the dll file name it should load, along with the opcodes to load  | 2019-12-30 | **19** | ZAYIF | 6 | | — |
-| [UkiOnna/ClientLesson](https://github.com/UkiOnna/ClientLesson) |  | 2018-05-29 | **19** | ZAYIF | 0 | | — |
 | [amannn/clientless-graphql](https://github.com/amannn/clientless-graphql) |  | 2024-04-05 | **19** | ZAYIF | 0 | | — |
 | [aulicksah/ASA-Clientless-VPN](https://github.com/aulicksah/ASA-Clientless-VPN) | Computer Networks Project | 2019-06-08 | **19** | ZAYIF | 0 | | — |
 | [beejay32002/CLIENTLESS-SSL-WEB-VPN-CONFIGURATION](https://github.com/beejay32002/CLIENTLESS-SSL-WEB-VPN-CONFIGURATION) | CONFIGURED CLIENTLESS SSL WEB VPN | 2025-03-16 | **19** | ZAYIF | 0 | | — |
-| [cairnzoid/clientlesstest](https://github.com/cairnzoid/clientlesstest) | for github pages test | 2026-04-02 | **19** | ZAYIF | 0 | | — |
 | [cjchand/sensu-clientless-demo](https://github.com/cjchand/sensu-clientless-demo) |  | 2018-08-19 | **19** | ZAYIF | 0 | | — |
 | [crizmo/mew](https://github.com/crizmo/mew) | A Python-based stack interpreter for a custom bytecode language. The interpreter reads .mew files, parses the opcodes and operands, and executes them. | 2024-09-23 | **19** | ZAYIF | 3 | | — |
 | [dot1991/clientless](https://github.com/dot1991/clientless) | headless client for RotMG valor | 2021-04-29 | **19** | ZAYIF | 0 | | — |
 | [hawkeye116477/playnite-amazon-clientless-plugin](https://github.com/hawkeye116477/playnite-amazon-clientless-plugin) | Amazon Games clientless library integration for Playnite 11+. | 2026-11-21 | **19** | ZAYIF | 0 | | — |
-| [karshann/clientless_nos](https://github.com/karshann/clientless_nos) |  | 2020-10-18 | **19** | ZAYIF | 0 | | — |
 | [lina-torovoltas/Opcoder](https://github.com/lina-torovoltas/Opcoder) | A tool for parsing, executing, and disassembling custom opcode files | 2026-07-15 | **19** | ZAYIF | 1 | | — |
-| [michel405/Metin2Clientless-test](https://github.com/michel405/Metin2Clientless-test) |  | 2026-03-06 | **19** | ZAYIF | 0 | | — |
 | [perlancar/perl-Complete-Riap-Clientless](https://github.com/perlancar/perl-Complete-Riap-Clientless) |  | 2021-08-02 | **19** | ZAYIF | 0 | | — |
 | [phodal/clientless](https://github.com/phodal/clientless) |  | 2018-03-27 | **19** | ZAYIF | 0 | | — |
 | [rajmaskey/clientless-screenshare](https://github.com/rajmaskey/clientless-screenshare) | used v0 | 2025-09-28 | **19** | ZAYIF | 0 | | — |
 | [robertcarr/clientless.io](https://github.com/robertcarr/clientless.io) |  | 2020-05-20 | **19** | ZAYIF | 0 | | — |
-| [roseclientless-pixel/ClientlessMarketPilot](https://github.com/roseclientless-pixel/ClientlessMarketPilot) |  | 2026-05-07 | **19** | ZAYIF | 0 | | — |
-| [sroviet/UnknownClientless](https://github.com/sroviet/UnknownClientless) |  | 2025-08-10 | **19** | ZAYIF | 0 | | — |
 | [tostc/OpcodeDoc](https://github.com/tostc/OpcodeDoc) | A website with opcode documentation of CPUs and VMs, all in a handy, parsable JSON format. | 2023-01-04 | **19** | ZAYIF | 1 | | — |
 | [vaporyjs/vap-bin-to-ops](https://github.com/vaporyjs/vap-bin-to-ops) | Simple tool for parsing EVM bytecode into opcodes | 2022-11-10 | **19** | ZAYIF | 1 | | — |
 | [wedbolis15/CLIENTLESS-SSL-VPN-CONFIGURATION](https://github.com/wedbolis15/CLIENTLESS-SSL-VPN-CONFIGURATION) | CLIENTLESS SSL VPN CONFIGURATION WITH THE COMMAND | 2025-03-15 | **19** | ZAYIF | 0 | | — |
@@ -142,7 +132,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [poopCodes/SidiMenu](https://github.com/poopCodes/SidiMenu) | Your Roblox Cheat Menu :3 | 2026-06-28 | **19** | ZAYIF | 1 | | — |
 
 ## Ragnarok Mobile
 
@@ -150,96 +139,54 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 |------|----------|----------------|-----------|-------|--------|--------|
 | [RomainM4/NosFarm](https://github.com/RomainM4/NosFarm) | NosFarm is a project I started to simplify and automate the management of multiple Nostale accounts in a clientless way. While development is now paus | 2025-05-21 | **45** | ORTA | 1 | | — |
 | [djrtwo/evm-opcode-gas-costs](https://github.com/djrtwo/evm-opcode-gas-costs) | Gas Costs from Ethereum Yellow Paper | 2022-01-02 | **43** | ORTA | 439 | | — |
-| [WTFAcademy/WTF-EVM-Opcodes](https://github.com/WTFAcademy/WTF-EVM-Opcodes) | Minimal tutorials for EVM Opcodes, building minimal evm in python from scratch. 以太坊的Opcodes（操作码）极简教程，使用python从零搭建EVM。 | 2026-11-24 | **42** | ORTA | 170 | | — |
 | [RomainM4/Nostale-Clientless-WebController](https://github.com/RomainM4/Nostale-Clientless-WebController) | Nostale Clientless WebController is an application built with .NET Core 8. The main objective is to offer a flexible and scalable way to interact with | 2026-09-12 | **33** | ZAYIF | 3 | | — |
-| [mszula/wacki](https://github.com/mszula/wacki) | A from-scratch C/SDL2 reimplementation of Wacki: Kosmiczna rozgrywka (1998), a cult Polish point-and-click adventure. Reverse-engineered opcode-by-opc | 2026-09-23 | **30** | ORTA | 55 | | — |
 | [AbdelmonemAwad/os-clientless](https://github.com/AbdelmonemAwad/os-clientless) | OPNsense plugin: the members of one OPNsense group signed in to Apache Guacamole on a host of its own, from a browser with nothing to install, by the  | 2026-12-07 | **24** | ZAYIF | 2 | | — |
 | [KOOKIIEStudios/Spirit-PacketPuller](https://github.com/KOOKIIEStudios/Spirit-PacketPuller) | Spirit PacketPuller is a GUI tool that analyses IDA-generated pseudocode from MapleStory client decompiles, to yield packet structure and opcodes. | 2020-10-17 | **24** | ZAYIF | 16 | | — |
-| [pmmaga/php-ulopcodes](https://github.com/pmmaga/php-ulopcodes) | Allows emitting opcodes from the userland | 2018-07-12 | **24** | ZAYIF | 19 | | — |
-| [frimin/random-lua-opcodes](https://github.com/frimin/random-lua-opcodes) | random opcodes from lua source code | 2017-02-25 | **23** | ZAYIF | 32 | | — |
 | [OPCODE-Open-Spring-Fest/Algo-Visualizer](https://github.com/OPCODE-Open-Spring-Fest/Algo-Visualizer) | AlgoVisualizer is an interactive platform built with React + Tailwind CSS that helps learners visualize algorithms in real-time — from sorting and sea | 2026-01-06 | **22** | ZAYIF | 1 | | — |
-| [Thanh-WuTan/YAN85-SymbolicExecutionToolkit](https://github.com/Thanh-WuTan/YAN85-SymbolicExecutionToolkit) | A Python tool using Angr for symbolic execution to deobfuscate YAN85 binaries, auto-identifying registers, opcodes, and syscalls. Includes an autoasse | 2025-06-20 | **22** | ZAYIF | 11 | | — |
-| [objectionary/opeo-maven-plugin](https://github.com/objectionary/opeo-maven-plugin) | Maven plugin to remove Bytecode opcodes from XMIR as much as possible | 2026-10-25 | **22** | ZAYIF | 9 | | — |
-| [OsandaMalith/ShellCode-Extractor](https://github.com/OsandaMalith/ShellCode-Extractor) | This tool will extract the opcodes from the .text section and display in different hex formats for different syntaxes. Works only with valid PE files. | 2016-02-09 | **21** | ZAYIF | 16 | | — |
 | [guranshdeol/guac-portal](https://github.com/guranshdeol/guac-portal) | Reproducible, self-hosted Apache Guacamole portal for clientless SSH/RDP/VNC access from a single browser tab — Docker Compose, HTTPS, and a custom la | 2026-06-26 | **21** | ZAYIF | 0 | | — |
-| [schnoog/php_github_updater](https://github.com/schnoog/php_github_updater) | A small script with the aim to update a local php app installation from GitHub without any Releases (file by file) | 2021-12-22 | **21** | ZAYIF | 0 | | — |
 | [RonCodes88/MiniMac](https://github.com/RonCodes88/MiniMac) | Project created with Java Swing. It has the ability to parse and run opcodes from files and display the current status of memory. I also utilized the  | 2024-03-05 | **20** | ZAYIF | 0 | | — |
 | [gaidardzhiev/ring0fuzzer](https://github.com/gaidardzhiev/ring0fuzzer) | Ring 0 x86_64 opcode fuzzer for smashing undocumented instructions, trapping faults, and stress-testing CPU behavior from inside the kernel. | 2026-02-21 | **20** | ZAYIF | 4 | | — |
 | [Chameleo/OpcodeTools](https://github.com/Chameleo/OpcodeTools) | This is a simple form with a few functions for converting opcodes as server sees them to/from various values used by WoW client. | 2012-06-25 | **19** | ZAYIF | 10 | | — |
 | [dhn/bin2op](https://github.com/dhn/bin2op) | Extract the opcode from the objdump of a binary | 2015-12-28 | **19** | ZAYIF | 13 | | — |
 | [Grar00t/opcode-orchestra](https://github.com/Grar00t/opcode-orchestra) | DOS music from x86 Assembly and direct OPL2/OPL3 register I/O. Reproducible .COM builds with DOSBox-X captured FM demos. | 2026-10-12 | **18** | ZAYIF | 1 | | — |
 | [IsVohi/ByteCode-Compiler](https://github.com/IsVohi/ByteCode-Compiler) | 🚀 A modern, optimizing bytecode compiler built from scratch in C++ with lexer, parser, optimizer, and stack-based VM. Features 17 opcodes, recursion,  | 2026-01-07 | **18** | ZAYIF | 1 | | — |
-| [Krishita17/model-sentry](https://github.com/Krishita17/model-sentry) | Pre-load safety scanner for downloaded ML models: inspects artifacts for code-execution payloads, unsafe serialization (pickle), and backdoor signatur | 2026-10-03 | **18** | ZAYIF | 2 | | — |
 | [MatiDragon-YT/opcode-search](https://github.com/MatiDragon-YT/opcode-search) | Written optimized to work on any server from frontend. | 2022-02-17 | **18** | ZAYIF | 2 | | — |
 | [OPCODE-Open-Spring-Fest/DevHub](https://github.com/OPCODE-Open-Spring-Fest/DevHub) | React project designed to empower React developers from IIIT Bhagalpur by providing a platform to showcase their profiles and enhance their visibility | 2025-09-10 | **18** | ZAYIF | 3 | | — |
 | [OPCODE-Open-Spring-Fest/tri-api](https://github.com/OPCODE-Open-Spring-Fest/tri-api) | TriAPI Data Display is an open-source web application that fetches information from three different APIs and displays the data on separate pages. Each | 2024-04-08 | **18** | ZAYIF | 2 | | — |
 | [WillKirkmanM/chip-8](https://github.com/WillKirkmanM/chip-8) | A Minimal and Interpreted CHIP-8 Emulator with Monochrome Display, Opcode-Level Accuracy, Quirks Mode Compatibility, Timers, Hex Keypad Input, and Sup | 2025-05-07 | **18** | ZAYIF | 2 | | — |
-| [avwohl/z80fpga](https://github.com/avwohl/z80fpga) | Z80 CPU in SystemVerilog for FPGAs, with RomWBW-compatible banked memory. It boots RomWBW and CP/M 2.2 on a Digilent Nexys A7-100T, and passes the Sin | 2026-11-13 | **18** | ZAYIF | 2 | | — |
-| [kromych/opcodes-lab](https://github.com/kromych/opcodes-lab) | Experiments with opcodes | 2026-07-01 | **18** | ZAYIF | 2 | | — |
-| [zionlion67/extract-opcodes](https://github.com/zionlion67/extract-opcodes) | Extract opcodes from an ELF binary or from functions in it. | 2017-05-11 | **18** | ZAYIF | 1 | | — |
-| [GTAModdingTools/GTAOpcodeBrowser](https://github.com/GTAModdingTools/GTAOpcodeBrowser) | An interactive web tool for browsing, searching, and exploring GTA script opcodes (SA, VC, GTA3). Loads data directly from the Sanny Builder Library r | 2026-02-20 | **17** | ZAYIF | 4 | | — |
 | [LinuxUser255/opcode](https://github.com/LinuxUser255/opcode) | This repo is a mirror. Devel;opment is on GitLab. Opcode is a fully offline, single-container local reference site that aggregates and normalizes web- | 2026-12-03 | **17** | ZAYIF | 0 | | — |
-| [TecoReacviteGaming/GTASA_CLEOVisualObject](https://github.com/TecoReacviteGaming/GTASA_CLEOVisualObject) | AML Plugin for GTA SA where it add opcodes that makes it possible to attach many objects, load from dff and many more! | 2026-03-27 | **17** | ZAYIF | 6 | | — |
-| [abi-decoder/abi-decode-functions](https://github.com/abi-decoder/abi-decode-functions) | Extract and list up function ids from opcodes. | 2018-12-09 | **17** | ZAYIF | 5 | | — |
-| [bakitybacon/SimpleDecompiler](https://github.com/bakitybacon/SimpleDecompiler) | My little Java Decompiler. Work in Progress, needs to actually get code from opcodes. | 2013-07-10 | **17** | ZAYIF | 5 | | — |
-| [haavapet/binary-analysis-rs](https://github.com/haavapet/binary-analysis-rs) | binary-analysis-rs helps you analyze binaries from unknown instruction set architectures, and outputs the most likely call and return opcodes. | 2023-11-15 | **17** | ZAYIF | 8 | | — |
 | [luishsr/rust-solana-opcode-extractor](https://github.com/luishsr/rust-solana-opcode-extractor) | A Rust-based tool for extracting, decoding, and analyzing Solana BPF opcodes from compiled programs | 2024-11-24 | **17** | ZAYIF | 5 | | — |
-| [nak0823/InvalidOpcode](https://github.com/nak0823/InvalidOpcode) | Remove invalid opcodes from .NET assemblies with ease | 2023-04-08 | **17** | ZAYIF | 4 | | — |
-| [neos/utility-opcodecache](https://github.com/neos/utility-opcodecache) | [READ-ONLY] A package split from Flow containing utilty classes | 2026-12-05 | **17** | ZAYIF | 6 | | — |
 | [sfztools/sfz-opcode-checker](https://github.com/sfztools/sfz-opcode-checker) | Checks opcodes availability in sfzformat.github.io database from SFZ files definitions | 2026-03-03 | **17** | ZAYIF | 7 | | — |
-| [Icenuke/ExtractMyBin](https://github.com/Icenuke/ExtractMyBin) | Script to record the OPCodes from assembly binary | 2021-10-18 | **16** | ZAYIF | 0 | | — |
-| [MitrichevGeorge/max-opcodes-getter](https://github.com/MitrichevGeorge/max-opcodes-getter) | a python automation tool for extracting opcodes from the MAX messenger Android app (ru.oneme.app) using jadx | 2026-10-29 | **16** | ZAYIF | 0 | | — |
 | [Obscuretone/obscuretone-test-rom](https://github.com/Obscuretone/obscuretone-test-rom) | Self-checking Game Boy diagnostic ROMs with opcode coverage, subsystem probes, and structured serial progress. | 2026-11-13 | **16** | ZAYIF | 0 | | — |
-| [ipchelsea/68K-Disassembler](https://github.com/ipchelsea/68K-Disassembler) | Designed a 68K Disassembler that translates 15 instructions from machine language into assembly language | 2020-10-26 | **16** | ZAYIF | 0 | | — |
 | [mgautam98/One-pass-assembler](https://github.com/mgautam98/One-pass-assembler) | Created a one-pass assembler for SIC in C++ to generate opcode. Coded from scratch, various features like lexical analysis, syntax tree creation, pars | 2019-04-19 | **16** | ZAYIF | 0 | | — |
-| [Danilo1301/GTASA_libScriptCommands](https://github.com/Danilo1301/GTASA_libScriptCommands) | Call CLEO opcodes from C++ in Singleplayer and SAMP | 2025-05-12 | **15** | ZAYIF | 1 | | — |
 | [DigitalInterruption/RAPTOR-dataset-BIG2015](https://github.com/DigitalInterruption/RAPTOR-dataset-BIG2015) | Opcode sequences extracted from BIG2015 dataset | 2021-10-01 | **15** | ZAYIF | 2 | | — |
 | [James-Mccr/masm32-opcodes](https://github.com/James-Mccr/masm32-opcodes) | Opcode tests from Intel 486 mnemonic list written in masm32 assembly. | 2022-10-03 | **15** | ZAYIF | 1 | | — |
 | [Jancsg/APK-Opcode-Extractor](https://github.com/Jancsg/APK-Opcode-Extractor) | A Bash script that automates the extraction and cleanup of opcodes from Android APK files. This tool decompiles APKs, processes .smali files, and gene | 2024-11-21 | **15** | ZAYIF | 2 | | — |
-| [Jensen-Mourat/js-intel-x86-assembler](https://github.com/Jensen-Mourat/js-intel-x86-assembler) | An Intel x86 assembler, generates opCodes from assembly | 2021-08-21 | **15** | ZAYIF | 3 | | — |
-| [Lucineer/flux-isa-unified](https://github.com/Lucineer/flux-isa-unified) | Unified FLUX Instruction Set Architecture — merged from JC1 (128 opcodes) and Oracle1 (115 opcodes) into ~150 shared opcodes. | 2026-04-11 | **15** | ZAYIF | 1 | | — |
 | [NickPerrin/chip8-rom-to-opcode](https://github.com/NickPerrin/chip8-rom-to-opcode) | Library to translate binary or hex chip8 roms into human readable opcodes. | 2019-10-13 | **15** | ZAYIF | 1 | | — |
-| [Opium9Dev/Opcodex](https://github.com/Opium9Dev/Opcodex) | Python bytecode workbench for Windows: disassemble, decompile, patch and triage .pyc files from Python 3.8 to 3.15, with static behavior flags. | 2026-11-16 | **15** | ZAYIF | 1 | | — |
 | [Pnatehc13/Java-Gameboy-Emulator](https://github.com/Pnatehc13/Java-Gameboy-Emulator) | Game Boy emulator core implemented from scratch in Java. Partial CPU, memory, and opcode support completed in a solo project spanning 6 days. A deep d | 2025-08-08 | **15** | ZAYIF | 1 | | — |
 | [RichardCrawshaw/Gladsheimr](https://github.com/RichardCrawshaw/Gladsheimr) | WinForms UserControls generated from CBUS OpCode data. | 2022-01-30 | **15** | ZAYIF | 1 | | — |
-| [Rishikpulhani/evm-from-scratch](https://github.com/Rishikpulhani/evm-from-scratch) | Project implementing all 152 Ethereum Virtual Machine opcodes from scratch in Rust to deeply understand EVM internals. | 2024-08-10 | **15** | ZAYIF | 3 | | — |
 | [SeeedZhangyh/opcode_rag_assistant](https://github.com/SeeedZhangyh/opcode_rag_assistant) | Use ai to quick get opcode from datasheet. Such as lr1110. | 2026-07-24 | **15** | ZAYIF | 1 | | — |
 | [WafaaMSawan/-Malware-Classification-from-Opcode-Sequences](https://github.com/WafaaMSawan/-Malware-Classification-from-Opcode-Sequences) |  | 2026-06-12 | **15** | ZAYIF | 1 | | — |
 | [a0-prw/x86-64-opcodes](https://github.com/a0-prw/x86-64-opcodes) | Access x86-64 opcode and register information from Common Lisp | 2018-03-25 | **15** | ZAYIF | 2 | | — |
-| [alwynjoy/malware_ngram_classif](https://github.com/alwynjoy/malware_ngram_classif) | This project demonstrates malware analysis through generating n-gram from executable file opcodes and using ML to create/ train a model | 2023-01-10 | **15** | ZAYIF | 2 | | — |
-| [bradenriggins/brother-pp1-ble](https://github.com/bradenriggins/brother-pp1-ble) | Reverse-engineered BLE protocol for the Brother Skitch PP1 embroidery machine — opcodes, wire format, and Python client recovered from the Artspira .N | 2026-06-01 | **15** | ZAYIF | 3 | | — |
-| [jamichaels/opout.sh](https://github.com/jamichaels/opout.sh) | Tool to auto assemble an nasm source file into an object file, dump the opcodes from .text, and convert to shell code | 2019-04-08 | **15** | ZAYIF | 3 | | — |
-| [lazyKid64/EVM-from-scratch-GO](https://github.com/lazyKid64/EVM-from-scratch-GO) | A Go lang implementation of EVM opcodes and testing | 2026-06-28 | **15** | ZAYIF | 1 | | — |
-| [lingyun304/imageshow](https://github.com/lingyun304/imageshow) | PromptMedia 是一款专为 ComfyUI、AI 艺术创作者及 AIGC 爱好者打造的本地多媒体分类展示、视频生成与播放控制台。既支持脱机扫描本地文件夹、实时解析 PNG/WebP 图像与视频元数据中的生成参数，又内置了对接阿里云 DashScope (HappyHorse / 通义万相 W | 2026-09-15 | **15** | ZAYIF | 2 | | — |
-| [mathiasxx94/MMorph-MMAP](https://github.com/mathiasxx94/MMorph-MMAP) | Metamorphic manual mapper: Read's dll from disk -> insert nop-equivalent opcodes and transform current assembly -> recalculates jumps/calls/entrypoint | 2019-12-09 | **15** | ZAYIF | 2 | | — |
 | [meawoppl/purgatory](https://github.com/meawoppl/purgatory) | Saving you from dll-hell one opcode at a time. | 2015-07-26 | **15** | ZAYIF | 3 | | — |
-| [opcode0x90/opcode0x90](https://github.com/opcode0x90/opcode0x90) | Automatically exported from code.google.com/p/opcode0x90 | 2015-03-26 | **15** | ZAYIF | 1 | | — |
 | [retrodump/Opcode](https://github.com/retrodump/Opcode) | Optimized Collision Detection. Backup from http://www.codercorner.com/Opcode.htm | 2018-03-15 | **15** | ZAYIF | 3 | | — |
 | [tianxiao/opcode-CDTestFramework](https://github.com/tianxiao/opcode-CDTestFramework) | demo from opcode | 2013-05-14 | **15** | ZAYIF | 1 | | — |
-| [urd00m/opcodetest](https://github.com/urd00m/opcodetest) | programs to sort and run through different opcodes generated from sand sifter | 2021-04-22 | **15** | ZAYIF | 1 | | — |
 | [wamsachel/opextract.py](https://github.com/wamsachel/opextract.py) | Extract the opcode from the objdump of a binary | 2016-11-18 | **15** | ZAYIF | 2 | | — |
 | [0xparomita/monad-pevm-opcode-profiler](https://github.com/0xparomita/monad-pevm-opcode-profiler) | An expert-level EVM opcode execution timing analysis framework custom-built to measure structural gas utilization variances between sequential and par | 2026-07-04 | **13** | ZAYIF | 0 | | — |
 | [DuffleOne/opcode](https://github.com/DuffleOne/opcode) | Opcode interpreter from advent of code | 2019-12-22 | **13** | ZAYIF | 0 | | — |
 | [Mokshit09/Lightweight-Agentic-CLI-Opcode-based-](https://github.com/Mokshit09/Lightweight-Agentic-CLI-Opcode-based-) | A lightweight, zero-framework CLI coding companion designed to accelerate daily C/Python workflows without taking control away from the developer. | 2026-09-15 | **13** | ZAYIF | 0 | | — |
 | [NasBad/OPCODE-Nextstep](https://github.com/NasBad/OPCODE-Nextstep) | Nextstep – A comprehensive job application management system built with React, Vite, and Material UI, designed to track the recruitment lifecycle from | 2026-06-13 | **13** | ZAYIF | 0 | | — |
-| [Timmmm/riscv_opcodes_rs](https://github.com/Timmmm/riscv_opcodes_rs) | Generated Rust code from riscv-opcodes | 2026-01-05 | **13** | ZAYIF | 0 | | — |
 | [Xanible/Opcode-Processor](https://github.com/Xanible/Opcode-Processor) | Code for cleaning operands from dalvik dissassembly | 2018-04-26 | **13** | ZAYIF | 0 | | — |
 | [crsumiran/catalyst-n1_neuromorphic](https://github.com/crsumiran/catalyst-n1_neuromorphic) | Catalyst N1 — Open source neuromorphic processor (Loihi 1 parity). 128 cores, 131K neurons, 14-opcode learning ISA, FPGA-validated on AWS F2. | 2026-03-15 | **13** | ZAYIF | 0 | | — |
 | [dawwinci/ic71-decompiler](https://github.com/dawwinci/ic71-decompiler) | PHP 7.1 ionCube opcode decompiler — rebuilds readable PHP from ic71dump opcode-dump JSON | 2026-12-07 | **13** | ZAYIF | 0 | | — |
-| [demohanraj/gameboy-rom-tool](https://github.com/demohanraj/gameboy-rom-tool) | C++20 Game Boy ROM static analysis workbench: bank-aware disassembly, reachability, CFGs, cross references, memory analysis, and opcode-level IR. | 2026-10-17 | **13** | ZAYIF | 0 | | — |
 | [erasmus-software-engineering/opcode-mod-uploads](https://github.com/erasmus-software-engineering/opcode-mod-uploads) | Wordpress plugin to remove the '/uploads' string from upload_dir | 2021-05-24 | **13** | ZAYIF | 0 | | — |
 | [hudrock007/linux-opcode-mcp](https://github.com/hudrock007/linux-opcode-mcp) | MCP server + shell aliases for Linux opcode extraction (objdump/readelf) — Methods 1–3 from The Linux Opcode Handbook | 2026-09-13 | **13** | ZAYIF | 0 | | — |
-| [jbquirk/create_opcode_list](https://github.com/jbquirk/create_opcode_list) | This creates the op code file for the assembler from the mirco-code file | 2021-04-24 | **13** | ZAYIF | 0 | | — |
 | [kietuan/catalyst-n1](https://github.com/kietuan/catalyst-n1) | Catalyst N1 — Open source neuromorphic processor (Loihi 1 parity). 128 cores, 131K neurons, 14-opcode learning ISA, FPGA-validated on AWS F2. | 2026-03-13 | **13** | ZAYIF | 0 | | — |
-| [maib/opcode0x90](https://github.com/maib/opcode0x90) | Automatically exported from code.google.com/p/opcode0x90 | 2016-01-23 | **13** | ZAYIF | 0 | | — |
 | [nwoyiejames/Assemble_Huff_OpCode](https://github.com/nwoyiejames/Assemble_Huff_OpCode) | this is  lesson about the opcode and assemble from updraft course | 2026-05-04 | **13** | ZAYIF | 0 | | — |
 | [nyxFault/Dalvikpedia](https://github.com/nyxFault/Dalvikpedia) | Dalvikpedia is a command-line tool that fetches and displays Dalvik opcode information from Paller Gabor's Dalvik opcodes webpage. | 2026-02-28 | **13** | ZAYIF | 0 | | — |
 | [soumalyapakrashi/8085-opcode-generator](https://github.com/soumalyapakrashi/8085-opcode-generator) | Generates opcodes and memory addresses from 8085 assembly code. | 2022-02-05 | **13** | ZAYIF | 0 | | — |
-| [teenusjohn/Bash-script-to-fetch-opcodes-from-smali-files-](https://github.com/teenusjohn/Bash-script-to-fetch-opcodes-from-smali-files-) |  | 2020-05-02 | **13** | ZAYIF | 0 | | — |
-| [troubleman/opcodesdumper](https://github.com/troubleman/opcodesdumper) | Automatically exported from code.google.com/p/opcodesdumper | 2015-06-24 | **13** | ZAYIF | 0 | | — |
 | [usemarkup/opcode-cli](https://github.com/usemarkup/opcode-cli) | A tool for interacting with php opcode cache (APC or OpCache) from command line. | 2015-05-17 | **13** | ZAYIF | 0 | | — |
 | [yanglei091991/getInstStatistics](https://github.com/yanglei091991/getInstStatistics) | Based on llvm, used to get opcode statistics from parser. | 2019-09-02 | **13** | ZAYIF | 0 | | — |
-| [yyueshui/opcodesdumper](https://github.com/yyueshui/opcodesdumper) | Automatically exported from code.google.com/p/opcodesdumper | 2015-06-26 | **13** | ZAYIF | 0 | | — |
 | [zemskovmm/from-opcode-to-intent](https://github.com/zemskovmm/from-opcode-to-intent) | Twenty-minute talk: from programming abstractions to intent-driven development. English plan, Obsidian canvas, supporting research, and source PDF. | 2026-09-14 | **13** | ZAYIF | 0 | | — |
 
 ## World of Warcraft
@@ -251,7 +198,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [Subv/OpcodeDumper](https://github.com/Subv/OpcodeDumper) | SMSG JAM handler and opcode dumper for World Of Warcraft build 6.0.2.19034 | 2015-03-02 | **19** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
 | [Anubisss/oscc](https://github.com/Anubisss/oscc) | World of Warcraft (WoW): Opcode Switch Case Calculator | 2013-02-02 | **15** | ZAYIF | 1 | | — |
 | [DDuarte/WPPPacketSplitter](https://github.com/DDuarte/WPPPacketSplitter) | Split .pkt files by packet opcode (WoW) | 2013-07-16 | **15** | ZAYIF | 2 | | — |
-| [opcod3/TrinityWPPSync](https://github.com/opcod3/TrinityWPPSync) | A simple tool to sync opcodes between WowPacketParser and TrinityCore. | 2015-03-27 | **15** | ZAYIF | 1 | | — |
 | [KevinSupertramp/MOpcodeTool](https://github.com/KevinSupertramp/MOpcodeTool) | Opcode tool to find opcode handler for WoW MoP 5.3.0 17128. | 2013-07-17 | **13** | ZAYIF | 0 | | — |
 
 ## Space Cowboy Online
@@ -259,33 +205,23 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [fjaros/wowchat](https://github.com/fjaros/wowchat) | WoWChat is a clientless Discord integration chat bot for old versions of World of Warcraft. | 2025-11-30 | **47** | ORTA | 156 | | — |
-| [fsmosca/chess-artist](https://github.com/fsmosca/chess-artist) | A python script that can annotate chess games in pgn file with static evaluation or search score of an engine, can annotate an epd file with acd, acs, | 2023-01-23 | **32** | ORTA | 76 | | — |
 | [MorenoLand/Moreno.WowHeadless](https://github.com/MorenoLand/Moreno.WowHeadless) | WoWChat is a clientless Discord integration chat bot for old versions of World of Warcraft. | 2025-11-16 | **26** | ZAYIF | 1 | | — |
 | [Zendevve/GuildCord](https://github.com/Zendevve/GuildCord) | Clientless World of Warcraft (Vanilla 1.12.1, TBC 2.4.3, WotLK 3.3.5a, Cataclysm 4.3.4, MoP 5.4.8) <-> Discord chat relay bot, written in Rust. | 2026-08-27 | **24** | ZAYIF | 2 | | — |
 | [Sadikk/BlueSheep](https://github.com/Sadikk/BlueSheep) | [Discontinued] Dofus socket bot to automate tasks in Dofus 2.X | 2019-09-28 | **23** | ZAYIF | 11 | | — |
 | [Jamesits/webvpn-portal-skin-routeros](https://github.com/Jamesits/webvpn-portal-skin-routeros) | RouterOS style Cisco Clientless SSL VPN / AnyConnect login portal. | 2018-06-10 | **22** | ZAYIF | 7 | | — |
 | [Vikrant100/CLIENTLESS-VPN-using-Cisco-ASA](https://github.com/Vikrant100/CLIENTLESS-VPN-using-Cisco-ASA) |  | 2021-08-24 | **22** | ZAYIF | 0 | | — |
-| [bigamist7/Cenario-de-Seguranca-de-Rede-Cisco-Packet-Tracer](https://github.com/bigamist7/Cenario-de-Seguranca-de-Rede-Cisco-Packet-Tracer) | Projeto de laboratório de segurança de redes, implementado em Cisco Packet Tracer, numa topologia hub-and-spoke com firewall ASA, SSL Clientless VPN e | 2026-06-19 | **19** | ZAYIF | 0 | | — |
 | [filipecastanheira-rgb/packet-tracer-vpn-asa-lab](https://github.com/filipecastanheira-rgb/packet-tracer-vpn-asa-lab) | Corporate Network with IPsec Site-to-Site VPN, SSL Clientless VPN, Cisco ASA 5506-X and Layer 2 Security - Cisco Packet Tracer | 2026-06-19 | **19** | ZAYIF | 0 | | — |
-| [tanim0la/stack-pasta](https://github.com/tanim0la/stack-pasta) | A vscode extension that copies huff's code stack comment and paste in the next line, making it easy for Huffooors to write opcodes w/o worrying about  | 2024-04-25 | **19** | ZAYIF | 14 | | — |
 | [SuperInstance/flux-adaptive-opcodes](https://github.com/SuperInstance/flux-adaptive-opcodes) | Adaptive opcode discovery — runtime ISA extension, proposal, testing, and democratic adoption of new opcodes | 2026-05-09 | **18** | ZAYIF | 1 | | — |
-| [desmonHak/opcodes](https://github.com/desmonHak/opcodes) | Librería de C para ensamblar(codificar) y desensamblar(descodificar) instrucciones x86 | 2025-05-07 | **18** | ZAYIF | 2 | | — |
 | [kenb38291-tech/fastmcp-sqlite](https://github.com/kenb38291-tech/fastmcp-sqlite) | Production-grade, token-optimized FastMCP SQLite Server with sub-millisecond O(1) schema discovery, opcode execution watchdog, and fuzzy self-healing. | 2026-09-09 | **18** | ZAYIF | 3 | | — |
-| [manikiran949/DarwinVM](https://github.com/manikiran949/DarwinVM) | A Python-based CPU emulator whose instruction set adapts to observed workload patterns. The CPU profiles execution, discovers hot instruction sequence | 2026-09-02 | **18** | ZAYIF | 2 | | — |
-| [duhbinci/opcodes-bot](https://github.com/duhbinci/opcodes-bot) | Bot application for Discord focused on opcodes and commands | 2026-05-08 | **17** | ZAYIF | 0 | | — |
 | [Lexterl33t/BytesCode-class](https://github.com/Lexterl33t/BytesCode-class) | BytesCode is a class with a to_opcode(file) method this method return instruction asm in opcode | 2020-05-31 | **15** | ZAYIF | 2 | | — |
-| [lingyun304/imageshow](https://github.com/lingyun304/imageshow) | PromptMedia 是一款专为 ComfyUI、AI 艺术创作者及 AIGC 爱好者打造的本地多媒体分类展示、视频生成与播放控制台。既支持脱机扫描本地文件夹、实时解析 PNG/WebP 图像与视频元数据中的生成参数，又内置了对接阿里云 DashScope (HappyHorse / 通义万相 W | 2026-09-15 | **15** | ZAYIF | 2 | | — |
 | [moscowlights/OPCODE](https://github.com/moscowlights/OPCODE) | Prosectors Opcode | 2018-02-13 | **15** | ZAYIF | 2 | | — |
 | [opsihab/opcode-vscode-extension](https://github.com/opsihab/opcode-vscode-extension) |  | 2023-10-08 | **15** | ZAYIF | 1 | | — |
 | [willscott/Porcupine](https://github.com/willscott/Porcupine) | Kernel module opcode fuzzer | 2011-12-04 | **15** | ZAYIF | 2 | | — |
-| [AlanthiasCO/desmontador_opcode](https://github.com/AlanthiasCO/desmontador_opcode) | Ferramenta para desmontar bytecodes em opcodes. | 2025-01-23 | **13** | ZAYIF | 0 | | — |
 | [MwdYtumAzeIx2225/csound-opcode-score-15964](https://github.com/MwdYtumAzeIx2225/csound-opcode-score-15964) |  | 2026-11-19 | **13** | ZAYIF | 0 | | — |
 | [Revolver216/wasm-security-scanner](https://github.com/Revolver216/wasm-security-scanner) | Static WebAssembly (WASM) security scanner with opcode analysis, pattern detection, risk scoring, and JSON reporting | 2026-03-31 | **13** | ZAYIF | 0 | | — |
 | [UqjzDpKunQpc3077/csound-opcode-score-85039](https://github.com/UqjzDpKunQpc3077/csound-opcode-score-85039) |  | 2026-11-18 | **13** | ZAYIF | 0 | | — |
 | [VirusCoMz/IDAPy-OpCode-Address-Finder-COutPacket-](https://github.com/VirusCoMz/IDAPy-OpCode-Address-Finder-COutPacket-) | Find COutPacket in IDA using Python | 2020-12-06 | **13** | ZAYIF | 0 | | — |
 | [franciscocfreire/nodejs-opcode-ethereum](https://github.com/franciscocfreire/nodejs-opcode-ethereum) |  | 2024-04-01 | **13** | ZAYIF | 0 | | — |
-| [matthewswogger/sf_opcode](https://github.com/matthewswogger/sf_opcode) | The San Francisco branch of Operation Code. | 2017-08-24 | **13** | ZAYIF | 0 | | — |
-| [willasm/c64opcodes](https://github.com/willasm/c64opcodes) | Commodore 64 Opcodes vscode extension | 2024-07-15 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:aimbot|indie
 
@@ -303,31 +239,18 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 |------|----------|----------------|-----------|-------|--------|--------|
 | [yovico-ai/cyrano](https://github.com/yovico-ai/cyrano) | Clientless SSL VPN: a Go proxy that rewrites HTML, JavaScript and CSS in flight so any browser reaches internal web apps with nothing installed (TypeS | 2026-12-05 | **54** | ORTA | 2 | | — |
 | [TaraJura/NostalePacketLogger](https://github.com/TaraJura/NostalePacketLogger) | Nostale BOT - support AI gameplay - exposed MCP for agents to play NosTale | 2026-11-29 | **41** | ORTA | 3 | | — |
-| [pingequalab/5ghost-wifi-lab](https://github.com/pingequalab/5ghost-wifi-lab) | Dual-band 2.4/5 GHz Wi-Fi research tool for the Flipper Zero, built on the Realtek RTL8720DN (BW16). Native Flipper app + preloaded board: 5 GHz scan, | 2026-12-05 | **39** | ORTA | 87 | | — |
-| [Roxeez/Moonlight](https://github.com/Roxeez/Moonlight) | Moonlight is made for easily create .NET application for NosTale using an easy to use API. | 2020-05-09 | **30** | ORTA | 12 | | — |
 | [Elysium-Gaming/Elysium_Retail_wpp](https://github.com/Elysium-Gaming/Elysium_Retail_wpp) | Elysium Retail WowPacketParser (WPP), based on TrinityCore, supports World of Warcraft Retail through build 12.1.5.70783, with experimental support fo | 2026-11-22 | **28** | ZAYIF | 0 | | — |
-| [robinhilliard/safeish](https://github.com/robinhilliard/safeish) | NOT FOR PRODUCTION USE: Safe-ish is an experimental sandbox for BEAM modules that examines and rejects BEAM bytecode containing instructions that coul | 2022-04-21 | **26** | ZAYIF | 29 | | — |
-| [t-wy/web-python-bytecode-disassembler](https://github.com/t-wy/web-python-bytecode-disassembler) | A Python Disassembler that disassembles compiled Python files into sequences of opcodes locally. Currently supporting Python 2 and 3. Supports .pyc fi | 2026-10-13 | **22** | ZAYIF | 10 | | — |
 | [avilarezende/segportal](https://github.com/avilarezende/segportal) | SegPortal AQNE — portal ZTNA clientless (Guacamole + LDAP + MFA). Substitui VPN interna. Deploy modular no Rancher/Kubernetes. Manual e diagramas incl | 2026-11-16 | **21** | ZAYIF | 0 | | — |
 | [kumareshan3010/JK16_Custom_CISC_Processor](https://github.com/kumareshan3010/JK16_Custom_CISC_Processor) | A custom-designed 16-bit microcoded CISC processor featuring a 64-opcode custom ISA, 16-bit datapath, 16-bit address space, dual register banks, a 48- | 2026-07-27 | **20** | ZAYIF | 4 | | — |
-| [louhisuo/docker-freac](https://github.com/louhisuo/docker-freac) | Experimental docker container for free audio converter and CD ripper (fre:ac). Based on fre:ac appimage ('enzo1982/freac' i.e. https://www.freac.org)  | 2020-03-25 | **20** | ZAYIF | 2 | | — |
-| [tc4dy/ironshell-x86](https://github.com/tc4dy/ironshell-x86) | Bare-metal x86 shellcode execution & analysis environment in pure 16-bit Assembly. LBA 2-stage bootloader, modular TUI shell, 8 injectable payloads, s | 2026-12-02 | **20** | ZAYIF | 8 | | — |
 | [arstacth/TRProtocol](https://github.com/arstacth/TRProtocol) | TalesRunner opcode and wire dumper | 2026-10-15 | **19** | GÜRÜLTÜ/İLGİSİZ | 1 | | — |
-| [AnjanaSenanayake/verilog-model-for-8bit-processor](https://github.com/AnjanaSenanayake/verilog-model-for-8bit-processor) | An implementation of a processor with basic components coded in verilog | 2017-09-09 | **18** | ZAYIF | 3 | | — |
 | [Elliesaur/FractalAST](https://github.com/Elliesaur/FractalAST) | A simple tokenizer, parser and AST generator for s-expressions(ish) and CIL (.NET) Arithmetic OpCodes. | 2024-11-30 | **18** | ZAYIF | 1 | | — |
 | [abderem/demo-portal](https://github.com/abderem/demo-portal) | Lab web app for testing Netskope clientless (Browser Access): cross-host links, path-based load balancer, upload and download tests | 2026-11-30 | **18** | ZAYIF | 0 | | — |
-| [amtal/droog](https://github.com/amtal/droog) | pDf Reference Opcodes Or reGisters | 2025-09-29 | **18** | ZAYIF | 3 | | — |
-| [wzhhhhhhhhhhhh/drive-toggle](https://github.com/wzhhhhhhhhhhhh/drive-toggle) | 把硬盘在「联机 / 脱机」之间一键切换的 Windows 小工具：桌面总开关 + 每盘开关，免 UAC、不闪控制台、零依赖（PowerShell + WPF） | 2026-10-28 | **18** | ZAYIF | 1 | | — |
 | [sfz/opcode-suggestions](https://github.com/sfz/opcode-suggestions) | Experimental sfz opcode requests via issue tracker | 2024-03-10 | **17** | ZAYIF | 4 | | — |
 | [Boutaba-Mutazbillah/oba64_x64-Opcode-Bounds-Auditor](https://github.com/Boutaba-Mutazbillah/oba64_x64-Opcode-Bounds-Auditor) | an x86_64 assembly scanner for windows that checks executable memory byte by byte to spot inline hooks, jumps, and breakpoints using direct syscalls. | 2026-12-07 | **16** | ZAYIF | 0 | | — |
-| [MatiDragon-YT/NewCommands](https://github.com/MatiDragon-YT/NewCommands) | NewCommands is a plug-in that adds more new CLEO Opcodes commands to the game GTAVC/GTA3/GTASA/GTALCS. | 2022-01-28 | **16** | ZAYIF | 1 | | — |
 | [DigitalInterruption/RAPTOR-dataset-BIG2015](https://github.com/DigitalInterruption/RAPTOR-dataset-BIG2015) | Opcode sequences extracted from BIG2015 dataset | 2021-10-01 | **15** | ZAYIF | 2 | | — |
-| [gulrak/nickelaotcpp](https://github.com/gulrak/nickelaotcpp) | An experimental 1dcell.ch8 running CHIP-8 implementation based on a manual translation of the opcodes to C++ | 2026-10-03 | **15** | ZAYIF | 2 | | — |
 | [koby-m/ARM-Assembly-Opcode-Calculator-for-RealDigital-Blackboard](https://github.com/koby-m/ARM-Assembly-Opcode-Calculator-for-RealDigital-Blackboard) | A rudimentary calculator that uses opcodes for the RealDigital Blackboard | 2024-02-26 | **15** | ZAYIF | 2 | | — |
 | [koby-m/C-Opcode-Calculator-for-RealDigital-Blackboard](https://github.com/koby-m/C-Opcode-Calculator-for-RealDigital-Blackboard) | A rudimentary calculator that uses opcodes for the RealDigital Blackboard | 2024-02-15 | **15** | ZAYIF | 1 | | — |
-| [vondoste/SAP---Simple-As-Possible](https://github.com/vondoste/SAP---Simple-As-Possible) | A model of the Simple as Possible CPU model executed in DIGITAL. Based on the opcodes in Munsel's COMP 311 class. | 2023-12-31 | **15** | ZAYIF | 2 | | — |
 | [xhyumiracle/defcon27](https://github.com/xhyumiracle/defcon27) | EVM Opcode JOP - Village Talk Slides in Blockchain Village | 2026-01-19 | **15** | ZAYIF | 3 | | — |
-| [Oriptal/opd-labs](https://github.com/Oriptal/opd-labs) | OPD coursework reports on BEVM, opcodes, and microcommands | 2026-04-12 | **13** | ZAYIF | 0 | | — |
 | [YouyangHan/opcode_windowsX64](https://github.com/YouyangHan/opcode_windowsX64) | Unofficial Windows x64 build of winfunc/opcode (Claude Code GUI): NSIS exe + MSI installer | 2026-11-28 | **13** | ZAYIF | 0 | | — |
 | [crsumiran/catalyst-n1_neuromorphic](https://github.com/crsumiran/catalyst-n1_neuromorphic) | Catalyst N1 — Open source neuromorphic processor (Loihi 1 parity). 128 cores, 131K neurons, 14-opcode learning ISA, FPGA-validated on AWS F2. | 2026-03-15 | **13** | ZAYIF | 0 | | — |
 | [digitaldesignerjazz/qrune-opcodes](https://github.com/digitaldesignerjazz/qrune-opcodes) | QRUNE Opcodes - Core opcode set, specifications, reference implementations, and tools for the QRUNE rune protocol and virtual machine on the QNET / XC | 2026-06-19 | **13** | ZAYIF | 0 | | — |
@@ -373,17 +296,10 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [nyaoouo/IdaFFxivOpcodes](https://github.com/nyaoouo/IdaFFxivOpcodes) | 这是一个使用ida反汇编二进制获取opcode的脚本，是自动化工作流的一部分 | 2026-05-08 | **33** | ZAYIF | 23 | | — |
 | [kuchris/ff14net](https://github.com/kuchris/ff14net) | FF14 network packet experiments, plus tools that patch the ACT FFXIV plugin's opcodes and Deucalion for new Global game builds. | 2026-12-01 | **32** | ZAYIF | 0 | | — |
 | [SapphireServer/FFXIVOpcodes](https://github.com/SapphireServer/FFXIVOpcodes) | A shared effort to maintain FFXIV opcode mappings | 2023-05-22 | **22** | ZAYIF | 24 | | — |
-| [Nukoooo/FFXIV-OpcodeFinder](https://github.com/Nukoooo/FFXIV-OpcodeFinder) |  | 2022-12-19 | **17** | ZAYIF | 8 | | — |
-| [OkuKatsu/OpCodeSync](https://github.com/OkuKatsu/OpCodeSync) | Get latest OpCodes and Set OpCodes for FFXIV_ACT_Plugin | 2025-08-13 | **17** | ZAYIF | 4 | | — |
-| [Yarukon/FFXIVNetworkOpcodes](https://github.com/Yarukon/FFXIVNetworkOpcodes) |  | 2026-12-07 | **17** | ZAYIF | 4 | | — |
 | [karashiiro/FFXIVOpcodeWizard](https://github.com/karashiiro/FFXIVOpcodeWizard) |  | ? | **17** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
-| [XIVLegacy/xivl-opcodes](https://github.com/XIVLegacy/xivl-opcodes) | FFXIV 1.23b opcodes. | 2026-11-05 | **16** | ZAYIF | 0 | | — |
-| [Bluefissure/Opcoder](https://github.com/Bluefissure/Opcoder) | some stupid code used to work with ffxiv network packages | 2020-11-05 | **15** | ZAYIF | 3 | | — |
 | [OverlayPlugin/OpcodeExtractor](https://github.com/OverlayPlugin/OpcodeExtractor) | FFXIV network opcode extractor | 2025-02-25 | **15** | ZAYIF | 3 | | — |
 | [ayyaruq/fayth](https://github.com/ayyaruq/fayth) | A model and opcode registry for FFXIV network structures | 2020-02-09 | **15** | ZAYIF | 2 | | — |
 | [HoshinoLYK/ffxiv-opcode-tc](https://github.com/HoshinoLYK/ffxiv-opcode-tc) |  | 2026-09-29 | **13** | ZAYIF | 0 | | — |
-| [augenfrosch/ffxiv-opcodes](https://github.com/augenfrosch/ffxiv-opcodes) |  | 2026-11-11 | **13** | ZAYIF | 0 | | — |
-| [qqfat/FFXIVTestOpcode](https://github.com/qqfat/FFXIVTestOpcode) |  | 2021-06-23 | **13** | ZAYIF | 0 | | — |
 
 ## Elder Scrolls Online
 
@@ -391,16 +307,10 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 |------|----------|----------------|-----------|-------|--------|--------|
 | [whospotted/cs1.6-BypassDLLSmoke](https://github.com/whospotted/cs1.6-BypassDLLSmoke) | Lightweight C++ DLL patcher with PE parsing, RVA resolution, opcode validation, and a simple CLI interface. | 2026-10-09 | **27** | ZAYIF | 0 | | — |
 | [PaddlePaddle/PaddleSOT](https://github.com/PaddlePaddle/PaddleSOT) | A Bytecode level Implementation of Symbolic OpCode Translator For PaddlePaddle | 2023-10-13 | **22** | ZAYIF | 15 | | — |
-| [PawseySC/vScheduler](https://github.com/PawseySC/vScheduler) | vScheduler is an open-source Python-based scheduler for managing remote visualization sessions in HPC environments. It offers a modular backend for ef | 2026-12-01 | **21** | ZAYIF | 3 | | — |
-| [franknaw/imr-ioc](https://github.com/franknaw/imr-ioc) | Example showing Python and Terraform for provisioning resources for student cyber training.  Apache Guacamole is used for clientless RDP. | 2022-05-23 | **21** | ZAYIF | 0 | | — |
 | [WillKirkmanM/chip-8](https://github.com/WillKirkmanM/chip-8) | A Minimal and Interpreted CHIP-8 Emulator with Monochrome Display, Opcode-Level Accuracy, Quirks Mode Compatibility, Timers, Hex Keypad Input, and Sup | 2025-05-07 | **18** | ZAYIF | 2 | | — |
 | [DannyBaanks/H1-HostileLanguaje](https://github.com/DannyBaanks/H1-HostileLanguaje) | Lenguaje hostil no-Markoviano: opcode depende de la suma de últimos k opcodes; intérprete y sintetizador. | 2026-10-25 | **16** | ZAYIF | 0 | | — |
 | [pptx704/Opcode](https://github.com/pptx704/Opcode) | Esoteric language with minimum instruction set | 2022-03-22 | **15** | ZAYIF | 1 | | — |
-| [JonDemers/opcodesolutions.github.io](https://github.com/JonDemers/opcodesolutions.github.io) |  | 2026-12-06 | **13** | ZAYIF | 0 | | — |
-| [Mkhsx64/Resources](https://github.com/Mkhsx64/Resources) | lemen opcodes | 2025-01-31 | **13** | ZAYIF | 0 | | — |
 | [debamdian/PTXLink_PTX-Assembler-Linker](https://github.com/debamdian/PTXLink_PTX-Assembler-Linker) | Two-pass PTX assembler & linker in C++. Parses PTX ISA (directives, opcodes, operands), builds symbol table with forward-reference resolution, generat | 2026-04-21 | **13** | ZAYIF | 0 | | — |
-| [puresox/al2opcode](https://github.com/puresox/al2opcode) | 把汇编符号转换成机器指令（计算机组成原理课程设计） | 2018-01-04 | **13** | ZAYIF | 0 | | — |
-| [puresox/al2opcode-server](https://github.com/puresox/al2opcode-server) | 把汇编代码转换成指令（计算机组成原理课程设计）网页 | 2019-06-27 | **13** | ZAYIF | 0 | | — |
 
 ## RuneScape
 
@@ -438,30 +348,24 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [duneanalytics/evm.codes](https://github.com/duneanalytics/evm.codes) | Source for evm.codes an Ethereum Virtual Machine Opcodes Interactive Reference | 2026-11-24 | **46** | ORTA | 833 | | — |
 | [winfunc/opcode](https://github.com/winfunc/opcode) | A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more | 2026-11-06 | **46** | ORTA | 22492 | | — |
 | [PatrickSantoZZ/Channelswitcher-CLI](https://github.com/PatrickSantoZZ/Channelswitcher-CLI) | Channel switcher? yes? Clientless? YES! | 2026-10-02 | **41** | ORTA | 2 | | — |
 | [PatrickSantoZZ/DontLeakMe-CLI](https://github.com/PatrickSantoZZ/DontLeakMe-CLI) |  | ? | **27** | ZAYIF | 0 | | — |
 | [OPCODE-Open-Spring-Fest/Algo-Visualizer](https://github.com/OPCODE-Open-Spring-Fest/Algo-Visualizer) | AlgoVisualizer is an interactive platform built with React + Tailwind CSS that helps learners visualize algorithms in real-time — from sorting and sea | 2026-01-06 | **22** | ZAYIF | 1 | | — |
 | [Owyn/alex-packet-id-finder](https://github.com/Owyn/alex-packet-id-finder) | lists opcode candidates after their triggering based on their defenitions | 2020-03-13 | **22** | ZAYIF | 10 | | — |
-| [busann/tera-opcodes](https://github.com/busann/tera-opcodes) | All NA opcodes | 2019-08-30 | **22** | ZAYIF | 9 | | — |
 | [Nxlllp/JpOpcode](https://github.com/Nxlllp/JpOpcode) | Jp Tera Opcode | 2019-06-19 | **21** | ZAYIF | 0 | | — |
 | [TerableCoder/TerableOpcodes](https://github.com/TerableCoder/TerableOpcodes) | Notifies you when new Opcodes are added | 2019-11-12 | **21** | ZAYIF | 8 | | — |
 | [Wasted-Time/OpCodes](https://github.com/Wasted-Time/OpCodes) | Full ? OpCodes EU | 2021-05-10 | **21** | ZAYIF | 0 | | — |
 | [bequiet2113/Grand-Theft-Auto-Modding-Tool](https://github.com/bequiet2113/Grand-Theft-Auto-Modding-Tool) | A comprehensive, Python-based GUI modding toolkit for GTA III, Vice City, and San Andreas. Features GXT hash decoding with custom dictionaries, IMG v1 | 2026-09-12 | **21** | ZAYIF | 0 | | — |
 | [nilsii/OPcodes-tera-NA-V80-autofish](https://github.com/nilsii/OPcodes-tera-NA-V80-autofish) |  | 2019-04-11 | **21** | ZAYIF | 1 | | — |
 | [NicoFannelli/TeraOpcodesEU](https://github.com/NicoFannelli/TeraOpcodesEU) | Full opcode list - Tera EU (Patch v88) | 2020-04-16 | **20** | ZAYIF | 5 | | — |
-| [GTAModdingTools/GTAOpcodeBrowser](https://github.com/GTAModdingTools/GTAOpcodeBrowser) | An interactive web tool for browsing, searching, and exploring GTA script opcodes (SA, VC, GTA3). Loads data directly from the Sanny Builder Library r | 2026-02-20 | **17** | ZAYIF | 4 | | — |
 | [ItsTushar16/DECODE.SIM](https://github.com/ItsTushar16/DECODE.SIM) | Interactive COA simulator that decodes a 16-bit RISC-V-inspired instruction into its opcode, operands, format, and control signals — built with React, | 2026-08-30 | **17** | ZAYIF | 6 | | — |
-| [Fierillo/bitcoinScriptillo](https://github.com/Fierillo/bitcoinScriptillo) | Interactive Bitcoin Script visualizer for executing opcodes and inspecting stack changes step by step. | 2026-01-30 | **15** | ZAYIF | 2 | | — |
 | [Kloct/tera-data-matching](https://github.com/Kloct/tera-data-matching) | Some more tera opcode stuff | 2022-04-09 | **15** | ZAYIF | 2 | | — |
-| [RobinNorling/tera-get-opcodes](https://github.com/RobinNorling/tera-get-opcodes) |  | 2022-01-22 | **15** | ZAYIF | 3 | | — |
 | [marto1/asm-interactive](https://github.com/marto1/asm-interactive) | Interactive opcode injection(an assembly "interpreter" of sorts) | 2018-03-05 | **15** | ZAYIF | 1 | | — |
 | [muhammed-arshad-pk/mnemonic-to-opcode-converter](https://github.com/muhammed-arshad-pk/mnemonic-to-opcode-converter) | This repository hosts an interactive website for an Assembly Language Mnemonic Processor. It translates mnemonics to opcodes, with features like synta | 2024-12-12 | **15** | ZAYIF | 1 | | — |
 | [notseraphh/opcode-scanner](https://github.com/notseraphh/opcode-scanner) | tera-toolbox module to scan opcodes using modular heuristics | 2022-02-05 | **15** | ZAYIF | 2 | | — |
 | [notseraphh/opcode-scanner-old](https://github.com/notseraphh/opcode-scanner-old) | Deprecated heuristic opcode scanner for tera-proxy | 2019-06-29 | **15** | ZAYIF | 2 | | — |
 | [Savateria/Full-Opcode-Tera-EU](https://github.com/Savateria/Full-Opcode-Tera-EU) |  | 2019-12-10 | **13** | ZAYIF | 0 | | — |
-| [mohnobator/opcodes-menma-asura](https://github.com/mohnobator/opcodes-menma-asura) | Full list of opcodes / definitions for patch v92.4 (Menma's Tera & Asura) | 2022-06-14 | **13** | ZAYIF | 0 | | — |
 | [monti-python/assembly-arcade](https://github.com/monti-python/assembly-arcade) | OPCODE — an interactive x86 and ARM assembly learning game with live CPU stepping, missions, hints, and saved progress. | 2026-10-23 | **13** | ZAYIF | 0 | | — |
 | [opcode-fi/bloom-petal-opcode](https://github.com/opcode-fi/bloom-petal-opcode) | Bloom petal for interacting with opcode api as an agent | 2026-08-06 | **13** | ZAYIF | 0 | | — |
 | [usemarkup/opcode-cli](https://github.com/usemarkup/opcode-cli) | A tool for interacting with php opcode cache (APC or OpCache) from command line. | 2015-05-17 | **13** | ZAYIF | 0 | | — |
@@ -497,16 +401,9 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [nyaoouo/IdaFFxivOpcodes](https://github.com/nyaoouo/IdaFFxivOpcodes) | 这是一个使用ida反汇编二进制获取opcode的脚本，是自动化工作流的一部分 | 2026-05-08 | **33** | ZAYIF | 23 | | — |
 | [kuchris/ff14net](https://github.com/kuchris/ff14net) | FF14 network packet experiments, plus tools that patch the ACT FFXIV plugin's opcodes and Deucalion for new Global game builds. | 2026-12-01 | **32** | ZAYIF | 0 | | — |
 | [SapphireServer/FFXIVOpcodes](https://github.com/SapphireServer/FFXIVOpcodes) | A shared effort to maintain FFXIV opcode mappings | 2023-05-22 | **22** | ZAYIF | 24 | | — |
-| [Nukoooo/FFXIV-OpcodeFinder](https://github.com/Nukoooo/FFXIV-OpcodeFinder) |  | 2022-12-19 | **17** | ZAYIF | 8 | | — |
-| [OkuKatsu/OpCodeSync](https://github.com/OkuKatsu/OpCodeSync) | Get latest OpCodes and Set OpCodes for FFXIV_ACT_Plugin | 2025-08-13 | **17** | ZAYIF | 4 | | — |
-| [Yarukon/FFXIVNetworkOpcodes](https://github.com/Yarukon/FFXIVNetworkOpcodes) |  | 2026-12-07 | **17** | ZAYIF | 4 | | — |
-| [XIVLegacy/xivl-opcodes](https://github.com/XIVLegacy/xivl-opcodes) | FFXIV 1.23b opcodes. | 2026-11-05 | **16** | ZAYIF | 0 | | — |
-| [Bluefissure/Opcoder](https://github.com/Bluefissure/Opcoder) | some stupid code used to work with ffxiv network packages | 2020-11-05 | **15** | ZAYIF | 3 | | — |
 | [OverlayPlugin/OpcodeExtractor](https://github.com/OverlayPlugin/OpcodeExtractor) | FFXIV network opcode extractor | 2025-02-25 | **15** | ZAYIF | 3 | | — |
 | [ayyaruq/fayth](https://github.com/ayyaruq/fayth) | A model and opcode registry for FFXIV network structures | 2020-02-09 | **15** | ZAYIF | 2 | | — |
 | [HoshinoLYK/ffxiv-opcode-tc](https://github.com/HoshinoLYK/ffxiv-opcode-tc) |  | 2026-09-29 | **13** | ZAYIF | 0 | | — |
-| [augenfrosch/ffxiv-opcodes](https://github.com/augenfrosch/ffxiv-opcodes) |  | 2026-11-11 | **13** | ZAYIF | 0 | | — |
-| [qqfat/FFXIVTestOpcode](https://github.com/qqfat/FFXIVTestOpcode) |  | 2021-06-23 | **13** | ZAYIF | 0 | | — |
 
 ## Albion Online
 
@@ -557,14 +454,8 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [robinhilliard/safeish](https://github.com/robinhilliard/safeish) | NOT FOR PRODUCTION USE: Safe-ish is an experimental sandbox for BEAM modules that examines and rejects BEAM bytecode containing instructions that coul | 2022-04-21 | **26** | ZAYIF | 29 | | — |
 | [khalilah-mc/16-Bit-Virtual-CPU-Emulator](https://github.com/khalilah-mc/16-Bit-Virtual-CPU-Emulator) | Architected encapsulated virtual hardware components, including a Program Counter and Accumulator, utilizing bitwise shifting to parse complex opcodes | 2026-04-24 | **24** | ZAYIF | 0 | | — |
 | [kumareshan3010/JK16_Custom_CISC_Processor](https://github.com/kumareshan3010/JK16_Custom_CISC_Processor) | A custom-designed 16-bit microcoded CISC processor featuring a 64-opcode custom ISA, 16-bit datapath, 16-bit address space, dual register banks, a 48- | 2026-07-27 | **20** | ZAYIF | 4 | | — |
-| [AnjanaSenanayake/verilog-model-for-8bit-processor](https://github.com/AnjanaSenanayake/verilog-model-for-8bit-processor) | An implementation of a processor with basic components coded in verilog | 2017-09-09 | **18** | ZAYIF | 3 | | — |
-| [Krishita17/model-sentry](https://github.com/Krishita17/model-sentry) | Pre-load safety scanner for downloaded ML models: inspects artifacts for code-execution payloads, unsafe serialization (pickle), and backdoor signatur | 2026-10-03 | **18** | ZAYIF | 2 | | — |
-| [manikiran949/DarwinVM](https://github.com/manikiran949/DarwinVM) | A Python-based CPU emulator whose instruction set adapts to observed workload patterns. The CPU profiles execution, discovers hot instruction sequence | 2026-09-02 | **18** | ZAYIF | 2 | | — |
-| [haavapet/binary-analysis-rs](https://github.com/haavapet/binary-analysis-rs) | binary-analysis-rs helps you analyze binaries from unknown instruction set architectures, and outputs the most likely call and return opcodes. | 2023-11-15 | **17** | ZAYIF | 8 | | — |
-| [Lucineer/flux-isa-unified](https://github.com/Lucineer/flux-isa-unified) | Unified FLUX Instruction Set Architecture — merged from JC1 (128 opcodes) and Oracle1 (115 opcodes) into ~150 shared opcodes. | 2026-04-11 | **15** | ZAYIF | 1 | | — |
 | [Pnatehc13/Java-Gameboy-Emulator](https://github.com/Pnatehc13/Java-Gameboy-Emulator) | Game Boy emulator core implemented from scratch in Java. Partial CPU, memory, and opcode support completed in a solo project spanning 6 days. A deep d | 2025-08-08 | **15** | ZAYIF | 1 | | — |
 | [DrWhit2/OPCODE](https://github.com/DrWhit2/OPCODE) |  | 2025-09-05 | **13** | ZAYIF | 0 | | — |
 | [Mokshit09/Lightweight-Agentic-CLI-Opcode-based-](https://github.com/Mokshit09/Lightweight-Agentic-CLI-Opcode-based-) | A lightweight, zero-framework CLI coding companion designed to accelerate daily C/Python workflows without taking control away from the developer. | 2026-09-15 | **13** | ZAYIF | 0 | | — |
@@ -593,13 +484,8 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [AleriyaSama/edxsilkroadloader5.0.3.2](https://github.com/AleriyaSama/edxsilkroadloader5.0.3.2) | Improve Packet Analyzer thing for Edxsilkroadloader5.0.3 | 2026-07-07 | **28** | ZAYIF | 7 | | — |
 | [hayalpc/sro-clientless](https://github.com/hayalpc/sro-clientless) | It is a simple clientless login script | 2020-03-04 | **26** | ZAYIF | 3 | | — |
 | [yassenes/SRO_MultiUser_Clientless](https://github.com/yassenes/SRO_MultiUser_Clientless) | Silkroad Online Clientless \| Multi-user \| Tested on more than 5000 | 2024-08-04 | **20** | ZAYIF | 0 | | — |
-| [sroviet/UnknownClientless](https://github.com/sroviet/UnknownClientless) |  | 2025-08-10 | **19** | ZAYIF | 0 | | — |
 | [lasoto/OpcodeFinder](https://github.com/lasoto/OpcodeFinder) | Silkroad Opcode Finder | 2012-06-08 | **17** | ZAYIF | 2 | | — |
 | [Kygs225/OpCode](https://github.com/Kygs225/OpCode) | Code JavaScript pour le cour Mettre en place votre environnement Front-End de OpenClassRoom | 2025-11-09 | **13** | ZAYIF | 0 | | — |
-| [Powerlearnproject/se-assignment-2-introduction-to-software-engineering-Opcode3](https://github.com/Powerlearnproject/se-assignment-2-introduction-to-software-engineering-Opcode3) | se-assignment-2-introduction-to-software-engineering-Opcode3 created by GitHub Classroom | 2024-06-16 | **13** | ZAYIF | 0 | | — |
-| [cs683-iitb-autumn-2023/pa1-the-matrix-opcodeoutlaws](https://github.com/cs683-iitb-autumn-2023/pa1-the-matrix-opcodeoutlaws) | pa1-the-matrix-opcodeoutlaws created by GitHub Classroom | 2023-09-05 | **13** | ZAYIF | 0 | | — |
-| [cs683-iitb-autumn-2023/pa2-race-of-prefetchers-opcodeoutlaws](https://github.com/cs683-iitb-autumn-2023/pa2-race-of-prefetchers-opcodeoutlaws) | pa2-race-of-prefetchers-opcodeoutlaws created by GitHub Classroom | 2023-10-03 | **13** | ZAYIF | 0 | | — |
-| [isro-ori/event-collector](https://github.com/isro-ori/event-collector) | iSRO event opcodes | 2023-09-03 | **13** | ZAYIF | 0 | | — |
 
 ## Metin2
 
@@ -607,7 +493,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 |------|----------|----------------|-----------|-------|--------|--------|
 | [MacieGx/mt2-clientless](https://github.com/MacieGx/mt2-clientless) | A clientless bot for Metin2 private servers with automated shop scanning, item purchasing, and database integration. | 2025-06-17 | **57** | ORTA | 16 | | — |
 | [canekremdura/metin2-tr-clientless-market-search](https://github.com/canekremdura/metin2-tr-clientless-market-search) | Python clientless toolkit for Metin2 TR with CH1 server selection and market search. | 2026-11-23 | **46** | ORTA | 2 | | — |
-| [michel405/Metin2Clientless-test](https://github.com/michel405/Metin2Clientless-test) |  | 2026-03-06 | **19** | ZAYIF | 0 | | — |
 
 ## Lineage 2
 
@@ -638,7 +523,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [poopCodes/SidiMenu](https://github.com/poopCodes/SidiMenu) | Your Roblox Cheat Menu :3 | 2026-06-28 | **19** | ZAYIF | 1 | | — |
 
 ## Trove
 
@@ -649,7 +533,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [code-is-poetry-software/jingxing-doors](https://github.com/code-is-poetry-software/jingxing-doors) | Jingxing door controller SDK and LAN daemon. 景兴JX-102脱机门禁控制器服务器端SDK和局域网守护进程 | 2023-06-06 | **13** | ZAYIF | 0 | | — |
 
 ## ML:G:cabal
 
@@ -755,47 +638,28 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [vaporyjs/vap-bin-to-ops](https://github.com/vaporyjs/vap-bin-to-ops) | Simple tool for parsing EVM bytecode into opcodes | 2022-11-10 | **19** | ZAYIF | 1 | | — |
 | [Grar00t/opcode-orchestra](https://github.com/Grar00t/opcode-orchestra) | DOS music from x86 Assembly and direct OPL2/OPL3 register I/O. Reproducible .COM builds with DOSBox-X captured FM demos. | 2026-10-12 | **18** | ZAYIF | 1 | | — |
 | [SuperInstance/flux-adaptive-opcodes](https://github.com/SuperInstance/flux-adaptive-opcodes) | Adaptive opcode discovery — runtime ISA extension, proposal, testing, and democratic adoption of new opcodes | 2026-05-09 | **18** | ZAYIF | 1 | | — |
-| [zionlion67/extract-opcodes](https://github.com/zionlion67/extract-opcodes) | Extract opcodes from an ELF binary or from functions in it. | 2017-05-11 | **18** | ZAYIF | 1 | | — |
 | [LinuxUser255/opcode](https://github.com/LinuxUser255/opcode) | This repo is a mirror. Devel;opment is on GitLab. Opcode is a fully offline, single-container local reference site that aggregates and normalizes web- | 2026-12-03 | **17** | ZAYIF | 0 | | — |
-| [duhbinci/opcodes-bot](https://github.com/duhbinci/opcodes-bot) | Bot application for Discord focused on opcodes and commands | 2026-05-08 | **17** | ZAYIF | 0 | | — |
 | [Boutaba-Mutazbillah/oba64_x64-Opcode-Bounds-Auditor](https://github.com/Boutaba-Mutazbillah/oba64_x64-Opcode-Bounds-Auditor) | an x86_64 assembly scanner for windows that checks executable memory byte by byte to spot inline hooks, jumps, and breakpoints using direct syscalls. | 2026-12-07 | **16** | ZAYIF | 0 | | — |
 | [DannyBaanks/H1-HostileLanguaje](https://github.com/DannyBaanks/H1-HostileLanguaje) | Lenguaje hostil no-Markoviano: opcode depende de la suma de últimos k opcodes; intérprete y sintetizador. | 2026-10-25 | **16** | ZAYIF | 0 | | — |
-| [DevOps21133/maian-modern-opcodes](https://github.com/DevOps21133/maian-modern-opcodes) | Patch that makes MAIAN (2018 suicidal/prodigal/greedy contract scanner) work on modern EVM bytecode: adds SHL/SHR/SAR, PUSH0, CHAINID and other post-2 | 2026-08-06 | **16** | ZAYIF | 0 | | — |
 | [EmperorOrokuSaki/opcode-parser](https://github.com/EmperorOrokuSaki/opcode-parser) | Library for decoding EVM opcode args | 2024-05-15 | **16** | ZAYIF | 1 | | — |
-| [Icenuke/ExtractMyBin](https://github.com/Icenuke/ExtractMyBin) | Script to record the OPCodes from assembly binary | 2021-10-18 | **16** | ZAYIF | 0 | | — |
-| [MatiDragon-YT/NewCommands](https://github.com/MatiDragon-YT/NewCommands) | NewCommands is a plug-in that adds more new CLEO Opcodes commands to the game GTAVC/GTA3/GTASA/GTALCS. | 2022-01-28 | **16** | ZAYIF | 1 | | — |
-| [MitrichevGeorge/max-opcodes-getter](https://github.com/MitrichevGeorge/max-opcodes-getter) | a python automation tool for extracting opcodes from the MAX messenger Android app (ru.oneme.app) using jadx | 2026-10-29 | **16** | ZAYIF | 0 | | — |
-| [XIVLegacy/xivl-opcodes](https://github.com/XIVLegacy/xivl-opcodes) | FFXIV 1.23b opcodes. | 2026-11-05 | **16** | ZAYIF | 0 | | — |
-| [ipchelsea/68K-Disassembler](https://github.com/ipchelsea/68K-Disassembler) | Designed a 68K Disassembler that translates 15 instructions from machine language into assembly language | 2020-10-26 | **16** | ZAYIF | 0 | | — |
 | [kolen/z80-opcode-table](https://github.com/kolen/z80-opcode-table) |  | 2017-04-02 | **16** | ZAYIF | 0 | | — |
 | [muhammad-mustaqeem/ASM-Opcode-Analyzer](https://github.com/muhammad-mustaqeem/ASM-Opcode-Analyzer) | The "ASM-Opcode-Analyzer" repository contains a Python code that reads ASM files and provides various functionalities related to opcode analysis. The  | 2023-06-14 | **16** | ZAYIF | 1 | | — |
 | [pld-linux/php-pecl-parsekit](https://github.com/pld-linux/php-pecl-parsekit) | %{modname} - PHP Opcode Analyser | 2014-05-17 | **16** | ZAYIF | 1 | | — |
 | [Anubisss/oscc](https://github.com/Anubisss/oscc) | World of Warcraft (WoW): Opcode Switch Case Calculator | 2013-02-02 | **15** | ZAYIF | 1 | | — |
-| [BUGS-NYU/gbemu-demo](https://github.com/BUGS-NYU/gbemu-demo) | Fix the two broken opcodes (AND and ADC) | 2023-04-07 | **15** | ZAYIF | 1 | | — |
-| [Danilo1301/GTASA_libScriptCommands](https://github.com/Danilo1301/GTASA_libScriptCommands) | Call CLEO opcodes from C++ in Singleplayer and SAMP | 2025-05-12 | **15** | ZAYIF | 1 | | — |
 | [James-Mccr/masm32-opcodes](https://github.com/James-Mccr/masm32-opcodes) | Opcode tests from Intel 486 mnemonic list written in masm32 assembly. | 2022-10-03 | **15** | ZAYIF | 1 | | — |
 | [Kaiskii/v95-sendopcode-parser-rs](https://github.com/Kaiskii/v95-sendopcode-parser-rs) | v95 Mushroom Game SendOpcode Parser. --opcode <i32/0xh> | 2024-11-30 | **15** | ZAYIF | 0 | | — |
-| [Lemonilla/ExOp](https://github.com/Lemonilla/ExOp) | Extended Opcodes for PSOBB Quests | 2018-01-02 | **15** | ZAYIF | 1 | | — |
-| [Lucineer/flux-isa-unified](https://github.com/Lucineer/flux-isa-unified) | Unified FLUX Instruction Set Architecture — merged from JC1 (128 opcodes) and Oracle1 (115 opcodes) into ~150 shared opcodes. | 2026-04-11 | **15** | ZAYIF | 1 | | — |
 | [NickPerrin/chip8-rom-to-opcode](https://github.com/NickPerrin/chip8-rom-to-opcode) | Library to translate binary or hex chip8 roms into human readable opcodes. | 2019-10-13 | **15** | ZAYIF | 1 | | — |
 | [NollKollTroll/W65C02_opcode_summary](https://github.com/NollKollTroll/W65C02_opcode_summary) | My own verified W65C02 opcode summary with timings, collected in a text-file. | 2022-07-27 | **15** | ZAYIF | 1 | | — |
-| [Opium9Dev/Opcodex](https://github.com/Opium9Dev/Opcodex) | Python bytecode workbench for Windows: disassemble, decompile, patch and triage .pyc files from Python 3.8 to 3.15, with static behavior flags. | 2026-11-16 | **15** | ZAYIF | 1 | | — |
 | [RichardCrawshaw/Gladsheimr](https://github.com/RichardCrawshaw/Gladsheimr) | WinForms UserControls generated from CBUS OpCode data. | 2022-01-30 | **15** | ZAYIF | 1 | | — |
 | [SeeedZhangyh/opcode_rag_assistant](https://github.com/SeeedZhangyh/opcode_rag_assistant) | Use ai to quick get opcode from datasheet. Such as lr1110. | 2026-07-24 | **15** | ZAYIF | 1 | | — |
 | [WafaaMSawan/-Malware-Classification-from-Opcode-Sequences](https://github.com/WafaaMSawan/-Malware-Classification-from-Opcode-Sequences) |  | 2026-06-12 | **15** | ZAYIF | 1 | | — |
 | [domhnallc/opcode_parser](https://github.com/domhnallc/opcode_parser) |  | 2025-03-12 | **15** | GÜRÜLTÜ/İLGİSİZ | 0 | | — |
 | [koby-m/C-Opcode-Calculator-for-RealDigital-Blackboard](https://github.com/koby-m/C-Opcode-Calculator-for-RealDigital-Blackboard) | A rudimentary calculator that uses opcodes for the RealDigital Blackboard | 2024-02-15 | **15** | ZAYIF | 1 | | — |
-| [lazyKid64/EVM-from-scratch-GO](https://github.com/lazyKid64/EVM-from-scratch-GO) | A Go lang implementation of EVM opcodes and testing | 2026-06-28 | **15** | ZAYIF | 1 | | — |
-| [lukepark327/evm-opcodes](https://github.com/lukepark327/evm-opcodes) | Evaluation of Ethereum opcodes | 2019-10-21 | **15** | ZAYIF | 1 | | — |
 | [marto1/asm-interactive](https://github.com/marto1/asm-interactive) | Interactive opcode injection(an assembly "interpreter" of sorts) | 2018-03-05 | **15** | ZAYIF | 1 | | — |
 | [muhammed-arshad-pk/mnemonic-to-opcode-converter](https://github.com/muhammed-arshad-pk/mnemonic-to-opcode-converter) | This repository hosts an interactive website for an Assembly Language Mnemonic Processor. It translates mnemonics to opcodes, with features like synta | 2024-12-12 | **15** | ZAYIF | 1 | | — |
-| [omariosman/huff-opcodes-yul-assembly](https://github.com/omariosman/huff-opcodes-yul-assembly) |  | 2025-03-19 | **15** | ZAYIF | 1 | | — |
-| [opcod3/TrinityWPPSync](https://github.com/opcod3/TrinityWPPSync) | A simple tool to sync opcodes between WowPacketParser and TrinityCore. | 2015-03-27 | **15** | ZAYIF | 1 | | — |
-| [opcode0x90/opcode0x90](https://github.com/opcode0x90/opcode0x90) | Automatically exported from code.google.com/p/opcode0x90 | 2015-03-26 | **15** | ZAYIF | 1 | | — |
 | [opsihab/opcode-vscode-extension](https://github.com/opsihab/opcode-vscode-extension) |  | 2023-10-08 | **15** | ZAYIF | 1 | | — |
 | [pptx704/Opcode](https://github.com/pptx704/Opcode) | Esoteric language with minimum instruction set | 2022-03-22 | **15** | ZAYIF | 1 | | — |
 | [tianxiao/opcode-CDTestFramework](https://github.com/tianxiao/opcode-CDTestFramework) | demo from opcode | 2013-05-14 | **15** | ZAYIF | 1 | | — |
-| [urd00m/opcodetest](https://github.com/urd00m/opcodetest) | programs to sort and run through different opcodes generated from sand sifter | 2021-04-22 | **15** | ZAYIF | 1 | | — |
 | [cody-wang-cb/opcodes-parser](https://github.com/cody-wang-cb/opcodes-parser) |  | 2024-07-26 | **14** | ZAYIF | 0 | | — |
 | [coreydockser/parse-opcodes](https://github.com/coreydockser/parse-opcodes) |  | 2021-01-22 | **14** | ZAYIF | 0 | | — |
 | [deepakshankar94/AssemblyCodeParser8086](https://github.com/deepakshankar94/AssemblyCodeParser8086) | assembly code parser for 8086 of basic OPCODE | 2018-02-13 | **14** | ZAYIF | 0 | | — |
@@ -803,77 +667,43 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [riscv-newop/opcode-parse](https://github.com/riscv-newop/opcode-parse) |  | 2020-07-17 | **14** | ZAYIF | 0 | | — |
 | [wankai/htop](https://github.com/wankai/htop) | huanteng opcode parser | 2014-12-09 | **14** | ZAYIF | 0 | | — |
 | [0xparomita/monad-pevm-opcode-profiler](https://github.com/0xparomita/monad-pevm-opcode-profiler) | An expert-level EVM opcode execution timing analysis framework custom-built to measure structural gas utilization variances between sequential and par | 2026-07-04 | **13** | ZAYIF | 0 | | — |
-| [AlanthiasCO/desmontador_opcode](https://github.com/AlanthiasCO/desmontador_opcode) | Ferramenta para desmontar bytecodes em opcodes. | 2025-01-23 | **13** | ZAYIF | 0 | | — |
 | [BDonohue/MIPSOpcodeQuiz](https://github.com/BDonohue/MIPSOpcodeQuiz) | Randomly generates Opcode, quizzes user to decode it | 2017-05-25 | **13** | ZAYIF | 0 | | — |
 | [DanielVF/bitmasking-opcode-approaches](https://github.com/DanielVF/bitmasking-opcode-approaches) |  | 2026-05-06 | **13** | ZAYIF | 0 | | — |
 | [DrWhit2/OPCODE](https://github.com/DrWhit2/OPCODE) |  | 2025-09-05 | **13** | ZAYIF | 0 | | — |
 | [DuffleOne/opcode](https://github.com/DuffleOne/opcode) | Opcode interpreter from advent of code | 2019-12-22 | **13** | ZAYIF | 0 | | — |
-| [Giulokolox/Exercise-X86-Opcodes](https://github.com/Giulokolox/Exercise-X86-Opcodes) |  | 2024-07-29 | **13** | ZAYIF | 0 | | — |
-| [Giulokolox/MIPS-opcodes](https://github.com/Giulokolox/MIPS-opcodes) |  | 2024-07-29 | **13** | ZAYIF | 0 | | — |
-| [GuireWire/fv-opcodes-huff-yul-gasbadnftmarketplace](https://github.com/GuireWire/fv-opcodes-huff-yul-gasbadnftmarketplace) |  | 2024-07-20 | **13** | ZAYIF | 0 | | — |
 | [HoshinoLYK/ffxiv-opcode-tc](https://github.com/HoshinoLYK/ffxiv-opcode-tc) |  | 2026-09-29 | **13** | ZAYIF | 0 | | — |
-| [JonDemers/opcodesolutions.github.io](https://github.com/JonDemers/opcodesolutions.github.io) |  | 2026-12-06 | **13** | ZAYIF | 0 | | — |
 | [KevinSupertramp/MOpcodeTool](https://github.com/KevinSupertramp/MOpcodeTool) | Opcode tool to find opcode handler for WoW MoP 5.3.0 17128. | 2013-07-17 | **13** | ZAYIF | 0 | | — |
 | [Kygs225/OpCode](https://github.com/Kygs225/OpCode) | Code JavaScript pour le cour Mettre en place votre environnement Front-End de OpenClassRoom | 2025-11-09 | **13** | ZAYIF | 0 | | — |
 | [MistakenChoices/Opcode-Generator-Function-Params-WEB](https://github.com/MistakenChoices/Opcode-Generator-Function-Params-WEB) | This is a simple web-based tool that generates C++ function declarations with the __declspec(dllexport) and __stdcall attributes. It provides an easy  | 2024-01-09 | **13** | ZAYIF | 0 | | — |
-| [Mkhsx64/Resources](https://github.com/Mkhsx64/Resources) | lemen opcodes | 2025-01-31 | **13** | ZAYIF | 0 | | — |
 | [Mokshit09/Lightweight-Agentic-CLI-Opcode-based-](https://github.com/Mokshit09/Lightweight-Agentic-CLI-Opcode-based-) | A lightweight, zero-framework CLI coding companion designed to accelerate daily C/Python workflows without taking control away from the developer. | 2026-09-15 | **13** | ZAYIF | 0 | | — |
 | [MwdYtumAzeIx2225/csound-opcode-score-15964](https://github.com/MwdYtumAzeIx2225/csound-opcode-score-15964) |  | 2026-11-19 | **13** | ZAYIF | 0 | | — |
 | [NasBad/OPCODE-Nextstep](https://github.com/NasBad/OPCODE-Nextstep) | Nextstep – A comprehensive job application management system built with React, Vite, and Material UI, designed to track the recruitment lifecycle from | 2026-06-13 | **13** | ZAYIF | 0 | | — |
-| [Oriptal/opd-labs](https://github.com/Oriptal/opd-labs) | OPD coursework reports on BEVM, opcodes, and microcommands | 2026-04-12 | **13** | ZAYIF | 0 | | — |
-| [Powerlearnproject/se-assignment-2-introduction-to-software-engineering-Opcode3](https://github.com/Powerlearnproject/se-assignment-2-introduction-to-software-engineering-Opcode3) | se-assignment-2-introduction-to-software-engineering-Opcode3 created by GitHub Classroom | 2024-06-16 | **13** | ZAYIF | 0 | | — |
 | [Savateria/Full-Opcode-Tera-EU](https://github.com/Savateria/Full-Opcode-Tera-EU) |  | 2019-12-10 | **13** | ZAYIF | 0 | | — |
-| [SuperInstance/substrate-foundation](https://github.com/SuperInstance/substrate-foundation) | Substrate foundation runtime: 11 opcodes + drift + canary | 2026-09-30 | **13** | ZAYIF | 0 | | — |
-| [Timmmm/riscv_opcodes_rs](https://github.com/Timmmm/riscv_opcodes_rs) | Generated Rust code from riscv-opcodes | 2026-01-05 | **13** | ZAYIF | 0 | | — |
 | [UqjzDpKunQpc3077/csound-opcode-score-85039](https://github.com/UqjzDpKunQpc3077/csound-opcode-score-85039) |  | 2026-11-18 | **13** | ZAYIF | 0 | | — |
 | [VirusCoMz/IDAPy-OpCode-Address-Finder-COutPacket-](https://github.com/VirusCoMz/IDAPy-OpCode-Address-Finder-COutPacket-) | Find COutPacket in IDA using Python | 2020-12-06 | **13** | ZAYIF | 0 | | — |
 | [Xanible/Opcode-Processor](https://github.com/Xanible/Opcode-Processor) | Code for cleaning operands from dalvik dissassembly | 2018-04-26 | **13** | ZAYIF | 0 | | — |
 | [YouyangHan/opcode_windowsX64](https://github.com/YouyangHan/opcode_windowsX64) | Unofficial Windows x64 build of winfunc/opcode (Claude Code GUI): NSIS exe + MSI installer | 2026-11-28 | **13** | ZAYIF | 0 | | — |
-| [Yurdead/819-packets-xml-](https://github.com/Yurdead/819-packets-xml-) | Opcodes server Private Black Desert Nova/Hashashin | 2021-10-31 | **13** | ZAYIF | 0 | | — |
-| [actions-marketplace-validations/BadOPCode_codeclimate-test-reporter](https://github.com/actions-marketplace-validations/BadOPCode_codeclimate-test-reporter) |  | 2025-11-27 | **13** | ZAYIF | 0 | | — |
-| [afrokayie/create2Opcode](https://github.com/afrokayie/create2Opcode) |  | 2024-02-13 | **13** | ZAYIF | 0 | | — |
-| [anushkac15/OPCoders_KOC11_CipherSchools](https://github.com/anushkac15/OPCoders_KOC11_CipherSchools) |  | 2022-11-26 | **13** | ZAYIF | 0 | | — |
-| [augenfrosch/ffxiv-opcodes](https://github.com/augenfrosch/ffxiv-opcodes) |  | 2026-11-11 | **13** | ZAYIF | 0 | | — |
 | [crsumiran/catalyst-n1_neuromorphic](https://github.com/crsumiran/catalyst-n1_neuromorphic) | Catalyst N1 — Open source neuromorphic processor (Loihi 1 parity). 128 cores, 131K neurons, 14-opcode learning ISA, FPGA-validated on AWS F2. | 2026-03-15 | **13** | ZAYIF | 0 | | — |
-| [cs683-iitb-autumn-2023/pa1-the-matrix-opcodeoutlaws](https://github.com/cs683-iitb-autumn-2023/pa1-the-matrix-opcodeoutlaws) | pa1-the-matrix-opcodeoutlaws created by GitHub Classroom | 2023-09-05 | **13** | ZAYIF | 0 | | — |
-| [cs683-iitb-autumn-2023/pa2-race-of-prefetchers-opcodeoutlaws](https://github.com/cs683-iitb-autumn-2023/pa2-race-of-prefetchers-opcodeoutlaws) | pa2-race-of-prefetchers-opcodeoutlaws created by GitHub Classroom | 2023-10-03 | **13** | ZAYIF | 0 | | — |
 | [csicar/assember-compiler](https://github.com/csicar/assember-compiler) | an assembler to opcode compiler for minecraftmonkey 16bit cpu | 2012-08-03 | **13** | ZAYIF | 0 | | — |
-| [darklight5zn/OPcodes1](https://github.com/darklight5zn/OPcodes1) |  | 2023-08-31 | **13** | ZAYIF | 0 | | — |
 | [dawwinci/ic71-decompiler](https://github.com/dawwinci/ic71-decompiler) | PHP 7.1 ionCube opcode decompiler — rebuilds readable PHP from ic71dump opcode-dump JSON | 2026-12-07 | **13** | ZAYIF | 0 | | — |
 | [digitaldesignerjazz/qrune-opcodes](https://github.com/digitaldesignerjazz/qrune-opcodes) | QRUNE Opcodes - Core opcode set, specifications, reference implementations, and tools for the QRUNE rune protocol and virtual machine on the QNET / XC | 2026-06-19 | **13** | ZAYIF | 0 | | — |
-| [dreamfreedomfly/markov_opcode_image_detection_konwledge_distillation](https://github.com/dreamfreedomfly/markov_opcode_image_detection_konwledge_distillation) | A Lightweight Android Malware Detection Framework Based on Markov Images and Knowledge Distillation | 2025-11-29 | **13** | ZAYIF | 0 | | — |
-| [dreamfreedomfly/markov_opcode_image_with_konwledge_distillation](https://github.com/dreamfreedomfly/markov_opcode_image_with_konwledge_distillation) |  | 2025-11-29 | **13** | ZAYIF | 0 | | — |
 | [erasmus-software-engineering/opcode-mod-uploads](https://github.com/erasmus-software-engineering/opcode-mod-uploads) | Wordpress plugin to remove the '/uploads' string from upload_dir | 2021-05-24 | **13** | ZAYIF | 0 | | — |
 | [franciscocfreire/nodejs-opcode-ethereum](https://github.com/franciscocfreire/nodejs-opcode-ethereum) |  | 2024-04-01 | **13** | ZAYIF | 0 | | — |
 | [hudrock007/linux-opcode-mcp](https://github.com/hudrock007/linux-opcode-mcp) | MCP server + shell aliases for Linux opcode extraction (objdump/readelf) — Methods 1–3 from The Linux Opcode Handbook | 2026-09-13 | **13** | ZAYIF | 0 | | — |
-| [isro-ori/event-collector](https://github.com/isro-ori/event-collector) | iSRO event opcodes | 2023-09-03 | **13** | ZAYIF | 0 | | — |
-| [jbquirk/create_opcode_list](https://github.com/jbquirk/create_opcode_list) | This creates the op code file for the assembler from the mirco-code file | 2021-04-24 | **13** | ZAYIF | 0 | | — |
 | [kietuan/catalyst-n1](https://github.com/kietuan/catalyst-n1) | Catalyst N1 — Open source neuromorphic processor (Loihi 1 parity). 128 cores, 131K neurons, 14-opcode learning ISA, FPGA-validated on AWS F2. | 2026-03-13 | **13** | ZAYIF | 0 | | — |
-| [maib/opcode0x90](https://github.com/maib/opcode0x90) | Automatically exported from code.google.com/p/opcode0x90 | 2016-01-23 | **13** | ZAYIF | 0 | | — |
 | [manib123karki/opcode](https://github.com/manib123karki/opcode) | source code for assignment | 2020-08-20 | **13** | ZAYIF | 0 | | — |
-| [matthewswogger/sf_opcode](https://github.com/matthewswogger/sf_opcode) | The San Francisco branch of Operation Code. | 2017-08-24 | **13** | ZAYIF | 0 | | — |
-| [melbshark/peropcode](https://github.com/melbshark/peropcode) | Percent of Opcode Generator | 2014-11-27 | **13** | ZAYIF | 0 | | — |
-| [mohnobator/opcodes-menma-asura](https://github.com/mohnobator/opcodes-menma-asura) | Full list of opcodes / definitions for patch v92.4 (Menma's Tera & Asura) | 2022-06-14 | **13** | ZAYIF | 0 | | — |
 | [nwoyiejames/Assemble_Huff_OpCode](https://github.com/nwoyiejames/Assemble_Huff_OpCode) | this is  lesson about the opcode and assemble from updraft course | 2026-05-04 | **13** | ZAYIF | 0 | | — |
 | [nyxFault/Dalvikpedia](https://github.com/nyxFault/Dalvikpedia) | Dalvikpedia is a command-line tool that fetches and displays Dalvik opcode information from Paller Gabor's Dalvik opcodes webpage. | 2026-02-28 | **13** | ZAYIF | 0 | | — |
 | [opcode-fi/bloom-petal-opcode](https://github.com/opcode-fi/bloom-petal-opcode) | Bloom petal for interacting with opcode api as an agent | 2026-08-06 | **13** | ZAYIF | 0 | | — |
 | [openaikaonline/aika-community-tools-opcode-normalizer](https://github.com/openaikaonline/aika-community-tools-opcode-normalizer) | Aika Online: Utility for normalizing network packet opcodes between legacy and canonical formats. | 2026-12-07 | **13** | ZAYIF | 0 | | — |
-| [puresox/al2opcode](https://github.com/puresox/al2opcode) | 把汇编符号转换成机器指令（计算机组成原理课程设计） | 2018-01-04 | **13** | ZAYIF | 0 | | — |
-| [puresox/al2opcode-server](https://github.com/puresox/al2opcode-server) | 把汇编代码转换成指令（计算机组成原理课程设计）网页 | 2019-06-27 | **13** | ZAYIF | 0 | | — |
-| [qqfat/FFXIVTestOpcode](https://github.com/qqfat/FFXIVTestOpcode) |  | 2021-06-23 | **13** | ZAYIF | 0 | | — |
 | [saadrehman04/Opcode-Shooter-Assembly-language](https://github.com/saadrehman04/Opcode-Shooter-Assembly-language) |  | 2026-09-11 | **13** | ZAYIF | 0 | | — |
 | [soumalyapakrashi/8085-opcode-generator](https://github.com/soumalyapakrashi/8085-opcode-generator) | Generates opcodes and memory addresses from 8085 assembly code. | 2022-02-05 | **13** | ZAYIF | 0 | | — |
 | [sparknode/opcode](https://github.com/sparknode/opcode) |  | 2025-07-13 | **13** | ZAYIF | 0 | | — |
 | [stark9000/vb6-pcode-opcode-db](https://github.com/stark9000/vb6-pcode-opcode-db) | Searchable HTML reference for the VB5/VB6 p-code instruction set (MSVBVM60.DLL) — 1,159 opcodes, single file, zero dependencies. | 2026-08-28 | **13** | ZAYIF | 0 | | — |
-| [teenusjohn/Bash-script-to-fetch-opcodes-from-smali-files-](https://github.com/teenusjohn/Bash-script-to-fetch-opcodes-from-smali-files-) |  | 2020-05-02 | **13** | ZAYIF | 0 | | — |
 | [tks98/opcode](https://github.com/tks98/opcode) | A browser IDE with a real terminal: run Python, C++, Rust, Java and 12 more languages, or learn Linux and Docker. All on WebAssembly, with nothing to  | 2026-12-03 | **13** | ZAYIF | 0 | | — |
 | [tommyderami/OpCodeFebTalk](https://github.com/tommyderami/OpCodeFebTalk) | Demos for Feb OpCode Talk @ Conde | 2019-03-04 | **13** | ZAYIF | 0 | | — |
-| [troubleman/opcodesdumper](https://github.com/troubleman/opcodesdumper) | Automatically exported from code.google.com/p/opcodesdumper | 2015-06-24 | **13** | ZAYIF | 0 | | — |
 | [usemarkup/opcode-cli](https://github.com/usemarkup/opcode-cli) | A tool for interacting with php opcode cache (APC or OpCache) from command line. | 2015-05-17 | **13** | ZAYIF | 0 | | — |
 | [vinaysingri/opcode-ai](https://github.com/vinaysingri/opcode-ai) | A Java Spring Boot application that simulates a custom microprocessor with a specific instruction set, providing a REST API interface for interaction | 2025-06-05 | **13** | ZAYIF | 0 | | — |
-| [willasm/c64opcodes](https://github.com/willasm/c64opcodes) | Commodore 64 Opcodes vscode extension | 2024-07-15 | **13** | ZAYIF | 0 | | — |
-| [yashgoel72/Huff-Opcodes-FormalVerificaion](https://github.com/yashgoel72/Huff-Opcodes-FormalVerificaion) |  | 2024-06-02 | **13** | ZAYIF | 0 | | — |
-| [yyueshui/opcodesdumper](https://github.com/yyueshui/opcodesdumper) | Automatically exported from code.google.com/p/opcodesdumper | 2015-06-26 | **13** | ZAYIF | 0 | | — |
 | [zemskovmm/from-opcode-to-intent](https://github.com/zemskovmm/from-opcode-to-intent) | Twenty-minute talk: from programming abstractions to intent-driven development. English plan, Obsidian canvas, supporting research, and source PDF. | 2026-09-14 | **13** | ZAYIF | 0 | | — |
 
 ## ML:G:热血传奇
@@ -916,7 +746,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [silentcloud/routerDownloadDoc](https://github.com/silentcloud/routerDownloadDoc) | 无线路由器脱机下载文档 | 2013-06-19 | **17** | ZAYIF | 4 | | — |
 
 ## ML:辅助工具|s2..9
 
@@ -993,7 +822,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [liangzhi0754/three-fpga-musical-instrument](https://github.com/liangzhi0754/three-fpga-musical-instrument) | 2026 全国大学生嵌入式芯片与系统设计竞赛 FPGA 赛道选题二作品。基于三块高云 GW2AR-18（Tang Nano 20K）构建实时多音色合成电子乐器：A 板负责七键电容触摸、旋钮/压力/编码器采集、录制存储、混音与 I2S 输出，B/C 板并行完成多声部合成及 32 路加法谐波运算。支持七 | 2026-11-01 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:"game hacking"|s0..1
 
@@ -1163,8 +991,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Cjaker/ragnarok-socket](https://github.com/Cjaker/ragnarok-socket) | A socket bot made for educational purposes. | 2024-05-28 | **17** | ZAYIF | 0 | | — |
 | [EmperorOrokuSaki/opcode-parser](https://github.com/EmperorOrokuSaki/opcode-parser) | Library for decoding EVM opcode args | 2024-05-15 | **16** | ZAYIF | 1 | | — |
-| [BUGS-NYU/gbemu-demo](https://github.com/BUGS-NYU/gbemu-demo) | Fix the two broken opcodes (AND and ADC) | 2023-04-07 | **15** | ZAYIF | 1 | | — |
-| [afrokayie/create2Opcode](https://github.com/afrokayie/create2Opcode) |  | 2024-02-13 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:trainer|indie
 
@@ -1326,7 +1152,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Yurdead/819-packets-xml-](https://github.com/Yurdead/819-packets-xml-) | Opcodes server Private Black Desert Nova/Hashashin | 2021-10-31 | **13** | ZAYIF | 0 | | — |
 
 ## ML:封包|s0..1
 
@@ -1346,80 +1171,43 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [NL0bP/OpcodeAndNameFinder](https://github.com/NL0bP/OpcodeAndNameFinder) | Помогает найти опкоды и имена пакетов для ArcheAge | 2025-11-22 | **33** | ZAYIF | 5 | | — |
 | [AleriyaSama/edxsilkroadloader5.0.3.2](https://github.com/AleriyaSama/edxsilkroadloader5.0.3.2) | Improve Packet Analyzer thing for Edxsilkroadloader5.0.3 | 2026-07-07 | **28** | ZAYIF | 7 | | — |
 | [luisfeliperm/botAccount-PointBlank](https://github.com/luisfeliperm/botAccount-PointBlank) | Flood accounts for PointBlank Server - Protocol BASE_LOGIN_REC; OPCODE: 2561 | 2019-11-27 | **25** | ZAYIF | 3 | | — |
-| [riyadmondol2006/Smali-Helper-Plus](https://github.com/riyadmondol2006/Smali-Helper-Plus) | Smali Helper Plus: modern offline Dalvik bytecode & Smali reference for Android. All 224+ opcodes, typo-tolerant search, Smali playground, Smali-to-Ja | 2026-10-31 | **24** | ZAYIF | 7 | | — |
-| [busann/tera-opcodes](https://github.com/busann/tera-opcodes) | All NA opcodes | 2019-08-30 | **22** | ZAYIF | 9 | | — |
-| [objectionary/opeo-maven-plugin](https://github.com/objectionary/opeo-maven-plugin) | Maven plugin to remove Bytecode opcodes from XMIR as much as possible | 2026-10-25 | **22** | ZAYIF | 9 | | — |
 | [TerableCoder/TerableOpcodes](https://github.com/TerableCoder/TerableOpcodes) | Notifies you when new Opcodes are added | 2019-11-12 | **21** | ZAYIF | 8 | | — |
 | [NicoFannelli/TeraOpcodesEU](https://github.com/NicoFannelli/TeraOpcodesEU) | Full opcode list - Tera EU (Patch v88) | 2020-04-16 | **20** | ZAYIF | 5 | | — |
 | [gaidardzhiev/ring0fuzzer](https://github.com/gaidardzhiev/ring0fuzzer) | Ring 0 x86_64 opcode fuzzer for smashing undocumented instructions, trapping faults, and stress-testing CPU behavior from inside the kernel. | 2026-02-21 | **20** | ZAYIF | 4 | | — |
 | [kumareshan3010/JK16_Custom_CISC_Processor](https://github.com/kumareshan3010/JK16_Custom_CISC_Processor) | A custom-designed 16-bit microcoded CISC processor featuring a 64-opcode custom ISA, 16-bit datapath, 16-bit address space, dual register banks, a 48- | 2026-07-27 | **20** | ZAYIF | 4 | | — |
-| [tc4dy/ironshell-x86](https://github.com/tc4dy/ironshell-x86) | Bare-metal x86 shellcode execution & analysis environment in pure 16-bit Assembly. LBA 2-stage bootloader, modular TUI shell, 8 injectable payloads, s | 2026-12-02 | **20** | ZAYIF | 8 | | — |
 | [Subv/OpcodeDumper](https://github.com/Subv/OpcodeDumper) | SMSG JAM handler and opcode dumper for World Of Warcraft build 6.0.2.19034 | 2015-03-02 | **19** | GÜRÜLTÜ/İLGİSİZ | 2 | | — |
 | [TennisRunner/DLL-Injection-Hijacker](https://github.com/TennisRunner/DLL-Injection-Hijacker) | Parses a DLL's dos and pe header. Then creates a new section called .temp and writes the dll file name it should load, along with the opcodes to load  | 2019-12-30 | **19** | ZAYIF | 6 | | — |
 | [crizmo/mew](https://github.com/crizmo/mew) | A Python-based stack interpreter for a custom bytecode language. The interpreter reads .mew files, parses the opcodes and operands, and executes them. | 2024-09-23 | **19** | ZAYIF | 3 | | — |
 | [yanghuafang/anti-android-virus](https://github.com/yanghuafang/anti-android-virus) | Static (non-emulating) detection engine for Android malware — parses DEX/APK bytecode and matches it against a compact, multi-dimensional signature da | 2026-09-08 | **19** | ZAYIF | 2 | | — |
-| [AnjanaSenanayake/verilog-model-for-8bit-processor](https://github.com/AnjanaSenanayake/verilog-model-for-8bit-processor) | An implementation of a processor with basic components coded in verilog | 2017-09-09 | **18** | ZAYIF | 3 | | — |
-| [Krishita17/model-sentry](https://github.com/Krishita17/model-sentry) | Pre-load safety scanner for downloaded ML models: inspects artifacts for code-execution payloads, unsafe serialization (pickle), and backdoor signatur | 2026-10-03 | **18** | ZAYIF | 2 | | — |
 | [MatiDragon-YT/opcode-search](https://github.com/MatiDragon-YT/opcode-search) | Written optimized to work on any server from frontend. | 2022-02-17 | **18** | ZAYIF | 2 | | — |
 | [OPCODE-Open-Spring-Fest/DevHub](https://github.com/OPCODE-Open-Spring-Fest/DevHub) | React project designed to empower React developers from IIIT Bhagalpur by providing a platform to showcase their profiles and enhance their visibility | 2025-09-10 | **18** | ZAYIF | 3 | | — |
 | [OPCODE-Open-Spring-Fest/tri-api](https://github.com/OPCODE-Open-Spring-Fest/tri-api) | TriAPI Data Display is an open-source web application that fetches information from three different APIs and displays the data on separate pages. Each | 2024-04-08 | **18** | ZAYIF | 2 | | — |
 | [SpriteOvO/riscv-opcodes-parser](https://github.com/SpriteOvO/riscv-opcodes-parser) | Parse RISC-V opcodes to provide more detailed structured data | 2022-08-01 | **18** | ZAYIF | 5 | | — |
 | [WillKirkmanM/chip-8](https://github.com/WillKirkmanM/chip-8) | A Minimal and Interpreted CHIP-8 Emulator with Monochrome Display, Opcode-Level Accuracy, Quirks Mode Compatibility, Timers, Hex Keypad Input, and Sup | 2025-05-07 | **18** | ZAYIF | 2 | | — |
-| [amtal/droog](https://github.com/amtal/droog) | pDf Reference Opcodes Or reGisters | 2025-09-29 | **18** | ZAYIF | 3 | | — |
-| [avwohl/z80fpga](https://github.com/avwohl/z80fpga) | Z80 CPU in SystemVerilog for FPGAs, with RomWBW-compatible banked memory. It boots RomWBW and CP/M 2.2 on a Digilent Nexys A7-100T, and passes the Sin | 2026-11-13 | **18** | ZAYIF | 2 | | — |
 | [baryluk/elf-opcode-stats](https://github.com/baryluk/elf-opcode-stats) | Count statistics of opcodes and register / arguments in ELF binaries | 2021-01-07 | **18** | ZAYIF | 3 | | — |
-| [desmonHak/opcodes](https://github.com/desmonHak/opcodes) | Librería de C para ensamblar(codificar) y desensamblar(descodificar) instrucciones x86 | 2025-05-07 | **18** | ZAYIF | 2 | | — |
 | [kenb38291-tech/fastmcp-sqlite](https://github.com/kenb38291-tech/fastmcp-sqlite) | Production-grade, token-optimized FastMCP SQLite Server with sub-millisecond O(1) schema discovery, opcode execution watchdog, and fuzzy self-healing. | 2026-09-09 | **18** | ZAYIF | 3 | | — |
-| [kromych/opcodes-lab](https://github.com/kromych/opcodes-lab) | Experiments with opcodes | 2026-07-01 | **18** | ZAYIF | 2 | | — |
-| [manikiran949/DarwinVM](https://github.com/manikiran949/DarwinVM) | A Python-based CPU emulator whose instruction set adapts to observed workload patterns. The CPU profiles execution, discovers hot instruction sequence | 2026-09-02 | **18** | ZAYIF | 2 | | — |
 | [saving-satoshi/saving-satoshi-script](https://github.com/saving-satoshi/saving-satoshi-script) | Standalone Opcode Script Parser and Editor | 2026-04-20 | **18** | ZAYIF | 5 | | — |
-| [0ffsetTrainingSolutions/PyOpcodeObfuscation](https://github.com/0ffsetTrainingSolutions/PyOpcodeObfuscation) | Scripts for obfuscating Python opcodes & for modifying interpreter code based on custom opcodes | 2024-01-25 | **17** | ZAYIF | 5 | | — |
-| [AndroidModLoader/GTA_CLEO_MathOperations](https://github.com/AndroidModLoader/GTA_CLEO_MathOperations) | A new CLEO plugin that adds new opcodes to let us use some helpful mathematical functions! | 2025-03-19 | **17** | ZAYIF | 7 | | — |
-| [GTAModdingTools/GTAOpcodeBrowser](https://github.com/GTAModdingTools/GTAOpcodeBrowser) | An interactive web tool for browsing, searching, and exploring GTA script opcodes (SA, VC, GTA3). Loads data directly from the Sanny Builder Library r | 2026-02-20 | **17** | ZAYIF | 4 | | — |
-| [Hopson97/IAS-Computer](https://github.com/Hopson97/IAS-Computer) | Implementation of an 8-bit IAS Computer with custom opcodes | 2022-06-18 | **17** | ZAYIF | 7 | | — |
 | [ItsTushar16/DECODE.SIM](https://github.com/ItsTushar16/DECODE.SIM) | Interactive COA simulator that decodes a 16-bit RISC-V-inspired instruction into its opcode, operands, format, and control signals — built with React, | 2026-08-30 | **17** | ZAYIF | 6 | | — |
-| [Nukoooo/FFXIV-OpcodeFinder](https://github.com/Nukoooo/FFXIV-OpcodeFinder) |  | 2022-12-19 | **17** | ZAYIF | 8 | | — |
-| [OkuKatsu/OpCodeSync](https://github.com/OkuKatsu/OpCodeSync) | Get latest OpCodes and Set OpCodes for FFXIV_ACT_Plugin | 2025-08-13 | **17** | ZAYIF | 4 | | — |
-| [TecoReacviteGaming/GTASA_CLEOVisualObject](https://github.com/TecoReacviteGaming/GTASA_CLEOVisualObject) | AML Plugin for GTA SA where it add opcodes that makes it possible to attach many objects, load from dff and many more! | 2026-03-27 | **17** | ZAYIF | 6 | | — |
-| [Yarukon/FFXIVNetworkOpcodes](https://github.com/Yarukon/FFXIVNetworkOpcodes) |  | 2026-12-07 | **17** | ZAYIF | 4 | | — |
-| [abi-decoder/abi-decode-functions](https://github.com/abi-decoder/abi-decode-functions) | Extract and list up function ids from opcodes. | 2018-12-09 | **17** | ZAYIF | 5 | | — |
-| [bakitybacon/SimpleDecompiler](https://github.com/bakitybacon/SimpleDecompiler) | My little Java Decompiler. Work in Progress, needs to actually get code from opcodes. | 2013-07-10 | **17** | ZAYIF | 5 | | — |
 | [gaildarkhorse/evm-opcode-env](https://github.com/gaildarkhorse/evm-opcode-env) |  | 2023-10-30 | **17** | ZAYIF | 8 | | — |
-| [haavapet/binary-analysis-rs](https://github.com/haavapet/binary-analysis-rs) | binary-analysis-rs helps you analyze binaries from unknown instruction set architectures, and outputs the most likely call and return opcodes. | 2023-11-15 | **17** | ZAYIF | 8 | | — |
 | [lasoto/OpcodeFinder](https://github.com/lasoto/OpcodeFinder) | Silkroad Opcode Finder | 2012-06-08 | **17** | ZAYIF | 2 | | — |
 | [luishsr/rust-solana-opcode-extractor](https://github.com/luishsr/rust-solana-opcode-extractor) | A Rust-based tool for extracting, decoding, and analyzing Solana BPF opcodes from compiled programs | 2024-11-24 | **17** | ZAYIF | 5 | | — |
-| [nak0823/InvalidOpcode](https://github.com/nak0823/InvalidOpcode) | Remove invalid opcodes from .NET assemblies with ease | 2023-04-08 | **17** | ZAYIF | 4 | | — |
-| [neos/utility-opcodecache](https://github.com/neos/utility-opcodecache) | [READ-ONLY] A package split from Flow containing utilty classes | 2026-12-05 | **17** | ZAYIF | 6 | | — |
-| [poormanslaserscanner/opcodemesh](https://github.com/poormanslaserscanner/opcodemesh) | Ray casting for deformable triangular 3D meshes | 2017-10-28 | **17** | ZAYIF | 6 | | — |
 | [sfz/opcode-suggestions](https://github.com/sfz/opcode-suggestions) | Experimental sfz opcode requests via issue tracker | 2024-03-10 | **17** | ZAYIF | 4 | | — |
 | [sfztools/sfz-opcode-checker](https://github.com/sfztools/sfz-opcode-checker) | Checks opcodes availability in sfzformat.github.io database from SFZ files definitions | 2026-03-03 | **17** | ZAYIF | 7 | | — |
-| [Bluefissure/Opcoder](https://github.com/Bluefissure/Opcoder) | some stupid code used to work with ffxiv network packages | 2020-11-05 | **15** | ZAYIF | 3 | | — |
 | [DDuarte/WPPPacketSplitter](https://github.com/DDuarte/WPPPacketSplitter) | Split .pkt files by packet opcode (WoW) | 2013-07-16 | **15** | ZAYIF | 2 | | — |
 | [DigitalInterruption/RAPTOR-dataset-BIG2015](https://github.com/DigitalInterruption/RAPTOR-dataset-BIG2015) | Opcode sequences extracted from BIG2015 dataset | 2021-10-01 | **15** | ZAYIF | 2 | | — |
-| [Fierillo/bitcoinScriptillo](https://github.com/Fierillo/bitcoinScriptillo) | Interactive Bitcoin Script visualizer for executing opcodes and inspecting stack changes step by step. | 2026-01-30 | **15** | ZAYIF | 2 | | — |
 | [Jancsg/APK-Opcode-Extractor](https://github.com/Jancsg/APK-Opcode-Extractor) | A Bash script that automates the extraction and cleanup of opcodes from Android APK files. This tool decompiles APKs, processes .smali files, and gene | 2024-11-21 | **15** | ZAYIF | 2 | | — |
-| [Jensen-Mourat/js-intel-x86-assembler](https://github.com/Jensen-Mourat/js-intel-x86-assembler) | An Intel x86 assembler, generates opCodes from assembly | 2021-08-21 | **15** | ZAYIF | 3 | | — |
 | [Kloct/tera-data-matching](https://github.com/Kloct/tera-data-matching) | Some more tera opcode stuff | 2022-04-09 | **15** | ZAYIF | 2 | | — |
 | [Lexterl33t/BytesCode-class](https://github.com/Lexterl33t/BytesCode-class) | BytesCode is a class with a to_opcode(file) method this method return instruction asm in opcode | 2020-05-31 | **15** | ZAYIF | 2 | | — |
 | [OverlayPlugin/OpcodeExtractor](https://github.com/OverlayPlugin/OpcodeExtractor) | FFXIV network opcode extractor | 2025-02-25 | **15** | ZAYIF | 3 | | — |
-| [Rishikpulhani/evm-from-scratch](https://github.com/Rishikpulhani/evm-from-scratch) | Project implementing all 152 Ethereum Virtual Machine opcodes from scratch in Rust to deeply understand EVM internals. | 2024-08-10 | **15** | ZAYIF | 3 | | — |
-| [RobinNorling/tera-get-opcodes](https://github.com/RobinNorling/tera-get-opcodes) |  | 2022-01-22 | **15** | ZAYIF | 3 | | — |
 | [a0-prw/x86-64-opcodes](https://github.com/a0-prw/x86-64-opcodes) | Access x86-64 opcode and register information from Common Lisp | 2018-03-25 | **15** | ZAYIF | 2 | | — |
-| [alwynjoy/malware_ngram_classif](https://github.com/alwynjoy/malware_ngram_classif) | This project demonstrates malware analysis through generating n-gram from executable file opcodes and using ML to create/ train a model | 2023-01-10 | **15** | ZAYIF | 2 | | — |
 | [ayyaruq/fayth](https://github.com/ayyaruq/fayth) | A model and opcode registry for FFXIV network structures | 2020-02-09 | **15** | ZAYIF | 2 | | — |
-| [bradenriggins/brother-pp1-ble](https://github.com/bradenriggins/brother-pp1-ble) | Reverse-engineered BLE protocol for the Brother Skitch PP1 embroidery machine — opcodes, wire format, and Python client recovered from the Artspira .N | 2026-06-01 | **15** | ZAYIF | 3 | | — |
-| [gulrak/nickelaotcpp](https://github.com/gulrak/nickelaotcpp) | An experimental 1dcell.ch8 running CHIP-8 implementation based on a manual translation of the opcodes to C++ | 2026-10-03 | **15** | ZAYIF | 2 | | — |
-| [jamichaels/opout.sh](https://github.com/jamichaels/opout.sh) | Tool to auto assemble an nasm source file into an object file, dump the opcodes from .text, and convert to shell code | 2019-04-08 | **15** | ZAYIF | 3 | | — |
 | [juho-jaakkola/elgg-apc_tools](https://github.com/juho-jaakkola/elgg-apc_tools) | Elgg admin tools for APC opcode cache | 2017-09-07 | **15** | ZAYIF | 2 | | — |
 | [koby-m/ARM-Assembly-Opcode-Calculator-for-RealDigital-Blackboard](https://github.com/koby-m/ARM-Assembly-Opcode-Calculator-for-RealDigital-Blackboard) | A rudimentary calculator that uses opcodes for the RealDigital Blackboard | 2024-02-26 | **15** | ZAYIF | 2 | | — |
-| [magneato/NSX04](https://github.com/magneato/NSX04) | 🍪 Neural network training & inference on a 1971 Intel 4004 (2,300 transistors, 46 opcodes). Proves consciousness needs no cathedral—just 4 bits and co | 2026-11-15 | **15** | ZAYIF | 3 | | — |
-| [mathiasxx94/MMorph-MMAP](https://github.com/mathiasxx94/MMorph-MMAP) | Metamorphic manual mapper: Read's dll from disk -> insert nop-equivalent opcodes and transform current assembly -> recalculates jumps/calls/entrypoint | 2019-12-09 | **15** | ZAYIF | 2 | | — |
 | [meawoppl/purgatory](https://github.com/meawoppl/purgatory) | Saving you from dll-hell one opcode at a time. | 2015-07-26 | **15** | ZAYIF | 3 | | — |
 | [moscowlights/OPCODE](https://github.com/moscowlights/OPCODE) | Prosectors Opcode | 2018-02-13 | **15** | ZAYIF | 2 | | — |
 | [notseraphh/opcode-scanner](https://github.com/notseraphh/opcode-scanner) | tera-toolbox module to scan opcodes using modular heuristics | 2022-02-05 | **15** | ZAYIF | 2 | | — |
 | [notseraphh/opcode-scanner-old](https://github.com/notseraphh/opcode-scanner-old) | Deprecated heuristic opcode scanner for tera-proxy | 2019-06-29 | **15** | ZAYIF | 2 | | — |
 | [retrodump/Opcode](https://github.com/retrodump/Opcode) | Optimized Collision Detection. Backup from http://www.codercorner.com/Opcode.htm | 2018-03-15 | **15** | ZAYIF | 3 | | — |
-| [vondoste/SAP---Simple-As-Possible](https://github.com/vondoste/SAP---Simple-As-Possible) | A model of the Simple as Possible CPU model executed in DIGITAL. Based on the opcodes in Munsel's COMP 311 class. | 2023-12-31 | **15** | ZAYIF | 2 | | — |
 | [wamsachel/opextract.py](https://github.com/wamsachel/opextract.py) | Extract the opcode from the objdump of a binary | 2016-11-18 | **15** | ZAYIF | 2 | | — |
 | [willscott/Porcupine](https://github.com/willscott/Porcupine) | Kernel module opcode fuzzer | 2011-12-04 | **15** | ZAYIF | 2 | | — |
 | [xhyumiracle/defcon27](https://github.com/xhyumiracle/defcon27) | EVM Opcode JOP - Village Talk Slides in Blockchain Village | 2026-01-19 | **15** | ZAYIF | 3 | | — |
@@ -1470,9 +1258,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [wzhhhhhhhhhhhh/drive-toggle](https://github.com/wzhhhhhhhhhhhh/drive-toggle) | 把硬盘在「联机 / 脱机」之间一键切换的 Windows 小工具：桌面总开关 + 每盘开关，免 UAC、不闪控制台、零依赖（PowerShell + WPF） | 2026-10-28 | **18** | ZAYIF | 1 | | — |
-| [code-is-poetry-software/jingxing-doors](https://github.com/code-is-poetry-software/jingxing-doors) | Jingxing door controller SDK and LAN daemon. 景兴JX-102脱机门禁控制器服务器端SDK和局域网守护进程 | 2023-06-06 | **13** | ZAYIF | 0 | | — |
-| [liangzhi0754/three-fpga-musical-instrument](https://github.com/liangzhi0754/three-fpga-musical-instrument) | 2026 全国大学生嵌入式芯片与系统设计竞赛 FPGA 赛道选题二作品。基于三块高云 GW2AR-18（Tang Nano 20K）构建实时多音色合成电子乐器：A 板负责七键电容触摸、旋钮/压力/编码器采集、录制存储、混音与 I2S 输出，B/C 板并行完成多声部合成及 32 路加法谐波运算。支持七 | 2026-11-01 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:injector|indie
 
@@ -1483,9 +1268,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [riyadmondol2006/Smali-Helper-Plus](https://github.com/riyadmondol2006/Smali-Helper-Plus) | Smali Helper Plus: modern offline Dalvik bytecode & Smali reference for Android. All 224+ opcodes, typo-tolerant search, Smali playground, Smali-to-Ja | 2026-10-31 | **24** | ZAYIF | 7 | | — |
-| [AndroidModLoader/GTA_CLEO_AudioStreams](https://github.com/AndroidModLoader/GTA_CLEO_AudioStreams) | CLEO4's opcodes for audio playing on Android! | 2026-07-20 | **21** | ZAYIF | 19 | | — |
-| [AndroidModLoader/GTA_CLEO_MathOperations](https://github.com/AndroidModLoader/GTA_CLEO_MathOperations) | A new CLEO plugin that adds new opcodes to let us use some helpful mathematical functions! | 2025-03-19 | **17** | ZAYIF | 7 | | — |
 
 ## Genshin Impact genel
 
@@ -1580,8 +1362,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [dginovker/OpenRSC-Plutonium-Scripts](https://github.com/dginovker/OpenRSC-Plutonium-Scripts) | Private scripts used in the Plutonium packet bot | 2023-01-25 | **33** | ZAYIF | 1 | | — |
-| [poormanslaserscanner/opcodemesh](https://github.com/poormanslaserscanner/opcodemesh) | Ray casting for deformable triangular 3D meshes | 2017-10-28 | **17** | ZAYIF | 6 | | — |
-| [anushkac15/OPCoders_KOC11_CipherSchools](https://github.com/anushkac15/OPCoders_KOC11_CipherSchools) |  | 2022-11-26 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:ce2|indie
 
@@ -1610,7 +1390,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Anth0nyPereira/PacketTracer_VPNs](https://github.com/Anth0nyPereira/PacketTracer_VPNs) | Packet Tracer project involving site-so-site VPN, ACLs, ASA firewall and clientless VPN | 2025-06-08 | **45** | ORTA | 0 | | — |
 | [Meowmycks/etwunhook](https://github.com/Meowmycks/etwunhook) | Simple ETW unhook PoC. Overwrites NtTraceEvent opcode to disable ETW at Nt-function level. | 2024-02-29 | **27** | ZAYIF | 57 | | — |
-| [0ffsetTrainingSolutions/PyOpcodeObfuscation](https://github.com/0ffsetTrainingSolutions/PyOpcodeObfuscation) | Scripts for obfuscating Python opcodes & for modifying interpreter code based on custom opcodes | 2024-01-25 | **17** | ZAYIF | 5 | | — |
 | [Kygs225/OpCode](https://github.com/Kygs225/OpCode) | Code JavaScript pour le cour Mettre en place votre environnement Front-End de OpenClassRoom | 2025-11-09 | **13** | ZAYIF | 0 | | — |
 | [MistakenChoices/Opcode-Generator-Function-Params-WEB](https://github.com/MistakenChoices/Opcode-Generator-Function-Params-WEB) | This is a simple web-based tool that generates C++ function declarations with the __declspec(dllexport) and __stdcall attributes. It provides an easy  | 2024-01-09 | **13** | ZAYIF | 0 | | — |
 
@@ -1652,9 +1431,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [mszula/wacki](https://github.com/mszula/wacki) | A from-scratch C/SDL2 reimplementation of Wacki: Kosmiczna rozgrywka (1998), a cult Polish point-and-click adventure. Reverse-engineered opcode-by-opc | 2026-09-23 | **30** | ORTA | 55 | | — |
-| [magneato/NSX04](https://github.com/magneato/NSX04) | 🍪 Neural network training & inference on a 1971 Intel 4004 (2,300 transistors, 46 opcodes). Proves consciousness needs no cathedral—just 4 bits and co | 2026-11-15 | **15** | ZAYIF | 3 | | — |
-| [omariosman/huff-opcodes-yul-assembly](https://github.com/omariosman/huff-opcodes-yul-assembly) |  | 2025-03-19 | **15** | ZAYIF | 1 | | — |
 
 ## ML:辅助工具|s10..49
 
@@ -1757,7 +1533,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [doha1003/sagye-meter-packet-process](https://github.com/doha1003/sagye-meter-packet-process) | Aion 2 packet processor binary — auto-fetched by sagye-meter (v8.0+). Mirror pattern of tmopcode/Aion2-Dps-Meter-Packet-Process. | 2026-06-04 | **22** | ZAYIF | 0 | | — |
-| [yashgoel72/Huff-Opcodes-FormalVerificaion](https://github.com/yashgoel72/Huff-Opcodes-FormalVerificaion) |  | 2024-06-02 | **13** | ZAYIF | 0 | | — |
 
 ## Horizons Empire of Istaria
 
@@ -1819,7 +1594,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Anth0nyPereira/PacketTracer_VPNs](https://github.com/Anth0nyPereira/PacketTracer_VPNs) | Packet Tracer project involving site-so-site VPN, ACLs, ASA firewall and clientless VPN | 2025-06-08 | **45** | ORTA | 0 | | — |
-| [bigamist7/Cenario-de-Seguranca-de-Rede-Cisco-Packet-Tracer](https://github.com/bigamist7/Cenario-de-Seguranca-de-Rede-Cisco-Packet-Tracer) | Projeto de laboratório de segurança de redes, implementado em Cisco Packet Tracer, numa topologia hub-and-spoke com firewall ASA, SSL Clientless VPN e | 2026-06-19 | **19** | ZAYIF | 0 | | — |
 | [filipecastanheira-rgb/packet-tracer-vpn-asa-lab](https://github.com/filipecastanheira-rgb/packet-tracer-vpn-asa-lab) | Corporate Network with IPsec Site-to-Site VPN, SSL Clientless VPN, Cisco ASA 5506-X and Layer 2 Security - Cisco Packet Tracer | 2026-06-19 | **19** | ZAYIF | 0 | | — |
 
 ## TERİM:recoil-script|indie
@@ -2047,12 +1821,9 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [raskolnikov90/Beatrice.py](https://github.com/raskolnikov90/Beatrice.py) | Modify machine code in binaries with alternative x64 assembly opcodes for AV evasion | 2026-09-11 | **43** | ORTA | 270 | | — |
 | [kolen/z80-opcode-table](https://github.com/kolen/z80-opcode-table) |  | 2017-04-02 | **16** | ZAYIF | 0 | | — |
 | [NollKollTroll/W65C02_opcode_summary](https://github.com/NollKollTroll/W65C02_opcode_summary) | My own verified W65C02 opcode summary with timings, collected in a text-file. | 2022-07-27 | **15** | ZAYIF | 1 | | — |
 | [juho-jaakkola/elgg-apc_tools](https://github.com/juho-jaakkola/elgg-apc_tools) | Elgg admin tools for APC opcode cache | 2017-09-07 | **15** | ZAYIF | 2 | | — |
-| [Giulokolox/Exercise-X86-Opcodes](https://github.com/Giulokolox/Exercise-X86-Opcodes) |  | 2024-07-29 | **13** | ZAYIF | 0 | | — |
-| [Giulokolox/MIPS-opcodes](https://github.com/Giulokolox/MIPS-opcodes) |  | 2024-07-29 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:maphack|s0..1
 
@@ -2115,7 +1886,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [Ahm3tDal/clientless](https://github.com/Ahm3tDal/clientless) |  | 2016-10-31 | **28** | ZAYIF | 0 | | — |
 | [noszanou/NosTale-ClientLess-NET](https://github.com/noszanou/NosTale-ClientLess-NET) | Simple ClientLess to connect in Private Nostale server who use NOS0575 Packet login | 2022-09-07 | **28** | ZAYIF | 0 | | — |
 | [Orion07/clientless](https://github.com/Orion07/clientless) |  | 2018-05-23 | **27** | ZAYIF | 5 | | — |
-| [toddw123/RotMG_Clientless](https://github.com/toddw123/RotMG_Clientless) | Compatible with version X16.0.0 | 2017-08-02 | **27** | ZAYIF | 10 | | — |
 | [gerjanvl/Quanta](https://github.com/gerjanvl/Quanta) | Guacamole clientless remote desktop service | 2026-03-16 | **26** | ZAYIF | 4 | | — |
 | [hayalpc/sro-clientless](https://github.com/hayalpc/sro-clientless) | It is a simple clientless login script | 2020-03-04 | **26** | ZAYIF | 3 | | — |
 | [r3dhun9/MaplePyCheat](https://github.com/r3dhun9/MaplePyCheat) | Clientless cheat for MapleStory v113 (Taiwan) written in python3 | 2022-04-25 | **26** | ZAYIF | 5 | | — |
@@ -2129,24 +1899,18 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [bboytzi/webrdp](https://github.com/bboytzi/webrdp) | Clientless RDP web gateway: open Windows desktops in a browser, with server-side login and a target allowlist. No plugin, no client install, no third- | 2026-10-10 | **22** | ZAYIF | 0 | | — |
 | [cbpudding/webchat](https://github.com/cbpudding/webchat) | A webchat server without a client | 2019-08-27 | **22** | ZAYIF | 0 | | — |
 | [Fawkex/Aliyun-DDNS-Clientless](https://github.com/Fawkex/Aliyun-DDNS-Clientless) | 基于阿里云解析DNS、函数计算，无需安装任何客户端的的阿里云动态域名套件。 | 2024-01-25 | **21** | ZAYIF | 0 | | — |
-| [PawseySC/vScheduler](https://github.com/PawseySC/vScheduler) | vScheduler is an open-source Python-based scheduler for managing remote visualization sessions in HPC environments. It offers a modular backend for ef | 2026-12-01 | **21** | ZAYIF | 3 | | — |
-| [WellMaks/mc_server_clientless_connection](https://github.com/WellMaks/mc_server_clientless_connection) |  | 2022-11-25 | **21** | ZAYIF | 1 | | — |
 | [Xijezu/XChat](https://github.com/Xijezu/XChat) | A simple clientless chat emulator for rappelz. | 2016-02-12 | **21** | ZAYIF | 2 | | — |
 | [arshma/Clientless-RotMG](https://github.com/arshma/Clientless-RotMG) | A modular Realm of the Mad God client with GUI | 2019-05-13 | **21** | ZAYIF | 1 | | — |
 | [avilarezende/segportal](https://github.com/avilarezende/segportal) | SegPortal AQNE — portal ZTNA clientless (Guacamole + LDAP + MFA). Substitui VPN interna. Deploy modular no Rancher/Kubernetes. Manual e diagramas incl | 2026-11-16 | **21** | ZAYIF | 0 | | — |
 | [bauxogeno/guacamole-arm64](https://github.com/bauxogeno/guacamole-arm64) | Apache Guacamole is a clientless remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH.  We call it clientless because no plug | 2022-06-07 | **21** | ZAYIF | 2 | | — |
 | [cybliminal/clientless-vpn-port-scanner](https://github.com/cybliminal/clientless-vpn-port-scanner) |  | 2026-06-20 | **21** | ZAYIF | 2 | | — |
-| [franknaw/imr-ioc](https://github.com/franknaw/imr-ioc) | Example showing Python and Terraform for provisioning resources for student cyber training.  Apache Guacamole is used for clientless RDP. | 2022-05-23 | **21** | ZAYIF | 0 | | — |
 | [guranshdeol/guac-portal](https://github.com/guranshdeol/guac-portal) | Reproducible, self-hosted Apache Guacamole portal for clientless SSH/RDP/VNC access from a single browser tab — Docker Compose, HTTPS, and a custom la | 2026-06-26 | **21** | ZAYIF | 0 | | — |
 | [maggiedang-CB/AdobePass-Clientless-Reference-App](https://github.com/maggiedang-CB/AdobePass-Clientless-Reference-App) | https://nbcsports.atlassian.net/browse/LEAPP-4874 | 2019-10-08 | **21** | ZAYIF | 1 | | — |
 | [mesutd0nmez/kof-clientless.js](https://github.com/mesutd0nmez/kof-clientless.js) |  | 2023-07-20 | **21** | ZAYIF | 1 | | — |
 | [rayan-a-07/Clientless-SSL-VPN_ASA](https://github.com/rayan-a-07/Clientless-SSL-VPN_ASA) | Web VPN avec ASA sur GNS3 | 2023-03-03 | **21** | ZAYIF | 1 | | — |
-| [schnoog/php_github_updater](https://github.com/schnoog/php_github_updater) | A small script with the aim to update a local php app installation from GitHub without any Releases (file by file) | 2021-12-22 | **21** | ZAYIF | 0 | | — |
-| [seemehou/Clientless_SSL_VPN](https://github.com/seemehou/Clientless_SSL_VPN) |  | 2023-01-16 | **21** | ZAYIF | 0 | | — |
 | [swrlly/clientless](https://github.com/swrlly/clientless) | headless client for RotMG Valor | 2022-07-01 | **21** | ZAYIF | 1 | | — |
 | [Nightprince/Clientless](https://github.com/Nightprince/Clientless) |  | 2024-02-10 | **20** | ZAYIF | 0 | | — |
 | [gabz0r/ChiefCraft](https://github.com/gabz0r/ChiefCraft) | Minecraft Clientless tool | 2013-06-12 | **20** | ZAYIF | 1 | | — |
-| [louhisuo/docker-freac](https://github.com/louhisuo/docker-freac) | Experimental docker container for free audio converter and CD ripper (fre:ac). Based on fre:ac appimage ('enzo1982/freac' i.e. https://www.freac.org)  | 2020-03-25 | **20** | ZAYIF | 2 | | — |
 | [yassenes/SRO_MultiUser_Clientless](https://github.com/yassenes/SRO_MultiUser_Clientless) | Silkroad Online Clientless \| Multi-user \| Tested on more than 5000 | 2024-08-04 | **20** | ZAYIF | 0 | | — |
 | [0xhandle/gmrgame-clientless](https://github.com/0xhandle/gmrgame-clientless) | GmrGame Clientless | 2026-10-19 | **19** | ZAYIF | 0 | | — |
 | [0xhandle/ko4fun-clientless](https://github.com/0xhandle/ko4fun-clientless) | Ko4Fun Clientless | 2026-10-19 | **19** | ZAYIF | 0 | | — |
@@ -2155,24 +1919,17 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [0xhandle/sexyko-clientless](https://github.com/0xhandle/sexyko-clientless) | SexyKo Clientless | 2026-10-19 | **19** | ZAYIF | 0 | | — |
 | [Harijith-R/Apache-Guacamole](https://github.com/Harijith-R/Apache-Guacamole) | Apache Guacamole is a clientless remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH. We call it clientless because no plugi | 2022-05-24 | **19** | ZAYIF | 0 | | — |
 | [TedAlden/clientless-chat](https://github.com/TedAlden/clientless-chat) | A multi-user chat server using a custom TCP chat protocol. Connect using any generic TCP client such as Netcat. Written with Node.js. | 2024-10-19 | **19** | ZAYIF | 0 | | — |
-| [UkiOnna/ClientLesson](https://github.com/UkiOnna/ClientLesson) |  | 2018-05-29 | **19** | ZAYIF | 0 | | — |
 | [amannn/clientless-graphql](https://github.com/amannn/clientless-graphql) |  | 2024-04-05 | **19** | ZAYIF | 0 | | — |
 | [aulicksah/ASA-Clientless-VPN](https://github.com/aulicksah/ASA-Clientless-VPN) | Computer Networks Project | 2019-06-08 | **19** | ZAYIF | 0 | | — |
 | [beejay32002/CLIENTLESS-SSL-WEB-VPN-CONFIGURATION](https://github.com/beejay32002/CLIENTLESS-SSL-WEB-VPN-CONFIGURATION) | CONFIGURED CLIENTLESS SSL WEB VPN | 2025-03-16 | **19** | ZAYIF | 0 | | — |
-| [bigamist7/Cenario-de-Seguranca-de-Rede-Cisco-Packet-Tracer](https://github.com/bigamist7/Cenario-de-Seguranca-de-Rede-Cisco-Packet-Tracer) | Projeto de laboratório de segurança de redes, implementado em Cisco Packet Tracer, numa topologia hub-and-spoke com firewall ASA, SSL Clientless VPN e | 2026-06-19 | **19** | ZAYIF | 0 | | — |
-| [cairnzoid/clientlesstest](https://github.com/cairnzoid/clientlesstest) | for github pages test | 2026-04-02 | **19** | ZAYIF | 0 | | — |
 | [cjchand/sensu-clientless-demo](https://github.com/cjchand/sensu-clientless-demo) |  | 2018-08-19 | **19** | ZAYIF | 0 | | — |
 | [dot1991/clientless](https://github.com/dot1991/clientless) | headless client for RotMG valor | 2021-04-29 | **19** | ZAYIF | 0 | | — |
 | [filipecastanheira-rgb/packet-tracer-vpn-asa-lab](https://github.com/filipecastanheira-rgb/packet-tracer-vpn-asa-lab) | Corporate Network with IPsec Site-to-Site VPN, SSL Clientless VPN, Cisco ASA 5506-X and Layer 2 Security - Cisco Packet Tracer | 2026-06-19 | **19** | ZAYIF | 0 | | — |
 | [hawkeye116477/playnite-amazon-clientless-plugin](https://github.com/hawkeye116477/playnite-amazon-clientless-plugin) | Amazon Games clientless library integration for Playnite 11+. | 2026-11-21 | **19** | ZAYIF | 0 | | — |
-| [karshann/clientless_nos](https://github.com/karshann/clientless_nos) |  | 2020-10-18 | **19** | ZAYIF | 0 | | — |
-| [michel405/Metin2Clientless-test](https://github.com/michel405/Metin2Clientless-test) |  | 2026-03-06 | **19** | ZAYIF | 0 | | — |
 | [perlancar/perl-Complete-Riap-Clientless](https://github.com/perlancar/perl-Complete-Riap-Clientless) |  | 2021-08-02 | **19** | ZAYIF | 0 | | — |
 | [phodal/clientless](https://github.com/phodal/clientless) |  | 2018-03-27 | **19** | ZAYIF | 0 | | — |
 | [rajmaskey/clientless-screenshare](https://github.com/rajmaskey/clientless-screenshare) | used v0 | 2025-09-28 | **19** | ZAYIF | 0 | | — |
 | [robertcarr/clientless.io](https://github.com/robertcarr/clientless.io) |  | 2020-05-20 | **19** | ZAYIF | 0 | | — |
-| [roseclientless-pixel/ClientlessMarketPilot](https://github.com/roseclientless-pixel/ClientlessMarketPilot) |  | 2026-05-07 | **19** | ZAYIF | 0 | | — |
-| [sroviet/UnknownClientless](https://github.com/sroviet/UnknownClientless) |  | 2025-08-10 | **19** | ZAYIF | 0 | | — |
 | [wedbolis15/CLIENTLESS-SSL-VPN-CONFIGURATION](https://github.com/wedbolis15/CLIENTLESS-SSL-VPN-CONFIGURATION) | CLIENTLESS SSL VPN CONFIGURATION WITH THE COMMAND | 2025-03-15 | **19** | ZAYIF | 0 | | — |
 | [abderem/demo-portal](https://github.com/abderem/demo-portal) | Lab web app for testing Netskope clientless (Browser Access): cross-host links, path-based load balancer, upload and download tests | 2026-11-30 | **18** | ZAYIF | 0 | | — |
 | [minused/TLast](https://github.com/minused/TLast) | Ferramenta para controlar múltiplas contas simultaneamente (clientless) no jogo Habbo Hotel (versão minificada). | 2021-03-23 | **18** | ZAYIF | 0 | | — |
@@ -2255,7 +2012,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [DanielSant0s/PS2-CLEO](https://github.com/DanielSant0s/PS2-CLEO) | A extremely simplified GTA3Script opcode extension project for the PS2 | 2023-02-07 | **19** | ZAYIF | 15 | | — |
-| [DevOps21133/maian-modern-opcodes](https://github.com/DevOps21133/maian-modern-opcodes) | Patch that makes MAIAN (2018 suicidal/prodigal/greedy contract scanner) work on modern EVM bytecode: adds SHL/SHR/SAR, PUSH0, CHAINID and other post-2 | 2026-08-06 | **16** | ZAYIF | 0 | | — |
 
 ## Wildstar
 
@@ -2331,7 +2087,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [GuireWire/fv-opcodes-huff-yul-gasbadnftmarketplace](https://github.com/GuireWire/fv-opcodes-huff-yul-gasbadnftmarketplace) |  | 2024-07-20 | **13** | ZAYIF | 0 | | — |
 
 ## ML:tool game|s200..799
 
@@ -2465,26 +2220,17 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [zhyupe/ffxiv-opcode-worker](https://github.com/zhyupe/ffxiv-opcode-worker) | This repository contains workflows that generate opcode files for different purposes | 2026-12-07 | **40** | ORTA | 49 | | — |
 | [moewcorp/FFXIVNetworkOpcodes](https://github.com/moewcorp/FFXIVNetworkOpcodes) |  | 2025-08-12 | **33** | ZAYIF | 32 | | — |
 | [nyaoouo/IdaFFxivOpcodes](https://github.com/nyaoouo/IdaFFxivOpcodes) | 这是一个使用ida反汇编二进制获取opcode的脚本，是自动化工作流的一部分 | 2026-05-08 | **33** | ZAYIF | 23 | | — |
-| [robinhilliard/safeish](https://github.com/robinhilliard/safeish) | NOT FOR PRODUCTION USE: Safe-ish is an experimental sandbox for BEAM modules that examines and rejects BEAM bytecode containing instructions that coul | 2022-04-21 | **26** | ZAYIF | 29 | | — |
 | [KOOKIIEStudios/Spirit-PacketPuller](https://github.com/KOOKIIEStudios/Spirit-PacketPuller) | Spirit PacketPuller is a GUI tool that analyses IDA-generated pseudocode from MapleStory client decompiles, to yield packet structure and opcodes. | 2020-10-17 | **24** | ZAYIF | 16 | | — |
 | [chipsalliance/rvdecoderdb](https://github.com/chipsalliance/rvdecoderdb) | The Scala parser to parse riscv/riscv-opcodes generate | 2026-01-21 | **24** | ZAYIF | 26 | | — |
-| [pmmaga/php-ulopcodes](https://github.com/pmmaga/php-ulopcodes) | Allows emitting opcodes from the userland | 2018-07-12 | **24** | ZAYIF | 19 | | — |
-| [tokamak-network/DEPRECATED-circom-ethereum-opcodes](https://github.com/tokamak-network/DEPRECATED-circom-ethereum-opcodes) | Circom circuits of Ethereum arithmetic and bitwise operators | 2025-02-01 | **24** | ZAYIF | 20 | | — |
-| [frimin/random-lua-opcodes](https://github.com/frimin/random-lua-opcodes) | random opcodes from lua source code | 2017-02-25 | **23** | ZAYIF | 32 | | — |
 | [Owyn/alex-packet-id-finder](https://github.com/Owyn/alex-packet-id-finder) | lists opcode candidates after their triggering based on their defenitions | 2020-03-13 | **22** | ZAYIF | 10 | | — |
 | [PaddlePaddle/PaddleSOT](https://github.com/PaddlePaddle/PaddleSOT) | A Bytecode level Implementation of Symbolic OpCode Translator For PaddlePaddle | 2023-10-13 | **22** | ZAYIF | 15 | | — |
 | [SapphireServer/FFXIVOpcodes](https://github.com/SapphireServer/FFXIVOpcodes) | A shared effort to maintain FFXIV opcode mappings | 2023-05-22 | **22** | ZAYIF | 24 | | — |
-| [Thanh-WuTan/YAN85-SymbolicExecutionToolkit](https://github.com/Thanh-WuTan/YAN85-SymbolicExecutionToolkit) | A Python tool using Angr for symbolic execution to deobfuscate YAN85 binaries, auto-identifying registers, opcodes, and syscalls. Includes an autoasse | 2025-06-20 | **22** | ZAYIF | 11 | | — |
-| [t-wy/web-python-bytecode-disassembler](https://github.com/t-wy/web-python-bytecode-disassembler) | A Python Disassembler that disassembles compiled Python files into sequences of opcodes locally. Currently supporting Python 2 and 3. Supports .pyc fi | 2026-10-13 | **22** | ZAYIF | 10 | | — |
-| [AndroidModLoader/GTA_CLEO_AudioStreams](https://github.com/AndroidModLoader/GTA_CLEO_AudioStreams) | CLEO4's opcodes for audio playing on Android! | 2026-07-20 | **21** | ZAYIF | 19 | | — |
-| [OsandaMalith/ShellCode-Extractor](https://github.com/OsandaMalith/ShellCode-Extractor) | This tool will extract the opcodes from the .text section and display in different hex formats for different syntaxes. Works only with valid PE files. | 2016-02-09 | **21** | ZAYIF | 16 | | — |
 | [DataGoblin/dayz-server-fake-players](https://github.com/DataGoblin/dayz-server-fake-players) | Memory opcode that allows you to spoof the player count of a Dayz server binary which is reported back via steam A2S | 2023-04-03 | **20** | ZAYIF | 12 | | — |
 | [ethereumjs/eth-bin-to-ops](https://github.com/ethereumjs/eth-bin-to-ops) | [DEPRECATED] Simple utility for parsing binary evm code into opcodes | 2020-01-09 | **20** | ZAYIF | 13 | | — |
 | [php/pecl-php-parsekit](https://github.com/php/pecl-php-parsekit) | PHP Opcode Analyser | 2013-03-02 | **20** | ZAYIF | 14 | | — |
 | [Chameleo/OpcodeTools](https://github.com/Chameleo/OpcodeTools) | This is a simple form with a few functions for converting opcodes as server sees them to/from various values used by WoW client. | 2012-06-25 | **19** | ZAYIF | 10 | | — |
 | [DanielSant0s/PS2-CLEO](https://github.com/DanielSant0s/PS2-CLEO) | A extremely simplified GTA3Script opcode extension project for the PS2 | 2023-02-07 | **19** | ZAYIF | 15 | | — |
 | [dhn/bin2op](https://github.com/dhn/bin2op) | Extract the opcode from the objdump of a binary | 2015-12-28 | **19** | ZAYIF | 13 | | — |
-| [tanim0la/stack-pasta](https://github.com/tanim0la/stack-pasta) | A vscode extension that copies huff's code stack comment and paste in the next line, making it easy for Huffooors to write opcodes w/o worrying about  | 2024-04-25 | **19** | ZAYIF | 14 | | — |
 
 ## Holy Beast
 
@@ -2587,7 +2333,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [SuperInstance/substrate-foundation](https://github.com/SuperInstance/substrate-foundation) | Substrate foundation runtime: 11 opcodes + drift + canary | 2026-09-30 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:game
 
@@ -2625,16 +2370,12 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [bboytzi/webrdp](https://github.com/bboytzi/webrdp) | Clientless RDP web gateway: open Windows desktops in a browser, with server-side login and a target allowlist. No plugin, no client install, no third- | 2026-10-10 | **22** | ZAYIF | 0 | | — |
 | [cbpudding/webchat](https://github.com/cbpudding/webchat) | A webchat server without a client | 2019-08-27 | **22** | ZAYIF | 0 | | — |
 | [Fawkex/Aliyun-DDNS-Clientless](https://github.com/Fawkex/Aliyun-DDNS-Clientless) | 基于阿里云解析DNS、函数计算，无需安装任何客户端的的阿里云动态域名套件。 | 2024-01-25 | **21** | ZAYIF | 0 | | — |
-| [WellMaks/mc_server_clientless_connection](https://github.com/WellMaks/mc_server_clientless_connection) |  | 2022-11-25 | **21** | ZAYIF | 1 | | — |
 | [arshma/Clientless-RotMG](https://github.com/arshma/Clientless-RotMG) | A modular Realm of the Mad God client with GUI | 2019-05-13 | **21** | ZAYIF | 1 | | — |
 | [avilarezende/segportal](https://github.com/avilarezende/segportal) | SegPortal AQNE — portal ZTNA clientless (Guacamole + LDAP + MFA). Substitui VPN interna. Deploy modular no Rancher/Kubernetes. Manual e diagramas incl | 2026-11-16 | **21** | ZAYIF | 0 | | — |
-| [franknaw/imr-ioc](https://github.com/franknaw/imr-ioc) | Example showing Python and Terraform for provisioning resources for student cyber training.  Apache Guacamole is used for clientless RDP. | 2022-05-23 | **21** | ZAYIF | 0 | | — |
 | [guranshdeol/guac-portal](https://github.com/guranshdeol/guac-portal) | Reproducible, self-hosted Apache Guacamole portal for clientless SSH/RDP/VNC access from a single browser tab — Docker Compose, HTTPS, and a custom la | 2026-06-26 | **21** | ZAYIF | 0 | | — |
 | [maggiedang-CB/AdobePass-Clientless-Reference-App](https://github.com/maggiedang-CB/AdobePass-Clientless-Reference-App) | https://nbcsports.atlassian.net/browse/LEAPP-4874 | 2019-10-08 | **21** | ZAYIF | 1 | | — |
 | [mesutd0nmez/kof-clientless.js](https://github.com/mesutd0nmez/kof-clientless.js) |  | 2023-07-20 | **21** | ZAYIF | 1 | | — |
 | [rayan-a-07/Clientless-SSL-VPN_ASA](https://github.com/rayan-a-07/Clientless-SSL-VPN_ASA) | Web VPN avec ASA sur GNS3 | 2023-03-03 | **21** | ZAYIF | 1 | | — |
-| [schnoog/php_github_updater](https://github.com/schnoog/php_github_updater) | A small script with the aim to update a local php app installation from GitHub without any Releases (file by file) | 2021-12-22 | **21** | ZAYIF | 0 | | — |
-| [seemehou/Clientless_SSL_VPN](https://github.com/seemehou/Clientless_SSL_VPN) |  | 2023-01-16 | **21** | ZAYIF | 0 | | — |
 | [swrlly/clientless](https://github.com/swrlly/clientless) | headless client for RotMG Valor | 2022-07-01 | **21** | ZAYIF | 1 | | — |
 | [gabz0r/ChiefCraft](https://github.com/gabz0r/ChiefCraft) | Minecraft Clientless tool | 2013-06-12 | **20** | ZAYIF | 1 | | — |
 | [0xhandle/gmrgame-clientless](https://github.com/0xhandle/gmrgame-clientless) | GmrGame Clientless | 2026-10-19 | **19** | ZAYIF | 0 | | — |
@@ -2644,23 +2385,17 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [0xhandle/sexyko-clientless](https://github.com/0xhandle/sexyko-clientless) | SexyKo Clientless | 2026-10-19 | **19** | ZAYIF | 0 | | — |
 | [Harijith-R/Apache-Guacamole](https://github.com/Harijith-R/Apache-Guacamole) | Apache Guacamole is a clientless remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH. We call it clientless because no plugi | 2022-05-24 | **19** | ZAYIF | 0 | | — |
 | [TedAlden/clientless-chat](https://github.com/TedAlden/clientless-chat) | A multi-user chat server using a custom TCP chat protocol. Connect using any generic TCP client such as Netcat. Written with Node.js. | 2024-10-19 | **19** | ZAYIF | 0 | | — |
-| [UkiOnna/ClientLesson](https://github.com/UkiOnna/ClientLesson) |  | 2018-05-29 | **19** | ZAYIF | 0 | | — |
 | [amannn/clientless-graphql](https://github.com/amannn/clientless-graphql) |  | 2024-04-05 | **19** | ZAYIF | 0 | | — |
 | [aulicksah/ASA-Clientless-VPN](https://github.com/aulicksah/ASA-Clientless-VPN) | Computer Networks Project | 2019-06-08 | **19** | ZAYIF | 0 | | — |
 | [beejay32002/CLIENTLESS-SSL-WEB-VPN-CONFIGURATION](https://github.com/beejay32002/CLIENTLESS-SSL-WEB-VPN-CONFIGURATION) | CONFIGURED CLIENTLESS SSL WEB VPN | 2025-03-16 | **19** | ZAYIF | 0 | | — |
-| [bigamist7/Cenario-de-Seguranca-de-Rede-Cisco-Packet-Tracer](https://github.com/bigamist7/Cenario-de-Seguranca-de-Rede-Cisco-Packet-Tracer) | Projeto de laboratório de segurança de redes, implementado em Cisco Packet Tracer, numa topologia hub-and-spoke com firewall ASA, SSL Clientless VPN e | 2026-06-19 | **19** | ZAYIF | 0 | | — |
-| [cairnzoid/clientlesstest](https://github.com/cairnzoid/clientlesstest) | for github pages test | 2026-04-02 | **19** | ZAYIF | 0 | | — |
 | [cjchand/sensu-clientless-demo](https://github.com/cjchand/sensu-clientless-demo) |  | 2018-08-19 | **19** | ZAYIF | 0 | | — |
 | [dot1991/clientless](https://github.com/dot1991/clientless) | headless client for RotMG valor | 2021-04-29 | **19** | ZAYIF | 0 | | — |
 | [filipecastanheira-rgb/packet-tracer-vpn-asa-lab](https://github.com/filipecastanheira-rgb/packet-tracer-vpn-asa-lab) | Corporate Network with IPsec Site-to-Site VPN, SSL Clientless VPN, Cisco ASA 5506-X and Layer 2 Security - Cisco Packet Tracer | 2026-06-19 | **19** | ZAYIF | 0 | | — |
 | [hawkeye116477/playnite-amazon-clientless-plugin](https://github.com/hawkeye116477/playnite-amazon-clientless-plugin) | Amazon Games clientless library integration for Playnite 11+. | 2026-11-21 | **19** | ZAYIF | 0 | | — |
-| [karshann/clientless_nos](https://github.com/karshann/clientless_nos) |  | 2020-10-18 | **19** | ZAYIF | 0 | | — |
-| [michel405/Metin2Clientless-test](https://github.com/michel405/Metin2Clientless-test) |  | 2026-03-06 | **19** | ZAYIF | 0 | | — |
 | [perlancar/perl-Complete-Riap-Clientless](https://github.com/perlancar/perl-Complete-Riap-Clientless) |  | 2021-08-02 | **19** | ZAYIF | 0 | | — |
 | [phodal/clientless](https://github.com/phodal/clientless) |  | 2018-03-27 | **19** | ZAYIF | 0 | | — |
 | [rajmaskey/clientless-screenshare](https://github.com/rajmaskey/clientless-screenshare) | used v0 | 2025-09-28 | **19** | ZAYIF | 0 | | — |
 | [robertcarr/clientless.io](https://github.com/robertcarr/clientless.io) |  | 2020-05-20 | **19** | ZAYIF | 0 | | — |
-| [roseclientless-pixel/ClientlessMarketPilot](https://github.com/roseclientless-pixel/ClientlessMarketPilot) |  | 2026-05-07 | **19** | ZAYIF | 0 | | — |
 | [wedbolis15/CLIENTLESS-SSL-VPN-CONFIGURATION](https://github.com/wedbolis15/CLIENTLESS-SSL-VPN-CONFIGURATION) | CLIENTLESS SSL VPN CONFIGURATION WITH THE COMMAND | 2025-03-15 | **19** | ZAYIF | 0 | | — |
 | [abderem/demo-portal](https://github.com/abderem/demo-portal) | Lab web app for testing Netskope clientless (Browser Access): cross-host links, path-based load balancer, upload and download tests | 2026-11-30 | **18** | ZAYIF | 0 | | — |
 | [minused/TLast](https://github.com/minused/TLast) | Ferramenta para controlar múltiplas contas simultaneamente (clientless) no jogo Habbo Hotel (versão minificada). | 2021-03-23 | **18** | ZAYIF | 0 | | — |
@@ -2720,8 +2455,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [Hopson97/IAS-Computer](https://github.com/Hopson97/IAS-Computer) | Implementation of an 8-bit IAS Computer with custom opcodes | 2022-06-18 | **17** | ZAYIF | 7 | | — |
-| [Lemonilla/ExOp](https://github.com/Lemonilla/ExOp) | Extended Opcodes for PSOBB Quests | 2018-01-02 | **15** | ZAYIF | 1 | | — |
 | [BDonohue/MIPSOpcodeQuiz](https://github.com/BDonohue/MIPSOpcodeQuiz) | Randomly generates Opcode, quizzes user to decode it | 2017-05-25 | **13** | ZAYIF | 0 | | — |
 
 ## TERİM:ac-oss|indie
@@ -2763,8 +2496,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [silentcloud/routerDownloadDoc](https://github.com/silentcloud/routerDownloadDoc) | 无线路由器脱机下载文档 | 2013-06-19 | **17** | ZAYIF | 4 | | — |
-| [lingyun304/imageshow](https://github.com/lingyun304/imageshow) | PromptMedia 是一款专为 ComfyUI、AI 艺术创作者及 AIGC 爱好者打造的本地多媒体分类展示、视频生成与播放控制台。既支持脱机扫描本地文件夹、实时解析 PNG/WebP 图像与视频元数据中的生成参数，又内置了对接阿里云 DashScope (HappyHorse / 通义万相 W | 2026-09-15 | **15** | ZAYIF | 2 | | — |
 
 ## TERİM:topic:esp|popular
 
@@ -2823,7 +2554,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 |------|----------|----------------|-----------|-------|--------|--------|
 | [Anonymous2/Clientless](https://github.com/Anonymous2/Clientless) | A World of Warcraft client emulator for Cataclysm 4.3.4 private servers based on TrinityCore. | 2015-02-24 | **50** | ORTA | 14 | | — |
 | [Orion07/clientless](https://github.com/Orion07/clientless) |  | 2018-05-23 | **27** | ZAYIF | 5 | | — |
-| [toddw123/RotMG_Clientless](https://github.com/toddw123/RotMG_Clientless) | Compatible with version X16.0.0 | 2017-08-02 | **27** | ZAYIF | 10 | | — |
 | [Nightprince/Clientless](https://github.com/Nightprince/Clientless) |  | 2024-02-10 | **20** | ZAYIF | 0 | | — |
 
 ## TERİM:mmo-bot|indie
@@ -2956,7 +2686,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [RomainM4/NosFarm](https://github.com/RomainM4/NosFarm) | NosFarm is a project I started to simplify and automate the management of multiple Nostale accounts in a clientless way. While development is now paus | 2025-05-21 | **45** | ORTA | 1 | | — |
 | [TaraJura/NostalePacketLogger](https://github.com/TaraJura/NostalePacketLogger) | Nostale BOT - support AI gameplay - exposed MCP for agents to play NosTale | 2026-11-29 | **41** | ORTA | 3 | | — |
 | [RomainM4/Nostale-Clientless-WebController](https://github.com/RomainM4/Nostale-Clientless-WebController) | Nostale Clientless WebController is an application built with .NET Core 8. The main objective is to offer a flexible and scalable way to interact with | 2026-09-12 | **33** | ZAYIF | 3 | | — |
-| [Roxeez/Moonlight](https://github.com/Roxeez/Moonlight) | Moonlight is made for easily create .NET application for NosTale using an easy to use API. | 2020-05-09 | **30** | ORTA | 12 | | — |
 | [hatz2/nosbazar](https://github.com/hatz2/nosbazar) | Online bazar search for the MMORPG Nostale | 2026-10-18 | **30** | ORTA | 10 | | — |
 | [noszanou/NosTale-ClientLess-NET](https://github.com/noszanou/NosTale-ClientLess-NET) | Simple ClientLess to connect in Private Nostale server who use NOS0575 Packet login | 2022-09-07 | **28** | ZAYIF | 0 | | — |
 
@@ -3462,11 +3191,9 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [kuchris/ff14net](https://github.com/kuchris/ff14net) | FF14 network packet experiments, plus tools that patch the ACT FFXIV plugin's opcodes and Deucalion for new Global game builds. | 2026-12-01 | **32** | ZAYIF | 0 | | — |
-| [MatiDragon-YT/NewCommands](https://github.com/MatiDragon-YT/NewCommands) | NewCommands is a plug-in that adds more new CLEO Opcodes commands to the game GTAVC/GTA3/GTASA/GTALCS. | 2022-01-28 | **16** | ZAYIF | 1 | | — |
 | [Obscuretone/obscuretone-test-rom](https://github.com/Obscuretone/obscuretone-test-rom) | Self-checking Game Boy diagnostic ROMs with opcode coverage, subsystem probes, and structured serial progress. | 2026-11-13 | **16** | ZAYIF | 0 | | — |
 | [Kaiskii/v95-sendopcode-parser-rs](https://github.com/Kaiskii/v95-sendopcode-parser-rs) | v95 Mushroom Game SendOpcode Parser. --opcode <i32/0xh> | 2024-11-30 | **15** | ZAYIF | 0 | | — |
 | [Pnatehc13/Java-Gameboy-Emulator](https://github.com/Pnatehc13/Java-Gameboy-Emulator) | Game Boy emulator core implemented from scratch in Java. Partial CPU, memory, and opcode support completed in a solo project spanning 6 days. A deep d | 2025-08-08 | **15** | ZAYIF | 1 | | — |
-| [demohanraj/gameboy-rom-tool](https://github.com/demohanraj/gameboy-rom-tool) | C++20 Game Boy ROM static analysis workbench: bank-aware disassembly, reachability, CFGs, cross references, memory analysis, and opcode-level IR. | 2026-10-17 | **13** | ZAYIF | 0 | | — |
 | [monti-python/assembly-arcade](https://github.com/monti-python/assembly-arcade) | OPCODE — an interactive x86 and ARM assembly learning game with live CPU stepping, missions, hints, and saved progress. | 2026-10-23 | **13** | ZAYIF | 0 | | — |
 
 ## CODE:xigncode bypass
@@ -3507,7 +3234,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [Autarch-s/Metin2-Clientless-Bot](https://github.com/Autarch-s/Metin2-Clientless-Bot) |  | 2021-06-08 | **35** | ZAYIF | 0 | | — |
 | [hatz2/nosbazar](https://github.com/hatz2/nosbazar) | Online bazar search for the MMORPG Nostale | 2026-10-18 | **30** | ORTA | 10 | | — |
 | [Orion07/clientless](https://github.com/Orion07/clientless) |  | 2018-05-23 | **27** | ZAYIF | 5 | | — |
-| [toddw123/RotMG_Clientless](https://github.com/toddw123/RotMG_Clientless) | Compatible with version X16.0.0 | 2017-08-02 | **27** | ZAYIF | 10 | | — |
 | [Nightprince/Clientless](https://github.com/Nightprince/Clientless) |  | 2024-02-10 | **20** | ZAYIF | 0 | | — |
 
 ## EverQuest 2
@@ -3646,7 +3372,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | [Xijezu/XChat](https://github.com/Xijezu/XChat) | A simple clientless chat emulator for rappelz. | 2016-02-12 | **21** | ZAYIF | 2 | | — |
 | [bauxogeno/guacamole-arm64](https://github.com/bauxogeno/guacamole-arm64) | Apache Guacamole is a clientless remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH.  We call it clientless because no plug | 2022-06-07 | **21** | ZAYIF | 2 | | — |
 | [cybliminal/clientless-vpn-port-scanner](https://github.com/cybliminal/clientless-vpn-port-scanner) |  | 2026-06-20 | **21** | ZAYIF | 2 | | — |
-| [louhisuo/docker-freac](https://github.com/louhisuo/docker-freac) | Experimental docker container for free audio converter and CD ripper (fre:ac). Based on fre:ac appimage ('enzo1982/freac' i.e. https://www.freac.org)  | 2020-03-25 | **20** | ZAYIF | 2 | | — |
 
 ## TERİM:spoofer|s800..100000
 
@@ -3682,11 +3407,8 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [WTFAcademy/WTF-EVM-Opcodes](https://github.com/WTFAcademy/WTF-EVM-Opcodes) | Minimal tutorials for EVM Opcodes, building minimal evm in python from scratch. 以太坊的Opcodes（操作码）极简教程，使用python从零搭建EVM。 | 2026-11-24 | **42** | ORTA | 170 | | — |
 | [karashiiro/FFXIVOpcodes](https://github.com/karashiiro/FFXIVOpcodes) | Opcode repository for FFXIV. | 2026-12-02 | **42** | ORTA | 169 | | — |
-| [fsmosca/chess-artist](https://github.com/fsmosca/chess-artist) | A python script that can annotate chess games in pgn file with static evaluation or search score of an engine, can annotate an epd file with acd, acs, | 2023-01-23 | **32** | ORTA | 76 | | — |
 | [danirod/chip8](https://github.com/danirod/chip8) | A multiplatform CHIP-8 emulator done in SDL 2. Implements all the opcodes for CHIP and SCHIP specifications. | 2022-06-23 | **30** | ORTA | 57 | | — |
-| [mszula/wacki](https://github.com/mszula/wacki) | A from-scratch C/SDL2 reimplementation of Wacki: Kosmiczna rozgrywka (1998), a cult Polish point-and-click adventure. Reverse-engineered opcode-by-opc | 2026-09-23 | **30** | ORTA | 55 | | — |
 | [Meowmycks/etwunhook](https://github.com/Meowmycks/etwunhook) | Simple ETW unhook PoC. Overwrites NtTraceEvent opcode to disable ETW at Nt-function level. | 2024-02-29 | **27** | ZAYIF | 57 | | — |
 
 ## TERİM:topic:anticheat|popular
@@ -3703,8 +3425,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [GreenDamTan/Unreal.FGO](https://github.com/GreenDamTan/Unreal.FGO) | bilibili FGO 脱机系统 | 2018-03-29 | **23** | ZAYIF | 26 | | — |
-| [CrackerCat/FridaInject](https://github.com/CrackerCat/FridaInject) | fridainject重新封装 frida脱机脚本 frida-rpc frida无需usb frida-sekiro结合使用 | 2021-01-05 | **21** | ZAYIF | 21 | | — |
 
 ## TERİM:gameha
 
@@ -3835,7 +3555,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [GreenDamTan/Unreal.FGO](https://github.com/GreenDamTan/Unreal.FGO) | bilibili FGO 脱机系统 | 2018-03-29 | **23** | ZAYIF | 26 | | — |
 
 ## ML:G:地下城与勇士
 
@@ -4340,7 +4059,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [CrackerCat/FridaInject](https://github.com/CrackerCat/FridaInject) | fridainject重新封装 frida脱机脚本 frida-rpc frida无需usb frida-sekiro结合使用 | 2021-01-05 | **21** | ZAYIF | 21 | | — |
 
 ## Spiral Knights
 
@@ -4367,7 +4085,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [djrtwo/evm-opcode-gas-costs](https://github.com/djrtwo/evm-opcode-gas-costs) | Gas Costs from Ethereum Yellow Paper | 2022-01-02 | **43** | ORTA | 439 | | — |
-| [raskolnikov90/Beatrice.py](https://github.com/raskolnikov90/Beatrice.py) | Modify machine code in binaries with alternative x64 assembly opcodes for AV evasion | 2026-09-11 | **43** | ORTA | 270 | | — |
 
 ## TERİM:wallhack|s10..49
 
@@ -4524,7 +4241,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [mszula/wacki](https://github.com/mszula/wacki) | A from-scratch C/SDL2 reimplementation of Wacki: Kosmiczna rozgrywka (1998), a cult Polish point-and-click adventure. Reverse-engineered opcode-by-opc | 2026-09-23 | **30** | ORTA | 55 | | — |
 
 ## Cronous
 
@@ -5080,7 +4796,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [fjaros/wowchat](https://github.com/fjaros/wowchat) | WoWChat is a clientless Discord integration chat bot for old versions of World of Warcraft. | 2025-11-30 | **47** | ORTA | 156 | | — |
-| [pingequalab/5ghost-wifi-lab](https://github.com/pingequalab/5ghost-wifi-lab) | Dual-band 2.4/5 GHz Wi-Fi research tool for the Flipper Zero, built on the Realtek RTL8720DN (BW16). Native Flipper app + preloaded board: 5 GHz scan, | 2026-12-05 | **39** | ORTA | 87 | | — |
 | [xAranaktu/FIFASquadFileDownloader](https://github.com/xAranaktu/FIFASquadFileDownloader) | Clientless squadfile downloader | 2026-09-18 | **38** | ORTA | 105 | | — |
 
 ## TERİM:game-cheat
@@ -5169,7 +4884,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [guranshdeol/guac-portal](https://github.com/guranshdeol/guac-portal) | Reproducible, self-hosted Apache Guacamole portal for clientless SSH/RDP/VNC access from a single browser tab — Docker Compose, HTTPS, and a custom la | 2026-06-26 | **21** | ZAYIF | 0 | | — |
-| [schnoog/php_github_updater](https://github.com/schnoog/php_github_updater) | A small script with the aim to update a local php app installation from GitHub without any Releases (file by file) | 2021-12-22 | **21** | ZAYIF | 0 | | — |
 
 ## Tian Ya Yue Dao (天刀)
 
@@ -5445,7 +5159,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [pingequalab/5ghost-wifi-lab](https://github.com/pingequalab/5ghost-wifi-lab) | Dual-band 2.4/5 GHz Wi-Fi research tool for the Flipper Zero, built on the Realtek RTL8720DN (BW16). Native Flipper app + preloaded board: 5 GHz scan, | 2026-12-05 | **39** | ORTA | 87 | | — |
 | [xAranaktu/FIFASquadFileDownloader](https://github.com/xAranaktu/FIFASquadFileDownloader) | Clientless squadfile downloader | 2026-09-18 | **38** | ORTA | 105 | | — |
 
 ## TERİM:game-cheat|indi
@@ -5472,7 +5185,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [duneanalytics/evm.codes](https://github.com/duneanalytics/evm.codes) | Source for evm.codes an Ethereum Virtual Machine Opcodes Interactive Reference | 2026-11-24 | **46** | ORTA | 833 | | — |
 | [winfunc/opcode](https://github.com/winfunc/opcode) | A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more | 2026-11-06 | **46** | ORTA | 22492 | | — |
 
 ## TERİM:pattern scan|s800..100000
@@ -6706,7 +6418,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
 | [fjaros/wowchat](https://github.com/fjaros/wowchat) | WoWChat is a clientless Discord integration chat bot for old versions of World of Warcraft. | 2025-11-30 | **47** | ORTA | 156 | | — |
-| [PawseySC/vScheduler](https://github.com/PawseySC/vScheduler) | vScheduler is an open-source Python-based scheduler for managing remote visualization sessions in HPC environments. It offers a modular backend for ef | 2026-12-01 | **21** | ZAYIF | 3 | | — |
 
 ## TERİM:clientles
 
@@ -8091,7 +7802,6 @@ Oyun bölümü: 1725 · Depo satırı: 4479
 
 | Repo | Açıklama | Son Güncelleme | Güç Puanı | Sınıf | Yıldız | Lisans |
 |------|----------|----------------|-----------|-------|--------|--------|
-| [sroviet/UnknownClientless](https://github.com/sroviet/UnknownClientless) |  | 2025-08-10 | **19** | ZAYIF | 0 | | — |
 
 ## TERİM:ct
 

@@ -613,3 +613,41 @@ secici + modal kategori filtresi, (3) MD'leri kategori bazli dosyalara ayir.
 ### Durum
 - Dongu: analyzed 130432/183.024 | kalan 52592 — loop + auto-push canli
 - v1.8 paketler download/'ta
+
+## Oturum 27e (2026-12-10 00:20) — SINIFLANDIRMA DOGRULUK KOK DUZELTMESI
+
+**Kullanici tespiti (dogruydu):** 'Clashofroyal-source' gibi repolar RCE diye etiketlenmisti;
+'source' icindeki 'rce' harfleri substring eslesmesinden geliyordu. Uc kirlilik kaynagi bulundu:
+
+### 1) classify() kok duzeltmesi (build_uim_data.py)
+- ESKI: saf substring — 'source'→rce, 'debug'→bug, 'response'→esp, 'pocket'→poc,
+  'hackathon'→hack, 'combination'→combo, 'open-souRCE EXploit'→'rce exploit'...
+- YENI: ASCII terim → \b kelime-siniri regex; CJK terim → contains (\b CJK'de calismaz)
+- found_via alandi classfy girdisinden CIKARILDI: 'rce' diye aranan repoya sorgunun
+  kendisi geri besleniyordu (arama-sorgusu kalintisi)
+- keywords alani: degerin tamami kategori adiysa (eski etiket kalintisi: ['privateserver','rce'])
+  atlanir; gercek topic'ler korunur (dongusel etiketleme kapandi)
+- privateserver semantik: bare 'source'/'root'/'retro'/'emulator' cikarildi → 'server source',
+  'server files', 'private server' ozgul ifadeleri
+
+### 2) Sonuclar (once → simdi)
+| kategori | once | simdi |
+|---|---|---|
+| rce | 8327 | **197** (kalanlarin tamami gercek PoC: Log4j, PHPMailer, Shellshock...) |
+| privateserver | 13757 | 4392 |
+| cheat | 16339 | 11755 |
+| speed/esp | 4334 | 1415 |
+| bug | 869 | 234 |
+| account | 671 | 328 |
+- 'source' gecen RCE etiketli: 0 (kullanici ornegi COZULDU)
+- MD kategori dosyalari yeniden uretildi; rce.md 11207 → 226 satira dustu
+
+### 3) Sandbox recycle kayiplari geri kazanildi
+- repo_collection_ai/ tamamen silinmisti → GitHub'dan geri klonlandi (bd533a1+)
+- scripts/gh_loop_sqlite.py silinmisti → /tmp kopyasindan geri alindi
+- tools_bin/mingw include'lari eksikti → Zig any-windows-any setinden onarildi
+- loop.db /tmp kopyasiyla dogrulandi (130.472 analyzed ayni)
+
+### 4) Durum
+- 566 oyun / 183.024 repo / 133.728 eslesme; loop 52.893 pending, restart edildi
+- UIManager v1.8.1 (linux+win) download/ altinda
