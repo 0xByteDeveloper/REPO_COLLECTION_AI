@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 12:14:49)
+## Şu anki durum  (güncelleme: 2026-12-10 15:47:26)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 22285 / 60.676 |
+| İşlenen repo | 22397 / 60.676 |
 | Seçim penceresi | 24000 (bu zincir koşusu) |
-| Bulgulu repo | 8281 |
+| Bulgulu repo | 8325 |
 | Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 98.5 MB (%80 disk kuralı) |
+| Korunan kaynak | 110.6 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | DimaReverse/vorthyx |
-| Son koşu zamanı | 2026-12-10 12:14:48 |
+| Son repo | danirod/chip8 |
+| Son koşu zamanı | 2026-12-10 15:47:23 |
 
 ## Zincir
 
