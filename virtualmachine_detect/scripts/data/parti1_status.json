@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 18000, "processed_new": 2000, "errors": 4, "repos_with_findings": 970, "done_total": 18000, "kept_bytes": 13552536, "keep_budget": 3588325376, "last_repo": "jonomango/nohv", "ts": 1796868080.6068525}
+{"parti": 1, "selected": 20000, "processed_new": 37, "errors": 0, "repos_with_findings": 21, "done_total": 18037, "kept_bytes": 0, "keep_budget": 3433083699, "last_repo": "nccgroup/DetectWindowsCopyOnWriteForAPI", "ts": 1796868214.7710233}

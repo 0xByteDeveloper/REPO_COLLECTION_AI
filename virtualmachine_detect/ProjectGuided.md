@@ -107,8 +107,9 @@ Somut mekaniği (önceki oturumların kanıtlanmış boru hattı aynen kullanıl
 | 6 | 10001-12000 | **BİTTİ** (bu oturumun 4. partı — 4-PART EMRİ KARŞILANDI; Parti 7 kendiliğinden başladı 22:59) | ~2050 işlenen; **780 bulgulu** (zengin dilim: xmduke/GameShield 7, hypnguyen1209 7, OverlordDev/ryzen-hypervisor 7, community.vmware 6...); kümülatif bulgulu 3995; imzalar: registry 69 + files 61 + disk 61 + mac 15 + wmi 36; zincir derleme+test yeniden sağlıklı (wall2 dahil, 0 hata) | 2026-12-10 |
 | 7 | 12001-14000 | **BİTTİ** (zincirin 5. partı bu oturumda; Parti 8 başladı 00:09) | ~2000 işlenen; **941 bulgulu**; kümülatif bulgulu 4923; imzalar: registry 74 + files 63 + disk 72 + mac 19 + wmi 38 | 2026-12-10 |
 | 8 | 14001-16000 | **BİTTİ** (bu oturumun 6. partı; Parti 9 başladı 00:57) | ~2000 işlenen; kümülatif bulgulu **5247**; imzalar: registry 75 + files 63 + disk 74 + mac 20 + wmi 38 | 2026-12-10 |
-| 9 | 16001-18000 | **KOŞUYOR** (otomatik zincir — oturum kapanmaz) | — | 2026-12-10 |
-| 10..N | kalan dilimler | parti_loop.sh otomatik zincirler (hedef 60.676/60.676) | — | — |
+| 9 | 16001-18000 | **BİTTİ** (bu oturumun 7. partı — ZENGİN dilim; Parti 10 başladı 02:02) | ~2000 işlenen; **+970 bulgulu** (kümülatif **6217**); imzalar: registry 80 + files 65 + disk 83 + mac 22 + wmi 44 | 2026-12-10 |
+| 10 | 18001-20000 | **KOŞUYOR** (otomatik zincir — oturum kapanmaz) | — | 2026-12-10 |
+| 11..N | kalan dilimler | parti_loop.sh otomatik zincirler (hedef 60.676/60.676) | — | — |
 
 *(Bu tablo döngü ilerledikçe doldurulur — ProjectGuided.md aynı zamanda ilerleme defteridir.
 Her partiden sonra buraya bir satır + "öğrenilenler" özeti yazılır.)*
