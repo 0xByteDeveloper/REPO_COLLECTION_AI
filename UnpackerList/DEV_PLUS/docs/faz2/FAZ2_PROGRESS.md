@@ -1,11 +1,11 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-10 01:32:03 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 01:42:17 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
-- **Taranan repo:** 8,610 / 70,864 (%12.2)
-- **Bekleyen:** 62,159
+- **Taranan repo:** 8,692 / 70,864 (%12.3)
+- **Bekleyen:** 62,077
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2201 | 3104 | 11 | — | 🔄 koşuyor |
+| P03 | D4-A | 2283 | 3022 | 11 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -41,16 +41,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 15: inen=80/82 (dl:9s ex:54s tara:1376s) | part-toplam: done=1227 empty=0 fail=3 | 4972s`
 - `[P03] dalga 16: inen=82/82 (dl:15s ex:72s tara:1287s) | part-toplam: done=1309 empty=0 fail=3 | 6355s`
+- `[P03] dalga 17: inen=82/82 (dl:10s ex:76s tara:1588s) | part-toplam: done=1391 empty=0 fail=3 | 8038s`
 
 ## Push döngüsü
 
-- ` virtualmachine_detect/PROGRESS.md                  |  12 +-`
-- ` virtualmachine_detect/scripts/data/parti1_done.txt | 316 +++++++++++++`
-- ` .../scripts/data/parti1_status.json                |   2 +-`
-- ` 9 files changed, 892 insertions(+), 69 deletions(-)`
-- ` create mode 100644 SlotGames/SlotGames.md`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt |  348 ++`
+- ` .../scripts/data/parti1_status.json                |    2 +-`
+- ` 17 files changed, 3764 insertions(+), 947 deletions(-)`
+- ` create mode 100644 multiclient_guard/ANALYSIS/batch7_stats.md`
+- ` create mode 100644 multiclient_guard/DEV/screenshots/ozet_testler.png`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
