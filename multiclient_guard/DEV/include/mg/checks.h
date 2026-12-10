@@ -24,6 +24,20 @@ VmVerdict detectVirtualMachine(Registry& reg);
 struct AdVerdict { bool debugger; int hits; int total; std::string summary; };
 AdVerdict detectDebugger(Registry& reg);
 
+// ============================== DERİN ANTICHEAT (oturum-9) ==================
+// Kaynak: al-khaser(55 teknik) MNS-System(54) keyauth(51) CloudCrucible(50)
+// madenciliği — ANALYSIS/algorithm_library.json. 19 vektör: LFH, ForceFlags,
+// KUSER_SHARED_DATA, TrapFlag(VEH+TF), NtYieldExecution, ProcessJob,
+// SeDebugPrivilege, handle koruma, WUDF, WriteWatch, NtQueryObject,
+// ModuleBounds hook, PAGE_GUARD, AntiDump, NtSystemDebugControl, UEF, Wine,
+// VirtualPC CPUID, HyperV enlightenments.
+struct DeepVerdict {
+    int  hits, total, score;
+    bool job, debugger;
+    std::string summary;
+};
+DeepVerdict detectDeepAnticheat(Registry& reg);
+
 // ============================== HOOK TARAMASI (batch-8 beslemesi) ===========
 // Aileler: function_hooking(278) iat_patch(1112) unhooking(173)
 //          memory_write_patch(56) — inline hook, hotpatch, IAT yonlendirme,

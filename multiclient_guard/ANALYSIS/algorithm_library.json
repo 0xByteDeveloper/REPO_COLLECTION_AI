@@ -1,0 +1,121 @@
+{
+ "generated": "2026-12-10 15:57",
+ "repos_mined": 30,
+ "algorithms": {
+  "lfh_front_end_heap": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "page_guard_breakpoint": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "module_bounds_hook": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "ntquery_object_dbg": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "sank20144/MNS-System"
+  ],
+  "kernel_debugger": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "nt_yield_execution": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "hsheric0210/AntiDebug.NET",
+   "sank20144/MNS-System"
+  ],
+  "process_job_object": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "sank20144/MNS-System"
+  ],
+  "software_bp_scan": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "handle_protection": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "trap_flag_step": [
+   "ayoubfaouzi/al-khaser",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "wudf_debugger": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "write_watch": [
+   "ayoubfaouzi/al-khaser",
+   "fengjixuchui/khaleesi",
+   "sank20144/MNS-System"
+  ],
+  "anti_disasm": [
+   "ayoubfaouzi/al-khaser",
+   "sank20144/MNS-System"
+  ],
+  "anti_dump_erase": [
+   "ayoubfaouzi/al-khaser",
+   "lhaasper/EternitySpooferSIGNED",
+   "sank20144/MNS-System"
+  ],
+  "parallels_detect": [
+   "ayoubfaouzi/al-khaser",
+   "sank20144/MNS-System"
+  ],
+  "qemu_detect": [
+   "ayoubfaouzi/al-khaser",
+   "sank20144/MNS-System"
+  ],
+  "virtualpc_detect": [
+   "ayoubfaouzi/al-khaser",
+   "sank20144/MNS-System"
+  ],
+  "xen_detect": [
+   "ayoubfaouzi/al-khaser",
+   "sank20144/MNS-System"
+  ],
+  "injection_ctr": [
+   "ayoubfaouzi/al-khaser",
+   "sank20144/MNS-System"
+  ],
+  "timing_attacks": [
+   "123456789zws/GenericGameDetourAPIHook",
+   "ayoubfaouzi/al-khaser",
+   "hsheric0210/AntiDebug.NET",
+   "pinopostino/conan-tool",
+   "sank20144/MNS-System"
+  ],
+  "hyperv_detect": [
+   "Cr4sh/s6_pcie_microblaze",
+   "Roadmvn/C-Full-Offensive-Course",
+   "xhscfq/UnrealVTDbg"
+  ],
+  "vmware_backdoor": [
+   "vmware/open-vm-tools"
+  ],
+  "wine_detect": [
+   "IAmForeverAloneToo/malware-analysis"
+  ]
+ }
+}

@@ -263,6 +263,10 @@ PEInfo parsePE(const std::string& path) {
         scanBytes(s, "vmport:0x5658imm", {0xBA, 0x58, 0x56}, 4);          // mov dx/edx, 5658h
         scanBytes(s, "vmport:0x5658imm32", {0xB8, 0x58, 0x56, 0x00, 0x00}, 4);  // mov eax,5658h
         scanBytes(s, "peb:gs60", {0x65, 0x48, 0x8B, 0x04, 0x25, 0x60, 0x00, 0x00, 0x00}, 4);
+        // ---- anti_disasm tuzaklari (al-khaser/MNS-System madenciligi) ----
+        scanBytes(s, "anti_disasm:opaque-jz/jnz", {0x74, 0x02, 0x75, 0x02}, 6);  // her-zaman-gerçek dal
+        scanBytes(s, "anti_disasm:jmp-self", {0xEB, 0xFE}, 4);                    // sonsuz dongu (kilit)
+        scanBytes(s, "anti_disasm:jmp-short-chain", {0xEB, 0x02, 0xEB, 0x02}, 4); // parça-parça zıplama
         // SIDT/SGDT/SLDT/STR: 0F 01/0F 00 + modrm(reg alanı 0 veya 1)
         size_t base = s.rawPtr, end = s.rawPtr + s.rawSize;
         if (end > b.size()) end = b.size();

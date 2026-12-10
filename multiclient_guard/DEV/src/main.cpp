@@ -93,6 +93,9 @@ int main(int argc, char** argv) {
         // 2d) Enjeksiyon: yabancı thread / bilinmeyen modül / pencere taraması
         InjVerdict inj = checkInjection(reg);
         printf("[B4] ENJEKSIYON GUARD -> %s\n", inj.summary.c_str());
+        // 2e) Derin anticheat — algoritma madenciliği beslemesi (al-khaser + top repolar)
+        DeepVerdict dp = detectDeepAnticheat(reg);
+        printf("[B5] DERIN ANTICHEAT -> %s\n", dp.summary.c_str());
         // 3) HWID
         HwidResult hw = computeHwid(reg);
         // 4) Multiclient engelleyici
@@ -110,6 +113,7 @@ int main(int argc, char** argv) {
         printCategory(reg, "hk", "HOOK / IAT / BÜTÜNLÜK METRIKLERI (batch-8)");
         printCategory(reg, "env", "ORTAM / EBEVEYN / OTURUM METRIKLERI");
         printCategory(reg, "inj", "ENJEKSIYON / PENCERE METRIKLERI");
+        printCategory(reg, "dp", "DERIN ANTICHEAT METRIKLERI (al-khaser madenciligi)");
         printCategory(reg, "hw", "HWID METRIKLERI");
         printCategory(reg, "mc", "MULTICLIENT ENGELLEYICI METRIKLERI");
 
@@ -123,6 +127,8 @@ int main(int argc, char** argv) {
                en.parentName.c_str(), en.sameExe, en.sessions);
         printf(" Enjeksiyon  : %s (yabanci_thread=%d bilinmeyen_modul=%d)\n",
                inj.injected ? "TESPIT EDILDI" : "temiz", inj.foreignThreads, inj.unknownMods);
+        printf(" DerinAnti   : %s (%d/%d vektor — LFH/KUSER/TF/NtYield/Job/Wine...)\n",
+               dp.debugger ? "DERIN IZ VAR" : "temiz", dp.hits, dp.total);
         printf(" HWID        : %.32s\n", hw.composite.c_str());
         printf(" Instance    : %s (gorulen=%d)\n",
                mc.decision == McDecision::Blocked ? "ENGELLENDI (multiclient korumasi calisiyor)"
@@ -131,7 +137,8 @@ int main(int argc, char** argv) {
         logLine("SONUC: vm=" + std::string(vm.isVm ? "VM" : "host") + " dbg=" +
                  (ad.debugger ? "var" : "yok") + " hook=" +
                  (hk.hooked ? "var" : "yok") + " inj=" +
-                 (inj.injected ? "var" : "yok") + " mc=" +
+                 (inj.injected ? "var" : "yok") + " deep=" +
+                 (dp.debugger ? "var" : "yok") + " mc=" +
                  (mc.decision == McDecision::Blocked ? "BLOCKED" : "ALLOWED"));
         logClose();
         return (mc.decision == McDecision::Blocked) ? 2 : 0;
