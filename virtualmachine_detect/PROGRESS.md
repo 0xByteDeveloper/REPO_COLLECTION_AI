@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 16:07:37)
+## Şu anki durum  (güncelleme: 2026-12-10 16:17:43)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 22904 / 60.676 |
+| İşlenen repo | 23246 / 60.676 |
 | Seçim penceresi | 24000 (bu zincir koşusu) |
-| Bulgulu repo | 8592 |
+| Bulgulu repo | 8760 |
 | Hata (boş/silinmiş) | 5 |
 | Korunan kaynak | 113.2 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | matsud224/raspvisor |
-| Son koşu zamanı | 2026-12-10 16:07:36 |
+| Son repo | jmerelnyc/proxmox-mcp |
+| Son koşu zamanı | 2026-12-10 16:17:42 |
 
 ## Zincir
 

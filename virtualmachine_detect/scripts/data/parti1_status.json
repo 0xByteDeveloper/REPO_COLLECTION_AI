@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 24000, "processed_new": 1024, "errors": 5, "repos_with_findings": 507, "done_total": 23103, "kept_bytes": 5715399, "keep_budget": 6220378931, "last_repo": "muhac/vmware-macos-unlocker", "ts": 1796919211.8115566}
+{"parti": 1, "selected": 24000, "processed_new": 1167, "errors": 5, "repos_with_findings": 583, "done_total": 23246, "kept_bytes": 5715399, "keep_budget": 6220378931, "last_repo": "jmerelnyc/proxmox-mcp", "ts": 1796919462.0377164}
