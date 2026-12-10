@@ -185,7 +185,7 @@
    "friendly-challenge",
    "frc-captcha"
   ],
-  "evidence_repos": 65,
+  "evidence_repos": 66,
   "example_repos": [
    "seleniumbase/SeleniumBase",
    "pk910/PoWFaucet",
@@ -226,7 +226,7 @@
    "dxsecurity",
    "r3f"
   ],
-  "evidence_repos": 886,
+  "evidence_repos": 892,
   "example_repos": [
    "WallBreaker2/op",
    "itwanger/PaiAgent",
@@ -241,7 +241,7 @@
    "bmak",
    "akamai"
   ],
-  "evidence_repos": 551,
+  "evidence_repos": 552,
   "example_repos": [
    "TencentCloud/tencentcloud-sdk-go",
    "dr-dumpling/PaperSearch",
@@ -283,7 +283,7 @@
    "yidun",
    "\u6613\u76fe"
   ],
-  "evidence_repos": 92,
+  "evidence_repos": 93,
   "example_repos": [
    "WalnutBai/lx-lxwalnut-music-mobile",
    "dromara/ujcms",
@@ -352,7 +352,7 @@
    "geetest-v4",
    "gt4"
   ],
-  "evidence_repos": 908,
+  "evidence_repos": 917,
   "example_repos": [
    "78778443/xssplatform",
    "yeximm/Access_wechat_article",
@@ -422,7 +422,7 @@
    "captcha-generator",
    "captcha/gen"
   ],
-  "evidence_repos": 85,
+  "evidence_repos": 86,
   "example_repos": [
    "J-Rios/TLG_JoinCaptchaBot",
    "jineshfrancs/CaptchaImageView",
@@ -503,7 +503,7 @@
    "jigsaw",
    "\u6ed1\u5757"
   ],
-  "evidence_repos": 1981,
+  "evidence_repos": 1982,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
