@@ -238,6 +238,42 @@ ShellLayout guestfix_build_regshell(uint32_t ssnOpenKey, uint32_t ssnSetValueKey
                                     uint32_t ssnClose, const wchar_t* keyPath,
                                     const wchar_t* valueName, const wchar_t* valueData);
 
+// ------------------------------------------------------------------ D11-a: koşum provası
+// "Kabuğun canlı-VM doğrulaması (vmtoolsd vekilinde koşum)" — vekil koşum
+// provası: RIP-hijack'ten uyanan vmtoolsd thread'inin yerine geçen KOMUT-
+// SEVİYESİ yürütme. Katı mini-x64 yorumlayıcı (beyaz liste dışı yönerge = hata)
+// + sahte NT çekirdeği (SSN yakalama, kayıt defteri modeli). Tam taşınabilir.
+struct ShellRunCall {                 // tek Nt* çağrısının prova kaydı
+    uint32_t ssn = 0;
+    char     name[24] = {};           // "NtOpenKey" ...
+    char     keyPath[96] = {};        // UTF-16'dan çözülen (NtOpenKey/NtSetValueKey)
+    char     valueName[64] = {};
+    char     valueData[96] = {};
+    uint64_t arg1 = 0, arg2 = 0;      // r10/rcx, rdx
+    uint64_t arg5 = 0, arg6 = 0;     // veri işaretçisi + uzunluk (NtSetValueKey)
+};
+
+struct ShellRunReport {               // koşum provası sonuç raporu
+    bool     ok = false;              // tam kanıt: dönüş + parite + callee-saved
+    int      nCalls = 0;              // Nt* çağrı sayısı (beklenen: 3; hata yolunda 1)
+    ShellRunCall calls[8] = {};
+    char     keyPath[96] = {};        // sahte kayıt defterine işlenen: yol
+    char     valueName[64] = {};
+    char     valueData[96] = {};
+    uint32_t valueType = 0;           // REG_SZ(1) beklenir
+    uint64_t retTo = 0;               // kabuğun döndüğü adres (özgün çağıran)
+    uint64_t rspEntry = 0, rspExit = 0;
+    bool     parityOk = false;         // yığın paritesi (exit == entry + 8)
+    uint64_t rbx0 = 0, rbp0 = 0;     // callee-saved başlangıç (korunmalı)
+    bool     calleeSavedOk = false;
+    int      nSyscall = 0;             // 0F 05 sayısı
+    char     error[128] = {};
+};
+
+ShellRunReport shellrun_rehearse(const ShellLayout& shell, uint32_t ssnOpenKey,
+                                 uint32_t ssnSetValueKey, uint32_t ssnClose,
+                                 bool openKeyFails);
+
 // ------------------------------------------------------------------ konsol front-end
 // src/dispatch/realpc_main.cpp kullanır; Linux'ta kısıtlı komut seti kalır.
 int realpc_main(int argc, char** argv);

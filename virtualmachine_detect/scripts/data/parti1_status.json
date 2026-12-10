@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 24000, "processed_new": 320, "errors": 0, "repos_with_findings": 149, "done_total": 22399, "kept_bytes": 3191736, "keep_budget": 6220378931, "last_repo": "RicheyJang/RJFireWall", "ts": 1796917647.277246}
+{"parti": 1, "selected": 24000, "processed_new": 558, "errors": 4, "repos_with_findings": 279, "done_total": 22637, "kept_bytes": 4034574, "keep_budget": 6220378931, "last_repo": "nagy/qemu-mcp-server", "ts": 1796918249.7611198}

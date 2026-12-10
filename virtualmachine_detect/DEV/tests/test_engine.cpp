@@ -140,6 +140,53 @@ int main() {
             }
         }
         CHECK(jsOk, "Mod4-kabuk: NtOpenKey hatası → js ile temiz çıkış");
+
+        // ---- D11-a: KABUK KOŞUM PROVASI (vmtoolsd vekili senaryosu) ----
+        // Katı mini-x64 yorumlayıcı + sahte NT çekirdeği: kabuğu KOMUT-SEVİYESİ
+        // yürütür — kanıt: çağrı sırası + UTF-16 argümanlar + özgün dönüş + parite.
+        const uint32_t SSN_OPEN = 0x25, SSN_SVK = 0x117, SSN_CLOSE = 0x19;
+        auto R = vmd::realpc::shellrun_rehearse(S, SSN_OPEN, SSN_SVK, SSN_CLOSE, false);
+        CHECK(R.ok && R.error[0] == 0, "Mod4-kosum: kabuk temiz koştu (kanıt tamam)");
+        CHECK(R.nSyscall == 3 && R.nCalls == 3,
+              "Mod4-kosum: NtOpenKey→NtSetValueKey→NtClose sırası tamam");
+        CHECK(R.nCalls >= 1 && std::strcmp(R.calls[0].name, "NtOpenKey") == 0,
+              "Mod4-kosum: 1. çağrı NtOpenKey");
+        CHECK(R.nCalls >= 3 && std::strcmp(R.calls[1].name, "NtSetValueKey") == 0,
+              "Mod4-kosum: 2. çağrı NtSetValueKey");
+        CHECK(R.nCalls >= 3 && std::strcmp(R.calls[2].name, "NtClose") == 0,
+              "Mod4-kosum: 3. çağrı NtClose");
+        // UTF-16'dan çözülen argümanlar birebir (wchar→narrow dönüşümü manuel — MSVC/Linux ortak)
+        auto narrow = [](const wchar_t* w) {
+            std::string s;
+            for (size_t i = 0; w && w[i]; ++i) s.push_back((char)w[i]);
+            return s;
+        };
+        const std::string kp = narrow(kPath), vn = narrow(kName), vd = narrow(kData);
+        CHECK(std::string(R.keyPath) == kp,
+              "Mod4-kosum: kayıt yolu UTF-16'dan birebir çözüldü");
+        CHECK(std::string(R.valueName) == vn,
+              "Mod4-kosum: değer adı birebir çözüldü");
+        CHECK(std::string(R.valueData) == vd,
+              "Mod4-kosum: REG_SZ verisi birebir çözüldü");
+        CHECK(R.valueType == 1, "Mod4-kosum: değer türü REG_SZ(1)");
+        // yığın paritesi + callee-saved + özgün dönüş
+        CHECK(R.parityOk, "Mod4-kosum: yığın paritesi korundu (exit=entry+8)");
+        CHECK(R.calleeSavedOk, "Mod4-kosum: rbx/rbp callee-saved korundu");
+        CHECK(R.retTo == 0x140001234ull, "Mod4-kosum: ret = özgün çağıran dönüş adresi");
+
+        // hata yolu: sahte çekirdek NtOpenKey'te 0xC0000034 döndürür →
+        // kabuk js güvenlik dalıyla temiz çıkar (1 çağrı, yine parite tamam)
+        auto Rf = vmd::realpc::shellrun_rehearse(S, SSN_OPEN, SSN_SVK, SSN_CLOSE, true);
+        CHECK(Rf.nCalls == 1 && Rf.parityOk && Rf.retTo == 0x140001234ull,
+              "Mod4-kosum: NtOpenKey hatasında js dalı → temiz çıkış (geç-ölüm yok)");
+        CHECK(Rf.ok, "Mod4-kosum: hata yolunda da kanıt tamam (dönüş+parite+korunum)");
+
+        // katılık kanıtı: tek bayt bozulma → beyaz liste dışı yönerge = hata
+        vmd::realpc::ShellLayout bad = S;
+        bad.bytes[0] = 0x9B;   // push rbx (0x53) → bilinmeyen opcode (yasağımız)
+        auto Rb = vmd::realpc::shellrun_rehearse(bad, SSN_OPEN, SSN_SVK, SSN_CLOSE, false);
+        CHECK(!Rb.ok && Rb.error[0] != 0,
+              "Mod4-kosum: katı yorumlayıcı — bozuk bayt prova hatası verir");
     }
 
     std::printf("\nsonuç: %d hata | skor=%.3f karar=%s aile_kanıtı=%d\n",
