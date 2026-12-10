@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 20000, "processed_new": 90, "errors": 0, "repos_with_findings": 50, "done_total": 18090, "kept_bytes": 776351, "keep_budget": 3433083699, "last_repo": "Correia-jpv/fucking-open-source-mac-os-apps", "ts": 1796868316.6503356}
+{"parti": 1, "selected": 20000, "processed_new": 396, "errors": 1, "repos_with_findings": 194, "done_total": 18396, "kept_bytes": 3420814, "keep_budget": 3433083699, "last_repo": "luisdavim/termux-qemu-docker", "ts": 1796868920.368905}

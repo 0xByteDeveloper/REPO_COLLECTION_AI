@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 02:05:16)
+## Şu anki durum  (güncelleme: 2026-12-10 02:15:20)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 18088 / 60.676 |
+| İşlenen repo | 18395 / 60.676 |
 | Seçim penceresi | 20000 (bu zincir koşusu) |
-| Bulgulu repo | 6267 |
-| Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 88.8 MB (%80 disk kuralı) |
+| Bulgulu repo | 6410 |
+| Hata (boş/silinmiş) | 1 |
+| Korunan kaynak | 91.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | cyver-core/ultimate-pentest-tools-list |
-| Son koşu zamanı | 2026-12-10 02:05:13 |
+| Son repo | veertuinc/anklet |
+| Son koşu zamanı | 2026-12-10 02:15:18 |
 
 ## Zincir
 
