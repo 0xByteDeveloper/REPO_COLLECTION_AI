@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 22000, "processed_new": 93, "errors": 0, "repos_with_findings": 59, "done_total": 20093, "kept_bytes": 1492599, "keep_budget": 1244767846, "last_repo": "amimo/ollvm-breaker", "ts": 1796900406.7912312}
+{"parti": 1, "selected": 22000, "processed_new": 138, "errors": 0, "repos_with_findings": 81, "done_total": 20138, "kept_bytes": 1503514, "keep_budget": 1244767846, "last_repo": "ckane/CS7038-Malware-Analysis", "ts": 1796900506.652585}

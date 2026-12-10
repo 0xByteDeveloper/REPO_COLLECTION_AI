@@ -783,6 +783,59 @@ RamPatchReport rampatch_smbios_type1(const std::string& manufacturer,
     return rep;
 }
 
+// ============================================================ rampatch v2 (D10-1b)
+// Kovan dize yaması (brif Katman-2: "volatile hive sayfaları (regf/CM_KEY_NODE)"):
+// RAM'deki kayıt-kovan sayfalarında VE her yerde (WMI önbelleği, dize havuzları)
+// UTF-16LE VMware dizeleri konak değerleriyle eş-uzunluk değiştirilir.
+// Kural: volatile kovanlar (HKLM\HARDWARE) her açılışta yeniden üretilir → yama
+// açılış sonrası görev olarak tekrarlanır (brif D katman notu).
+RamPatchReport rampatch_hive_strings() {
+    RamPatchReport rep;
+    struct Target { const wchar_t* from; const wchar_t* to; const char* tag; };
+    const Target targets[] = {
+        {L"VMware, Inc.",            L"Dell Inc.",           "hive.unicode.vendor"},
+        {L"VMware Virtual Platform", L"OptiPlex 7090",      "hive.unicode.platform"},
+        {L"VMware, Inc",             L"Dell Inc",            "hive.unicode.vendor2"},
+        {L"innotek GmbH",            L"Intel Corp.",        "hive.unicode.vboxvendor"},
+        {L"VirtualBox",              L"OptiPlex",           "hive.unicode.vboxname"},
+    };
+    const uint64_t CHUNK = 1 << 20;
+    std::vector<uint8_t> buf(CHUNK + 0x200);
+    for (uint64_t g = 0; g + 0x1000 <= vg_ram_size(); g += CHUNK) {
+        uint32_t want = (uint32_t)std::min<uint64_t>(CHUNK + 0x100, vg_ram_size() - g);
+        if (!vg_read_phys(g, buf.data(), want)) continue;
+        for (const auto& t : targets) {
+            const size_t fromLen = std::wcslen(t.from) * 2;   // UTF-16LE bayt uzunluğu
+            for (uint32_t off = 0; off + fromLen <= want; ++off) {
+                if (std::memcmp(buf.data() + off, t.from, fromLen) != 0) continue;
+                // eş-uzunluk konak değeri: UTF-16LE'ye çevir + boşluk doldur
+                std::vector<uint8_t> nv(fromLen, 0x20);        // 0x20 0x00 = UTF-16 boşluk
+                for (size_t k = 1; k < fromLen; k += 2) nv[k] = 0x00;
+                const size_t toChars = std::wcslen(t.to);
+                for (size_t k = 0; k < toChars && (k * 2 + 1) < fromLen; ++k) {
+                    nv[k * 2]     = (uint8_t)t.to[k];           // UTF-16LE (ASCII aralığı)
+                }
+                RamPatchHit h;
+                h.anchor = t.tag; h.gpa = g + off;
+                uint8_t oldB[64] = {};
+                vg_read_phys(h.gpa, oldB, std::min<size_t>(fromLen, 64));
+                h.oldBytes.assign(oldB, oldB + std::min<size_t>(fromLen, 64));
+                h.newBytes = nv;
+                if (vg_write_phys(h.gpa, nv.data(), (uint32_t)fromLen)) {
+                    uint8_t back[64] = {};
+                    h.patched = true;
+                    h.verified = vg_read_phys(h.gpa, back, std::min<size_t>(fromLen, 64))
+                                 && std::memcmp(back, nv.data(), std::min<size_t>(fromLen, 64)) == 0;
+                    if (h.verified) ++rep.verified;
+                }
+                rep.hits.push_back(h);
+            }
+        }
+    }
+    rep.ok = !rep.hits.empty();
+    return rep;
+}
+
 RamPatchReport rampatch_ksd() {
     // KUSER_SHARED_DATA (0xFFFFF78000000000): NtMajorVersion/NtProductType gibi alanlar
     // değil — VM kantarı verileri (HostSystemRoot...). v1: DTB bul → doğrula.

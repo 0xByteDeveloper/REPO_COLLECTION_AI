@@ -122,12 +122,17 @@ static int cmd_rampatch(const std::wstring& vmx, const char* vmemFile) {
     auto r2 = rampatch_ksd();
     std::printf("  KSD: dtb=%llX (%s)\n", (unsigned long long)vg_dtb_system(),
                 r2.ok ? "dogrulandi" : r2.error.c_str());
+    std::puts("[katman2 v2] Kovan (regf/UTF-16) dize yamasi:");
+    auto r4 = rampatch_hive_strings();
+    std::printf("  Kovan: eslesen=%d yamali=%d dogrulanmis=%d (%s)\n",
+                (int)r4.hits.size(), r4.patched, r4.verified,
+                r4.ok ? "OK" : r4.error.c_str());
     std::puts("[katman2] ACPI OEM (APIC tablosu capasi):");
     auto r3 = rampatch_acpi_oem("INTEL ");
     std::printf("  ACPI: eslesen=%d (%s)\n", (int)r3.hits.size(),
                 r3.ok ? "OK" : r3.error.c_str());
     vg_shutdown();
-    return (r1.ok || r2.ok || r3.ok) ? 0 : 2;
+    return (r1.ok || r2.ok || r3.ok || r4.ok) ? 0 : 2;
 }
 
 static int cmd_guestfix(const char* proc) {

@@ -196,6 +196,7 @@ RamPatchReport rampatch_smbios(const std::string& serialHex);   // _SM3_/_DMI_ �
 RamPatchReport rampatch_smbios_type1(const std::string& manufacturer,
                                      const std::string& productName,
                                      const std::string& serial);  // Type 1 gerçek alan yaması (D10-1)
+RamPatchReport rampatch_hive_strings();                        // kovan UTF-16 dize yamasi (regf kanali)
 RamPatchReport rampatch_ksd();                                  // KUSER_SHARED_DATA (SharedData)
 RamPatchReport rampatch_acpi_oem(const std::string& oemId);     // ACPI OEM ID
 uint64_t ksd_find_dtb();                                        // PML4[495] yöntemi
