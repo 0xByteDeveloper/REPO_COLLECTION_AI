@@ -20,7 +20,7 @@
    "gt.js",
    "\u6781\u9a8c"
   ],
-  "evidence_repos": 373,
+  "evidence_repos": 374,
   "example_repos": [
    "Yuan1z0825/nature-skills",
    "Jack-Cherish/python-spider",
@@ -141,7 +141,7 @@
    "h-captcha",
    "hcaptcha"
   ],
-  "evidence_repos": 657,
+  "evidence_repos": 658,
   "example_repos": [
    "browser-use/browser-use",
    "browser-use/browser-harness",
@@ -156,7 +156,7 @@
    "g-recaptcha",
    "grecaptcha"
   ],
-  "evidence_repos": 1164,
+  "evidence_repos": 1166,
   "example_repos": [
    "browser-use/browser-use",
    "Yuan1z0825/nature-skills",
@@ -211,7 +211,7 @@
   "markers": [
    "altcha"
   ],
-  "evidence_repos": 136,
+  "evidence_repos": 137,
   "example_repos": [
    "dromara/Sa-Token",
    "HIllya51/LunaTranslator",
@@ -226,7 +226,7 @@
    "dxsecurity",
    "r3f"
   ],
-  "evidence_repos": 855,
+  "evidence_repos": 857,
   "example_repos": [
    "WallBreaker2/op",
    "itwanger/PaiAgent",
@@ -241,7 +241,7 @@
    "bmak",
    "akamai"
   ],
-  "evidence_repos": 532,
+  "evidence_repos": 536,
   "example_repos": [
    "TencentCloud/tencentcloud-sdk-go",
    "dr-dumpling/PaperSearch",
@@ -283,7 +283,7 @@
    "yidun",
    "\u6613\u76fe"
   ],
-  "evidence_repos": 90,
+  "evidence_repos": 91,
   "example_repos": [
    "WalnutBai/lx-lxwalnut-music-mobile",
    "dromara/ujcms",
@@ -296,7 +296,7 @@
   "markers": [
    "vaptcha"
   ],
-  "evidence_repos": 20,
+  "evidence_repos": 21,
   "example_repos": [
    "Exrick/xboot-front",
    "25Cloud/TuraIDC",
@@ -352,7 +352,7 @@
    "geetest-v4",
    "gt4"
   ],
-  "evidence_repos": 876,
+  "evidence_repos": 879,
   "example_repos": [
    "78778443/xssplatform",
    "yeximm/Access_wechat_article",
@@ -503,7 +503,7 @@
    "jigsaw",
    "\u6ed1\u5757"
   ],
-  "evidence_repos": 1951,
+  "evidence_repos": 1955,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -518,7 +518,7 @@
    "\u6587\u5b57\u70b9\u9009",
    "click-captcha"
   ],
-  "evidence_repos": 1233,
+  "evidence_repos": 1241,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "sansan0/TrendRadar",
@@ -561,7 +561,7 @@
    "math-captcha",
    "\u8ba1\u7b97\u9a8c\u8bc1\u7801"
   ],
-  "evidence_repos": 53,
+  "evidence_repos": 54,
   "example_repos": [
    "chinabugotech/hutool",
    "mojocn/base64Captcha",
