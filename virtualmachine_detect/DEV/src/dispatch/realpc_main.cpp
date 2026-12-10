@@ -28,6 +28,7 @@ static int usage() {
     std::puts("  audit <vmx>                 katman-1 denetim tablosu");
     std::puts("  rampatch <vmx> [--vmem f]   Katman 2: SMBIOS/KSD/ACPI RAM yamasi");
     std::puts("  guestfix [proc]             Katman 3: vekil C2 (vmtoolsd oncelikli)");
+    std::puts("  ssn [proc]                 vekil ntdll export + Nt* SSN cozum tablosu");
     std::puts("  metrics <vmx> [--guest u p]    D5-5 skor paneli (+konuk-içi ölçüm)");
     std::puts("  selftest                    tasinabilir katman-1 testleri");
     return 1;
@@ -133,6 +134,27 @@ static int cmd_guestfix(const char* proc) {
                 r.error.empty() ? "(yok)" : r.error.c_str());
     vg_shutdown();
     return r.threadFound ? 0 : 2;
+}
+
+// guestfix v2: vekilde ntdll export + SSN çözüm tablosu (D5-4 derinleşme)
+static int cmd_ssn(const char* proc) {
+    std::wstring w = proc ? std::wstring(proc, proc + std::strlen(proc))
+                          : std::wstring(L"vmtoolsd.exe");
+    if (!engine_init_live(true)) return 2;
+    static const char* kWanted[] = {
+        "NtSetValueKey", "NtCreateKey", "NtCreateFile", "NtDeleteFile",
+        "NtQuerySystemInformation", "NtOpenKey", "NtClose", "NtAllocateVirtualMemory",
+    };
+    GuestSsn tab[8] = {};
+    int n = 0;
+    bool ok = guestfix_ssn_report(w, kWanted, 8, tab, &n);
+    std::printf("[katman3-SSN] vekil ntdll export cozumu (%ls):\n", w.c_str());
+    for (int i = 0; i < 8; ++i)
+        std::printf("  %-32s  %s  func=%llX ssn=0x%X\n", tab[i].name,
+                    tab[i].ok ? "COZULDU     " : "cozulmedi",
+                    (unsigned long long)tab[i].funcVa, tab[i].ssn);
+    vg_shutdown();
+    return ok ? 0 : 2;
 }
 
 static int cmd_metrics(const std::wstring& vmx, const char* guser, const char* gpass) {
@@ -338,6 +360,10 @@ int realpc_main(int argc, char** argv) {
         const char* proc = (argc >= 3) ? argv[2] : nullptr;
         return cmd_guestfix(proc);
     }
+    if (!std::strcmp(cmd, "ssn")) {
+        const char* proc = (argc >= 3) ? argv[2] : nullptr;
+        return cmd_ssn(proc);
+    }
     if (!std::strcmp(cmd, "metrics") && argc >= 3) {
         std::wstring vmx(argv[2], argv[2] + std::strlen(argv[2]));
         // --guest <user> <pass>: konuk-içi ölçüm (D5-2)
@@ -349,7 +375,7 @@ int realpc_main(int argc, char** argv) {
 #else
     if (!std::strcmp(cmd, "inv") || !std::strcmp(cmd, "power") ||
         !std::strcmp(cmd, "rampatch") || !std::strcmp(cmd, "guestfix") ||
-        !std::strcmp(cmd, "metrics")) {
+        !std::strcmp(cmd, "ssn") || !std::strcmp(cmd, "metrics")) {
         std::puts("bu komut Windows gerektirir (vmrun/vmx/vmem motoru) — "
                   "Linux kanalinda vmxpatch/rollback/audit/selftest gecerlidir");
         return 2;

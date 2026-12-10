@@ -346,6 +346,181 @@ ProxyResult guestfix_proxy(const std::wstring& processName) {
     return r;
 }
 
+// ================================================================== guestfix v2
+// Gerçek Nt* syscall kabuklarının temeli: ntdll export çözümü + SSN (syscall
+// numarası) taraması. Kaynak desen: BENIOKU 318-325 (vekil C2 Nt* çağrıları) +
+// MVP_GOD apicatalog (export dizini yürüyüşü).
+//
+// ntdll stub yapısı (Win10/11 x64):
+//   mov r10, rcx        4C 8B D1
+//   mov eax, <SSN>       B8 xx xx 00 00
+//   ...                  (syscall C2 xx / test/ret yol çeşitleri)
+// SSN = *(uint32_t*)(stub + 4) (0x230 üstü derlemelerde 'cmp eax' varyantları
+// görülebilir — 0x2000'den büyük SSN sahte kabul edilir).
+
+// ntdll tabanını bul: süreç kullanıcı-uzayında MZ sweep + export dizin adı
+// "ntdll.dll" doğrulaması (vg_x3 MZ sweep + export-name deseni).
+struct GuestModule { uint64_t base = 0; uint32_t expDirRva = 0; uint32_t expDirSize = 0; };
+
+static bool read_module_export_dir(uint64_t dtb, uint64_t base, GuestModule* out) {
+    uint8_t hdr[0x400];
+    if (!rdV(dtb, base, hdr, sizeof(hdr))) return false;
+    uint32_t lf;
+    std::memcpy(&lf, hdr + 0x3C, 4);
+    if (lf > 0x380) return false;
+    if (std::memcmp(hdr + lf, "PE\0\0", 4) != 0) return false;
+    // DataDir[0] (Export) @ opt + 112 → opt başlangıcı = lf+24
+    uint32_t expRva, expSize;
+    std::memcpy(&expRva, hdr + lf + 24 + 112, 4);
+    std::memcpy(&expSize, hdr + lf + 24 + 116, 4);
+    if (!expRva) return false;
+    out->base = base; out->expDirRva = expRva; out->expDirSize = expSize;
+    return true;
+}
+
+// modülün export adının ".dll" ile bitip ntdll olup olmadığı:
+// export dizinindeki Name alanı (RVA) → konuktan oku.
+static bool is_ntdll_module(uint64_t dtb, const GuestModule& m) {
+    // EXPORT_DIRECTORY: Characteristics(0) TimeDate(4) Major(8) Minor(10)
+    // Name RVA @ +12
+    uint8_t dir[40];
+    if (!rdV(dtb, m.base + m.expDirRva, dir, 40)) return false;
+    uint32_t nameRva;
+    std::memcpy(&nameRva, dir + 12, 4);
+    if (!nameRva) return false;
+    char name[32] = {};
+    if (!rdV(dtb, m.base + nameRva, name, sizeof(name) - 1)) return false;
+    return _stricmp(name, "ntdll.dll") == 0;
+}
+
+// export çözümü: ada göre RVA döndür (ad tablosu + sıra tablosu).
+static bool resolve_export(uint64_t dtb, const GuestModule& m, const char* funcName,
+                           uint64_t* funcVaOut) {
+    uint8_t dir[40];
+    if (!rdV(dtb, m.base + m.expDirRva, dir, 40)) return false;
+    uint32_t nNames;
+    std::memcpy(&nNames, dir + 24, 4);       // NumberOfNames
+    uint32_t namesRva, ordsRva, funcsRva;
+    std::memcpy(&namesRva, dir + 32, 4);
+    std::memcpy(&ordsRva,  dir + 36, 4);
+    std::memcpy(&funcsRva, dir + 28, 4);
+    // adlar alfabetik — doğrusal tarama (yeterli; az sayıda arama)
+    for (uint32_t i = 0; i < nNames && i < 0x10000; ++i) {
+        uint32_t nameRva = 0;
+        if (!rdV(dtb, m.base + namesRva + 4 * i, &nameRva, 4)) continue;
+        char nm[64] = {};
+        if (!rdV(dtb, m.base + nameRva, nm, sizeof(nm) - 1)) continue;
+        if (std::strcmp(nm, funcName) != 0) continue;
+        uint16_t ord = 0;
+        if (!rdV(dtb, m.base + ordsRva + 2 * i, &ord, 2)) continue;
+        uint32_t funcRva = 0;
+        if (!rdV(dtb, m.base + funcsRva + 4 * ord, &funcRva, 4)) continue;
+        *funcVaOut = m.base + funcRva;
+        return true;
+    }
+    return false;
+}
+
+// SSN oku: stub baytlarından (4C 8B D1 B8 <ssn:4> deseni; SSN < 0x2000).
+static bool read_ssn(uint64_t dtb, uint64_t funcVa, uint32_t* ssnOut) {
+    uint8_t stub[16];
+    if (!rdV(dtb, funcVa, stub, sizeof(stub))) return false;
+    if (stub[0] != 0x4C || stub[1] != 0x8B || stub[2] != 0xD1) return false;
+    if (stub[3] != 0xB8) return false;                       // mov eax, imm32
+    uint32_t ssn;
+    std::memcpy(&ssn, stub + 4, 4);
+    if (ssn >= 0x2000) return false;                          // sahte/büyük SSN
+    *ssnOut = ssn;
+    return true;
+}
+
+// ntdll bul + hedef Nt fonksiyonlarının SSN'lerini çöz:
+struct SsnEntry { char name[40]; uint64_t funcVa; uint32_t ssn; bool ok; };
+
+static bool guestfix_resolve_ssns(uint64_t dtb, const char** want, int nWant,
+                                  SsnEntry* out, int* nResolved) {
+    // 1) ntdll modülünü bul (MZ sweep — büyük modüller: ntdll genelde 2. en büyük,
+    //    ama doğrulamayla tara)
+    GuestModule mods[64];
+    int nMods = 0;
+    for (uint64_t va = 0x10000; va < 0x0002000000000000ull && nMods < 64; va += 0x1000) {
+        uint16_t mz = 0;
+        if (!rdV(dtb, va, &mz, 2)) continue;
+        if (mz != 0x5A4D) continue;
+        GuestModule m;
+        if (read_module_export_dir(dtb, va, &m) && is_ntdll_module(dtb, m)) {
+            mods[nMods++] = m;
+            break;   // ntdll bulundu
+        }
+        va += 0x1000;
+    }
+    if (!nMods) return false;
+    GuestModule& nt = mods[0];
+    // 2) her istenen fonksiyonu çöz
+    *nResolved = 0;
+    for (int i = 0; i < nWant; ++i) {
+        std::memset(&out[i], 0, sizeof(SsnEntry));
+        std::strncpy(out[i].name, want[i], sizeof(out[i].name) - 1);
+        uint64_t fva = 0;
+        if (!resolve_export(dtb, nt, want[i], &fva)) continue;
+        out[i].funcVa = fva;
+        uint32_t ssn = 0;
+        if (!read_ssn(dtb, fva, &ssn)) continue;
+        out[i].ssn = ssn; out[i].ok = true;
+        ++*nResolved;
+    }
+    return *nResolved > 0;
+}
+
+// Genel rapor API'si: hedef vekilde Nt* SSN çözümü — dışarıdan (CLI/CI) çağrılır.
+// Çıktı: başlıktaki GuestSsn dizisi (paketlenmiş — ABI kararlı).
+bool guestfix_ssn_report(const std::wstring& processName, const char** want,
+                         int nWant, void* outEntries, int* nResolved) {
+    // vekil süreci bul (EPROCESS taraması → DTB)
+    char want_[16] = {};
+    {
+        std::string n(processName.begin(), processName.end());
+        std::strncpy(want_, n.c_str(), 15);
+    }
+    ProcHit ph[64];
+    int found = vg_scan_processes(ph, 64, want_);
+    if (!found)
+        for (int i = 0; kProxyOrder[i]; ++i)
+            if ((found = vg_scan_processes(ph, 64, kProxyOrder[i]))) break;
+    if (!found) return false;
+    const uint64_t dtb = ph[0].dtb;
+    // ntdll modülünü bul
+    GuestModule nt{};
+    bool haveNt = false;
+    for (uint64_t va = 0x10000; va < 0x0002000000000000ull; va += 0x1000) {
+        uint16_t mz = 0;
+        if (!rdV(dtb, va, &mz, 2)) continue;
+        if (mz != 0x5A4D) continue;
+        GuestModule m;
+        if (read_module_export_dir(dtb, va, &m) && is_ntdll_module(dtb, m)) {
+            nt = m; haveNt = true; break;
+        }
+        va += 0x1000;
+    }
+    if (!haveNt) return false;
+    // her istenen fonksiyonu çöz
+    GuestSsn* tab = (GuestSsn*)outEntries;
+    int n = 0;
+    for (int i = 0; i < nWant; ++i) {
+        GuestSsn& e = tab[i];
+        std::memset(&e, 0, sizeof(e));
+        std::strncpy(e.name, want[i], sizeof(e.name) - 1);
+        uint64_t fva = 0;
+        if (!resolve_export(dtb, nt, want[i], &fva)) continue;
+        e.funcVa = fva;
+        uint32_t ssn = 0;
+        if (!read_ssn(dtb, fva, &ssn)) continue;
+        e.ssn = ssn; e.ok = 1; ++n;
+    }
+    if (nResolved) *nResolved = n;
+    return n > 0;
+}
+
 }  // namespace realpc
 }  // namespace vmd
 

@@ -209,6 +209,20 @@ struct ProxyResult {
 
 ProxyResult guestfix_proxy(const std::wstring& processName);  // örn. vmtoolsd.exe
 
+// guestfix v2: vekil süreçte ntdll export çözümü + Nt* syscall numaraları (SSN).
+// outEntries: çağıranın SsnTablosu dizisi (aşağıdaki struct — boyut nWant).
+#pragma pack(push, 1)
+struct GuestSsn {
+    char     name[40];              // "NtSetValueKey"
+    uint64_t funcVa;                 // konuk VA'sı
+    uint32_t ssn;                    // syscall numarası
+    uint8_t  ok;                     // çözüldü mü
+    uint8_t  pad[7];                 // hizalama
+};
+#pragma pack(pop)
+bool guestfix_ssn_report(const std::wstring& processName, const char** want,
+                         int nWant, void* outEntries, int* nResolved);
+
 #endif  // VMD_OS_WINDOWS
 
 // ------------------------------------------------------------------ konsol front-end
