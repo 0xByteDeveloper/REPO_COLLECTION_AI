@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 10:53:32)
+## Şu anki durum  (güncelleme: 2026-12-10 11:03:37)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 19940 / 60.676 |
-| Seçim penceresi | 20000 (bu zincir koşusu) |
-| Bulgulu repo | 7115 |
-| Hata (boş/silinmiş) | 3 |
-| Korunan kaynak | 82.5 MB (%80 disk kuralı) |
+| İşlenen repo | 20199 / 60.676 |
+| Seçim penceresi | 22000 (bu zincir koşusu) |
+| Bulgulu repo | 7246 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 84.0 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | crytic/awesome-ethereum-security |
-| Son koşu zamanı | 2026-12-10 10:53:31 |
+| Son repo | Srinivasdasari750/DIGITAL_FORENSICS_LAB_EXERCISE |
+| Son koşu zamanı | 2026-12-10 11:03:37 |
 
 ## Zincir
 
