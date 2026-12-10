@@ -475,7 +475,18 @@ std::string bypassPlan(const PEInfo& pe) {
           << " — process baslamadan once KOSAR; koruma/anti-debug burada gizlenir.\n"
           << "       Karsi önlem: callback tablosunu sifirla veya 0x90'a cek (plan dosyada).\n";
     }
-    // 5) Unicorn doğrulama
+    // 5) anti-disasm / obfuscasyon uyarısı (disasm_guard — oturum-10)
+    if (pe.disasmOpaque + pe.disasmJmpNext + pe.disasmChain > 0) {
+        o << "  [" << ++step << "] OBFUSKASYON TESPITI: anti-disasm izleri "
+          << "(opak=" << pe.disasmOpaque << " jnext=" << pe.disasmJmpNext
+          << " chain=" << pe.disasmChain << ")\n"
+          << "       Dogrusal (linear) disassembler sonuclarina guvenilmez — opcode'lar\n"
+          << "       yanlis cozulur. Karsi önlem: (a) recursive-descent/semantic disasm kullan;\n"
+          << "       (b) emulasyonla koş (mod-3 --emu) — emu opak önermeleri gercek degerlerle\n"
+          << "       çözüp dallanmayi dogru isler; (c) chunk zincirlerini takip edip blok başlarını\n"
+          << "       işaretle.\n";
+    }
+    // 6) Unicorn doğrulama
     o << "  [" << ++step << "] Dogrulama: mcg --mode 3 --file <hedef> --emu --bypass\n"
       << "       (Unicorn: section'lar bellege map edilir, import stub'lari semantik taklit eder,\n"
       << "        CreateMutexW 'zaten var' yerine 'yeni handle' doner — koruma etkisiz gorunumu.)\n";

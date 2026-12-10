@@ -182,6 +182,13 @@ void inspectRunningProcess(Registry& reg, const TargetProcess& t) {
             reg.add("PROC.PE.MUTEX_NAMES", "Bellekteki mutex adi adaylari", "target", 18,
                     mutexNames.empty() ? St::Miss : St::Hit,
                     mutexNames.empty() ? "yok" : mutexNames.substr(0, 120));
+            // anti-disasm izleri (disasm_guard — oturum-10): opak önerme/EB00/E8 zincir
+            int adDis = pe.disasmOpaque + pe.disasmJmpNext + pe.disasmChain;
+            reg.add("PROC.PE.DISASM_TRACES", "Hedef PE anti-disasm izleri (obfuscasyon)", "target", 8,
+                    adDis ? St::Hit : St::Miss,
+                    "opak=" + std::to_string(pe.disasmOpaque) + " jnext=" +
+                    std::to_string(pe.disasmJmpNext) + " chain=" + std::to_string(pe.disasmChain),
+                    "disasm_guard.cpp derin tarama — korumali/obfusc kod belirteci");
         }
     } else {
         reg.add("PROC.PE.DEEP_SCAN", "Hedef exe statik taramasi", "target", 15, St::Miss,
