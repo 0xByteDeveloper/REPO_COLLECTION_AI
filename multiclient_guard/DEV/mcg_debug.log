@@ -518,3 +518,460 @@
 2026-12-10 01:04:09 | METRIC MC.FILE.LOCK [SIM]  w=15 ev=/tmp/MCG_MyGame.lock det=ikinci ornek: kilit alinamaz (EWOULDBLOCK)
 2026-12-10 01:04:09 | METRIC MC.REG.INSTANCE_COUNTER [HIT]  w=12 ev=1 kayit det=hwid=a285d828 icin kayitli ornek sayisi
 2026-12-10 01:04:09 | SONUC: vm=VM dbg=yok mc=BLOCKED
+
+==== multiclient_guard DEV oturum 2026-12-10 12:10:47 ====
+2026-12-10 12:10:47 | MODE 1 basladi — uygulama=MyGame
+2026-12-10 12:10:47 | METRIC VM.CPUID.HYPERVISOR_BIT [SIM]  w=6 ev=set
+2026-12-10 12:10:47 | METRIC VM.CPUID.HV_VENDOR [SIM]  w=15 ev=VMwareVMware det=VMware
+2026-12-10 12:10:47 | METRIC VM.CPUID.BRAND [MISS]  w=8 ev=- det=-
+2026-12-10 12:10:47 | METRIC VM.CPUID.TIMING [SIM]  w=7 ev=980ns/cagri (>600ns esik)
+2026-12-10 12:10:47 | METRIC VM.CPUID.TSC_INVARIANT [INFO]  w=2 ev=var
+2026-12-10 12:10:47 | METRIC VM.REG.SYSTEM_BIOS [SIM]  w=13 ev=VMWARE - virtual042
+2026-12-10 12:10:47 | METRIC VM.REG.CPU_NAME [SIM]  w=8 ev=AMD EPYC 7402P 64-Core Processor det=host CPU gecilir
+2026-12-10 12:10:47 | METRIC VM.REG.VMWARE_TOOLS [SIM]  w=13 ev=kurulu
+2026-12-10 12:10:47 | METRIC VM.REG.VBOX_ADDITIONS [MISS]  w=13 ev=- det=-
+2026-12-10 12:10:47 | METRIC VM.REG.VM_SERVICES [SIM]  w=12 ev=6 VM servisi
+2026-12-10 12:10:47 | METRIC VM.REG.PCI_ENUM [SIM]  w=11 ev=VEN_15AD&DEV_0405 VMware SVGA II
+2026-12-10 12:10:47 | METRIC VM.REG.DISK_ENUM [SIM]  w=10 ev=DiskVMware_Virtual_IDE___VMware_Virtual_IDE
+2026-12-10 12:10:47 | METRIC VM.REG.INSTALLED [SIM]  w=11 ev=DisplayIcon VMwareToolCmd
+2026-12-10 12:10:47 | METRIC VM.REG.NETCONN [SIM]  w=8 ev=VMware Network Adapter VMnet1/8
+2026-12-10 12:10:47 | METRIC VM.BACKDOOR.PORT0X5658 [SIM]  w=14 ev=vmci + vmx86 surucusu mevcut — ring3 backdoor acik olmali
+2026-12-10 12:10:47 | METRIC VM.BACKDOOR.RPCI [SIM]  w=9 ev='RPCI' komut kanali bulundu
+2026-12-10 12:10:47 | METRIC VM.VMCI.DEVICE [SIM]  w=12 ev=acildi
+2026-12-10 12:10:47 | METRIC VM.FW.RSMB_VENDOR [SIM]  w=12 ev=VMware, Inc.
+2026-12-10 12:10:47 | METRIC VM.FW.SMBIOS_SERIAL_UUID [SIM]  w=11 ev=VMware-42 1a 9f 6b ...
+2026-12-10 12:10:47 | METRIC VM.FILE.TOOLS_DIR [SIM]  w=12 ev=var
+2026-12-10 12:10:47 | METRIC VM.FILE.DRIVERS [SIM]  w=12 ev=3 surucu
+2026-12-10 12:10:47 | METRIC VM.FILE.PREFETCH [SIM]  w=5 ev=VMWARETOOLSD-0A11.pf
+2026-12-10 12:10:47 | METRIC VM.PROC.TOOLSD [SIM]  w=10 ev=vmtoolsd.exe
+2026-12-10 12:10:47 | METRIC VM.HGFS.SHARES [MISS]  w=8 ev=- det=-
+2026-12-10 12:10:47 | METRIC VM.MAC.OUI [SIM]  w=14 ev=00:0C:29:1A:2B:3C
+2026-12-10 12:10:47 | METRIC VM.NET.NIC_NAME [SIM]  w=10 ev=vmxnet3 Ethernet Adapter - Static
+2026-12-10 12:10:47 | METRIC VM.DISK.MODEL [SIM]  w=10 ev=VMware Virtual disk
+2026-12-10 12:10:47 | METRIC VM.DISK.SERIAL [SIM]  w=9 ev=VMware Virtual disk
+2026-12-10 12:10:47 | METRIC VM.WMI.CSP [SIM]  w=11 ev=VMware, Inc.
+2026-12-10 12:10:47 | METRIC VM.WMI.CSPRODUCT [SIM]  w=10 ev=VMware7,1
+2026-12-10 12:10:47 | METRIC VM.WMI.BIOS [SIM]  w=11 ev=VMware-42 1a ...
+2026-12-10 12:10:47 | METRIC VM.WMI.PROC [SIM]  w=8 ev=AMD EPYC 7402P 64-Core Processor
+2026-12-10 12:10:47 | METRIC VM.TIME.TSC_DRIFT [SIM]  w=3 ev=210.0ppm
+2026-12-10 12:10:47 | METRIC VM.TIME.SLEEP_DRIFT [SIM]  w=3 ev=132ms
+2026-12-10 12:10:47 | METRIC VM.TBL.SIDT [SIM]  w=1 ev=base=0xFFFFFFFFFFE00000
+2026-12-10 12:10:47 | METRIC VM.TBL.STR [SIM]  w=1 ev=TR=0x0040, LDT=0
+2026-12-10 12:10:47 | METRIC AD.API.ISDEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:47 | METRIC AD.PEB.BEINGDEBUGGED [SIM]  w=10 ev=0x00
+2026-12-10 12:10:47 | METRIC AD.API.REMOTE_DEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:47 | METRIC AD.NTQIP.DEBUGPORT [SIM]  w=12 ev=port=0
+2026-12-10 12:10:47 | METRIC AD.NTQIP.DEBUGOBJECT [SIM]  w=12 ev=0
+2026-12-10 12:10:47 | METRIC AD.PEB.NTGLOBALFLAG [SIM]  w=8 ev=0x00
+2026-12-10 12:10:47 | METRIC AD.HWBP.DR_REGISTERS [SIM]  w=9 ev=Dr7=0
+2026-12-10 12:10:47 | METRIC AD.SCAN.INT3_BYTES [SIM]  w=5 ev=12 (temiz derleme)
+2026-12-10 12:10:47 | METRIC AD.TRICK.CLOSEHANDLE [SIM]  w=8 ev=ERROR_INVALID_HANDLE (temiz)
+2026-12-10 12:10:47 | METRIC AD.TRICK.OUTPUTDEBUGSTRING [SIM]  w=6 ev=hata dondu (temiz)
+2026-12-10 12:10:47 | METRIC AD.PROC.DEBUGGERS [SIM]  w=10 ev=yok
+2026-12-10 12:10:47 | METRIC AD.WIN.DEBUGGER_WND [SIM]  w=8 ev=yok
+2026-12-10 12:10:47 | METRIC AD.PROC.PARENT [SIM]  w=5 ev=explorer.exe
+2026-12-10 12:10:47 | METRIC AD.TIMING.GETTICKCOUNT [SIM]  w=4 ev=38ms
+2026-12-10 12:10:47 | METRIC AD.TIMING.QPC_DELTA [SIM]  w=4 ev=36.42ms
+2026-12-10 12:10:47 | METRIC AD.SCAN.INT2D_PAIRS [SIM]  w=6 ev=0 adet (temiz)
+2026-12-10 12:10:47 | METRIC AD.NTQIP.DEBUGFLAGS [SIM]  w=10 ev=1 (temiz)
+2026-12-10 12:10:47 | METRIC AD.PROTECT.HIDE_THREAD [SIM]  w=0 ev=thread gizlendi (sim)
+2026-12-10 12:10:47 | METRIC AD.TLS.CALLBACKS [INFO]  w=2 ev=mod-3'te PE bazli raporlanir
+2026-12-10 12:10:47 | METRIC AD.SYS.KERNDBG [SIM]  w=9 ev=enabled=0 notpresent=1 (temiz)
+2026-12-10 12:10:47 | METRIC AD.VEH.INT3_TRIP [SIM]  w=7 ev=VEH yakaladi=1 — temiz akis
+2026-12-10 12:10:47 | METRIC AD.CPUID.LATENCY [SIM]  w=6 ev=596 ns/cagri (esik aldi, VM tarafindan zaten raporlandi)
+2026-12-10 12:10:47 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=E9 3C 07 A1 00 (jmp) det=inline hook
+2026-12-10 12:10:47 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=E9 9B 12 6F 00 (jmp) det=inline hook
+2026-12-10 12:10:47 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=6A 60 (temiz push) det=temiz gorunuyor
+2026-12-10 12:10:47 | METRIC HK.HOOK.INLINE [MISS]  w=12 ev=- det=-
+2026-12-10 12:10:47 | METRIC HK.HOOK.HOTPATCH [SIM]  w=10 ev=E9 @fn-5 + mov edi,edi det=hotpatch kullanimi
+2026-12-10 12:10:47 | METRIC HK.HOOK.IAT [SIM]  w=11 ev=IAT -> hook64.dll+2f1a ( SecureGuard.dll) det=iat_patch: 1112 repo ailesi
+2026-12-10 12:10:47 | METRIC HK.UNHOOK.NTDL [SIM]  w=8 ev=fark: 37/8byte blok — 6 API hook det=unhooking: disk kopyasindan geri yuklenebilir
+2026-12-10 12:10:47 | METRIC HK.INTEG.TEXT_CRC [SIM]  w=9 ev=CRC=4F9A21C3 (ref=a03b1e77) FARK det=memory_write_patch: bedene yama yazilmis
+2026-12-10 12:10:47 | METRIC EN.PROC.PARENT [SIM]  w=10 ev=explorer.exe det=parent_process_check: 214 repo — beklenen ebeveyn dogru (MISS)
+2026-12-10 12:10:47 | METRIC EN.PROC.SAME_EXE [SIM]  w=13 ev=2 kopya: mcg.exe:4182 + mcg.exe:5237 det=process_enumeration: 64 repo
+2026-12-10 12:10:47 | METRIC EN.SESSION.COUNT [SIM]  w=9 ev=aktif oturum=1 det=session_terminal: 12 repo
+2026-12-10 12:10:47 | METRIC INJ.THREAD.START [SIM]  w=12 ev=1 thread (TID 5237) baslangic: SecureGuard.dll!DllMain det=injection: 64 repo — CreateRemoteThread+LoadLibrary imzasi
+2026-12-10 12:10:47 | METRIC INJ.MOD.UNKNOWN [SIM]  w=10 ev=1 bilinmeyen modul: SecureGuard.dll det=rasgele adli DLL = manual map / enjeksiyon izi
+2026-12-10 12:10:47 | METRIC INJ.REG.APPINIT [SIM]  w=8 ev=SecureGuard.dll (HIT) det=dolu — her surece DLL enjekte edilir
+2026-12-10 12:10:47 | METRIC INJ.WIN.FINDWINDOW [SIM]  w=9 ev=x64dbg | ProcessHacker penceresi bulundu det=findwindow_scan: 47 repo
+2026-12-10 12:10:47 | METRIC HW.REG.MACHINEGUID [SIM]  w=0 ev=2f3a9c1e-77d4-4b18-9e02-6c5f4d3b1a7e
+2026-12-10 12:10:47 | METRIC HW.FS.VOLUME_SERIAL [SIM]  w=0 ev=1A2B3C4D
+2026-12-10 12:10:47 | METRIC HW.DISK.SERIAL [SIM]  w=0 ev=VMware Virtual disk 2020v42
+2026-12-10 12:10:47 | METRIC HW.NIC.MAC [SIM]  w=0 ev=00:0C:29:1A:2B:3C
+2026-12-10 12:10:47 | METRIC HW.SMBIOS.SERIAL [SIM]  w=0 ev=VMware-42 1a 9f 6b c5 44 3e 9d
+2026-12-10 12:10:47 | METRIC HW.OS.PRODUCTID [SIM]  w=0 ev=00330-00000-00000-AA512
+2026-12-10 12:10:47 | METRIC HW.GPU.NAME [SIM]  w=0 ev=VMware SVGA 3D (WDDM)
+2026-12-10 12:10:47 | METRIC HW.CPU.BRAND [OK]  w=0 ev=Intel(R) Xeon(R) Processor
+2026-12-10 12:10:47 | METRIC HW.COMPOSITE.SHA256 [OK]  w=0 ev=a285d8288b03d50d2b9335efe2800fdb... det=makine kimligi: birlesik bilesenlerin SHA-256 ozeti
+2026-12-10 12:10:47 | METRIC MC.MUTEX.GLOBAL [OK]  w=20 ev=Global\MCG_MyGame_a285d828 det=bu ornek sahibi (flock gercek)
+2026-12-10 12:10:47 | METRIC MC.EVENT.GLOBAL [OK]  w=8 ev=Global\MCG_EVT_MyGame
+2026-12-10 12:10:47 | METRIC MC.SHAREDMEM.TABLE [OK]  w=10 ev=Global\MCG_MAP_MyGame
+2026-12-10 12:10:47 | METRIC MC.WND.CLASS_SCAN [OK]  w=10 ev=0 pencere
+2026-12-10 12:10:47 | METRIC MC.SESSION.COUNT [OK]  w=5 ev=session=1 (tek ornek)
+2026-12-10 12:10:47 | METRIC MC.FILE.LOCK [OK]  w=15 ev=/tmp/MCG_MyGame.lock det=kilit alindi (bu ornek)
+2026-12-10 12:10:47 | METRIC MC.REG.INSTANCE_COUNTER [OK]  w=12 ev=0 kayit det=hwid=a285d828 icin kayitli ornek sayisi
+2026-12-10 12:10:47 | SONUC: vm=VM dbg=yok hook=var inj=var mc=ALLOWED
+
+==== multiclient_guard DEV oturum 2026-12-10 12:10:47 ====
+2026-12-10 12:10:47 | MODE 1 basladi — uygulama=MyGame (ikinci ornek sim)
+2026-12-10 12:10:47 | METRIC VM.CPUID.HYPERVISOR_BIT [SIM]  w=6 ev=set
+2026-12-10 12:10:47 | METRIC VM.CPUID.HV_VENDOR [SIM]  w=15 ev=VMwareVMware det=VMware
+2026-12-10 12:10:47 | METRIC VM.CPUID.BRAND [MISS]  w=8 ev=- det=-
+2026-12-10 12:10:47 | METRIC VM.CPUID.TIMING [SIM]  w=7 ev=980ns/cagri (>600ns esik)
+2026-12-10 12:10:47 | METRIC VM.CPUID.TSC_INVARIANT [INFO]  w=2 ev=var
+2026-12-10 12:10:47 | METRIC VM.REG.SYSTEM_BIOS [SIM]  w=13 ev=VMWARE - virtual042
+2026-12-10 12:10:47 | METRIC VM.REG.CPU_NAME [SIM]  w=8 ev=AMD EPYC 7402P 64-Core Processor det=host CPU gecilir
+2026-12-10 12:10:47 | METRIC VM.REG.VMWARE_TOOLS [SIM]  w=13 ev=kurulu
+2026-12-10 12:10:47 | METRIC VM.REG.VBOX_ADDITIONS [MISS]  w=13 ev=- det=-
+2026-12-10 12:10:47 | METRIC VM.REG.VM_SERVICES [SIM]  w=12 ev=6 VM servisi
+2026-12-10 12:10:47 | METRIC VM.REG.PCI_ENUM [SIM]  w=11 ev=VEN_15AD&DEV_0405 VMware SVGA II
+2026-12-10 12:10:47 | METRIC VM.REG.DISK_ENUM [SIM]  w=10 ev=DiskVMware_Virtual_IDE___VMware_Virtual_IDE
+2026-12-10 12:10:47 | METRIC VM.REG.INSTALLED [SIM]  w=11 ev=DisplayIcon VMwareToolCmd
+2026-12-10 12:10:47 | METRIC VM.REG.NETCONN [SIM]  w=8 ev=VMware Network Adapter VMnet1/8
+2026-12-10 12:10:47 | METRIC VM.BACKDOOR.PORT0X5658 [SIM]  w=14 ev=vmci + vmx86 surucusu mevcut — ring3 backdoor acik olmali
+2026-12-10 12:10:47 | METRIC VM.BACKDOOR.RPCI [SIM]  w=9 ev='RPCI' komut kanali bulundu
+2026-12-10 12:10:47 | METRIC VM.VMCI.DEVICE [SIM]  w=12 ev=acildi
+2026-12-10 12:10:47 | METRIC VM.FW.RSMB_VENDOR [SIM]  w=12 ev=VMware, Inc.
+2026-12-10 12:10:47 | METRIC VM.FW.SMBIOS_SERIAL_UUID [SIM]  w=11 ev=VMware-42 1a 9f 6b ...
+2026-12-10 12:10:47 | METRIC VM.FILE.TOOLS_DIR [SIM]  w=12 ev=var
+2026-12-10 12:10:47 | METRIC VM.FILE.DRIVERS [SIM]  w=12 ev=3 surucu
+2026-12-10 12:10:47 | METRIC VM.FILE.PREFETCH [SIM]  w=5 ev=VMWARETOOLSD-0A11.pf
+2026-12-10 12:10:47 | METRIC VM.PROC.TOOLSD [SIM]  w=10 ev=vmtoolsd.exe
+2026-12-10 12:10:47 | METRIC VM.HGFS.SHARES [MISS]  w=8 ev=- det=-
+2026-12-10 12:10:47 | METRIC VM.MAC.OUI [SIM]  w=14 ev=00:0C:29:1A:2B:3C
+2026-12-10 12:10:47 | METRIC VM.NET.NIC_NAME [SIM]  w=10 ev=vmxnet3 Ethernet Adapter - Static
+2026-12-10 12:10:47 | METRIC VM.DISK.MODEL [SIM]  w=10 ev=VMware Virtual disk
+2026-12-10 12:10:47 | METRIC VM.DISK.SERIAL [SIM]  w=9 ev=VMware Virtual disk
+2026-12-10 12:10:47 | METRIC VM.WMI.CSP [SIM]  w=11 ev=VMware, Inc.
+2026-12-10 12:10:47 | METRIC VM.WMI.CSPRODUCT [SIM]  w=10 ev=VMware7,1
+2026-12-10 12:10:47 | METRIC VM.WMI.BIOS [SIM]  w=11 ev=VMware-42 1a ...
+2026-12-10 12:10:47 | METRIC VM.WMI.PROC [SIM]  w=8 ev=AMD EPYC 7402P 64-Core Processor
+2026-12-10 12:10:47 | METRIC VM.TIME.TSC_DRIFT [SIM]  w=3 ev=210.0ppm
+2026-12-10 12:10:47 | METRIC VM.TIME.SLEEP_DRIFT [SIM]  w=3 ev=132ms
+2026-12-10 12:10:47 | METRIC VM.TBL.SIDT [SIM]  w=1 ev=base=0xFFFFFFFFFFE00000
+2026-12-10 12:10:47 | METRIC VM.TBL.STR [SIM]  w=1 ev=TR=0x0040, LDT=0
+2026-12-10 12:10:47 | METRIC AD.API.ISDEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:47 | METRIC AD.PEB.BEINGDEBUGGED [SIM]  w=10 ev=0x00
+2026-12-10 12:10:47 | METRIC AD.API.REMOTE_DEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:47 | METRIC AD.NTQIP.DEBUGPORT [SIM]  w=12 ev=port=0
+2026-12-10 12:10:47 | METRIC AD.NTQIP.DEBUGOBJECT [SIM]  w=12 ev=0
+2026-12-10 12:10:47 | METRIC AD.PEB.NTGLOBALFLAG [SIM]  w=8 ev=0x00
+2026-12-10 12:10:47 | METRIC AD.HWBP.DR_REGISTERS [SIM]  w=9 ev=Dr7=0
+2026-12-10 12:10:47 | METRIC AD.SCAN.INT3_BYTES [SIM]  w=5 ev=12 (temiz derleme)
+2026-12-10 12:10:47 | METRIC AD.TRICK.CLOSEHANDLE [SIM]  w=8 ev=ERROR_INVALID_HANDLE (temiz)
+2026-12-10 12:10:47 | METRIC AD.TRICK.OUTPUTDEBUGSTRING [SIM]  w=6 ev=hata dondu (temiz)
+2026-12-10 12:10:47 | METRIC AD.PROC.DEBUGGERS [SIM]  w=10 ev=yok
+2026-12-10 12:10:47 | METRIC AD.WIN.DEBUGGER_WND [SIM]  w=8 ev=yok
+2026-12-10 12:10:47 | METRIC AD.PROC.PARENT [SIM]  w=5 ev=explorer.exe
+2026-12-10 12:10:47 | METRIC AD.TIMING.GETTICKCOUNT [SIM]  w=4 ev=38ms
+2026-12-10 12:10:47 | METRIC AD.TIMING.QPC_DELTA [SIM]  w=4 ev=36.42ms
+2026-12-10 12:10:47 | METRIC AD.SCAN.INT2D_PAIRS [SIM]  w=6 ev=0 adet (temiz)
+2026-12-10 12:10:47 | METRIC AD.NTQIP.DEBUGFLAGS [SIM]  w=10 ev=1 (temiz)
+2026-12-10 12:10:47 | METRIC AD.PROTECT.HIDE_THREAD [SIM]  w=0 ev=thread gizlendi (sim)
+2026-12-10 12:10:47 | METRIC AD.TLS.CALLBACKS [INFO]  w=2 ev=mod-3'te PE bazli raporlanir
+2026-12-10 12:10:47 | METRIC AD.SYS.KERNDBG [SIM]  w=9 ev=enabled=0 notpresent=1 (temiz)
+2026-12-10 12:10:47 | METRIC AD.VEH.INT3_TRIP [SIM]  w=7 ev=VEH yakaladi=1 — temiz akis
+2026-12-10 12:10:47 | METRIC AD.CPUID.LATENCY [SIM]  w=6 ev=596 ns/cagri (esik aldi, VM tarafindan zaten raporlandi)
+2026-12-10 12:10:47 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=E9 3C 07 A1 00 (jmp) det=inline hook
+2026-12-10 12:10:47 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=E9 9B 12 6F 00 (jmp) det=inline hook
+2026-12-10 12:10:47 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=6A 60 (temiz push) det=temiz gorunuyor
+2026-12-10 12:10:47 | METRIC HK.HOOK.INLINE [MISS]  w=12 ev=- det=-
+2026-12-10 12:10:47 | METRIC HK.HOOK.HOTPATCH [SIM]  w=10 ev=E9 @fn-5 + mov edi,edi det=hotpatch kullanimi
+2026-12-10 12:10:47 | METRIC HK.HOOK.IAT [SIM]  w=11 ev=IAT -> hook64.dll+2f1a ( SecureGuard.dll) det=iat_patch: 1112 repo ailesi
+2026-12-10 12:10:47 | METRIC HK.UNHOOK.NTDL [SIM]  w=8 ev=fark: 37/8byte blok — 6 API hook det=unhooking: disk kopyasindan geri yuklenebilir
+2026-12-10 12:10:47 | METRIC HK.INTEG.TEXT_CRC [SIM]  w=9 ev=CRC=4F9A21C3 (ref=a03b1e77) FARK det=memory_write_patch: bedene yama yazilmis
+2026-12-10 12:10:47 | METRIC EN.PROC.PARENT [SIM]  w=10 ev=explorer.exe det=parent_process_check: 214 repo — beklenen ebeveyn dogru (MISS)
+2026-12-10 12:10:47 | METRIC EN.PROC.SAME_EXE [SIM]  w=13 ev=2 kopya: mcg.exe:4182 + mcg.exe:5237 det=process_enumeration: 64 repo
+2026-12-10 12:10:47 | METRIC EN.SESSION.COUNT [SIM]  w=9 ev=aktif oturum=1 det=session_terminal: 12 repo
+2026-12-10 12:10:47 | METRIC INJ.THREAD.START [SIM]  w=12 ev=1 thread (TID 5237) baslangic: SecureGuard.dll!DllMain det=injection: 64 repo — CreateRemoteThread+LoadLibrary imzasi
+2026-12-10 12:10:47 | METRIC INJ.MOD.UNKNOWN [SIM]  w=10 ev=1 bilinmeyen modul: SecureGuard.dll det=rasgele adli DLL = manual map / enjeksiyon izi
+2026-12-10 12:10:47 | METRIC INJ.REG.APPINIT [SIM]  w=8 ev=SecureGuard.dll (HIT) det=dolu — her surece DLL enjekte edilir
+2026-12-10 12:10:47 | METRIC INJ.WIN.FINDWINDOW [SIM]  w=9 ev=x64dbg | ProcessHacker penceresi bulundu det=findwindow_scan: 47 repo
+2026-12-10 12:10:47 | METRIC HW.REG.MACHINEGUID [SIM]  w=0 ev=2f3a9c1e-77d4-4b18-9e02-6c5f4d3b1a7e
+2026-12-10 12:10:47 | METRIC HW.FS.VOLUME_SERIAL [SIM]  w=0 ev=1A2B3C4D
+2026-12-10 12:10:47 | METRIC HW.DISK.SERIAL [SIM]  w=0 ev=VMware Virtual disk 2020v42
+2026-12-10 12:10:47 | METRIC HW.NIC.MAC [SIM]  w=0 ev=00:0C:29:1A:2B:3C
+2026-12-10 12:10:47 | METRIC HW.SMBIOS.SERIAL [SIM]  w=0 ev=VMware-42 1a 9f 6b c5 44 3e 9d
+2026-12-10 12:10:47 | METRIC HW.OS.PRODUCTID [SIM]  w=0 ev=00330-00000-00000-AA512
+2026-12-10 12:10:47 | METRIC HW.GPU.NAME [SIM]  w=0 ev=VMware SVGA 3D (WDDM)
+2026-12-10 12:10:47 | METRIC HW.CPU.BRAND [OK]  w=0 ev=Intel(R) Xeon(R) Processor
+2026-12-10 12:10:47 | METRIC HW.COMPOSITE.SHA256 [OK]  w=0 ev=a285d8288b03d50d2b9335efe2800fdb... det=makine kimligi: birlesik bilesenlerin SHA-256 ozeti
+2026-12-10 12:10:47 | METRIC MC.MUTEX.GLOBAL [SIM]  w=20 ev=Global\MCG_MyGame_a285d828 det=ikinci ornek: ERROR_ALREADY_EXISTS
+2026-12-10 12:10:47 | METRIC MC.EVENT.GLOBAL [SIM]  w=8 ev=Global\MCG_EVT_MyGame det=ikinci ornek: dolu
+2026-12-10 12:10:47 | METRIC MC.SHAREDMEM.TABLE [SIM]  w=10 ev=Global\MCG_MAP_MyGame det=ikinci ornek: tabloda 1 kayit var (pid=1337, ayni hwid)
+2026-12-10 12:10:47 | METRIC MC.WND.CLASS_SCAN [SIM]  w=10 ev=1 det=ikinci ornek: MCG_GAME_WND penceresi zaten acik
+2026-12-10 12:10:47 | METRIC MC.SESSION.COUNT [SIM]  w=5 ev=ayni oturumda 2. ornek
+2026-12-10 12:10:47 | METRIC MC.FILE.LOCK [SIM]  w=15 ev=/tmp/MCG_MyGame.lock det=ikinci ornek: kilit alinamaz (EWOULDBLOCK)
+2026-12-10 12:10:47 | METRIC MC.REG.INSTANCE_COUNTER [HIT]  w=12 ev=1 kayit det=hwid=a285d828 icin kayitli ornek sayisi
+2026-12-10 12:10:47 | SONUC: vm=VM dbg=yok hook=var inj=var mc=BLOCKED
+
+==== multiclient_guard DEV oturum 2026-12-10 12:10:55 ====
+2026-12-10 12:10:55 | MODE 1 basladi — uygulama=MyGame
+2026-12-10 12:10:55 | METRIC VM.CPUID.HYPERVISOR_BIT [SIM]  w=6 ev=set
+2026-12-10 12:10:55 | METRIC VM.CPUID.HV_VENDOR [SIM]  w=15 ev=VMwareVMware det=VMware
+2026-12-10 12:10:55 | METRIC VM.CPUID.BRAND [MISS]  w=8 ev=- det=-
+2026-12-10 12:10:55 | METRIC VM.CPUID.TIMING [SIM]  w=7 ev=980ns/cagri (>600ns esik)
+2026-12-10 12:10:55 | METRIC VM.CPUID.TSC_INVARIANT [INFO]  w=2 ev=var
+2026-12-10 12:10:55 | METRIC VM.REG.SYSTEM_BIOS [SIM]  w=13 ev=VMWARE - virtual042
+2026-12-10 12:10:55 | METRIC VM.REG.CPU_NAME [SIM]  w=8 ev=AMD EPYC 7402P 64-Core Processor det=host CPU gecilir
+2026-12-10 12:10:55 | METRIC VM.REG.VMWARE_TOOLS [SIM]  w=13 ev=kurulu
+2026-12-10 12:10:55 | METRIC VM.REG.VBOX_ADDITIONS [MISS]  w=13 ev=- det=-
+2026-12-10 12:10:55 | METRIC VM.REG.VM_SERVICES [SIM]  w=12 ev=6 VM servisi
+2026-12-10 12:10:55 | METRIC VM.REG.PCI_ENUM [SIM]  w=11 ev=VEN_15AD&DEV_0405 VMware SVGA II
+2026-12-10 12:10:55 | METRIC VM.REG.DISK_ENUM [SIM]  w=10 ev=DiskVMware_Virtual_IDE___VMware_Virtual_IDE
+2026-12-10 12:10:55 | METRIC VM.REG.INSTALLED [SIM]  w=11 ev=DisplayIcon VMwareToolCmd
+2026-12-10 12:10:55 | METRIC VM.REG.NETCONN [SIM]  w=8 ev=VMware Network Adapter VMnet1/8
+2026-12-10 12:10:55 | METRIC VM.BACKDOOR.PORT0X5658 [SIM]  w=14 ev=vmci + vmx86 surucusu mevcut — ring3 backdoor acik olmali
+2026-12-10 12:10:55 | METRIC VM.BACKDOOR.RPCI [SIM]  w=9 ev='RPCI' komut kanali bulundu
+2026-12-10 12:10:55 | METRIC VM.VMCI.DEVICE [SIM]  w=12 ev=acildi
+2026-12-10 12:10:55 | METRIC VM.FW.RSMB_VENDOR [SIM]  w=12 ev=VMware, Inc.
+2026-12-10 12:10:55 | METRIC VM.FW.SMBIOS_SERIAL_UUID [SIM]  w=11 ev=VMware-42 1a 9f 6b ...
+2026-12-10 12:10:55 | METRIC VM.FILE.TOOLS_DIR [SIM]  w=12 ev=var
+2026-12-10 12:10:55 | METRIC VM.FILE.DRIVERS [SIM]  w=12 ev=3 surucu
+2026-12-10 12:10:55 | METRIC VM.FILE.PREFETCH [SIM]  w=5 ev=VMWARETOOLSD-0A11.pf
+2026-12-10 12:10:55 | METRIC VM.PROC.TOOLSD [SIM]  w=10 ev=vmtoolsd.exe
+2026-12-10 12:10:55 | METRIC VM.HGFS.SHARES [MISS]  w=8 ev=- det=-
+2026-12-10 12:10:55 | METRIC VM.MAC.OUI [SIM]  w=14 ev=00:0C:29:1A:2B:3C
+2026-12-10 12:10:55 | METRIC VM.NET.NIC_NAME [SIM]  w=10 ev=vmxnet3 Ethernet Adapter - Static
+2026-12-10 12:10:55 | METRIC VM.DISK.MODEL [SIM]  w=10 ev=VMware Virtual disk
+2026-12-10 12:10:55 | METRIC VM.DISK.SERIAL [SIM]  w=9 ev=VMware Virtual disk
+2026-12-10 12:10:55 | METRIC VM.WMI.CSP [SIM]  w=11 ev=VMware, Inc.
+2026-12-10 12:10:55 | METRIC VM.WMI.CSPRODUCT [SIM]  w=10 ev=VMware7,1
+2026-12-10 12:10:55 | METRIC VM.WMI.BIOS [SIM]  w=11 ev=VMware-42 1a ...
+2026-12-10 12:10:55 | METRIC VM.WMI.PROC [SIM]  w=8 ev=AMD EPYC 7402P 64-Core Processor
+2026-12-10 12:10:55 | METRIC VM.TIME.TSC_DRIFT [SIM]  w=3 ev=210.0ppm
+2026-12-10 12:10:55 | METRIC VM.TIME.SLEEP_DRIFT [SIM]  w=3 ev=132ms
+2026-12-10 12:10:55 | METRIC VM.TBL.SIDT [SIM]  w=1 ev=base=0xFFFFFFFFFFE00000
+2026-12-10 12:10:55 | METRIC VM.TBL.STR [SIM]  w=1 ev=TR=0x0040, LDT=0
+2026-12-10 12:10:55 | METRIC AD.API.ISDEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:55 | METRIC AD.PEB.BEINGDEBUGGED [SIM]  w=10 ev=0x00
+2026-12-10 12:10:55 | METRIC AD.API.REMOTE_DEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:55 | METRIC AD.NTQIP.DEBUGPORT [SIM]  w=12 ev=port=0
+2026-12-10 12:10:55 | METRIC AD.NTQIP.DEBUGOBJECT [SIM]  w=12 ev=0
+2026-12-10 12:10:55 | METRIC AD.PEB.NTGLOBALFLAG [SIM]  w=8 ev=0x00
+2026-12-10 12:10:55 | METRIC AD.HWBP.DR_REGISTERS [SIM]  w=9 ev=Dr7=0
+2026-12-10 12:10:55 | METRIC AD.SCAN.INT3_BYTES [SIM]  w=5 ev=12 (temiz derleme)
+2026-12-10 12:10:55 | METRIC AD.TRICK.CLOSEHANDLE [SIM]  w=8 ev=ERROR_INVALID_HANDLE (temiz)
+2026-12-10 12:10:55 | METRIC AD.TRICK.OUTPUTDEBUGSTRING [SIM]  w=6 ev=hata dondu (temiz)
+2026-12-10 12:10:55 | METRIC AD.PROC.DEBUGGERS [SIM]  w=10 ev=yok
+2026-12-10 12:10:55 | METRIC AD.WIN.DEBUGGER_WND [SIM]  w=8 ev=yok
+2026-12-10 12:10:55 | METRIC AD.PROC.PARENT [SIM]  w=5 ev=explorer.exe
+2026-12-10 12:10:55 | METRIC AD.TIMING.GETTICKCOUNT [SIM]  w=4 ev=38ms
+2026-12-10 12:10:55 | METRIC AD.TIMING.QPC_DELTA [SIM]  w=4 ev=36.42ms
+2026-12-10 12:10:55 | METRIC AD.SCAN.INT2D_PAIRS [SIM]  w=6 ev=0 adet (temiz)
+2026-12-10 12:10:55 | METRIC AD.NTQIP.DEBUGFLAGS [SIM]  w=10 ev=1 (temiz)
+2026-12-10 12:10:55 | METRIC AD.PROTECT.HIDE_THREAD [SIM]  w=0 ev=thread gizlendi (sim)
+2026-12-10 12:10:55 | METRIC AD.TLS.CALLBACKS [INFO]  w=2 ev=mod-3'te PE bazli raporlanir
+2026-12-10 12:10:55 | METRIC AD.SYS.KERNDBG [SIM]  w=9 ev=enabled=0 notpresent=1 (temiz)
+2026-12-10 12:10:55 | METRIC AD.VEH.INT3_TRIP [SIM]  w=7 ev=VEH yakaladi=1 — temiz akis
+2026-12-10 12:10:55 | METRIC AD.CPUID.LATENCY [SIM]  w=6 ev=596 ns/cagri (esik aldi, VM tarafindan zaten raporlandi)
+2026-12-10 12:10:55 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=E9 3C 07 A1 00 (jmp) det=inline hook
+2026-12-10 12:10:55 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=E9 9B 12 6F 00 (jmp) det=inline hook
+2026-12-10 12:10:55 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=6A 60 (temiz push) det=temiz gorunuyor
+2026-12-10 12:10:55 | METRIC HK.HOOK.INLINE [MISS]  w=12 ev=- det=-
+2026-12-10 12:10:55 | METRIC HK.HOOK.HOTPATCH [SIM]  w=10 ev=E9 @fn-5 + mov edi,edi det=hotpatch kullanimi
+2026-12-10 12:10:55 | METRIC HK.HOOK.IAT [SIM]  w=11 ev=IAT -> hook64.dll+2f1a ( SecureGuard.dll) det=iat_patch: 1112 repo ailesi
+2026-12-10 12:10:55 | METRIC HK.UNHOOK.NTDL [SIM]  w=8 ev=fark: 37/8byte blok — 6 API hook det=unhooking: disk kopyasindan geri yuklenebilir
+2026-12-10 12:10:55 | METRIC HK.INTEG.TEXT_CRC [SIM]  w=9 ev=CRC=4F9A21C3 (ref=a03b1e77) FARK det=memory_write_patch: bedene yama yazilmis
+2026-12-10 12:10:55 | METRIC EN.PROC.PARENT [SIM]  w=10 ev=explorer.exe det=parent_process_check: 214 repo — beklenen ebeveyn dogru (MISS)
+2026-12-10 12:10:55 | METRIC EN.PROC.SAME_EXE [SIM]  w=13 ev=2 kopya: mcg.exe:4182 + mcg.exe:5237 det=process_enumeration: 64 repo
+2026-12-10 12:10:55 | METRIC EN.SESSION.COUNT [SIM]  w=9 ev=aktif oturum=1 det=session_terminal: 12 repo
+2026-12-10 12:10:55 | METRIC INJ.THREAD.START [SIM]  w=12 ev=1 thread (TID 5237) baslangic: SecureGuard.dll!DllMain det=injection: 64 repo — CreateRemoteThread+LoadLibrary imzasi
+2026-12-10 12:10:55 | METRIC INJ.MOD.UNKNOWN [SIM]  w=10 ev=1 bilinmeyen modul: SecureGuard.dll det=rasgele adli DLL = manual map / enjeksiyon izi
+2026-12-10 12:10:55 | METRIC INJ.REG.APPINIT [SIM]  w=8 ev=SecureGuard.dll (HIT) det=dolu — her surece DLL enjekte edilir
+2026-12-10 12:10:55 | METRIC INJ.WIN.FINDWINDOW [SIM]  w=9 ev=x64dbg | ProcessHacker penceresi bulundu det=findwindow_scan: 47 repo
+2026-12-10 12:10:55 | METRIC HW.REG.MACHINEGUID [SIM]  w=0 ev=2f3a9c1e-77d4-4b18-9e02-6c5f4d3b1a7e
+2026-12-10 12:10:55 | METRIC HW.FS.VOLUME_SERIAL [SIM]  w=0 ev=1A2B3C4D
+2026-12-10 12:10:55 | METRIC HW.DISK.SERIAL [SIM]  w=0 ev=VMware Virtual disk 2020v42
+2026-12-10 12:10:55 | METRIC HW.NIC.MAC [SIM]  w=0 ev=00:0C:29:1A:2B:3C
+2026-12-10 12:10:55 | METRIC HW.SMBIOS.SERIAL [SIM]  w=0 ev=VMware-42 1a 9f 6b c5 44 3e 9d
+2026-12-10 12:10:55 | METRIC HW.OS.PRODUCTID [SIM]  w=0 ev=00330-00000-00000-AA512
+2026-12-10 12:10:55 | METRIC HW.GPU.NAME [SIM]  w=0 ev=VMware SVGA 3D (WDDM)
+2026-12-10 12:10:55 | METRIC HW.CPU.BRAND [OK]  w=0 ev=Intel(R) Xeon(R) Processor
+2026-12-10 12:10:55 | METRIC HW.COMPOSITE.SHA256 [OK]  w=0 ev=a285d8288b03d50d2b9335efe2800fdb... det=makine kimligi: birlesik bilesenlerin SHA-256 ozeti
+2026-12-10 12:10:55 | METRIC MC.MUTEX.GLOBAL [OK]  w=20 ev=Global\MCG_MyGame_a285d828 det=bu ornek sahibi (flock gercek)
+2026-12-10 12:10:55 | METRIC MC.EVENT.GLOBAL [OK]  w=8 ev=Global\MCG_EVT_MyGame
+2026-12-10 12:10:55 | METRIC MC.SHAREDMEM.TABLE [OK]  w=10 ev=Global\MCG_MAP_MyGame
+2026-12-10 12:10:55 | METRIC MC.WND.CLASS_SCAN [OK]  w=10 ev=0 pencere
+2026-12-10 12:10:55 | METRIC MC.SESSION.COUNT [OK]  w=5 ev=session=1 (tek ornek)
+2026-12-10 12:10:55 | METRIC MC.FILE.LOCK [OK]  w=15 ev=/tmp/MCG_MyGame.lock det=kilit alindi (bu ornek)
+2026-12-10 12:10:55 | METRIC MC.REG.INSTANCE_COUNTER [OK]  w=12 ev=0 kayit det=hwid=a285d828 icin kayitli ornek sayisi
+2026-12-10 12:10:55 | SONUC: vm=VM dbg=yok hook=var inj=var mc=ALLOWED
+
+==== multiclient_guard DEV oturum 2026-12-10 12:10:55 ====
+2026-12-10 12:10:55 | MODE 1 basladi — uygulama=MyGame (ikinci ornek sim)
+2026-12-10 12:10:55 | METRIC VM.CPUID.HYPERVISOR_BIT [SIM]  w=6 ev=set
+2026-12-10 12:10:55 | METRIC VM.CPUID.HV_VENDOR [SIM]  w=15 ev=VMwareVMware det=VMware
+2026-12-10 12:10:55 | METRIC VM.CPUID.BRAND [MISS]  w=8 ev=- det=-
+2026-12-10 12:10:55 | METRIC VM.CPUID.TIMING [SIM]  w=7 ev=980ns/cagri (>600ns esik)
+2026-12-10 12:10:55 | METRIC VM.CPUID.TSC_INVARIANT [INFO]  w=2 ev=var
+2026-12-10 12:10:55 | METRIC VM.REG.SYSTEM_BIOS [SIM]  w=13 ev=VMWARE - virtual042
+2026-12-10 12:10:55 | METRIC VM.REG.CPU_NAME [SIM]  w=8 ev=AMD EPYC 7402P 64-Core Processor det=host CPU gecilir
+2026-12-10 12:10:55 | METRIC VM.REG.VMWARE_TOOLS [SIM]  w=13 ev=kurulu
+2026-12-10 12:10:55 | METRIC VM.REG.VBOX_ADDITIONS [MISS]  w=13 ev=- det=-
+2026-12-10 12:10:55 | METRIC VM.REG.VM_SERVICES [SIM]  w=12 ev=6 VM servisi
+2026-12-10 12:10:55 | METRIC VM.REG.PCI_ENUM [SIM]  w=11 ev=VEN_15AD&DEV_0405 VMware SVGA II
+2026-12-10 12:10:55 | METRIC VM.REG.DISK_ENUM [SIM]  w=10 ev=DiskVMware_Virtual_IDE___VMware_Virtual_IDE
+2026-12-10 12:10:55 | METRIC VM.REG.INSTALLED [SIM]  w=11 ev=DisplayIcon VMwareToolCmd
+2026-12-10 12:10:55 | METRIC VM.REG.NETCONN [SIM]  w=8 ev=VMware Network Adapter VMnet1/8
+2026-12-10 12:10:55 | METRIC VM.BACKDOOR.PORT0X5658 [SIM]  w=14 ev=vmci + vmx86 surucusu mevcut — ring3 backdoor acik olmali
+2026-12-10 12:10:55 | METRIC VM.BACKDOOR.RPCI [SIM]  w=9 ev='RPCI' komut kanali bulundu
+2026-12-10 12:10:55 | METRIC VM.VMCI.DEVICE [SIM]  w=12 ev=acildi
+2026-12-10 12:10:55 | METRIC VM.FW.RSMB_VENDOR [SIM]  w=12 ev=VMware, Inc.
+2026-12-10 12:10:55 | METRIC VM.FW.SMBIOS_SERIAL_UUID [SIM]  w=11 ev=VMware-42 1a 9f 6b ...
+2026-12-10 12:10:55 | METRIC VM.FILE.TOOLS_DIR [SIM]  w=12 ev=var
+2026-12-10 12:10:55 | METRIC VM.FILE.DRIVERS [SIM]  w=12 ev=3 surucu
+2026-12-10 12:10:55 | METRIC VM.FILE.PREFETCH [SIM]  w=5 ev=VMWARETOOLSD-0A11.pf
+2026-12-10 12:10:55 | METRIC VM.PROC.TOOLSD [SIM]  w=10 ev=vmtoolsd.exe
+2026-12-10 12:10:55 | METRIC VM.HGFS.SHARES [MISS]  w=8 ev=- det=-
+2026-12-10 12:10:55 | METRIC VM.MAC.OUI [SIM]  w=14 ev=00:0C:29:1A:2B:3C
+2026-12-10 12:10:55 | METRIC VM.NET.NIC_NAME [SIM]  w=10 ev=vmxnet3 Ethernet Adapter - Static
+2026-12-10 12:10:55 | METRIC VM.DISK.MODEL [SIM]  w=10 ev=VMware Virtual disk
+2026-12-10 12:10:55 | METRIC VM.DISK.SERIAL [SIM]  w=9 ev=VMware Virtual disk
+2026-12-10 12:10:55 | METRIC VM.WMI.CSP [SIM]  w=11 ev=VMware, Inc.
+2026-12-10 12:10:55 | METRIC VM.WMI.CSPRODUCT [SIM]  w=10 ev=VMware7,1
+2026-12-10 12:10:55 | METRIC VM.WMI.BIOS [SIM]  w=11 ev=VMware-42 1a ...
+2026-12-10 12:10:55 | METRIC VM.WMI.PROC [SIM]  w=8 ev=AMD EPYC 7402P 64-Core Processor
+2026-12-10 12:10:55 | METRIC VM.TIME.TSC_DRIFT [SIM]  w=3 ev=210.0ppm
+2026-12-10 12:10:55 | METRIC VM.TIME.SLEEP_DRIFT [SIM]  w=3 ev=132ms
+2026-12-10 12:10:55 | METRIC VM.TBL.SIDT [SIM]  w=1 ev=base=0xFFFFFFFFFFE00000
+2026-12-10 12:10:55 | METRIC VM.TBL.STR [SIM]  w=1 ev=TR=0x0040, LDT=0
+2026-12-10 12:10:55 | METRIC AD.API.ISDEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:55 | METRIC AD.PEB.BEINGDEBUGGED [SIM]  w=10 ev=0x00
+2026-12-10 12:10:55 | METRIC AD.API.REMOTE_DEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:55 | METRIC AD.NTQIP.DEBUGPORT [SIM]  w=12 ev=port=0
+2026-12-10 12:10:55 | METRIC AD.NTQIP.DEBUGOBJECT [SIM]  w=12 ev=0
+2026-12-10 12:10:55 | METRIC AD.PEB.NTGLOBALFLAG [SIM]  w=8 ev=0x00
+2026-12-10 12:10:55 | METRIC AD.HWBP.DR_REGISTERS [SIM]  w=9 ev=Dr7=0
+2026-12-10 12:10:55 | METRIC AD.SCAN.INT3_BYTES [SIM]  w=5 ev=12 (temiz derleme)
+2026-12-10 12:10:55 | METRIC AD.TRICK.CLOSEHANDLE [SIM]  w=8 ev=ERROR_INVALID_HANDLE (temiz)
+2026-12-10 12:10:55 | METRIC AD.TRICK.OUTPUTDEBUGSTRING [SIM]  w=6 ev=hata dondu (temiz)
+2026-12-10 12:10:55 | METRIC AD.PROC.DEBUGGERS [SIM]  w=10 ev=yok
+2026-12-10 12:10:55 | METRIC AD.WIN.DEBUGGER_WND [SIM]  w=8 ev=yok
+2026-12-10 12:10:55 | METRIC AD.PROC.PARENT [SIM]  w=5 ev=explorer.exe
+2026-12-10 12:10:55 | METRIC AD.TIMING.GETTICKCOUNT [SIM]  w=4 ev=38ms
+2026-12-10 12:10:55 | METRIC AD.TIMING.QPC_DELTA [SIM]  w=4 ev=36.42ms
+2026-12-10 12:10:55 | METRIC AD.SCAN.INT2D_PAIRS [SIM]  w=6 ev=0 adet (temiz)
+2026-12-10 12:10:55 | METRIC AD.NTQIP.DEBUGFLAGS [SIM]  w=10 ev=1 (temiz)
+2026-12-10 12:10:55 | METRIC AD.PROTECT.HIDE_THREAD [SIM]  w=0 ev=thread gizlendi (sim)
+2026-12-10 12:10:55 | METRIC AD.TLS.CALLBACKS [INFO]  w=2 ev=mod-3'te PE bazli raporlanir
+2026-12-10 12:10:55 | METRIC AD.SYS.KERNDBG [SIM]  w=9 ev=enabled=0 notpresent=1 (temiz)
+2026-12-10 12:10:55 | METRIC AD.VEH.INT3_TRIP [SIM]  w=7 ev=VEH yakaladi=1 — temiz akis
+2026-12-10 12:10:55 | METRIC AD.CPUID.LATENCY [SIM]  w=6 ev=596 ns/cagri (esik aldi, VM tarafindan zaten raporlandi)
+2026-12-10 12:10:55 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=E9 3C 07 A1 00 (jmp) det=inline hook
+2026-12-10 12:10:55 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=E9 9B 12 6F 00 (jmp) det=inline hook
+2026-12-10 12:10:55 | METRIC HK.HOOK.INLINE [SIM]  w=12 ev=6A 60 (temiz push) det=temiz gorunuyor
+2026-12-10 12:10:55 | METRIC HK.HOOK.INLINE [MISS]  w=12 ev=- det=-
+2026-12-10 12:10:55 | METRIC HK.HOOK.HOTPATCH [SIM]  w=10 ev=E9 @fn-5 + mov edi,edi det=hotpatch kullanimi
+2026-12-10 12:10:55 | METRIC HK.HOOK.IAT [SIM]  w=11 ev=IAT -> hook64.dll+2f1a ( SecureGuard.dll) det=iat_patch: 1112 repo ailesi
+2026-12-10 12:10:55 | METRIC HK.UNHOOK.NTDL [SIM]  w=8 ev=fark: 37/8byte blok — 6 API hook det=unhooking: disk kopyasindan geri yuklenebilir
+2026-12-10 12:10:55 | METRIC HK.INTEG.TEXT_CRC [SIM]  w=9 ev=CRC=4F9A21C3 (ref=a03b1e77) FARK det=memory_write_patch: bedene yama yazilmis
+2026-12-10 12:10:55 | METRIC EN.PROC.PARENT [SIM]  w=10 ev=explorer.exe det=parent_process_check: 214 repo — beklenen ebeveyn dogru (MISS)
+2026-12-10 12:10:55 | METRIC EN.PROC.SAME_EXE [SIM]  w=13 ev=2 kopya: mcg.exe:4182 + mcg.exe:5237 det=process_enumeration: 64 repo
+2026-12-10 12:10:55 | METRIC EN.SESSION.COUNT [SIM]  w=9 ev=aktif oturum=1 det=session_terminal: 12 repo
+2026-12-10 12:10:55 | METRIC INJ.THREAD.START [SIM]  w=12 ev=1 thread (TID 5237) baslangic: SecureGuard.dll!DllMain det=injection: 64 repo — CreateRemoteThread+LoadLibrary imzasi
+2026-12-10 12:10:55 | METRIC INJ.MOD.UNKNOWN [SIM]  w=10 ev=1 bilinmeyen modul: SecureGuard.dll det=rasgele adli DLL = manual map / enjeksiyon izi
+2026-12-10 12:10:55 | METRIC INJ.REG.APPINIT [SIM]  w=8 ev=SecureGuard.dll (HIT) det=dolu — her surece DLL enjekte edilir
+2026-12-10 12:10:55 | METRIC INJ.WIN.FINDWINDOW [SIM]  w=9 ev=x64dbg | ProcessHacker penceresi bulundu det=findwindow_scan: 47 repo
+2026-12-10 12:10:55 | METRIC HW.REG.MACHINEGUID [SIM]  w=0 ev=2f3a9c1e-77d4-4b18-9e02-6c5f4d3b1a7e
+2026-12-10 12:10:55 | METRIC HW.FS.VOLUME_SERIAL [SIM]  w=0 ev=1A2B3C4D
+2026-12-10 12:10:55 | METRIC HW.DISK.SERIAL [SIM]  w=0 ev=VMware Virtual disk 2020v42
+2026-12-10 12:10:55 | METRIC HW.NIC.MAC [SIM]  w=0 ev=00:0C:29:1A:2B:3C
+2026-12-10 12:10:55 | METRIC HW.SMBIOS.SERIAL [SIM]  w=0 ev=VMware-42 1a 9f 6b c5 44 3e 9d
+2026-12-10 12:10:55 | METRIC HW.OS.PRODUCTID [SIM]  w=0 ev=00330-00000-00000-AA512
+2026-12-10 12:10:55 | METRIC HW.GPU.NAME [SIM]  w=0 ev=VMware SVGA 3D (WDDM)
+2026-12-10 12:10:55 | METRIC HW.CPU.BRAND [OK]  w=0 ev=Intel(R) Xeon(R) Processor
+2026-12-10 12:10:55 | METRIC HW.COMPOSITE.SHA256 [OK]  w=0 ev=a285d8288b03d50d2b9335efe2800fdb... det=makine kimligi: birlesik bilesenlerin SHA-256 ozeti
+2026-12-10 12:10:55 | METRIC MC.MUTEX.GLOBAL [SIM]  w=20 ev=Global\MCG_MyGame_a285d828 det=ikinci ornek: ERROR_ALREADY_EXISTS
+2026-12-10 12:10:55 | METRIC MC.EVENT.GLOBAL [SIM]  w=8 ev=Global\MCG_EVT_MyGame det=ikinci ornek: dolu
+2026-12-10 12:10:55 | METRIC MC.SHAREDMEM.TABLE [SIM]  w=10 ev=Global\MCG_MAP_MyGame det=ikinci ornek: tabloda 1 kayit var (pid=1337, ayni hwid)
+2026-12-10 12:10:55 | METRIC MC.WND.CLASS_SCAN [SIM]  w=10 ev=1 det=ikinci ornek: MCG_GAME_WND penceresi zaten acik
+2026-12-10 12:10:55 | METRIC MC.SESSION.COUNT [SIM]  w=5 ev=ayni oturumda 2. ornek
+2026-12-10 12:10:55 | METRIC MC.FILE.LOCK [SIM]  w=15 ev=/tmp/MCG_MyGame.lock det=ikinci ornek: kilit alinamaz (EWOULDBLOCK)
+2026-12-10 12:10:55 | METRIC MC.REG.INSTANCE_COUNTER [HIT]  w=12 ev=1 kayit det=hwid=a285d828 icin kayitli ornek sayisi
+2026-12-10 12:10:55 | SONUC: vm=VM dbg=yok hook=var inj=var mc=BLOCKED
+
+==== multiclient_guard DEV oturum 2026-12-10 12:10:55 ====
+2026-12-10 12:10:55 | MODE 2 basladi
+2026-12-10 12:10:55 | METRIC PROC.PID [OK]  w=0 ev=4712
+2026-12-10 12:10:55 | METRIC PROC.NAME [OK]  w=0 ev=GameGuard
+2026-12-10 12:10:55 | METRIC PROC.PATH [OK]  w=0 ev=C:\Games\GameGuard
+2026-12-10 12:10:55 | METRIC PROC.CMDLINE [OK]  w=0 ev=GameGuard --windowed --anti-multiclient
+2026-12-10 12:10:55 | METRIC PROC.MODULES [SIM]  w=0 ev=7
+2026-12-10 12:10:55 | METRIC PROC.MOD[0] [SIM]  w=0 ev=kernel32.dll
+2026-12-10 12:10:55 | METRIC PROC.MOD[1] [SIM]  w=0 ev=user32.dll
+2026-12-10 12:10:55 | METRIC PROC.MOD[2] [SIM]  w=0 ev=ntdll.dll
+2026-12-10 12:10:55 | METRIC PROC.MOD[3] [SIM]  w=0 ev=KernelBase.dll
+2026-12-10 12:10:55 | METRIC PROC.MOD[4] [SIM]  w=0 ev=gdi32.dll
+2026-12-10 12:10:55 | METRIC PROC.MOD[5] [SIM]  w=0 ev=GameGuard.dll
+2026-12-10 12:10:55 | METRIC PROC.GUARD_DLLS [HIT]  w=15 ev=GameGuard.dll GameGuard.dll  det=bilinen koruma/paketleme kutuphaneleri
+2026-12-10 12:10:55 | METRIC PROC.DEBUGGER [SIM]  w=10 ev=false
+2026-12-10 12:10:55 | METRIC PROC.PE.IAT_MUTEX [HIT]  w=20 ev=1
+2026-12-10 12:10:55 | METRIC PROC.PE.IAT_DEBUG [MISS]  w=10 ev=0
+2026-12-10 12:10:55 | METRIC PROC.PE.VM_BYTE_TRACES [HIT]  w=15 ev=4 det=cpuid(0F A2) / rdtsc(0F 31) / VMXh / port 0x5658 izleri
+2026-12-10 12:10:55 | METRIC PROC.PE.MUTEX_NAMES [HIT]  w=18 ev=CreateMutexW Global\{7E2B9C41-8A3D-4F5E-9C6B-1D2E3F4A5B6C} already running 
+2026-12-10 12:10:55 | METRIC PROC.HOOK.NTDL [SIM]  w=12 ev=E9 40 8C 12 00 — GameGuard kancası var det=function_hooking: 278 repo — koruma kancası kanıtı
+2026-12-10 12:10:55 | METRIC PROC.SESSION_ID [SIM]  w=6 ev=1 det=session_terminal: 12 repo — multiclient paralel sinyali
+2026-12-10 12:10:55 | METRIC PROC.VERDICT [INFO]  w=0 ev=EVET — koruma kanitlari: mutex importlari/koruma DLL/izler det=skor=96
+
+==== multiclient_guard DEV oturum 2026-12-10 12:10:55 ====
+2026-12-10 12:10:55 | MODE 3 basladi — file=/tmp/mcg_test_target.exe
+2026-12-10 12:10:55 | METRIC PE.MACHINE [OK]  w=0 ev=x64
+2026-12-10 12:10:55 | METRIC PE.TYPE [OK]  w=0 ev=EXE
+2026-12-10 12:10:55 | METRIC PE.ENTRY [OK]  w=0 ev=0x000000001000
+2026-12-10 12:10:55 | METRIC PE.IMAGEBASE [OK]  w=0 ev=0x000140000000
+2026-12-10 12:10:55 | METRIC PE.SUBSYSTEM [OK]  w=0 ev=3
+2026-12-10 12:10:55 | METRIC PE.DLLCHARS [OK]  w=0 ev=0x000000000080 det=0x40=DYNAMIC_BASE(ASLR) 0x4000=CFG 0x20=NX
+2026-12-10 12:10:55 | METRIC PE.SECTIONS [OK]  w=0 ev=3
+2026-12-10 12:10:55 | METRIC PE.RELOC [OK]  w=0 ev=0
+2026-12-10 12:10:55 | METRIC PE.EXPORTS [OK]  w=0 ev=0
+2026-12-10 12:10:55 | METRIC PE.TLS.CALLBACKS [MISS]  w=8 ev=0 det=TLS callback'ler koruma/anti-debug gizleme noktalaridir
+2026-12-10 12:10:55 | METRIC PE.IAT.CREATEMUTEX [HIT]  w=25 ev=1 det=multiclient koruma kaniti (tek-ornek kilidi)
+2026-12-10 12:10:55 | METRIC PE.IAT.ANTI_DEBUG [HIT]  w=10 ev=2
+2026-12-10 12:10:55 | METRIC PE.VM_TRACES [HIT]  w=20 ev=8 det=cpuid/rdtsc/SIDT/VMXh/0x5658 imzalarina dosya ici adresler
+2026-12-10 12:10:55 | METRIC PE.ANTIDEBUG_TRACES [HIT]  w=10 ev=1
+2026-12-10 12:10:55 | METRIC PE.MUTEX_CANDIDATES [HIT]  w=22 ev=3
+2026-12-10 12:10:55 | METRIC PE.FIND[0] [HIT]  w=2 ev=CreateMutexW @RVA 0x000000000702 det=string offset
+2026-12-10 12:10:55 | METRIC PE.FIND[1] [HIT]  w=2 ev=Global\{7E2B9C41-8A3D-4F5E-9C6B-1D2E3F4A5B6C} @RVA 0x000000000a00 det=string offset
+2026-12-10 12:10:55 | METRIC PE.FIND[2] [HIT]  w=2 ev=VMwareVMware @RVA 0x000000000a50 det=VM tespit stringi
+2026-12-10 12:10:55 | METRIC PE.FIND[3] [HIT]  w=2 ev=Microsoft Hv @RVA 0x000000000a60 det=VM tespit stringi
+2026-12-10 12:10:55 | METRIC PE.FIND[4] [HIT]  w=2 ev=SystemBiosVersion @RVA 0x000000000a70 det=VM tespit stringi
+2026-12-10 12:10:55 | METRIC PE.FIND[5] [HIT]  w=2 ev=already running @RVA 0x000000000a88 det=string offset
+2026-12-10 12:10:55 | METRIC PE.FIND[6] [HIT]  w=2 ev=IsDebuggerPresent @RVA 0x000000000a9c det=anti-debug stringi
+2026-12-10 12:10:55 | METRIC PE.FIND[7] [HIT]  w=2 ev=0fa2 @RVA 0x000000001180 det=.text +384
+2026-12-10 12:10:55 | METRIC PE.FIND[8] [HIT]  w=2 ev=0f31 @RVA 0x000000001182 det=.text +386
+2026-12-10 12:10:55 | METRIC PE.FIND[9] [HIT]  w=2 ev=68584d56 @RVA 0x00000000118d det=.text +397
+2026-12-10 12:10:55 | METRIC PE.FIND[10] [HIT]  w=2 ev=ba5856 @RVA 0x000000001184 det=.text +388
+2026-12-10 12:10:55 | METRIC PE.FIND[11] [HIT]  w=2 ev=3x 0xCC @RVA 0x000000001031 det=.text
+2026-12-10 12:10:55 | METRIC PE.VERDICT [INFO]  w=0 ev=KORUMALI — kanitlar yukarida det=skor=77
+
+==== multiclient_guard DEV oturum 2026-12-10 12:10:55 ====
+2026-12-10 12:10:55 | MODE 3 basladi — file=/tmp/mcg_test_target.exe
+2026-12-10 12:10:55 | METRIC PE.MACHINE [OK]  w=0 ev=x64
+2026-12-10 12:10:55 | METRIC PE.TYPE [OK]  w=0 ev=EXE
+2026-12-10 12:10:55 | METRIC PE.ENTRY [OK]  w=0 ev=0x000000001000
+2026-12-10 12:10:55 | METRIC PE.IMAGEBASE [OK]  w=0 ev=0x000140000000
+2026-12-10 12:10:55 | METRIC PE.SUBSYSTEM [OK]  w=0 ev=3
+2026-12-10 12:10:55 | METRIC PE.DLLCHARS [OK]  w=0 ev=0x000000000080 det=0x40=DYNAMIC_BASE(ASLR) 0x4000=CFG 0x20=NX
+2026-12-10 12:10:55 | METRIC PE.SECTIONS [OK]  w=0 ev=3
+2026-12-10 12:10:55 | METRIC PE.RELOC [OK]  w=0 ev=0
+2026-12-10 12:10:55 | METRIC PE.EXPORTS [OK]  w=0 ev=0
+2026-12-10 12:10:55 | METRIC PE.TLS.CALLBACKS [MISS]  w=8 ev=0 det=TLS callback'ler koruma/anti-debug gizleme noktalaridir
+2026-12-10 12:10:55 | METRIC PE.IAT.CREATEMUTEX [HIT]  w=25 ev=1 det=multiclient koruma kaniti (tek-ornek kilidi)
+2026-12-10 12:10:55 | METRIC PE.IAT.ANTI_DEBUG [HIT]  w=10 ev=2
+2026-12-10 12:10:55 | METRIC PE.VM_TRACES [HIT]  w=20 ev=8 det=cpuid/rdtsc/SIDT/VMXh/0x5658 imzalarina dosya ici adresler
+2026-12-10 12:10:55 | METRIC PE.ANTIDEBUG_TRACES [HIT]  w=10 ev=1
+2026-12-10 12:10:55 | METRIC PE.MUTEX_CANDIDATES [HIT]  w=22 ev=3
+2026-12-10 12:10:55 | METRIC PE.FIND[0] [HIT]  w=2 ev=CreateMutexW @RVA 0x000000000702 det=string offset
+2026-12-10 12:10:55 | METRIC PE.FIND[1] [HIT]  w=2 ev=Global\{7E2B9C41-8A3D-4F5E-9C6B-1D2E3F4A5B6C} @RVA 0x000000000a00 det=string offset
+2026-12-10 12:10:55 | METRIC PE.FIND[2] [HIT]  w=2 ev=VMwareVMware @RVA 0x000000000a50 det=VM tespit stringi
+2026-12-10 12:10:55 | METRIC PE.FIND[3] [HIT]  w=2 ev=Microsoft Hv @RVA 0x000000000a60 det=VM tespit stringi
+2026-12-10 12:10:55 | METRIC PE.FIND[4] [HIT]  w=2 ev=SystemBiosVersion @RVA 0x000000000a70 det=VM tespit stringi
+2026-12-10 12:10:55 | METRIC PE.FIND[5] [HIT]  w=2 ev=already running @RVA 0x000000000a88 det=string offset
+2026-12-10 12:10:55 | METRIC PE.FIND[6] [HIT]  w=2 ev=IsDebuggerPresent @RVA 0x000000000a9c det=anti-debug stringi
+2026-12-10 12:10:55 | METRIC PE.FIND[7] [HIT]  w=2 ev=0fa2 @RVA 0x000000001180 det=.text +384
+2026-12-10 12:10:55 | METRIC PE.FIND[8] [HIT]  w=2 ev=0f31 @RVA 0x000000001182 det=.text +386
+2026-12-10 12:10:55 | METRIC PE.FIND[9] [HIT]  w=2 ev=68584d56 @RVA 0x00000000118d det=.text +397
+2026-12-10 12:10:55 | METRIC PE.FIND[10] [HIT]  w=2 ev=ba5856 @RVA 0x000000001184 det=.text +388
+2026-12-10 12:10:55 | METRIC PE.FIND[11] [HIT]  w=2 ev=3x 0xCC @RVA 0x000000001031 det=.text
+2026-12-10 12:10:55 | METRIC PE.VERDICT [INFO]  w=0 ev=KORUMALI — kanitlar yukarida det=skor=77
