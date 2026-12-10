@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — Faz-2 Canlı İlerleme
 
-*Son güncelleme: 2026-12-10 10:44:29 (otomatik checkpoint)*
+*Son güncelleme: 2026-12-10 10:45:06 (otomatik checkpoint)*
 
 **Taranan repo: 7,900 / 70,864 (11.1%)** — hedef: 70.866 DEEP reposu, satır-satır
 
@@ -53,7 +53,7 @@
 |---|---|---|
 | kSweepDie (DIE 10.923 + PEiD 8.360 FP-elemeli) | 933 | horsicq/DIE + PEiD DB ağı |
 | kSweepPG (PackGenome CCS'23) | 196 | packing-box/PackGenome |
-| kSweepHex (frekans-doğrulanmış magic) | 0 | 70.864-repo tarama |
+| kSweepHex (frekans-doğrulanmış magic) | 153 | 70.864-repo tarama |
 | kSweepVer (sürüm merdivenleri) | 113 | 70.864-repo tarama |
 | kDotNetSigs (.NET obfuscator dizeleri) | 54 | de4dot + el denetimi |
 | kDotNetConsts (.NET kripto sabitleri) | 8 | Confuser.Runtime kaynakları |
