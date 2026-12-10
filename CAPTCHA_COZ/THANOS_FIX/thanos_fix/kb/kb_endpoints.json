@@ -4,7 +4,7 @@
    "https://2captcha.com/in.php",
    "https://2captcha.com/res.php"
   ],
-  "evidence_repos": 278,
+  "evidence_repos": 279,
   "example_repos": [
    "projectdiscovery/katana",
    "tiagozip/cap",
@@ -32,7 +32,7 @@
    "https://api.capmonster.cloud/createTask",
    "https://api.capmonster.cloud/getTaskResult"
   ],
-  "evidence_repos": 50,
+  "evidence_repos": 51,
   "example_repos": [
    "VeNoMouS/cloudscraper",
    "TheSmallHanCat/flow2api",
@@ -127,7 +127,7 @@
  },
  "endpoints": {
   "urls": [],
-  "evidence_repos": 618,
+  "evidence_repos": 620,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
