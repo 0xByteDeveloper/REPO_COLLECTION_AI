@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 00:13:09)
+## Şu anki durum  (güncelleme: 2026-12-10 00:23:14)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 14094 / 60.676 |
+| İşlenen repo | 14392 / 60.676 |
 | Seçim penceresi | 16000 (bu zincir koşusu) |
-| Bulgulu repo | 4972 |
+| Bulgulu repo | 5118 |
 | Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 71.2 MB (%80 disk kuralı) |
+| Korunan kaynak | 74.1 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | michaelkleber/privacy-model |
-| Son koşu zamanı | 2026-12-10 00:13:07 |
+| Son repo | Adhishtanaka/thir |
+| Son koşu zamanı | 2026-12-10 00:23:12 |
 
 ## Zincir
 
