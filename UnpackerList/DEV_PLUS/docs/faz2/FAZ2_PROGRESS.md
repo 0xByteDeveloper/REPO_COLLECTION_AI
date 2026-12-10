@@ -1,11 +1,11 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-10 01:01:27 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 01:11:39 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
-- **Taranan repo:** 8,528 / 70,864 (%12.0)
-- **Bekleyen:** 62,241
+- **Taranan repo:** 8,610 / 70,864 (%12.2)
+- **Bekleyen:** 62,159
 - **Entegre part:** 2 / 17
 - **Sweep tablosu:** 139,179 bayt (up_gm_sweep.inc)
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|
 | P01 | VMP+THM+ENG+A3X+DET | 3567 | 0 | 69 | 0 satır | ✅ entegre |
 | P02 | CFX+EAZ+NTR+SMA | 2842 | 0 | 15 | 0 satır | ✅ entegre |
-| P03 | D4-A | 2119 | 3186 | 11 | — | 🔄 koşuyor |
+| P03 | D4-A | 2201 | 3104 | 11 | — | 🔄 koşuyor |
 | P04 | D4-B | 0 | 5316 | 0 | — | 🔄 koşuyor |
 | P05 | D4-C | 0 | 4619 | 0 | — | 🔄 koşuyor |
 | P06 | UPX+KPE | 0 | 3107 | 0 | — | 🔄 koşuyor |
@@ -41,16 +41,16 @@
 - `[P01] BİTTİ: done=3400 empty=1 fail=63 süre=5696s`
 - `[P02] dalga 20: inen=7/7 (dl:11s ex:8s tara:2s) | part-toplam: done=2842 empty=0 fail=15 | 4469s`
 - `[P02] BİTTİ: done=2842 empty=0 fail=15 süre=4469s`
-- `[P03] dalga 14: inen=82/82 (dl:10s ex:19s tara:729s) | part-toplam: done=1147 empty=0 fail=1 | 3524s`
 - `[P03] dalga 15: inen=80/82 (dl:9s ex:54s tara:1376s) | part-toplam: done=1227 empty=0 fail=3 | 4972s`
+- `[P03] dalga 16: inen=82/82 (dl:15s ex:72s tara:1287s) | part-toplam: done=1309 empty=0 fail=3 | 6355s`
 
 ## Push döngüsü
 
-- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/zyve.png`
-- ` create mode 100644 iso_windows_edit/izleyiciFinder/docs/ss/izleyiciFinder_UI_7_optimizer_sifir_guven.png`
-- ` create mode 100755 multiclient_guard_data.json`
-- ` create mode 100644 virtualmachine_detect/parti8_report.md`
-- ` create mode 100644 virtualmachine_detect/scripts/build_parti8_report.py`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/twinravensplusmodpack.png`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/uosl.png`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/zentia.png`
+- ` create mode 100644 MMORPG_Clientless_Cheat/UIManager/web/logos/zingspeed-mobile.png`
+- ` create mode 100644 multiclient_guard/ANALYSIS/batch6_stats.md`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
