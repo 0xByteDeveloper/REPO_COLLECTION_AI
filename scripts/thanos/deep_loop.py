@@ -116,6 +116,18 @@ def load_pending(gh, done: set) -> list:
 def fill(gh, pending, cycle_repos: int) -> list:
     """Download tarballs into the store until full or budget spent."""
     os.makedirs(STORE, exist_ok=True)
+    # v2.5.2 CRASH RECOVERY: önceki ANALYZE'in ortasında süreç ölürse
+    # store'da yetim tarballar kalır; yeni örnek "store full" görüp boş
+    # cycle'larda döner. Yetimler batch'e geri alınır — analiz edilmeleri
+    # gerekir (indirilmiş ama işlenmemiş repo = kayıp iş).
+    orphans = []
+    for fn in os.listdir(STORE):
+        if not fn.endswith(".tar.gz"):
+            continue
+        repo = fn[:-len(".tar.gz")].replace("__", "/")
+        orphans.append((repo, os.path.join(STORE, fn)))
+    if orphans:
+        log(f"FILL: recovering {len(orphans)} orphan tarball(s) from crashed ANALYZE")
     # v2.3.1: permanent-fail set — repos that 404/410/ghost or exceed the
     # tarball cap are never retried on later cycles (they were being
     # re-attempted every cycle, wasting the FILL budget)
@@ -127,6 +139,7 @@ def fill(gh, pending, cycle_repos: int) -> list:
         except (json.JSONDecodeError, OSError):
             fails = set()
     got, skips = [], 0
+    got.extend(orphans)  # yetimler önce — pending taramasına girmeden diskte dururlarken görünmezler
     for repo in pending:
         if len(got) >= cycle_repos:
             break
@@ -141,7 +154,8 @@ def fill(gh, pending, cycle_repos: int) -> list:
         safe = repo.replace("/", "__") + ".tar.gz"
         path = os.path.join(STORE, safe)
         if os.path.exists(path):
-            got.append((repo, path))
+            if (repo, path) not in got:  # yetim olarak zaten eklendi
+                got.append((repo, path))
             continue
         url = f"https://codeload.github.com/{repo}/tar.gz/HEAD"
         req = urllib.request.Request(url, headers={
