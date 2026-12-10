@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 01:44:50)
+## Şu anki durum  (güncelleme: 2026-12-10 01:55:04)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 17470 / 60.676 |
+| İşlenen repo | 17787 / 60.676 |
 | Seçim penceresi | 18000 (bu zincir koşusu) |
-| Bulgulu repo | 5948 |
+| Bulgulu repo | 6111 |
 | Hata (boş/silinmiş) | 4 |
-| Korunan kaynak | 85.8 MB (%80 disk kuralı) |
+| Korunan kaynak | 86.9 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | olegshirko/anvil |
-| Son koşu zamanı | 2026-12-10 01:44:48 |
+| Son repo | ailazytech/antigravity-stock-analysis-workflow |
+| Son koşu zamanı | 2026-12-10 01:55:02 |
 
 ## Zincir
 
