@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **10.12.2026 23:30:01** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `64fd6b6`
+> Otomatik üretim: **10.12.2026 23:40:07** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `5912138`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **8.200** (%11.6) |
-| Bekleyen (pending) | 62.571 |
+| Taranan (done) | **8.350** (%11.8) |
+| Bekleyen (pending) | 62.421 |
 | Başarısız (dl/tar) | 89 |
-| Taranan satır (sinyal) | **439.714.097** |
-| Taranan dosya | 2.743.905 |
+| Taranan satır (sinyal) | **452.128.249** |
+| Taranan dosya | 2.806.224 |
 | Şu an koşan part | **P03** |
-| Son dalga | `[P03] dalga 6: inen=150/150 (dl:11s ex:11s tara:403s) | part-toplam: done=899 empty=0 fail=1 | 2269s` |
+| Son dalga | `[P03] dalga 7: inen=150/150 (dl:11s ex:10s tara:386s) | part-toplam: done=1049 empty=0 fail=1 | 2677s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -22,7 +22,7 @@
 |---|---|---|---|---|
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
-| P03 | 1791 | 3516 | 232.814.128 | KOŞUYOR 🔄 |
+| P03 | 1941 | 3366 | 245.228.280 | KOŞUYOR 🔄 |
 | P04 | 0 | 5316 | 0 | sırada ⏳ |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P03 | AngelH98/de4dot | D4 | 87.749 |
-| P03 | DjTrilogic/de4dot | D4 | 87.755 |
-| P03 | vivilyu/de4dot | D4 | 88.124 |
-| P03 | cryzlasm/de4dot | D4 | 94.471 |
-| P03 | ucifs/de4dot | D4 | 87.755 |
-| P03 | trietptm/de4dot | D4 | 89.072 |
-| P03 | pgfj18/de4dot | D4 | 89.070 |
-| P03 | destnity2018/de4dot | D4 | 89.070 |
+| P03 | deathmemory/de4dot | D4 | 84.930 |
+| P03 | PHPPlay/de4dot | D4 | 94.369 |
+| P03 | JamesLinus/de4dot | D4 | 94.369 |
+| P03 | cool2645/de4dot | D4 | 83.512 |
+| P03 | ahjkk/de4dot | D4 | 94.362 |
+| P03 | mrkoolaid/de4dot | D4 | 83.512 |
+| P03 | delatitude/de4dot | D4 | 83.512 |
+| P03 | mytechgroup/de4dot | D4 | 83.512 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 1791 |
+| D4 | 1941 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
