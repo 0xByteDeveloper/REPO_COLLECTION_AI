@@ -11,8 +11,10 @@ static void print_version() {
               << "211.351 repo tarandı (x9.1: tier-2 153.255 %100 + tier-3 8.253 + taze 943)\n"
               << "1.144.765 bilgi bankası girişi (x11: +316 resmî MS IP aralığı + 8 hayati servis)"
               << " · demo 1.134.802 kan emici tanımı\n"
-              << "x12: 4 MODLU panel — Tarayıcı · Kapatan · Canlı İzleme · GENİŞ OPTİMIZER (90+ ince ayar)\n"
-              << "x13: SIFIR GÜVEN — NCSI pasif mod · DoH kilidi · WNS kanalı · DEFAULT-DENY giden duvar\n";
+              << "x12: GENİŞ OPTİMIZER — Tarayıcı · Kapatan · Canlı İzleme + 90+ ince ayar menü\n"
+              << "x13: SIFIR GÜVEN — NCSI pasif mod · DoH kilidi · WNS kanalı · DEFAULT-DENY giden duvar\n"
+              << "x14: 5·PERFORMANS ÖLÇER — kan emiciler AÇIK (ÖNCE) ve KAPALI (SONRA)\n"
+              << "     durumda aynı 12 metrik ölçülür — kan maliyeti MB/%/ms görünür\n";
 }
 
 static void print_help() {
@@ -40,7 +42,7 @@ static void print_help() {
         "  x11 MS-IP AKILLI: Microsoft'in resmî (haftalık değişen) IP aralıkları\n"
         "  (Azure Service Tags · 316 CIDR) + hayati svchost koruması (Dnscache/\n"
         "  Dhcp/NlaSvc taşıyan svchost ASLA kesilmez — internet giderdi).\n"
-        "\nKOMUTLAR — 4 MOD\n"
+        "\nKOMUTLAR — 5 MOD\n"
         "  1·tarayici [--demo|--temiz] [--log YOL]\n"
         "                        KAN EMİCİLERİ TARAYICI: tara + katman kırılımı.\n"
         "                        --log YOL: bulgu listesini seçtiğin dosyaya yaz\n"
@@ -59,11 +61,18 @@ static void print_help() {
         "                        Logitech · Razer] · tarayıcılar · Windows 11 · uygulama)\n"
         "                        her satır: UYGULANMIŞ/AÇIK durumu · ★ önerilen ·\n"
         "                        risk · GERİ AL komutu\n"
+        "  5·performans [--once|--sonra|--karsilastir] [--demo|--temiz] [--rapor YOL]\n"
+        "                        PERFORMANS ÖLÇER — 12 metrik: CPU % · RAM · süreç ·\n"
+        "                        kan emici süreç+RAM · çalışan servis · disk yazma/\n"
+        "                        okuma MB/s · işlemci mikro skoru · DNS ms · TCP ms ·\n"
+        "                        uptime. Akış: --once (ÖLÇÜM 1, kan emiciler AÇIK) →\n"
+        "                        2·KAPATAN/4·OPTIMIZER ile kapat → --sonra (ÖLÇÜM 2) →\n"
+        "                        --karsilastir: fark tablosu + kan maliyeti cümlesi\n"
         "  gui [--port N] [--demo|--temiz]\n"
-        "                         WEB PANELİ — 127.0.0.1:BOŞ PORT: 4 mod birden\n"
+        "                         WEB PANELİ — 127.0.0.1:BOŞ PORT: 5 mod birden\n"
         "                         (tarayıcı+log, seçerek kapat, canlı izleme +\n"
-        "                         otomatik engelleme, GENİŞ OPTİMIZER) — panel\n"
-        "                         ikilinin içinde (argümansız da otomatik açılır)\n"
+        "                         otomatik engelleme, GENİŞ OPTİMIZER, PERFORMANS\n"
+        "                         ÖLÇER) — panel ikilinin içinde (argümansız da açılır)\n"
         "\nKOMUTLAR — diğer\n"
         "  bul [--demo|--temiz]   tara + rapor. Varsayılan: CANLI sistem (Windows).\n"
         "                         Linux'ta: --demo (vanilla, kan emiciler AÇIK) veya\n"
@@ -441,6 +450,10 @@ int main(int argc, char* argv[]) {
 
     if (cmd == "optimizer" || cmd == "genis" || cmd == "opt") {   // 4. MOD
         return optimizer::cli_calistir(argc, argv);
+    }
+
+    if (cmd == "performans" || cmd == "perf") {   // 5. MOD: PERFORMANS ÖLÇER (x14)
+        return perf::cli_calistir(argc, argv);
     }
 
     if (cmd == "msip") {   // x11: resmî MS IP aralıkları motoru

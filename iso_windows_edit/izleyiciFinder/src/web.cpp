@@ -1,10 +1,12 @@
-// web.cpp — x12 UI: 4 MODLU web paneli sunucusu (127.0.0.1:<boş port>)
+// web.cpp — x12 UI: 5 MODLU web paneli sunucusu (127.0.0.1:<boş port>)
 //   1 · KAN EMİCİLERİ TARAYICI  (tam tarama + katman kırılımı + paged liste)
 //   2 · KAN EMİCİLERİ KAPATAN   (Optimizer/winutil tarzı seçmeli kapatma)
 //   3 · CANLI İZLEME            (canli.cpp olay motoru + otomatik engelleme)
 //   4 · GENİŞ OPTİMIZER          (winutil Optimizer tarzı geniş menü — 70+
 //                                 ince ayar tek ekranda: kategori · önerilen ·
 //                                 GERİ AL · risk · NVIDIA/Intel donanım telemetrisi)
+//   5 · PERFORMANS ÖLÇER        (perf.cpp — 12 metrik ÖNCE/SONRA ölçüm +
+//                                 karşılaştırma: kan emiciler ne kadara mal?)
 //   + LOG: raporu/olayları kullanıcının istediği dosyaya yaz (TXT/CSV/JSON)
 // Panel HTML'i iklinin İÇİNE gömülüdür (src/web_data.cpp — tools/embed_web.py);
 // geliştirme kipinde web/panel.html varsa o okunur.
@@ -604,6 +606,63 @@ bool istek_isle(SOCKET c, const std::string& metod, const std::string& tam_yol,
         if (n >= 0) j += "}";
         else j += ",\"hata\":\"dosya yazılamadı (yol/izin?)\"}";
         yanit_json(c, j);
+        return true;
+    }
+
+    // ---------- 5. MOD: PERFORMANS ÖLÇER (x14) ----------
+    if (yol == "/api/perf/durum") {
+        yanit_json(c, perf::durum_json());
+        return true;
+    }
+    if (yol == "/api/perf/olc") {
+        if (metod == "POST") {
+            if (perf::calisiyor()) {
+                yanit_hata(c, "409 Conflict", "ölçüm zaten çalışıyor — bitmesini bekle");
+                return true;
+            }
+            std::string tur = gov ? gov->get_str("tur", "anlik") : "anlik";
+            std::string mod = gov ? gov->get_str("mod", g_mod) : g_mod;
+            if (tur != "anlik" && tur != "once" && tur != "sonra") tur = "anlik";
+            if (mod != "canli" && mod != "demo" && mod != "temiz") mod = "demo";
+#ifndef _WIN32
+            if (mod == "canli") mod = "demo";   // Linux'ta canlı toplama yok
+#endif
+            perf::olc_baslat(tur, mod);
+            yanit_json(c, "{\"ok\":true,\"tur\":" + jstr(tur) + ",\"mod\":" + jstr(mod) +
+                             ",\"kayit\":" + std::string(tur != "anlik" ? "true" : "false") + "}");
+            return true;
+        }
+        yanit_json(c, perf::durum_json());
+        return true;
+    }
+    if (yol == "/api/perf/karsilastir") {
+        yanit_json(c, perf::karsilastirma_json());
+        return true;
+    }
+    if (yol == "/api/perf/sifirla" && metod == "POST") {
+        bool ok = perf::sifirla();
+        yanit_json(c, "{\"ok\":" + std::string(ok ? "true" : "false") +
+                      ",\"mesaj\":" + jstr(ok ? "ÖNCE ve SONRA kayıtları silindi — yeni ölçüme hazır"
+                                             : "silinecek kayıt yoktu (zaten temiz)") + "}");
+        return true;
+    }
+    if (yol == "/api/perf/rapor") {
+        // TXT rapor indir — ÖNCE + SONRA ikisi de gerekli
+        std::string hata;
+        fs::path ryol = fs::path("state") / "rapor_performans.txt";
+        if (perf::rapor_kaydet(ryol, hata) != 0) {
+            yanit_hata(c, "404 Not Found", hata.empty() ? "iki ölçüm de olmalı (ÖNCE + SONRA)" : hata);
+            return true;
+        }
+        std::ifstream f(ryol, std::ios::binary);
+        std::stringstream ss; ss << f.rdbuf();
+        char hdr[256];
+        std::snprintf(hdr, sizeof hdr,
+                      "HTTP/1.1 200 OK\r\nContent-Type: text/plain; charset=utf-8\r\n"
+                      "Content-Disposition: attachment; filename=\"izleyiciFinder_performans.txt\"\r\n"
+                      "Connection: close\r\n\r\n");
+        send_all(c, hdr);
+        send_all(c, ss.str());
         return true;
     }
 

@@ -26,8 +26,8 @@ namespace fs = std::filesystem;
 
 namespace iz {
 
-inline const char* VERSION = "1.4.0";
-inline const char* CODENAME = "GOD SSS TIER · VETERAN · x13 SIFIR GÜVEN";
+inline const char* VERSION = "1.5.0";
+inline const char* CODENAME = "GOD SSS TIER · VETERAN · x13 SIFIR GÜVEN · x14 PERFORMANS ÖLÇER";
 
 // ---------------------------------------------------------------------------
 // Minik JSON (IWX motoruyla aynı yaklaşım — tek ikili, bağımlılıksız)
@@ -478,6 +478,26 @@ struct Sonuc {
 };
 Sonuc api_uygula(const std::set<std::string>& ids, bool gerceklestir, bool geri_al);
 }  // namespace optimizer
+
+// ---------------------------------------------------------------------------
+// x14 PERFORMANS ÖLÇER — 5. MOD (perf.cpp): "şimdiki performans" ile "hepsini
+// kapattıktan sonraki performans"ı AYNI 12 metrikle ölç, yan yana karşılaştır,
+// kan emici maliyetini MB/%/ms olarak çıkar.
+//   Akış: performans --once → (2·KAPATAN / 4·OPTIMIZER uygula) → --sonra
+//   → --karsilastir. Ölçümler state/perf_once.json + perf_sonra.json'da
+//   kalıcıdır (yeniden başlatmaya dek durur) — gerçek PC test planının ölçüm aleti.
+//   12 metrik: CPU %, RAM, süreç adedi, kan emici süreç+RAM, çalışan servis,
+//   disk yazma/okuma MB/s, işlemci mikro skoru, DNS ms, TCP ms, uptime.
+// ---------------------------------------------------------------------------
+namespace perf {
+int cli_calistir(int argc, char* argv[]);   // `izleyiciFinder performans ...`
+bool calisiyor();                           // arka plan ölçüm thread'i aktif mi
+void olc_baslat(const std::string& tur, const std::string& mod);  // tur: anlik|once|sonra
+std::string durum_json();                   // ilerleme + son ölçüm + kayıt durumu
+std::string karsilastirma_json();            // ÖNCE vs SONRA tablosu (web paneli)
+bool sifirla();                             // iki kaydı da sil
+int rapor_kaydet(const fs::path& yol, std::string& hata);   // TXT rapor (ÖNCE+SONRA gerekli)
+}  // namespace perf
 
 // demo (Linux) — IWX tarzı mock: "kan emiciler tam açık" vanilla Vista
 std::shared_ptr<SystemSnapshot> make_demo_snapshot(bool dirty);

@@ -11,7 +11,7 @@ const char* EMBEDDED_PANEL_HTML() {
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<title>izleyiciFinder — Kan Emici Tarayıcı · Kapatan · Canlı İzleme · Geniş Optimizer</title>
+<title>izleyiciFinder — Kan Emici Tarayıcı · Kapatan · Canlı İzleme · Geniş Optimizer · Performans Ölçer</title>
 <style>
   :root{
     --bg:#0a0e14; --panel:#0d1117; --card:#11161d; --line:#30363d;
@@ -136,6 +136,29 @@ const char* EMBEDDED_PANEL_HTML() {
   input[type=checkbox]{accent-color:var(--red);width:15px;height:15px}
   .spinner{display:inline-block;width:14px;height:14px;border:2px solid #30363d;border-top-color:var(--red);border-radius:50%;animation:dn 0.8s linear infinite;vertical-align:-2px;margin-right:6px}
   @keyframes dn{to{transform:rotate(360deg)}}
+  /* ---- 5 · PERFORMANS ÖLÇER (x14) ---- */
+  .perfmolcer{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap;margin:12px 0}
+  .adim{flex:1;min-width:170px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+    font-size:12.5px;font-weight:700;color:var(--mut);background:var(--card);text-align:center;transition:all .2s}
+  .adim .no{display:inline-block;background:#21262d;border:1px solid var(--line);color:var(--txt);
+    border-radius:6px;font-size:12px;padding:1px 8px;margin-right:8px}
+  .adim.on{border-color:var(--red);color:var(--txt);box-shadow:0 0 0 1px #f8514922 inset}
+  .adim.on .no{background:var(--red);border-color:var(--red);color:#fff}
+  .adim.tik{cursor:pointer}.adim.tik:hover{border-color:#58a6ff66;color:var(--txt)}
+  .adim-ok{align-self:center;color:var(--mut);font-weight:800;font-size:16px}
+  .perfmetrik{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:8px;margin:8px 0}
+  .perfmetrik .m{border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:var(--card)}
+  .perfmetrik .m span{display:block;color:var(--mut);font-size:11px}
+  .perfmetrik .m b{display:block;font-size:19px;margin-top:2px}
+  .perfmetrik .m.kan{border-left:3px solid var(--red)}
+  .perfmetrik .m.tem{border-left:3px solid var(--green)}
+  .perfmetrik .m.bil{border-left:3px solid var(--blue)}
+  .farktablo td.dur-iyi{color:var(--green);font-weight:800;white-space:nowrap}
+  .farktablo td.dur-geri{color:var(--red);font-weight:800;white-space:nowrap}
+  .farktablo td.dur-notr{color:var(--mut);white-space:nowrap}
+  .farktablo td.dur-yok{color:var(--mut);white-space:nowrap}
+  .farktablo td.fark-i{color:var(--green);font-weight:700;white-space:nowrap}
+  .farktablo td.fark-g{color:var(--red);font-weight:700;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -153,6 +176,7 @@ const char* EMBEDDED_PANEL_HTML() {
   <button id="tab-kapatan"><span class="num">2</span>KAN EMİCİLERİ KAPATAN</button>
   <button id="tab-canli"><span class="num">3</span>CANLI İZLEME</button>
   <button id="tab-optimizer"><span class="num">4</span>GENİŞ OPTİMIZER</button>
+  <button id="tab-performans"><span class="num">5</span>PERFORMANS ÖLÇER</button>
 </nav>
 
 <main>
@@ -372,6 +396,66 @@ const char* EMBEDDED_PANEL_HTML() {
     <div id="optPlanListe"></div>
   </div>
 </section>
+
+<!-- ============================ 5 · PERFORMANS ÖLÇER ============================ -->
+<section id="s-performans" class="modul">
+  <div class="bilgi-not"><b>PERFORMANS ÖLÇER (x14):</b> "şimdiki performans" ile
+  "bunların hepsini kapattıktan sonraki performans"ı <b>aynı 12 metrikle</b> ölçer,
+  yan yana koyar: CPU %, RAM, süreç, <b>kan emici süreç + RAM</b>, çalışan servis,
+  disk yazma/okuma MB/s, işlemci mikro skoru, DNS ms, TCP ms, uptime.
+  Ölçümler kalıcıdır (<code>state/perf_once.json</code> + <code>state/perf_sonra.json</code>)
+  — araç yeniden başlasa da durur. <b>Gerçek PC testi için kanıt:</b> RAPORU İNDİR (.txt).</div>
+
+  <div class="perfmolcer">
+    <div class="adim" id="perfAdim1"><span class="no">1</span>ÖLÇ 1 · ÖNCE (kan emiciler AÇIK)</div>
+    <div class="adim-ok">→</div>
+    <div class="adim tik" id="perfAdim2" title="4·GENİŞ OPTİMIZER'a gider"><span class="no">2</span>KAN EMİCİLERİ KAPAT (4·OPTIMIZER)</div>
+    <div class="adim-ok">→</div>
+    <div class="adim" id="perfAdim3"><span class="no">3</span>ÖLÇ 2 · SONRA (kapatma sonrası)</div>
+    <div class="adim-ok">→</div>
+    <div class="adim" id="perfAdim4"><span class="no">4</span>KARŞILAŞTIR — kan maliyeti görünür</div>
+  </div>
+
+  <div class="satir">
+    <button class="ana" id="btnPerfOnce">ÖLÇ 1 · ÖNCE (kaydet)</button>
+    <button class="ana" id="btnPerfSonra" style="background:linear-gradient(180deg,#1a7f37,#116329);border-color:#3fb95088">ÖLÇ 2 · SONRA (kaydet)</button>
+    <button class="ikincil" id="btnPerfAnlik">ANLIK ÖLÇ (göster)</button>
+    <button class="ikincil" id="btnPerfKarsilastirYenile">KARŞILAŞTIRMAYI YENİLE</button>
+    <button class="ikincil" id="btnPerfRapor">RAPORU İNDİR (.txt)</button>
+    <button class="ikincil" id="btnPerfSifirla">ÖLÇÜMLERİ SIFIRLA</button>
+    <select id="perfMod">
+      <option value="canli">CANLI SİSTEM (Windows)</option>
+      <option value="demo" selected>DEMO — vanilla (kan emiciler açık)</option>
+      <option value="temiz">DEMO — temiz (GOD sonrası)</option>
+    </select>
+    <span class="dus" id="perfDurum"></span>
+  </div>
+
+  <div class="uyari" id="perfIlerlemeKutu" style="display:none">
+    <span class="spinner"></span><span id="perfIlerleme">hazırlanıyor…</span>
+    <span class="dus">— ölçüm ~5-10 sn sürer (CPU 2 sn örneklem + disk 128 MB + mikro benchmark 1,2 sn + ağ)</span>
+  </div>
+
+  <div class="grid">
+    <div class="stat tem"><span>ÖLÇÜM 1 · ÖNCE</span><b id="p-once">—</b></div>
+    <div class="stat tem"><span>ÖLÇÜM 2 · SONRA</span><b id="p-sonra">—</b></div>
+    <div class="stat kan"><span>KAN EMİCİ RAM (son ölçüm)</span><b id="p-kanram">—</b></div>
+    <div class="stat bil"><span>GENEL KAZANÇ</span><b id="p-kazanc">—</b></div>
+  </div>
+
+  <div class="panelkutu" id="perfSonKutu" style="display:none">
+    <h2 id="perfSonBaslik">SON ÖLÇÜM</h2>
+    <div class="durumsatiri" id="perfSonMeta"></div>
+    <div id="perfSonKartlar"></div>
+  </div>
+
+  <div class="panelkutu" id="perfKutu" style="display:none">
+    <h2>ÖNCE vs SONRA — kan emiciler ne kadara mal oluyor?</h2>
+    <div class="durumsatiri" id="perfMeta"></div>
+    <div id="perfFarkTablo"></div>
+    <div class="durumsatiri" id="perfOzet"></div>
+  </div>
+</section>
 </main>
 
 <footer>
@@ -410,6 +494,7 @@ function tabAc(ad){
   if(ad==="kapatan") kapatanKontrol();
   if(ad==="canli") canliSekmeAc();
   if(ad==="optimizer"&&!optVeri) optimizerYukle();
+  if(ad==="performans") performansSekmeAc();
 }
 async function canliSekmeAc(){   // motor sunucuda çalışıyorsa akışı otomatik bağla
   const r=await api("/api/canli/olaylar?son=0");
@@ -420,6 +505,8 @@ $("tab-tarayici").onclick=()=>tabAc("tarayici");
 $("tab-kapatan").onclick=()=>tabAc("kapatan");
 $("tab-canli").onclick=()=>tabAc("canli");
 $("tab-optimizer").onclick=()=>tabAc("optimizer");
+$("tab-performans").onclick=()=>tabAc("performans");
+$("perfAdim2").onclick=()=>tabAc("optimizer");   // adım 2 → optimizer sekmesi
 
 /* ---------------- başlık / durum ---------------- */
 async function basligiYenile(){
@@ -436,6 +523,8 @@ async function basligiYenile(){
     if(d.msip) $("msipOzet").innerHTML="<br>MS-IP motoru: "+esc(d.msip.ozet);
     $("taraMod").value=d.uygun_modlar.includes(d.varsayilan_mod)?d.varsayilan_mod:"demo";
     for(const op of $("taraMod").options) if(!d.uygun_modlar.includes(op.value)) op.disabled=true;
+    $("perfMod").value=d.uygun_modlar.includes(d.varsayilan_mod)?d.varsayilan_mod:"demo";
+    for(const op of $("perfMod").options) if(!d.uygun_modlar.includes(op.value)) op.disabled=true;
   }catch(e){ console.warn(e); }
 }
 
@@ -803,6 +892,143 @@ function canliTakip(){
     }
     canliTakip();
   },2000);
+}
+
+/* ---------------- 5 · performans ölçer (x14) ---------------- */
+const perfSayı=n=>{const v=Number(n);return Number.isFinite(v)?v.toLocaleString("tr-TR",{maximumFractionDigits:1}):"—"};
+const perfYuz=(v,p)=>Number(v)>=0?perfSayı(v)+(p||""):"çevrimdışı";
+const perfUptime=sn=>{sn=Number(sn)||0;const h=Math.floor(sn/3600),m=Math.floor(sn%3600/60);return h>0?`${h} sa ${m} dk`:`${m} dk`};
+let perfOlcuyor=false,perfZam=0;
+
+function perfKartYaz(o){
+  const k=[
+    {ad:"CPU kullanımı",v:perfYuz(o.cpu_yuzde," %"),cls:Number(o.cpu_yuzde)>50?"kan":"tem"},
+    {ad:"RAM kullanılıyor",v:perfSayı(o.ram_kullanilan_mb)+" MB",cls:"tem"},
+    {ad:"Boş RAM",v:perfSayı(o.ram_bos_mb)+" MB",cls:"tem"},
+    {ad:"Toplam süreç",v:perfSayı(o.surec_sayisi),cls:""},
+    {ad:"KAN EMİCİ SÜREÇ",v:perfSayı(o.kan_surec_sayisi)+" adet",cls:Number(o.kan_surec_sayisi)>0?"kan":"tem"},
+    {ad:"KAN EMİCİ RAM",v:perfSayı(o.kan_ram_mb)+" MB",cls:Number(o.kan_ram_mb)>0?"kan":"tem"},
+    {ad:"Çalışan servis",v:perfSayı(o.servis_calisan),cls:""},
+    {ad:"Disk yazma",v:perfYuz(o.disk_yazma_mbs," MB/s"),cls:"bil"},
+    {ad:"Disk okuma",v:perfYuz(o.disk_okuma_mbs," MB/s"),cls:"bil"},
+    {ad:"İşlemci mikro skoru",v:fmt(o.mikro_skor)+" işlem/s",cls:"bil"},
+    {ad:"DNS çözümleme",v:perfYuz(o.dns_ms," ms"),cls:"bil"},
+    {ad:"TCP bağlantı kurma",v:perfYuz(o.tcp_ms," ms"),cls:"bil"},
+    {ad:"Açık kalma süresi",v:perfUptime(o.uptime_sn),cls:""},
+  ];
+  let h='<div class="perfmetrik">';
+  for(const m of k) h+=`<div class="m ${m.cls}"><span>${esc(m.ad)}</span><b>${esc(m.v)}</b></div>`;
+  h+="</div>";
+  if(o.kan_surecler&&o.kan_surecler.length)
+    h+=`<div class="kucuk muted">KAN EMİCİLER: ${o.kan_surecler.map(esc).join(" · ")}</div>`;
+  if(Number(o.kan_surec_sayisi)>0)
+    h+=`<div class="uyari" style="margin-top:8px">TAHMİNİ ETKİ: bu ${fmt(o.kan_surec_sayisi)} kan emici süreç kapatılınca ~<b>${perfSayı(o.kan_ram_mb)} MB</b> RAM doğrudan serbest kalır — artı servis katmanı (CPU/kesme/disk arka plan yükü). Adım: ÖLÇ 1 · ÖNCE → 4·OPTIMIZER ile kapat → ÖLÇ 2 · SONRA.</div>`;
+  return h;
+}
+
+async function perfDurumYenile(){
+  const d=await api("/api/perf/durum");
+  $("p-once").textContent=d.once_var?"VAR ✓":"YOK";
+  $("p-sonra").textContent=d.sonra_var?"VAR ✓":"YOK";
+  $("perfAdim1").classList.toggle("on",d.once_var);
+  $("perfAdim3").classList.toggle("on",d.sonra_var);
+  $("perfAdim4").classList.toggle("on",d.once_var&&d.sonra_var);
+  if(d.olcuyor){
+    $("perfIlerlemeKutu").style.display="";
+    $("perfIlerleme").textContent=d.ilerleme&&d.ilerleme!=="bitti"?d.ilerleme:"hazırlanıyor…";
+  } else $("perfIlerlemeKutu").style.display="none";
+  if(d.son_olcum){
+    $("perfSonKutu").style.display="";
+    const etiket=d.son_kayitli
+      ?(d.son_tur==="once"?"ÖLÇÜM 1 · ÖNCE (kaydedildi — state/perf_once.json)":"ÖLÇÜM 2 · SONRA (kaydedildi — state/perf_sonra.json)")
+      :"ANLIK ÖLÇÜM (kaydedilmedi)";
+    $("perfSonBaslik").textContent="SON ÖLÇÜM — "+etiket;
+    $("perfSonMeta").innerHTML=`${esc(d.son_olcum.kaynak)} · ${esc(d.son_olcum.zaman)} · ölçüm ${perfSayı((Number(d.son_olcum.sure_ms)||0)/1000)} sn`+
+      (d.son_olcum.admin?" · <b>yönetici ✓</b>":" · <b style='color:var(--amber)'>YÖNETİCİ DEĞİL — bazı ölçümler eksik kalabilir</b>");
+    $("perfSonKartlar").innerHTML=perfKartYaz(d.son_olcum);
+    $("p-kanram").textContent=perfSayı(d.son_olcum.kan_ram_mb)+" MB";
+  }
+  return d;
+}
+
+async function perfKarsilastir(){
+  const k=await api("/api/perf/karsilastir");
+  if(!k.once_var||!k.sonra_var){
+    $("perfKutu").style.display="none";
+    if(!perfOlcuyor) $("perfDurum").textContent=k.once_var?"ÖNCE var — şimdi kan emicileri kapat, sonra ÖLÇ 2 · SONRA'ya bas":"ÖLÇ 1 · ÖNCE ile başla (ölçüm ~10 sn)";
+    return k;
+  }
+  $("perfKutu").style.display="";
+  $("perfMeta").innerHTML=`ÖNCE: ${esc(k.once.kaynak)} · ${esc(k.once.zaman)} &nbsp;→&nbsp; SONRA: ${esc(k.sonra.kaynak)} · ${esc(k.sonra.zaman)}`;
+  let h='<table class="farktablo"><tr><th>Metrik</th><th>ÖNCE</th><th>SONRA</th><th>FARK</th><th>DURUM</th></tr>';
+  for(const s of k.satirlar){
+    const yuz=s.once>0?` (${s.fark_pct>0?"+":""}${perfSayı(s.fark_pct)}%)`:"";
+    const f=s.gecerli?`${s.fark>0?"+":""}${perfSayı(s.fark)} ${esc(s.birim)}${yuz}`:"—";
+    const fCls=!s.gecerli?"dur-yok":s.durum===1?"fark-i":s.durum===-1?"fark-g":"dur-notr";
+    const dur=!s.gecerli?"<td class='dur-yok'>ölçülemedi</td>"
+      :s.durum===1?"<td class='dur-iyi'>İYİLEŞME</td>"
+      :s.durum===-1?"<td class='dur-geri'>GERİLEME</td>"
+      :"<td class='dur-notr'>değişim yok</td>";
+    h+=`<tr><td>${esc(s.ad)}</td><td>${perfYuz(s.once," "+s.birim)}</td><td>${perfYuz(s.sonra," "+s.birim)}</td><td class="${fCls}">${f}</td>${dur}</tr>`;
+  }
+  h+="</table>";
+  $("perfFarkTablo").innerHTML=h;
+  const kz=Math.round(k.genel_kazanc_pct);
+  $("p-kazanc").textContent="%"+(kz>=0?"+":"")+kz;
+  $("perfOzet").innerHTML=`<b>${k.iyilesme}</b> iyileşme · <b>${k.gerileme}</b> gerileme · ${k.notr} değişim yok · ${k.gecersiz} ölçülemedi<br>${esc(k.ozet)}`;
+  return k;
+}
+
+function perfButonKilitle(k){
+  for(const id of ["btnPerfOnce","btnPerfSonra","btnPerfAnlik"]) $(id).disabled=k;
+}
+
+async function perfOlc(tur){
+  if(perfOlcuyor) return;
+  perfOlcuyor=true; perfButonKilitle(true);
+  $("perfDurum").textContent=tur==="once"?"ÖLÇÜM 1 (ÖNCE) başladı…"
+    :tur==="sonra"?"ÖLÇÜM 2 (SONRA) başladı…":"ANLIK ölçüm başladı…";
+  try{ await api("/api/perf/olc",{tur,mod:$("perfMod").value}); }catch(e){}
+  clearTimeout(perfZam);
+  const takip=async()=>{
+    let d=null;
+    try{ d=await perfDurumYenile(); }catch(e){}
+    if(d&&d.olcuyor){ perfZam=setTimeout(takip,700); return; }
+    perfOlcuyor=false; perfButonKilitle(false);
+    if(d&&d.son_olcum){
+      $("perfDurum").textContent=(d.son_kayitli?(d.son_tur==="once"?"ÖLÇÜM 1 (ÖNCE)":"ÖLÇÜM 2 (SONRA)"):"ANLIK ölçüm")+" tamam ✓ ("+perfSayı(Number(d.son_olcum.sure_ms)/1000)+" sn)";
+      if(d.son_kayitli&&d.son_tur==="once")
+        $("perfDurum").textContent+=" — şimdi 4·OPTIMIZER / 2·KAPATAN ile kapat, sonra ÖLÇ 2 · SONRA";
+    } else $("perfDurum").textContent="ölçüm tamamlandı";
+    perfKarsilastir();
+  };
+  perfZam=setTimeout(takip,700);
+}
+
+$("btnPerfOnce").onclick=()=>perfOlc("once");
+$("btnPerfSonra").onclick=()=>perfOlc("sonra");
+$("btnPerfAnlik").onclick=()=>perfOlc("anlik");
+$("btnPerfKarsilastirYenile").onclick=()=>{ perfDurumYenile(); perfKarsilastir(); };
+$("btnPerfSifirla").onclick=async()=>{
+  const r=await api("/api/perf/sifirla",{});
+  $("perfDurum").textContent=r.ok?"ölçümler sıfırlandı — yeni ölçüme hazır":"silinecek kayıt yoktu";
+  $("perfKutu").style.display="none"; $("perfSonKutu").style.display="none";
+  $("p-once").textContent="—"; $("p-sonra").textContent="—";
+  $("p-kanram").textContent="—"; $("p-kazanc").textContent="—";
+  perfDurumYenile();
+};
+$("btnPerfRapor").onclick=async()=>{
+  const d=await api("/api/perf/durum");
+  if(!(d.once_var&&d.sonra_var)){
+    $("perfDurum").textContent="rapor için ÖLÇ 1 (ÖNCE) ve ÖLÇ 2 (SONRA) ikisi de gerekli";
+    return;
+  }
+  window.location="/api/perf/rapor";
+};
+
+async function performansSekmeAc(){
+  try{ await perfDurumYenile(); }catch(e){}
+  perfKarsilastir();
 }
 
 /* ---------------- açılış ---------------- */

@@ -1,11 +1,15 @@
 ══════════════════════════════════════════════════════════════════════
- izleyiciFinder v1.4.0 — VETERAN · 4 MODLU UI · x12 GENİŞ OPTİMIZER + x13 SIFIR GÜVEN
+ izleyiciFinder v1.5.0 — VETERAN · 5 MODLU UI · x14 PERFORMANS ÖLÇER
  ① KAN EMİCİLERİ TARAYICI  ② KAN EMİCİLERİ KAPATAN  ③ CANLI İZLEME
  ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 90+ ince ayar:
    yeni kategori SIFIR GÜVEN: NCSI pasif mod · DoH kilidi · WpnService/WNS · DEFAULT-DENY giden duvar:
    telemetri · güncelleme · gizlilik · güvenlik · performans ·
    SÜRÜCÜ DONANIM [NVIDIA·Intel·Logitech·Razer·SteelSeries·Corsair·
    AMD + flash bellek/USB adli iz] · tarayıcılar · Windows 11 · uygulama)
+ ⑤ PERFORMANS ÖLÇER (x14): kan emiciler AÇIK (ÖNCE) ve KAPALI (SONRA)
+   durumda aynı 12 metrik ölçülür — kan emiciler ne kadara mal?
+   CPU % · RAM · süreç · kan emici süreç+RAM · servis · disk yazma/
+   okuma MB/s · işlemci mikro skoru · DNS ms · TCP ms · uptime
  bilgi bankası gömülü: 1.144.765 giriş (211.351 repo taraması — x9.1
  birleşik: tier-2 153.255 %100 + tier-3 8.253 + taze 943
  + x11: 316 resmî Microsoft IP aralığı + 7 hayati servis)
@@ -25,8 +29,8 @@ KOMUT SATIRI:
 1) cmd'i YÖNETİCİ olarak aç
 2) izleyiciFinder.exe gui
    → http://127.0.0.1:<boş port>/ yazdırılır → tarayıcıda açılır
-   → 4 modlu panel: ① TARAYICI  ② KAPATAN  ③ CANLI İZLEME
-     ④ GENİŞ OPTİMIZER
+   → 5 modlu panel: ① TARAYICI  ② KAPATAN  ③ CANLI İZLEME
+     ④ GENİŞ OPTİMIZER  ⑤ PERFORMANS ÖLÇER
 
 PANELDE YAPILABİLENLER
 ──────────────────────
@@ -92,6 +96,31 @@ PANELDE YAPILABİLENLER
     - Proje puanı ve 'kan emicileri tam def eder mi?' analizi:
       docs/PUANLAMA_basari_analizi.md (91/100)
 
+5 · PERFORMANS ÖLÇER  (x14 — "şimdiki performans" vs "hepsini
+    kapattıktan sonraki performans")
+    - 4 ADIM akış: ① ÖLÇ 1 · ÖNCE (kan emiciler AÇIK) →
+      ② 4·OPTIMIZER veya 2·KAPATAN ile kapat → ③ ÖLÇ 2 · SONRA →
+      ④ KARŞILAŞTIR — 12 metrik yan yana + kan maliyeti cümlesi
+    - 12 metrik: CPU kullanım % (2 sn örneklem) · RAM (kullanılan/boş) ·
+      toplam süreç · KAN EMİCİ SÜREÇ sayısı + RAM (25 süreçlik küratörlü
+      liste: CompatTelRunner, wsqmcons, msoia, VSCEIP, MoUsoCoreWorker,
+      NvTelemetryContainer, GoogleUpdate, EdgeUpdate, jusched, esrv,
+      lghub_agent, RazerSynapse...) · çalışan servis sayısı ·
+      disk yazma/okuma MB/s (64 MB gerçek dosya testi) · işlemci mikro
+      skoru (1,2 sn karışık tamsayı zinciri) · DNS çözümleme ms ·
+      TCP bağlantı kurma ms · açık kalma süresi
+    - SONUÇ: İYİLEŞME/GERİLEME/değişim yok hükmü her satırda +
+      GENEL KAZANÇ % + "ÖNCE X kan emici (Y MB RAM) çalışıyordu →
+      sistemden serbest kalan RAM: ~Z MB" özeti
+    - Ölçümler KALICIDIR (state/perf_once.json + perf_sonra.json) —
+      araç kapatıp açsan da karşılaştırma durur
+    - ANLIK ÖLÇ: kaydetmeden göster (kapansam ne kazanırım? tahmini)
+    - RAPORU İNDİR (.txt): gerçek PC testi için kanıt dosyası
+    - ÖLÇÜMLERİ SIFIRLA: yeni test turu için temizle
+    - DNS/TCP ölçümü telemetri DEĞİLDİR: 1.1.1.1 + cloudflare.com
+      internet sağlığı ölçüsüdür (SIFIR GÜVEN duvarı açıkken bunlar
+      "çevrimdışı/ölçülemedi" görünür — normal, hata değildir)
+
 KOMUT SATIRI (GUI'siz)
 ─────────────────────
   izleyiciFinder.exe optimizer --demo
@@ -121,6 +150,21 @@ KOMUT SATIRI (GUI'siz)
       ("hosts" ve "port" anahtar kelimeleri de desteklenir)
   izleyiciFinder.exe canli --sn 5
       canlı ağ izleme (bağlantıları sınıflandır, svchost atfıyla)
+  izleyiciFinder.exe performans --once
+      ÖLÇÜM 1 (ÖNCE) — kan emicileri kapatMADAN önceki performansı
+      ölç + kaydet (state/perf_once.json). Çıktıda kan emici süreci
+      sayısı + RAM'leri ve TAHMİNİ ETKİ cümlesi görünür
+  izleyiciFinder.exe performans --sonra
+      ÖLÇÜM 2 (SONRA) — 2·KAPATAN / 4·OPTIMIZER ile hepsini kapattıktan
+      sonra çalıştır → kaydet (state/perf_sonra.json) + iki ölçüm
+      karşılaştırma tablosu anında yazdırılır
+  izleyiciFinder.exe performans --karsilastir
+      kayıtlı ÖNCE + SONRA'dan fark tablosu (İYİLEŞME/GERİLEME +
+      GENEL KAZANÇ % + serbest kalan RAM özeti)
+  izleyiciFinder.exe performans --rapor C:\rapor\perf.txt
+      karşılaştırmayı + iki ölçüm detayını dosyaya yaz (kanıt)
+  izleyiciFinder.exe performans
+      ANLIK ölçüm: göster ama kaydetme — "şu an kan emiciler ne alıyor?"
   izleyiciFinder.exe msip
       Microsoft resmî IP aralığı motoru: durum (gömülü 316 CIDR +
       taze dosya + hayati servis koruması)
@@ -154,7 +198,8 @@ DOSYALAR
   src/                 DERLENEBİLİR tam kaynak (db_data.cpp + web_data.cpp dahil)
   web/panel.html       panel kaynağı (ikiliye gömülü kopyası web_data.cpp)
   data/izleyici_db.json  bilgi bankası kaynağı (1.144.765 giriş)
-  docs/ss/             UI ekran görüntüleri (4 mod + sürücü kategorisi + plan)
+  docs/ss/             UI ekran görüntüleri (5 mod + sürücü kategorisi + plan)
+                       8_performans.png + 8b_karsilastirma.png: ⑤ mod ekranları
   docs/ARASTIRMA_svchost_ms_baglantilari.md
                        svchost→Microsoft araştırması + kaynaklar
   docs/ARASTIRMA_surucu_klavye_flashbellek.md
@@ -169,3 +214,16 @@ DOSYALAR
 
 GOD ZİNCİRİ (kilitli): demo 1.134.802 kan emici · temiz 0 (skor 100/100)
                         · dogrula --temiz exit 0 · selfcheck OK
+
+GERÇEK PC TEST TURU (5·PERFORMANS ÖLÇER ile kanıtlı)
+──────────────────
+  1) izleyiciFinder.exe performans --once      ← ÖLÇÜM 1 (kan emiciler AÇIK)
+  2) 4·OPTIMIZER → ★ ÖNERİLENLERİ SEÇ → UYGULA (veya kapatan --uygula)
+  3) izleyiciFinder.exe dogrula                 ← GOD: kalan kan emici 0 olmalı
+  4) izleyiciFinder.exe performans --sonra     ← ÖLÇÜM 2 (kapattıktan sonra)
+  5) performans --karsilastir → İYİLEŞME satırları + GENEL KAZANÇ % görünür
+  6) performans --rapor C:\rapor\perf_oncesi_sonrasi.txt  ← kanıt dosyası
+  7) (isteğe) SIFIR GÜVEN duvarını da uygula → performans --sonra tekrar:
+     DNS/TCP satırları 'ölçülemedi' görünür — duvar çalışıyor demektir
+  NOT: iki ölçüm arasında PC'yi YENİDEN BAŞLATMAK daha adil olur — uptime
+  ve önbellek etkisi ölçüme karışır; iki tur alıp ortalaması daha dürüsttür.

@@ -147,6 +147,12 @@
 - SIFIR GÜVEN profili uygulanmış gerçek bir PC'de **görülebilir + görülemez-giden telemetri ~%99,5-99,9** kapalı olur.
 - Kalan ~%0,1-0,5: kernel ETW'nin yerel yazdığı kayıtlar (dışarı ÇIKMAZ, diskte kalır — network izolasyonu dışarı çıkışı zaten keser), firmware katmanı (BIOS ile kapanır) ve geçmiş veri (zamanla silinir).
 - **Puan güncellemesi taahhüdü:** gerçek PC testinin sonucunu bana ilet → bu dokümandaki tabloyu gerçek veriyle güncelleyeceğim (kullanıcı sözleşmesi, bölüm 6 madde 9).
+- **v1.5.0 — ölçüm aleti hazır:** gerçek PC turu artık 5·PERFORMANS ÖLÇER ile
+  KANITLANABİLİR — `performans --once` (ÖNCE) → SIFIR GÜVEN uygula →
+  `performans --sonra` (SONRA) → fark tablosu + GENEL KAZANÇ % + serbest
+  kalan RAM; `--rapor` TXT kanıt dosyası. Test turu adımları KULLANIM.txt
+  sonunda (7 adım). Not: puan tablosu değişmez — PERFORMANS ÖLÇER puan
+  katmaz, sadece var olan taahhüdü ÖLÇÜLEBİLİR kılar.
 
 ## 8. Kaynaklar (9 madde dökümünün dayanakları)
 1. MS Learn — NCSI troubleshooting (EnableActiveProbing, pasif yoklama, probe uçları): https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/troubleshoot-ncsi-guidance
@@ -159,4 +165,4 @@
 8. Microsoft Download Center — Azure IP Ranges and Service Tags (haftalık değişim): https://www.microsoft.com/en-us/download/details.aspx?id=56519
 
 ---
-*Bu puanlama izleyiciFinder v1.4.0 iç denetiminin ürünüdür; GOD döngüsü (demo 1.134.802 bulgu · 0 yanlış pozitif · dogrula --temiz exit 0) ve katman testleriyle desteklenir. Gerçek PC testinden sonra bölüm 1 ve 6 gerçek veriyle güncellenecektir.*
+*Bu puanlama izleyiciFinder v1.5.0 iç denetiminin ürünüdür; GOD döngüsü (demo 1.134.802 bulgu · 0 yanlış pozitif · dogrula --temiz exit 0) ve katman testleriyle desteklenir. Gerçek PC testinden sonra bölüm 1 ve 6 gerçek veriyle güncellenecektir (ölçüm: 5·PERFORMANS ÖLÇER, v1.5.0).*

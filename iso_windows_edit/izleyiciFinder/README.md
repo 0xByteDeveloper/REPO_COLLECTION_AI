@@ -1,6 +1,6 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.4.0)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.5.0)
 
-> **4 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME · ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 90+ ince ayar · 10 kategori: SIFIR GÜVEN dahil (NCSI pasif mod · DoH kilidi · WNS kanalı · DEFAULT-DENY giden duvar — 'Microsoft'a %0.1 şans' profili) · kategori çipleri · ★önerilen · GERİ AL · canlı UYGULANMIŞ/AÇIK durumu · NVIDIA/Intel/Logitech/Razer/SteelSeries/Corsair/AMD donanım telemetrisi).**
+> **5 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME · ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 90+ ince ayar · 10 kategori: SIFIR GÜVEN dahil (NCSI pasif mod · DoH kilidi · WNS kanalı · DEFAULT-DENY giden duvar — 'Microsoft'a %0.1 şans' profili) · kategori çipleri · ★önerilen · GERİ AL · canlı UYGULANMIŞ/AÇIK durumu · NVIDIA/Intel/Logitech/Razer/SteelSeries/Corsair/AMD donanım telemetrisi) · ⑤ PERFORMANS ÖLÇER (x14 — kan emiciler AÇIK/KAPALI durumda aynı 12 metrik: ÖNCE ölç → kapat → SONRA ölç → karşılaştır; kan maliyeti MB/%/ms görünür; kalıcı ölçüm kayıtları + TXT kanıt raporu).**
 > Bilgi bankası: **211.351 repo taraması** (x9.1 birleşik) → **1.144.765 giriş**
 > (x11: +316 resmî MS IP aralığı + 8 hayati servis) ·
 > uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 · reg 6.310 · ETW 224 ·
@@ -58,6 +58,10 @@ izleyici optimizer              REM 4.MOD: 85 ince ayar — durumla listele (UYG
 izleyici optimizer --uygula --onerilen   REM ★ işaretli ayarları UYGULA (admin)
 izleyici optimizer --geri-al --id giz_gdid   REM tekniği FABRİKA değerine döndür
 izleyici optimizer --kat "Sürücü & Donanım"  REM NVIDIA/Intel/klavye/USB kategorisi
+izleyici performans --once       REM 5.MOD ÖLÇÜM 1: kan emiciler AÇIKKEN ölç + kaydet
+izleyici performans --sonra      REM ÖLÇÜM 2: hepsini kapattıktan SONRA ölç + kaydet
+izleyici performans --karsilastir REM ÖNCE vs SONRA fark tablosu + GENEL KAZANÇ %
+izleyici performans --rapor C:\rapor\perf.txt  REM kanıt dosyası (iki ölçüm detayı)
 izleyici kapat --dry             REM GOD SSS TIER planı (rapor_izleyici/plan.cmd)
 izleyici kapat --uygula --perm   REM UYGULA + ACL kilidi + bekci kurulumu (admin)
 izleyici dogrula                REM x6: GOD kilit denetimi — kalan kan emici modül
@@ -313,3 +317,54 @@ Araştırmanın tam raporu + kaynaklar: **`docs/ARASTIRMA_svchost_ms_baglantilar
 
 GOD zinciri x11 sonrası da aynı: **demo 1.134.802 / temiz 0 (100/100) /
 dogrula --temiz exit 0** · selfcheck OK.
+
+## x14 — PERFORMANS ÖLÇER: "şimdiki performans" vs "hepsini kapattıktan sonraki performans" (v1.5.0)
+
+5. MOD — kan emicilerin GERÇEK maliyetini ölçen alet (kullanıcı sorusu:
+*"performans ölçer ekle: şimdiki performansla, bunların hepsini kapattıktan
+sonraki performansı görelim"*). **Akış: ÖLÇ 1 (ÖNCE) → kapat → ÖLÇ 2 (SONRA) →
+KARŞILAŞTIR.**
+
+**12 metrik (iki ölçümde DE AYNI yöntemlerle):**
+| # | Metrik | Yöntem (Windows API) |
+|---|--------|----------------------|
+| 1 | CPU kullanım % | GetSystemTimes 2 sn örneklem |
+| 2 | RAM kullanılan/boş | GlobalMemoryStatusEx |
+| 3 | Toplam süreç | tasklist /fo csv |
+| 4 | **KAN EMİCİ SÜREÇ sayısı** | tasklist ∩ 25 süreçlik küratörlü liste (MS telemetri gövdesi + NVIDIA/Intel DSA + tarayıcı/Java/Adobe güncelleyiciler + Logitech/Razer/SteelSeries ajanları — svchost/SearchIndexer gibi saf yerel süreçler BİLİNÇLİ listede değil: yanlış suçlama = sahte kan maliyeti) |
+| 5 | **KAN EMİCİ RAM MB** | aynı süreçlerin bellek toplamı |
+| 6 | Çalışan servis | sc query state= all → RUNNING |
+| 7 | Disk yazma MB/s | 64 MB WRITE_THROUGH gerçek dosya testi (%TEMP%) |
+| 8 | Disk okuma MB/s | aynı dosya FILE_FLAG_NO_BUFFERING |
+| 9 | İşlemci mikro skoru | 1,2 sn karışık tamsayı hash zinciri (işlem/s) |
+| 10 | DNS çözümleme ms | getaddrinfo × 3 (telemetri DEĞİL — internet sağlığı) |
+| 11 | TCP bağlantı ms | 1.1.1.1:443 non-blocking connect + select |
+| 12 | Açık kalma süresi | GetTickCount64 |
+
+**Karşılaştırma motoru:** her satır ÖNCE/SONRA/FARK(%) + hüküm
+(İYİLEŞME / GERİLEME / değişim yok / ölçülemedi) + **GENEL KAZANÇ %** +
+kan maliyeti cümlesi: *"ÖNCE 13 kan emici süreç çalışıyordu (540 MB RAM).
+SONRA: 0 süreç · 0 MB. Sistemden serbest kalan RAM: ~2332 MB."*
+
+**Kalıcılık + kanıt:** `state/perf_once.json` + `state/perf_sonra.json`
+(yeniden başlatmaya dek durur) · `performans --rapor` TXT dışa aktarma ·
+panelde RAPORU İNDİR (Content-Disposition ile tarayıcıya iner).
+
+**Demo dürüstlüğü (GOD döngüsüyle uyumlu):** `--demo` = vanilla (kan emiciler
+AÇIK) · `--temiz` = GOD sonrası — ölçümler ±%3 gerçekçi titreşimli model,
+12 satırda İYİLEŞME gösterir; Linux geliştirme/testi bunlarla yapılır.
+Gerçek PC'de (`--canli` varsayılan) TÜM DEĞERLER gerçek API'lerden.
+
+**SIFIR GÜVEN etkileşimi:** DEFAULT-DENY giden duvar açıkken DNS/TCP
+ölçümleri "çevrimdışı/ölçülemedi" görünür — hata değil, duvarın çalıştığının
+kanıtıdır (motor iki taraftan biri ölçülemediğinde satırı "ölçülemedi"
+işaretler, GENEL KAZANÇ ortalamasına katmaz).
+
+**API:** `/api/perf/durum` (ilerleme + kayıt) · `POST /api/perf/olc`
+{tur: anlik|once|sonra} · `/api/perf/karsilastir` · `POST /api/perf/sifirla` ·
+`/api/perf/rapor` (indir). Ölçüm arka plan thread'inde: panel ölçerken
+kilitlenmez, ilerleme iletisi canlı akar (CPU 2 sn örneklem… disk 64 MB…).
+
+**Gerçek PC test turu** (KULLANIM.txt sonunda 7 adım): ÖLÇ 1 → optimizer
+--uygula --onerilen → dogrula (GOD 0) → ÖLÇ 2 → karsilastir → rapor →
+(isteğe) SIFIR GÜVEN duvarı + tekrar ölç (DNS/TCP 'ölçülemedi' = duvar OK).
