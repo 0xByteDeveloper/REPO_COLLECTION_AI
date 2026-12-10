@@ -1,0 +1,214 @@
+// vmd — vmrealpc.h (Mod 4: VM_REALPC_controlmanager)
+// Görev (ProjectGuided madde 4): VMware/VirtualBox'taki Windows'u tüm metriklerden
+// başarıyla geçen "gerçek PC" görünümüne dönüştürmek. Kaynak: CMx1x2_v3.25_PRO
+// (vmxgate3.cpp + ControlManagerUI/CMD — dosya:satır kanıtlı kazıma, D4-MODE4-ANALYZE).
+//
+// Katmanlar (brif D katmanı):
+//   Katman 1 (.vmx yaması)  — SMBIOS.reflectHost, bios440.filename, statik MAC,
+//                              uuid.bios, cpuid maskeleri, mainMem.useNamedFile.
+//                              VM KAPALIYKEN uygulanır (vmrun power fiillerinden önce).
+//   Katman 2 (RAM yaması)   — vmxgate VgReadVirt/VgWriteVirt zinciriyle konuk RAM'da
+//                              SMBIOS (_SM3_/_DMI_), KUSER_SHARED_DATA, ACPI OEM
+//                              düzeltmeleri (açılış sonrası otomatik görev).
+//   Katman 3 (Vekil-in-guest) — KTRAP_FRAME imza taraması → syscall-doğrulanmış uyuyan
+//                              thread → .text mağarası (PTE Exec/RW doğrulamalı) →
+//                              RIP'e atomik yazım → vekil kabuğu kendi usermodunda
+//                              Nt* çağırır (vmtoolsd vekili).
+//
+// Platform: katman-1 metin motoru + skor paneli + denetim TAM taşınabilir (Linux test
+// kapsamı); vmrun/vmx/vmem motoru yalnız Windows (VMD_OS_WINDOWS).
+#pragma once
+
+#include "vmd/platform.h"
+
+#include <cstdint>
+#include <string>
+#include <vector>
+
+namespace vmd {
+namespace realpc {
+
+// ------------------------------------------------------------------ D5-1: x1 envanteri
+// ControlManagerUI.cpp:2189 VmEnt + uiVmRefresh (vmrun list + inventory.vmls + .vmx).
+struct VmEntry {
+    std::wstring vmxPath;      // tam .vmx yolu
+    std::string  displayName;  // .vmx displayName
+    std::string  guestOs;      // "Windows 10 x64" (uiGuestOsName osmap)
+    std::string  osFamily;     // windows9-64 gibi ham guestOS
+    uint32_t     memMB;        // .vmx memsize
+    bool         running;      // vmrun -T ws list çıktısında
+    bool         suspended;    // .vmem var + listede yok (dosya modu)
+};
+
+enum class PowerVerb {
+    Start,          // ▶  Başlat (vmrun start "<vmx>")
+    Suspend,        // ⏸  Askıya Al
+    Resume,         // ⏵  Devam (start ile aynı fiil)
+    ShutdownGuest,  // ⏻  Kapat (guest) — vmrun stop (yumuşak)
+    StopHard,       // ⏻  Kapat (hard)  — vmrun stop hard
+    Reset,          // ⟳  Reset
+    Pause,          // ⏲  Pause
+    Unpause,        // ⏲  Unpause
+};
+
+struct VmrunResult {
+    bool ok = false;
+    int  exitCode = -1;
+    std::string output;   // yakalanan stdout/stderr
+    bool timedOut = false;
+};
+
+// ------------------------------------------------------------------ Katman 1: .vmx yaması
+// Taşınabilir metin katmanı — Linux testleri kapsar.
+enum class PatchAction { Set, Remove, Keep };   // Keep = değer zaten doğru (idempotent)
+
+struct VmxPatchOp {
+    std::string key;        // örn. "SMBIOS.reflectHost"
+    std::string value;      // hedef değer ("TRUE")
+    PatchAction action = PatchAction::Set;
+    std::string note;       // insan-okur açıklama (denetim izi)
+};
+
+struct VmxPatchReport {
+    std::vector<VmxPatchOp> ops;        // uygulanan plan
+    std::string backupPath;             // <vmx>.vmdbackup (geri alma için)
+    int applied = 0;                    // yazılan anahtar sayısı
+    int kept = 0;                       // zaten doğru olan
+    bool ok = false;
+    std::string error;
+};
+
+// Brif Katman-1 anahtar seti + her birinin hangi metrik kanalını kapattığı.
+struct VmxKeySpec {
+    const char* key;
+    const char* value;
+    const char* channel;    // kapatılan metrik kanalı (denetim için)
+};
+
+const std::vector<VmxKeySpec>& vmx_key_catalog();   // katalog (kayıt/bilgi amaçlı)
+
+// .vmx metni ayrıştırma (anahtar=değer satırları; yorumlar '#').
+bool vmx_parse(const std::string& text, std::vector<std::pair<std::string, std::string>>& out);
+
+// Katman-1 planı üret (mevcut .vmx metnine göre idempotent).
+std::vector<VmxPatchOp> vmx_build_plan(const std::string& vmxText,
+                                       const std::string& staticMac = "");
+
+// Uygula: yedek al (<vmx>.vmdbackup), anahtarları yaz/temizle, aynı satır düzenini koru.
+VmxPatchReport vmx_apply(const std::wstring& vmxPath,
+                          const std::vector<VmxPatchOp>& plan);
+
+// Geri al: yedekten geri kopyala (D5-6 sertleştirme).
+bool vmx_rollback(const std::wstring& vmxPath);
+
+// Denetim: .vmx'in katman-1 açısından durumunu listele (D5-6 geri-izleme).
+struct VmxAuditRow { std::string key, value, want, verdict; };
+std::vector<VmxAuditRow> vmx_audit(const std::string& vmxText);
+
+// ------------------------------------------------------------------ D5-5: skor paneli
+// Konukta ölçüm (wmic/reg/getmac) → geçti/kaldı satırları + "TÜM METRİKLER GEÇTİ".
+struct MetricRow {
+    std::string name;      // metrik adı
+    std::string before;    // yama öncesi okunan değer
+    std::string after;     // yama sonrası okunan değer
+    bool        pass = false;
+    std::string channel;   // hangi katman kapattı
+};
+
+struct ScorePanel {
+    std::vector<MetricRow> rows;
+    int passed = 0, total = 0;
+    bool allPassed = false;
+};
+
+// Katman-2 ölçümünü RAM-okumasından doldurmak için kullanılır (Windows motorundan).
+void score_add_row(ScorePanel& p, const MetricRow& r);
+std::string score_render(const ScorePanel& p);   // konsol tablosu + varsa GEÇTİ satırı
+
+// ------------------------------------------------------------------ Windows motoru
+// vmxgate3.cpp zincirinin DEV taşıması: SeDebugPrivilege → vmware-vmx bul →
+// OpenProcess(RW) → .vmem eşleme → GPA aralıkları (PCI deliği atlanır) →
+// ReadPhys/WritePhys (+ .vmem DOSYA modu) → 4-düzey sayfa yürüyüşü → Virt R/W.
+#if defined(VMD_OS_WINDOWS)
+
+struct RamRegion {          // GPA→konak-VA doğrusal aralık (vmxgate ranges)
+    uint64_t gpaStart, gpaEnd;
+    uint64_t hostVaBase;
+};
+
+struct VgProbe {            // engine durumu (VgState'ın kullanılan alanları)
+    void*    hVmx = nullptr;           // OpenProcess handle (vmware-vmx.exe)
+    uint32_t vmxPid = 0;
+    uint64_t ramBase = 0;              // .vmem bölgesi konak VA tabanı
+    uint64_t ramSize = 0;              // .vmem bayt
+    RamRegion ranges[2] = {};          // [0]=alt (0-3GB), [1]=üst (4GB+) — delik atlanır
+    int      rangeCount = 0;
+    bool     fileMode = false;          // .vmem dosyadan (askıdaki VM)
+    std::wstring vmemPath;             // dosya modu yolu
+    int      lastError = 0;
+};
+
+// Motor ömrü
+bool vg_enable_debug_privilege();
+int  vg_find_vmx_processes(uint32_t* pids, int max, void* /*paths*/);  // basitleştirilmiş: PID listesi
+bool vg_open_vmx(uint32_t pid, bool readOnly);
+bool vg_locate_guest_ram(bool relaxed);
+void vg_shutdown();
+
+// Fiziksel erişim (RPM/WPM veya dosya modu)
+bool vg_read_phys(uint64_t gpa, void* buf, uint32_t len);
+bool vg_write_phys(uint64_t gpa, const void* buf, uint32_t len);
+bool vg_read_phys64(uint64_t gpa, uint64_t* out);
+uint64_t vg_ram_size();          // konuk RAM boyutu (.vmem)
+uint64_t vg_dtb_system();        // son ksd_find_dtb() sonucu (0 = bilinmiyor)
+
+// Sanal erişim (4-düzey yürüyüş; 1GB/2MB/4K büyük sayfalar)
+bool vg_virt_to_phys(uint64_t dtb, uint64_t va, uint64_t* gpaOut, uint64_t* pageSizeOut);
+bool vg_read_virt(uint64_t dtb, uint64_t va, void* buf, uint32_t len);
+bool vg_write_virt(uint64_t dtb, uint64_t va, const void* buf, uint32_t len);
+
+// x1 (D5-1)
+std::vector<VmEntry> x1_inventory(std::string* err = nullptr);
+VmrunResult x1_power(const std::wstring& vmxPath, PowerVerb verb);
+
+// Katman 2 (D5-3): tarama-yama-doğrula döngüsü
+struct RamPatchHit {
+    std::string anchor;     // "_SM3_/_DMI_", "KSD", "regf", "ACPI OEM"
+    uint64_t gpa = 0;
+    uint64_t va = 0;        // KSD gibi sabit VA hedeflerinde
+    std::vector<uint8_t> oldBytes, newBytes;
+    bool patched = false, verified = false;
+};
+
+struct RamPatchReport {
+    std::vector<RamPatchHit> hits;
+    int patched = 0, verified = 0;
+    bool ok = false;
+    std::string error;
+};
+
+RamPatchReport rampatch_smbios(const std::string& serialHex);   // _SM3_/_DMI_ çapaları
+RamPatchReport rampatch_ksd();                                  // KUSER_SHARED_DATA (SharedData)
+RamPatchReport rampatch_acpi_oem(const std::string& oemId);     // ACPI OEM ID
+uint64_t ksd_find_dtb();                                        // PML4[495] yöntemi
+
+// Katman 3 (D5-4): vekil C2
+struct ProxyResult {
+    bool     threadFound = false;   // syscall-doğrulanmış uyuyan thread
+    uint64_t ripSlotGpa = 0;        // KTRAP_FRAME+0x168 GPA'sı
+    uint64_t caveVa = 0;            // .text mağarası (PTE Exec/RW doğrulamalı)
+    uint64_t markerReadback = 0;    // dataCave'a marker (kabuk koştu kanıtı)
+    bool     shellRan = false;
+    std::string error;
+};
+
+ProxyResult guestfix_proxy(const std::wstring& processName);  // örn. vmtoolsd.exe
+
+#endif  // VMD_OS_WINDOWS
+
+// ------------------------------------------------------------------ konsol front-end
+// src/dispatch/realpc_main.cpp kullanır; Linux'ta kısıtlı komut seti kalır.
+int realpc_main(int argc, char** argv);
+
+}  // namespace realpc
+}  // namespace vmd

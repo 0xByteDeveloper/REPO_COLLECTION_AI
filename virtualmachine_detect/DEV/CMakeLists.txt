@@ -30,6 +30,8 @@ add_library(vmd_core STATIC
     src/wall/wall2.cpp
     src/harden/obfuscate.cpp
     src/harden/crc.cpp
+    src/mod4/vmrealpc.cpp
+    src/mod4/vmxpatch_text.cpp
 )
 target_include_directories(vmd_core PUBLIC include)
 
@@ -48,11 +50,17 @@ if (WIN32)
     target_link_libraries(vmd_host PRIVATE vmd_core)
 endif()
 
+# Mod 4 — VM_REALPC_controlmanager (D5-1..6): x1 paneli + 3 katman yama motoru.
+# Windows'ta vmrun/vmx/vmem zinciri canlı; Linux'ta vmxpatch/audit/selftest kanalı.
+add_executable(vmd_realpc src/dispatch/realpc_main.cpp src/mod4/guestfix.cpp)
+target_link_libraries(vmd_realpc PRIVATE vmd_core)
+
 # Test (motor duman testi — Linux'ta canlı kanallarla koşar).
 enable_testing()
 add_executable(vmd_test tests/test_engine.cpp)
 target_link_libraries(vmd_test PRIVATE vmd_core)
 add_test(NAME engine-smoke COMMAND vmd_test)
+add_test(NAME mod4-selftest COMMAND vmd_realpc selftest)
 
 # Windows özel: /DYNAMICBASE /NXCOMPAT; sürüm kaynağı (D2).
 if (MSVC)
@@ -63,8 +71,11 @@ if (MSVC)
     target_sources(vmd_core PRIVATE src/metrics/vmd_backdoor_x64.asm)
     target_compile_definitions(vmd_core PRIVATE VMD_HAVE_MASM=1)
     target_link_libraries(vmd_core PUBLIC ole32 oleaut32 wbemuuid iphlpapi advapi32)
+    # Mod 4: advapi32 (SeDebugPrivilege) + psapi (process imgeleri)
+    target_link_libraries(vmd_realpc PRIVATE advapi32 psapi)
 elseif (WIN32)
     # MinGW: COM/WMI + iphlpapi; _WIN32_WINNT gereksinimi
     target_compile_definitions(vmd_core PUBLIC _WIN32_WINNT=0x0A00 WINVER=0x0A00)
     target_link_libraries(vmd_core PUBLIC ole32 oleaut32 wbemuuid iphlpapi ws2_32)
+    target_link_libraries(vmd_realpc PRIVATE advapi32 psapi)
 endif()

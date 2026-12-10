@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 02:25:27)
+## Şu anki durum  (güncelleme: 2026-12-10 10:23:16)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 18704 / 60.676 |
+| İşlenen repo | 18984 / 60.676 |
 | Seçim penceresi | 20000 (bu zincir koşusu) |
-| Bulgulu repo | 6569 |
-| Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 94.4 MB (%80 disk kuralı) |
-| DEV metrik motoru | 103 |
-| Son repo | khwarzma/W9 |
-| Son koşu zamanı | 2026-12-10 02:25:24 |
+| Bulgulu repo | 6695 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 76.8 MB (%80 disk kuralı) |
+| DEV metrik motoru | ? |
+| Son repo | isl4r/ApexShell |
+| Son koşu zamanı | 2026-12-10 10:23:14 |
 
 ## Zincir
 

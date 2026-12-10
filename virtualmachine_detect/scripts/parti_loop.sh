@@ -35,12 +35,15 @@ while true; do
     # besleme: bulgular → generated_signatures.h
     python3 feed_dev.py >> "$LOG" 2>&1
 
-    # derleme + duman testi (Linux doğrulama kanalı)
+    # derleme + duman testi (Linux doğrulama kanalı) — mod4 dahil (D5)
     ( cd "$DEV" && mkdir -p build && \
       g++ -std=c++17 -O2 -Iinclude -o build/vmd_test tests/test_engine.cpp \
           src/engine/engine.cpp src/engine/report.cpp src/metrics/metrics.cpp \
           src/metrics/family_*.cpp src/wall/wall.cpp src/wall/wall2.cpp src/harden/obfuscate.cpp \
-          src/harden/crc.cpp && ./build/vmd_test ) >> "$LOG" 2>&1
+          src/harden/crc.cpp src/mod4/vmrealpc.cpp src/mod4/vmxpatch_text.cpp && ./build/vmd_test && \
+      g++ -std=c++17 -O2 -Iinclude -o build/vmd_realpc \
+          src/dispatch/realpc_main.cpp src/mod4/guestfix.cpp src/mod4/vmrealpc.cpp \
+          src/mod4/vmxpatch_text.cpp && ./build/vmd_realpc selftest ) >> "$LOG" 2>&1
 
     # GitHub'a: kod + parti verisi
     "$SCR/sync_push.sh" "virtualmachine_detect otomatik parti: $DONE2/60676 repo — besleme+derleme yenilendi $(date +%F)" --with-data >> "$LOG" 2>&1

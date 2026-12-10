@@ -6,6 +6,7 @@
 #include "vmd/wall.h"
 #include "vmd/wall2.h"
 #include "vmd/harden.h"
+#include "vmd/vmrealpc.h"
 
 #include <cstdio>
 #include <string>
@@ -57,6 +58,36 @@ int main() {
     // zehirin bittiği çağrıda kapı kapanması bir sonraki test adımını etkilemesin diye
     // sayacı tüketmiyoruz (kapı kapansın doğal yollarla değil, burada sadece kurulmuşluğu
     // doğruladık — sessizliğin kanıtı).
+
+    // ---- Mod 4 (VM_REALPC_controlmanager) — katman-1 taşınabilir kontrolleri ----
+    {
+        const std::string vmx =
+            "displayName = \"Admib\"\nguestOS = \"windows9-64\"\n"
+            "memsize = \"2048\"\nethernet0.addressType = \"generated\"\n";
+        std::vector<std::pair<std::string, std::string>> kv;
+        CHECK(vmd::realpc::vmx_parse(vmx, kv) && kv.size() == 4,
+              "Mod4: .vmx ayrıştırma");
+        auto plan = vmd::realpc::vmx_build_plan(vmx, "08:11:22:33:44:55");
+        int sets = 0;
+        for (auto& op : plan) if (op.action == vmd::realpc::PatchAction::Set) ++sets;
+        CHECK(sets >= 6, "Mod4: katman-1 planı >= 6 anahtar");
+        auto auditRows = vmd::realpc::vmx_audit(vmx);
+        int eksik = 0;
+        for (auto& a : auditRows) if (a.verdict == "EKSIK") ++eksik;
+        CHECK(eksik >= 3, "Mod4: denetim — yamsız .vmx'te EKSIK satırları");
+        // skor paneli: satır üretimi + kanal etiketi
+        vmd::realpc::ScorePanel sp;
+        for (auto& a : auditRows) {
+            vmd::realpc::MetricRow m; m.name = a.key; m.before = a.value;
+            m.after = a.want; m.pass = a.verdict == "GECTI"; m.channel = "katman1";
+            vmd::realpc::score_add_row(sp, m);
+        }
+        CHECK(sp.total == 4 && !sp.allPassed, "Mod4: skor paneli 4 satır, tam-geçiş kapalı");
+        CHECK(vmd::realpc::score_render(sp).find("KALDI") != std::string::npos,
+              "Mod4: skor paneli KALDI satırı üretildi");
+        CHECK(vmd::realpc::score_render(sp).find("TUM METR") == std::string::npos,
+              "Mod4: tam-geçiş yokken TUM METRIKLER satırı YOK");
+    }
 
     std::printf("\nsonuç: %d hata | skor=%.3f karar=%s aile_kanıtı=%d\n",
                 g_fail, rep.score, vmd::verdict_name(rep.verdict), rep.families_hit);
