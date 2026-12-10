@@ -202,6 +202,23 @@ if [ -f tests/godmod_samples/t_darks.dll ]; then
     chk "KoiVM" "$OUT" "KoiVM/DarksVM runtime (0x25bit/KoiVM-modded)"
     echo "$OUT" | grep -q "DarksVM" && ok "DarksVM (KoiVM mod) imzası da eşleşti" || bad "DarksVM imzası"
 fi
+# RNC (Rob Northen Compression) v1 — aybe/RNCUnpacker (Simon Tatham) tam tur
+say "[I] RNC v1 (aybe/RNCUnpacker): tespit + tam açma + çift CRC16"
+if [ -f tests/godmod_samples/rnc_test.rnc ]; then
+    OUT=$(./thanos_up rnc tests/godmod_samples/rnc_test.rnc -o /tmp/gm_rnc_out.bin 2>/dev/null)
+    chk "RNC v1" "$OUT" "RNC v1 tespiti (imza + başlık + paketli-CRC)"
+    chk "AÇILDI" "$OUT" "RNC v1 Huffman+LZ açma (456 bayt, çift CRC16)"
+    python3 - << 'PYEOF' && ok "RNC round-trip: çıktı bayt-bayt doğru" || bad "RNC çıktısı yanlış"
+import sys
+raw = (b'THANOS GOD MOD SSS TIER - RNC round-trip test 2026. '
+       b'Rob Northen Compression v1: 3 Huffman tablosu + LZ77 + CRC16. ') * 4
+out = open('/tmp/gm_rnc_out.bin','rb').read()
+sys.exit(0 if out == raw else 1)
+PYEOF
+    # sss katmanında SRB tespiti
+    OUT2=$(./thanos sss tests/godmod_samples/rnc_test.rnc 2>/dev/null)
+    chk "RNC" "$OUT2" "sss tarama katmanında RNC ailesi"
+fi
 
 say ""
 say "=== SONUÇ: $PASS geçti, $FAIL kaldı ==="

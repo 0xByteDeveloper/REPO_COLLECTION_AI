@@ -1536,8 +1536,8 @@ static void scanStandalone(const ScanCtx& cx, const std::string& fileName, Adder
 
     // ---- RNC (Rob Northen Compression) [SRB/OYN] — aybe/RNCUnpacker P03 el denetimi ----
     {
-        gm::RncResult rr;
-        if (gm::rnc_detect(d, n, &rr)) {
+        thanos::up::gm::RncResult rr;
+        if (thanos::up::gm::rnc_detect(d, n, &rr)) {
             add("SRB", "RNC (Rob Northen Compression)",
                 rr.version == 1 ? "RNC v1" : "RNC v2",
                 rr.packedCrcValid ? 96 : 90,
