@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 24000, "processed_new": 558, "errors": 4, "repos_with_findings": 279, "done_total": 22637, "kept_bytes": 4034574, "keep_budget": 6220378931, "last_repo": "nagy/qemu-mcp-server", "ts": 1796918249.7611198}
+{"parti": 1, "selected": 24000, "processed_new": 825, "errors": 5, "repos_with_findings": 415, "done_total": 22904, "kept_bytes": 5715399, "keep_budget": 6220378931, "last_repo": "matsud224/raspvisor", "ts": 1796918856.131473}

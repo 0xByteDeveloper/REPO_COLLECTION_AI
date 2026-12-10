@@ -30,6 +30,7 @@ static int usage() {
     std::puts("  guestfix [proc]             Katman 3: vekil C2 (vmtoolsd oncelikli)");
     std::puts("  ssn [proc]                 vekil ntdll export + Nt* SSN cozum tablosu");
     std::puts("  metrics <vmx> [--guest u p]    D5-5 skor paneli (+konuk-içi ölçüm)");
+    std::puts("  shellprov                   D11-a: kabuk koşum provası (vekil senaryosu)");
     std::puts("  selftest                    tasinabilir katman-1 testleri");
     return 1;
 }
@@ -198,27 +199,20 @@ static int cmd_metrics(const std::wstring& vmx, const char* guser, const char* g
         m.before = m.after = "motor kapali"; m.pass = false;
         score_add_row(p, m);
     }
-    // D5-2: KONUK-İÇİ ÖLÇÜM (vmrun Tools RPC — VMware Tools kuruluysa)
+    // D5-2 + D11-c: KONUK-İÇİ TAM ÖLÇÜM BATARYASI (vmrun Tools RPC — VMware
+    // Tools kuruluysa). 20 sonda: BIOS/SMBIOS/CS/CSProduct/Baseboard/Memory/
+    // Disk/MAC/NetAdapter + kalıntı (Services.vm*, VMware Tools anahtarı,
+    // sürücüler). Her çıktı ayrıştırılır → MetricRow (katman etiketli).
     if (guser && gpass) {
-        struct { const char* name; const char* cmd; } probes[] = {
-            {"BIOS (reg BIOS)",       "reg query HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS /v BIOSVersion"},
-            {"SMBIOS Serial",        "cmd /c wmic bios get SerialNumber"},
-            {"MAC (getmac)",         "cmd /c getmac"},
-            {"Üretici (CS)",         "cmd /c wmic cs get Manufacturer"},
-        };
-        for (auto& pr : probes) {
+        const auto& cat = gmeasure_catalog();
+        for (auto& pr : cat) {
             VmrunResult r = x1_guest_exec(vmx, guser, gpass, pr.cmd);
-            MetricRow m; m.name = pr.name; m.channel = "katman2+3";
-            // vmrun çıktısını özetle (ilk anlamlı satır)
+            MetricRow m = gmeasure_parse_row(pr, r.ok, r.output);
             std::string out = r.output;
-            // satırları düzleştir: ilk 200 bayt
             if (out.size() > 200) out = out.substr(0, 200) + "...";
-            bool vmSig = guest_output_has_vm_signature(r.output);
-            m.before = vmSig ? "VM deseni VAR" : "temiz";
-            m.after = "gercek-PC deseni";
-            m.pass = r.ok && !vmSig;
             score_add_row(p, m);
-            std::printf("[konuk] %s → %s\n", pr.name, out.empty() ? "(cikti yok)" : out.substr(0, 120).c_str());
+            std::printf("[konuk] %-28s -> %s\n", pr.name,
+                        out.empty() ? "(cikti yok)" : out.substr(0, 110).c_str());
         }
     }
     std::puts(score_render(p).c_str());
@@ -229,6 +223,107 @@ static int cmd_metrics(const std::wstring& vmx, const char* guser, const char* g
 
 // ------------------------------------------------------------------ selftest
 // Taşınabilir katman-1 testleri — Linux CI kapsamı (Windows'ta da koşar).
+
+// D11-a: kabuk koşum provası — vekil (vmtoolsd) senaryosunda komut-seviyesi
+// yürütme kanıtı. SADECE taşınabilir kod kullanır (Linux+MSVC+MinGW).
+
+// D11-c: wmic/reg tam ölçüm bataryası — taşınabilir provayı koşar:
+// temiz (gerçek-PC) ve VM-bulaşmış fikstür çıktıları → satır ayrıştırma + skor.
+static int cmd_gmeasure_demo() {
+    const auto& cat = gmeasure_catalog();
+    std::printf("GMEASURE BATARYASI — %zu sonda (wmic/reg tam ölçüm satırları, D11-c)\n",
+                cat.size());
+    // Fikstür çiftleri: (komutOK, çıktı) — VM-bulaşmış ve temiz varyantlar.
+    std::vector<std::pair<bool, std::string>> outputs;
+    // 1) BIOS.Version (reg) — VM yanlıtı
+    outputs.push_back({true, "\r\nHKEY_LOCAL_MACHINE\\HARDWARE\\DESCRIPTION\\System\\BIOS\r\n"
+        "    BIOSVersion    REG_SZ    VMWARE71.00\r\n"});
+    // 2) BIOS.SystemManufacturer — VM
+    outputs.push_back({true, "\r\n    SystemManufacturer    REG_SZ    VMware, Inc.\r\n"});
+    // 3) BIOS.SystemProductName — VM
+    outputs.push_back({true, "\r\n    SystemProductName    REG_SZ    VMware Virtual Platform\r\n"});
+    // 4) BIOS.VideoBiosVersion — VM (E1000)
+    outputs.push_back({true, "\r\n    VideoBiosVersion    REG_SZ    VMware SVGA3D\r\n"});
+    // 5) BIOS.SerialNumber — VM
+    outputs.push_back({true, "SerialNumber\r\n\r\nVMware-42 1a 2b 3c 4d 5e 6f-00 ab\r\n"});
+    // 6) SMBIOS.ReleaseDate — temiz
+    outputs.push_back({true, "ReleaseDate\r\n\r\n20110501+413d5.9928439\r\n"});
+    // 7) CS.Manufacturer — VM
+    outputs.push_back({true, "Manufacturer\r\n\r\nVMware, Inc.\r\n"});
+    // 8) CS.Model — VM
+    outputs.push_back({true, "Model\r\n\r\nVMware Virtual Platform\r\n"});
+    // 9) CSProduct.Vendor — VM
+    outputs.push_back({true, "Vendor\r\n\r\nVMware, Inc.\r\n"});
+    // 10) CSProduct.Name — VM
+    outputs.push_back({true, "Name\r\n\r\nVMware7,1\r\n"});
+    // 11) CSProduct.UUID — VM-köklü
+    outputs.push_back({true, "UUID\r\n\r\n564DA1B2-3C4D-E5F6-7788-99AABBCCDDEE\r\n"});
+    // 12) Baseboard.Manufacturer — temiz
+    outputs.push_back({true, "Manufacturer\r\n\r\nDell Inc.\r\n"});
+    // 13) Baseboard.Product — temiz
+    outputs.push_back({true, "Product\r\n\r\n0XKG6V\r\n"});
+    // 14) MemoryChip.Manufacturer — temiz
+    outputs.push_back({true, "Manufacturer\r\n\r\nSamsung\r\n"});
+    // 15) DiskDrive.Model — VM ( VMware Virtual disk)
+    outputs.push_back({true, "Model\r\n\r\nVMware Virtual disk\r\n"});
+    // 16) MAC — VM (00:0C:29 = VMware OUI)
+    outputs.push_back({true, "Fiziksel Adres\r\n=====================\r\n00-0C-29-1A-2B-3C\r\n"});
+    // 17) NetAdapter.Name — VM
+    outputs.push_back({true, "Name\r\n\r\nvmxnet3 Ethernet Adapter\r\n"});
+    // 18) Services.vm* — kalıntı VAR (hata çıktısı değil — eşleşme listesi)
+    outputs.push_back({true, "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\vmtools\r\n"
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\vmx_svga\r\n"});
+    // 19) VMwareTools.Key — kalıntı VAR
+    outputs.push_back({true, "HKEY_LOCAL_MACHINE\\SOFTWARE\\VMware, Inc.\\VMware Tools\r\n"
+        "    InstallPath    REG_SZ    C:\\Program Files\\VMware\\VMware Tools\\\r\n"});
+    // 20) Driver.vm* — kalıntı YOK (boş çıktı = geçti)
+    outputs.push_back({true, "\r\n"});
+    auto rows = gmeasure_parse_battery(outputs);
+    ScorePanel sp;
+    for (auto& r : rows) score_add_row(sp, r);
+    std::puts(score_render(sp).c_str());
+    // kanıt: ≥17 satır üretildi + VM desenli satırlar KALDI etiketledi
+    int kald = 0;
+    for (auto& r : rows) if (!r.pass) ++kald;
+    std::printf("GMEASURE KANIT: %zu satir uretildi — %d VM-desenli KALDI (katman etiketiyle)\n",
+                rows.size(), kald);
+    return (rows.size() >= 17 && kald >= 6) ? 0 : 2;
+}
+
+static int cmd_shellprov() {
+    const wchar_t* kPath = L"\\Registry\\Machine\\HARDWARE\\DESCRIPTION\\System\\BIOS";
+    const wchar_t* kName = L"SystemBiosVersion";
+    const wchar_t* kData = L"Dell Inc.";
+    const uint32_t SSN_OPEN = 0x25, SSN_SVK = 0x117, SSN_CLOSE = 0x19;
+    std::puts("KABUK KOSUM PROVASI — vekil (vmtoolsd) senaryosu, D11-a");
+    std::puts("------------------------------------------------------------");
+    // 1) kabuğu inşa et (SSN'ler yaşıt makineden çözülür — provada sabit)
+    auto S = guestfix_build_regshell(SSN_OPEN, SSN_SVK, SSN_CLOSE, kPath, kName, kData);
+    std::printf("kabuk: %zu bayt (mağara içinde; kod + RIP-göreli gömülü veri)\n",
+                S.bytes.size());
+    // 2) temiz yol koşumu: sahte NT çekirdeği SSN'leri yakalar
+    auto R = shellrun_rehearse(S, SSN_OPEN, SSN_SVK, SSN_CLOSE, false);
+    for (int i = 0; i < R.nCalls && i < 8; ++i)
+        std::printf("  [%d] %s  yol=%s  deger=%s  veri=%s\n", i + 1,
+                    R.calls[i].name, R.calls[i].keyPath,
+                    R.calls[i].valueName, R.calls[i].valueData);
+    std::printf("  donus=%llX (ozgun cagiran)  parite=%d  rbx/rbp korunum=%d  syscall=%d\n",
+                (unsigned long long)R.retTo, R.parityOk ? 1 : 0,
+                R.calleeSavedOk ? 1 : 0, R.nSyscall);
+    // 3) hata yolu koşumu: NtOpenKey 0xC0000034 → js güvenlik dalı
+    auto Rf = shellrun_rehearse(S, SSN_OPEN, SSN_SVK, SSN_CLOSE, true);
+    std::printf("  hata yolu: cagri=%d  temiz cikis=%d (js guvenlik dali)\n",
+                Rf.nCalls, Rf.ok ? 1 : 0);
+    // 4) kanıt satırı (CI greps)
+    if (R.ok && R.nCalls == 3 && Rf.ok && Rf.nCalls == 1) {
+        std::puts("KABUK KOSUM PROVASI KANIT: NtOpenKey→NtSetValueKey→NtClose "
+                  "sirasi + UTF-16 argümanlar + ozgun donus + yigin paritesi");
+        return 0;
+    }
+    std::printf("prova basarisiz: (%s)\n", R.error[0] ? R.error : "beklenmedik durum");
+    return 2;
+}
+
 static int selftest() {
     int fail = 0;
     auto chk = [&](bool ok, const char* msg) {
@@ -301,6 +396,51 @@ static int selftest() {
     chk(p.allPassed && panel.find("TUM METRIKLER GECTI") != std::string::npos,
         "skor paneli: TUM METRIKLER GECTI satiri uretildi");
 
+    // 7) D11-c: wmic/reg tam ölçüm bataryası — katalog + ayrıştırıcı (fikstürler)
+    {
+        const auto& cat = gmeasure_catalog();
+        chk(cat.size() >= 20, "gmeasure: katalog >= 20 sonda (wmic/reg tam batarya)");
+        int regSonda = 0, wmicSonda = 0;
+        for (auto& c : cat) {
+            if (std::strstr(c.cmd, "reg query")) ++regSonda;
+            if (std::strstr(c.cmd, "wmic")) ++wmicSonda;
+        }
+        chk(regSonda >= 5 && wmicSonda >= 10,
+            "gmeasure: hem reg hem wmic kanalları dolu");
+        // değer ayrıştırıcı: reg çıktısından son sütun
+        std::string v = gmeasure_extract_value(
+            "\r\nHKEY_LOCAL_MACHINE\\HARDWARE\\DESCRIPTION\\System\\BIOS\r\n"
+            "    BIOSVersion    REG_SZ    6.00\r\n");
+        chk(v == "6.00", "gmeasure: reg çıktısından değer sütunu çıkarıldı");
+        // VM deseni: bulaşmış vs temiz
+        chk(gmeasure_output_has_vm_pattern("VMware Virtual Platform"),
+            "gmeasure: VM deseni (VMware) yakalandı");
+        chk(!gmeasure_output_has_vm_pattern("Dell Inc.\r\nOptiPlex 7090\r\n0XKG6V"),
+            "gmeasure: gerçek-PC değerleri desen YOK sayılır (Dell hedef değer)");
+        chk(gmeasure_output_has_vm_pattern("00-0C-29-1A-2B-3C"),
+            "gmeasure: VMware MAC OUI (00:0C:29) yakalandı");
+        // satır üretimi: VM yanlıtlı sonda KALDI, temiz sonda GECTI
+        {
+            const GProbeSpec probe{"TEST.BIOSVersion", "reg query ...", "katman1+2"};
+            auto r1 = gmeasure_parse_row(probe, true,
+                "    BIOSVersion    REG_SZ    VMWARE71.00\r\n");
+            auto r2 = gmeasure_parse_row(probe, true, "    BIOSVersion    REG_SZ    A12\r\n");
+            chk(!r1.pass && r1.before == "VMWARE71.00",
+                "gmeasure: VM yanlıtlı sonda KALDI + ölçülen değer panelde");
+            chk(r2.pass, "gmeasure: temiz sonda GECTI");
+        }
+        // varlık sondası: kalıntı VAR → KALDI, kalıntı yok → GECTI
+        {
+            const GProbeSpec probeX{"TEST.VMwareTools.Key", "reg query ...", "katman3"};
+            auto r1 = gmeasure_parse_row(probeX, true, "VMware Tools InstallPath REG_SZ");
+            auto r2 = gmeasure_parse_row(probeX, false, "HATA: sistem belirtilen");
+            chk(!r1.pass && r1.before == "(kalinti VAR)",
+                "gmeasure: kalıntı VAR → KALDI (varlık sondası)");
+            chk(r2.pass && r2.before == "(cikti yok)",
+                "gmeasure: kalıntı yok → GECTI (varlık sondası)");
+        }
+    }
+
     std::printf("selftest: %d hata\n", fail);
     return fail ? 1 : 0;
 }
@@ -310,6 +450,8 @@ int realpc_main(int argc, char** argv) {
     const char* cmd = argv[1];
 
     if (!std::strcmp(cmd, "selftest")) return selftest();
+    if (!std::strcmp(cmd, "shellprov")) return cmd_shellprov();   // D11-a (taşınabilir)
+    if (!std::strcmp(cmd, "gmeasure")) return cmd_gmeasure_demo(); // D11-c (taşınabilir fikstür)
 
     if (!std::strcmp(cmd, "vmxpatch")) {
         if (argc < 3) return usage();

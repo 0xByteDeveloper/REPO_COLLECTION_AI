@@ -274,6 +274,31 @@ ShellRunReport shellrun_rehearse(const ShellLayout& shell, uint32_t ssnOpenKey,
                                  uint32_t ssnSetValueKey, uint32_t ssnClose,
                                  bool openKeyFails);
 
+// ------------------------------------------------------------------ D11-c: ölçüm bataryası
+// "metrics panelinin wmic/reg tam ölçüm satırları" — 20 sondalık tam batarya.
+// Konukta vmrun Tools RPC ile koşulur (Windows); ayrıştırıcı taşınabilir.
+struct GProbeSpec {
+    const char* name;      // panel satır adı (örn. "BIOS.Version (reg)")
+    const char* cmd;       // konukta koşulacak komut (wmic/reg/getmac/driverquery)
+    const char* channel;   // hangi katman kapatır (denetim etiketi)
+};
+
+const std::vector<GProbeSpec>& gmeasure_catalog();          // 20 sondalık katalog
+
+// wmic/reg çıktısından ölçülen değer satırı (reg: REG_SZ son sütunu; wmic: son
+// anlamlı değer satırı; getmac: MAC satırı). Tam taşınabilir.
+std::string gmeasure_extract_value(const std::string& raw);
+
+// Konuk çıktısında VM deseni (VMware/VBox/QEMU dizeleri + kalıntı adları).
+bool gmeasure_output_has_vm_pattern(const std::string& out);
+
+// Tek sonda → MetricRow (varlık-sondaları: kalıntı yok = geçti).
+MetricRow gmeasure_parse_row(const GProbeSpec& p, bool cmdOk, const std::string& raw);
+
+// Fikstür/toplu yol: (komutOK, çıktı) listesi → satırlar (selftest/CI).
+std::vector<MetricRow> gmeasure_parse_battery(
+        const std::vector<std::pair<bool, std::string>>& outputs);
+
 // ------------------------------------------------------------------ konsol front-end
 // src/dispatch/realpc_main.cpp kullanır; Linux'ta kısıtlı komut seti kalır.
 int realpc_main(int argc, char** argv);

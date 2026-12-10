@@ -219,6 +219,7 @@ static bool mock_syscall(SimMem& m, Cpu& c, uint32_t ssnOpen, uint32_t ssnSvk,
         }
         u16_to_narrow(draw, (uint32_t)dataLen, rec->valueData, sizeof(rec->valueData));
         rec->arg5 = dataPtr; rec->arg6 = dataLen;
+        rep.valueType = (uint32_t)c.r[9];   // r9 = Type (REG_SZ(1) beklenir)
         rep.nCalls++;
         c.r[0] = 0;
         return true;
@@ -347,7 +348,13 @@ static Step exec_one(SimMem& m, Cpu& c, MockNt& nt, ShellRunReport& rep,
     // ---- REX önekli formlar (0x40-0x4F)
     if ((op & 0xF0) == 0x40 && need(2)) {
         const uint8_t rex = op, op2 = img[1];
-        const bool W = (rex & 0x8) != 0, R = (rex & 0x2) != 0, B = (rex & 0x1) != 0;
+        // REX bitleri: W=0x8 (64-bit) · R=0x4 (ModRM.reg uzantısı!) · X=0x2 (SIB
+        // indeks) · B=0x1 (RM/SIB taban). D11-a düzeltmesi: R bit2'dir — bit1 X'tir.
+        const bool W = (rex & 0x8) != 0, R = (rex & 0x4) != 0, B = (rex & 0x1) != 0;
+        #ifdef VMD_SHELLRUN_DEBUG
+        std::fprintf(stderr, "[rex] rex=%02X op2=%02X W=%d R=%d B=%d\n",
+                     (unsigned)rex, (unsigned)op2, W ? 1 : 0, R ? 1 : 0, B ? 1 : 0);
+        #endif
         if (op2 == 0x83) {                        // sub/add rsp, imm8 (İŞARET-uzatılmış)
             if (!need(4) || (img[2] != 0xEC && img[2] != 0xC4)) {
                 fail_unknown(rep, img, 4); return Step::Err;
@@ -519,11 +526,14 @@ ShellRunReport shellrun_rehearse(const ShellLayout& shell, uint32_t ssnOpenKey,
                               (unsigned long long)rep.retTo,
                               (unsigned long long)ORIGINAL_RET);
             }
-            // mock kayıt defteri durumu: son yazılan değer
-            for (int i = rep.nCalls - 1; i >= 0; --i) {
-                if (rep.calls[i].ssn == ssnSetValueKey) {
+            // mock kayıt defteri durumu: yol NtOpenKey çağrısından, değer/veri
+            // NtSetValueKey çağrısından (son yazılan — geçerli komut)
+            for (int i = 0; i < rep.nCalls; ++i)
+                if (ssnOpenKey && rep.calls[i].ssn == ssnOpenKey)
                     std::snprintf(rep.keyPath, sizeof(rep.keyPath), "%s",
                                   rep.calls[i].keyPath);
+            for (int i = rep.nCalls - 1; i >= 0; --i) {
+                if (rep.calls[i].ssn == ssnSetValueKey) {
                     std::snprintf(rep.valueName, sizeof(rep.valueName), "%s",
                                   rep.calls[i].valueName);
                     std::snprintf(rep.valueData, sizeof(rep.valueData), "%s",
