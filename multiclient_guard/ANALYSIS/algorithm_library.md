@@ -32,3 +32,17 @@ dosyaları. DEV C++ modüllerine beslenme kaynağıdır.
 | xen_detect | ayoubfaouzi/al-khaser, sank20144/MNS-System | xen.cpp |
 
 Toplam: 23 algoritma ailesi çıkarıldı.
+
+## Oturum-9 ek: kernel anticheat (ScoutAC — 0x6461726B/kernel-anticheat)
+
+| Kernel algoritması | User-mode karşılığımız (DEV C++) |
+|---|---|
+| VadWalk — VAD ağacı ile süreç bellek bölgeleri | Mode 3 bellek haritası + PAGE_GUARD taraması (DEEP.GUARD.PAGEGUARD) |
+| CheckKernelThreads — thread başlangıç adresi PsLoadedModuleList dışında ise uyarma | INJ.THREAD.START (inject_guard.cpp — CreateRemoteThread imzası) |
+| ObCallbacks — ObRegisterCallbacks ile süreç handle koruması | DEEP.HANDLE.PROTECT (SetHandleInformation PROTECT_FROM_CLOSE) + handle tablosu davranışı |
+| ApcChecker — APC tabanlı süreç denetimi | (kernel-spesifik; user-mode karşılık yok — belgelendi) |
+| ImageCallbacks — PsSetLoadImageNotifyRoutine | INJ.MOD.UNKNOWN (bilinmeyen modül taraması) |
+| AttachedDetection — KeStackAttachProcess suistimal tespiti | (kernel-spesifik; belgelendi) |
+| DetectDrivers — çekirdek thread'i yedeksiz sürücü modülü | EN.SVC.ANTICHEAT_DRIVERS (sürücü servis taraması) |
+
+Not: kernel-spesifik algoritmaların tespit tarafı user-mode'dan kısmen yapılabilir (olay günlüğü, handle davranışı, servis listesi); DEV projesi user-mode dedektördür, kernel modülü yazımı kapsam dışıdır ama tüm algoritmalar belgelendi.
