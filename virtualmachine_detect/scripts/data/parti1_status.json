@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 22000, "processed_new": 596, "errors": 4, "repos_with_findings": 235, "done_total": 21499, "kept_bytes": 1637021, "keep_budget": 1225523200, "last_repo": "NeKroFR/rPack", "ts": 1796903073.5280325}
+{"parti": 1, "selected": 22000, "processed_new": 919, "errors": 4, "repos_with_findings": 382, "done_total": 21822, "kept_bytes": 2486917, "keep_budget": 1225523200, "last_repo": "vmware-archive/vcenter-event-broker-appliance", "ts": 1796903678.6314304}

@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 11:44:32)
+## Şu anki durum  (güncelleme: 2026-12-10 11:54:40)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 21498 / 60.676 |
+| İşlenen repo | 21822 / 60.676 |
 | Seçim penceresi | 22000 (bu zincir koşusu) |
-| Bulgulu repo | 7864 |
+| Bulgulu repo | 8012 |
 | Hata (boş/silinmiş) | 4 |
-| Korunan kaynak | 92.5 MB (%80 disk kuralı) |
+| Korunan kaynak | 93.3 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | Wenzel/xenctrl |
-| Son koşu zamanı | 2026-12-10 11:44:31 |
+| Son repo | vmware-archive/vcenter-event-broker-appliance |
+| Son koşu zamanı | 2026-12-10 11:54:38 |
 
 ## Zincir
 
