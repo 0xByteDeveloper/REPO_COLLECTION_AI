@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 18000, "processed_new": 218, "errors": 1, "repos_with_findings": 92, "done_total": 16218, "kept_bytes": 1988644, "keep_budget": 3588325376, "last_repo": "jianglin-code/qemu-of-arm-android", "ts": 1796864644.2678397}
+{"parti": 1, "selected": 18000, "processed_new": 504, "errors": 2, "repos_with_findings": 235, "done_total": 16504, "kept_bytes": 5118148, "keep_budget": 3588325376, "last_repo": "nirs/vmnet-helper", "ts": 1796865254.3946347}
