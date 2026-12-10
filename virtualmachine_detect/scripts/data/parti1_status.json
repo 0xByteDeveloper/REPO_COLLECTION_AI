@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 18000, "processed_new": 1789, "errors": 4, "repos_with_findings": 864, "done_total": 17789, "kept_bytes": 12439531, "keep_budget": 3588325376, "last_repo": "erdaltoprak/ContainerUtility", "ts": 1796867705.0586586}
+{"parti": 1, "selected": 18000, "processed_new": 2000, "errors": 4, "repos_with_findings": 970, "done_total": 18000, "kept_bytes": 13552536, "keep_budget": 3588325376, "last_repo": "jonomango/nohv", "ts": 1796868080.6068525}
