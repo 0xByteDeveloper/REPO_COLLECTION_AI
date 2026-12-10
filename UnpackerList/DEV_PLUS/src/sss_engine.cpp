@@ -384,6 +384,9 @@ static const DotNetSig kDotNetSigs[] = {
     {"KoiVM",                      "KoiVM",                "CFX", "KoiVM.Confuser eklentisi", 90, false},
     {"Powered by Goliath",         "Goliath.NET",          "D4", "de4dot Goliath_NET:148", 90, true},
     {"Powered by Babel",           "Babel .NET",           "D4", "de4dot Babel sürüm dizisi", 88, true},
+    // P03 el denetimi (D4 kümesi) — 2026-12-10
+    {"DarksVM",                    "DarksVM (KoiVM mod)",  "CFX", "0x25bit/KoiVM-modded KoiVM.Runtime/DarksVM.cs:16", 88, false},
+    {"LoGiCdotNet",                "LoGiC.NET",            "D4",  "lamle25/LoGiC.NET-Deobfuscator Protections/Watermark.cs:15 filigranı", 92, false},
 };
 
 // ConfuserEx kripto sabitleri (dword taraması) — Confuser.Runtime kaynaklarından
