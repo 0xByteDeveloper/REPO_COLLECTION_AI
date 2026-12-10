@@ -96,6 +96,38 @@ EnvVerdict checkEnvironment(Registry& reg, const std::string& ownName) {
             v.sessions > 1 ? St::Hit : St::Miss, ev,
             "session_terminal: 12 repo — coklu masaustu = coklu istemci sinyali");
 
+    // 4) kernel anticheat servisleri (P5_anticheat katmani beslemesi)
+    //    EasyAntiCheat / BattlEye / Vanguard / FACEIT / XIGNCODE: sürücü servisleri
+    {
+        std::string acSvcs;
+        SC_HANDLE scm = OpenSCManagerA(nullptr, nullptr, SC_MANAGER_ENUMERATE_SERVICE);
+        if (scm) {
+            DWORD need = 0, nsv = 0, off = 0;
+            EnumServicesStatusA(scm, SERVICE_DRIVER, SERVICE_STATE_ALL, nullptr, 0,
+                                &need, &nsv, &off, nullptr);
+            std::vector<BYTE> sbuf(need ? need : 4096);
+            if (EnumServicesStatusA(scm, SERVICE_DRIVER, SERVICE_STATE_ALL,
+                                    (LPENUM_SERVICE_STATUSA)sbuf.data(), (DWORD)sbuf.size(),
+                                    &need, &nsv, &off, nullptr) || nsv > 0) {
+                auto* svcs = (LPENUM_SERVICE_STATUSA)sbuf.data();
+                const char* acLook[] = {"easyanticheat", "beservice", "battleeye", "vgk",
+                                        "vgtray", "vanguard", "faceit", "xigncode", "mhyprot",
+                                        "ACE-Guard", "ACE-BASE", "riodata", "tersafe"};
+                for (DWORD i = 0; i < nsv; i++) {
+                    for (auto l : acLook)
+                        if (containsI(svcs[i].lpServiceName, l) ||
+                            (svcs[i].lpDisplayName && containsI(svcs[i].lpDisplayName, l)))
+                            acSvcs += std::string(svcs[i].lpServiceName) + " ";
+                }
+            }
+            CloseServiceHandle(scm);
+        }
+        reg.add("EN.SVC.ANTICHEAT_DRIVERS", "kernel anticheat surucu servisleri (EAC/BE/VG/FACEIT)", "env", 14,
+                acSvcs.empty() ? St::Miss : St::Hit,
+                acSvcs.empty() ? "yok" : acSvcs,
+                "P5_anticheat katmani: kernel korumali ortam (oyun + kernel anticheat birlikte)");
+    }
+
     v.summary = std::string("ebeveyn=") + v.parentName +
                 " ayni_exe=" + std::to_string(v.sameExe) +
                 " oturum=" + std::to_string(v.sessions) +
@@ -119,6 +151,8 @@ EnvVerdict checkEnvironment(Registry& reg, const std::string& ownName) {
             "aktif oturum=1", "session_terminal: 12 repo");
     v.totalProcs = 213;
     v.parentSuspicious = false;
+    reg.sim("EN.SVC.ANTICHEAT_DRIVERS", "kernel anticheat surucu servisleri (EAC/BE/VG/FACEIT)", "env", 14,
+            "yok (temiz host)", "P5_anticheat katmani beslemesi");
     v.summary = "ebeveyn=explorer.exe ayni_exe=2 oturum=1 — ikinci kopya goruldu";
     return v;
 }
