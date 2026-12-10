@@ -19,7 +19,9 @@
 
 #include <cstdio>
 #include <cstring>
+#include <algorithm>
 #include <iostream>
+#include <map>
 #include <string>
 #include <vector>
 
@@ -144,6 +146,137 @@ static void DisasmAt(u64 va, size_t count) {
     cs_close(&cs);
 }
 
+// ---- Faz 3: sembol katmanı (pdbless çağrı-hedef taraması — brif C/D) -------
+// Desen: MVP_GOD src/vendor/pdbless (946 satır — .pdata/RTTI/call-hedef + güven
+// skoru). Burada taşınabilir çekirdek: .text'te E8/E9 rel32 hedefleri = fonksiyon
+// giriş adayları (güven: call-hedef); PE export tablosu = adlı fonksiyonlar.
+struct FuncSym {
+    u64         va = 0;
+    std::string name;      // "sub_140001234" ya da export adı
+    char        src = '?'; // E=export C=call-target I=entry-point
+    int         refs = 0;  // kaç call bu adaya gidiyor (güven skoru)
+};
+static std::vector<FuncSym> g_funcs;
+static bool g_funcsBuilt = false;
+
+static void BuildFuncs() {
+    g_funcs.clear();
+    if (!g_s.pe) return;
+    std::map<u64, FuncSym> byVa;
+    // 1) export tablosu: adlı, en yüksek güven (ExportFunc.va = dosya tabanlı VA)
+    for (auto& e : g_s.pe->Exports()) {
+        FuncSym f; f.va = e.va;
+        f.name = e.name; f.src = 'E'; f.refs = 1000;
+        byVa[f.va] = f;
+    }
+    // 2) call-hedef taraması: exec bölümlerinde E8 (call rel32) / E9 (jmp rel32)
+    // not: Section.va zaten imageBase+vaddr içerir (pe.cpp:159) — taban ekleme!
+    for (auto& s : g_s.pe->Sections()) {
+        if (!s.executable) continue;
+        const u64 secStart = s.va;
+        const u64 secEnd   = secStart + s.vsize;
+        for (u64 a = secStart; a + 5 <= secEnd; ++a) {
+            if (!g_s.img.InRange(a)) break;
+            const u8 op = g_s.img.Read8(a);
+            if (op != 0xE8 && op != 0xE9) continue;
+            i32 rel = 0;
+            g_s.img.ReadBytes(a + 1, (u8*)&rel, 4);
+            const u64 target = a + 5 + (i64)rel;
+            if (!g_s.img.InRange(target)) continue;
+            // hedef exec bölgesinde mi? (vftable/veri atlaması)
+            bool inExec = false;
+            for (auto& s2 : g_s.pe->Sections())
+                if (s2.executable) {
+                    if (target >= s2.va && target < s2.va + s2.vsize) { inExec = true; break; }
+                }
+            if (!inExec) continue;
+            auto it = byVa.find(target);
+            if (it != byVa.end()) { it->second.refs++; continue; }
+            char nm[32]; snprintf(nm, sizeof nm, "sub_%llx", (unsigned long long)target);
+            FuncSym f; f.va = target; f.name = nm;
+            f.src = (op == 0xE8) ? 'C' : 'J'; f.refs = 1;
+            byVa[target] = f;
+        }
+    }
+    // 3) giriş noktası
+    {
+        FuncSym f; f.va = g_s.pe->EntryPoint(); f.name = "entry"; f.src = 'I'; f.refs = 900;
+        byVa[f.va] = f;
+    }
+    g_funcs.reserve(byVa.size());
+    for (auto& kv : byVa) g_funcs.push_back(kv.second);
+    g_funcsBuilt = true;
+}
+
+// en yakın fonksiyon sembolü çözümü: "name+0xoff" (bulunamazsa ham adres)
+static std::string SymAt(u64 addr) {
+    if (!g_funcsBuilt) BuildFuncs();
+    if (g_funcs.empty()) return "?";
+    // alt sınır: ilk va >= addr → kesin eşleşme ya da bir adım geri
+    auto it = std::lower_bound(g_funcs.begin(), g_funcs.end(), addr,
+        [](const FuncSym& f, u64 a) { return f.va < a; });
+    if (it != g_funcs.end() && it->va == addr) {   // kesin eşleşme
+        char buf[160];
+        snprintf(buf, sizeof buf, "%s", it->name.c_str());
+        return buf;
+    }
+    if (it != g_funcs.begin()) {
+        --it;
+        const u64 off = addr - it->va;
+        if (off < 0x10000) {   // makul fonksiyon gövde sınırı
+            char buf[160];
+            snprintf(buf, sizeof buf, "%s%s0x%llx", it->name.c_str(),
+                     off ? "+" : "", (unsigned long long)off);
+            return buf;
+        }
+    }
+    char buf[32]; snprintf(buf, sizeof buf, "0x%llx", (unsigned long long)addr);
+    return buf;
+}
+
+// bt: koşu-sonrası yığında dönüş adresi taraması (frame-pointer'siz backtrace:
+// yığın qword'ları görüntü aralığındaki adresler = ret-adayları — trace2 kalıbı)
+static void CmdBt(size_t maxFrames) {
+    if (!g_s.emu) { LogErr("once run (yigin emulatorde)"); return; }
+    Emulator::RegDump r = g_s.emu->DumpRegs();
+    const u64 rsp = r.rsp;   // x64 yığın işaretçisi
+    const u64 imgLo = g_s.img.Base();
+    const u64 imgHi = g_s.img.Base() + g_s.img.Data().size();
+    Log("  backtrace (RSP=0x%llx) — donus adresi adaylari:\n", (unsigned long long)rsp);
+    size_t frames = 0;
+    // yığın penceresi: RSP yığın TEPESİNE yakınsa ileri okuma sınırı aşar →
+    // kademeli küçült (0x800 → 0x400 → 0x100 → 0x40)
+    std::vector<u8> stack;
+    for (size_t win : {0x800u, 0x400u, 0x100u, 0x40u}) {
+        stack.resize(win);
+        if (g_s.emu->ReadMem(rsp, stack.data(), win)) break;
+        stack.clear();
+    }
+    if (stack.empty()) { LogErr("yigin okunamadi"); return; }
+    for (size_t off = 0; off + 8 <= stack.size() && frames < maxFrames; off += 8) {
+        u64 v = 0; memcpy(&v, stack.data() + off, 8);
+        if (v < imgLo || v >= imgHi) continue;
+        Log("  #%zu  [rsp+0x%03zx]  %s\n", frames, off, SymAt(v).c_str());
+        ++frames;
+    }
+    if (!frames) Log("  (goruntu araliginda yigin degeri yok — yigin bos/temiz)\n");
+}
+
+// apilog: shim'in API çağrı günlüğü (caller sembol çözümüyle)
+static void CmdApiLog(size_t n) {
+    if (!g_s.emu) { LogErr("once run"); return; }
+    const auto& calls = g_s.emu->ApiCalls();
+    if (calls.empty()) { Log("  (API cagrisi yakalanmadi)\n"); return; }
+    const size_t total = calls.size();
+    size_t from = n && n < total ? total - n : 0;
+    Log("  API cagri gunlugu (%zu/%zu — son %zu):\n", total, total, total - from);
+    for (size_t i = from; i < total; ++i) {
+        const auto& c = calls[i];
+        Log("  [%04zu] %s!%s(ret=0x%llx)  <- %s\n", i, c.dll.c_str(), c.func.c_str(),
+            (unsigned long long)c.ret, SymAt(c.caller).c_str());
+    }
+}
+
 // ---- ana REPL ----------------------------------------------------------------
 int main(int argc, char** argv) {
     LogInit();
@@ -187,6 +320,10 @@ int main(int argc, char** argv) {
 "  step [n]              son run noktasindan n adim\n"
 "  regs                  GPR gorunumu\n"
 "  mem2 <addr> [len]     KOŞU SONRASI bellek (emülatör görüntüsünden)\n"
+"  funcs [n]             FONKSIYON TABLOSU: pdbless cagri-hedef taramasi + export\n"
+"  sym <addr>             en yakin sembol cozumu (name+off)\n"
+"  bt [n=12]              koşu-sonrasi yigin backtrace (donus adresleri)\n"
+"  apilog [n]             shim API cagri gunlugu (caller sembolleriyle)\n"
 "  proc                  Faz 3: tam K0-K10 process benzetimi (rapor)\n"
 "  clear                 oturumu bosalt\n");
         }
@@ -367,6 +504,41 @@ int main(int argc, char** argv) {
                 }
                 Log("  %012llx  %-48s  %s\n", (unsigned long long)(va + off), hexs.c_str(), asc.c_str());
             }
+        }
+
+        else if (cmd == "funcs") {
+            if (!g_s.pe) { LogErr("once load"); continue; }
+            if (!g_funcsBuilt) BuildFuncs();
+            size_t n = t.size() > 1 ? (size_t)strtoul(t[1].c_str(), nullptr, 0) : 40;
+            Log("  FONKSIYON TABLOSU — %zu adet (E=export C=call-hedef J=jmp-hedef I=entry):\n",
+                g_funcs.size());
+            // en çok referanslananlar önce (güven skoru — pdbless kalıbı)
+            std::vector<const FuncSym*> ranked;
+            for (auto& f : g_funcs) ranked.push_back(&f);
+            std::stable_sort(ranked.begin(), ranked.end(),
+                [](const FuncSym* a, const FuncSym* b) { return a->refs > b->refs; });
+            for (size_t i = 0; i < ranked.size() && i < n; ++i) {
+                const FuncSym* f = ranked[i];
+                Log("  %012llx  [%c refs=%4d]  %s\n", (unsigned long long)f->va,
+                    f->src, f->refs, f->name.c_str());
+            }
+        }
+
+        else if (cmd == "sym") {
+            if (t.size() < 2) { LogErr("kullanim: sym <addr> (orn: sym ep / sym 0x140001234)"); continue; }
+            u64 va = ResolveAddr(t[1]);
+            if (!g_funcsBuilt) BuildFuncs();
+            Log("  0x%llx = %s\n", (unsigned long long)va, SymAt(va).c_str());
+        }
+
+        else if (cmd == "bt") {
+            size_t n = t.size() > 1 ? (size_t)strtoul(t[1].c_str(), nullptr, 0) : 12;
+            CmdBt(n);
+        }
+
+        else if (cmd == "apilog") {
+            size_t n = t.size() > 1 ? (size_t)strtoul(t[1].c_str(), nullptr, 0) : 0;
+            CmdApiLog(n);
         }
 
         else if (cmd == "proc") {

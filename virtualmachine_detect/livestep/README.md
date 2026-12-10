@@ -25,6 +25,12 @@ dump <file>     yamalanmış görüntüyü diske yaz
 run [addr]      Unicorn emülasyonu (EP veya adr; IsDebuggerPresent=0,
                 deterministik GetTickCount, ~200 API shim'i)
 step [n] / regs / mem2 <addr>   koşu-SONRASI bellek (livestep'in özü)
+funcs [n]       FAZ 3: pdbless fonksiyon tablosu (E8/E9 call-hedef taraması +
+                export tablosu; refs = güven skoru, sıralı)
+sym <addr>      FAZ 3: en yakın sembol çözümü ("sub_140001060+0x1a")
+bt [n]          FAZ 3: koşu-sonrası yığın backtrace — dönüş adresleri
+                sembollerle (frame-pointer'siz tarama)
+apilog [n]      FAZ 3: shim API çağrı günlüğü — çağıran sembolleriyle
 proc            Faz 3: tam K0-K10 process benzetimi (TLS→loader→threads)
 ```
 
@@ -42,6 +48,14 @@ proc            Faz 3: tam K0-K10 process benzetimi (TLS→loader→threads)
   (PC=0x1400010a6; WriteFile shim'i) → mem2 (koşu-sonrası IAT çözümlü görüntü).
 - `pe/03_packer.exe` (packer senaryosu): run → tamam (VirtualAlloc shim'i
   çözülmüş kodu RWX bölgeye yazar — vmm.cpp izi).
+- `pe/04_stacktest.exe` (FAZ 3 kanıtı — el yapımı iç içe çağrı PE'si):
+  - `funcs` → 4 fonksiyon: entry (I) + sub_140001040/60/80 (C, refs-sıralı güven);
+  - `run ep 8` (ortada dur) → `bt` → **#0 sub_140001040+0x5, #1 entry+0x9** —
+    yığındaki GERÇEK dönüş adresleri sembollerle çözümlendi;
+  - `apilog` → KERNEL32.DLL çağrıları `sub_140001080+0x6` çağıran-etiketiyle.
+- Gerçek dünya ikilisi (ControlManagerCMD.exe, 88 import): `funcs` → **579
+  fonksiyon** (call-hedef güven sıralı); `apilog` → CRT init API zinciri
+  (setvbuf/_set_app_type...) çağıran sembolleriyle.
 
 ## Mimari (değişmedi — engine/ birebir MVP_GOD)
 

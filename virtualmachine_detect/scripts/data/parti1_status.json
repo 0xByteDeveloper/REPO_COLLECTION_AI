@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 20000, "processed_new": 31, "errors": 0, "repos_with_findings": 15, "done_total": 19008, "kept_bytes": 438549, "keep_budget": 1289080012, "last_repo": "whit3rabbit/camoufox-mcp", "ts": 1796898255.1319149}
+{"parti": 1, "selected": 20000, "processed_new": 264, "errors": 0, "repos_with_findings": 103, "done_total": 19241, "kept_bytes": 759025, "keep_budget": 1289080012, "last_repo": "brendanraoult/external-process-bridge", "ts": 1796898708.7199914}
