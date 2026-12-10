@@ -1,30 +1,30 @@
 # Parti 10 Raporu (repo 18001-20000) — Zincir Devam
 
-> Durum: ARA — işlenen toplam 19660/60.676, Parti-10 dilim bulgulu repo 760
+> Durum: FINAL — işlenen toplam 20042/60.676, Parti-10 dilim bulgulu repo 926
 
 ## Segment istatistikleri
 
 | Ölçüm | Değer |
 | --- | --- |
-| İşlenen toplam (havuz) | 19660 / 60.676 |
-| Parti-10 dilim işlenen | 1660 |
-| Parti-10 bulgulu repo | 760 |
+| İşlenen toplam (havuz) | 20042 / 60.676 |
+| Parti-10 dilim işlenen | 2000 |
+| Parti-10 bulgulu repo | 926 |
 | Aile kapsamı (bulgulu) | 17 |
-| Korunan kaynak | 4.5 MB (%80 disk kuralı) |
-| Son repo | nearform/lastlight |
+| Korunan kaynak | 1.4 MB (%80 disk kuralı) |
+| Son repo | cristeigabriela/tf-rs |
 
 ### Aile dağılımı (aile → bulgulu repo sayısı)
 
 | Aile | Bulgulu repo |
 | --- | --- |
-| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 516 |
-| HWID/parmak izi değiştirme (spoof tarafı) | 219 |
-| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 207 |
-| Sanal disk/BIOS model dizileri | 142 |
-| VM/korumalı bölge karakter dizileri | 78 |
-| Süreç/pencere sayımı | 73 |
-| Hypervisor/konuk-ana iletişim (vmcall/vmport/hypercall) | 70 |
-| CPUID hypervisor yaprağı (0x40000000-03) | 70 |
+| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 633 |
+| HWID/parmak izi değiştirme (spoof tarafı) | 257 |
+| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 241 |
+| Sanal disk/BIOS model dizileri | 173 |
+| VM/korumalı bölge karakter dizileri | 96 |
+| Süreç/pencere sayımı | 88 |
+| CPUID hypervisor yaprağı (0x40000000-03) | 81 |
+| Hypervisor/konuk-ana iletişim (vmcall/vmport/hypercall) | 78 |
 
 ### En zengin repolar (≥5 aile)
 

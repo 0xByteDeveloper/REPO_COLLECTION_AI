@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 20000, "processed_new": 1023, "errors": 3, "repos_with_findings": 450, "done_total": 20000, "kept_bytes": 5610815, "keep_budget": 1289080012, "last_repo": "pbatard/fasmg-ebc", "ts": 1796900112.8144796}
+{"parti": 1, "selected": 22000, "processed_new": 53, "errors": 0, "repos_with_findings": 37, "done_total": 20053, "kept_bytes": 1422125, "keep_budget": 1244767846, "last_repo": "dimeko/malsmug", "ts": 1796900316.2538621}
