@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 18000, "processed_new": 5, "errors": 0, "repos_with_findings": 4, "done_total": 16005, "kept_bytes": 0, "keep_budget": 3588325376, "last_repo": "chuckmorris420/GTAV-DMA", "ts": 1796864259.7840853}
+{"parti": 1, "selected": 18000, "processed_new": 218, "errors": 1, "repos_with_findings": 92, "done_total": 16218, "kept_bytes": 1988644, "keep_budget": 3588325376, "last_repo": "jianglin-code/qemu-of-arm-android", "ts": 1796864644.2678397}

@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 00:53:52)
+## Şu anki durum  (güncelleme: 2026-12-10 01:04:04)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 15913 / 60.676 |
-| Seçim penceresi | 16000 (bu zincir koşusu) |
-| Bulgulu repo | 5205 |
-| Hata (boş/silinmiş) | 165 |
-| Korunan kaynak | 74.2 MB (%80 disk kuralı) |
+| İşlenen repo | 16217 / 60.676 |
+| Seçim penceresi | 18000 (bu zincir koşusu) |
+| Bulgulu repo | 5338 |
+| Hata (boş/silinmiş) | 1 |
+| Korunan kaynak | 76.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | vmmescape/Loader-Source |
-| Son koşu zamanı | 2026-12-10 00:53:50 |
+| Son repo | vertigo-z/obsidian-protector |
+| Son koşu zamanı | 2026-12-10 01:04:00 |
 
 ## Zincir
 
