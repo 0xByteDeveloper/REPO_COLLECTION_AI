@@ -190,6 +190,19 @@ ok = 'kSweepDieCount' in inc and 'kSweepVerCount' in inc
 sys.exit(0 if ok else 1)
 PYEOF
 
+# ---------- [I] P03 el denetimi — D4 kümesi yeni tespitler ----------
+say "[I] P03 el denetimi: LoGiC.NET + DarksVM (KoiVM mod)"
+if [ -f tests/godmod_samples/t_logic.exe ]; then
+    OUT=$(./thanos sss tests/godmod_samples/t_logic.exe 2>/dev/null)
+    chk "LoGiC.NET" "$OUT" "LoGiC.NET filigranı (lamle25/Watermark.cs:15)"
+    echo "$OUT" | grep -q "\.NET" && ok "fixture .NET olarak ayrıştırıldı" || bad ".NET ayrıştırma"
+fi
+if [ -f tests/godmod_samples/t_darks.dll ]; then
+    OUT=$(./thanos sss tests/godmod_samples/t_darks.dll 2>/dev/null)
+    chk "KoiVM" "$OUT" "KoiVM/DarksVM runtime (0x25bit/KoiVM-modded)"
+    echo "$OUT" | grep -q "DarksVM" && ok "DarksVM (KoiVM mod) imzası da eşleşti" || bad "DarksVM imzası"
+fi
+
 say ""
 say "=== SONUÇ: $PASS geçti, $FAIL kaldı ==="
 [ "$FAIL" -eq 0 ] && say "GOD MOD SSS TIER TESTLERİ GEÇTİ ✓" && exit 0
