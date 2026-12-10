@@ -77,7 +77,8 @@
 
 Operasyonel ders: workflow'un gerçek kaynağı `scripts/vmd_windows_ci.yml` — repo
 kopyasına doğrudan düzenleme sync_push'ta eziliyordu (CI adımları ilk koşuda yoktu);
-kaynağa taşındı, artık kalıcı.
+kaynağa taşındı, artık kalıcı. (Genel rapor üreticisi: `scripts/build_parti_report.py`
+— kalan partilerin raporlarını otomatikler.)
 
 ## Zincir durumu
 

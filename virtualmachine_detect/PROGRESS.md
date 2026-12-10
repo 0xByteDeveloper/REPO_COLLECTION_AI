@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 16:37:55)
+## Şu anki durum  (güncelleme: 2026-12-10 16:48:02)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 23905 / 60.676 |
-| Seçim penceresi | 24000 (bu zincir koşusu) |
-| Bulgulu repo | 9094 |
-| Hata (boş/silinmiş) | 7 |
-| Korunan kaynak | 115.1 MB (%80 disk kuralı) |
+| İşlenen repo | 24200 / 60.676 |
+| Seçim penceresi | 26000 (bu zincir koşusu) |
+| Bulgulu repo | 9235 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 115.7 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | Ismail-2001/Apex-Intelligence |
-| Son koşu zamanı | 2026-12-10 16:37:54 |
+| Son repo | Fen0l/nutsh |
+| Son koşu zamanı | 2026-12-10 16:48:00 |
 
 ## Zincir
 
