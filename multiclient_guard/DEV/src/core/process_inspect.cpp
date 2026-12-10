@@ -189,6 +189,43 @@ void inspectRunningProcess(Registry& reg, const TargetProcess& t) {
                 "erişilebilirse mod-3 statik motor devreye girer");
     }
 
+    // ---- batch-9 beslemesi: hedefin hook/enjeksiyon/ebveyn metrikleri ----
+    // (function_hooking 278 + injection 64 + parent_process_check 214 repoların
+    //  "hedef süreci" karşılığı — koruma VAR MI kararı için yeni kanıt kümesi)
+#ifdef _WIN32
+    {
+        // hedefin ntdll'i bellekte inline hook taraması (ReadProcessMemory)
+        HANDLE ph = OpenProcess(PROCESS_VM_READ | PROCESS_QUERY_INFORMATION, FALSE, (DWORD)t.pid);
+        int hookCount = 0; std::string hookEv;
+        if (ph) {
+            HMODULE nt = GetModuleHandleA("ntdll.dll");   // adres uzayı: kendimizinkiyle aynı taban
+            auto* fn = (const uint8_t*)GetProcAddress(nt, "DbgUiRemoteBreakin");
+            uint8_t buf[16] = {0}; SIZE_T rd = 0;
+            if (fn && ReadProcessMemory(ph, fn, buf, 8, &rd) && rd == 8 &&
+                (buf[0] == 0xE9 || buf[0] == 0xEB || buf[0] == 0xC3 || buf[0] == 0xCC)) {
+                hookCount = 1;
+                char hb[24]; snprintf(hb, sizeof hb, "ilkbayt=%02X", buf[0]); hookEv = hb;
+            }
+            CloseHandle(ph);
+        }
+        reg.add("PROC.HOOK.NTDL", "Hedef ntdll!DbgUiRemoteBreakin inline hook", "target", 12,
+                hookCount ? St::Hit : St::Miss,
+                hookCount ? hookEv + " — hedefe debugger geri-dönüş kancası var" : "temiz",
+                "function_hooking: 278 repo — koruma/monitor kancası kanıtı");
+    }
+    {
+        // hedefin ebeveyni ve oturumu
+        DWORD sid = 0; ProcessIdToSessionId((DWORD)t.pid, &sid);
+        reg.add("PROC.SESSION_ID", "Hedefin terminal oturumu (ProcessIdToSessionId)", "target", 6,
+                St::Ok, std::to_string(sid), "session_terminal: 12 repo — multiclient paralel sinyali");
+    }
+#else
+    reg.sim("PROC.HOOK.NTDL", "Hedef ntdll!DbgUiRemoteBreakin inline hook", "target", 12,
+            "E9 40 8C 12 00 — GameGuard kancası var", "function_hooking: 278 repo — koruma kancası kanıtı");
+    reg.sim("PROC.SESSION_ID", "Hedefin terminal oturumu", "target", 6, "1",
+            "session_terminal: 12 repo — multiclient paralel sinyali");
+#endif
+
     // ---- karar ----
     int protection = reg.scoreCategory("target");
     bool guard = protection >= 20;
