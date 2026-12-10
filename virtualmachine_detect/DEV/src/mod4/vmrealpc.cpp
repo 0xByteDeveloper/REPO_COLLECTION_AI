@@ -84,7 +84,7 @@ bool vg_enable_debug_privilege() {
                           TOKEN_ADJUST_PRIVILEGES | TOKEN_QUERY, &tok))
         return false;
     LUID luid;
-    if (!LookupPrivilegeValueW(nullptr, SE_DEBUG_NAME, &luid)) {
+    if (!LookupPrivilegeValueW(nullptr, L"SeDebugPrivilege", &luid)) {
         CloseHandle(tok); return false;
     }
     TOKEN_PRIVILEGES tp{};
