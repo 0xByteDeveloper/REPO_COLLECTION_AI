@@ -122,7 +122,7 @@
  "trajectory": {
   "implementation": "solve.slider.human_trajectory",
   "description": "humanized slider trajectory",
-  "evidence_repos": 4264,
+  "evidence_repos": 4267,
   "example_repos": [
    "ytdl-org/youtube-dl",
    "D4Vinci/Scrapling",
@@ -194,7 +194,7 @@
  "pow_sha256": {
   "implementation": "solve.pow_solver.aws_waf",
   "description": "sha256 leading-zero PoW",
-  "evidence_repos": 1813,
+  "evidence_repos": 1815,
   "example_repos": [
    "D4Vinci/Scrapling",
    "thedaviddias/Front-End-Checklist",
@@ -206,7 +206,7 @@
  "pow_scrypt": {
   "implementation": "solve.pow_solver (scrypt variant)",
   "description": "scrypt memory-hard PoW",
-  "evidence_repos": 615,
+  "evidence_repos": 616,
   "example_repos": [
    "wistbean/learn_python3_spider",
    "myhhub/stock",
@@ -218,7 +218,7 @@
  "tls_impersonate": {
   "implementation": "transport.http_stealth.make_session",
   "description": "curl_cffi TLS impersonation",
-  "evidence_repos": 1590,
+  "evidence_repos": 1591,
   "example_repos": [
    "browser-use/browser-use",
    "D4Vinci/Scrapling",
@@ -314,7 +314,7 @@
  "proto_encode": {
   "implementation": "solve.crypto_kit.pb_encode_fields",
   "description": "protobuf wire encoding",
-  "evidence_repos": 1364,
+  "evidence_repos": 1365,
   "example_repos": [
    "NaiboWang/EasySpider",
    "YunaiV/ruoyi-vue-pro",
@@ -326,7 +326,7 @@
  "rsa_blob": {
   "implementation": "solve.crypto_kit.rsa_encrypt_pkcs1",
   "description": "RSA PKCS1 blob encryption",
-  "evidence_repos": 8495,
+  "evidence_repos": 8500,
   "example_repos": [
    "ytdl-org/youtube-dl",
    "browser-use/browser-use",
@@ -362,7 +362,7 @@
  "har_replay": {
   "implementation": "browser.stealth (har replay)",
   "description": "HAR capture replay",
-  "evidence_repos": 4511,
+  "evidence_repos": 4515,
   "example_repos": [
    "xiaoleGun/KernelSU_Action",
    "mawoka-myblock/ClassQuiz",
@@ -374,7 +374,7 @@
  "redis_cache": {
   "implementation": "server.app (state store)",
   "description": "redis-backed session cache",
-  "evidence_repos": 4613,
+  "evidence_repos": 4615,
   "example_repos": [
    "xiaoleGun/KernelSU_Action",
    "mawoka-myblock/ClassQuiz",
@@ -434,7 +434,7 @@
  "aes_payload": {
   "implementation": "solve.crypto_kit",
   "description": "AES payload decryption",
-  "evidence_repos": 2139,
+  "evidence_repos": 2141,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "gp247-official/s-cart",
@@ -542,7 +542,7 @@
  "headless_detect": {
   "implementation": "browser.stealth",
   "description": "headless detection evasion",
-  "evidence_repos": 2933,
+  "evidence_repos": 2937,
   "example_repos": [
    "ZFC-Digital/cf-clearance-scraper",
    "b0bac/ApolloScanner",
@@ -566,7 +566,7 @@
  "cdp_protocol": {
   "implementation": "browser.stealth",
   "description": "raw CDP automation",
-  "evidence_repos": 2359,
+  "evidence_repos": 2361,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "ZFC-Digital/cf-clearance-scraper",
@@ -590,7 +590,7 @@
  "resnet_backbone": {
   "implementation": "solve.rotation (RotNet)",
   "description": "ResNet angle backbone",
-  "evidence_repos": 408,
+  "evidence_repos": 409,
   "example_repos": [
    "uhub/awesome-lua",
    "mbadry1/Trending-Deep-Learning",
@@ -614,7 +614,7 @@
  "img_threshold": {
   "implementation": "common.images",
   "description": "binarization preprocessing",
-  "evidence_repos": 975,
+  "evidence_repos": 976,
   "example_repos": [
    "WallBreaker2/op",
    "itwanger/PaiAgent",
@@ -662,7 +662,7 @@
  "opencv": {
   "implementation": "solve.slider + solve.click + solve.rotation",
   "description": "OpenCV CV core",
-  "evidence_repos": 1933,
+  "evidence_repos": 1934,
   "example_repos": [
    "Ebony-Vinyl/dsh-our-free-model",
    "NaiboWang/EasySpider",
@@ -722,7 +722,7 @@
  "char_rnn": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 3892,
+  "evidence_repos": 3896,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "ZFC-Digital/cf-clearance-scraper",
@@ -734,7 +734,7 @@
  "freq_domain": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 3011,
+  "evidence_repos": 3015,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -746,7 +746,7 @@
  "ws_transport": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2728,
+  "evidence_repos": 2730,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "CarGuo/GSYGithubAppWeex",
@@ -758,7 +758,7 @@
  "bpe_tokenize": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2726,
+  "evidence_repos": 2728,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -770,7 +770,7 @@
  "lsb_extract": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2645,
+  "evidence_repos": 2647,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -782,7 +782,7 @@
  "attention": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2526,
+  "evidence_repos": 2527,
   "example_repos": [
    "jpush/jpush-api-java-client",
    "GavinCT/AndroidMP3Recorder",
@@ -794,7 +794,7 @@
  "automation_check": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 2042,
+  "evidence_repos": 2044,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "78778443/xssplatform",
@@ -830,7 +830,7 @@
  "docker_deploy": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 1416,
+  "evidence_repos": 1417,
   "example_repos": [
    "gp247-official/s-cart",
    "WallBreaker2/op",
@@ -842,13 +842,25 @@
  "session_pool": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 977,
+  "evidence_repos": 978,
   "example_repos": [
    "78778443/xssplatform",
    "ZFC-Digital/cf-clearance-scraper",
    "b0bac/ApolloScanner",
    "openAnimeFlow/AnimeFlow",
    "yeximm/Access_wechat_article"
+  ]
+ },
+ "transformers": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 922,
+  "example_repos": [
+   "uhub/awesome-lua",
+   "luhua-rain/MRC_Competition_Dureader",
+   "ymcui/MacBERT",
+   "xianyu110/awesome-chatgpt-project",
+   "unit-mesh/build-your-ai-coding-assistant"
   ]
  },
  "fastapi_service": {
@@ -863,22 +875,10 @@
    "xianyu110/awesome-chatgpt-project"
   ]
  },
- "transformers": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 921,
-  "example_repos": [
-   "uhub/awesome-lua",
-   "luhua-rain/MRC_Competition_Dureader",
-   "ymcui/MacBERT",
-   "xianyu110/awesome-chatgpt-project",
-   "unit-mesh/build-your-ai-coding-assistant"
-  ]
- },
  "grpc_transport": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 903,
+  "evidence_repos": 904,
   "example_repos": [
    "uhub/awesome-lua",
    "TencentCloud/tencentcloud-sdk-go",
@@ -938,7 +938,7 @@
  "aiohttp_pool": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 671,
+  "evidence_repos": 672,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "b0bac/ApolloScanner",
@@ -950,7 +950,7 @@
  "yolo_det": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 664,
+  "evidence_repos": 665,
   "example_repos": [
    "mawoka-myblock/ClassQuiz",
    "WallBreaker2/op",
@@ -962,13 +962,25 @@
  "torch": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 657,
+  "evidence_repos": 658,
   "example_repos": [
    "luhua-rain/MRC_Competition_Dureader",
    "unit-mesh/build-your-ai-coding-assistant",
    "HUSTAI/uie_pytorch",
    "wlzh/skills",
    "ydli-ai/CSL"
+  ]
+ },
+ "distil": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 649,
+  "example_repos": [
+   "anymouschina/TapCanvas",
+   "uhub/awesome-lua",
+   "luhua-rain/MRC_Competition_Dureader",
+   "Sophia-11/Awesome-CVPR-Paper",
+   "runesleo/quietharness"
   ]
  },
  "font_fingerprint": {
@@ -983,22 +995,10 @@
    "wbh604/fund-guy-skill"
   ]
  },
- "distil": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 647,
-  "example_repos": [
-   "anymouschina/TapCanvas",
-   "uhub/awesome-lua",
-   "luhua-rain/MRC_Competition_Dureader",
-   "Sophia-11/Awesome-CVPR-Paper",
-   "runesleo/quietharness"
-  ]
- },
  "endpoints": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 617,
+  "evidence_repos": 618,
   "example_repos": [
    "ZhuLinsen/daily_stock_analysis",
    "lyswhut/lx-music-desktop",
@@ -1202,7 +1202,7 @@
  "gradio_demo": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 224,
+  "evidence_repos": 225,
   "example_repos": [
    "unit-mesh/build-your-ai-coding-assistant",
    "BrandPeng/Langchain1.0-Langgraph1.0-Learning",
@@ -1235,6 +1235,18 @@
    "seth-shi/monday-shop"
   ]
  },
+ "kmeans_seg": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 202,
+  "example_repos": [
+   "hmmnxkl/LLM-Based-Intelligent-Public-Opinion-Analytics-Assistant",
+   "LazyAGI/LazyCraft",
+   "hggq/paozhu",
+   "positive666/yolo_research",
+   "cnkuangshi/LightCTR"
+  ]
+ },
  "select": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -1245,18 +1257,6 @@
    "seth-shi/monday-shop",
    "wushuai0802/myfinder-device-battery",
    "wbh604/fund-guy-skill"
-  ]
- },
- "kmeans_seg": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 201,
-  "example_repos": [
-   "hmmnxkl/LLM-Based-Intelligent-Public-Opinion-Analytics-Assistant",
-   "LazyAGI/LazyCraft",
-   "hggq/paozhu",
-   "positive666/yolo_research",
-   "cnkuangshi/LightCTR"
   ]
  },
  "verify": {
@@ -1310,7 +1310,7 @@
  "predict": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 157,
+  "evidence_repos": 158,
   "example_repos": [
    "luhua-rain/MRC_Competition_Dureader",
    "positive666/yolo_research",
@@ -1346,7 +1346,7 @@
  "Point": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
-  "evidence_repos": 128,
+  "evidence_repos": 129,
   "example_repos": [
    "lvy010/Algo-Atlas",
    "jiajunhuang/blog",
@@ -2027,6 +2027,18 @@
    "Away0x/goweibo"
   ]
  },
+ "Rectangle": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 38,
+  "example_repos": [
+   "lvy010/Algo-Atlas",
+   "mrchuanxu/RegularNotes",
+   "wty-yy/KataCR",
+   "hunanmaniu/AndroidNotes",
+   "FeMiner/wms"
+  ]
+ },
  "Dispatcher": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -2049,18 +2061,6 @@
    "ColdP/HyperChanger",
    "Ernket/CodeScan-Artex",
    "osuAkatsuki/bancho.py"
-  ]
- },
- "Rectangle": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 37,
-  "example_repos": [
-   "lvy010/Algo-Atlas",
-   "mrchuanxu/RegularNotes",
-   "wty-yy/KataCR",
-   "hunanmaniu/AndroidNotes",
-   "FeMiner/wms"
   ]
  },
  "SelectGroup": {
@@ -3815,6 +3815,18 @@
    "weDevsOfficial/wp-user-frontend"
   ]
  },
+ "matchesPattern": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 17,
+  "example_repos": [
+   "hanyi0000/chatgpt-plus-automation-toolkit",
+   "2833844911/cy_jsvmp",
+   "laixin86714802/spider-platform",
+   "zwl698/claude-code-go",
+   "liubo070613/Langchain4j-XiaoZhiMed"
+  ]
+ },
  "resolveModifiedOptions": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -4005,18 +4017,6 @@
    "PrivateCaptcha/PrivateCaptcha",
    "laixin86714802/spider-platform",
    "code2rich/jpage"
-  ]
- },
- "matchesPattern": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 16,
-  "example_repos": [
-   "hanyi0000/chatgpt-plus-automation-toolkit",
-   "2833844911/cy_jsvmp",
-   "laixin86714802/spider-platform",
-   "zwl698/claude-code-go",
-   "liubo070613/Langchain4j-XiaoZhiMed"
   ]
  },
  "plot_targets_txt": {
@@ -22271,6 +22271,17 @@
    "chengzhirenchaoshuai/DSTCamp"
   ]
  },
+ "_aes_ecb_encrypt": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "Cellium-Project/Cellium-Agent",
+   "juerson/cfwarp-converter",
+   "hyyhf/agent-book-code",
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "_build_segments": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -24656,6 +24667,17 @@
    "redcatH/HollyMusic",
    "hehecat/reader",
    "BruceLee1024/aicost"
+  ]
+ },
+ "isWithheldMaxOutputTokens": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 4,
+  "example_repos": [
+   "kngwyc3/Agent-Learning-Hub",
+   "kyxiaxiang/redcode",
+   "huangserva/claude-code-cli",
+   "Windy3f3f3f3f/how-claude-code-works"
   ]
  },
  "is_challenge": {
@@ -35433,14 +35455,14 @@
    "haibo3434358/ScareAISec"
   ]
  },
- "_aes_ecb_encrypt": {
+ "_aes_ecb_decrypt": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
   "evidence_repos": 3,
   "example_repos": [
    "Cellium-Project/Cellium-Agent",
-   "juerson/cfwarp-converter",
-   "hyyhf/agent-book-code"
+   "hyyhf/agent-book-code",
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "_aes_encrypt_block": {
@@ -37821,6 +37843,16 @@
    "WALL-E/vin-decoder",
    "Jump-Boy/laboratory_system",
    "dolymood/angular-example"
+  ]
+ },
+ "createResolveOnce": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 3,
+  "example_repos": [
+   "kyxiaxiang/redcode",
+   "huangserva/claude-code-cli",
+   "Windy3f3f3f3f/how-claude-code-works"
   ]
  },
  "createResolver": {
@@ -40571,16 +40603,6 @@
    "newbietan/CloudSSH",
    "TomCatXue/MyCookieCenter",
    "ccch1mneyyy/working-activity"
-  ]
- },
- "isWithheldMaxOutputTokens": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 3,
-  "example_repos": [
-   "kngwyc3/Agent-Learning-Hub",
-   "kyxiaxiang/redcode",
-   "huangserva/claude-code-cli"
   ]
  },
  "is_floating_point": {
@@ -61522,15 +61544,6 @@
    "Mleader2/text_scalpel"
   ]
  },
- "_aes_ecb_decrypt": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "Cellium-Project/Cellium-Agent",
-   "hyyhf/agent-book-code"
-  ]
- },
  "_anchor_from_track": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -68594,15 +68607,6 @@
   "example_repos": [
    "logamee/lin-cms-koa-core",
    "akazwz/openchat-monorepo"
-  ]
- },
- "createResolveOnce": {
-  "implementation": "(harvest observation)",
-  "description": "signal observed in corpus",
-  "evidence_repos": 2,
-  "example_repos": [
-   "kyxiaxiang/redcode",
-   "huangserva/claude-code-cli"
   ]
  },
  "createSelector": {
@@ -156925,6 +156929,14 @@
    "dyndynjyxa/aio-coding-hub"
   ]
  },
+ "HookDriverLockTest": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "HookEffect": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -157083,6 +157095,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "1798547983tt/Cardwright"
+  ]
+ },
+ "HookIntegrationTest": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "HookInterruptSignal": {
@@ -203389,6 +203409,14 @@
    "chenbin3625/OpenSync-fnOS"
   ]
  },
+ "PollMatchTest": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "PollingTrackingMixin": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -222413,6 +222441,14 @@
    "1830488003/preset-manager-momo"
   ]
  },
+ "RotateChatlogTests": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "RotateCommand": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -232685,6 +232721,14 @@
    "mozilla/pilo"
   ]
  },
+ "SendContextTokenTest": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "SendEncryptMsg": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -242099,6 +242143,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "1985312383/search-rec-ads-cosmos-explorer"
+  ]
+ },
+ "StructuredPatchHunk": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Windy3f3f3f3f/how-claude-code-works"
   ]
  },
  "StructuredSkillInjector": {
@@ -342413,6 +342465,14 @@
    "Lenonss/DSH_VsCodeMode"
   ]
  },
+ "TokenStaleTest": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "TokenStateV2": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -371741,6 +371801,14 @@
    "baileyh8/hermes-feishu-streaming-card"
   ]
  },
+ "_bind_lock_token": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "_bind_resolve_model": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -375971,6 +376039,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "suoten/EdgeLiteGateway"
+  ]
+ },
+ "_clear_token_stale": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "_clear_xhr_breakpoints": {
@@ -393949,6 +394025,14 @@
    "f0lkskill/FaustLauncher"
   ]
  },
+ "_hook_state_dir": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "_hook_text": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -405789,6 +405873,14 @@
    "alecvs3/MossDL"
   ]
  },
+ "_note_token_stale": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "_note_write_token": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -412157,6 +412249,14 @@
    "QianQianLuLu1/FlashGaze"
   ]
  },
+ "_proactive_needs_tokenless_retry": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "_probe_api_endpoint": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -413043,6 +413143,22 @@
   "evidence_repos": 1,
   "example_repos": [
    "Akatosh6DW/Amadeus"
+  ]
+ },
+ "_quote_media_descriptor": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
+ "_quote_resolve": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "_quote_tvservice_token": {
@@ -416059,6 +416175,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "1diot9/VulnHunter-White"
+  ]
+ },
+ "_report_token_status": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "_report_unmatched": {
@@ -424627,6 +424751,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "Sutera-Diffusus/WeChat-daily"
+  ]
+ },
+ "_resolve_send_intent": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "_resolve_sender_identity": {
@@ -434035,6 +434167,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "Fausto-404/EFF-Monitoring"
+  ]
+ },
+ "_send_welcome_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "_sender_segment": {
@@ -444205,6 +444345,14 @@
    "CHNragdoll/anki-pipeline"
   ]
  },
+ "_verify_python_source": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "_verify_qr_login_code_stateless": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -444483,6 +444631,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "CHNragdoll/anki-pipeline"
+  ]
+ },
+ "_verify_shell_source": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "_verify_sidecar": {
@@ -460549,6 +460705,14 @@
    "gighi-947/anke-shelf"
   ]
  },
+ "backward_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
+  ]
+ },
  "backwards_debug_hook": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -462099,6 +462263,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "f0lkskill/FaustLauncher"
+  ]
+ },
+ "bidirectional_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
   ]
  },
  "bigramScore": {
@@ -487533,6 +487705,14 @@
    "alfred1994/alpha-pilot"
   ]
  },
+ "cmd_rotate_chatlog": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "cmd_rotation": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -508189,6 +508369,30 @@
    "JiayuXu0/ZipAgent"
   ]
  },
+ "demo_NLP_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
+  ]
+ },
+ "demo_NShort_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
+  ]
+ },
+ "demo_basic_tokenizer": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
+  ]
+ },
  "demo_bypass_techniques": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -508237,12 +508441,36 @@
    "samchez9826/jiayouachunyu"
   ]
  },
+ "demo_high_speed_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
+  ]
+ },
+ "demo_index_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
+  ]
+ },
  "demo_mongodb_features": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
   "evidence_repos": 1,
   "example_repos": [
    "dongxnb/gupiao"
+  ]
+ },
+ "demo_notional_tokenizer": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
   ]
  },
  "demo_patch_tools": {
@@ -508293,6 +508521,14 @@
    "Callous-0923/agent-study"
   ]
  },
+ "demo_tokenizer_config": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
+  ]
+ },
  "demo_trajectory": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -508307,6 +508543,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "dongxnb/gupiao"
+  ]
+ },
+ "demo_use_AhoCorasickDoubleArrayTrieSegment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
   ]
  },
  "demonstrate_advanced_features": {
@@ -554381,6 +554625,14 @@
    "EurekaZang/CloudFolder"
   ]
  },
+ "forward_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
+  ]
+ },
  "forwarded_hdc_targets": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -555075,6 +555327,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "huanmin123/juhe-ai"
+  ]
+ },
+ "fully_segment": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "hankcs/pyhanlp"
   ]
  },
  "funArrayValueFilterHooks": {
@@ -563027,6 +563287,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "sigoden/htte"
+  ]
+ },
+ "getPatchForEdits": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Windy3f3f3f3f/how-claude-code-works"
   ]
  },
  "getPatchOption": {
@@ -586693,6 +586961,14 @@
    "tiansongyu/cs2_cheat"
   ]
  },
+ "hasHookForEvent": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Windy3f3f3f3f/how-claude-code-works"
+  ]
+ },
  "hasHostedOpenAiCaptcha": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -589037,6 +589313,14 @@
    "wyh267/FalconEngine"
   ]
  },
+ "hookDedupKey": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Windy3f3f3f3f/how-claude-code-works"
+  ]
+ },
  "hookDefineClass": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -590165,6 +590449,14 @@
    "KangWang42/EpiAgentKit"
   ]
  },
+ "hook_heartbeat_fresh": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
+  ]
+ },
  "hook_idx": {
   "implementation": "(harvest observation)",
   "description": "signal observed in corpus",
@@ -590659,6 +590951,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "LunFengChen/jadx-frida-hookall"
+  ]
+ },
+ "hook_state_dir": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "gfydfhcf/wechat-ilink-muse-bridge"
   ]
  },
  "hook_str": {
@@ -657995,6 +658295,14 @@
   "evidence_repos": 1,
   "example_repos": [
    "KimYx0207/HookPrompt"
+  ]
+ },
+ "parseHookOutput": {
+  "implementation": "(harvest observation)",
+  "description": "signal observed in corpus",
+  "evidence_repos": 1,
+  "example_repos": [
+   "Windy3f3f3f3f/how-claude-code-works"
   ]
  },
  "parseHookStdout": {
