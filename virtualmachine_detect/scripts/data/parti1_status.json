@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 20000, "processed_new": 964, "errors": 3, "repos_with_findings": 422, "done_total": 19941, "kept_bytes": 5610815, "keep_budget": 1289080012, "last_repo": "aind-containers/aind", "ts": 1796900012.5192971}
+{"parti": 1, "selected": 20000, "processed_new": 1023, "errors": 3, "repos_with_findings": 450, "done_total": 20000, "kept_bytes": 5610815, "keep_budget": 1289080012, "last_repo": "pbatard/fasmg-ebc", "ts": 1796900112.8144796}
