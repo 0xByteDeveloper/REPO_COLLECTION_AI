@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 01:55:04)
+## Şu anki durum  (güncelleme: 2026-12-10 02:05:16)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 17787 / 60.676 |
-| Seçim penceresi | 18000 (bu zincir koşusu) |
-| Bulgulu repo | 6111 |
-| Hata (boş/silinmiş) | 4 |
-| Korunan kaynak | 86.9 MB (%80 disk kuralı) |
+| İşlenen repo | 18088 / 60.676 |
+| Seçim penceresi | 20000 (bu zincir koşusu) |
+| Bulgulu repo | 6267 |
+| Hata (boş/silinmiş) | 0 |
+| Korunan kaynak | 88.8 MB (%80 disk kuralı) |
 | DEV metrik motoru | 103 |
-| Son repo | ailazytech/antigravity-stock-analysis-workflow |
-| Son koşu zamanı | 2026-12-10 01:55:02 |
+| Son repo | cyver-core/ultimate-pentest-tools-list |
+| Son koşu zamanı | 2026-12-10 02:05:13 |
 
 ## Zincir
 
