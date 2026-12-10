@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T10:45:55",
+ "generated_at": "2026-12-10T11:36:39",
  "batch": 8,
- "repos_scanned_total": 10410,
+ "repos_scanned_total": 12097,
  "techniques": {
   "iat_patch": 1112,
   "singleton_patterns": 319,
