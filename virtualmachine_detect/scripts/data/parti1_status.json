@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 26000, "processed_new": 1772, "errors": 5, "repos_with_findings": 941, "done_total": 25772, "kept_bytes": 10424019, "keep_budget": 3596196249, "last_repo": "usercode-admin/Learn-about-basic-malware", "ts": 1796924315.4929924}
+{"parti": 1, "selected": 26000, "processed_new": 2000, "errors": 5, "repos_with_findings": 1028, "done_total": 26000, "kept_bytes": 10424019, "keep_budget": 3596196249, "last_repo": "huanlin-labs/dsh-isolation-gate", "ts": 1796924744.8388958}
