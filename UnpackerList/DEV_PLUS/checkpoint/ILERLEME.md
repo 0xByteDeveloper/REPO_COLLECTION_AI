@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 02:31:46** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `caac233`
+> Otomatik üretim: **11.12.2026 02:41:51** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `1932cc2`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **9.547** (%13.5) |
-| Bekleyen (pending) | 61.221 |
+| Taranan (done) | **9.747** (%13.8) |
+| Bekleyen (pending) | 61.021 |
 | Başarısız (dl/tar) | 92 |
-| Taranan satır (sinyal) | **1.231.763.042** |
-| Taranan dosya | 7.635.225 |
+| Taranan satır (sinyal) | **1.409.067.308** |
+| Taranan dosya | 8.583.893 |
 | Şu an koşan part | **P03** |
-| Son dalga | `[P03] dalga 9: inen=100/100 (dl:12s ex:104s tara:175s) | part-toplam: done=899 empty=0 fail=1 | 3075s` |
+| Son dalga | `[P03] dalga 11: inen=100/100 (dl:13s ex:96s tara:134s) | part-toplam: done=1099 empty=0 fail=1 | 3749s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -22,7 +22,7 @@
 |---|---|---|---|---|
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
-| P03 | 3138 | 2166 | 1.024.863.073 | KOŞUYOR 🔄 |
+| P03 | 3338 | 1966 | 1.202.167.339 | KOŞUYOR 🔄 |
 | P04 | 0 | 5316 | 0 | sırada ⏳ |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P03 | fxl31/dnSpy-1 | D4 | 530.563 |
-| P03 | KahunaDev/dnSpyEx | D4 | 572.701 |
-| P03 | bbghunter/dnSpyEx | D4 | 573.945 |
-| P03 | vinays1/dnSpy | D4 | 568.131 |
-| P03 | lixingyuabc/dnSpy | D4 | 568.131 |
-| P03 | Light-LJ/dnSpy | D4 | 568.131 |
-| P03 | benbenfa/dnSpy | D4 | 568.131 |
-| P03 | oawang/dnSpy | D4 | 575.586 |
+| P03 | ospavel/dnSpy | D4 | 568.131 |
+| P03 | yiyiyayajijiwei/dnSpy | D4 | 568.131 |
+| P03 | mmx5/dnSpy | D4 | 568.131 |
+| P03 | marcostolosa/dnSpy | D4 | 568.131 |
+| P03 | wgwjifeng/dnSpy | D4 | 569.844 |
+| P03 | strugglesharp/dnSpy | D4 | 571.465 |
+| P03 | josegomez/dnSpy | D4 | 570.381 |
+| P03 | Airahc/dnSpy | D4 | 569.836 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 3138 |
+| D4 | 3338 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
