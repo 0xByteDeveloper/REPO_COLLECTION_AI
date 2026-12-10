@@ -1,30 +1,30 @@
 # Parti 11 Raporu (repo 20001-22000) — Zincir Devam
 
-> Durum: ARA — işlenen toplam 21124/60.676, Parti-11 dilim bulgulu repo 543
+> Durum: FINAL — işlenen toplam 22042/60.676, Parti-11 dilim bulgulu repo 965
 
 ## Segment istatistikleri
 
 | Ölçüm | Değer |
 | --- | --- |
-| İşlenen toplam (havuz) | 21124 / 60.676 |
-| Parti-11 dilim işlenen | 1124 |
-| Parti-11 bulgulu repo | 543 |
+| İşlenen toplam (havuz) | 22042 / 60.676 |
+| Parti-11 dilim işlenen | 2000 |
+| Parti-11 bulgulu repo | 965 |
 | Aile kapsamı (bulgulu) | 17 |
-| Korunan kaynak | 0.6 MB (%80 disk kuralı) |
-| Son repo | asledgehammer-pz/PipeWrench |
+| Korunan kaynak | 0.1 MB (%80 disk kuralı) |
+| Son repo | sebastianspicker/aula-ti8168-sip-endpoint |
 
 ### Aile dağılımı (aile → bulgulu repo sayısı)
 
 | Aile | Bulgulu repo |
 | --- | --- |
-| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 364 |
-| HWID/parmak izi değiştirme (spoof tarafı) | 160 |
-| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 152 |
-| Sanal disk/BIOS model dizileri | 105 |
-| VM/korumalı bölge karakter dizileri | 61 |
-| CPUID hypervisor yaprağı (0x40000000-03) | 50 |
-| Tanımlayıcı tablolar (SIDT/SGDT/SLDT/SMSW/STR) | 42 |
-| Süreç/pencere sayımı | 42 |
+| VM yazılımı marka dizileri (vmware/virtualbox/qemu/xen) | 654 |
+| HWID/parmak izi değiştirme (spoof tarafı) | 265 |
+| Zamanlama sezgileri (GetTickCount/QPC/Sleep) | 259 |
+| Sanal disk/BIOS model dizileri | 179 |
+| VM/korumalı bölge karakter dizileri | 101 |
+| CPUID hypervisor yaprağı (0x40000000-03) | 91 |
+| Süreç/pencere sayımı | 81 |
+| Hypervisor/konuk-ana iletişim (vmcall/vmport/hypercall) | 80 |
 
 ### En zengin repolar (≥5 aile)
 
