@@ -1,0 +1,789 @@
+{
+ "generated_at": "2026-12-10T10:45:55",
+ "batch": 8,
+ "repos_scanned_total": 10410,
+ "techniques": {
+  "iat_patch": 1112,
+  "singleton_patterns": 319,
+  "function_hooking": 278,
+  "vm_smbios_strings": 263,
+  "mutex_guid_name": 259,
+  "parent_process_check": 214,
+  "mac_address": 188,
+  "disk_serial": 182,
+  "unhooking": 173,
+  "cpu_id": 158,
+  "vm_drivers_services": 144,
+  "vm_misc_hints": 124,
+  "hardware_breakpoints": 115,
+  "vm_smbios_firmware": 114,
+  "vm_sidt_sgdt_sldt": 106,
+  "vm_timing_rdtsc": 102,
+  "registry_vmware_keys": 100,
+  "debugger_process_names": 94,
+  "hwid_composite": 93,
+  "file_lock": 91,
+  "emulation_bypass": 83,
+  "vm_processes_files": 79,
+  "vm_mac_oui": 74,
+  "cpuid_brand_string": 73,
+  "int3_int2d_scan": 73,
+  "process_enumeration": 64,
+  "injection": 64,
+  "is_debugger_present": 63,
+  "vm_timing_qpc": 61,
+  "ntqueryinformationprocess": 61,
+  "cpuid_hypervisor_leaf": 57,
+  "memory_write_patch": 56,
+  "findwindow_scan": 47,
+  "vmware_backdoor_rpci": 47,
+  "hwid_smbios_board": 46,
+  "cpuid_vendor_others": 42,
+  "registry_bios_check": 42,
+  "named_event": 41,
+  "peb_being_debugged": 40,
+  "output_debug_string": 39,
+  "shared_memory_lock": 39,
+  "named_mutex": 37,
+  "timing_anti_debug": 35,
+  "vm_wmi_queries": 34,
+  "vm_pci_vendor": 31,
+  "cpuid_vendor_vmware": 30,
+  "check_remote_debugger": 30,
+  "seh_vectored": 30,
+  "debug_object_checks": 30,
+  "vm_gpu_display": 29,
+  "anti_anti_debug": 28,
+  "vmware_backdoor_port": 23,
+  "thread_hide_from_debugger": 22,
+  "process_debug_flags": 22,
+  "vm_disk_model": 22,
+  "mutex_bypass": 21,
+  "tls_callbacks": 19,
+  "volume_serial": 17,
+  "registry_vbox_keys": 17,
+  "session_terminal": 12,
+  "machine_guid": 11,
+  "cpuid_hypervisor_bit": 11,
+  "debugger_window_scan": 4,
+  "closehandle_trick": 1
+ },
+ "top_repos": [
+  {
+   "repo": "0XE1P/BlindSpot-Framework",
+   "tech": [
+    "cpuid_vendor_vmware",
+    "cpuid_vendor_others",
+    "vm_misc_hints",
+    "is_debugger_present",
+    "peb_being_debugged",
+    "iat_patch",
+    "unhooking",
+    "cpu_id",
+    "vm_timing_qpc",
+    "check_remote_debugger",
+    "ntqueryinformationprocess",
+    "thread_hide_from_debugger",
+    "output_debug_string",
+    "volume_serial",
+    "named_mutex",
+    "process_enumeration",
+    "memory_write_patch",
+    "injection",
+    "mac_address"
+   ]
+  },
+  {
+   "repo": "5forzin/nerium",
+   "tech": [
+    "function_hooking",
+    "iat_patch",
+    "unhooking",
+    "disk_serial",
+    "singleton_patterns",
+    "cpu_id",
+    "vm_drivers_services",
+    "hardware_breakpoints",
+    "parent_process_check",
+    "mutex_guid_name"
+   ]
+  },
+  {
+   "repo": "686f6c61/vm-spoofer",
+   "tech": [
+    "vm_processes_files",
+    "vm_smbios_strings",
+    "cpuid_brand_string",
+    "vm_drivers_services",
+    "vm_smbios_firmware",
+    "vm_gpu_display",
+    "disk_serial",
+    "cpu_id",
+    "iat_patch",
+    "vm_wmi_queries",
+    "hwid_smbios_board",
+    "vm_pci_vendor",
+    "vm_mac_oui"
+   ]
+  },
+  {
+   "repo": "A1exxander/VM-Detection",
+   "tech": [
+    "cpuid_vendor_vmware",
+    "cpuid_vendor_others",
+    "vm_smbios_strings",
+    "vm_timing_rdtsc",
+    "vm_misc_hints",
+    "cpu_id"
+   ]
+  },
+  {
+   "repo": "AEspinosaDev/OpenGL-StarterPack",
+   "tech": [
+    "mutex_guid_name",
+    "iat_patch",
+    "vm_pci_vendor",
+    "parent_process_check",
+    "hwid_composite",
+    "named_event",
+    "vm_smbios_strings",
+    "named_mutex",
+    "vm_gpu_display",
+    "vm_timing_qpc",
+    "int3_int2d_scan"
+   ]
+  },
+  {
+   "repo": "AFLplusplus/AFLplusplus",
+   "tech": [
+    "iat_patch",
+    "function_hooking",
+    "seh_vectored",
+    "file_lock",
+    "emulation_bypass",
+    "parent_process_check",
+    "unhooking",
+    "singleton_patterns"
+   ]
+  },
+  {
+   "repo": "ALEX5402/NewBlackbox",
+   "tech": [
+    "function_hooking",
+    "iat_patch",
+    "vm_drivers_services",
+    "int3_int2d_scan",
+    "mac_address",
+    "singleton_patterns"
+   ]
+  },
+  {
+   "repo": "AR13X3/cybercheck",
+   "tech": [
+    "iat_patch",
+    "disk_serial",
+    "file_lock",
+    "singleton_patterns",
+    "debugger_process_names",
+    "vm_drivers_services"
+   ]
+  },
+  {
+   "repo": "Air14/HyperHide",
+   "tech": [
+    "vm_timing_qpc",
+    "ntqueryinformationprocess",
+    "process_debug_flags",
+    "peb_being_debugged",
+    "thread_hide_from_debugger",
+    "findwindow_scan",
+    "injection",
+    "anti_anti_debug",
+    "debug_object_checks",
+    "debugger_process_names",
+    "parent_process_check",
+    "hardware_breakpoints",
+    "output_debug_string",
+    "named_mutex",
+    "process_enumeration",
+    "function_hooking",
+    "iat_patch",
+    "unhooking",
+    "cpu_id",
+    "mac_address"
+   ]
+  },
+  {
+   "repo": "Alberto-Mancini/qiling-unpackers-collection",
+   "tech": [
+    "vm_misc_hints",
+    "iat_patch",
+    "cpuid_brand_string",
+    "is_debugger_present",
+    "function_hooking",
+    "disk_serial",
+    "volume_serial",
+    "memory_write_patch",
+    "vm_mac_oui",
+    "vm_wmi_queries",
+    "vm_smbios_strings",
+    "ntqueryinformationprocess",
+    "mac_address",
+    "cpu_id",
+    "vm_timing_qpc",
+    "hardware_breakpoints",
+    "parent_process_check",
+    "machine_guid",
+    "named_event",
+    "process_enumeration",
+    "mutex_guid_name"
+   ]
+  },
+  {
+   "repo": "Artifex-Technologies/Limbo",
+   "tech": [
+    "vm_smbios_strings",
+    "iat_patch",
+    "is_debugger_present",
+    "injection",
+    "check_remote_debugger",
+    "hardware_breakpoints",
+    "memory_write_patch",
+    "singleton_patterns",
+    "file_lock",
+    "emulation_bypass",
+    "mutex_guid_name"
+   ]
+  },
+  {
+   "repo": "Arvanaghi/CheckPlease",
+   "tech": [
+    "vm_processes_files",
+    "vm_drivers_services",
+    "vm_mac_oui",
+    "mac_address",
+    "registry_vmware_keys",
+    "vm_smbios_strings",
+    "vm_misc_hints",
+    "process_enumeration",
+    "peb_being_debugged",
+    "registry_bios_check",
+    "registry_vbox_keys",
+    "parent_process_check",
+    "is_debugger_present",
+    "cpuid_brand_string"
+   ]
+  },
+  {
+   "repo": "AsherDLL/mrhOTshOT_Docker_pub",
+   "tech": [
+    "mutex_guid_name",
+    "iat_patch",
+    "parent_process_check",
+    "singleton_patterns",
+    "registry_vmware_keys",
+    "vm_mac_oui",
+    "mac_address",
+    "vm_wmi_queries",
+    "vm_smbios_strings",
+    "vm_smbios_firmware",
+    "disk_serial",
+    "hwid_composite"
+   ]
+  },
+  {
+   "repo": "AshwinNHacker/Crucible",
+   "tech": [
+    "injection",
+    "vm_smbios_strings",
+    "iat_patch",
+    "vm_misc_hints",
+    "memory_write_patch",
+    "parent_process_check",
+    "hardware_breakpoints"
+   ]
+  },
+  {
+   "repo": "Athang-codes/Core",
+   "tech": [
+    "iat_patch",
+    "hwid_composite",
+    "thread_hide_from_debugger",
+    "tls_callbacks",
+    "anti_anti_debug",
+    "function_hooking",
+    "machine_guid",
+    "cpuid_hypervisor_leaf",
+    "vm_misc_hints",
+    "is_debugger_present",
+    "check_remote_debugger",
+    "ntqueryinformationprocess",
+    "process_debug_flags",
+    "peb_being_debugged",
+    "hardware_breakpoints",
+    "debugger_process_names",
+    "output_debug_string",
+    "findwindow_scan",
+    "process_enumeration",
+    "shared_memory_lock",
+    "disk_serial",
+    "seh_vectored"
+   ]
+  },
+  {
+   "repo": "Babyhamsta/Malcrow",
+   "tech": [
+    "parent_process_check",
+    "vm_processes_files",
+    "vm_drivers_services",
+    "vm_smbios_strings",
+    "registry_vmware_keys",
+    "debugger_process_names",
+    "function_hooking"
+   ]
+  },
+  {
+   "repo": "Bareflank/hypervisor",
+   "tech": [
+    "iat_patch",
+    "vm_smbios_strings",
+    "vm_sidt_sgdt_sldt",
+    "hardware_breakpoints",
+    "cpu_id",
+    "function_hooking",
+    "vm_timing_rdtsc",
+    "int3_int2d_scan",
+    "cpuid_hypervisor_leaf"
+   ]
+  },
+  {
+   "repo": "ByReDoxXx/redox-ve",
+   "tech": [
+    "vm_smbios_strings",
+    "registry_vmware_keys",
+    "iat_patch",
+    "vm_processes_files",
+    "vm_sidt_sgdt_sldt",
+    "mac_address",
+    "function_hooking",
+    "mutex_guid_name",
+    "singleton_patterns"
+   ]
+  },
+  {
+   "repo": "C0k11/game-ui-cv-agent",
+   "tech": [
+    "iat_patch",
+    "injection",
+    "findwindow_scan",
+    "singleton_patterns",
+    "parent_process_check",
+    "function_hooking"
+   ]
+  },
+  {
+   "repo": "CERT-Polska/drakvuf-sandbox",
+   "tech": [
+    "iat_patch",
+    "parent_process_check",
+    "singleton_patterns",
+    "emulation_bypass",
+    "vm_timing_qpc",
+    "is_debugger_present",
+    "seh_vectored",
+    "volume_serial",
+    "mac_address",
+    "findwindow_scan",
+    "process_enumeration",
+    "memory_write_patch",
+    "injection",
+    "unhooking",
+    "file_lock",
+    "output_debug_string",
+    "named_event",
+    "peb_being_debugged"
+   ]
+  },
+  {
+   "repo": "CVino/Object_Detection_LearnSpace",
+   "tech": [
+    "iat_patch",
+    "function_hooking",
+    "vm_mac_oui",
+    "mac_address",
+    "mutex_guid_name",
+    "vm_sidt_sgdt_sldt"
+   ]
+  },
+  {
+   "repo": "CanuteTheGreat/patronus",
+   "tech": [
+    "mac_address",
+    "iat_patch",
+    "vm_processes_files",
+    "hwid_composite",
+    "disk_serial",
+    "function_hooking",
+    "vm_drivers_services",
+    "singleton_patterns",
+    "unhooking",
+    "mutex_guid_name"
+   ]
+  },
+  {
+   "repo": "CarriedWorldUniverse/agora",
+   "tech": [
+    "iat_patch",
+    "function_hooking",
+    "hwid_composite",
+    "unhooking",
+    "vm_sidt_sgdt_sldt",
+    "parent_process_check",
+    "emulation_bypass",
+    "singleton_patterns"
+   ]
+  },
+  {
+   "repo": "CelestoAI/celesto",
+   "tech": [
+    "cpuid_brand_string",
+    "vm_smbios_firmware",
+    "iat_patch",
+    "vm_drivers_services",
+    "unhooking",
+    "hwid_composite",
+    "singleton_patterns",
+    "mutex_guid_name"
+   ]
+  },
+  {
+   "repo": "Coops0/anti-vm",
+   "tech": [
+    "vm_smbios_strings",
+    "mutex_guid_name",
+    "vm_pci_vendor",
+    "vm_wmi_queries",
+    "vm_gpu_display",
+    "registry_vmware_keys",
+    "vm_smbios_firmware",
+    "disk_serial",
+    "hwid_smbios_board",
+    "parent_process_check",
+    "vm_disk_model",
+    "hwid_composite",
+    "registry_bios_check",
+    "iat_patch"
+   ]
+  },
+  {
+   "repo": "Cr4sh/s6_pcie_microblaze",
+   "tech": [
+    "vmware_backdoor_rpci",
+    "disk_serial",
+    "function_hooking",
+    "iat_patch",
+    "debugger_process_names",
+    "output_debug_string",
+    "ntqueryinformationprocess",
+    "process_debug_flags",
+    "debug_object_checks",
+    "parent_process_check",
+    "cpu_id",
+    "mac_address",
+    "named_event",
+    "unhooking",
+    "vm_sidt_sgdt_sldt",
+    "int3_int2d_scan",
+    "vm_timing_qpc",
+    "peb_being_debugged",
+    "thread_hide_from_debugger",
+    "singleton_patterns",
+    "vm_smbios_firmware",
+    "is_debugger_present",
+    "check_remote_debugger",
+    "hardware_breakpoints",
+    "seh_vectored",
+    "volume_serial",
+    "named_mutex",
+    "process_enumeration",
+    "shared_memory_lock",
+    "file_lock",
+    "session_terminal",
+    "memory_write_patch",
+    "injection",
+    "vm_timing_rdtsc",
+    "mutex_guid_name"
+   ]
+  },
+  {
+   "repo": "DaedalusFrame/Nemesis",
+   "tech": [
+    "vm_sidt_sgdt_sldt",
+    "vm_timing_rdtsc",
+    "int3_int2d_scan",
+    "cpu_id",
+    "cpuid_hypervisor_leaf",
+    "cpuid_brand_string",
+    "hardware_breakpoints",
+    "timing_anti_debug",
+    "disk_serial",
+    "iat_patch",
+    "mac_address"
+   ]
+  },
+  {
+   "repo": "DarthTon/HyperBone",
+   "tech": [
+    "mac_address",
+    "vm_sidt_sgdt_sldt",
+    "hardware_breakpoints",
+    "vm_timing_rdtsc",
+    "int3_int2d_scan",
+    "cpu_id",
+    "unhooking",
+    "vm_misc_hints",
+    "debug_object_checks",
+    "function_hooking",
+    "cpuid_brand_string",
+    "vm_timing_qpc",
+    "iat_patch"
+   ]
+  },
+  {
+   "repo": "Dominrog/4x_demo_game",
+   "tech": [
+    "iat_patch",
+    "parent_process_check",
+    "hwid_composite",
+    "mutex_guid_name",
+    "named_event",
+    "vm_smbios_strings",
+    "named_mutex",
+    "vm_gpu_display",
+    "vm_timing_qpc",
+    "int3_int2d_scan"
+   ]
+  },
+  {
+   "repo": "ElFlujo/mayhemCpp",
+   "tech": [
+    "iat_patch",
+    "vm_pci_vendor",
+    "parent_process_check",
+    "hwid_composite",
+    "mutex_guid_name",
+    "named_event",
+    "vm_smbios_strings",
+    "named_mutex",
+    "vm_gpu_display",
+    "vm_timing_qpc",
+    "cpuid_brand_string",
+    "vm_timing_rdtsc",
+    "int3_int2d_scan",
+    "mutex_bypass",
+    "cpu_id",
+    "disk_serial",
+    "is_debugger_present",
+    "output_debug_string"
+   ]
+  },
+  {
+   "repo": "Fadouse/BypassETWDirectSyscallShellcodeLoader",
+   "tech": [
+    "is_debugger_present",
+    "check_remote_debugger",
+    "parent_process_check",
+    "output_debug_string",
+    "memory_write_patch",
+    "injection",
+    "unhooking"
+   ]
+  },
+  {
+   "repo": "Gbps/gbhv",
+   "tech": [
+    "debugger_process_names",
+    "iat_patch",
+    "hardware_breakpoints",
+    "cpu_id",
+    "vm_sidt_sgdt_sldt",
+    "mac_address",
+    "function_hooking",
+    "debug_object_checks",
+    "cpuid_brand_string",
+    "vm_smbios_firmware",
+    "vm_timing_qpc",
+    "ntqueryinformationprocess",
+    "peb_being_debugged",
+    "named_event",
+    "disk_serial",
+    "memory_write_patch",
+    "tls_callbacks",
+    "process_debug_flags",
+    "thread_hide_from_debugger",
+    "parent_process_check",
+    "injection",
+    "anti_anti_debug",
+    "seh_vectored",
+    "hwid_composite",
+    "vm_timing_rdtsc",
+    "int3_int2d_scan"
+   ]
+  },
+  {
+   "repo": "Grominet95/jarvis-OS",
+   "tech": [
+    "iat_patch",
+    "file_lock",
+    "singleton_patterns",
+    "vm_sidt_sgdt_sldt",
+    "parent_process_check",
+    "function_hooking"
+   ]
+  },
+  {
+   "repo": "HAMZAZEROUAL2001/anti-VM-technique",
+   "tech": [
+    "vm_processes_files",
+    "vm_mac_oui",
+    "vm_smbios_strings",
+    "mac_address",
+    "iat_patch",
+    "registry_bios_check"
+   ]
+  },
+  {
+   "repo": "HRG-OFFICIAL/Android-Secure-Calculator",
+   "tech": [
+    "function_hooking",
+    "iat_patch",
+    "int3_int2d_scan",
+    "parent_process_check",
+    "hwid_composite",
+    "vm_smbios_strings"
+   ]
+  },
+  {
+   "repo": "Hackgiz/sentinel-vms",
+   "tech": [
+    "iat_patch",
+    "disk_serial",
+    "function_hooking",
+    "hwid_composite",
+    "singleton_patterns",
+    "mutex_guid_name"
+   ]
+  },
+  {
+   "repo": "HalfTimeOfLife/GhidraMAT",
+   "tech": [
+    "registry_vmware_keys",
+    "vm_smbios_firmware",
+    "vm_timing_rdtsc",
+    "vm_misc_hints",
+    "peb_being_debugged",
+    "int3_int2d_scan",
+    "iat_patch",
+    "memory_write_patch",
+    "injection",
+    "vmware_backdoor_port",
+    "vm_smbios_strings",
+    "is_debugger_present",
+    "ntqueryinformationprocess",
+    "hardware_breakpoints",
+    "parent_process_check",
+    "cpuid_vendor_vmware",
+    "cpuid_vendor_others",
+    "vm_processes_files",
+    "vm_drivers_services",
+    "vm_timing_qpc",
+    "vm_gpu_display",
+    "vm_disk_model",
+    "check_remote_debugger",
+    "thread_hide_from_debugger",
+    "debug_object_checks",
+    "debugger_process_names",
+    "output_debug_string",
+    "seh_vectored",
+    "volume_serial",
+    "mac_address",
+    "cpu_id",
+    "named_mutex",
+    "findwindow_scan",
+    "process_enumeration",
+    "anti_anti_debug"
+   ]
+  },
+  {
+   "repo": "HamzaAltaf-799/win-sandbox-detector",
+   "tech": [
+    "vm_processes_files",
+    "vm_mac_oui",
+    "vm_smbios_strings",
+    "vm_timing_rdtsc",
+    "vm_misc_hints",
+    "is_debugger_present",
+    "check_remote_debugger",
+    "ntqueryinformationprocess",
+    "process_debug_flags",
+    "peb_being_debugged",
+    "hardware_breakpoints",
+    "debugger_process_names",
+    "timing_anti_debug",
+    "mac_address",
+    "process_enumeration",
+    "iat_patch",
+    "registry_vmware_keys",
+    "cpu_id"
+   ]
+  },
+  {
+   "repo": "HaxeFoundation/hashlink",
+   "tech": [
+    "iat_patch",
+    "vm_pci_vendor",
+    "parent_process_check",
+    "is_debugger_present",
+    "disk_serial",
+    "shared_memory_lock",
+    "named_event",
+    "ntqueryinformationprocess",
+    "registry_bios_check",
+    "vm_timing_qpc",
+    "mac_address",
+    "cpuid_brand_string",
+    "function_hooking",
+    "singleton_patterns",
+    "hardware_breakpoints",
+    "cpu_id",
+    "unhooking"
+   ]
+  },
+  {
+   "repo": "HoShiMin/Kernel-Bridge",
+   "tech": [
+    "cpuid_brand_string",
+    "vm_timing_rdtsc",
+    "disk_serial",
+    "mac_address",
+    "cpu_id",
+    "iat_patch",
+    "int3_int2d_scan",
+    "hardware_breakpoints",
+    "vm_sidt_sgdt_sldt",
+    "mutex_bypass",
+    "vm_smbios_firmware",
+    "memory_write_patch",
+    "vm_timing_qpc",
+    "parent_process_check",
+    "process_enumeration",
+    "unhooking",
+    "debugger_process_names",
+    "process_debug_flags",
+    "thread_hide_from_debugger",
+    "anti_anti_debug",
+    "named_event"
+   ]
+  }
+ ]
+}
