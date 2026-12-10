@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **10.12.2026 23:09:51** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `3c7fb08`
+> Otomatik üretim: **10.12.2026 23:19:56** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `50b1650`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **7.750** (%10.9) |
-| Bekleyen (pending) | 63.021 |
+| Taranan (done) | **7.900** (%11.1) |
+| Bekleyen (pending) | 62.871 |
 | Başarısız (dl/tar) | 89 |
-| Taranan satır (sinyal) | **401.552.579** |
-| Taranan dosya | 2.550.348 |
+| Taranan satır (sinyal) | **413.671.008** |
+| Taranan dosya | 2.611.339 |
 | Şu an koşan part | **P03** |
-| Son dalga | `[P03] dalga 3: inen=150/150 (dl:11s ex:7s tara:358s) | part-toplam: done=449 empty=0 fail=1 | 1091s` |
+| Son dalga | `[P03] dalga 4: inen=150/150 (dl:21s ex:14s tara:335s) | part-toplam: done=599 empty=0 fail=1 | 1462s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -22,7 +22,7 @@
 |---|---|---|---|---|
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
-| P03 | 1341 | 3966 | 194.652.610 | KOŞUYOR 🔄 |
+| P03 | 1491 | 3816 | 206.771.039 | KOŞUYOR 🔄 |
 | P04 | 0 | 5316 | 0 | sırada ⏳ |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P03 | 0xMMMMMM/de4dot | D4 | 88.124 |
-| P03 | poquta/de4dot | D4 | 88.124 |
-| P03 | oldkingcone/de4dot | D4 | 88.124 |
-| P03 | hayden-droid/de4dot | D4 | 88.124 |
-| P03 | MasterBC/de4dot-Installer | D4 | 56 |
-| P03 | qc316/de4dot | D4 | 88.124 |
-| P03 | Hervey424/de4dot | D4 | 88.124 |
-| P03 | rotby2002/de4dot | D4 | 88.124 |
+| P03 | andy521/de4dot | D4 | 88.024 |
+| P03 | IsayIsee/de4dot | D4 | 88.062 |
+| P03 | jguerra7/de4dot | D4 | 88.124 |
+| P03 | realriccio/de4dot | D4 | 88.124 |
+| P03 | TELE-sources/de4dot | D4 | 88.024 |
+| P03 | Hackerago/de4dot | D4 | 88.132 |
+| P03 | dksec/de4dot | D4 | 88.024 |
+| P03 | jason-home/de4dot | D4 | 88.132 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 1341 |
+| D4 | 1491 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
