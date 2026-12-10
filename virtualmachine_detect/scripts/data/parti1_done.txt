@@ -15998,3 +15998,8 @@ toxy4ny/copy-fail-exploit-on-c-redteam
 alperenproo/ovson
 samuk190/mta-sa-neon-android
 openwrt/procd
+Aneesh495/stratum
+canbushacck/TeslaHackFSD
+dublyo/sessionat
+ingelabs/jamvm
+chuckmorris420/GTAV-DMA

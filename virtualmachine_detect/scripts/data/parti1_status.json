@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 16000, "processed_new": 2000, "errors": 165, "repos_with_findings": 324, "done_total": 16000, "kept_bytes": 4038612, "keep_budget": 3583318425, "last_repo": "openwrt/procd", "ts": 1796864193.1830375}
+{"parti": 1, "selected": 18000, "processed_new": 5, "errors": 0, "repos_with_findings": 4, "done_total": 16005, "kept_bytes": 0, "keep_budget": 3588325376, "last_repo": "chuckmorris420/GTAV-DMA", "ts": 1796864259.7840853}
