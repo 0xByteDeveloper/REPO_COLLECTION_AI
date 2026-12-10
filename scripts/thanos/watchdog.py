@@ -50,8 +50,27 @@ def loop_alive() -> bool:
         return False
 
 
+def _loop_pid_count() -> int:
+    """Canlı deep_loop örneği sayısı (çakışma tespiti için)."""
+    r = subprocess.run(["pgrep", "-f", "deep_loop.py"],
+                       capture_output=True, text=True)
+    pids = [p for p in r.stdout.split() if p.strip()]
+    # pgrep kendisi hariç; kendi watchdog PID'sini ve çocuklarını sayma
+    return len(pids) - 1 if r.stdout.strip() and "pgrep" in r.stdout \
+        else len(pids)
+
+
+def _kill_all_loops():
+    subprocess.run(["pkill", "-f", "deep_loop.py"], capture_output=True)
+    time.sleep(2)
+
+
 def restart_loop():
-    # remaining budget = target end - now
+    # GUARD (v2.4.2): önce çakışan örnekleri temizle, lock'u kendimiz
+    # kaldır, sonra tek bir örnek başlat — 2026-12-09'daki 3-örnek
+    # yarışı böyle doğdu: watchdog canlı örneğin lock'unu görüp üstüne
+    # kendi kopyasını doğuruyordu.
+    _kill_all_loops()
     remaining = max(60, int(END_TS - time.time()))
     env = ("STORE_MAX_MB=3000 CYCLE_REPOS=2000 WORKERS=6 "
            f"RUN_SECONDS={remaining}")
@@ -60,6 +79,7 @@ def restart_loop():
         f"nohup setsid env {env} python3 scripts/thanos/deep_loop.py "
         f">> {LOOP_LOG} 2>&1 &",
         shell=True)
+    time.sleep(20)   # yeni örnek ayağa kalkıp lock'u yazsın
     log(f"restarted deep_loop with RUN_SECONDS={remaining}")
 
 
