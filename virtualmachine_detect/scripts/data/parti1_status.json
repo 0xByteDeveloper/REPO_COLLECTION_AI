@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 26000, "processed_new": 527, "errors": 0, "repos_with_findings": 275, "done_total": 24527, "kept_bytes": 883706, "keep_budget": 3596196249, "last_repo": "liulilittle/ssea-simd", "ts": 1796921880.2679367}
+{"parti": 1, "selected": 26000, "processed_new": 812, "errors": 2, "repos_with_findings": 420, "done_total": 24812, "kept_bytes": 4358650, "keep_budget": 3596196249, "last_repo": "RFerreira014/kali-virtualbox", "ts": 1796922490.2766185}
