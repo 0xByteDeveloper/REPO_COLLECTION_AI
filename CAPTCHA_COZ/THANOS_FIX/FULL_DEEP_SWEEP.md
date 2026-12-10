@@ -11,53 +11,53 @@
 | metric | value |
 |---|---|
 | universe | **1,008,272 repos** |
-| repos streamed so far | **17,987** (1.8%) |
-| — scanned fully (unique content) | 17,308 |
-| — collapsed as identical forks (dedup) | 649 |
-| evidence rows collected | 508,541 |
-| repos carrying ≥1 signal | 13,379 |
-| distinct signals observed | 116091 |
-| elapsed | 42.8 h |
-| current rate | 420 repos/hour |
-| projected completion | ~2358 h at current rate |
+| repos streamed so far | **0** (0.0%) |
+| — scanned fully (unique content) | 0 |
+| — collapsed as identical forks (dedup) | 0 |
+| evidence rows collected | 510,096 |
+| repos carrying ≥1 signal | 13,392 |
+| distinct signals observed | 116387 |
+| elapsed | 0.0 h |
+| current rate | 0 repos/hour |
+| projected completion | ~0 h at current rate |
 
 ## Top algorithm signals (by distinct repo count)
 
 | signal | repos |
 |---|---|
-| rsa_blob | 8206 |
-| redis_cache | 4395 |
-| har_replay | 4338 |
-| trajectory | 4149 |
-| char_rnn | 3703 |
-| freq_domain | 2871 |
-| headless_detect | 2806 |
-| bpe_tokenize | 2592 |
-| ws_transport | 2581 |
-| lsb_extract | 2522 |
-| mouse_biometrics | 2414 |
-| attention | 2393 |
-| cdp_protocol | 2239 |
-| bezier | 2082 |
-| aes_payload | 2041 |
+| rsa_blob | 8218 |
+| redis_cache | 4401 |
+| har_replay | 4345 |
+| trajectory | 4156 |
+| char_rnn | 3712 |
+| freq_domain | 2878 |
+| headless_detect | 2812 |
+| bpe_tokenize | 2597 |
+| ws_transport | 2586 |
+| lsb_extract | 2528 |
+| mouse_biometrics | 2418 |
+| attention | 2397 |
+| cdp_protocol | 2247 |
+| bezier | 2088 |
+| aes_payload | 2046 |
 
 ## Family evidence table (feeds `detect_html_kb`)
 
 | family | evidence repos | top markers |
 |---|---|---|
-| slider_captcha | 1912 | slider, jigsaw, 滑块 |
-| click_captcha | 1189 | 点选, 文字点选, click-captcha |
+| slider_captcha | 1914 | slider, jigsaw, 滑块 |
+| click_captcha | 1190 | 点选, 文字点选, click-captcha |
 | recaptcha | 1136 | google.com/recaptcha, g-recaptcha, grecaptcha |
-| geetest_v4 | 832 | geetest-v4, gt4 |
-| imperva | 806 | imperva, dxsecurity, r3f |
-| cloudflare_turnstile | 664 | challenges.cloudflare.com/turnstile, cf-turnstile, turnstile.js |
-| hcaptcha | 649 | hcaptcha.com, h-captcha, hcaptcha |
+| geetest_v4 | 836 | geetest-v4, gt4 |
+| imperva | 808 | imperva, dxsecurity, r3f |
+| cloudflare_turnstile | 665 | challenges.cloudflare.com/turnstile, cf-turnstile, turnstile.js |
+| hcaptcha | 650 | hcaptcha.com, h-captcha, hcaptcha |
 | akamai_bmp | 500 | _abck, bmak, akamai |
-| geetest | 365 | geetest, gee-test, gt.js |
+| geetest | 366 | geetest, gee-test, gt.js |
 | datadome | 236 | datadome, __ddg, ddg9 |
 | incapsula | 200 | incapsula, visid_incap, incap_ses |
 | arkose | 198 | arkose, funcaptcha, arkoselabs |
-| cloudflare_challenge | 168 | cf-challenge, __cf_chl, challenge-platform |
+| cloudflare_challenge | 169 | cf-challenge, __cf_chl, challenge-platform |
 | perimeterx | 153 | perimeterx, _pxhd, human-security |
 | recaptcha_v3 | 134 | grecaptcha.execute, recaptcha/enterprise |
 | altcha | 133 | altcha |
@@ -81,7 +81,7 @@
 | mined_predictor_class | 36 | class Predictor, def predict(, inference |
 | mtcaptcha | 29 | mtcaptcha, mtcv1 |
 | keycaptcha | 24 | keycaptcha |
-| tongdun | 22 | tongdun, 同盾 |
+| tongdun | 23 | tongdun, 同盾 |
 | captcha_trainer | 22 | captcha-trainer |
 | tr_ocr | 21 | trocr, TrOCR |
 | vaptcha | 19 | vaptcha |
@@ -121,4 +121,4 @@ where the signal was actually observed — and `example_repos`, the live
 witnesses. The detector prefers high-evidence markers; zero-evidence
 entries are held back until the sweep proves them.
 
-_regenerated: 2026-12-09 17:38:52 (UTC)_
+_regenerated: 2026-12-10 01:40:44 (UTC)_
