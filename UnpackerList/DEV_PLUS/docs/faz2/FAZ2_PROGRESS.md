@@ -1,6 +1,6 @@
 # GOD MOD SSS TIER — FAZ 2 (70.864 repo) CANLI DURUM
 
-> Son güncelleme: 2026-12-10 01:42:17 (otomatik — her 10 dk)
+> Son güncelleme: 2026-12-10 01:52:30 (otomatik — her 10 dk)
 
 > **23:15 sandbox recycle**: P03 bugunku kosusu geri alindi — pipeline kodu v2 (inode-adaptif dalga + retry) yeniden kuruldu ve `tools/godmod2_backup/` altinda repo uzerine yedeklendi. Bundan sonra recycle olsa bile GitHub uzerinden tek komutla geri donulur.
 
@@ -46,11 +46,11 @@
 
 ## Push döngüsü
 
-- ` virtualmachine_detect/scripts/data/parti1_done.txt |  348 ++`
-- ` .../scripts/data/parti1_status.json                |    2 +-`
-- ` 17 files changed, 3764 insertions(+), 947 deletions(-)`
-- ` create mode 100644 multiclient_guard/ANALYSIS/batch7_stats.md`
-- ` create mode 100644 multiclient_guard/DEV/screenshots/ozet_testler.png`
+- ` MMORPG_Clientless_Cheat/research_data/loop.db      | Bin 49614848 -> 50278400 bytes`
+- ` virtualmachine_detect/PROGRESS.md                  |  14 +-`
+- ` virtualmachine_detect/scripts/data/parti1_done.txt | 302 +++++++++++++++++++++`
+- ` .../scripts/data/parti1_status.json                |   2 +-`
+- ` 11 files changed, 473 insertions(+), 85 deletions(-)`
 
 ---
 _Bu dosya otomatik üretilir; kill etmeyin._
