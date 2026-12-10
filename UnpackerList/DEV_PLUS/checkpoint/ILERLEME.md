@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 01:41:16** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `23ac76f`
+> Otomatik üretim: **11.12.2026 01:51:20** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `f34aae6`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **8.648** (%12.2) |
-| Bekleyen (pending) | 62.121 |
+| Taranan (done) | **8.848** (%12.5) |
+| Bekleyen (pending) | 61.921 |
 | Başarısız (dl/tar) | 91 |
-| Taranan satır (sinyal) | **580.243.011** |
-| Taranan dosya | 3.733.356 |
+| Taranan satır (sinyal) | **705.321.197** |
+| Taranan dosya | 4.543.700 |
 | Şu an koşan part | **P03** |
-| Son dalga | `[P03] dalga 9: inen=149/150 (dl:21s ex:114s tara:2610s) | part-toplam: done=1347 empty=0 fail=3 | 7165s` |
+| Son dalga | `[P03] dalga 2: inen=100/100 (dl:16s ex:94s tara:265s) | part-toplam: done=200 empty=0 fail=0 | 747s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -22,7 +22,7 @@
 |---|---|---|---|---|
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
-| P03 | 2239 | 3066 | 373.343.042 | KOŞUYOR 🔄 |
+| P03 | 2439 | 2866 | 498.421.228 | KOŞUYOR 🔄 |
 | P04 | 0 | 5316 | 0 | sırada ⏳ |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P03 | geocine/dnSpy | D4 | 583.392 |
-| P03 | item76/dnSpy | D4 | 568.049 |
-| P03 | sdlgshinji/dnSpy | D4 | 568.049 |
-| P03 | Jayden-Dollaga/dnSpy | D4 | 568.049 |
-| P03 | luawei1/dnSpy | D4 | 568.049 |
-| P03 | ShantanuNimbalkar4/dnSpy | D4 | 568.049 |
-| P03 | meihw841-crypto/dnSpy | D4 | 568.049 |
-| P03 | greydmar/dnSpy | D4 | 582.992 |
+| P03 | EI-JI/dnSpy | D4 | 568.131 |
+| P03 | MadProbe/dnSpy | D4 | 581.927 |
+| P03 | Jhonnyfish/dnSpy | D4 | 568.131 |
+| P03 | 44528zja/dnSpy | D4 | 568.131 |
+| P03 | boyitianlove/dnSpy | D4 | 582.098 |
+| P03 | WinningTrader/dnSpy | D4 | 568.131 |
+| P03 | qdjango/dnSpy | D4 | 568.131 |
+| P03 | philippierce/dnSpy | D4 | 581.777 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 2239 |
+| D4 | 2439 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
@@ -81,4 +81,5 @@ Part tamamlandıkça `aggregate.py + generate_sweep.py` yeni imzaları motora ot
 ## Süreklilik
 
 Pipeline kesilse de state `manifest.json` + `signals/*.jsonl` içinde güvende.
-Yeni oturumda: `cd /home/z/my-project/scripts/godmod2 && nohup bash runner.sh & nohup bash watcher.sh & nohup bash checkpoint_loop.sh &`
+Yeni oturumda: `cd /home/z/my-project/scripts/godmod2 && nohup bash runner2.sh & nohup bash watcher.sh & nohup bash checkpoint_loop.sh &`
+(v2: scanner çapraz-repo içerik-dedup cache'li — fork-ağır kategorilerde ~5-50x hızlı; dalga boyutu 100)
