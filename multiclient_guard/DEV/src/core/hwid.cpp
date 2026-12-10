@@ -36,6 +36,52 @@ static std::string cpuBrandReal() {
     return s;
 }
 
+#ifdef _WIN32
+// ---- batch-6 (P3_hwid) beslemesi: SMBIOS BaseBoard seri no -----------------
+// 141 repoda gorulen 'hwid_smbios_board' ailesi: RSMB tablosundan Type 2
+// (Base Board Information) kaydinin Serial Number stringini cozer.
+static std::string smbiosBoardSerialWin() {
+    DWORD need = GetSystemFirmwareTable('RSMB', 0, nullptr, 0);
+    if (!need || need > (1 << 22)) return "-";
+    std::vector<uint8_t> fw(need);
+    GetSystemFirmwareTable('RSMB', 0, fw.data(), need);
+    const uint8_t* p = fw.data() + 8;   // Microsoft RawSMBIOSData basligini atla
+    const uint8_t* end = fw.data() + fw.size();
+    while (p + 4 <= end) {
+        uint8_t type = p[0], len = p[1];
+        if (len < 4) break;
+        const uint8_t* body = p + len;
+        if (type == 0 && p != fw.data() + 8) break;  // tablo sonu
+        if (type == 2 && len >= 8) {
+            // offset 4=Manufacturer, 5=Product, 6=Version, 7=Serial (string idx)
+            int idxSer = p[7], idxMan = p[4];
+            std::string ser = "-", man = "-";
+            const char* s = (const char*)body;
+            const char* send = (const char*)end;
+            for (int cur = 1; s < send; ) {
+                if (!*s) break;                    // cift \0 = struct string alani bitti
+                if (cur == idxSer) ser = s;
+                if (cur == idxMan) man = s;
+                s += strlen(s) + 1; cur++;
+            }
+            return man + " | " + ser;
+        }
+        // sonraki struct: string alanini (cift \0) atla
+        const uint8_t* q = body;
+        while (q + 1 < end && !(*q == 0 && *(q + 1) == 0)) q++;
+        p = q + 2;
+    }
+    return "-";
+}
+
+// registry string okuma yardimcisi (MachineGuid/ProductId/GPU adi)
+static std::string regStr(HKEY root, const char* key, const char* val) {
+    char b[256] = {0}; DWORD n = sizeof(b) - 1;
+    if (RegGetValueA(root, key, val, RRF_RT_REG_SZ, b, &n) == ERROR_SUCCESS && n) return b;
+    return "-";
+}
+#endif
+
 HwidResult computeHwid(Registry& reg) {
     HwidResult res;
     std::string concat;
@@ -93,7 +139,21 @@ HwidResult computeHwid(Registry& reg) {
     res.parts.push_back({"HW.FS.VOLUME_SERIAL", "C: birim seri no", "hw", 0, St::Ok, vsb});
     res.parts.push_back({"HW.DISK.SERIAL", "PhysicalDrive0 seri no", "hw", 0, St::Ok, diskSerial});
     res.parts.push_back({"HW.NIC.MAC", "MAC adresi", "hw", 0, St::Ok, mac});
-    concat = machineGuid + "|" + vsb + "|" + diskSerial + "|" + mac;
+    // ---- batch-6 beslemesi: P3_hwid katmanindan 3 gercek bilesen daha ----
+    std::string boardSerial = smbiosBoardSerialWin();          // hwid_smbios_board (141 repo)
+    std::string productId = regStr(HKEY_LOCAL_MACHINE,
+        "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion", "ProductId");
+    std::string gpuName = regStr(HKEY_LOCAL_MACHINE,
+        "SYSTEM\\CurrentControlSet\\Services\\nvlddmkm\\Devices\\00008073", "Device Description");
+    if (gpuName == "-")
+        gpuName = regStr(HKEY_LOCAL_MACHINE,
+            "SYSTEM\\CurrentControlSet\\Control\\Class\\{4d36e968-e325-11ce-bfc1-08002be10318}\\0000",
+            "DriverDesc");
+    res.parts.push_back({"HW.SMBIOS.SERIAL", "SMBIOS BaseBoard seri no (RSMB Type 2)", "hw", 0, St::Ok, boardSerial});
+    res.parts.push_back({"HW.OS.PRODUCTID", "Windows ProductId", "hw", 0, St::Ok, productId});
+    res.parts.push_back({"HW.GPU.NAME", "GPU adi", "hw", 0, St::Ok, gpuName});
+    concat = machineGuid + "|" + vsb + "|" + diskSerial + "|" + mac + "|" +
+             boardSerial + "|" + productId + "|" + gpuName;
 #else
     res.parts.push_back({"HW.REG.MACHINEGUID", "HKLM Cryptography MachineGuid", "hw", 0, St::Sim,
                          "2f3a9c1e-77d4-4b18-9e02-6c5f4d3b1a7e"});
