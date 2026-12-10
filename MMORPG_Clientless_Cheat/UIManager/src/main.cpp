@@ -31,7 +31,13 @@
 #include <vector>
 
 #ifdef _WIN32
+  #include <windows.h>
   #include <shellapi.h>
+#else
+  #include <dirent.h>
+  #include <sys/stat.h>
+  #include <sys/types.h>
+  #include <unistd.h>
 #endif
 
 using uim::HttpRequest;
@@ -319,7 +325,134 @@ std::string exeDir() {
 #endif
 }
 
-// ------------------------------------------------------------------ statik dosya
+// ------------------------------------------------------------------ logo kurulumu
+// Istek: exe'nin yaninda logos/ yoksa GitHub'dan BIR KEZ indirilsin; sonraki
+// acilislarda hicbir sey indirilmesin. Indirilen logos.zip (STORED, sikistir-
+// masiz) exe'nin yanina acilir → bin/logos/<slug>.png. GitHub'dan logo URL:
+// raw.githubusercontent.com/.../main/MMORPG_Clientless_Cheat/UIManager/web/logos.zip
+const char* kLogoZipUrl =
+    "https://raw.githubusercontent.com/0xByteDeveloper/REPO_COLLECTION_AI/main/"
+    "MMORPG_Clientless_Cheat/UIManager/web/logos.zip";
+
+bool dirExists(const std::string& p) {
+#ifdef _WIN32
+    DWORD a = GetFileAttributesA(p.c_str());
+    return a != INVALID_FILE_ATTRIBUTES && (a & FILE_ATTRIBUTE_DIRECTORY);
+#else
+    struct stat st;
+    return stat(p.c_str(), &st) == 0 && S_ISDIR(st.st_mode);
+#endif
+}
+
+bool makeDirOne(const std::string& p) {
+#ifdef _WIN32
+    return CreateDirectoryA(p.c_str(), nullptr) != 0 || GetLastError() == ERROR_ALREADY_EXISTS;
+#else
+    return mkdir(p.c_str(), 0755) == 0 || errno == EEXIST;
+#endif
+}
+
+// STORED zip cikarici: zlib yok. PK\x03\x04 lokal kayitlari sirayla tara;
+// method==0 (STORED) ise ham blok kopyala. (logos.zip STORED uretilir —
+// scripts/make_logos_zip.py)
+bool extractStoredZip(const std::string& zipPath, const std::string& destDir) {
+    std::ifstream z(zipPath, std::ios::binary);
+    if (!z) return false;
+    char h[30];
+    int extracted = 0;
+    while (z.read(h, 30) && z.gcount() == 30) {
+        if (memcmp(h, "PK\x03\x04", 4) != 0) break;
+        unsigned method = (unsigned char)h[8] | ((unsigned char)h[9] << 8);
+        unsigned csize = (unsigned char)h[18] | ((unsigned char)h[19] << 8)
+                        | ((unsigned char)h[20] << 16) | ((unsigned char)h[21] << 24);
+        unsigned nameLen = (unsigned char)h[26] | ((unsigned char)h[27] << 8);
+        unsigned extraLen = (unsigned char)h[28] | ((unsigned char)h[29] << 8);
+        if (nameLen == 0 || nameLen > 260) break;
+        char name[262];
+        z.read(name, nameLen);
+        name[nameLen] = 0;
+        if (extraLen) z.seekg(extraLen, std::ios::cur);
+        if (method != 0 || csize > 3 * 1024 * 1024) {  // bilinmeyen yöntem/dev boyut: atla
+            z.seekg((std::streamoff)csize, std::ios::cur);
+            continue;
+        }
+        std::string fn(name);
+        if (fn.find("..") != std::string::npos || fn.find('/') != std::string::npos
+            || fn.find('\\') != std::string::npos)
+            continue;  // sadece duz dosya adlari
+        std::ofstream out(destDir + "/" + fn, std::ios::binary);
+        if (!out) break;
+        unsigned left = csize;
+        char b[65536];
+        while (left) {
+            unsigned chunk = left > sizeof(b) ? sizeof(b) : left;
+            z.read(b, chunk);
+            if (z.gcount() != (std::streamsize)chunk) { out.close(); return false; }
+            out.write(b, chunk);
+            left -= chunk;
+        }
+        out.close();
+        ++extracted;
+        // veri sonrasi olasi data descriptor (PK\x07\x08, sinyal biti h[3] üst bit) atla:
+        // STORED'da csize dogrudur; genel imza taramasiyla ilerle
+        std::streampos cur = z.tellg();
+        z.seekg(0, std::ios::end);
+        std::streamoff total = z.tellg();
+        z.clear();
+        z.seekg(cur);
+        (void)total;
+        // sonraki PK\x03\x04'u bul (arada descriptor olabilir): 64KB pencereyle tara
+        char w[65536];
+        std::streampos start = cur;
+        bool found = false;
+        for (int round = 0; round < 8 && !found; ++round) {
+            z.read(w, sizeof(w));
+            std::streamsize got = z.gcount();
+            if (got <= 4) break;
+            for (std::streamsize i = 0; i + 4 <= got; ++i) {
+                if (memcmp(w + i, "PK\x03\x04", 4) == 0) {
+                    z.seekg(start + i);
+                    found = true;
+                    break;
+                }
+            }
+            if (!found) {
+                // overlap icin 3 bayt geri sar (imza sinirda bolunebilir)
+                start = z.tellg();
+                z.seekg(start - std::streamoff(3));
+                start = z.tellg();
+            }
+        }
+        if (!found) break;
+    }
+    return extracted > 0;
+}
+
+// logos.zip indirici — platform bagimsiz, harici curl cagrisi.
+// Windows 10 1803+ uzerinde curl.exe YERLESIK olarak gelir (C:\Windows\System32);
+// yoksa (Win7/8) PowerShell Invoke-WebRequest fallback devreye girer.
+// Ekstra DLL bagimliligi uretmez: exe ws2_32/kernel32 disina genislemez.
+bool downloadZip(const std::string& url, const std::string& destPath) {
+#ifdef _WIN32
+    // 1) yerlesik curl
+    std::string cmd = "curl -fsSL --max-time 120 -o \"" + destPath + "\" \"" + url + "\"";
+    if (system(cmd.c_str()) == 0) {
+        std::ifstream t(destPath, std::ios::binary | std::ios::ate);
+        if (t && t.tellg() > 100000) return true;
+    }
+    // 2) PowerShell fallback (Win7/8): TLS 1.2 zorunlu
+    std::string ps = "powershell -NoProfile -ExecutionPolicy Bypass -Command "
+                     "\"[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; "
+                     "Invoke-WebRequest -UseBasicParsing -Uri '" + url + "' -OutFile '" + destPath + "'\"";
+    if (system(ps.c_str()) != 0) return false;
+    std::ifstream t2(destPath, std::ios::binary | std::ios::ate);
+    return t2 && t2.tellg() > 100000;
+#else
+    std::string cmd = "curl -fsSL --max-time 120 -o '" + destPath + "' '" + url + "'";
+    return system(cmd.c_str()) == 0;
+#endif
+}
+
 std::string mimeType(const std::string& path) {
     if (path.size() >= 4 && path.compare(path.size()-4, 4, ".png") == 0) return "image/png";
     if (path.size() >= 4 && path.compare(path.size()-4, 4, ".jpg") == 0) return "image/jpeg";
@@ -519,15 +652,84 @@ HttpResponse apiSearch(const HttpRequest& req) {
 
 std::string g_htmlCache;
 
+// logos/ klasoru eksikse (ve yaninda web/logos da yoksa): GitHub'dan tek seferlik
+// kurulum. Sonraki acilislarda hicbir istek yapilmaz — klasor var, atlanir.
+// Basari: logos/ altinda >=100 png var. Kismi/bozuk indirme: sil ve sonraki
+// acilista tekrar dene.
+bool ensureLogos(const std::string& binDir) {
+    std::string logosDir = binDir + "/logos";
+    // 1) kaynak agacinda web/logos var mi? (gelistirici kurulumu — indirmeye gerek yok)
+    if (dirExists(binDir + "/../web/logos")) {
+        runLog("logos: kaynak agacinda web/logos bulundu — kurulum gerekmiyor");
+        return true;
+    }
+    // 2) kurulu logos/ yeterli mi?
+    int have = 0;
+    if (dirExists(logosDir)) {
+#ifdef _WIN32
+        WIN32_FIND_DATAA fd;
+        HANDLE h = FindFirstFileA((logosDir + "\\*.png").c_str(), &fd);
+        if (h != INVALID_HANDLE_VALUE) {
+            do { ++have; } while (FindNextFileA(h, &fd));
+            FindClose(h);
+        }
+#else
+        DIR* d = opendir(logosDir.c_str());
+        if (d) {
+            while (struct dirent* e = readdir(d))
+                if (strstr(e->d_name, ".png")) ++have;
+            closedir(d);
+        }
+#endif
+    }
+    if (have >= 100) {
+        runLog("logos: kurulu — indirme atlandi");
+        return true;  // kurulum tamam — GitHub'a dokunma
+    }
+    runLog("logos: kurulum basliyor (GitHub'dan tek seferlik)");
+    logLine("Logo paketi bulunamadi — GitHub'dan indiriliyor (tek seferlik)...");
+    std::string zipPath = binDir + "/logos.zip";
+    if (!downloadZip(kLogoZipUrl, zipPath)) {
+        runLog("logos: INDIRME BASARISIZ");
+        logLine("UYARI: logo paketi indirilemedi (internet?). UI logolar olmadan acilacak.");
+        return false;
+    }
+    if (!makeDirOne(logosDir)) { runLog("logos: mkdir hatasi"); return false; }
+    if (!extractStoredZip(zipPath, logosDir)) {
+        runLog("logos: zip acilamadi — klasor silinip sonraki acilista tekrar denenecek");
+        std::remove((logosDir + "/../logos.zip").c_str());
+        return false;
+    }
+    std::remove(zipPath.c_str());  // zip'i birakma; disk yerinde kalmasin
+    // kurulumu say — dogrulama
+    int n = 0;
+#ifdef _WIN32
+    {
+        WIN32_FIND_DATAA fd;
+        HANDLE h = FindFirstFileA((logosDir + "\\*.png").c_str(), &fd);
+        if (h != INVALID_HANDLE_VALUE) {
+            do { ++n; } while (FindNextFileA(h, &fd));
+            FindClose(h);
+        }
+    }
+#else
+    {
+        DIR* d = opendir(logosDir.c_str());
+        if (d) {
+            while (struct dirent* e = readdir(d)) if (strstr(e->d_name, ".png")) ++n;
+            closedir(d);
+        }
+    }
+#endif
+    char b[96];
+    snprintf(b, sizeof(b), "logos: kuruldu — %d png", n);
+    runLog(b);
+    logLine(std::string("Logo paketi kuruldu: ") + std::to_string(n) + " logo → " + logosDir);
+    return n >= 100;
+}
+
 HttpResponse route(const HttpRequest& req) {
     const std::string& p = req.path;
-    // statik kok: UIManager klasoru (binary'nin iki olasi konumundan tespit)
-    // — once binary yanindaki dizin, yoksa bir ust (bin/ icinden cik)
-    std::string base = exeDir();
-    {
-        std::ifstream probe(base + "/../web/logos");
-        if (probe) base = base + "/..";
-    }
     if (p == "/" || p == "/index.html" || p == "/Controller.html")
         return HttpResponse::html(g_htmlCache);
     if (p == "/api/stats") return apiStats();
@@ -536,11 +738,19 @@ HttpResponse route(const HttpRequest& req) {
     if (p == "/api/search") return apiSearch(req);
     if (p == "/api/catcount") return apiCatCount();
     if (p.rfind("/logo/", 0) == 0) {
-        std::string rel = "web/logos/" + p.substr(6);
-        return serveFile(base, rel);
+        // oncelik: (1) exe yanindaki logos/ (GitHub'dan kurulan paket),
+        // (2) bir ust dizindeki web/logos (kaynak/paket agaci), (3) exe yanindaki web/logos
+        std::string fn = p.substr(6);
+        HttpResponse r = serveFile(exeDir(), "logos/" + fn);
+        if (r.status == 200) return r;
+        r = serveFile(exeDir() + "/..", "web/logos/" + fn);
+        if (r.status == 200) return r;
+        return serveFile(exeDir(), "web/logos/" + fn);
     }
     if (p.rfind("/detail.json", 0) == 0) {
-        return serveFile(base, "detail/uim_detail.json");
+        HttpResponse r = serveFile(exeDir() + "/..", "detail/uim_detail.json");
+        if (r.status == 200) return r;
+        return serveFile(exeDir(), "detail/uim_detail.json");
     }
     if (p == "/favicon.ico") {
         HttpResponse r;
@@ -602,6 +812,11 @@ int main() {
     runLog("winsock ok");
 #endif
     runLog("kod akisi: main");
+
+    // logo kurulumu: exe yaninda logos/ yoksa GitHub'dan TEK SEFERLIK indir;
+    // kuruluysa hicbir istek yapilmaz (her acilista indirmez)
+    ensureLogos(exeDir());
+    runLog("logos asamasi gecti");
 
     // Veriyi yukle
     loadCatalog();

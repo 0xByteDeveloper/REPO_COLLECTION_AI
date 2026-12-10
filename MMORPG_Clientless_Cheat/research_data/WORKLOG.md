@@ -723,3 +723,47 @@ secici + modal kategori filtresi, (3) MD'leri kategori bazli dosyalara ayir.
 - UIManager_v1.9.1_win64.zip (10.4MB) + linux64 (10.2MB): zig exe + crash-log
   katmani + yeni BASLAT.bat + 561 logo + duzeltilmis http_server/main
 - GitHub push: bu oturumda (commit mesajinda 27g)
+
+## Oturum 27h (2026-12-10 11:30) — LOGO SORUNU + GITHUB LOGO KURULUMU (v1.9.2)
+
+**Kullanici bildirimi:** hicbir oyunun logolari gorunmuyor. Logolar GitHub'a
+pushlanmamissa pushla; UIManager.exe ilk acilista logolari GitHub'dan cekip
+exe'nin yanindaki logos/ klasorune indirsin — her acilista degil, sadece bir kez.
+
+### Kok neden: Windows'ta ifile KLASOR ACMAZ
+route() su idi: `std::ifstream probe(base + "/../web/logos"); if (probe) base += "/.."`
+- Linux: ifile dizin actigi icin probe basarili → calisiyordu (SS'lerde bg:50/50 gorundu)
+- Windows: ifile dizin ACMAZ → probe basarisiz → base = bin/ → /logo/* hep 404
+  → HICBIR logo gorunmuyordu (kullanicinin raporu). 27f'de 561 logo eklenmisti ama
+  Windows'ta zaten 27f oncesi gibi hicbiri gorunmuyordu.
+
+### Duzeltmeler
+1. **probe kaldirildi**: route artik klasor testi yapmaz. /logo/<fn> onceligi:
+   (1) exeDir()/logos/<fn> → (2) exeDir()/../web/logos/<fn> → (3) exeDir()/web/logos/<fn>
+   /detail.json ayni duzende. serveFile zaten dosya bazli; 404 duserek sirayla dener.
+2. **ensureLogos()** (yeni): exe yaninda logos/ yoksa → GitHub raw'dan
+   logos.zip (STORED) indir → bin/logos/ ac → zip sil. Kurulumda >=100 png
+   dogrulamasi; eksikse sonraki acilista yeniden denenir. Kaynak agacinda
+   web/logos varsa (gelistirme) kurulum atlanir.
+3. **logos.zip (STORED) GitHub'a pushlandi** (9d924bd): raw URL
+   .../main/MMORPG_Clientless_Cheat/UIManager/web/logos.zip — 4.6MB, 561 png.
+   Indirici: Win10+ yerlesik curl, PowerShell fallback (Win7/8 TLS1.2),
+   Linux'ta sistem curl. Ekstra DLL bagimliligi yok.
+4. **C++ STORED-zip cikarici** (yeni, zlib yok): PK\x03\x04 lokal kayitlari
+   taranir, method==0 ham blok yazilir. scripts/make_logos_zip.py STORED uretir.
+
+### Dogrulama (paket simulasyonu — web/logos YOK)
+- 1. acilis: "Logo paketi bulunamadi — indiriliyor" → 1 sn'de 557 logo kuruldu
+  → zip silindi → server ayakta (log: acilis1.log)
+- 2. acilis: indirme YOK (log'da indirme satiri yok), logos/ 557 png → atlandi
+- /logo/metin2.png, /roblox.png, /minecraft.png: 200; /wow.png: 404 (dosya yok)
+- Tarayici: 50/50 kart logo yuklu; 12/12 Image.onload gercek yukleme kaniti
+- Modal: 14 bar + 300 repo. SS'ler paket simulasyonundan (kullanicinin Windows
+  senaryosuyla birebir): download/UIManager_ss{1_grid,2_modal,3_search}.png
+
+### Teslim
+- UIManager_v1.9.2_{win64,linux64}.zip (5.4MB — web/logos paketten cikarildi,
+  logolar artik GitHub'dan kuruluyor; zip'ler ~10MB → 5.4MB)
+- Zig 0.13 + mingwcc tools_bin'de kalici (disk doldu — 4GB tmp + 3GB klon
+  temizlendi; NoSpaceLeft hatasi buydu)
+- exe: zig 731648 bayt, PE32+ 11 sections
