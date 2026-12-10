@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 18000, "processed_new": 504, "errors": 2, "repos_with_findings": 235, "done_total": 16504, "kept_bytes": 5118148, "keep_budget": 3588325376, "last_repo": "nirs/vmnet-helper", "ts": 1796865254.3946347}
+{"parti": 1, "selected": 18000, "processed_new": 820, "errors": 2, "repos_with_findings": 392, "done_total": 16820, "kept_bytes": 7145416, "keep_budget": 3588325376, "last_repo": "postmanlabs/postman-sandbox", "ts": 1796865866.9346545}
