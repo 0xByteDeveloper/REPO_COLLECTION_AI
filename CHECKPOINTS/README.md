@@ -1,8 +1,8 @@
 # Checkpoint durumu
 
-En son checkpoint: **checkpoint1**
+En son checkpoint: **checkpoint2**
 
-- Zaman: 2026-12-10 19:56:15 UTC
+- Zaman: 2026-12-10 20:08:40 UTC
 - Taranan repo: 6465 · Kanıt satırı: 0
 - Kalan kuyruk: 969237 (toplam 975702)
 - Son repo (queue index 378360): wutongyuonce/Trajex
