@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 06:43:23** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `a034bde`
+> Otomatik üretim: **11.12.2026 06:53:28** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `500e4ae`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **15.485** (%21.9) |
-| Bekleyen (pending) | 55.255 |
-| Başarısız (dl/tar) | 119 |
-| Taranan satır (sinyal) | **4.272.830.322** |
-| Taranan dosya | 25.247.529 |
+| Taranan (done) | **15.684** (%22.1) |
+| Bekleyen (pending) | 55.055 |
+| Başarısız (dl/tar) | 120 |
+| Taranan satır (sinyal) | **4.453.959.780** |
+| Taranan dosya | 26.216.762 |
 | Şu an koşan part | **P04** |
-| Son dalga | `[P04] dalga 38: inen=99/100 (dl:11s ex:99s tara:142s) | part-toplam: done=3785 empty=1 fail=14 | 7938s` |
+| Son dalga | `[P04] dalga 40: inen=100/100 (dl:28s ex:103s tara:233s) | part-toplam: done=3984 empty=1 fail=15 | 8565s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -23,7 +23,7 @@
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
-| P04 | 3785 | 1516 | 1.654.919.857 | KOŞUYOR 🔄 |
+| P04 | 3984 | 1316 | 1.836.049.315 | KOŞUYOR 🔄 |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P04 | r-koubou/dnSpy | D4 | 568.131 |
-| P04 | wfanluw/dnSpy | D4 | 568.131 |
-| P04 | naixtru/dnSpy | D4 | 568.131 |
-| P04 | snoopydo/dnSpy | D4 | 568.131 |
-| P04 | andersbs/dnSpy | D4 | 568.131 |
-| P04 | rcfox/dnSpy | D4 | 568.131 |
-| P04 | SethDrake/dnSpy | D4 | 568.131 |
-| P04 | Lord-Ptolemy/dnSpy | D4 | 568.131 |
+| P04 | markfelt/dnSpy-Unity-mono | D4 | 4.393.066 |
+| P04 | sad-dev/dnSpy-Unity-mono | D4 | 4.393.066 |
+| P04 | ifSomeday/dnSpy-Unity-mono | D4 | 4.393.066 |
+| P04 | moayyaed/dnSpy-Unity-mono | D4 | 4.393.066 |
+| P04 | Momodecangshu/dnSpy-Unity-mono | D4 | 4.393.066 |
+| P04 | BallsMouth/dnSpy-Unity-mono | D4 | 4.393.066 |
+| P04 | CyberSys/dnSpy-Unity-mono | D4 | 4.393.066 |
+| P04 | charygao/dnSpy-Unity-mono | D4 | 4.393.066 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 9076 |
+| D4 | 9275 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
