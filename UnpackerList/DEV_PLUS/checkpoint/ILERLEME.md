@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 09:14:22** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.608 bayt) · HEAD: `fdcebc5`
+> Otomatik üretim: **11.12.2026 09:24:25** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.311 bayt) · HEAD: `0f1b678`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **20.619** (%29.1) |
-| Bekleyen (pending) | 50.039 |
+| Taranan (done) | **21.515** (%30.4) |
+| Bekleyen (pending) | 49.120 |
 | Başarısız (dl/tar) | 193 |
-| Taranan satır (sinyal) | **5.489.761.311** |
-| Taranan dosya | 31.655.923 |
-| Şu an koşan part | **P05** |
-| Son dalga | `[P05] dalga 37: inen=100/100 (dl:21s ex:23s tara:40s) | part-toplam: done=3626 empty=8 fail=66 | 4299s` |
+| Taranan satır (sinyal) | **5.520.105.524** |
+| Taranan dosya | 31.786.358 |
+| Şu an koşan part | **P06** |
+| Son dalga | `— (dalga henüz açılmadı)` |
 
 ## Part Tablosu (P01–P17)
 
@@ -24,8 +24,8 @@
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
-| P05 | 3626 | 919 | 393.761.797 | KOŞUYOR 🔄 |
-| P06 | 0 | 3107 | 0 | sırada ⏳ |
+| P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
+| P06 | 0 | 3107 | 0 | KOŞUYOR 🔄 |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P05 | geekonion/qiling | EMU | 114.482 |
-| P05 | JacobJohansen/qiling | EMU | 107.952 |
-| P05 | ghetto2199/qiling | EMU | 126.481 |
-| P05 | kong6001/qiling | EMU | 216.556 |
-| P05 | newhasaki/qiling | EMU | 216.556 |
-| P05 | dnangle/qiling | EMU | 216.556 |
-| P05 | nullableVoidPtr/qiling | EMU | 118.364 |
-| P05 | 1312069653/qiling | EMU | 230.067 |
+| P05 | spnow/PinDemonium | EMU | 105.625 |
+| P05 | orentol/php-eval-unpacker | EMU | 380 |
+| P05 | jimdi/php-eval-unpacker | EMU | 380 |
+| P05 | amohanta/undopack | EMU | 1.655 |
+| P05 | alvarofe/unpacking | EMU | 202 |
+| P05 | idkwim/unpacking | EMU | 202 |
+| P05 | wflk/unpacking | EMU | 202 |
+| P05 | johnjohnsp1/unpacking | EMU | 202 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,7 +60,7 @@
 | D4 | 10584 |
 | DET | 88 |
 | EAZ | 48 |
-| EMU | 742 |
+| EMU | 1638 |
 | ENG | 70 |
 | KPE | 289 |
 | NTR | 270 |
