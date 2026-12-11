@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 09:04:19** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.608 bayt) · HEAD: `0734c5a`
+> Otomatik üretim: **11.12.2026 09:14:22** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.608 bayt) · HEAD: `fdcebc5`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **19.847** (%28.0) |
-| Bekleyen (pending) | 50.839 |
-| Başarısız (dl/tar) | 166 |
-| Taranan satır (sinyal) | **5.436.055.835** |
-| Taranan dosya | 31.366.787 |
+| Taranan (done) | **20.619** (%29.1) |
+| Bekleyen (pending) | 50.039 |
+| Başarısız (dl/tar) | 193 |
+| Taranan satır (sinyal) | **5.489.761.311** |
+| Taranan dosya | 31.655.923 |
 | Şu an koşan part | **P05** |
-| Son dalga | `[P05] dalga 29: inen=100/100 (dl:9s ex:9s tara:73s) | part-toplam: done=2854 empty=7 fail=39 | 3686s` |
+| Son dalga | `[P05] dalga 37: inen=100/100 (dl:21s ex:23s tara:40s) | part-toplam: done=3626 empty=8 fail=66 | 4299s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -24,7 +24,7 @@
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
-| P05 | 2854 | 1719 | 340.056.321 | KOŞUYOR 🔄 |
+| P05 | 3626 | 919 | 393.761.797 | KOŞUYOR 🔄 |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P05 | mqcc08/mpress | KPE | 44.398 |
-| P05 | mareeha-malik/Mpress | KPE | 10.521 |
-| P05 | asma-aiouez/Mpress | KPE | 757 |
-| P05 | romeojulietthotel/upx | UPX | 202.306 |
-| P05 | shxuk/mpress | KPE | 9.377 |
-| P05 | jkclee123/mpress | KPE | 5.861 |
-| P05 | syscall0x80/MPress | KPE | 772 |
-| P05 | debabratakarfa/mpress | KPE | 3 |
+| P05 | geekonion/qiling | EMU | 114.482 |
+| P05 | JacobJohansen/qiling | EMU | 107.952 |
+| P05 | ghetto2199/qiling | EMU | 126.481 |
+| P05 | kong6001/qiling | EMU | 216.556 |
+| P05 | newhasaki/qiling | EMU | 216.556 |
+| P05 | dnangle/qiling | EMU | 216.556 |
+| P05 | nullableVoidPtr/qiling | EMU | 118.364 |
+| P05 | 1312069653/qiling | EMU | 230.067 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,9 +60,9 @@
 | D4 | 10584 |
 | DET | 88 |
 | EAZ | 48 |
-| EMU | 153 |
+| EMU | 742 |
 | ENG | 70 |
-| KPE | 106 |
+| KPE | 289 |
 | NTR | 270 |
 | SMA | 20 |
 | THM | 1024 |
