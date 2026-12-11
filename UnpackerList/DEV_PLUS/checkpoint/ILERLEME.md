@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 04:42:36** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `2bad880`
+> Otomatik üretim: **11.12.2026 04:52:39** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `c14080b`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **11.898** (%16.8) |
-| Bekleyen (pending) | 58.855 |
-| Başarısız (dl/tar) | 106 |
-| Taranan satır (sinyal) | **2.665.547.557** |
-| Taranan dosya | 16.083.886 |
+| Taranan (done) | **12.095** (%17.1) |
+| Bekleyen (pending) | 58.655 |
+| Başarısız (dl/tar) | 109 |
+| Taranan satır (sinyal) | **2.767.536.982** |
+| Taranan dosya | 16.669.554 |
 | Şu an koşan part | **P04** |
-| Son dalga | `[P04] dalga 2: inen=100/100 (dl:12s ex:20s tara:213s) | part-toplam: done=198 empty=1 fail=1 | 551s` |
+| Son dalga | `[P04] dalga 4: inen=98/100 (dl:14s ex:70s tara:370s) | part-toplam: done=395 empty=1 fail=4 | 1349s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -23,7 +23,7 @@
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
-| P04 | 198 | 5116 | 47.637.092 | KOŞUYOR 🔄 |
+| P04 | 395 | 4916 | 149.626.517 | KOŞUYOR 🔄 |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P04 | andywu188/De4DotGUI | D4 | 3.449 |
-| P04 | Disorden456/de4dot | D4 | 88.154 |
-| P04 | Infinity-Loops/de4dot | D4 | 88.154 |
-| P04 | LYingSiMon/de4dot | D4 | 88.154 |
-| P04 | orangetw/de4dot | D4 | 88.154 |
-| P04 | TGSAN/de4dot | D4 | 88.154 |
-| P04 | tonylu00/de4dotEx | D4 | 127.531 |
-| P04 | biorpg/de4dot-plus | D4 | 90.150 |
+| P04 | hesenPeppaGame/Dnspy | D4 | 649.741 |
+| P04 | r3dhun9/dnSpy-automate-pyclient | D4 | 11.904 |
+| P04 | MC874/dnspy | D4 | 279 |
+| P04 | rjhowe/dnspy | D4 | 27 |
+| P04 | 7DeeUp/dnspy-help | D4 | 26 |
+| P04 | 66hh/dnSpy-Unity-mono-unity2022.xx | D4 | 1.390.508 |
+| P04 | UTINKA/ILSpy | D4 | 219.141 |
+| P04 | little3388/Agile.NET-Deobfuscator | D4 | 968 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 5489 |
+| D4 | 5686 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
