@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 08:24:05** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.608 bayt) · HEAD: `9142d5a`
+> Otomatik üretim: **11.12.2026 08:34:08** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.608 bayt) · HEAD: `a2e1301`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **17.772** (%25.1) |
-| Bekleyen (pending) | 52.939 |
-| Başarısız (dl/tar) | 147 |
-| Taranan satır (sinyal) | **5.152.249.745** |
-| Taranan dosya | 30.620.134 |
+| Taranan (done) | **18.259** (%25.8) |
+| Bekleyen (pending) | 52.439 |
+| Başarısız (dl/tar) | 156 |
+| Taranan satır (sinyal) | **5.205.657.738** |
+| Taranan dosya | 30.766.080 |
 | Şu an koşan part | **P05** |
-| Son dalga | `[P05] dalga 8: inen=99/100 (dl:8s ex:10s tara:166s) | part-toplam: done=779 empty=1 fail=20 | 1247s` |
+| Son dalga | `[P05] dalga 13: inen=100/100 (dl:13s ex:10s tara:138s) | part-toplam: done=1266 empty=5 fail=29 | 1885s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -24,7 +24,7 @@
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
-| P05 | 779 | 3819 | 56.250.231 | KOŞUYOR 🔄 |
+| P05 | 1266 | 3319 | 109.658.224 | KOŞUYOR 🔄 |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P05 | rodioneg9/upx-fork-apple-oss-distributions-xnu | UPX | 2.121.252 |
-| P05 | xjzyy/upx | UPX | 238.428 |
-| P05 | ChangJiang0019/upx | UPX | 231.312 |
-| P05 | webj1011/upx | UPX | 234.360 |
-| P05 | Immortal-hacker/upx | UPX | 238.400 |
-| P05 | Bank4500/upx | UPX | 238.394 |
-| P05 | Mannix-3389/upx | UPX | 248.490 |
-| P05 | RakhithJK/upx | UPX | 225.434 |
+| P05 | fanshuxian/upx | UPX | 182.447 |
+| P05 | ANONYMOUSLGD/upx | UPX | 182.316 |
+| P05 | awx-dewey-du/upx | UPX | 181.978 |
+| P05 | tuannguyentpd/upx | UPX | 182.446 |
+| P05 | haibinml/upx | UPX | 225.890 |
+| P05 | hzjsea/upx | UPX | 3.656 |
+| P05 | xdu-chenrj/upx | UPX | 181.786 |
+| P05 | salhiabdelhamid/upx | UPX | 181.786 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -66,7 +66,7 @@
 | NTR | 270 |
 | SMA | 20 |
 | THM | 1024 |
-| UPX | 529 |
+| UPX | 1016 |
 | VMP | 2363 |
 
 ## Motora Entegre Edilen Yöntem Katmanları ( güncel )
