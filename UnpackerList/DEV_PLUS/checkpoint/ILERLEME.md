@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 09:44:35** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.311 bayt) · HEAD: `0c972b4`
+> Otomatik üretim: **11.12.2026 09:54:38** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.311 bayt) · HEAD: `4b699d3`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **23.295** (%32.9) |
-| Bekleyen (pending) | 47.320 |
-| Başarısız (dl/tar) | 211 |
-| Taranan satır (sinyal) | **5.618.019.850** |
-| Taranan dosya | 32.366.439 |
+| Taranan (done) | **23.794** (%33.6) |
+| Bekleyen (pending) | 46.820 |
+| Başarısız (dl/tar) | 212 |
+| Taranan satır (sinyal) | **5.719.949.149** |
+| Taranan dosya | 32.927.733 |
 | Şu an koşan part | **P06** |
-| Son dalga | `[P06] dalga 18: inen=100/100 (dl:6s ex:1s tara:1s) | part-toplam: done=1780 empty=2 fail=18 | 1358s` |
+| Son dalga | `[P06] dalga 23: inen=100/100 (dl:31s ex:49s tara:82s) | part-toplam: done=2279 empty=2 fail=19 | 1955s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -25,7 +25,7 @@
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
 | P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
-| P06 | 1780 | 1307 | 97.914.326 | KOŞUYOR 🔄 |
+| P06 | 2279 | 807 | 199.843.625 | KOŞUYOR 🔄 |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P06 | modianor/FRIDA-DEXDump | DRX | 554 |
-| P06 | Kasi/FRIDA-DEXDump | DRX | 376 |
-| P06 | HEADS43/FRIDA-DEXDump | DRX | 677 |
-| P06 | zhoumiCode/FRIDA-DEXDump | DRX | 677 |
-| P06 | witchan/FRIDA-DEXDump | DRX | 667 |
-| P06 | Qiaijueqing/FRIDA-DEXDump | DRX | 677 |
-| P06 | BestLemoon/FRIDA-DEXDump | DRX | 376 |
-| P06 | xiamulo/FRIDA-DEXDump | DRX | 155 |
+| P06 | niuxinghua/DexHunter | DRX | 753.139 |
+| P06 | phpan/DexHunter | DRX | 753.139 |
+| P06 | supernghia89/DexHunter | DRX | 753.139 |
+| P06 | brijeshssd/DexHunter | DRX | 753.139 |
+| P06 | fbb168git/DexHunter | DRX | 753.139 |
+| P06 | ohyeah521/DexHunter-1 | DRX | 753.139 |
+| P06 | fengjixuchui/android-unpacker | DRX | 1.154 |
+| P06 | rubysm/android-unpacker | DRX | 1.154 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,7 +60,7 @@
 | CFX | 2504 |
 | D4 | 10584 |
 | DET | 88 |
-| DRX | 1509 |
+| DRX | 2008 |
 | EAZ | 48 |
 | EMU | 1638 |
 | ENG | 70 |
