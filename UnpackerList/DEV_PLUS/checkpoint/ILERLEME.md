@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 04:22:29** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (373.596 bayt) · HEAD: `f245cee`
+> Otomatik üretim: **11.12.2026 04:32:32** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.499 bayt) · HEAD: `6e8c3d0`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **11.442** (%16.1) |
-| Bekleyen (pending) | 59.321 |
-| Başarısız (dl/tar) | 97 |
-| Taranan satır (sinyal) | **2.597.369.208** |
-| Taranan dosya | 15.748.335 |
-| Şu an koşan part | **P03** |
-| Son dalga | `[P03] dalga 28: inen=100/100 (dl:15s ex:59s tara:236s) | part-toplam: done=2794 empty=0 fail=6 | 9888s` |
+| Taranan (done) | **11.700** (%16.5) |
+| Bekleyen (pending) | 59.055 |
+| Başarısız (dl/tar) | 105 |
+| Taranan satır (sinyal) | **2.617.910.465** |
+| Taranan dosya | 15.867.558 |
+| Şu an koşan part | **P04** |
+| Son dalga | `— (dalga henüz açılmadı)` |
 
 ## Part Tablosu (P01–P17)
 
@@ -22,8 +22,8 @@
 |---|---|---|---|---|
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
-| P03 | 5033 | 266 | 2.390.469.239 | KOŞUYOR 🔄 |
-| P04 | 0 | 5316 | 0 | sırada ⏳ |
+| P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
+| P04 | 0 | 5316 | 0 | KOŞUYOR 🔄 |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P03 | cryzlasm/dnSpy | D4 | 544.580 |
-| P03 | joshreyn/dnSpy | D4 | 212.283 |
-| P03 | normanx/dnSpy | D4 | 327.878 |
-| P03 | pal301x/dnSpy | D4 | 404.937 |
-| P03 | ExiaHan/dnSpy | D4 | 568.131 |
-| P03 | kenwilcox/dnSpy | D4 | 217.673 |
-| P03 | cvexva/dnSpy | D4 | 191.019 |
-| P03 | ohayo2003/dnSpy | D4 | 404.940 |
+| P03 | ValorJL/stardew-valley-ilspy-mcp | D4 | 560.251 |
+| P03 | ChrisAkridge/ilspy-decompilation-to-fsharp-plugin | D4 | 1.172 |
+| P03 | 0x53A/ilspy-decompilation-to-fsharp-plugin | D4 | 1.167 |
+| P03 | sg-scale/ILSpy--v7.1 | D4 | 275.155 |
+| P03 | gopikrishna72/ILSpy--.NET-Dependency | D4 | 302.932 |
+| P03 | Rootjhon/UnityEditorILSpy | D4 | 5 |
+| P03 | jakobhellermann/ilspy-wasm-cache | D4 | 1.538 |
+| P03 | v-mohism/ILSpy_i | D4 | 221.152 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 5033 |
+| D4 | 5291 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
