@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 07:53:51** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `615e25e`
+> Otomatik üretim: **11.12.2026 08:03:55** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `a86db00`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **16.582** (%23.4) |
-| Bekleyen (pending) | 54.155 |
-| Başarısız (dl/tar) | 122 |
-| Taranan satır (sinyal) | **5.014.435.476** |
-| Taranan dosya | 29.938.675 |
-| Şu an koşan part | **P04** |
-| Son dalga | `[P04] dalga 49: inen=100/100 (dl:12s ex:86s tara:274s) | part-toplam: done=4882 empty=1 fail=17 | 11962s` |
+| Taranan (done) | **16.993** (%24.0) |
+| Bekleyen (pending) | 53.739 |
+| Başarısız (dl/tar) | 127 |
+| Taranan satır (sinyal) | **5.095.999.514** |
+| Taranan dosya | 30.452.814 |
+| Şu an koşan part | **P05** |
+| Son dalga | `— (dalga henüz açılmadı)` |
 
 ## Part Tablosu (P01–P17)
 
@@ -23,8 +23,8 @@
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
-| P04 | 4882 | 416 | 2.396.525.011 | KOŞUYOR 🔄 |
-| P05 | 0 | 4619 | 0 | sırada ⏳ |
+| P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
+| P05 | 0 | 4619 | 0 | KOŞUYOR 🔄 |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P04 | bravery9/dnSpy | D4 | 530.623 |
-| P04 | dothezz/dnSpy | D4 | 404.972 |
-| P04 | orzMaster/dnSpy | D4 | 520.858 |
-| P04 | huynguyenx/dnSpy | D4 | 543.410 |
-| P04 | Aserun/dnSpy | D4 | 544.332 |
-| P04 | cc8848/dnSpy | D4 | 543.522 |
-| P04 | fudmario/dnSpy | D4 | 405.048 |
-| P04 | s0try/dnSpy | D4 | 543.391 |
+| P04 | sg-scale/ILSpy--v9.1 | D4 | 311.194 |
+| P04 | wizardbeard/ilspy-decompilation-to-fsharp-plugin | D4 | 2.161 |
+| P04 | sg-scale/ILSpy--v5.0.2 | D4 | 219.890 |
+| P04 | SanaaHamel/ilspy-decompilation-to-fsharp-plugin | D4 | 1.167 |
+| P04 | HydAu/iLSpy | D4 | 112.367 |
+| P04 | madzohan/AvaloniaILSpy-utils | D4 | 311 |
+| P04 | hymccord/My.ILSpy.Plugins | D4 | 100 |
+| P04 | Rpinski/ILSpy-TestProjects | D4 | 1.442 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 10173 |
+| D4 | 10584 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
