@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 10:14:44** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.311 bayt) · HEAD: `908ba4d`
+> Otomatik üretim: **11.12.2026 10:24:47** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `6f02bcb`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **24.451** (%34.5) |
-| Bekleyen (pending) | 46.120 |
-| Başarısız (dl/tar) | 253 |
-| Taranan satır (sinyal) | **5.877.124.447** |
-| Taranan dosya | 33.852.930 |
-| Şu an koşan part | **P06** |
-| Son dalga | `[P06] dalga 30: inen=98/100 (dl:13s ex:5s tara:54s) | part-toplam: done=2936 empty=4 fail=60 | 3158s` |
+| Taranan (done) | **24.655** (%34.8) |
+| Bekleyen (pending) | 45.913 |
+| Başarısız (dl/tar) | 256 |
+| Taranan satır (sinyal) | **5.880.641.657** |
+| Taranan dosya | 33.880.906 |
+| Şu an koşan part | **P07** |
+| Son dalga | `[P07] dalga 1: inen=100/100 (dl:16s ex:11s tara:130s) | part-toplam: done=99 empty=0 fail=1 | 158s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -25,8 +25,8 @@
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
 | P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
-| P06 | 2936 | 107 | 357.018.923 | KOŞUYOR 🔄 |
-| P07 | 0 | 2633 | 0 | sırada ⏳ |
+| P06 | 3041 | 0 | 357.462.874 | TAMAM ✅ |
+| P07 | 99 | 2533 | 3.073.259 | KOŞUYOR 🔄 |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
 | P10 | 0 | 5194 | 0 | sırada ⏳ |
@@ -42,25 +42,25 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P06 | milahu/boxy-svg-crx-unpacked | ASR | 9.153 |
-| P06 | Lucia361/Asar.NET | ASR | 5.165 |
-| P06 | shalevy1/asar-unpackfile | ASR | 88 |
-| P06 | coders-vechai/Asar.NET | ASR | 322 |
-| P06 | vars1ty/asar-explorer | ASR | 171 |
-| P06 | xiaoxiaozhu5/asar-unpackfile | ASR | 88 |
-| P06 | Nakilon/crx_unpack | ASR | 513 |
-| P06 | xiaoxiaozhu5/asar-cpp | ASR | 18.858 |
+| P07 | vfishv/apktoolAndroid | DRX | 177.352 |
+| P07 | Llucs/Decode | DRX | 3.819 |
+| P07 | JoyelTheDev/JByteMod-ReForked | DRX | 66.585 |
+| P07 | Erich8200/Karl_Gerat_U_co | DRX | 519.011 |
+| P07 | Cristallin2006/ghidra-skill-for-dsh | DRX | 52.222 |
+| P07 | xiaokanghub/IDA-Android-unpack | DRX | 36 |
+| P07 | 790331/pe-reverse-analyzer | DRX | 14.781 |
+| P07 | keepLove/android-jiagu-plugin | DRX | 1.286 |
 
 ## Kategori Bazlı Tarama (done repo)
 
 | Kod | Kategori | Taranan |
 |---|---|---|
 | A3X | 22 |
-| ASR | 359 |
+| ASR | 464 |
 | CFX | 2504 |
 | D4 | 10584 |
 | DET | 88 |
-| DRX | 2577 |
+| DRX | 2676 |
 | EAZ | 48 |
 | EMU | 1638 |
 | ENG | 70 |
