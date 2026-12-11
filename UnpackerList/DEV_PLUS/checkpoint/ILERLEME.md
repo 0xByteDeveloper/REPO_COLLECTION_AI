@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 10:54:57** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `ed32280`
+> Otomatik üretim: **11.12.2026 11:05:00** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `8292cad`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **26.638** (%37.6) |
-| Bekleyen (pending) | 43.913 |
-| Başarısız (dl/tar) | 272 |
-| Taranan satır (sinyal) | **6.111.819.481** |
-| Taranan dosya | 35.210.381 |
+| Taranan (done) | **26.929** (%38.0) |
+| Bekleyen (pending) | 43.613 |
+| Başarısız (dl/tar) | 280 |
+| Taranan satır (sinyal) | **6.222.375.646** |
+| Taranan dosya | 35.863.435 |
 | Şu an koşan part | **P07** |
-| Son dalga | `[P07] dalga 21: inen=100/100 (dl:29s ex:54s tara:48s) | part-toplam: done=2082 empty=1 fail=17 | 2164s` |
+| Son dalga | `[P07] dalga 24: inen=97/100 (dl:23s ex:16s tara:106s) | part-toplam: done=2373 empty=2 fail=25 | 2756s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -26,7 +26,7 @@
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
 | P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
 | P06 | 3041 | 0 | 357.462.874 | TAMAM ✅ |
-| P07 | 2082 | 533 | 234.251.083 | KOŞUYOR 🔄 |
+| P07 | 2373 | 233 | 344.807.248 | KOŞUYOR 🔄 |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
 | P10 | 0 | 5194 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P07 | hohjgdhsj/DexHunter | DRX | 753.139 |
-| P07 | hrdzkj/DexHunter | DRX | 753.139 |
-| P07 | hazmad/android-unpacker | DRX | 996 |
-| P07 | 58563528/android-unpacker | DRX | 1.157 |
-| P07 | oujunke/android-unpacker | DRX | 996 |
-| P07 | yangjiu/android-unpacker | DRX | 996 |
-| P07 | beihaiguaishou/android-unpacker | DRX | 996 |
-| P07 | tpakis/android-unpacker | DRX | 996 |
+| P07 | Promastergame/mega-analyzer | DRX | 1.613.560 |
+| P07 | iKeramat/apktool-apksigner | DRX | 52 |
+| P07 | Darlynuct/App-desarmada-con-APKTool | DRX | 3 |
+| P07 | kyrb2000/Apktool | DRX | 9.384 |
+| P07 | zenyoshi8/APKTool | DRX | 36 |
+| P07 | Asyoulike13/apktool | DRX | 23.101 |
+| P07 | cihuuy/Apktool | DRX | 15 |
+| P07 | Byt3Gu4rd14n5/Apktool | DRX | 20.505 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,7 +60,7 @@
 | CFX | 2504 |
 | D4 | 10584 |
 | DET | 88 |
-| DRX | 4659 |
+| DRX | 4950 |
 | EAZ | 48 |
 | EMU | 1638 |
 | ENG | 70 |
