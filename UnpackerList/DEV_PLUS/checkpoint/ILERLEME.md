@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 10:24:47** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `6f02bcb`
+> Otomatik üretim: **11.12.2026 10:34:51** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `4f67611`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **24.655** (%34.8) |
-| Bekleyen (pending) | 45.913 |
-| Başarısız (dl/tar) | 256 |
-| Taranan satır (sinyal) | **5.880.641.657** |
-| Taranan dosya | 33.880.906 |
+| Taranan (done) | **24.849** (%35.1) |
+| Bekleyen (pending) | 45.713 |
+| Başarısız (dl/tar) | 261 |
+| Taranan satır (sinyal) | **5.893.879.565** |
+| Taranan dosya | 33.974.753 |
 | Şu an koşan part | **P07** |
-| Son dalga | `[P07] dalga 1: inen=100/100 (dl:16s ex:11s tara:130s) | part-toplam: done=99 empty=0 fail=1 | 158s` |
+| Son dalga | `[P07] dalga 3: inen=95/100 (dl:20s ex:13s tara:104s) | part-toplam: done=293 empty=1 fail=6 | 668s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -26,7 +26,7 @@
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
 | P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
 | P06 | 3041 | 0 | 357.462.874 | TAMAM ✅ |
-| P07 | 99 | 2533 | 3.073.259 | KOŞUYOR 🔄 |
+| P07 | 293 | 2333 | 16.311.167 | KOŞUYOR 🔄 |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
 | P10 | 0 | 5194 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P07 | vfishv/apktoolAndroid | DRX | 177.352 |
-| P07 | Llucs/Decode | DRX | 3.819 |
-| P07 | JoyelTheDev/JByteMod-ReForked | DRX | 66.585 |
-| P07 | Erich8200/Karl_Gerat_U_co | DRX | 519.011 |
-| P07 | Cristallin2006/ghidra-skill-for-dsh | DRX | 52.222 |
-| P07 | xiaokanghub/IDA-Android-unpack | DRX | 36 |
-| P07 | 790331/pe-reverse-analyzer | DRX | 14.781 |
-| P07 | keepLove/android-jiagu-plugin | DRX | 1.286 |
+| P07 | izvoranumarius/apkspy | DRX | 471.728 |
+| P07 | georgeJzzz/BlackDex | DRX | 117.554 |
+| P07 | zzy0302/BlackDex | DRX | 25.161 |
+| P07 | wuxianai/BlackDex | DRX | 117.452 |
+| P07 | codecat007/BlackDex | DRX | 24.706 |
+| P07 | ele7enxxh/BlackDex | DRX | 25.655 |
+| P07 | E-TVer/BlackDex | DRX | 22.346 |
+| P07 | lichthis/BlackDex | DRX | 117.554 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,7 +60,7 @@
 | CFX | 2504 |
 | D4 | 10584 |
 | DET | 88 |
-| DRX | 2676 |
+| DRX | 2870 |
 | EAZ | 48 |
 | EMU | 1638 |
 | ENG | 70 |
