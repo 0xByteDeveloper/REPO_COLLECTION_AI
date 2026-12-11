@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 06:13:09** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `1a639d7`
+> Otomatik üretim: **11.12.2026 06:23:13** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `9a81dc4`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **14.887** (%21.0) |
-| Bekleyen (pending) | 55.855 |
+| Taranan (done) | **15.087** (%21.3) |
+| Bekleyen (pending) | 55.655 |
 | Başarısız (dl/tar) | 117 |
-| Taranan satır (sinyal) | **3.800.208.565** |
-| Taranan dosya | 22.546.243 |
+| Taranan satır (sinyal) | **3.976.563.877** |
+| Taranan dosya | 23.459.784 |
 | Şu an koşan part | **P04** |
-| Son dalga | `[P04] dalga 32: inen=100/100 (dl:27s ex:112s tara:249s) | part-toplam: done=3187 empty=1 fail=12 | 6111s` |
+| Son dalga | `[P04] dalga 34: inen=100/100 (dl:27s ex:116s tara:255s) | part-toplam: done=3387 empty=1 fail=12 | 6785s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -23,7 +23,7 @@
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
-| P04 | 3187 | 2116 | 1.182.298.100 | KOŞUYOR 🔄 |
+| P04 | 3387 | 1916 | 1.358.653.412 | KOŞUYOR 🔄 |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P04 | saurabhh333/dnSpy | D4 | 568.131 |
-| P04 | mahdi-313-ir/dnSpy | D4 | 568.131 |
-| P04 | billpeace/dnSpy | D4 | 569.953 |
-| P04 | condidentqwq/dnSpy | D4 | 568.131 |
-| P04 | oliveirajso/dnSpy | D4 | 568.131 |
-| P04 | usaroma/dnSpy | D4 | 569.963 |
-| P04 | MateuszKosek/dnSpy | D4 | 568.131 |
-| P04 | JackieZheng/dnSpy | D4 | 568.131 |
+| P04 | danzee1/dnspy | D4 | 143.515 |
+| P04 | ntzwq/dnSpy_dnSpy | D4 | 568.131 |
+| P04 | gmh5225/Unity-dnSpy-Unity-mono | D4 | 4.392.372 |
+| P04 | hymccord/dnSpy.Images | D4 | 26 |
+| P04 | really-need-an-api-key/dnSpy.Images | D4 | 269 |
+| P04 | ysplovewzj/dnSpy.Images | D4 | 269 |
+| P04 | stuarthillary/dnSpy.Images | D4 | 269 |
+| P04 | Obfuscators-2021/dnSpy.Images | D4 | 269 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 8478 |
+| D4 | 8678 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
