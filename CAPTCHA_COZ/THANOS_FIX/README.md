@@ -209,6 +209,16 @@ abuse; solving them may violate the ToS of target sites and, in some
 jurisdictions, computer-misuse law. Use it on systems you own or have
 written authorization to test.
 
+## 100K-analysis merge (2026-12-11)
+
+`analysis_100k/` carries the measured evidence of the HARDCORE_EAT
+100,000-repo census (99,642 live · 2.04 G lines · 87.9 GB code · 0 API
+points): architecture distribution (preprocess 44% → segmentation 29% →
+OCR chain), OCR engine ranking (onnx 2,193 > tesseract 896 > dddd 190),
+top-repo leaderboard, a 712-line algorithm catalog and 131 attributed
+solver snippets (119 Python + 12 JS). Deep dive: `analysis_100k/MERGE_100K.md`.
+The remaining 869K-repo sweep is running; results land in `analysis_869k/`.
+
 ## License
 
 MIT
