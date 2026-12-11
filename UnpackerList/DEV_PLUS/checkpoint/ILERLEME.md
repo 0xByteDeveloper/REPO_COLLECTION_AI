@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 09:54:38** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.311 bayt) · HEAD: `4b699d3`
+> Otomatik üretim: **11.12.2026 10:04:41** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.311 bayt) · HEAD: `0fa89e7`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **23.794** (%33.6) |
-| Bekleyen (pending) | 46.820 |
+| Taranan (done) | **24.094** (%34.0) |
+| Bekleyen (pending) | 46.520 |
 | Başarısız (dl/tar) | 212 |
-| Taranan satır (sinyal) | **5.719.949.149** |
-| Taranan dosya | 32.927.733 |
+| Taranan satır (sinyal) | **5.855.657.043** |
+| Taranan dosya | 33.723.797 |
 | Şu an koşan part | **P06** |
-| Son dalga | `[P06] dalga 23: inen=100/100 (dl:31s ex:49s tara:82s) | part-toplam: done=2279 empty=2 fail=19 | 1955s` |
+| Son dalga | `[P06] dalga 26: inen=100/100 (dl:32s ex:71s tara:65s) | part-toplam: done=2579 empty=2 fail=19 | 2514s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -25,7 +25,7 @@
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
 | P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
-| P06 | 2279 | 807 | 199.843.625 | KOŞUYOR 🔄 |
+| P06 | 2579 | 507 | 335.551.519 | KOŞUYOR 🔄 |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P06 | niuxinghua/DexHunter | DRX | 753.139 |
-| P06 | phpan/DexHunter | DRX | 753.139 |
-| P06 | supernghia89/DexHunter | DRX | 753.139 |
-| P06 | brijeshssd/DexHunter | DRX | 753.139 |
-| P06 | fbb168git/DexHunter | DRX | 753.139 |
-| P06 | ohyeah521/DexHunter-1 | DRX | 753.139 |
-| P06 | fengjixuchui/android-unpacker | DRX | 1.154 |
-| P06 | rubysm/android-unpacker | DRX | 1.154 |
+| P06 | melbshark/dex2jar | DRX | 32.339 |
+| P06 | subwire/jadx-mcp-server | DRX | 1.087 |
+| P06 | erlhermit/DexHunter | DRX | 753.139 |
+| P06 | Xuan171/ictf2025-weird-app-reversing-writeup | DRX | 86 |
+| P06 | 0xr0ot/android-unpacker | DRX | 626 |
+| P06 | ifa6/android-unpacker | DRX | 626 |
+| P06 | f0restw0w/android-unpacker | DRX | 626 |
+| P06 | obaby/android-unpacker | DRX | 662 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,7 +60,7 @@
 | CFX | 2504 |
 | D4 | 10584 |
 | DET | 88 |
-| DRX | 2008 |
+| DRX | 2308 |
 | EAZ | 48 |
 | EMU | 1638 |
 | ENG | 70 |
