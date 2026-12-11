@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 09:34:30** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.311 bayt) · HEAD: `64fcfa0`
+> Otomatik üretim: **11.12.2026 09:44:35** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.311 bayt) · HEAD: `0c972b4`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **22.010** (%31.1) |
-| Bekleyen (pending) | 48.620 |
-| Başarısız (dl/tar) | 197 |
-| Taranan satır (sinyal) | **5.539.435.954** |
-| Taranan dosya | 31.883.320 |
+| Taranan (done) | **23.295** (%32.9) |
+| Bekleyen (pending) | 47.320 |
+| Başarısız (dl/tar) | 211 |
+| Taranan satır (sinyal) | **5.618.019.850** |
+| Taranan dosya | 32.366.439 |
 | Şu an koşan part | **P06** |
-| Son dalga | `[P06] dalga 5: inen=100/100 (dl:12s ex:9s tara:34s) | part-toplam: done=495 empty=1 fail=4 | 733s` |
+| Son dalga | `[P06] dalga 18: inen=100/100 (dl:6s ex:1s tara:1s) | part-toplam: done=1780 empty=2 fail=18 | 1358s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -25,7 +25,7 @@
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
 | P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
-| P06 | 495 | 2607 | 19.330.430 | KOŞUYOR 🔄 |
+| P06 | 1780 | 1307 | 97.914.326 | KOŞUYOR 🔄 |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
@@ -42,25 +42,25 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P06 | A-dying-ape/frida-dexdump | DRX | 4.482 |
-| P06 | ScriptIdiot/frida-dexdump | DRX | 4.482 |
-| P06 | Sec-Fork/frida-dexdump | DRX | 4.482 |
-| P06 | chased9166/frida-dexdump | DRX | 4.482 |
-| P06 | Tr4cck/frida-dexdump | DRX | 4.482 |
-| P06 | renellen1/frida-dexdump | DRX | 4.482 |
-| P06 | apiter/frida-dexdump | DRX | 4.482 |
-| P06 | FlyPhantomFly/frida-dexdump | DRX | 4.482 |
+| P06 | modianor/FRIDA-DEXDump | DRX | 554 |
+| P06 | Kasi/FRIDA-DEXDump | DRX | 376 |
+| P06 | HEADS43/FRIDA-DEXDump | DRX | 677 |
+| P06 | zhoumiCode/FRIDA-DEXDump | DRX | 677 |
+| P06 | witchan/FRIDA-DEXDump | DRX | 667 |
+| P06 | Qiaijueqing/FRIDA-DEXDump | DRX | 677 |
+| P06 | BestLemoon/FRIDA-DEXDump | DRX | 376 |
+| P06 | xiamulo/FRIDA-DEXDump | DRX | 155 |
 
 ## Kategori Bazlı Tarama (done repo)
 
 | Kod | Kategori | Taranan |
 |---|---|---|
 | A3X | 22 |
-| ASR | 186 |
+| ASR | 271 |
 | CFX | 2504 |
 | D4 | 10584 |
 | DET | 88 |
-| DRX | 309 |
+| DRX | 1509 |
 | EAZ | 48 |
 | EMU | 1638 |
 | ENG | 70 |
