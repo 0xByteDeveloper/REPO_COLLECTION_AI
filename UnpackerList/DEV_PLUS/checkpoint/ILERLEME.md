@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 08:03:55** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `a86db00`
+> Otomatik üretim: **11.12.2026 08:13:58** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.608 bayt) · HEAD: `9371660`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **16.993** (%24.0) |
-| Bekleyen (pending) | 53.739 |
-| Başarısız (dl/tar) | 127 |
-| Taranan satır (sinyal) | **5.095.999.514** |
-| Taranan dosya | 30.452.814 |
+| Taranan (done) | **17.289** (%24.4) |
+| Bekleyen (pending) | 53.439 |
+| Başarısız (dl/tar) | 131 |
+| Taranan satır (sinyal) | **5.113.482.950** |
+| Taranan dosya | 30.507.083 |
 | Şu an koşan part | **P05** |
-| Son dalga | `— (dalga henüz açılmadı)` |
+| Son dalga | `[P05] dalga 3: inen=98/100 (dl:14s ex:7s tara:167s) | part-toplam: done=296 empty=0 fail=4 | 633s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -24,7 +24,7 @@
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
-| P05 | 0 | 4619 | 0 | KOŞUYOR 🔄 |
+| P05 | 296 | 4319 | 17.483.436 | KOŞUYOR 🔄 |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P04 | sg-scale/ILSpy--v9.1 | D4 | 311.194 |
-| P04 | wizardbeard/ilspy-decompilation-to-fsharp-plugin | D4 | 2.161 |
-| P04 | sg-scale/ILSpy--v5.0.2 | D4 | 219.890 |
-| P04 | SanaaHamel/ilspy-decompilation-to-fsharp-plugin | D4 | 1.167 |
-| P04 | HydAu/iLSpy | D4 | 112.367 |
-| P04 | madzohan/AvaloniaILSpy-utils | D4 | 311 |
-| P04 | hymccord/My.ILSpy.Plugins | D4 | 100 |
-| P04 | Rpinski/ILSpy-TestProjects | D4 | 1.442 |
+| P05 | jlfaguiar/UPX-VII-Engenharia-de-Software | UPX | 27.220 |
+| P05 | SafariBookingsHub/upx | UPX | 200.928 |
+| P05 | Maxwell-Wang/upx | UPX | 201.211 |
+| P05 | pa-0/upx | UPX | 223.343 |
+| P05 | mayhemheroes/upx | UPX | 239.921 |
+| P05 | xuenixiang/upx | UPX | 182.316 |
+| P05 | sssskkkkyyyy/upx | UPX | 223.993 |
+| P05 | larih-m-garcia/meu-lixo-upx-iv | UPX | 14.919 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,10 +60,13 @@
 | D4 | 10584 |
 | DET | 88 |
 | EAZ | 48 |
+| EMU | 68 |
 | ENG | 70 |
+| KPE | 65 |
 | NTR | 270 |
 | SMA | 20 |
 | THM | 1024 |
+| UPX | 163 |
 | VMP | 2363 |
 
 ## Motora Entegre Edilen Yöntem Katmanları ( güncel )
