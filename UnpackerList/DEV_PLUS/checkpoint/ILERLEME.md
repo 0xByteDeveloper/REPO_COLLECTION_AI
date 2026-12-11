@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 08:54:14** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.608 bayt) · HEAD: `3e4c6fd`
+> Otomatik üretim: **11.12.2026 09:04:19** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.608 bayt) · HEAD: `0734c5a`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **19.151** (%27.0) |
-| Bekleyen (pending) | 51.539 |
-| Başarısız (dl/tar) | 163 |
-| Taranan satır (sinyal) | **5.345.001.050** |
-| Taranan dosya | 31.131.881 |
+| Taranan (done) | **19.847** (%28.0) |
+| Bekleyen (pending) | 50.839 |
+| Başarısız (dl/tar) | 166 |
+| Taranan satır (sinyal) | **5.436.055.835** |
+| Taranan dosya | 31.366.787 |
 | Şu an koşan part | **P05** |
-| Son dalga | `[P05] dalga 22: inen=100/100 (dl:7s ex:7s tara:58s) | part-toplam: done=2158 empty=6 fail=36 | 3068s` |
+| Son dalga | `[P05] dalga 29: inen=100/100 (dl:9s ex:9s tara:73s) | part-toplam: done=2854 empty=7 fail=39 | 3686s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -24,7 +24,7 @@
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
-| P05 | 2158 | 2419 | 249.001.536 | KOŞUYOR 🔄 |
+| P05 | 2854 | 1719 | 340.056.321 | KOŞUYOR 🔄 |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P05 | Ishaanahuja7/upx | UPX | 187.605 |
-| P05 | cxplay/upx | UPX | 3.607 |
-| P05 | afwu/upx | UPX | 181.080 |
-| P05 | Zebar26/upx | UPX | 180.882 |
-| P05 | zhouruisong/upx | UPX | 182.102 |
-| P05 | rezaduty/upx | UPX | 181.683 |
-| P05 | sec-js/upx | UPX | 182.102 |
-| P05 | mutabix/upx | UPX | 181.683 |
+| P05 | mqcc08/mpress | KPE | 44.398 |
+| P05 | mareeha-malik/Mpress | KPE | 10.521 |
+| P05 | asma-aiouez/Mpress | KPE | 757 |
+| P05 | romeojulietthotel/upx | UPX | 202.306 |
+| P05 | shxuk/mpress | KPE | 9.377 |
+| P05 | jkclee123/mpress | KPE | 5.861 |
+| P05 | syscall0x80/MPress | KPE | 772 |
+| P05 | debabratakarfa/mpress | KPE | 3 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -62,11 +62,11 @@
 | EAZ | 48 |
 | EMU | 153 |
 | ENG | 70 |
-| KPE | 97 |
+| KPE | 106 |
 | NTR | 270 |
 | SMA | 20 |
 | THM | 1024 |
-| UPX | 1908 |
+| UPX | 2595 |
 | VMP | 2363 |
 
 ## Motora Entegre Edilen Yöntem Katmanları ( güncel )
