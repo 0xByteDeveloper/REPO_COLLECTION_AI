@@ -58,12 +58,12 @@ GM_SRC := src/gm_crypto.cpp src/up_gm_formats.cpp src/up_gm_formats2.cpp src/up_
 # (APH_SRC yukarıda tanımlı — analyzer/hardcore bu modülleri çağırır)
 APH_UP_SRC := src/up_crypt.cpp
 
-thanos_up: $(SRC) $(UP_SRC) $(GM_SRC) $(INC_ASSETS)
+thanos_up: $(SRC) src/*.hpp src/*.inc $(UP_SRC) $(GM_SRC) $(INC_ASSETS)
 	$(CXX) $(CXXFLAGS) $(filter-out src/main.cpp,$(SRC)) $(APH_SRC) $(APH_UP_SRC) $(GM_SRC) \
 		src/up_algo.cpp src/up_upx_pe.cpp src/up_upx_elf.cpp \
 		src/up_formats.cpp src/up_engine.cpp src/up_main.cpp -o thanos_up $(LDFLAGS)
 
-thanos_up.exe: $(SRC) $(UP_SRC) $(GM_SRC) $(INC_ASSETS)
+thanos_up.exe: $(SRC) src/*.hpp src/*.inc $(UP_SRC) $(GM_SRC) $(INC_ASSETS)
 	$(CXXWIN) $(CXXFLAGS) $(filter-out src/main.cpp,$(SRC)) $(APH_SRC) $(APH_UP_SRC) $(GM_SRC) \
 		src/up_algo.cpp src/up_upx_pe.cpp src/up_upx_elf.cpp \
 		src/up_formats.cpp src/up_engine.cpp src/up_main.cpp -o thanos_up.exe -lws2_32 -static
