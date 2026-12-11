@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 10:44:54** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `c2a2d6f`
+> Otomatik üretim: **11.12.2026 10:54:57** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `ed32280`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **26.338** (%37.2) |
-| Bekleyen (pending) | 44.213 |
+| Taranan (done) | **26.638** (%37.6) |
+| Bekleyen (pending) | 43.913 |
 | Başarısız (dl/tar) | 272 |
-| Taranan satır (sinyal) | **5.996.271.741** |
-| Taranan dosya | 34.553.661 |
+| Taranan satır (sinyal) | **6.111.819.481** |
+| Taranan dosya | 35.210.381 |
 | Şu an koşan part | **P07** |
-| Son dalga | `[P07] dalga 18: inen=100/100 (dl:12s ex:10s tara:88s) | part-toplam: done=1782 empty=1 fail=17 | 1699s` |
+| Son dalga | `[P07] dalga 21: inen=100/100 (dl:29s ex:54s tara:48s) | part-toplam: done=2082 empty=1 fail=17 | 2164s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -26,7 +26,7 @@
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
 | P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
 | P06 | 3041 | 0 | 357.462.874 | TAMAM ✅ |
-| P07 | 1782 | 833 | 118.703.343 | KOŞUYOR 🔄 |
+| P07 | 2082 | 533 | 234.251.083 | KOŞUYOR 🔄 |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
 | P10 | 0 | 5194 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P07 | Yigods/DexHunter | DRX | 753.139 |
-| P07 | uni7corn/frida_dex_dump | DRX | 2.601 |
-| P07 | jsyzjhj/unpacker | DRX | 546.451 |
-| P07 | ggwei007/unpacker | DRX | 546.451 |
-| P07 | mfy0706/FART | DRX | 37.718 |
-| P07 | xiihaha/FART | DRX | 37.718 |
-| P07 | LoveDoLove-Forked-Projects/frida_fart | DRX | 1.331 |
-| P07 | axhlzy/frida_fart | DRX | 1.331 |
+| P07 | hohjgdhsj/DexHunter | DRX | 753.139 |
+| P07 | hrdzkj/DexHunter | DRX | 753.139 |
+| P07 | hazmad/android-unpacker | DRX | 996 |
+| P07 | 58563528/android-unpacker | DRX | 1.157 |
+| P07 | oujunke/android-unpacker | DRX | 996 |
+| P07 | yangjiu/android-unpacker | DRX | 996 |
+| P07 | beihaiguaishou/android-unpacker | DRX | 996 |
+| P07 | tpakis/android-unpacker | DRX | 996 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,7 +60,7 @@
 | CFX | 2504 |
 | D4 | 10584 |
 | DET | 88 |
-| DRX | 4359 |
+| DRX | 4659 |
 | EAZ | 48 |
 | EMU | 1638 |
 | ENG | 70 |
