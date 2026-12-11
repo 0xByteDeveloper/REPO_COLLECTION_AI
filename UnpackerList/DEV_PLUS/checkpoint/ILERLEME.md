@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 04:52:39** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `c14080b`
+> Otomatik üretim: **11.12.2026 05:02:42** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (374.500 bayt) · HEAD: `61a307a`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **12.095** (%17.1) |
-| Bekleyen (pending) | 58.655 |
-| Başarısız (dl/tar) | 109 |
-| Taranan satır (sinyal) | **2.767.536.982** |
-| Taranan dosya | 16.669.554 |
+| Taranan (done) | **13.389** (%18.9) |
+| Bekleyen (pending) | 57.355 |
+| Başarısız (dl/tar) | 115 |
+| Taranan satır (sinyal) | **2.880.495.539** |
+| Taranan dosya | 17.258.321 |
 | Şu an koşan part | **P04** |
-| Son dalga | `[P04] dalga 4: inen=98/100 (dl:14s ex:70s tara:370s) | part-toplam: done=395 empty=1 fail=4 | 1349s` |
+| Son dalga | `[P04] dalga 17: inen=100/100 (dl:9s ex:10s tara:25s) | part-toplam: done=1689 empty=1 fail=10 | 1987s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -23,7 +23,7 @@
 | P01 | 3567 | 0 | 111.157.766 | TAMAM ✅ |
 | P02 | 2842 | 0 | 95.742.203 | TAMAM ✅ |
 | P03 | 5291 | 0 | 2.411.010.496 | TAMAM ✅ |
-| P04 | 395 | 4916 | 149.626.517 | KOŞUYOR 🔄 |
+| P04 | 1689 | 3616 | 262.585.074 | KOŞUYOR 🔄 |
 | P05 | 0 | 4619 | 0 | sırada ⏳ |
 | P06 | 0 | 3107 | 0 | sırada ⏳ |
 | P07 | 0 | 2633 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P04 | hesenPeppaGame/Dnspy | D4 | 649.741 |
-| P04 | r3dhun9/dnSpy-automate-pyclient | D4 | 11.904 |
-| P04 | MC874/dnspy | D4 | 279 |
-| P04 | rjhowe/dnspy | D4 | 27 |
-| P04 | 7DeeUp/dnspy-help | D4 | 26 |
-| P04 | 66hh/dnSpy-Unity-mono-unity2022.xx | D4 | 1.390.508 |
-| P04 | UTINKA/ILSpy | D4 | 219.141 |
-| P04 | little3388/Agile.NET-Deobfuscator | D4 | 968 |
+| P04 | changshaoqing/de4dot | D4 | 83.512 |
+| P04 | lexluga/de4dot | D4 | 89.041 |
+| P04 | Y-Strive/de4dot | D4 | 87.600 |
+| P04 | microyell/de4dot | D4 | 87.785 |
+| P04 | isemantics/de4dot | D4 | 89.070 |
+| P04 | adsioj/de4dot | D4 | 89.070 |
+| P04 | rp88imxo/de4dot | D4 | 89.070 |
+| P04 | glorycoder/de4dot | D4 | 94.517 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -57,7 +57,7 @@
 |---|---|---|
 | A3X | 22 |
 | CFX | 2504 |
-| D4 | 5686 |
+| D4 | 6980 |
 | DET | 88 |
 | EAZ | 48 |
 | ENG | 70 |
