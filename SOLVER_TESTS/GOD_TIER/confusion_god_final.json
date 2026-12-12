@@ -1,0 +1,108 @@
+{
+ "set": "held-out seed 2027",
+ "config": "mbr_topk3 (dev-fit weights)",
+ "n": 300,
+ "n_wrong": 91,
+ "exact_pct": 69.67,
+ "top_confusions": [
+  {
+   "true": "0",
+   "pred": "o",
+   "n": 39
+  },
+  {
+   "true": "l",
+   "pred": "i",
+   "n": 5
+  },
+  {
+   "true": "2",
+   "pred": "z",
+   "n": 3
+  },
+  {
+   "true": "s",
+   "pred": "5",
+   "n": 3
+  },
+  {
+   "true": "j",
+   "pred": "i",
+   "n": 2
+  },
+  {
+   "true": "g",
+   "pred": "9",
+   "n": 2
+  },
+  {
+   "true": "7",
+   "pred": "l",
+   "n": 1
+  },
+  {
+   "true": "8",
+   "pred": "s",
+   "n": 1
+  },
+  {
+   "true": "m",
+   "pred": "r",
+   "n": 1
+  },
+  {
+   "true": "q",
+   "pred": "g",
+   "n": 1
+  },
+  {
+   "true": "l",
+   "pred": "u",
+   "n": 1
+  },
+  {
+   "true": "m",
+   "pred": "n",
+   "n": 1
+  },
+  {
+   "true": "d",
+   "pred": "g",
+   "n": 1
+  },
+  {
+   "true": "y",
+   "pred": "v",
+   "n": 1
+  },
+  {
+   "true": "c",
+   "pred": "d",
+   "n": 1
+  }
+ ],
+ "length_mismatch": [
+  {
+   "label_len": 6,
+   "pred_len": 5,
+   "n": 25
+  },
+  {
+   "label_len": 4,
+   "pred_len": 3,
+   "n": 6
+  },
+  {
+   "label_len": 6,
+   "pred_len": 4,
+   "n": 1
+  }
+ ],
+ "wrong_by_style": {
+  "s1_basic": 13,
+  "s2_noise": 20,
+  "s3_warp": 19,
+  "s4_lines": 9,
+  "s5_doodle": 30
+ }
+}
