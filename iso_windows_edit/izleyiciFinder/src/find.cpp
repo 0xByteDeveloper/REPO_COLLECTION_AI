@@ -326,19 +326,35 @@ void find_appx(const std::shared_ptr<SystemSnapshot>& snap, Result& r) {
         tally(r, f);
     }
     // süreç bulucusu (derin analiz: taskkill hedefleri)
+    // x15 KRİTİK KALKAN (v1.5.1 — VM kazasının kök nedeni buradaydı):
+    //   iz_deep.py madenciliği db.processes'e svchost.exe, dwm.exe, MsMpEng.exe,
+    //   TrustedInstaller.exe gibi sistem süreçlerini sokabiliyordu; süreç ağa
+    //   bağlı görününce KAN_EMİCİ sayılıp taskkill üretiliyor, kapatan
+    //   --uygula da kesiyordu → tüm svchostlar öldü → 0xEF mavi ekran.
+    //   Çözüm: POZİTİF GÜVENLİK — taskkill YALNIZ vetted izinli listeden;
+    //   kritik/sistem süreçleri DOKUNMA bulgusu (yanlış suçlama yok, 0xEF yok).
     for (auto& j : db.processes) {
         std::string name = j->get_str("name");
-        // süreç anlık görüntüsü yok — bağlantılardan dolayımdan bakılır;
-        // bilgi amaçlı: kapatma planına girer
         Finding f;
         f.module = "süreç"; f.id = "proc:" + name;
         f.title = name;
         f.source = "derin analiz";
         f.verdict = Verdict::BILGI;
         f.severity = 3;
-        f.detail = "topluluk tespiti — çalışıyorsa kapatma adayı";
         f.why = j->get_str("risk");
+        if (kalkan::yasakli(name)) {
+            f.detail = std::string("DOKUNMA — KRİTİK KALKAN: ") + kalkan::kategori(name) +
+                       " süreci, taskkill listesine ASLA girmez (" + kalkan::neden(name) + ")";
+            tally(r, f);
+            continue;
+        }
+        if (!kalkan::izinli(name)) {
+            f.detail = "DOKUNMA — vetted izinli listede değil (yanlış suçlama yok)";
+            tally(r, f);
+            continue;
+        }
         f.fix = "taskkill /f /im \"" + name + "\"";
+        f.detail = "vetted izinli hedef — çalışıyorsa kapatma adayı";
         // yalnızca ağ bağlantısında görünenler kan emici sayılır
         for (auto& c : snap->connections())
             if (util::iequals(c.process, name)) {

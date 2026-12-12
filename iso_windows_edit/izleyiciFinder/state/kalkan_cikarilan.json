@@ -1,0 +1,3630 @@
+{
+ "tarih": "2026-12-12",
+ "arac": "db_kalkan.py (x15 KRİTİK KALKAN)",
+ "kaynak": "data/izleyici_db.json",
+ "toplam_once": 335,
+ "kalan_vetted": 6,
+ "cikarilan": 329,
+ "kritik_sayi": 21,
+ "cikarilan_liste": [
+  {
+   "name": "crossdeviceresume.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "crossdeviceresume.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "msmpeng.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "msmpeng.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "msedgewebview2.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "msedgewebview2.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "gamebarpresencewriter.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "gamebarpresencewriter.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "trustedinstaller.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "trustedinstaller.exe",
+    "risk": "derin analiz: 5 repo öldürüyor",
+    "deep": true,
+    "repos": 5
+   }
+  },
+  {
+   "name": "photos.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "photos.exe",
+    "risk": "derin analiz: 3 repo öldürüyor",
+    "deep": true,
+    "repos": 3
+   }
+  },
+  {
+   "name": "notepad.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "notepad.exe",
+    "risk": "derin analiz: 3 repo öldürüyor",
+    "deep": true,
+    "repos": 3
+   }
+  },
+  {
+   "name": "searchhost.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "searchhost.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "searchapp.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "searchapp.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "msedge.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "msedge.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "runtimebroker.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "runtimebroker.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "searchui.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "searchui.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "chrome.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "chrome.exe",
+    "risk": "derin analiz: 4 repo öldürüyor",
+    "deep": true,
+    "repos": 4
+   }
+  },
+  {
+   "name": "brave.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "brave.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "startmenuexperiencehost.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "startmenuexperiencehost.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "firefox.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "firefox.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "dllhost.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "dllhost.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "smartscreen.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "smartscreen.exe",
+    "risk": "derin analiz: 3 repo öldürüyor",
+    "deep": true,
+    "repos": 3
+   }
+  },
+  {
+   "name": "aggregatorhost.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "aggregatorhost.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "nissrv.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "nissrv.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "setup.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "setup.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "shellexperiencehost.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "shellexperiencehost.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "dwm.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "dwm.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "winws.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "winws.exe",
+    "risk": "derin analiz: 21 repo öldürüyor",
+    "deep": true,
+    "repos": 21
+   }
+  },
+  {
+   "name": "wmiprvse.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "wmiprvse.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "epicgameslauncher.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "epicgameslauncher.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "tiworker.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "tiworker.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "steam.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "steam.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "sing-box.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "sing-box.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "bcastdvr.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "bcastdvr.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "discord.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "discord.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "winstore.app.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "winstore.app.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "monero-wallet-rpc.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "monero-wallet-rpc.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "ollama.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ollama.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "python.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "python.exe",
+    "risk": "derin analiz: 3 repo öldürüyor",
+    "deep": true,
+    "repos": 3
+   }
+  },
+  {
+   "name": "llama-server.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "llama-server.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "pythonw.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "pythonw.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "electron.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "electron.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "teams.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "teams.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "excel.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "excel.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "svchost.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "svchost.exe",
+    "risk": "derin analiz: 3 repo öldürüyor",
+    "deep": true,
+    "repos": 3
+   }
+  },
+  {
+   "name": "cmd.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cmd.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "node.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "node.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "outlook.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "outlook.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "zebar.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "zebar.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "adb.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "adb.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "tor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "tor.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "antigravity.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "antigravity.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "trafficmonitor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "trafficmonitor.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "dotnet.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dotnet.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "msiafterburner.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "msiafterburner.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "retrobar.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "retrobar.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "startmenu.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "startmenu.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "postgres.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "postgres.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "pg_ctl.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "pg_ctl.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "crashreportclient.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "crashreportclient.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "xmplay.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "xmplay.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "wiretapp.service.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "wiretapp.service.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "msascuil.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "msascuil.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ms-teams.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ms-teams.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "winword.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "winword.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "powerpnt.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "powerpnt.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "onenote.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "onenote.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "edge.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "edge.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "softspoken.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "softspoken.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "netpill.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "netpill.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "capturedesk.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "capturedesk.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "networkspeedmonitor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "networkspeedmonitor.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "overtune.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "overtune.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "name.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "name.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "fivem.udpshield.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "fivem.udpshield.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "perfpanel.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "perfpanel.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "avp.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "avp.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "gameboost.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "gameboost.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "windowsterminal.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "windowsterminal.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "onedrivesetup.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "onedrivesetup.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rinse.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rinse.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "saplogon.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "saplogon.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "msi.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "msi.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sihclient.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "sihclient.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "usocoreworker.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "usocoreworker.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "librewolf.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "librewolf.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "audialsnotifier.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "audialsnotifier.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "mailclient.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "mailclient.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "protonpass.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "protonpass.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rundll32.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rundll32.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "amdow.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "amdow.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "amdrsserv.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "amdrsserv.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cncmd.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cncmd.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "radeonsoftware.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "radeonsoftware.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "qtwebengineprocess.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "qtwebengineprocess.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "camtweak.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "camtweak.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "retrowall.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "retrowall.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "faceitclient.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "faceitclient.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "faceit.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "faceit.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "diagtrack.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "diagtrack.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "identity_helper.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "identity_helper.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "hwwidget.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "hwwidget.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "goulm.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "goulm.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dgen.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dgen.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "tenths.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "tenths.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "fh26-dash.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "fh26-dash.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "librehardwaremonitor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "librehardwaremonitor.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "neku.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "neku.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ngx-inspector.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ngx-inspector.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "flickmark.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "flickmark.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "foo.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "foo.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "chat-master.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "chat-master.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "taskbarmonitor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "taskbarmonitor.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "netspeedmonitor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "netspeedmonitor.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "windows.ui.logon.dll",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "windows.ui.logon.dll",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dwminit.dll",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "dwminit.dll",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "applicationframehost.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "applicationframehost.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "spatialaudiolicensesrv.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "spatialaudiolicensesrv.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "auepmaster.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "auepmaster.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "armourysocketserver.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "armourysocketserver.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "p508poweragent.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "p508poweragent.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "esrv_svc.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "esrv_svc.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "shellhost.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "shellhost.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sihost.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "sihost.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "atomtoolbox.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "atomtoolbox.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "internet-monitor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "internet-monitor.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "netmon_report.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "netmon_report.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "netmon_viz_manager.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "netmon_viz_manager.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "packethighway.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "packethighway.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dumpcap.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dumpcap.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dcontrol.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dcontrol.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "tshark.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "tshark.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "portscanner.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "portscanner.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cs2regionpicker.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cs2regionpicker.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "alhpro.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "alhpro.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "monitor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "monitor.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "aegisanticheatagent.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "aegisanticheatagent.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "hd-player.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "hd-player.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "wanglou-agent.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "wanglou-agent.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "wanglou.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "wanglou.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "steamwebhelper.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "steamwebhelper.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "steamservice.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "steamservice.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "origin.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "origin.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "originwebhelperservice.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "originwebhelperservice.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "riotclientservices.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "riotclientservices.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "riotclientux.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "riotclientux.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "riotclientuxrender.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "riotclientuxrender.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "riotclientcrashhandler.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "riotclientcrashhandler.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "fortniteclient-win64-shipping.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "fortniteclient-win64-shipping.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rustclient.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rustclient.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "r5apex.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "r5apex.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "vgtray.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "vgtray.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "mosquitto.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "mosquitto.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "gamingservices.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "gamingservices.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "gamingservicesnet.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "gamingservicesnet.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "windowspackagemanagerserver.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "windowspackagemanagerserver.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sppsvc.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "sppsvc.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "vssvc.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "vssvc.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "storedesktopextension.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "storedesktopextension.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "musnotification.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "musnotification.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "eabackgroundservice.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "eabackgroundservice.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dataexchangehost.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dataexchangehost.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "mobsync.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "mobsync.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "obs32.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "obs32.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "portableai.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "portableai.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "hermes.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "hermes.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "tramoing-sensors.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "tramoing-sensors.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "visnip.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "visnip.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "magnos.client.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "magnos.client.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ditar.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ditar.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "authenticatordesktop.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "authenticatordesktop.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "local-ai.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "local-ai.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cloud-proxy.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cloud-proxy.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "whisper-server.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "whisper-server.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sd-server.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "sd-server.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sufler.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "sufler.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "nexus.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "nexus.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sayzap.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "sayzap.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sayzap-engine.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "sayzap-engine.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "scribely.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "scribely.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "scribely-engine.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "scribely-engine.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "transcriber.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "transcriber.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "transcriber-engine.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "transcriber-engine.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "usbnetbridge.client.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "usbnetbridge.client.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ssz.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ssz.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "lith.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "lith.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "pulsedock.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "pulsedock.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sechud.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "sechud.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "quiettype.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "quiettype.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "tawny.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "tawny.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rightlang.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rightlang.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "qq.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "qq.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "systemhud.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "systemhud.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dnetd.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dnetd.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "savesync.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "savesync.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dock_64.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dock_64.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "wwm_service.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "wwm_service.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "prometheus.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "prometheus.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "securityshadow.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "securityshadow.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "parsec-vdd.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "parsec-vdd.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "nyx-backend.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "nyx-backend.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "nyx-collaborator.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "nyx-collaborator.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "php.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "php.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ccleaner64.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ccleaner64.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ccleaner.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ccleaner.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "vpn-kill-switch.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "vpn-kill-switch.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ja_wifi_manager.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ja_wifi_manager.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "shimmer_rich_presence.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "shimmer_rich_presence.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "qwen-cua-driver.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "qwen-cua-driver.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "pcm.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "pcm.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "win_gui_delay.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "win_gui_delay.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "egresstrafficmonitor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "egresstrafficmonitor.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "leakhunt.app.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "leakhunt.app.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "idman.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "idman.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "meshtastic.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "meshtastic.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "graba.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "graba.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "scopebond-tray.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "scopebond-tray.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "wingnome.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "wingnome.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dockyra.desktop.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dockyra.desktop.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "powermodeswitch.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "powermodeswitch.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "filebeat.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "filebeat.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "uvicorn.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "uvicorn.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "microsoft.sharepoint.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "microsoft.sharepoint.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rustoptimizer.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rustoptimizer.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "minioverlay.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "minioverlay.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "whatsapp.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "whatsapp.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "telegram.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "telegram.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "kwikkonvert.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "kwikkonvert.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "hass.agent.net10.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "hass.agent.net10.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "legionfancontrol.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "legionfancontrol.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "legion-kb-rgb.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "legion-kb-rgb.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dia.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dia.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "powershell.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "powershell.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "windbg.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "windbg.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ard-host-agent.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ard-host-agent.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "windows-mqtt.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "windows-mqtt.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "chisel.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "chisel.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ligolo-agent.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ligolo-agent.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "analiseware.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "analiseware.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "zoia.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "zoia.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "gamecolorguard.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "gamecolorguard.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cs2colorguard.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cs2colorguard.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "relight.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "relight.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "lansharetray.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "lansharetray.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "quickphp.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "quickphp.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "magicmouse.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "magicmouse.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "hidprobe.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "hidprobe.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "modernimageviewer.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "modernimageviewer.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "minuta.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "minuta.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rambibox.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rambibox.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dshsd-setup-1.0.0.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dshsd-setup-1.0.0.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "win-host.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "win-host.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "procmon64.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "procmon64.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "clnode.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "clnode.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "clminer_gpu.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "clminer_gpu.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "y1_drive_share_egui.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "y1_drive_share_egui.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cloudflared.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cloudflared.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "wii_bridge.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "wii_bridge.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "perfectadaptivesync.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "perfectadaptivesync.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "aoip-bridge.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "aoip-bridge.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "aoip-winvirtual.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "aoip-winvirtual.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "pluginloader.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "pluginloader.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "pluginloader_noconsole.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "pluginloader_noconsole.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "useroobebroker.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "useroobebroker.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "shaketofindcursor.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "shaketofindcursor.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "legionring.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "legionring.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "vox.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "vox.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cairn-watch.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cairn-watch.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "snippets.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "snippets.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "aigirlfriend.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "aigirlfriend.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "scoobert.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "scoobert.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dotcode.server.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dotcode.server.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "dotcode.web.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "dotcode.web.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "java.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "java.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "mcppchost.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "mcppchost.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "terminal64.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "terminal64.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "nomax.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "nomax.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "linkpadhost.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "linkpadhost.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "php-cgi.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "php-cgi.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rconn.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rconn.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rconn-host-agent.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rconn-host-agent.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "sapisvr.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "sapisvr.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "computerrecoverytoolkit.winui.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "computerrecoverytoolkit.winui.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "spoolsv.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "spoolsv.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "xow-win.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "xow-win.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "xow-win-debug.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "xow-win-debug.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cua-driver.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cua-driver.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "aion2_input_bridge.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "aion2_input_bridge.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "toggle_device.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "toggle_device.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "systemsettings.exe",
+   "etiket": "KRİTİK/YASAK",
+   "gerekce": "kaza kök nedeni sınıfı — asla taskkill edilemez (kalkan.hpp YASAKLAR)",
+   "kayit": {
+    "name": "systemsettings.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "clear.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "clear.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "windowresizer.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "windowresizer.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "windowsoptimizer.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "windowsoptimizer.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "elytra.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "elytra.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "opencode.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "opencode.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "kernel.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "kernel.exe",
+    "risk": "derin analiz: 5 repo öldürüyor",
+    "deep": true,
+    "repos": 5
+   }
+  },
+  {
+   "name": "qhactivedefense.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "qhactivedefense.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "qhsafetray.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "qhsafetray.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "qhwatchdog.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "qhwatchdog.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "qhsafemain.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "qhsafemain.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "promoutil.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "promoutil.exe",
+    "risk": "derin analiz: 2 repo öldürüyor",
+    "deep": true,
+    "repos": 2
+   }
+  },
+  {
+   "name": "devenv.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "devenv.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "srcds.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "srcds.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "l4ac.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "l4ac.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "slack.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "slack.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "nlclientapp.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "nlclientapp.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "wireshark.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "wireshark.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "httpdebuggersvc.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "httpdebuggersvc.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "httpdebuggerui.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "httpdebuggerui.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "phasmophobia.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "phasmophobia.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rtss.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rtss.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "encoderserver.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "encoderserver.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "rtsshooksloader64.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "rtsshooksloader64.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "battlebit.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "battlebit.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "masterserver.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "masterserver.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "unity.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "unity.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "robloxplayerbeta.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "robloxplayerbeta.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "mumumanager.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "mumumanager.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "qsdftgbnjuyhn.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "qsdftgbnjuyhn.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "agent.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "agent.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "battle.net.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "battle.net.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "gameserver.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "gameserver.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "master.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "master.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "altsnap.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "altsnap.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "kdu.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "kdu.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cmake.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cmake.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ninja.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ninja.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ccache.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ccache.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "nvcc.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "nvcc.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "ptxas.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "ptxas.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cicc.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cicc.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "cl.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "cl.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  },
+  {
+   "name": "overture-windows-amd64.exe",
+   "etiket": "VETTED-DEĞİL",
+   "gerekce": "vetted izinli listede değil — DOKUNMA (yanlış suçlama yok)",
+   "kayit": {
+    "name": "overture-windows-amd64.exe",
+    "risk": "derin analiz: 1 repo öldürüyor",
+    "deep": true,
+    "repos": 1
+   }
+  }
+ ]
+}

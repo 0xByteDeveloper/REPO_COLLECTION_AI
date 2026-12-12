@@ -1,10 +1,11 @@
-# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.5.0)
+# izleyiciFinder — CANLI Windows Kan Emici Tarayıcısı (GOD SSS TIER · VETERAN v1.5.1)
 
 > **5 MODLU UI: ① TARAYICI · ② KAPATAN (Optimizer/winutil tarzı seçmeli) · ③ CANLI İZLEME · ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 90+ ince ayar · 10 kategori: SIFIR GÜVEN dahil (NCSI pasif mod · DoH kilidi · WNS kanalı · DEFAULT-DENY giden duvar — 'Microsoft'a %0.1 şans' profili) · kategori çipleri · ★önerilen · GERİ AL · canlı UYGULANMIŞ/AÇIK durumu · NVIDIA/Intel/Logitech/Razer/SteelSeries/Corsair/AMD donanım telemetrisi) · ⑤ PERFORMANS ÖLÇER (x14 — kan emiciler AÇIK/KAPALI durumda aynı 12 metrik: ÖNCE ölç → kapat → SONRA ölç → karşılaştır; kan maliyeti MB/%/ms görünür; kalıcı ölçüm kayıtları + TXT kanıt raporu).**
-> Bilgi bankası: **211.351 repo taraması** (x9.1 birleşik) → **1.144.765 giriş**
-> (x11: +316 resmî MS IP aralığı + 8 hayati servis) ·
+> Bilgi bankası: **211.351 repo taraması** (x9.1 birleşik) → **1.144.436 giriş**
+> (x11: +316 resmî MS IP aralığı + 8 hayati servis · x15: süreç listesi 335→6 vetted) ·
 > uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 · reg 6.310 · ETW 224 ·
-> appx 4.801 · WMI 7 · güvenlik duvarı 18 · GDID/kimlik 17 — demo **1.134.802 kan emici**.
+> appx 4.801 · WMI 7 · güvenlik duvarı 18 · GDID/kimlik 17 — demo **1.134.800 kan emici**
+> · **x15 KRİTİK KALKAN: 0xEF koruması 5/5** (`izleyiciFinder kalkan`).
 >
 > **ISO'suz. Çalışan Windows'un üzerinde.** Tüm telemetri/kan emicileri BULUR ve KAPATIR:
 > svchost atfı, servisler, zamanlayıcı, regedit, kernel/ETW, sürücüler, ağ (Wireshark
@@ -368,3 +369,54 @@ kilitlenmez, ilerleme iletisi canlı akar (CPU 2 sn örneklem… disk 64 MB…).
 **Gerçek PC test turu** (KULLANIM.txt sonunda 7 adım): ÖLÇ 1 → optimizer
 --uygula --onerilen → dogrula (GOD 0) → ÖLÇ 2 → karsilastir → rapor →
 (isteğe) SIFIR GÜVEN duvarı + tekrar ölç (DNS/TCP 'ölçülemedi' = duvar OK).
+
+---
+
+## x15 · v1.5.1 — KRİTİK KALKAN (0xEF koruması) — 2026-12-12
+
+**Olay:** Clone of Admib (Win10, VMware) test turunda **0xEF
+CRITICAL_PROCESS_DIED** mavi ekranı (Arg1=0xFFFFD102A76F4080 · Arg2=0:
+süreç çökmedi, SONLANDIRILDI · Arg3/4=0: süreç). Windows içi geri yükleme
+noktası yoktu → kurtarma WinRE/Alpine konsolundan yürüdü.
+
+**Kök neden (4 halkalı zincir):**
+
+1. `iz_deep.py` madenciliği (306k repo) `db.processes`'e **svchost.exe**
+   (ayrıca dwm.exe, sihost.exe, MsMpEng.exe, TrustedInstaller.exe,
+   dllhost.exe, spoolsv.exe… 335 giriş) sokmuştu.
+2. `find.cpp` süreç modülü DB adını netstat bağlantılarında görünce
+   **KAN EMİCİ** sayıp `taskkill /f /im` üretiyordu — svchost.exe her
+   Windows'ta DAIMA ağa bağlıdır.
+3. `kapatan --uygula` planı uyguladı → `taskkill /f /im "svchost.exe"` →
+   **tüm servis taşıyıcıları bir anda öldü** → oturum/RPC/LSM zinciri
+   çöktü → 0xEF.
+4. x11'in 'hayati svchost koruması' yalnız 3·CANLI İZLEME modundaydı;
+   2·KAPATAN hattı ve gömülü DB korumasızdı. Sürüm notlarındaki 'svchost
+   bilinçli dışarıda' sözü yalnız 5·PERFORMANS'ın kendi 25'lik ölçüm
+   listesindeydi — kapatma zinciri kirlenmiş DB'yi okuyordu.
+
+**Çözüm — 4 katmanlı POZİTİF GÜVENLİK (taskkill YALNIZ vetted izinli listeden):**
+
+- **Katman 1 · madencilik:** `iz_deep.py` valid_name("process") artık
+  KRITIK_PROCESS_YASAK kümesini reddeder; `tools/db_kalkan.py` gömülü
+  DB'yi temizler (335 → 6 vetted; çıkarılan 329 girişin raporu:
+  `state/kalkan_cikarilan.json`, 21'i kritik sınıf).
+- **Katman 2 · find:** süreç modülü yalnız `kalkan.hpp` İZİNLİ tablosuna
+  (36 vetted telemetri/güncelleme adı) komut üretir; yasak/sistem süreçleri
+  'DOKUNMA' bulgusu olur (yanlış suçlama da bitti).
+- **Katman 3 · closer:** plana yine de yasak ad sızarsa (DB kirlenmesi /
+  regresyon) 4c bloğu onu düşürür.
+- **Katman 4 · apply:** komut çalışmadan ÖNCE /IM hedefi yeniden denetlenir;
+  yasaksa `[KALKAN] ENGELLENDİ` — dry-run'da bile görünür.
+- **+ canli.cpp:** otomatik engellemede PID//IM kesimi yalnız vetted ada —
+  yanlış atıf/PID yeniden kullanımı kritik sürece isabet edemez; geniş
+  'setup/update/updater' eşleşmeleri kullanıcı uygulamalarını yakalayamaz.
+
+**Yeni komut:** `izleyiciFinder kalkan` — 5 deneyli öz-denetim (52 yasak adın
+zehir enjeksiyonu, 36 vetted'in üretimi, apply kilidi, DB temizliği, gerçek
+find akışı) · **5/5 SAĞLAM, exit 0**. GOD zinciri bozulmadı: demo 1.134.800 ·
+temiz 0 (100/100) · dogrula --temiz exit 0 · selfcheck OK.
+
+**Sonraki sanal PC test turu (sigortalı):** VMware snapshot → `kalkan` →
+`kapatan --dry`'da taskkill satırlarını göz at → turu uygula. Detay:
+KULLANIM.txt 'GERÇEK PC / SANAL PC TEST TURU'.

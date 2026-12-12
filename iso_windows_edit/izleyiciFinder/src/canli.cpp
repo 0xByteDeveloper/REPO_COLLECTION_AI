@@ -195,10 +195,17 @@ void tur_windows() {
             tur = "SVCHOST→MS";
         }
         // x11 AKILLI KORUMA: hayati servis taşıyan svchost ASLA kesilmez
+        // x15 KRİTİK KALKAN: PID kesimi yalnız VETTED izinli süreç adına —
+        // yanlış atıf/PID yeniden kullanımı kritik sürece isabet ederse mavi
+        // ekran (0xEF) olur; vetted olmayan ad yalnız LOGLANIR.
         if (hukum == "KAN EMİCİ" && g_otomatik && c.pid > 4) {
             if (svchost && !msip::hayati_servis(c.svchost_services).empty()) {
                 aksiyon = "AKILLI KORUMA: süreç KESİLMEDİ — içinde DNS/DHCP/ağ servisi "
                           "taşıyor (internet giderdi); yalnız uç/telemetri servisi bloğlanır";
+            } else if (!kalkan::kapatilabilir(c.process)) {
+                aksiyon = "KRİTİK KALKAN: " + c.process + " vetted izin listesinde değil — "
+                          "PID kesimi YOK (0xEF koruması); olay loglandı, uçlar hosts/duvar "
+                          "katmanında bloklanır";
             } else {
                 std::string cmd = "taskkill /F /PID " + std::to_string(c.pid) + " >nul 2>&1";
                 aksiyon = (std::system(cmd.c_str()) == 0)
@@ -272,6 +279,12 @@ void tur_windows() {
                 aksiyon = "AKILLI KORUMA: svchost süreçleri TOPTAN kesilmez — "
                           "DNS İstemcisi (Dnscache)/DHCP/Ağ Konumu (NlaSvc) aynı süreçte "
                           "çalışır, kesilirse internet gider; telemetri servisi tek tek kapatılır";
+            } else if (!kalkan::kapatilabilir(pr)) {
+                // x15 KRİTİK KALKAN: 'setup/update/updater' gibi geniş eşleşmeler
+                // kullanıcı uygulamalarını yakalayabilirdi — vetted olmayan ad
+                // yalnız LOGLANIR, kesilmez.
+                aksiyon = "KRİTİK KALKAN: " + pr + " vetted izin listesinde değil — "
+                          "başlangıç kesimi YOK (0xEF koruması; yalnız log)";
             } else {
                 std::string cmd = "taskkill /F /IM \"" + pr + "\" >nul 2>&1";
                 aksiyon = (std::system(cmd.c_str()) == 0)

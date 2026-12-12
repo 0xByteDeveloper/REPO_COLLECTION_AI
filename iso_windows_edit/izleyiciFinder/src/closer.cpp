@@ -87,6 +87,10 @@ Plan build_god_plan(const find::Result& result, bool permanent,
 
     add_item(p, "note", "# izleyiciFinder — GOD SSS TIER kapatma planı",
              "Tüm kan emicileri kapatan plan (yöntemler.md ile aynı sıra)");
+    // x15 KRİTİK KALKAN: plan başında duyur — 0xEF koruması aktif
+    add_item(p, "note", "# x15 KRİTİK KALKAN aktif — taskkill yalnız vetted izinli listeden",
+             "0xEF koruması: svchost/dwm/csrss... sistem süreçleri plana girmez "
+             "(VM kazası dersi: db.processes'e madencilik svchost.exe sokmuştu)");
 
     // 1) servisler (perm işaretliler için ACL kilidi eklenir)
     bool need_perm = false;
@@ -124,9 +128,14 @@ Plan build_god_plan(const find::Result& result, bool permanent,
         if (f.module == "appx" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
             add_item(p, "appx", f.fix, f.title + " — mağaza paketini sök");
     // 4c) SÜREÇ — çalışan kan emici süreçler
+    //     x15 KRİTİK KALKAN — ikinci katman: find, yasak bir adı yine de
+    //     KAN_EMİCİ üretirse (DB yeniden kirlenirse / regresyon) burada düşür.
+    //     v1.5.0'da svchost.exe bu hattı geçti → mavi ekran (0xEF).
     for (auto& f : result.findings)
-        if (f.module == "süreç" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty())
+        if (f.module == "süreç" && f.verdict == Verdict::KAN_EMICI && !f.fix.empty()) {
+            if (!kalkan::kapatilabilir(f.title)) continue;   // zehir damlası: plandan düş
             add_item(p, "taskkill", f.fix, f.title + " — çalışan kan emici süreci kes");
+        }
     // 5) LLMNR (ağ bulgusundan gelen gpolicy reg'i)
     for (auto& f : result.findings)
         if (f.module == "ağ" && f.verdict == Verdict::SUPHELI &&
@@ -228,8 +237,22 @@ int apply(const Plan& plan, bool dry_run, std::vector<std::string>* log_out) {
         if (log_out) log_out->push_back(satir);
     };
     int ok = 0, fail = 0;
+    int engel = 0;   // x15: kalkanın çalıştırmayı reddettiği adımlar
     for (auto& it : plan.items) {
         if (it.kind == "note") continue;
+        // x15 KRİTİK KALKAN — son savunma (4. katman): taskkill /IM hedefi
+        // vetted değilse komut ÇALIŞTIRILMAZ; dry_run'u da geçmez — plandaki
+        // zehir [KALKAN] etiketiyle görünür. VM kazası bir daha tekrarlanamaz.
+        if (it.kind == "taskkill") {
+            std::string hedef;
+            if (!kalkan::taskkill_hedefi_serbest_mi(it.cmd, hedef)) {
+                std::cout << "[KALKAN] ENGELLENDİ: " << (hedef.empty() ? it.cmd : hedef)
+                          << " — kritik/sistem süreci (0xEF koruması)\n";
+                not_et("[KALKAN] ENGELLENDİ: " + (hedef.empty() ? it.cmd : hedef));
+                ++engel;
+                continue;
+            }
+        }
         // x8: hosts bloğu — komut değil, DOĞRUDAN dosya yazımı (idempotent)
         if (it.kind == "hosts") {
 #ifdef _WIN32
@@ -279,7 +302,8 @@ int apply(const Plan& plan, bool dry_run, std::vector<std::string>* log_out) {
         ++ok;  // Linux test: çalıştırma yok
 #endif
     }
-    std::cout << "\nUygulanan: " << ok << " · hata: " << fail << "\n";
+    std::cout << "\nUygulanan: " << ok << " · hata: " << fail
+              << " · kalkan engeli: " << engel << "\n";
     return fail == 0 ? 0 : 1;
 }
 

@@ -26,8 +26,8 @@ namespace fs = std::filesystem;
 
 namespace iz {
 
-inline const char* VERSION = "1.5.0";
-inline const char* CODENAME = "GOD SSS TIER · VETERAN · x13 SIFIR GÜVEN · x14 PERFORMANS ÖLÇER";
+inline const char* VERSION = "1.5.1";
+inline const char* CODENAME = "GOD SSS TIER · VETERAN · x15 KRİTİK KALKAN (0xEF koruması)";
 
 // ---------------------------------------------------------------------------
 // Minik JSON (IWX motoruyla aynı yaklaşım — tek ikili, bağımlılıksız)
@@ -505,3 +505,12 @@ std::shared_ptr<SystemSnapshot> make_demo_snapshot(bool dirty);
 std::shared_ptr<SystemSnapshot> make_live_snapshot();
 
 }  // namespace iz
+
+// ---------------------------------------------------------------------------
+// x15 KRİTİK KALKAN (kalkan.hpp) — 0xEF CRITICAL_PROCESS_DIED koruması
+// v1.5.1: taskkill YALNIZ vetted izinli listeden üretilir (pozitif güvenlik);
+// svchost/csrss/dwm/MsMpEng/TrustedInstaller... DOKUNMA. Kök neden: iz_deep.py
+// madenciliğiyle db.processes'e sızan sistem süreçleri → kapatan --uygula
+// svchostları toptan kesti → VM'de mavi ekran (0xEF, Arg2=0: sonlandırılmış).
+// ---------------------------------------------------------------------------
+#include "kalkan.hpp"

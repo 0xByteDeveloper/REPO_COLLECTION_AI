@@ -1,5 +1,5 @@
 ══════════════════════════════════════════════════════════════════════
- izleyiciFinder v1.5.0 — VETERAN · 5 MODLU UI · x14 PERFORMANS ÖLÇER
+ izleyiciFinder v1.5.1 — VETERAN · 5 MODLU UI · x15 KRİTİK KALKAN
  ① KAN EMİCİLERİ TARAYICI  ② KAN EMİCİLERİ KAPATAN  ③ CANLI İZLEME
  ④ GENİŞ OPTİMIZER (winutil Optimizer tarzı geniş menü — 90+ ince ayar:
    yeni kategori SIFIR GÜVEN: NCSI pasif mod · DoH kilidi · WpnService/WNS · DEFAULT-DENY giden duvar:
@@ -10,10 +10,12 @@
    durumda aynı 12 metrik ölçülür — kan emiciler ne kadara mal?
    CPU % · RAM · süreç · kan emici süreç+RAM · servis · disk yazma/
    okuma MB/s · işlemci mikro skoru · DNS ms · TCP ms · uptime
- bilgi bankası gömülü: 1.144.765 giriş (211.351 repo taraması — x9.1
+ bilgi bankası gömülü: 1.144.436 giriş (211.351 repo taraması — x9.1
  birleşik: tier-2 153.255 %100 + tier-3 8.253 + taze 943
  + x11: 316 resmî Microsoft IP aralığı + 7 hayati servis)
- demo: 1.134.802 kan emici tanımı · GOD zinciri kilitli
+ demo: 1.134.800 kan emici tanımı · GOD zinciri kilitli
+ x15 KRİTİK KALKAN: 0xEF koruması — taskkill yalnız vetted izinli
+   listeden (svchost/dwm/csrss... DOKUNMA). Öz-denetim: `izleyiciFinder kalkan`
  katmanlar: uç 1.113.436 · sürücü 9.005 · servis 4.994 · görev 4.999 ·
  reg 6.310 · ETW 224 · appx 4.801 · WMI 7 · güvenlik duvarı 18 ·
  GDID/kimlik 17 · MS-IP aralığı 316 (184 WU/DO teslim ağı)
@@ -165,6 +167,10 @@ KOMUT SATIRI (GUI'siz)
       karşılaştırmayı + iki ölçüm detayını dosyaya yaz (kanıt)
   izleyiciFinder.exe performans
       ANLIK ölçüm: göster ama kaydetme — "şu an kan emiciler ne alıyor?"
+  izleyiciFinder.exe kalkan
+      KRİTİK KALKAN öz-denetimi: 0xEF korumasının 5 katman testi
+      (zehir enjeksiyonu · vetted üretimi · apply kilidi · DB · find akışı)
+      — exit 0 = sağlam; sonraki test turundan ÖNCE çalıştır
   izleyiciFinder.exe msip
       Microsoft resmî IP aralığı motoru: durum (gömülü 316 CIDR +
       taze dosya + hayati servis koruması)
@@ -197,7 +203,7 @@ DOSYALAR
   izleyiciFinder.exe   üretim ikilisi (PE32+ x64, -static, panel+DB gömülü)
   src/                 DERLENEBİLİR tam kaynak (db_data.cpp + web_data.cpp dahil)
   web/panel.html       panel kaynağı (ikiliye gömülü kopyası web_data.cpp)
-  data/izleyici_db.json  bilgi bankası kaynağı (1.144.765 giriş)
+  data/izleyici_db.json  bilgi bankası kaynağı (1.144.436 giriş)
   docs/ss/             UI ekran görüntüleri (5 mod + sürücü kategorisi + plan)
                        8_performans.png + 8b_karsilastirma.png: ⑤ mod ekranları
   docs/ARASTIRMA_svchost_ms_baglantilari.md
@@ -212,18 +218,33 @@ DOSYALAR
   tools/               veri hattı (iz_deep.py, embed_db.py, iz_push.sh, ...)
   README.md           teknik tam doküman (x5→x11 yöntem geçmişi)
 
-GOD ZİNCİRİ (kilitli): demo 1.134.802 kan emici · temiz 0 (skor 100/100)
+GOD ZİNCİRİ (kilitli): demo 1.134.800 kan emici · temiz 0 (skor 100/100)
                         · dogrula --temiz exit 0 · selfcheck OK
+                        · kalkan 5/5 SAĞLAM (x15: 0xEF koruması)
 
-GERÇEK PC TEST TURU (5·PERFORMANS ÖLÇER ile kanıtlı)
+KRİTİK KALKAN — x15 (v1.5.1 · 0xEF koruması)
 ──────────────────
-  1) izleyiciFinder.exe performans --once      ← ÖLÇÜM 1 (kan emiciler AÇIK)
-  2) 4·OPTIMIZER → ★ ÖNERİLENLERİ SEÇ → UYGULA (veya kapatan --uygula)
-  3) izleyiciFinder.exe dogrula                 ← GOD: kalan kan emici 0 olmalı
-  4) izleyiciFinder.exe performans --sonra     ← ÖLÇÜM 2 (kapattıktan sonra)
-  5) performans --karsilastir → İYİLEŞME satırları + GENEL KAZANÇ % görünür
-  6) performans --rapor C:\rapor\perf_oncesi_sonrasi.txt  ← kanıt dosyası
-  7) (isteğe) SIFIR GÜVEN duvarını da uygula → performans --sonra tekrar:
-     DNS/TCP satırları 'ölçülemedi' görünür — duvar çalışıyor demektir
+  Clone of Admib (Win10 VM) kazasının dersi: iz_deep.py madenciliği
+  db.processes'e svchost.exe (ve dwm/sihost/MsMpEng/TrustedInstaller...)
+  sokmuştu; `kapatan --uygula` bunları ağa bağlı görünce kesti → tüm servis
+  taşıyıcıları öldü → 0xEF CRITICAL_PROCESS_DIED mavi ekranı (Arg2=0:
+  süreç çökmedi, SONLANDIRILDI).
+  Artık 4 katman var: madencilik reddi + DB temizliği (db_kalkan.py) +
+  find/closer/apply denetimleri + canlı engellemede vetted-ad şartı.
+  `izleyiciFinder kalkan` → 5/5 SAĞLAM olmalı; değilse UYGULAMA YAPMA.
+
+GERÇEK PC / SANAL PC TEST TURU (5·PERFORMANS ÖLÇER ile kanıtlı)
+──────────────────
+  0) (SANAL PC'DE) VMware/Hyper-V SNAPSHOT AL — 10 saniyelik sigorta
+     (Clone of Admib dersidir: Windows içi geri yükleme noktası YOKTU)
+  1) izleyiciFinder.exe kalkan                ← 5/5 SAĞLAM · exit 0 OLMALI
+  2) izleyiciFinder.exe performans --once     ← ÖLÇÜM 1 (kan emiciler AÇIK)
+  3) izleyiciFinder.exe kapatan --dry          ← taskkill satırlarını GÖZ AT:
+     yalnız vetted isimler (CompatTelRunner/msoia/EdgeUpdate...) olmalı;
+     svchost/dwm/csrss YOK — [KALKAN] ENGELLENDİ yazarsa delik var, UYGULAMA!
+  4) 4·OPTIMIZER → ★ ÖNERİLENLERİ SEÇ → UYGULA (veya kapatan --uygula)
+  5) izleyiciFinder.exe dogrula               ← GOD: kalan kan emici 0 olmalı
+  6) izleyiciFinder.exe performans --sonra   ← ÖLÇÜM 2 (kapattıktan sonra)
+  7) performans --karsilastir → --rapor C:\rapor\perf_oncesi_sonrasi.txt
   NOT: iki ölçüm arasında PC'yi YENİDEN BAŞLATMAK daha adil olur — uptime
   ve önbellek etkisi ölçüme karışır; iki tur alıp ortalaması daha dürüsttür.

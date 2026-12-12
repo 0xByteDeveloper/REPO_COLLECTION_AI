@@ -500,6 +500,31 @@ FAKE_DRIVERS = {"pagefile.sys", "hiberfil.sys", "swapfile.sys", "dump_dumpfve.sy
 SECURITY_SVCS = {  # güvenlik servisleri — kapatma listesine GİRMEZ
     "windefend", "wdnisdrv", "wdnissvc", "msmpsvc", "wdfilter", "wdboot",
     "securityhealthservice", "mpssvc", "bfe", "ksdefender", "sgrmbroker"}
+
+# x15 KRİTİK KALKAN (v1.5.1) — süreç madenciliği yasak kümesi.
+# Kök neden (VM kazası, 0xEF): taskkill regex'iyle toplanan adlar db.processes'e
+# sisteme girdi; svchost.exe gibi taşıyıcılar kapatma planına sızıp mavi ekran
+# verdirdi. Bu kümedeki adlar valid_name("process") tarafından REDDEDİLİR —
+# src/kalkan.hpp YASAKLAR ile birlikte güncellenmeli (tek kaynak kalkan.hpp).
+KRITIK_PROCESS_YASAK = {
+    # 0xEF kritik seti + psödo süreçler
+    "smss", "csrss", "wininit", "winlogon", "services", "lsass",
+    "system", "registry", "memcompression", "memory compression", "idle",
+    "secure system",
+    # servis taşıyıcı (kaza faili) + kabuk/oturum katmanı
+    "svchost", "dwm", "dwminit", "sihost", "taskhostw", "taskhost",
+    "explorer", "userinit", "conhost", "fontdrvhost", "dllhost",
+    "runtimebroker", "shellhost", "startmenuexperiencehost", "searchhost",
+    "searchapp", "searchui", "textinputhost", "ctfmon",
+    "applicationframehost", "systemsettings",
+    # sistem hizmetleri + güvenlik/bakım
+    "audiodg", "wudfhost", "spoolsv", "wermgr", "sppsvc", "searchindexer",
+    "gamingservices", "gamingservicesnet", "msmpeng", "nissrv",
+    "securityhealthservice", "securityhealthsystray", "trustedinstaller",
+    "tiworker", "wusa",
+    # VM entegrasyonu
+    "vmtoolsd", "vm3dservice", "vmwaretray", "vmwareuser",
+}
 # x9 DÜZELTME: bu liste ikiye ayrıldı. Eski hali microsoft.com/google.com/adobe.com
 # gibi GERÇEK telemetri ailelerinin TÜM alt alan adlarını reddediyordu — yani
 # vortex-win.data.microsoft.com gibi çekirdek uçlar tarayıcıda sessizce düşüyordu!
@@ -571,6 +596,13 @@ def valid_name(s, kind):
     if kind == "appx":
         return bool(re.match(r"^[A-Za-z][A-Za-z0-9]*(\.[A-Za-z][A-Za-z0-9]*){1,6}$", s)) and len(s) <= 70
     if kind == "process":
+        # x15 KRİTİK KALKAN: kritik/sistem süreç adları asla DB'ye süreç olarak
+        # giremez (VM kazası: svchost.exe madencilikle sızıp taskkill üretti → 0xEF)
+        govde = s.lower()
+        if govde.endswith((".exe", ".dll")):
+            govde = govde.rsplit(".", 1)[0]
+        if govde.strip() in KRITIK_PROCESS_YASAK:
+            return False
         return bool(re.match(r"^[A-Za-z0-9][A-Za-z0-9 _.()-]{0,60}\.(exe|dll)", s, re.I))
     return True
 

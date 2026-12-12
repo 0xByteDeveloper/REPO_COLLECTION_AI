@@ -14,7 +14,9 @@ static void print_version() {
               << "x12: GENİŞ OPTİMIZER — Tarayıcı · Kapatan · Canlı İzleme + 90+ ince ayar menü\n"
               << "x13: SIFIR GÜVEN — NCSI pasif mod · DoH kilidi · WNS kanalı · DEFAULT-DENY giden duvar\n"
               << "x14: 5·PERFORMANS ÖLÇER — kan emiciler AÇIK (ÖNCE) ve KAPALI (SONRA)\n"
-              << "     durumda aynı 12 metrik ölçülür — kan maliyeti MB/%/ms görünür\n";
+              << "     durumda aynı 12 metrik ölçülür — kan maliyeti MB/%/ms görünür\n"
+              << "x15: KRİTİK KALKAN — 0xEF koruması: taskkill yalnız vetted izinli\n"
+              << "     listeden üretilir (svchost/dwm/csrss... DOKUNMA — `izleyiciFinder kalkan` ile denetle)\n";
 }
 
 static void print_help() {
@@ -68,6 +70,10 @@ static void print_help() {
         "                        uptime. Akış: --once (ÖLÇÜM 1, kan emiciler AÇIK) →\n"
         "                        2·KAPATAN/4·OPTIMIZER ile kapat → --sonra (ÖLÇÜM 2) →\n"
         "                        --karsilastir: fark tablosu + kan maliyeti cümlesi\n"
+        "  kalkan                KRİTİK KALKAN öz-denetimi (x15 · v1.5.1): 0xEF\n"
+        "                        korumasının 5 katman testi — yasak süreçler\n"
+        "                        (svchost/csrss/dwm/MsMpEng...) DB'den ve plandan\n"
+        "                        sızamaz (VM kazası dersi; exit 0 = sağlam)\n"
         "  gui [--port N] [--demo|--temiz]\n"
         "                         WEB PANELİ — 127.0.0.1:BOŞ PORT: 5 mod birden\n"
         "                         (tarayıcı+log, seçerek kapat, canlı izleme +\n"
@@ -454,6 +460,10 @@ int main(int argc, char* argv[]) {
 
     if (cmd == "performans" || cmd == "perf") {   // 5. MOD: PERFORMANS ÖLÇER (x14)
         return perf::cli_calistir(argc, argv);
+    }
+
+    if (cmd == "kalkan") {   // x15: KRİTİK KALKAN öz-denetimi — 0xEF koruması
+        return kalkan::kalkan_test();
     }
 
     if (cmd == "msip") {   // x11: resmî MS IP aralıkları motoru
