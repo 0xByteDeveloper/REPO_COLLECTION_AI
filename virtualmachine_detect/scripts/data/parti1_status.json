@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 30000, "processed_new": 47, "errors": 2, "repos_with_findings": 24, "done_total": 28047, "kept_bytes": 0, "keep_budget": 3525391155, "last_repo": "noQuli/vetty", "ts": 1797129415.8384674}
+{"parti": 1, "selected": 30000, "processed_new": 115, "errors": 2, "repos_with_findings": 51, "done_total": 28115, "kept_bytes": 0, "keep_budget": 3525391155, "last_repo": "lukasruff/CVDD-PyTorch", "ts": 1797129519.9890215}
