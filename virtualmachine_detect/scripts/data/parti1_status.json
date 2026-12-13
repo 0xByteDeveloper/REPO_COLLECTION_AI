@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 38000, "processed_new": 136, "errors": 0, "repos_with_findings": 52, "done_total": 36136, "kept_bytes": 0, "keep_budget": 3412367769, "last_repo": "salt-labs/docs", "ts": 1797142929.7055502}
+{"parti": 1, "selected": 38000, "processed_new": 358, "errors": 1, "repos_with_findings": 184, "done_total": 36358, "kept_bytes": 394622, "keep_budget": 3412367769, "last_repo": "lehender/Valheim-Server", "ts": 1797143280.3683372}

@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 06:17:55)
+## Şu anki durum  (güncelleme: 2026-12-13 06:28:00)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 36000 / 60.676 |
-| Seçim penceresi | 36000 (bu zincir koşusu) |
-| Bulgulu repo | 14137 |
-| Hata (boş/silinmiş) | 8 |
-| Korunan kaynak | 86.1 MB (%80 disk kuralı) |
+| İşlenen repo | 36357 / 60.676 |
+| Seçim penceresi | 38000 (bu zincir koşusu) |
+| Bulgulu repo | 14321 |
+| Hata (boş/silinmiş) | 1 |
+| Korunan kaynak | 86.5 MB (%80 disk kuralı) |
 | DEV metrik motoru | 483 |
-| Son repo | oldccat66/my-packer |
-| Son koşu zamanı | 2026-12-13 06:17:38 |
+| Son repo | goodtocode/cloud-admin |
+| Son koşu zamanı | 2026-12-13 06:27:58 |
 
 ## Zincir
 
