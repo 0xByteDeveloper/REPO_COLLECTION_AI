@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 04:27:02)
+## Şu anki durum  (güncelleme: 2026-12-13 04:37:07)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 31944 / 60.676 |
-| Seçim penceresi | 32000 (bu zincir koşusu) |
-| Bulgulu repo | 12767 |
-| Hata (boş/silinmiş) | 5 |
-| Korunan kaynak | 77.2 MB (%80 disk kuralı) |
-| DEV metrik motoru | 443 |
-| Son repo | blackdalc7/DriftWatch-Project |
-| Son koşu zamanı | 2026-12-13 04:27:00 |
+| İşlenen repo | 32301 / 60.676 |
+| Seçim penceresi | 34000 (bu zincir koşusu) |
+| Bulgulu repo | 12855 |
+| Hata (boş/silinmiş) | 2 |
+| Korunan kaynak | 78.0 MB (%80 disk kuralı) |
+| DEV metrik motoru | 483 |
+| Son repo | Dynahtwentyfirst674/Roblox-Hide-Assist |
+| Son koşu zamanı | 2026-12-13 04:37:05 |
 
 ## Zincir
 
