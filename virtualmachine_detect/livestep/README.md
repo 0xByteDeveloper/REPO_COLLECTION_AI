@@ -60,13 +60,20 @@ proc            Faz 3: tam K0-K10 process benzetimi (TLS→loader→threads)
 - Gerçek dünya ikilisi (ControlManagerCMD.exe, 88 import): `funcs` → **579
   fonksiyon** (call-hedef güven sıralı); `apilog` → CRT init API zinciri
   (setvbuf/_set_app_type...) çağıran sembolleriyle.
+- **D12 (çoklu-değer BIOS pili): `vmtoolsd multi`** — tek RIP-hijack uyanışıyla
+  BEŞ BIOS değeri yamalanır (SystemBiosVersion/BIOSVersion/SystemManufacturer/
+  SystemProductName/VideoBiosVersion): tek NtOpenKey + 5×NtSetValueKey + NtClose
+  = 7 syscall; kovan ölçümü: her değer 'VMware...'(KALDI) → Dell(GECTI) →
+  **TUM BIYOS DEGERLERI GECTI**. GERÇEK BULGU (D12): çoklu kabukta js disp8
+  menzili aşıldı (5 değer ≈ +289 > int8 127) → x86-64 uzun formu `js rel32`
+  (0F 88) — derleyicilerin gerçek çözümü; mini-yorumlayıcıya da eklendi.
 - **D11-a DERİN (canlı-VM koşumu — vmtoolsd vekilinde): `vmtoolsd`** — vekil
   PE (`pe/05_vmtoolsd.exe`) yüklenir; guestfix kayıt-yama kabuğu (372 bayt)
   .text sonu mağarasına enjekte edilir; KTRAP durumu kurulur (RIP=mağara,
   [rsp]=özgün çağıran — vmxgate RIP-hijack'ten uyanan thread); Unicorn
   **TAM x86-64 ISA**'sında koşar; `0F 05` syscall tuzağı gerçek Windows x64
   syscall ABI'siyle NT çekirdeği semantiği uygular (NtOpenKey→NtSetValueKey→
-  NtClose + sanal kovan). Kanıt: 21/21 (`vmtoolsd_prov.sh`) — UTF-16 argümanlar
+  NtClose + sanal kovan). Kanıt: 31/31 (`vmtoolsd_prov.sh`) — UTF-16 argümanlar
   + özgün dönüş + yığın paritesi + callee-saved korunumu + kovan ölçümü
   KALDI('VMware Virtual BIOS')→GECTI('Dell Inc.'). Hata yolu: `vmtoolsd fail`
   (NtOpenKey 0xC0000034 → js güvenlik dalı → temiz çıkış).

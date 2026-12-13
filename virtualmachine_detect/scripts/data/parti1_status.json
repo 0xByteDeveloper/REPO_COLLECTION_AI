@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 684, "errors": 9, "repos_with_findings": 290, "done_total": 26684, "kept_bytes": 1678863, "keep_budget": 3572809728, "last_repo": "ktemkin-archive/bfstub", "ts": 1797126946.4374921}
+{"parti": 1, "selected": 28000, "processed_new": 753, "errors": 9, "repos_with_findings": 317, "done_total": 26753, "kept_bytes": 1900333, "keep_budget": 3572809728, "last_repo": "asm64-hooligan/VMProtect-Python-Memory-Patcher", "ts": 1797127068.1845238}

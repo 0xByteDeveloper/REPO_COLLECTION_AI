@@ -44,12 +44,26 @@ chk "syscall=1"                            "js güvenlik dalı: tek syscall, kab
 chk "(VM izi: KALDI)"                      "hata yolunda kovan DOKUNULMADI (kalıcı değer)"
 chk "VMTOOLS VEKIL HATA YOLU KANITI"       "hata yolu KANIT satırı"
 
+
+echo "--- D12: çoklu-değer BIOS pili (tek uyanış, 7 syscall) ---"
+OUT=$(printf 'load pe/05_vmtoolsd.exe\nvmtoolsd multi\nquit\' | ./build/livestep 2>/dev/null | strings)
+chk "COKLU KABUK (D12): 952 bayt"          "çoklu kabuk inşası (5 değer + gömülü pil verisi)"
+chk "[2] NtSetValueKey"                     "değer 1/5: SystemBiosVersion yazımı"
+chk "deger=SystemManufacturer"              "değer 3/5: SystemManufacturer yazımı"
+chk "veri=Precision 5820 Tower"             "değer 4/5: SystemProductName verisi (UTF-16)"
+chk "syscall=7"                              "tek açılış + 5 yazım + kapat = 7 syscall"
+chk "'VMWARE71.00' (KALDI)"              "kovan ölçüm satırı: BIOSVersion önce KALDI"
+chk "'2.9.0' (VM izi: GECTI)"             "kovan ölçüm satırı: BIOSVersion sonra GECTI"
+chk "'VMware SVGA3D' (KALDI)"            "kovan ölçüm satırı: VideoBiosVersion önce KALDI"
+chk "'103.02.5B.00.0A' (VM izi: GECTI)"   "kovan ölçüm satırı: VideoBiosVersion sonra GECTI"
+chk "VMTOOLS MULTI KABUK KANITI"            "D12 KANIT satırı — TUM BIYOS DEGERLERI GECTI"
+
 echo "--- Regresyon: Faz 3 korpusu (funcs/sym) ---"
 OUT=$(printf 'load pe/04_stacktest.exe\nfuncs 3\nsym ep\nquit\n' | ./build/livestep 2>/dev/null | strings)
 chk "sub_140001060"                        "pdbless fonksiyon tablosu çalışıyor"
 chk "0x140001000 = entry"                  "EP sembol çözümü çalışıyor"
 
 echo
-echo "D11-A DERIN KANIT: kabuk vmtoolsd vekilinde TAM-ISA emülatörde koştu"
+echo "D11-A/D12 KANIT: kabuk vmtoolsd vekilinde TAM-ISA emülatörde koştu (tek + çoklu değer)"
 echo "$PASS/$((PASS+FAIL)) denetim geçti"
 [ "$FAIL" -eq 0 ] && exit 0 || exit 1

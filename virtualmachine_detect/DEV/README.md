@@ -78,7 +78,13 @@ Davranış: temiz konakta hiçbir iz yoktur; VM/tamper'da yaptırım sessiz ve
 rastgele-zamanlıdır. `WallV2::gate()` her export çağrısında rastgele bir katman
 örnekler — tek yama noktası yoktur.
 
-## Mod 4 — VM_REALPC_controlmanager (D5-1..6; kaynak: CMx1x2_v3.25_PRO kazıması)
+## Mod 4 — VM_REALPC_controlmanager
+
+D12 (çoklu-değer BIOS pili): `guestfix_build_regshell_multi` — tek NtOpenKey +
+5×NtSetValueKey + NtClose tek uyanışta; `shellprov` çoklu provayı da basar
+(COKLU DEGER KABUK KANITI). GERÇEK BULGU: 5 değerli kabukta js disp8 menzili
+aşılır → `js rel32` (0F 88) uzun formu (derleyici çözümü) — yorumlayıcı da
+öğrendi. (D5-1..6; kaynak: CMx1x2_v3.25_PRO kazıması)
 
 `vmd_realpc` — VMware'deki Windows'u tüm metriklerden geçen gerçek-PC'ye dönüştüren
 3 katmanlı yama motoru + x1 VM paneli. Kaynak desenler dosya:satır kanıtlı taşındı
@@ -133,6 +139,15 @@ dizini) + bilgi akışı (GUID/age) + modül akışları (S_GPROC32) + globals (
 seg/off → VA → sembol. `pdb <file.pdb>` yüklenince `sym`/`bt`/`apilog` GERÇEK adlarla
 çözer (kanıt korpusu: test32.exe + sentetik test32.pdb → `sym 0x401000 = Topla`,
 `sym 0x401012 = Deneme+0x2`); pdbless katman PDB yokken aynen sürer (13/13 denetim).
+
+**D12 — çoklu-değer BIOS pili (tek uyanış, tam BIOS maskesi):**
+`guestfix_build_regshell_multi` (shellbuild.cpp) — tek NtOpenKey + 5×NtSetValueKey
++ NtClose = 7 syscall; `vmd_realpc shellprov` çoklu provayı da basar: 5 değerin
+adı+verisi çözülür, parite/korunum/özgün dönüş korunur, hata yolunda pil hiç
+başlamaz (temiz çıkış). GERÇEK BULGU: 5 değerli kabukta js disp8 menzili aşılır
+(+289 > int8 127) → x86-64 uzun formu **js rel32 (0F 88)** — derleyicilerin
+gerçek çözümü; mini-yorumlayıcı yeni formu öğrendi; livestep `vmtoolsd multi`
+Unicorn'da TUM BIYOS DEGERLERI GECTI kapanışı üretir (31/31 kanıt).
 
 **D11-c — metrics panelinin wmic/reg tam ölçüm satırları:** `src/mod4/gmeasure.cpp` —
 D5-2'nin 4 sondalık ölçümü 20 sondalık tam bataryaya büyüdü: BIOS (reg 4 sonda + wmic

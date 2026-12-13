@@ -595,6 +595,10 @@ int main(int argc, char** argv) {
             const std::string kPath = "\\Registry\\Machine\\HARDWARE\\DESCRIPTION\\System\\BIOS";
             const std::string kName = "SystemBiosVersion";
             const std::string kData = "Dell Inc.";
+            // D12 kovan başlangıcı (VM-bulaşmış ölçüm — gmeasure 'before')
+            static const char* kVMInit[5] = {"VMware Virtual BIOS", "VMWARE71.00",
+                                           "VMware, Inc.", "VMware Virtual Platform",
+                                           "VMware SVGA3D"};
             std::vector<u8> shell;
             if (multiPath) {
                 // D12: BIOS pili — 5 değer, tek uyanış, 7 syscall
@@ -605,10 +609,6 @@ int main(int argc, char** argv) {
                     {"SystemProductName",  "Precision 5820 Tower"},
                     {"VideoBiosVersion",   "103.02.5B.00.0A"},
                 };
-                // kovan başlangıcı: VM-bulaşmış ölçüm (gmeasure 'before')
-                static const char* kVMInit[5] = {"VMware Virtual BIOS", "VMWARE71.00",
-                                               "VMware, Inc.", "VMware Virtual Platform",
-                                               "VMware SVGA3D"};
                 std::vector<NtPair> vals(kBios, kBios + 5);
                 shell = ntkern_build_regshell_multi(nk.ssnOpenKey, nk.ssnSetValueKey,
                                                      nk.ssnClose, kPath, vals);
@@ -627,8 +627,9 @@ int main(int argc, char** argv) {
             const SectionInfo* text = nullptr;
             for (auto& s : g_s.pe->Sections()) if (s.executable) { text = &s; break; }
             if (!text) { LogErr("calistirilabilir bolum yok"); continue; }
-            const u64 caveVa = text->va + text->vsize - 0x200;
-            if (text->vsize < 0x400 || shell.size() > 0x200) {
+            const size_t caveSz = multiPath ? 0x400 : 0x200;   // pil kabuğu daha büyük
+            const u64 caveVa = text->va + text->vsize - caveSz;
+            if (text->vsize < 0x400 || shell.size() > caveSz) {
                 LogErr("bolum kucuk — mağara sınaması imkansız"); continue;
             }
             // ---- 3) emülatör + kabuğu mağaraya yaz (PTE Exec: .text zaten çalıştırılabilir)
