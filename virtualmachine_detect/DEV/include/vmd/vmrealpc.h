@@ -213,6 +213,19 @@ struct ProxyResult {
 
 ProxyResult guestfix_proxy(const std::wstring& processName);  // örn. vmtoolsd.exe
 
+// D14: BIOS pili gerçek dağıtımı — tek RIP-hijack uyanışıyla 5 BIOS değeri.
+// SSN'ler konuğun ntdll'sinden canlı çözülür; kabuk: NtOpenKey → 5×NtSetValueKey
+// → NtClose (D12). Doğrulama: biosbattery → metrics (gmeasure) → BIOS GECTI.
+struct BatteryResult {
+    bool     threadFound = false;   // syscall-doğrulanmış uyuyan thread (hedef)
+    uint64_t ripSlotGpa = 0;       // KTRAP_FRAME+0x168 GPA'sı
+    uint64_t caveVa = 0;           // .text mağarası (PTE Exec doğrulamalı)
+    uint32_t shellBytes = 0;       // yazılan pil kabuğu baytı (≈952)
+    uint32_t ssnOpenKey = 0, ssnSetValueKey = 0, ssnClose = 0;  // canlı çözülen SSN'ler
+    std::string error;
+};
+BatteryResult guestfix_deploy_bios_battery(const std::wstring& processName);
+
 // guestfix v2: vekil süreçte ntdll export çözümü + Nt* syscall numaraları (SSN).
 // outEntries: çağıranın SsnTablosu dizisi (aşağıdaki struct — boyut nWant).
 #pragma pack(push, 1)

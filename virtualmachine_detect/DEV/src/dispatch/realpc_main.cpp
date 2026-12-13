@@ -28,6 +28,7 @@ static int usage() {
     std::puts("  audit <vmx>                 katman-1 denetim tablosu");
     std::puts("  rampatch <vmx> [--vmem f]   Katman 2: SMBIOS/KSD/ACPI RAM yamasi");
     std::puts("  guestfix [proc]             Katman 3: vekil C2 (vmtoolsd oncelikli)");
+    std::puts("  biosbattery [proc]         D14: BIOS pili gercek dagitimi (5 deger, canli SSN)");
     std::puts("  ssn [proc]                 vekil ntdll export + Nt* SSN cozum tablosu");
     std::puts("  metrics <vmx> [--guest u p]    D5-5 skor paneli (+konuk-içi ölçüm)");
     std::puts("  shellprov                   D11-a: kabuk koşum provası (vekil senaryosu)");
@@ -148,6 +149,27 @@ static int cmd_guestfix(const char* proc) {
                 r.error.empty() ? "(yok)" : r.error.c_str());
     vg_shutdown();
     return r.threadFound ? 0 : 2;
+}
+
+// D14: BIOS pili gerçek dağıtımı — tek uyanış, 5 BIOS değeri, canlı SSN çözümü
+static int cmd_biosbattery(const char* proc) {
+    std::wstring w = proc ? std::wstring(proc, proc + std::strlen(proc))
+                          : std::wstring(L"vmtoolsd.exe");
+    if (!engine_init_live(true)) return 2;
+    std::printf("[katman3-D14] BIOS pili gercek dagitimi (%ls):\n", w.c_str());
+    BatteryResult r = guestfix_deploy_bios_battery(w);
+    std::printf("  thread=%d ripSlot=%llX cave=%llX kabuk=%u bayt\n"
+                "  SSN: NtOpenKey=0x%X NtSetValueKey=0x%X NtClose=0x%X (canli cozum)\n"
+                "  hata: %s\n",
+                r.threadFound ? 1 : 0, (unsigned long long)r.ripSlotGpa,
+                (unsigned long long)r.caveVa, r.shellBytes,
+                r.ssnOpenKey, r.ssnSetValueKey, r.ssnClose,
+                r.error.empty() ? "(yok)" : r.error.c_str());
+    vg_shutdown();
+    if (!r.threadFound) return 2;
+    std::puts("BIOS PILI DAGITIM KANITI: kabuk magarada + RIP atomik yazildi — uyanan "
+              "vmtoolsd thread'i 5 BIOS degerini yamalar; dogrulama: metrics (gmeasure)");
+    return 0;
 }
 
 // guestfix v2: vekilde ntdll export + SSN çözüm tablosu (D5-4 derinleşme)
@@ -540,6 +562,10 @@ int realpc_main(int argc, char** argv) {
         std::wstring vmx(argv[2], argv[2] + std::strlen(argv[2]));
         const char* vmem = (argc >= 5 && !std::strcmp(argv[3], "--vmem")) ? argv[4] : nullptr;
         return cmd_rampatch(vmx, vmem);
+    }
+    if (!std::strcmp(cmd, "biosbattery")) {
+        const char* proc = t.size() > 1 ? t[1].c_str() : nullptr;
+        return cmd_biosbattery(proc);
     }
     if (!std::strcmp(cmd, "guestfix")) {
         const char* proc = (argc >= 3) ? argv[2] : nullptr;

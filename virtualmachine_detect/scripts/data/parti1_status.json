@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 1025, "errors": 9, "repos_with_findings": 442, "done_total": 27025, "kept_bytes": 2177649, "keep_budget": 3572809728, "last_repo": "rdrgporto/elastic-stack-vagrant", "ts": 1797127556.9171803}
+{"parti": 1, "selected": 28000, "processed_new": 1094, "errors": 9, "repos_with_findings": 480, "done_total": 27094, "kept_bytes": 2624995, "keep_budget": 3572809728, "last_repo": "iiinno/RustScrapling", "ts": 1797127677.3643672}
