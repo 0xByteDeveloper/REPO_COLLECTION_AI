@@ -103,6 +103,78 @@ PNG kanıt olarak saklanır, tam metrik dökümü `mcg_debug.log`'dadır:
 | `screenshots/mod3_emu.png` | `--mode 3 --file hedef.exe --emu --steps 4000` | Unicorn koşusu: CreateMutexW→ERROR_ALREADY_EXISTS(183)→ExitProcess(2) — **koruma ÇALIŞTI** |
 | `screenshots/mod3_bypass.png` | `--mode 3 --file hedef.exe --emu --bypass` | CreateMutexW→yeni handle, GetLastError=0→ExitProcess(0) — **koruma ETKİSİZ** |
 
+### v2.0 doğrulama (oturum-11, 2026-12-13)
+
+| SS | Test | Gözlenen sonuç |
+|---|---|---|
+| `screenshots/v2_selftest.png` | `--selftest` | **26/26 PASS** (SHA-256, CRC32, JSON, kural, karar, imza, rapor, config, self-guard) |
+| `screenshots/v2_mode1.png` | `--mode 1 --app MyGame` | Tüm metrikler + SSS karar kartı (SIM) |
+| `screenshots/v2_mode2.png` | `--mode 2 --all` | Süreç taraması + sıralama (0 aday: sandbox'ta guard yok) |
+| `screenshots/v2_mode3.png` | `--mode 3 --file test.exe --emu` | CreateMutexW → ERROR_ALREADY_EXISTS → ExitProcess(2): **koruma ÇALIŞTI** |
+| `screenshots/v2_sigscan.png` | `--sigscan build/mcg` | E9/EB/INT3/UD2/UPX adayları |
+| `screenshots/v2_coverage.png` | `verify_coverage.py` | **80/80 aile kanıtlı** |
+
+Ayrıca: ASAN+UBSAN derlemesi temiz (selftest 26/26, mod 1 hatasız);
+`tests/run_all.sh` uçtan uca regresyon geçti.
+
 Unicorn koşusunun bellek görünümü bölümü yazmaçları (RAX/RCX/RDX/R8/RIP/RSP), stack ilk 16
 bayt, section hexdump'ları ve `TEB->BeingDebugged=0` değerini raporlar — "dosyayı açmadan
 process belleği nasıl görünürdü" hedefinin doğrudan gösterimi.
+
+## v2.0 — GOD SSS TIER MVP katmanı (oturum-11)
+
+v2.0, aynı çekirdeğin üzerine **karar, rapor, imza, öz-bütünlük, yapılandırma ve
+çekirdek** katmanlarını ekler. Amaç: "algılar"dan "karar verir, kanıtlar, raporlar,
+kendini korur" seviyesine çıkmak.
+
+| Katman | Dosya | Ne sağlar |
+|---|---|---|
+| Kural motoru | `src/core/rule_engine.cpp` | Gömülü + harici JSON kural paketi, ağırlıklı SSS kararı (C..SSS), güven |
+| Rapor | `src/core/report.cpp` | JSON / Markdown / HTML / CSV + IOC dışa aktarımı |
+| İmza tarayıcı | `src/core/sig_scan.cpp` | YARA-lite bayt imzaları; dosya + kendi bellek taraması |
+| Entropi | `src/core/pe_file.cpp` | Section Shannon entropisi (>=7.2 → packer/şifre adayı) |
+| Çekirdek API | `src/core/pe_file.cpp` | Zw*/Ps*/Mm*/Ob*/Ke* kullanımı (driver baypas aracı) |
+| Hedef bellek | `src/core/process_inspect.cpp` | `--all` süreç sıralama + hedef bellekte mutex/koruma izi |
+| Öz-bütünlük | `src/core/self_guard.cpp` | `.text` CRC32 tabanı, tamper, debugger/ptrace, `--watch` |
+| Yapılandırma | `src/core/config.cpp` | `mcg.conf` + `MCG_*` env + CLI önceliği |
+| Çekirdek köprüsü | `src/core/kernel_bridge.cpp`, `driver/mcgdrv.c` | `\\.\MCGGuard` IOCTL, süreç telemetri sürücüsü kaynağı |
+| Testler | `src/core/selftest.cpp`, `tests/run_all.sh` | 26 birim testi + uçtan uca regresyon |
+
+### Yeni kullanım
+
+```bash
+./build/mcg --selftest                                  # 26/26 test
+./build/mcg --mode 1 --app MyGame \
+    --report rapor.json --html rapor.html --md rapor.md --csv ioc.csv
+./build/mcg --mode 1 --app MyGame --rules rules/mcg_rules.json   # 49 harici kural
+./build/mcg --mode 3 --file hedef.exe --emu --bypass
+./build/mcg --sigscan dosya.exe                          # bayt imza taraması
+./build/mcg --coverage                                   # 80 aile <-> modül haritası
+./build/mcg --config mcg.conf.example
+./build/mcg --mode 1 --watch                             # öz-bütünlük watchdog
+```
+
+Çıkış kodları: `0` temiz/izin, `2` ikinci örnek engellendi, `3` imza adayı,
+`4` tamper tespiti, `1` kullanım hatası.
+
+### Düzeltmeler
+
+- **SHA-256 K[28] sabiti** düzeltildi (`0xc6e00bf8` → `0xc6e00bf3`); HWID bileşimi
+  artık standart SHA-256 ile hesaplanıyor (`sha256("abc")` vektör testi geçiyor).
+- `hexs()` büyük harf üretir; imza derleyici en az 1 sabit bayt kabul eder.
+
+### SSS tamamlanma denetimi
+
+`docs/MVP_CHECKLIST.md`: 30 kalemde **TAM 24, KISMİ 5, YOK 3** (ağırlıklı ~%88).
+Kilit açık uçlar: Windows gerçek donanım ölçümü, sürücü imza/yükleme testi, CI.
+
+
+## HARDCORE_EAT — 187K evren canlı satır analizi (oturum-12)
+
+`HARDCORE/` klasörü, GithubEater MOD-14 (gh_hardcore.py, AI_TOOLS commit 7480b94) ile **178,315 repo / 2,105,724,301 satır kaynak kodun canlı analizinden** üretildi (codeload kanalı, 0 API puanı):
+
+- `HARDCORE/technique_matrix.tsv` + `hardcore_report.json` — 57 ailenin ölçülmüş dağılımı (hangi teknik kaç repoda)
+- `HARDCORE/top_repos.tsv` — en yüksek puanlı kaynaklar (kendi projemize katacak repolar)
+- `HARDCORE/MCG_LAB/` — sentez: ALGORITMA_KATALOGU.md + harvest/ (atıflı gerçek kodlar) + src/ (ölçülmüş C++ mimari iskeleti)
+
+COVERAGE.md 'repo sayısı' sütunu bu ölçümle güncellenmiştir (uydurma sayı yok).

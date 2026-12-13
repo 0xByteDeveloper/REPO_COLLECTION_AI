@@ -19,5 +19,13 @@ g++ -std=c++17 -O2 -Wall -I"$DEV/include" \
     "$DEV/src/core/process_inspect.cpp" \
     "$DEV/src/core/pe_file.cpp" \
     "$DEV/src/core/emu_preview.cpp" \
+    "$DEV/src/core/rule_engine.cpp" \
+    "$DEV/src/core/report.cpp" \
+    "$DEV/src/core/sig_scan.cpp" \
+    "$DEV/src/core/self_guard.cpp" \
+    "$DEV/src/core/config.cpp" \
+    "$DEV/src/core/kernel_bridge.cpp" \
+    "$DEV/src/core/selftest.cpp" \
+    "$DEV/src/core/hardcore_table.cpp" \
     -o "$DEV/build/mcg" -pthread
 echo "OK -> $DEV/build/mcg"

@@ -19,6 +19,14 @@ add_executable(mcg
     src/core/process_inspect.cpp
     src/core/pe_file.cpp
     src/core/emu_preview.cpp
+    src/core/rule_engine.cpp
+    src/core/report.cpp
+    src/core/sig_scan.cpp
+    src/core/self_guard.cpp
+    src/core/config.cpp
+    src/core/kernel_bridge.cpp
+    src/core/selftest.cpp
+    src/core/hardcore_table.cpp
 )
 
 if(MSVC)
