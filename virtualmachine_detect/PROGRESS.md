@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 05:37:36)
+## Şu anki durum  (güncelleme: 2026-12-13 05:47:41)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 34564 / 60.676 |
+| İşlenen repo | 34947 / 60.676 |
 | Seçim penceresi | 36000 (bu zincir koşusu) |
-| Bulgulu repo | 13502 |
-| Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 82.2 MB (%80 disk kuralı) |
+| Bulgulu repo | 13663 |
+| Hata (boş/silinmiş) | 5 |
+| Korunan kaynak | 83.0 MB (%80 disk kuralı) |
 | DEV metrik motoru | 483 |
-| Son repo | valcalepi/virtualcontrol.github.io |
-| Son koşu zamanı | 2026-12-13 05:37:34 |
+| Son repo | cloudbase/checkhypervisor |
+| Son koşu zamanı | 2026-12-13 05:47:38 |
 
 ## Zincir
 

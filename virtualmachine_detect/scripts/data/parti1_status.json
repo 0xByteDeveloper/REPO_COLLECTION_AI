@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 36000, "processed_new": 565, "errors": 2, "repos_with_findings": 145, "done_total": 34565, "kept_bytes": 364821, "keep_budget": 3443756236, "last_repo": "soultecag/vChecker", "ts": 1797140257.3408318}
+{"parti": 1, "selected": 36000, "processed_new": 947, "errors": 5, "repos_with_findings": 305, "done_total": 34947, "kept_bytes": 1144810, "keep_budget": 3443756236, "last_repo": "cloudbase/checkhypervisor", "ts": 1797140858.2548754}
