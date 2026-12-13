@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 03:26:34)
+## Şu anki durum  (güncelleme: 2026-12-13 03:36:39)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 29774 / 60.676 |
-| Seçim penceresi | 30000 (bu zincir koşusu) |
-| Bulgulu repo | 11888 |
-| Hata (boş/silinmiş) | 5 |
-| Korunan kaynak | 72.6 MB (%80 disk kuralı) |
+| İşlenen repo | 30099 / 60.676 |
+| Seçim penceresi | 32000 (bu zincir koşusu) |
+| Bulgulu repo | 12017 |
+| Hata (boş/silinmiş) | 2 |
+| Korunan kaynak | 73.3 MB (%80 disk kuralı) |
 | DEV metrik motoru | 443 |
-| Son repo | lushtree-cn-honeyzhao/WeixinMultiPlatform |
-| Son koşu zamanı | 2026-12-13 03:26:32 |
+| Son repo | Rowtion/hi0-computer |
+| Son koşu zamanı | 2026-12-13 03:36:36 |
 
 ## Zincir
 
