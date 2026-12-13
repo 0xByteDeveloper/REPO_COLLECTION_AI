@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-10 17:38:35)
+## Şu anki durum  (güncelleme: 2026-12-13 01:35:41)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 25770 / 60.676 |
+| İşlenen repo | 26000 / 60.676 |
 | Seçim penceresi | 26000 (bu zincir koşusu) |
-| Bulgulu repo | 10073 |
+| Bulgulu repo | 10161 |
 | Hata (boş/silinmiş) | 5 |
-| Korunan kaynak | 125.5 MB (%80 disk kuralı) |
-| DEV metrik motoru | 103 |
-| Son repo | mikey1168/Claude-Arsenal |
-| Son koşu zamanı | 2026-12-10 17:38:32 |
+| Korunan kaynak | 62.7 MB (%80 disk kuralı) |
+| DEV metrik motoru | ? |
+| Son repo | huanlin-labs/dsh-isolation-gate |
+| Son koşu zamanı | 2026-12-10 17:45:44 |
 
 ## Zincir
 
