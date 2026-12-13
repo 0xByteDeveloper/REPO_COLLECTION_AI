@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 753, "errors": 9, "repos_with_findings": 317, "done_total": 26753, "kept_bytes": 1900333, "keep_budget": 3572809728, "last_repo": "asm64-hooligan/VMProtect-Python-Memory-Patcher", "ts": 1797127068.1845238}
+{"parti": 1, "selected": 28000, "processed_new": 770, "errors": 9, "repos_with_findings": 322, "done_total": 26770, "kept_bytes": 1900333, "keep_budget": 3572809728, "last_repo": "zyvorai/zyvor-h2kvm", "ts": 1797127096.7508717}
