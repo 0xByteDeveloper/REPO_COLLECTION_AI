@@ -1,7 +1,7 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **13.12.2026 15:38:19** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `e7fd692`
+> Otomatik üretim: **13.12.2026 15:48:24** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `2d763f0`
 
 ## Durum Özeti
 
@@ -92,22 +92,22 @@ tek süreç 24 worker, `c0bd767` uyarlaması + `263fa3e` canlı-hata yaması —
 | Metrik | Değer |
 |---|---|
 | Kalan havuz | 43.806 |
-| İşlenen | **31.852** (%72.7) |
-| Canlı (ok+partial) | 31.473 · ölü 379 |
-| Analiz satır | **542.307.927** |
+| İşlenen | **38.700** (%88.3) |
+| Canlı (ok+partial) | 38.215 · ölü 485 |
+| Analiz satır | **651.495.403** |
 | Durum | KOŞUYOR 🔄 |
-| Son ölçüm satırı | `[gh_hardcore] 31.6K/43.7K (10.5 repo/sn · 20.2 MB/sn) · satır 537.8M · kod 21.5K MB · dead 375 partial 0 err 0 · snippet 20000 · ETA 19m19s` |
+| Son ölçüm satırı | `[gh_hardcore] 38.4K/43.7K (10.6 repo/sn · 20.0 MB/sn) · satır 645.5M · kod 25.6K MB · dead 477 partial 0 err 0 · snippet 20000 · ETA 8m24s` |
 
 Son taranan repolar:
 
 | Repo | Durum | Satır |
 |---|---|---|
-| narakai/WxAppUnpacker | ok | 1.914 |
-| narka333/pycdc | ok | 5.692 |
-| nanos12/pylingual | ok | 11.466 |
-| nar142857/wxappUnpacker | ok | 1.270 |
-| narmada-chittem/unprotected-prod | ok | 0 |
-| narayanr7/unME11 | ok | 1.596 |
+| therealthread/Minecraft-Resource-Packs-Decryptor | ok | 550 |
+| thangqm/retoc | ok | 13.562 |
+| thevashuydv/Code_Deobfuscator_integration | ok | 9.151 |
+| thewhitegoatcb/Unpacker_Util | ok | 326 |
+| thevinnie/UnpackDecimal | ok | 1.278 |
+| tetsupanda/arc_unpacker | ok | 87.197 |
 
 **28 teknik ailesi** düz literal SIMD taramasıyla sayılıyor (VMP/Themida imzaları, OEP/IAT,
 PE meta, entropy, ConfuserEx/.NET, dex dump, PyInstaller/pyc, asar/bytenode, JS deobf,
