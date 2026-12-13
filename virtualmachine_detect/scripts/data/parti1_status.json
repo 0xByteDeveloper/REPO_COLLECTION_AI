@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 1094, "errors": 9, "repos_with_findings": 480, "done_total": 27094, "kept_bytes": 2624995, "keep_budget": 3572809728, "last_repo": "iiinno/RustScrapling", "ts": 1797127677.3643672}
+{"parti": 1, "selected": 28000, "processed_new": 1150, "errors": 9, "repos_with_findings": 503, "done_total": 27150, "kept_bytes": 2624995, "keep_budget": 3572809728, "last_repo": "MrMasterbay/proxmox-iscsi-snapshots", "ts": 1797127777.10232}

@@ -1,54 +1,46 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 10161
+//Kaynak: data/parti1_findings.jsonl | repo: 10649
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
     "HARDWARE\\DESCRIPTION\\System\\BIOS",
-    "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
     "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
-    "HARDWARE\\DESCRIPTION\\System",
-    "SYSTEM\\ControlSet001\\Services\\VBoxMouse",
     "SYSTEM\\ControlSet001\\Services\\VBoxGuest",
+    "SYSTEM\\ControlSet001\\Services\\VBoxMouse",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS",
     "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
     "SYSTEM\\ControlSet001\\Services\\VBoxService",
     "SYSTEM\\ControlSet001\\Services\\VBoxSF",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxMouse",
     "SYSTEM\\CurrentControlSet\\Services\\vmci",
-    "HKLM\\HARDWARE\\Description\\System \\",
     "SYSTEM\\CurrentControlSet\\Services\\vmmouse",
-    "HARDWARE\\DESCRIPTION\\System\\SystemBiosVersion",
-    "HARDWARE\\DEVICEMAP\\Scsi",
-    "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxService",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxSF",
+    "HKLM\\HARDWARE\\Description\\System",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxGuest",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxMouse",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxService",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxSF",
     "HKLM\\HARDWARE\\ACPI\\RSDT\\VBOX__",
     "HKLM\\SOFTWARE\\VMware",
-    "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\",
-    "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\",
-    "HARDWARE\\DESCRIPTION\\System -Name SystemBiosVersion",
-    "HKLM\\HARDWARE\\Description\\System\\SystemBiosVersion",
     "HKEY_LOCAL_MACHINE\\HARDWARE\\ACPI\\FADT\\VBOX__",
     "SYSTEM\\ControlSet001\\Services\\VirtIO-FS Service",
     "SYSTEM\\ControlSet001\\Services\\VirtioSerial",
     "SYSTEM\\ControlSet001\\Services\\vmci",
-    "HKLM\\HARDWARE\\Description\\System",
-    "HARDWARE\\DESCRIPTION\\System -Name SystemBiosVersion -Value",
-    "HARDWARE\\DESCRIPTION\\System -Name VideoBiosVersion -Value",
-    "HARDWARE\\DESCRIPTION\\System -Name SystemBiosDate -Value",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System\\SystemBiosVersion",
     "HKEY_LOCAL_MACHINE\\SOFTWARE\\VMware",
     "HKLM\\SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
+    "HARDWARE\\DESCRIPTION\\System\\SystemBiosVersion",
+    "HARDWARE\\DESCRIPTION\\SYSTEM",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
     "HARDWARE\\DESCRIPTION\\System\\CentralProcessor",
+    "HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0",
     "HKLM\\HARDWARE\\DEVICEMAP\\Scsi",
     "HARDWARE\\DESCRIPTION\\System\\MultifunctionAdapter\\0\\DiskController\\0",
     "CurrentControlSet\\Services\\VboxGuest",
-    "HARDWARE\\DESCRIPTION\\System\\BIOS -Name SystemManufacturer",
+    "SYSTEM\\ControlSet001\\Services\\vmmouse",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxSD",
     "SYSTEM\\CurrentControlSet\\Services\\VmwareAutostartService",
     "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__) ... OK",
@@ -86,11 +78,14 @@ static const char* gParti1RegistryKeys[] = {
     "HKEY_LOCAL_MACHINE\\HARDWARE\\ACPI\\RSDT\\VBOX__",
     "HARDWARE\\DESCRIPTION\\System\\BI",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\vmmouse",
-    "SYSTEM\\ControlSet001\\Services\\vmmouse",
     "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS --",
     "HARDWARE\\DESCRIPTION\\System\\BIOS --",
     "HARDWARE\\DESCRIPTION\\System\\",
-    "HARDWARE\\DESCRIPTION\\System\\MultifunctionAdapter"
+    "HARDWARE\\DESCRIPTION\\System\\MultifunctionAdapter",
+    "HARDWARE\\DEVICEMAP\\Scsi",
+    "SYSTEM\\ControlSet001\\Services\\VMToo",
+    "SYSTEM\\ControlSet001\\Services\\VBoxM",
+    "CurrentControlSet\\Services\\Disk\\Enum"
 };
 
 static const char* gParti1ArtifactFiles[] = {
@@ -100,8 +95,8 @@ static const char* gParti1ArtifactFiles[] = {
     "vboxtray.exe",
     "VBoxGuest.sys",
     "vmwaretray.exe",
-    "VBoxSF.sys",
     "vmmouse.sys",
+    "VBoxSF.sys",
     "vmci.sys",
     "vmwareuser.exe",
     "xenservice.exe",
@@ -145,6 +140,7 @@ static const char* gParti1ArtifactFiles[] = {
     "vmserv.exe",
     "vmwp.exe",
     "vmusbmouse.sys",
+    "VBoxManage.exe",
     "prl_tools_service.exe",
     "vmouse.sys",
     "vmusb.sys",
@@ -167,7 +163,6 @@ static const char* gParti1ArtifactFiles[] = {
     "VBoxDispD3D.dll",
     "vmcli.exe",
     "vmwarebase.dll",
-    "VBoxManage.exe",
     "xen.sys",
     "vmx86.sys",
     "vmnetcfg.exe",
@@ -345,7 +340,12 @@ static const char* gParti1DiskModels[] = {
     "VMware Virtual Ethernet Adapter",
     "QEMU or VirtualBox",
     "virtio-scsi boot disk",
-    "virtio-scsi boot diski"
+    "virtio-scsi boot diski",
+    "QEMU) persistent disks",
+    "VMware vSphere Virtual Machine",
+    "VirtualBox Virtual Machines",
+    "QEMU or VirtualBox with a",
+    "QEMU disk through"
 };
 
 static const char* gParti1VendorStrings[] = {
@@ -412,7 +412,10 @@ static const char* gParti1WmiClasses[] = {
     "Win32_TerminalServiceSetting",
     "Win32_SystemDriver",
     "Win32_TSGen",
-    "Win32_PhysicalMemory"
+    "Win32_PhysicalMemory",
+    "Win32_Keyboard",
+    "Win32_DeviceChangeEvent",
+    "Win32_NetworkAdapterConf"
 };
 
-static constexpr int gParti1Counts[7] = {88,87,10,26,120,9,52};
+static constexpr int gParti1Counts[7] = {83,87,10,26,125,9,55};
