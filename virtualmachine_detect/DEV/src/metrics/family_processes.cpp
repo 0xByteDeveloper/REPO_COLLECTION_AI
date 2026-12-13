@@ -41,7 +41,10 @@ std::string to_lower(std::string s) {
     return s;
 }
 
+#if defined(VMD_OS_LINUX)
 // D18: imza-metrik önbelleği — /proc tek okuma, N metrik karşılaştırma.
+// (Guard D18-CI: POSIX dirent yalnız Linux eşleniğinde — MSVC'de yok.
+//  family_generated.cpp cached_comms() ile aynı desen.)
 std::vector<std::string>& cached_comms() {
     static std::vector<std::string> v;
     if (v.empty()) {
@@ -57,6 +60,7 @@ std::vector<std::string>& cached_comms() {
     }
     return v;
 }
+#endif
 
 } // namespace
 
