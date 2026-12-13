@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 30000, "processed_new": 2000, "errors": 5, "repos_with_findings": 933, "done_total": 30000, "kept_bytes": 4788647, "keep_budget": 3525391155, "last_repo": "ligoj/plugin-vm", "ts": 1797132756.73345}
+{"parti": 1, "selected": 32000, "processed_new": 13, "errors": 1, "repos_with_findings": 1, "done_total": 30013, "kept_bytes": 0, "keep_budget": 3489126809, "last_repo": "mayaisacat/demise", "ts": 1797132860.4974482}

@@ -29998,3 +29998,16 @@ yosbelms/jailed-function
 ejserna/Object-Oriented-Haskell
 SimplyProgrammer/Invidious-podman-LXC-VM
 ligoj/plugin-vm
+Snille/Proxmox-Notes
+DesignLiquido/harpy
+orassayag/spam-revenge
+kate8382/AURA
+Fu-LLC/CyberFlipper
+0xbbuddha/Aphrodite
+Rawknee-69/Beta-Claw
+j2me-preservation/MascotCapsule
+urfavhazee/Fortnite-Offsets
+NiV-L-A/vscode-clps2c
+Volcanware/Minecraft-Skid-Assistant
+enjarai/rolling-down-in-the-deep
+mayaisacat/demise
