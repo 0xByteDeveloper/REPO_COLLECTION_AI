@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 32000, "processed_new": 2000, "errors": 6, "repos_with_findings": 780, "done_total": 32000, "kept_bytes": 3945824, "keep_budget": 3489126809, "last_repo": "amoffatt/sandbox-cmd", "ts": 1797136105.8113503}
+{"parti": 1, "selected": 34000, "processed_new": 131, "errors": 2, "repos_with_findings": 30, "done_total": 32131, "kept_bytes": 612069, "keep_budget": 3466398924, "last_repo": "akshitrao33/agentfence", "ts": 1797136363.7680438}
