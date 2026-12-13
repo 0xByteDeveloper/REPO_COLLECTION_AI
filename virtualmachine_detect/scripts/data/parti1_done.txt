@@ -34035,3 +34035,15 @@ ravenculbertsonzqgqq-ux/vidsme-2api
 jmtmotter1/data_dedup_contamination_signature_match
 Apprixx/pypi_auto_updater
 flyingsnowzz/natural-wording
+PengeYuan/Fuck-DC
+bright-cn/sdk-python
+sidongzhang/ai-ops-agent
+igofxex/PE-Obfuscator
+wei011/dongya-kid-check
+nexorin9/med-handler-audit
+CUST-Minecraft/server-ops-agent
+Krenlis/-safetyeval-ops
+ohn606/data-inspection-system
+Plc912/negbin-
+nexorin9/patient-path-anomaly-detector
+Zshuai-zhou/-
