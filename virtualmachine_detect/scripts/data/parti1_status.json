@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 36000, "processed_new": 175, "errors": 1, "repos_with_findings": 15, "done_total": 34175, "kept_bytes": 0, "keep_budget": 3443756236, "last_repo": "YanFei-L/L_URL-Detection", "ts": 1797139652.709374}
+{"parti": 1, "selected": 36000, "processed_new": 565, "errors": 2, "repos_with_findings": 145, "done_total": 34565, "kept_bytes": 364821, "keep_budget": 3443756236, "last_repo": "soultecag/vChecker", "ts": 1797140257.3408318}
