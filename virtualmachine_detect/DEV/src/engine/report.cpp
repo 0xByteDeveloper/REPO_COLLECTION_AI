@@ -72,12 +72,14 @@ std::string format_json(const ScanReport& r) {
       << "\",\"families_hit\":" << r.families_hit
       << ",\"fp_note\":\"" << fpj << "\""
       << ",\"elapsed_ms\":" << r.elapsed_ms
-      << ",\"platform\":\"" << r.host_platform << "\",\"metrics\":[";
+      << ",\"platform\":\"" << esc(r.host_platform) << "\",\"metrics\":[";
     bool first = true;
     for (const auto& m : r.results) {
         if (!first) o << ",";
         first = false;
-        o << "{\"id\":\"" << m.id << "\",\"family\":\"" << m.family
+        // D18: id/family de kaçışlanır — imza kimlikleri "HKLM\\SOFTWARE\\..." gibi
+        // ters-bölü taşır; ham yazım JSON'u bozar (ölçümle yakalandı: \R geçersiz escape).
+        o << "{\"id\":\"" << esc(m.id) << "\",\"family\":\"" << esc(m.family)
           << "\",\"status\":" << (int)m.status
           << ",\"contribution\":" << m.contribution() << ",\"evidence\":[";
         bool e1 = true;

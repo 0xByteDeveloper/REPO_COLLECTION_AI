@@ -1,7 +1,9 @@
 // vmd — exe_main.cpp (dispatch, 2.2 kılığı)
 // vmd_scan: Mod-1 algılayıcı CLI'si — motoru koşar, tablo+JSON raporlar; --json ile makine
 // çıktısı. DUVAR açıkken VM kararı → sessiz çıkış (2.2). --wall2: DUVAR v2 zırh katmanları
-// (integrity+antidebug+geç-ölüm) devrede — VMP runtime deseni. Bu dosya tek-ölçek: küçük tut.
+// (integrity+antidebug+geç-ölüm) devrede — VMP runtime deseni. --god: MVP GOD SSS+ TIER
+// ön ayarı — tüm modüller tek komutla azami duruşta (audit+wall2+harden doğrulama).
+// Bu dosya tek-ölçek: küçük tut.
 #include "vmd/engine.h"
 #include "vmd/report.h"
 #include "vmd/wall.h"
@@ -17,12 +19,15 @@
 int main(int argc, char** argv) {
     vmd::SelfCheck::get().establish();
 
-    bool json = false, wall_on = false, wall2_on = false, audit = false;
+    bool json = false, wall_on = false, wall2_on = false, audit = false, god_on = false;
     for (int i = 1; i < argc; ++i) {
         if (!std::strcmp(argv[i], "--json")) json = true;
         if (!std::strcmp(argv[i], "--wall")) wall_on = true;
         if (!std::strcmp(argv[i], "--wall2")) wall2_on = true;
         if (!std::strcmp(argv[i], "--audit")) audit = true;
+        // MVP GOD SSS+ TIER — GOD MOD: azami duruş (audit + duvar v2 + sertleştirme
+        // doğrulaması + 4-mod durum paneli). VM kararında sessiz yaptırım wall2 ile.
+        if (!std::strcmp(argv[i], "--god")) { god_on = true; wall2_on = true; audit = true; }
     }
 
     vmd::Engine eng;
@@ -62,6 +67,35 @@ int main(int argc, char** argv) {
                     fam_count, overall);
         if (!rep.fp_note.empty())
             std::printf("FP istisnası: %s\n", rep.fp_note.c_str());
+    }
+
+    if (god_on && !json) {
+        // ---- MVP GOD SSS+ TIER — GOD MOD paneli (azami duruş kanıtı) ----
+        // zırh ÖNCE kurulur (panel gerçek kurulmuş durumu raporlar; arm mükerrersiz).
+        vmd::WallV2::get().arm();
+        std::printf("\n==================================================\n");
+        std::printf("  MVP GOD SSS+ TIER — GOD MOD AKTIF\n");
+        std::printf("==================================================\n");
+        std::printf("[Mod 1] ALGILAYICI   : %zu metrik kosuldu — karar: %s (skor %.3f)\n",
+                    rep.results.size(), vmd::verdict_name(rep.verdict), rep.score);
+        const int fam_hits = rep.families_hit;
+        std::printf("[Mod 2] DUVAR v2     : zirh KURULDU (bölge tablosu + self-CRC), "
+                    "aile kaniti: %d\n", fam_hits);
+        std::printf("        - integrity  : %s\n",
+                    vmd::WallV2::get().sample_integrity() == vmd::ArmorStatus::Ok
+                        ? "TEMIZ" : "IHLAL");
+        std::printf("        - antidebug  : %s\n",
+                    vmd::WallV2::get().probe_debugger() == vmd::ArmorStatus::Ok
+                        ? "TEMIZ" : "IHLAL");
+        std::printf("        - yaptirim   : %s\n",
+                    rep.verdict == vmd::Verdict::VirtualMachine
+                        ? "VM karari → sessiz cikis (2.2)" : "temiz konak → kapu acik");
+        std::printf("[harden] SelfCheck   : %s\n",
+                    vmd::SelfCheck::get().verify() ? "DOGRULANDI" : "BASARISIZ");
+        std::printf("[Mod 3] KIRICI       : livestep (../livestep) — ayri arac; "
+                    "load/edit/run/mem2 + PDBX\n");
+        std::printf("[Mod 4] VM_REALPC    : vmd_realpc (ayri CLI) — katman1/2/3 + x1 panel\n");
+        std::printf("==================================================\n");
     }
 
     // Kendini-doğrulama: tarama kanalları bozulmadıysa karar güvenilir.

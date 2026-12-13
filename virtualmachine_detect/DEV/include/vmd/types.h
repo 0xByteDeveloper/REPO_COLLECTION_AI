@@ -99,6 +99,9 @@ inline const FamilyWeight kDefaultFamilyWeights[] = {
     {"sandbox",     0.08f, 2},
     {"thermal",     0.04f, 1},
     {"net",         0.04f, 1},
+    // D18: parti beslemesi ailesi — FP direnci için confirm=2 (tek başına tek imza
+    // vuruşu aileyi saydırmaz; VM misafirleri onlarca imza vurur, sahte tek vuruşlar ölü).
+    {"generated",   0.10f, 2},
 };
 
 } // namespace vmd

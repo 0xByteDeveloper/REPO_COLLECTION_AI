@@ -33,6 +33,62 @@
 namespace vmd {
 namespace {
 
+// ------------------------------------------------------------ D18: çalışma-zamanı FP bekçisi
+// feed_dev.py D18 filtresinin C++ tarafındaki ikinci savunma hattı: beslemeden
+// herhangi bir gerilemeyle FP deseni gelirse metrik KAYDA GİRMEZ (güven ama
+// doğrula). Kural kümesi feed_dev.py D18 ile birebir.
+bool parti_registry_entry_is_fp(const std::string& k) {
+    if (k.size() < 6 || k.find('\\') == std::string::npos) return true;
+    // her-PC anahtarları (HKLM-göreli)
+    static const char* kEveryPc[] = {
+        "SYSTEM", "SOFTWARE\\Microsoft\\Cryptography",
+        "HARDWARE\\DESCRIPTION\\System", "HARDWARE\\DESCRIPTION\\System\\BIOS",
+        "HARDWARE\\DESCRIPTION\\System\\CentralProcessor",
+        "HARDWARE\\ACPI", "HARDWARE\\DEVICEMAP\\Scsi",
+        "HARDWARE\\DESCRIPTION\\System\\MultifunctionAdapter",
+    };
+    std::string low = k;
+    for (auto& c : low) if (c >= 'A' && c <= 'Z') c += 32;
+    for (const char* e : kEveryPc) {
+        std::string el(e);
+        for (auto& c : el) if (c >= 'A' && c <= 'Z') c += 32;
+        if (low == el) return true;
+    }
+    // konak-tarafı (VM yazılımı kuran gerçek PC)
+    static const char* kHost[] = {
+        "services\\vmci", "services\\vmnet", "services\\vmx86",
+        "services\\vboxdrv", "services\\vboxusb", "services\\vboxsup",
+        "services\\vmswitch", "software\\vmware" "\\", "software\\microsoft\\hyper-v",
+    };
+    for (const char* h : kHost) if (low.find(h) != std::string::npos) return true;
+    // prose/kesik işaretleri
+    if (k.find("...") != std::string::npos || k.find(" --") != std::string::npos ||
+        k.find("isnt") != std::string::npos || k.find("OK") != std::string::npos ||
+        k.find("(") != std::string::npos)
+        return true;
+    const size_t last_bs = k.find_last_of('\\');
+    const std::string last = last_bs == std::string::npos ? k : k.substr(last_bs + 1);
+    if (last.size() < 4) return true;   // kesik son-segment
+    return false;
+}
+
+bool parti_file_entry_is_fp(const std::string& f) {
+    std::string low = f;
+    for (auto& c : low) if (c >= 'A' && c <= 'Z') c += 32;
+    // konak-tarafı sürücü/araçlar (VM yazılımı kuran gerçek PC'de yaşar)
+    static const char* kHost[] = {
+        "vboxdrv.sys", "vboxsup.sys", "vboxnetadp.sys", "vboxnetlwf.sys",
+        "vboxnetnat.sys", "vboxmanage.exe", "vmx86.sys", "vmnet.sys",
+        "vmnetcfg.exe", "vmrun.exe", "vmplayer.exe", "vmware.exe",
+        "vmwarebase.dll", "vmwp.exe", "vmconnect.exe", "vmswitch.sys",
+        "vmci.sys", "qemu.exe",
+    };
+    for (const char* h : kHost) if (low == h) return true;
+    if (low.find("detect") != std::string::npos) return true;   // dedektör aracı, artefakt değil
+    if (low.size() > 5 && low.compare(low.size() - 4, 4, ".inf") == 0) return true;  // yanlış konum
+    return false;
+}
+
 #if defined(VMD_OS_LINUX)
 std::string read_file_str(const char* path) {
     std::FILE* f = std::fopen(path, "rb");
@@ -221,8 +277,17 @@ namespace {
 
 bool probe_reg_key(const char* k) {
 #if defined(VMD_OS_WINDOWS)
+    // D18-6 savunmacı normalleştirme: beslemeden "HKLM\\..." önekli girdi gelirse
+    // soy (RegOpenKeyExA HKLM kökü ALTINDA arar — önekli yol asla eşleşmezdi).
+    std::string key(k);
+    const char* prefixes[] = {"HKEY_LOCAL_MACHINE\\", "HKLM\\"};
+    for (const char* pre : prefixes) {
+        const size_t n = std::strlen(pre);
+        if (key.rfind(pre, 0) == 0) key = key.substr(n);
+    }
+    while (!key.empty() && key.back() == '\\') key.pop_back();
     HKEY h = nullptr;
-    if (RegOpenKeyExA(HKEY_LOCAL_MACHINE, k, 0, KEY_READ, &h) == ERROR_SUCCESS) {
+    if (RegOpenKeyExA(HKEY_LOCAL_MACHINE, key.c_str(), 0, KEY_READ, &h) == ERROR_SUCCESS) {
         RegCloseKey(h);
         return true;
     }
@@ -323,9 +388,11 @@ void register_generated_signature_metrics() {
     auto& reg = MetricRegistry::get();
 
     // ---- registry anahtarları (her anahtar = ayrı tarama tekniği)
+    // D18: kayıt sırasında çalışma-zamanı FP bekçisi — filtre dışı girdi kayda girmez.
     constexpr size_t kNReg = sizeof(gParti1RegistryKeys) / sizeof(gParti1RegistryKeys[0]);
     for (size_t i = 0; i < kNReg; ++i) {
         const char* k = gParti1RegistryKeys[i];
+        if (parti_registry_entry_is_fp(k)) continue;   // D18 bekçi: FP girmez
         const std::string id = "sig.reg[" + std::to_string(i) + "] " + k;
         reg.add(id, "generated", 1.2f, [id, k](const MetricContext&) -> MetricResult {
             MetricResult r; r.id = id; r.family = "generated"; r.weight = 1.2f;
@@ -340,10 +407,11 @@ void register_generated_signature_metrics() {
         });
     }
 
-    // ---- artefakt dosyaları (her dosya = ayrı teknik)
+    // ---- artefakt dosyaları (her dosya = ayrı teknik; D18 bekçi devrede)
     constexpr size_t kNFiles = sizeof(gParti1ArtifactFiles) / sizeof(gParti1ArtifactFiles[0]);
     for (size_t i = 0; i < kNFiles; ++i) {
         const char* f = gParti1ArtifactFiles[i];
+        if (parti_file_entry_is_fp(f)) continue;       // D18 bekçi: konak-tarafı/çöp girmez
         const std::string id = "sig.file[" + std::to_string(i) + "] " + f;
         reg.add(id, "generated", 1.0f, [id, f](const MetricContext&) -> MetricResult {
             MetricResult r; r.id = id; r.family = "generated"; r.weight = 1.0f;

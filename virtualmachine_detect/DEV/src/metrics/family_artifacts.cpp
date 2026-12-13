@@ -31,15 +31,14 @@ std::string read_file_str(const char* path) {
 }
 
 const char* kArtifactFiles[] = {
+    // D18: vmci.sys / vmnet*.sys / vmnetuserif.sys KONAK sürücüleridir (VMware
+    // kuran gerçek PC'nin drivers dizininde yaşarlar) — çıkarıldılar.
     "C:\\Windows\\System32\\drivers\\VBoxMouse.sys",
     "C:\\Windows\\System32\\drivers\\VBoxGuest.sys",
     "C:\\Windows\\System32\\drivers\\VBoxVideo.sys",
     "C:\\Windows\\System32\\drivers\\vboxvideo.sys",
-    "C:\\Windows\\System32\\drivers\\vmci.sys",
     "C:\\Windows\\System32\\drivers\\vmmouse.sys",
     "C:\\Windows\\System32\\drivers\\vmx_svga.sys",
-    "C:\\Windows\\System32\\drivers\\vmnet*.sys",
-    "C:\\Windows\\System32\\drivers\\vmnetuserif.sys",
     "C:\\Windows\\System32\\VBoxTray.exe",
     "C:\\Windows\\System32\\VBoxService.exe",
     "C:\\Windows\\System32\\vmtoolsd.exe",
@@ -184,7 +183,42 @@ bool pci_vendor_present(std::string& found) {
 #endif
     }
 
+// D18: tek artefakt-dosyası sondası. Dönüş: 1=hit, 0=miss, -1=kanal yok.
+static int probe_one_artifact(const char* p) {
+#if defined(VMD_OS_WINDOWS)
+    return GetFileAttributesA(p) != INVALID_FILE_ATTRIBUTES ? 1 : 0;
+#else
+    (void)p;
+    return -1;
+#endif
+}
+
 void register_family_artifacts() {
+    // D18: imza-metrik yükseltmesi — her artefakt dosyası ayrı tekniktir
+    // (al-khaser sayım deseni).
+    auto& reg = MetricRegistry::get();
+    constexpr size_t kNFiles = sizeof(kArtifactFiles) / sizeof(kArtifactFiles[0]);
+    for (size_t i = 0; i < kNFiles; ++i) {
+        const char* p = kArtifactFiles[i];
+        const std::string id = "art.file[" + std::to_string(i) + "] " + p;
+        reg.add(id, "artifacts", 1.0f, [id, p](const MetricContext&) -> MetricResult {
+            MetricResult r; r.id = id; r.family = "artifacts"; r.weight = 1.0f;
+            const int rc = probe_one_artifact(p);
+            if (rc == 1) {
+                r.status = ObsStatus::Hit;
+                Evidence e; e.detail = std::string("dosya var: ") + p;
+                e.source = "manual:al-khaser/pafish"; e.weight = 9;
+                r.evidence.push_back(e);
+            } else if (rc == 0) r.status = ObsStatus::Miss;
+            else {
+                r.status = ObsStatus::Unavailable;
+                Evidence e; e.detail = "Windows kanalı"; e.weight = 0;
+                r.evidence.push_back(e);
+            }
+            return r;
+        });
+    }
+
     VMD_METRIC_FN("artifacts.files", "artifacts", 1.2f, mb_artifacts_files);
 
     VMD_METRIC_FN("artifacts.pci_vendor", "artifacts", 1.1f, mb_artifacts_pci_vendor);

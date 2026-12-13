@@ -30,6 +30,26 @@ int main() {
     CHECK(!vmd::format_console(rep).empty(), "konsol raporu üretildi");
     CHECK(!vmd::format_json(rep).empty() &&
           vmd::format_json(rep).front() == '{', "JSON raporu üretildi");
+    // D18: JSON kaçış regresyonu — imza kimlikleri "SYSTEM\\CurrentControlSet\\..."
+    // gibi ters-bölü taşır; ham yazım \C geçersiz escape üretirdi (ölçümle yakalandı).
+    // Kaçışlanmış JSON'da çift-ters-bölü ("\\\\") dizisi görünmeli.
+    {
+        const std::string j = vmd::format_json(rep);
+        CHECK(j.find("\\\\") != std::string::npos,
+              "D18: JSON ters-bölü kaçışlaması (\\\\) — geçersiz escape düzeltmesi");
+        bool raw_backslash_key = false;
+        for (size_t p = 0; p + 1 < j.size(); ++p) {
+            if (j[p] != '\\') continue;
+            const char c = j[p + 1];
+            if (c == '"' || c == '\\' || c == 'n' || c == 'r' || c == 't' || c == '/') {
+                ++p;                     // geçerli kaçış çifti — ikisini birlikte atla
+                continue;
+            }
+            raw_backslash_key = true;    // \C gibi geçersiz kaçış
+            break;
+        }
+        CHECK(!raw_backslash_key, "D18: JSON'da kaçışlanmamış ters-bölü yok");
+    }
 
     // duvar: temiz karar yaptırım uygulamaz; süreç ölmez.
     vmd::Wall w;

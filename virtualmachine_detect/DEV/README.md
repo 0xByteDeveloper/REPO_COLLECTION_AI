@@ -1,7 +1,9 @@
 # DEV — vmd: "en koruyucu" sanal makine tesbit/duvar/kırıcı/gerçek-PC süitinin çekirdeği
 
 > REPO_COLLECTION_AI / virtualmachine_detect / DEV — ProjectGuided.md'de tanımlı 4 yetenekli
-> süitin C++ gerçeklemesi. D2/D3: motor + 17 aile + DUVAR v2 + FP katmanı + D13: **imza-metrik yükseltmesi** (443 metrik — al-khaser x5 hedefi ASILDI, sayı parti havuzuyla canlı büyür) +
+> süitin C++ gerçeklemesi. D2/D3: motor + 17 aile + DUVAR v2 + FP katmanı + D13: imza-metrik
+> yükseltmesi + D18: **yanlış-pozitif temizliği + x3 entegrasyonu + GOD MOD** (306 ölçülmüş
+> metrik — hepsi vetted; al-khaser ×5 hedefi ASILDI) +
 > duvar + sertleştirme; D5: **Mod 4 VM_REALPC_controlmanager** (3 katman yama motoru + x1 paneli);
 > parti döngüsü (60.676 repo) her partide büyütür.
 
@@ -9,10 +11,11 @@
 
 | Mod | Yetenek | Durum |
 | --- | --- | --- |
-| 1 — ALGILAYICI | sanal makine metrikleri (al-khaser ×5+ hedef) | **D13: 443 metrik / 17 aile** (imza-metrik yükseltmesi: parti havuzunun her bulgusu kendi metriği; sayı havuzla büyür — 60k tamamlandığında katlanarak artar) |
+| 1 — ALGILAYICI | sanal makine metrikleri (al-khaser ×5+ hedef) | **D18: 306 ölçülmüş metrik / 16 aile** (imza-metrik yükseltmesi + FP temizliği: her imza vetted — her-PC/konak-tarafı/prose girdiler elendi; sayı parti havuzuyla canlı büyür) |
 | 2 — DUVAR | VM'de çalışmayı engelleme (2.1 DLL / 2.2 EXE) | wall + wall2 (VMP kazımalı zırh) + iki kabuk; CI kanıtlı |
-| 3 — KIRICI | korumalı exe/dll etkisizleştirme (MVP_GOD + i4M) | `../livestep/` ÇALIŞIR durumda (map/edit/run/mem2/cont) |
+| 3 — KIRICI | korumalı exe/dll etkisizleştirme (MVP_GOD + i4M) | `../livestep/` ÇALIŞIR durumda (map/edit/run/mem2/cont + PDBX + bt) |
 | 4 — VM_REALPC | sanal makineyi gerçek PC gösterme (CMx) | **D5-1..6 uygulandı** (aşağıda) |
+| **GOD MOD** | MVP GOD SSS+ TIER — azami duruş | `vmd_scan --god` (aşağıda) |
 
 ## Yapı
 
@@ -32,7 +35,7 @@ DEV/
 │   ├── wall/             yaptırım: Refuse / SilentExit / Delayed / Trap
 │   ├── harden/           VMP ilhamlı: derleme-anı sabit şifreleme + imaj bütünlüğü
 │   └── dispatch/         exe_main.cpp (vmd_scan CLI) + dll_main.cpp (vmd_guard.dll)
-└── tests/                motor duman testi (>=250 eşiği — D13 5× al-khaser; 443 metrik) + host_inject.cpp (2.1 provası)
+└── tests/                motor duman testi (>=250 eşiği — D13 5× al-khaser; D18 sonrası 306 ölçüldü) + host_inject.cpp (2.1 provası)
 ```
 
 ## D2 — 12 Windows kanalı (guided.md §20)
@@ -121,12 +124,70 @@ SMBIOS→1+2+3 · CPUID→1 · MAC→1+2+3 · registry→3 · dosya→3 · ACPI�
 
 `src/metrics/family_generated.cpp` — parti besleme havuzunun her bulgusu
 KENDİ metrik kimliğine yükseltildi (al-khaser ölçüm deseni: her anahtar/dosya/
-MAC/disk denetimi ayrı TEKNİKTİR): 88 registry + 87 dosya + 10 süreç + 26 MAC
-+ 120 disk + 9 CPUID-imza = **340 yeni imza-metriği** → motor **103 → 443**
-(al-khaser ≈50-60 teknik × 5 = 250+ hedefi aşıldı). Kanal önbelleği: N imza
-tek sistem sorgusuna iner (120 disk imzası = 1 /sys okuma + karşılaştırma).
-Sayı canlıdır: her parti yeni bulgularla metric sayısını büyütür (60k havuz
-tamamlanınca katlanır). WMI kanalı tek-tek zaten D2 wmi ailesinde koşar.
+MAC/disk denetimi ayrı TEKNİKTİR). D18 sonrası net sayılar aşağıda — kanal
+önbelleği: N imza tek sistem sorgusuna iner. Sayı canlıdır: her parti yeni
+bulgularla büyür (60k havuz tamamlandı — ölçüm: 24.4K kalan havuz da tüketildi).
+WMI kanalı tek-tek zaten D2 wmi ailesinde koşar.
+
+## D18 — yanlış-pozitif temizliği + x3 entegrasyonu + GOD MOD
+
+**Kullanıcı emri:** "tüm repoları tarayıp algoritmaları ana projeye eklerken arada
+false pozitif şeyleri kaldıracağız ama EMİN olarak sileceksin — işe yarayanı silmeyeceksin."
+
+Denetim 3 katmanda yapıldı (ölçümler `vmd_scan --json` + feed_dev.py çıktısından):
+
+1. **generated_signatures.h yeniden üretildi (güçlendirilmiş feed_dev.py D18):**
+   eski tablo 409 imza-metriği taşıyordu; büyük kısmı FP/ölü yük olduğu ölçüldü:
+   - **her-PC anahtarları** (HKLM\SYSTEM, SOFTWARE\Microsoft\Cryptography,
+     MachineGuid, CentralProcessor, DEVICEMAP\Scsi ebeveyni, Disk\Enum,
+     MultifunctionAdapter, ACPI ebeveynleri...) — her gerçek Windows'ta var → FP;
+   - **konak-tarafı sinyalleri** (vmci/vmnet/vmx86/VBoxDrv/VBoxUSB/vmswitch
+     anahtarları, SOFTWARE\VMware, SOFTWARE\Oracle\VirtualBox ebeveyni,
+     SOFTWARE\Microsoft\Hyper-V, VmwareAutostartService + vmswitch.sys/vmwp.exe/
+     vmconnect.exe/VBoxManage.exe/vmrun.exe/vmplayer.exe dosyaları) — VMware/VBox/
+     Hyper-V **KURAN** gerçek PC'lerde bulunur, misafirde değil → tespit yönü ters;
+   - **prose/günlük artıkları** ("VBOX__) ... OK", "isnt done automatically yet",
+     "auf BIOS-Version", "...\DeviceGuard\..." gibi kazıma gürültüsü) — anahtar değil;
+   - **kesik/ölü girdiler** ("VBo", "VMToo", "VBoxM", değer-adı anahtar sanan
+     SystemBiosVersion girdileri) — asla eşleşmezdi;
+   - **gerçek-vendor MAC OUI'leri** (Cisco 00:00:0C, Realtek 00:E0:4C, Supermicro
+     00:30:48, Alfa 00:D0:7C) ve şaka MAC'leri (C0:FF:EE, AA:BB:CC, FF:FF:FF) —
+     gerçek donanımda FP → vettli OUI izin listesi (QEMU/VMware×3/Hyper-V/VBox/
+     Xen×2/Parallels);
+   - **dokümantasyon-prose disk modelleri** ("virtio disk is present", "VMware disk
+     transfers", "virtio disktir"...) → vettli model listesi;
+   - **ölü önek hatası düzeltildi:** "HKLM\..." önekli girdiler RegOpenKeyExA(HKLM,...)
+     altında asla eşleşmezdi — üretimde önek soyuldu (HKLM-göreli) + probe'da savunmacı
+     soyma eklendi → tablodaki her anahtar artık GERÇEKTEN çalışıyor;
+   - **registry ≥2 ayrı repo doğrulaması** şart oldu (tek-repo gürültüsü girmez).
+   Sonuç: registry 101→17, dosya 91→55, MAC 34→9, disk 164→15, vendor 9→7, WMI 62→37
+   (gerçek sınıflar) — **tümü vetted**.
+2. **Kanonik aileler de aynı disipline girdi:** kServiceKeys'ten konak-tarafı
+   anahtarlar çıkarıldı; yerine pafish-kanonu MİSAFİR anahtarları eklendi
+   (VMTools/VBoxService hizmetleri, "VMware, Inc.\VMware Tools",
+   "Virtual Machine\Guest\Parameters", "VirtualBox Guest Additions").
+   artifacts/processes ailelerinden konak-tarafı dosya/süreçler temizlendi
+   (vmci.sys, vmnet*.sys, vmnat, vmnetdhcp, vmware-vmx). `generated` ailesi ağırlık
+   tablosuna **confirm=2** ile alındı (tek imza vuruşu aileyi saydırmaz — FP direnci).
+3. **x3 (firstscan) ana koda entegre edildi:** fra-sm/captainhook hasadından
+   VirtualPC misafir hizmetleri (vpcbus/vpcuhub/vpc-s3/msvmmouf) `regc.vpc[*]`
+   metrikleri olarak eklendi (kaynak atfı: firstscan:fra-sm/captainhook). Teknik-matris
+   kapsam denetimi: firstscan'ın 21 teknik ailesinin tümü motor ailelerinde karşılıklı
+   (vm_strings→17 aile, cpuid_vendor→cpuid, hook_bypass→wall2/breaker, vmx_patch→mod4...).
+
+**Net etki (ölçülmüş):** 512 → **306 metrik** (−206 FP/ölü, +83 kanonik imza-metrik
+yükseltmesi: regc.svc/pafish/vpc/bios, proc.name, mac.oui, disk.mark, disk.virtio_mod,
+art.file — her biri GERÇEK denetim, al-khaser sayım deseni). Test eşiği ≥250 geçerli;
+skor/karar bu Linux konteynerinde değişmedi (0.780 VIRTUAL_MACHINE, 9 aile kanıtı) —
+tespit kalitesi FP şişmesinden arındı, gerçek PC'lerde (Hyper-V/VBS + VMware kurulu)
+sahte aile kanıtı üretme zinciri koptu.
+
+**İkinci savunma hattı:** family_generated.cpp'de çalışma-zamanı FP bekçisi —
+besleme herhangi bir gerilemeyle FP desenli girdi getirirse metrik KAYDA GİRMEZ.
+
+**Bonus düzeltme (ölçümle yakalandı):** `--json` çıktısında id/family kaçışlanmıyordu —
+"SYSTEM\CurrentControlSet" gibi kimlikler geçersiz `\C` escape üretiyordu;
+esc() artık id/family'ye de uygulanıyor + test_engine'de regresyon denetimi var.
 
 ## Mod 4 D11 — derin iş üçlüsü (canlı-VM doğrulama kanalları)
 
@@ -181,10 +242,20 @@ desen kümesi; Dell Inc. hedef değer YANLIŞ-POZİTİF sayılmaz (düzeltme kay
 
 ```
 vmd_scan            # tablo raporu (aile: metrik: kanıt)
-vmd_scan --json     # makine-okur JSON (maske beslemesi/Madde-4 testleri için)
+vmd_scan --json     # makine-okur JSON (maske beslemesi/Madde-4 testleri için; D18: kaçışlama düzeltildi)
 vmd_scan --wall     # 2.2: VM kararı → sessiz çıkış (EXE kılığı)
 vmd_scan --wall2    # D3: DUVAR v2 — katmanlı zırh (aşağıda) + sessiz yaptırım
+vmd_scan --audit    # D3: FP matrisi (aile bazlı yanlış-pozitif risk denetimi)
+vmd_scan --god      # MVP GOD SSS+ TIER — GOD MOD: audit+duvar2+harden doğrulama
+                     #   + 4-mod durum paneli; VM kararında sessiz yaptırım
 ```
+
+### GOD MOD (MVP GOD SSS+ TIER)
+
+`--god` tek komutla azami duruşu açar: Mod-1 algılayıcı tam koşar → FP matrisi
+basılır → DUVAR v2 kurulur (bölge tablosu + self-CRC + antidebug) → integrity/
+antidebug/yaptırım durum paneli + SelfCheck doğrulaması → 4-mod durum özeti.
+VM kararında yaptırım sessizdir (geç-ölüm zehri zamana yayılır — VMP deseni).
 
 `vmd_guard.dll` (2.1): herhangi bir sürece inject/yükle — ilk export çağrısında (DllMain
 hafif tutulur — loader-lock kuralı) karar koşar; VM ise exportlar "doğal" hata döner
