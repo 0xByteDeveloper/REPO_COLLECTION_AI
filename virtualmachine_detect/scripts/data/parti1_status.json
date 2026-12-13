@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 30000, "processed_new": 1434, "errors": 3, "repos_with_findings": 648, "done_total": 29434, "kept_bytes": 2473230, "keep_budget": 3525391155, "last_repo": "mr-director/ObfusPS", "ts": 1797131789.119556}
+{"parti": 1, "selected": 30000, "processed_new": 1776, "errors": 5, "repos_with_findings": 815, "done_total": 29776, "kept_bytes": 4005155, "keep_budget": 3525391155, "last_repo": "Nirusu/how-to-setup-a-honeypot", "ts": 1797132394.8108773}
