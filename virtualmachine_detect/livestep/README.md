@@ -30,6 +30,8 @@ funcs [n]       FAZ 3: pdbless fonksiyon tablosu (E8/E9 call-hedef taraması +
 sym <addr>      FAZ 3: en yakın sembol çözümü ("sub_140001060+0x1a")
 pdb <file.pdb>  D11-b: GERÇEK PDB sembolleri (PDBX taşıması: MSF 7.00 +
                 S_GPROC32/S_PUB32) — sym/bt/apilog gerçek adlarla çözülür
+vmtoolsd [fail] D11-a DERİN: kabuğun canlı-VM koşumu — vmtoolsd vekilinde,
+                Unicorn TAM-ISA + NT syscall çekirdeği (0F 05 tuzağı) + sanal kovan
 bt [n]          FAZ 3: koşu-sonrası yığın backtrace — dönüş adresleri
                 sembollerle (frame-pointer'siz tarama)
 apilog [n]      FAZ 3: shim API çağrı günlüğü — çağıran sembolleriyle
@@ -58,6 +60,16 @@ proc            Faz 3: tam K0-K10 process benzetimi (TLS→loader→threads)
 - Gerçek dünya ikilisi (ControlManagerCMD.exe, 88 import): `funcs` → **579
   fonksiyon** (call-hedef güven sıralı); `apilog` → CRT init API zinciri
   (setvbuf/_set_app_type...) çağıran sembolleriyle.
+- **D11-a DERİN (canlı-VM koşumu — vmtoolsd vekilinde): `vmtoolsd`** — vekil
+  PE (`pe/05_vmtoolsd.exe`) yüklenir; guestfix kayıt-yama kabuğu (372 bayt)
+  .text sonu mağarasına enjekte edilir; KTRAP durumu kurulur (RIP=mağara,
+  [rsp]=özgün çağıran — vmxgate RIP-hijack'ten uyanan thread); Unicorn
+  **TAM x86-64 ISA**'sında koşar; `0F 05` syscall tuzağı gerçek Windows x64
+  syscall ABI'siyle NT çekirdeği semantiği uygular (NtOpenKey→NtSetValueKey→
+  NtClose + sanal kovan). Kanıt: 21/21 (`vmtoolsd_prov.sh`) — UTF-16 argümanlar
+  + özgün dönüş + yığın paritesi + callee-saved korunumu + kovan ölçümü
+  KALDI('VMware Virtual BIOS')→GECTI('Dell Inc.'). Hata yolu: `vmtoolsd fail`
+  (NtOpenKey 0xC0000034 → js güvenlik dalı → temiz çıkış).
 
 ## Mimari (değişmedi — engine/ birebir MVP_GOD)
 

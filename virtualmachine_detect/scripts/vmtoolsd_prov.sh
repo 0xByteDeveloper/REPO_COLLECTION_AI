@@ -7,7 +7,7 @@
 # Kanıt: NtOpenKey→NtSetValueKey→NtClose sırası + UTF-16 argümanlar + özgün
 # dönüş + yığın paritesi + callee-saved korunumu + kovan: KALDI→GECTI.
 set -u
-LS=/home/z/my-project/download/livestep
+LS="${LS:-/home/z/my-project/download/livestep}"   # CI: LS=<checkout>/livestep
 cd "$LS"
 export LD_LIBRARY_PATH="$LS/third_party/lib"
 PASS=0; FAIL=0

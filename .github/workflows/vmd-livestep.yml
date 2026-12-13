@@ -1,0 +1,43 @@
+name: vmd-livestep-linux
+# MOD 3 LIVESTEP Linux derleme + D11 kanıtları — kalıcı CI hattı:
+#   D11-a DERİN: kabuğun canlı-VM koşumu (vmtoolsd vekilinde, Unicorn TAM-ISA +
+#   NT syscall çekirdeği + sanal kovan) — vmtoolsd_prov.sh 21/21
+#   D11-b: PDBX/PDBless gerçek sembol çözümü — livestep_pdb_prov.sh 13/13
+# Repoya gömülü third_party (unicorn 2.x + capstone 5) ile derlenir — apt gerekmez.
+on:
+  push:
+    paths:
+      - "virtualmachine_detect/livestep/**"
+      - "virtualmachine_detect/scripts/vmtoolsd_prov.sh"
+      - "virtualmachine_detect/scripts/livestep_pdb_prov.sh"
+      - ".github/workflows/vmd-livestep.yml"
+  workflow_dispatch:
+
+jobs:
+  livestep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Derle (g++ — gömülü unicorn+capstone)
+        run: |
+          cd virtualmachine_detect/livestep
+          mkdir -p build
+          g++ -std=c++17 -O2 -Iengine -Ithird_party/include -o build/livestep \
+            livestep_main.cpp engine/core/*.cpp engine/format/*.cpp \
+            engine/mapper/*.cpp engine/emulate/*.cpp engine/sim/*.cpp \
+            -Lthird_party/lib -l:libunicorn.so -l:libcapstone.so -pthread -ldl
+
+      - name: D11-a DERİN kanıt (vmtoolsd vekilinde koşum)
+        run: |
+          LS="$PWD/virtualmachine_detect/livestep" \
+            bash virtualmachine_detect/scripts/vmtoolsd_prov.sh
+
+      - name: D11-b kanıt (PDBX gerçek semboller)
+        run: |
+          LS="$PWD/virtualmachine_detect/livestep" \
+            bash virtualmachine_detect/scripts/livestep_pdb_prov.sh
+
+      - name: Kanıt özeti
+        if: always()
+        run: echo "D11-a (vmtoolsd vekilinde TAM-ISA koşum) + D11-b (PDBX semboller) CI'da kalıcı hale geldi"

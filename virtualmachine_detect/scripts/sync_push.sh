@@ -45,9 +45,12 @@ for f in parti1_done.txt parti1_status.json; do
     [ -f "$SCR/data/$f" ] && cp "$SCR/data/$f" "$VMD/scripts/data/$f"
 done
 
-# 5) Windows CI iş akışı
+# 5) Windows CI iş akışı + livestep Linux CI (D11-a/b kanıtları kalıcı)
 if [ -f "$DL/../scripts/vmd_windows_ci.yml" ]; then
     cp "$DL/../scripts/vmd_windows_ci.yml" "$REPO/.github/workflows/vmd-windows.yml"
+fi
+if [ -f "$DL/../scripts/vmd_livestep_ci.yml" ]; then
+    cp "$DL/../scripts/vmd_livestep_ci.yml" "$REPO/.github/workflows/vmd-livestep.yml"
 fi
 
 # 6) .gitignore (token + önbellek)

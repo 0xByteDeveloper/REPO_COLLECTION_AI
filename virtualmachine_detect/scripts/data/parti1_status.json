@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 331, "errors": 1, "repos_with_findings": 153, "done_total": 26331, "kept_bytes": 208633, "keep_budget": 3572809728, "last_repo": "UVP-Tools/UVP-Tools", "ts": 1797126347.3451443}
+{"parti": 1, "selected": 28000, "processed_new": 427, "errors": 1, "repos_with_findings": 194, "done_total": 26427, "kept_bytes": 1345049, "keep_budget": 3572809728, "last_repo": "olgaliak/active-learning-detect", "ts": 1797126510.1478655}

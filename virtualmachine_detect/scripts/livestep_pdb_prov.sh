@@ -4,7 +4,7 @@
 # Beklenen: sym 0x401000=Topla · 0x401010=Deneme · 0x401012=Deneme+0x2 · funcs P=kaynak
 # Regresyon: PDB'siz semada pdbless çözümü (sub_401010) ve 04_stacktest senaryosu.
 set -u
-LS=/home/z/my-project/download/livestep
+LS="${LS:-/home/z/my-project/download/livestep}"   # CI: LS=<checkout>/livestep
 cd "$LS"
 export LD_LIBRARY_PATH="$LS/third_party/lib"
 PASS=0; FAIL=0
