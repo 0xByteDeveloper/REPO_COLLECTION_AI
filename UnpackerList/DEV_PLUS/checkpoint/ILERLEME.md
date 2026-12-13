@@ -1,7 +1,7 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **13.12.2026 14:57:56** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `322d2f6`
+> Otomatik üretim: **13.12.2026 15:08:01** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `5a9060b`
 
 ## Durum Özeti
 
@@ -92,22 +92,22 @@ tek süreç 24 worker, `c0bd767` uyarlaması + `263fa3e` canlı-hata yaması —
 | Metrik | Değer |
 |---|---|
 | Kalan havuz | 43.806 |
-| İşlenen | **6.111** (%14.0) |
-| Canlı (ok+partial) | 6.029 · ölü 82 |
-| Analiz satır | **107.636.608** |
+| İşlenen | **12.077** (%27.6) |
+| Canlı (ok+partial) | 11.919 · ölü 158 |
+| Analiz satır | **219.233.688** |
 | Durum | KOŞUYOR 🔄 |
-| Son ölçüm satırı | `[gh_hardcore] 5.9K/43.7K (9.9 repo/sn · 20.7 MB/sn) · satır 105.5M · kod 4.2K MB · dead 79 partial 0 err 0 · snippet 10105 · ETA 1h03m` |
+| Son ölçüm satırı | `[gh_hardcore] 11.9K/43.7K (9.9 repo/sn · 20.7 MB/sn) · satır 216.7M · kod 8.6K MB · dead 155 partial 0 err 0 · snippet 19333 · ETA 53m43s` |
 
 Son taranan repolar:
 
 | Repo | Durum | Satır |
 |---|---|---|
-| HinataAoi/CMVS-Engine | ok | 5.556 |
-| HiroIshida/arxiv-tex-concatenater | ok | 174 |
-| Himaniii3/mtk-tools | ok | 0 |
-| Hiro420/AceMetadataUnpacker | ok | 1.812 |
-| Himesh-Shah93/Yukioh_Okami_Tool | ok | 1.533 |
-| Hengle/Calabiyau-Assets | ok | 0 |
+| SlavaSkazal/unpackingAString | ok | 180 |
+| Skylake01/wxappUnpacker | ok | 1.718 |
+| SkyN9ne/Krakatau | ok | 14.729 |
+| SladkyCitron/sparrow2img | ok | 112 |
+| SkyDragonGPlay/UnpackApkAssetsTool | ok | 28.444 |
+| SirDifferential/UnpackDarkSoulsForModding | ok | 494 |
 
 **28 teknik ailesi** düz literal SIMD taramasıyla sayılıyor (VMP/Themida imzaları, OEP/IAT,
 PE meta, entropy, ConfuserEx/.NET, dex dump, PyInstaller/pyc, asar/bytenode, JS deobf,
