@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 32000, "processed_new": 101, "errors": 2, "repos_with_findings": 11, "done_total": 30101, "kept_bytes": 0, "keep_budget": 3489126809, "last_repo": "agkanatcelikkanbuduhu054429/cs2-ultimate-ch3at", "ts": 1797132999.6572099}
+{"parti": 1, "selected": 32000, "processed_new": 453, "errors": 2, "repos_with_findings": 165, "done_total": 30453, "kept_bytes": 1081616, "keep_budget": 3489126809, "last_repo": "MrMino/qemu-raspi4", "ts": 1797133604.477993}
