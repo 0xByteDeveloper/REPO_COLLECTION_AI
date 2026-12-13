@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 03:06:25)
+## Şu anki durum  (güncelleme: 2026-12-13 03:16:29)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 29080 / 60.676 |
+| İşlenen repo | 29433 / 60.676 |
 | Seçim penceresi | 30000 (bu zincir koşusu) |
-| Bulgulu repo | 11591 |
-| Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 70.4 MB (%80 disk kuralı) |
+| Bulgulu repo | 11721 |
+| Hata (boş/silinmiş) | 3 |
+| Korunan kaynak | 71.0 MB (%80 disk kuralı) |
 | DEV metrik motoru | 443 |
-| Son repo | martin-zh/Get-HyperVReport |
-| Son koşu zamanı | 2026-12-13 03:06:21 |
+| Son repo | bad-antics/nullsec-ghost |
+| Son koşu zamanı | 2026-12-13 03:16:27 |
 
 ## Zincir
 

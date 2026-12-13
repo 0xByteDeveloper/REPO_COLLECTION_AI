@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 30000, "processed_new": 1093, "errors": 2, "repos_with_findings": 519, "done_total": 29093, "kept_bytes": 1797584, "keep_budget": 3525391155, "last_repo": "Dinico414/XenonLauncher", "ts": 1797131202.314466}
+{"parti": 1, "selected": 30000, "processed_new": 1434, "errors": 3, "repos_with_findings": 648, "done_total": 29434, "kept_bytes": 2473230, "keep_budget": 3525391155, "last_repo": "mr-director/ObfusPS", "ts": 1797131789.119556}
