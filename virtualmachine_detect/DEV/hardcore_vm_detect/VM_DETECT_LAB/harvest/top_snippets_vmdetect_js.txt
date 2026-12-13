@@ -1,0 +1,286 @@
+// ------------------------------------------------------------------
+// KAYNAK: github.com/nguyenchicong035/cawere (puan 538.0)
+function openSnapshotModal() {
+  const vm = getSelectedVm();
+  if (!vm) return;
+  openModal("modal-snap-tree");
+  await renderSnapshotTree(vm.id);
+}
+
+async function renderSnapshotTree(vmId) {
+  const container = document.getElementById("snap-tree-container");
+  try {
+    const tree = await invoke("get_snapshot_tree", { vmId });
+    if (!tree.nodes.length) {
+      container.innerHTML = `<p style="color:var(--text-secondary)">Chưa có snapshot nào. Khởi động VM và bấm nút chụp phía trên.</p>`;
+      return;
+    }
+
+    const renderBranch = (parentId, depth) => {
+      const children = tree.nodes.filter((n) => n.parent_id === parentId);
+      return children
+        .map((n) => {
+          const isCur = tree.current_snapshot_id === n.id;
+          return `
+            <div class="snap-node ${isCur ? "current" : ""}" style="margin-left:${depth * 22}px;">
+              <div>
+                <di
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/nguyenchicong035/cawere (puan 538.0)
+function renderSnapshotTree(vmId) {
+  const container = document.getElementById("snap-tree-container");
+  try {
+    const tree = await invoke("get_snapshot_tree", { vmId });
+    if (!tree.nodes.length) {
+      container.innerHTML = `<p style="color:var(--text-secondary)">Chưa có snapshot nào. Khởi động VM và bấm nút chụp phía trên.</p>`;
+      return;
+    }
+
+    const renderBranch = (parentId, depth) => {
+      const children = tree.nodes.filter((n) => n.parent_id === parentId);
+      return children
+        .map((n) => {
+          const isCur = tree.current_snapshot_id === n.id;
+          return `
+            <div class="snap-node ${isCur ? "current" : ""}" style="margin-left:${depth * 22}px;">
+              <div>
+                <div><strong>${escapeHtml(n.name)}</strong> ${isCur ? '<span class="badge paranoid">CURRENT</span>' : ""}</div>
+                <div style="font-size:11px;colo
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/nguyenchicong035/cawere (puan 538.0)
+function runUpdateCheck(openDialog = false) {
+  showToast("Đang kiểm tra bản cập nhật trên GitHub...");
+  try {
+    state.updateInfo = await invoke("check_for_updates");
+    if (state.activeTab === "home") renderViewport();
+    if (openDialog) openAboutModal();
+    else showToast("Kiểm tra cập nhật hoàn tất");
+  } catch (e) {
+    showToast(`Lỗi kiểm tra cập nhật: ${e}`);
+    if (openDialog) openAboutModal();
+  }
+}
+
+function openAboutModal() {
+  const c = state.contact;
+  const u = state.updateInfo;
+  const body = document.getElementById("about-modal-body");
+
+  let updBlock = `<p style="color:var(--text-secondary)">Bấm <b>Kiểm tra bản cập nhật mới</b> để truy vấn GitHub Releases (${escapeHtml(c?.repo_url || "")}).</p>`;
+  if (u) {
+    const assetsHtml = (u.assets || [])
+      .map(
+        (a) => `<button class="dl-asset" data-url="${escapeHtml(a.browser_download_url)}" data-name="${escap
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/nguyenchicong035/cawere (puan 538.0)
+function escapeHtml(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+init();
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/dean6609/arch-gpu-vm-setup (puan 422.0)
+function useWindowSize(): WindowSize {
+  const [size, setSize] = useState<WindowSize>(() => ({
+    columns: process.stdout.columns || 80,
+    rows: process.stdout.rows || 24,
+  }));
+
+  useEffect(() => {
+    const onResize = () => {
+      setSize({
+        columns: process.stdout.columns || 80,
+        rows: process.stdout.rows || 24,
+      });
+    };
+
+    process.stdout.on('resize', onResize);
+    return () => {
+      process.stdout.off('resize', onResize);
+    };
+  }, []);
+
+  return size;
+}
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/dean6609/arch-gpu-vm-setup (puan 422.0)
+function runBashDetection(
+  funcName: string,
+): Promise<string | null> {
+  const scriptDir = process.env.SCRIPT_DIR || process.cwd();
+  const utilsPath = path.join(scriptDir, 'scripts', 'utils.sh');
+
+  try {
+    const { stdout } = await execa('bash', [
+      '-c',
+      `source "${utilsPath}" && ${funcName}`,
+    ]);
+    return stdout.trim() || null;
+  } catch {
+    return null;
+  }
+}
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/dean6609/arch-gpu-vm-setup (puan 422.0)
+function detectCpu(): Promise<CpuInfo> {
+  try {
+    const { stdout } = await execa('awk', [
+      '-F:',
+      '/vendor_id/ {print $2; exit}',
+      '/proc/cpuinfo',
+    ]);
+
+    const vendorId = stdout.trim();
+
+    let vendor: string;
+    let virtualization: string;
+
+    if (vendorId.includes('AuthenticAMD')) {
+      vendor = 'AMD';
+      virtualization = 'svm';
+    } else if (vendorId.includes('GenuineIntel')) {
+      vendor = 'Intel';
+      virtualization = 'vmx';
+    } else {
+      vendor = 'Unknown';
+      virtualization = 'unknown';
+    }
+
+    return { vendor, vendorId, virtualization };
+  } catch {
+    return { vendor: 'Unknown', vendorId: '', virtualization: 'unknown' };
+  }
+}
+
+// ── GPU Detection ──────────────────────────────────────────────
+
+export interface GpuInfo {
+  pci: string;
+  vendor: string;
+  device: string;
+  description: string;
+  driver: string;
+  type: 'integrat
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/dean6609/arch-gpu-vm-setup (puan 422.0)
+function detectGpus(): Promise<GpuInfo[]> {
+  const gpus: GpuInfo[] = [];
+
+  try {
+    // Get all PCI devices with class 03xx (display controllers)
+    const { stdout: lspciOutput } = await execa('lspci', ['-D']);
+
+    for (const line of lspciOutput.split('\n')) {
+      if (!line) continue;
+
+      const pciMatch = line.match(/^([0-9a-fA-F:]+)\s+(.*)$/);
+      if (!pciMatch) continue;
+
+      const pci = pciMatch[1];
+      const desc = pciMatch[2];
+
+      // Check if it's a display device
+      if (!desc.match(/03[0-9a-f]{2}/)) continue;
+
+      // Read vendor and device IDs
+      let vendor = '';
+      let device = '';
+      const vendorPath = `/sys/bus/pci/devices/${pci}/vendor`;
+      const devicePath = `/sys/bus/pci/devices/${pci}/device`;
+
+      if (fs.existsSync(vendorPath)) {
+        vendor = fs.readFileSync(vendorPath, 'utf-8').trim();
+      }
+      if (fs.existsSync(devicePath)) {
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/dean6609/arch-gpu-vm-setup (puan 422.0)
+function detectIommuGroups(): Promise<number> {
+  try {
+    const iommuPath = '/sys/kernel/iommu_groups';
+    if (!fs.existsSync(iommuPath)) {
+      return 0;
+    }
+
+    const entries = fs.readdirSync(iommuPath);
+    return entries.filter((e: string) => /^\d+$/.test(e)).length;
+  } catch {
+    return 0;
+  }
+}
+
+export async function getIommuGroup(pci: string): Promise<string | null> {
+  try {
+    const link = `/sys/bus/pci/devices/${pci}/iommu_group`;
+    if (!fs.existsSync(link)) return null;
+    const target = fs.readlinkSync(link);
+    return target.split('/').pop() || null;
+  } catch {
+    return null;
+  }
+}
+
+// ── Bootloader Detection ──────────────────────────────────────
+
+export type BootloaderType = 'grub' | 'limine' | 'systemd-boot' | 'unknown';
+
+export async function detectBootloader(): Promise<{
+  type: BootloaderType;
+  config: string;
+}> {
+  if (fs.existsSync('/etc/default/li
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/dean6609/arch-gpu-vm-setup (puan 422.0)
+function detectBootloader(): Promise<{
+  type: BootloaderType;
+  config: string;
+}> {
+  if (fs.existsSync('/etc/default/limine')) {
+    return { type: 'limine', config: '/etc/default/limine' };
+  }
+
+  if (fs.existsSync('/etc/default/grub')) {
+    return { type: 'grub', config: '/etc/default/grub' };
+  }
+
+  const bootDirs = [
+    '/boot/loader/entries',
+    '/boot/efi/loader/entries',
+    '/efi/loader/entries',
+  ];
+
+  for (const dir of bootDirs) {
+    if (fs.existsSync(dir)) {
+      try {
+        const entries = fs
+          .readdirSync(dir)
+          .filter((f: string) => f.endsWith('.conf') && !f.endsWith('-fallback.conf'));
+        if (entries.length > 0) {
+          return {
+            type: 'systemd-boot',
+            config: `${dir}/${entries[0]}`,
+          };
+        }
+      } catch {
+        // ignore
+      }
+    }
+  }
+
+  return { type: 'unknown', config: '' };
+}
+
+// ── Memor
+

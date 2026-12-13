@@ -207,3 +207,17 @@ hafif tutulur — loader-lock kuralı) karar koşar; VM ise exportlar "doğal" h
 Her metrik, kaynağını (repo) kanıt kaydında taşır (`Evidence::source`). Sabitler yalnızca
 bölüm 30 kataloğunda gerçek kod kanıtı olan yerlerden alınır; parti bulguları yeni
 sabitleri aynı disiplinle ekler.
+
+## HARDCORE_EAT sentezi — VM_DETECT_LAB (2026-12-13)
+
+`hardcore_vm_detect/` alt ağacı, GithubEater MOD-14 (gh_hardcore.py) VM_DETEKT
+temasıyla **virtualmachine_detect.md havuzunun tamamının (1.665 repo)** canlı
+analizinden üretildi: codeload kanalı (0 API puanı) → satır satır sayım →
+21 aile teknik matrisi → atıflı gerçek kod hasadı → çalışır src/ iskeleti.
+
+- `hardcore_vm_detect/VM_DETECT_LAB/` — sentez projesi (docs/ALGORITMA_KATALOGU.md ·
+  harvest/ atıflı hasat · src/ vmdetect-engine-lab zinciri)
+- `hardcore_vm_detect/technique_matrix.tsv` — hangi teknik kaç repoda (ölçümden)
+- `hardcore_vm_detect/top_repos.tsv` — puan sıralaması (km851/amd-svm-hv 792.5 …)
+- `hardcore_vm_detect/hardcore_report.json` — BENCH değerlerinin tek kaynağı
+  (elle sayı YASAK; bkz. GithubEater/BENCHMARKS.md)

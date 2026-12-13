@@ -1,0 +1,1001 @@
+sira	repo	puan	satir	kod_dosya	baslica_teknikler	fonksiyonlar
+1	km851/amd-svm-hv	792.5	14.3K	47	cpuid_vendor,vmcall_port,smbios_wmi,hook_bypass,sidt_sgdt,vm_strings	scan_for_pattern
+2	hyperdbg/hyperdbg	790.5	188.0K	606	vmcall_port,mac_oui,binary_ops,vmx_patch,cpuid_vendor,rdtsc_probe	DebuggerModuleTestingBRAM_test,DebuggerPacketReceiver_test,DebuggerPacketSender_test
+3	cutecatsandvirtualmachines/sklib	747.0	68.7K	176	cpuid_vendor,vmcall_port,hook_bypass,vmx_patch,disk_bios,sidt_sgdt	
+4	nodirumurkulov/sandbox-artifact-detector	718.5	7.1K	39	vm_strings,cpuid_vendor,file_artifact,io_backdoor,rdtsc_probe,vmx_patch	
+5	ayoubfaouzi/al-khaser	707.5	12.7K	145	vm_strings,smbios_wmi,anti_debug,file_artifact,cpuid_vendor,registry_probe	
+6	at0m-b0mb/vmware-hidden-mode	686.0	3.0K	4	vm_strings,vmx_patch,cpuid_vendor,smbios_wmi,disk_bios,file_artifact	is_vm_running,is_vmware_mac,patch_vmx,resolve_vmx,restore_vmx,scan_vmx,write_guest_script
+7	xhscfq/unrealvtdbg	631.0	368.1K	446	cpuid_vendor,hook_bypass,smbios_wmi,vmcall_port,anti_debug,rdtsc_probe	process,process_all,process_bitfield,process_bitfield_field,process_definition,process_enum,process_enum_field,process_group
+8	weltling/virtio-villain	607.5	146.1K	2393	disk_bios,vm_strings,cpuid_vendor,file_artifact,binary_ops,smbios_wmi	_cached_probe,_ch_disk,_ch_disk_arg,_detect_backend,_fake,_probe_cache_key,_probe_payload,_probe_records
+9	notrequiem/vmaware	596.0	20.0K	22	vm_strings,cpuid_vendor,sidt_sgdt,smbios_wmi,hook_bypass,brand_strings	
+10	wesmar/wsa-next	582.5	80.2K	268	binary_ops,file_artifact,hwid_fp,hook_bypass,timing_att,vm_strings	patch,patch_auxv,patch_guest_sp,patch_host_restorer,patch_linker,patch_maps_linker,patch_native_bridge,patch_null_env
+11	not1cyyy/powervm	582.0	96.2K	223	anti_debug,hook_bypass,binary_ops,cpuid_vendor,mac_oui,vmcall_port	
+12	solo5/solo5	576.5	53.1K	266	vm_strings,disk_bios,vmcall_port,cpuid_vendor,sidt_sgdt,mac_oui	
+13	hoshimin/kernel-bridge	567.5	23.0K	88	vmcall_port,binary_ops,cpuid_vendor,mac_oui,vmx_patch,sidt_sgdt	bugcheck,cpuid,cpuidex,get_eprocess,get_process_cr3_cr4,get_virtual_for_physical,open_process,open_process_by_ptr
+14	xen-project/xen	562.0	851.1K	2296	vm_strings,smbios_wmi,cpuid_vendor,file_artifact,brand_strings,vmcall_port	xenlight_golang_array_from_C,xenlight_golang_array_to_C,xenlight_golang_convert_from_C,xenlight_golang_convert_to_C,xenlight_golang_define_constructor,xenlight_golang_define_enum,xenlight_golang_define_from_C,xenlight_golang_define_struct
+15	troposteff/winqemu	555.0	54.8K	255	vm_strings,disk_bios,file_artifact,mac_oui,proc_window,binary_ops	
+16	ohtox/pafishx	552.5	1.9K	7	vm_strings,cpuid_vendor,file_artifact,rdtsc_probe,disk_bios,smbios_wmi	
+17	donnaskiez/ac	551.0	50.0K	65	cpuid_vendor,vmcall_port,sidt_sgdt,smbios_wmi,binary_ops,rdtsc_probe	
+18	gbps/gbhv	546.5	36.0K	55	vmcall_port,cpuid_vendor,mac_oui,sidt_sgdt,vmx_patch,binary_ops	
+19	lauw70/node-vm-detection	544.0	1.9K	20	vm_strings,smbios_wmi,rdtsc_probe,cpuid_vendor,registry_probe,mac_oui	
+20	a0rtega/pafish	543.0	2.5K	31	vm_strings,smbios_wmi,cpuid_vendor,brand_strings,registry_probe,mac_oui	
+21	huai-tian/gepthooks	543.0	11.3K	25	vmcall_port,vmx_patch,binary_ops,rdtsc_probe,sidt_sgdt,mac_oui	_scan_branches,cmd_bugcheck,disasm_window
+22	nguyenchicong035/cawere	538.0	9.4K	35	vm_strings,brand_strings,smbios_wmi,hook_bypass,disk_bios,mac_oui	escapeHtml,openSnapshotModal,renderSnapshotTree,runUpdateCheck
+23	wbenny/hvpp	532.5	45.0K	133	hook_bypass,vmcall_port,vmx_patch,vm_strings,cpuid_vendor,sidt_sgdt	
+24	siemens/jailhouse	518.5	64.3K	384	vm_strings,vmcall_port,cpuid_vendor,vmx_patch,sidt_sgdt,binary_ops	check_input_listed,ioports_search_pci_devices,parse_pcicaps,parse_pcidevice_sysfsdir,parse_pcidevices
+25	virtio-win/kvm-guest-drivers-windows	514.5	136.8K	462	disk_bios,vm_strings,binary_ops,mac_oui,smbios_wmi,registry_probe	detect_interface,probe_bound_ports
+26	atomsprout/vphone-windows	509.0	47.0K	252	vm_strings,binary_ops,proc_window,file_artifact,hook_bypass,disk_bios	check,chrp_checksum,create_vm_cid,fake_qemu,process,processes,qemu_pid,run_guest_read
+27	changeofpace/viviennevmm	507.0	42.8K	108	binary_ops,vmcall_port,vmx_patch,mac_oui,sidt_sgdt,cpuid_vendor	
+28	season-lab/bluepill	504.0	16.3K	49	vm_strings,smbios_wmi,anti_debug,timing_att,proc_window,registry_probe	
+29	y637f9qq2x/anti-analysis-seeker	504.0	11.6K	36	vm_strings,anti_debug,rdtsc_probe,cpuid_vendor,io_backdoor,file_artifact	_check,_check_base,_check_cancelled,_check_offset,_cmd_scan,_cmd_scan_function,_decode_window,_peb_check
+30	vibheksoni/ferrox	497.0	14.0K	69	smbios_wmi,hwid_fp,vm_strings,cpuid_vendor,registry_probe,anti_debug	_process_output,_scan_line,check_yara_rules,scan_all,scan_binary,scan_directory,scan_file
+31	jamesstringer90/appsandbox	496.0	184.4K	465	vm_strings,timing_att,disk_bios,mac_oui,file_artifact,smbios_wmi	
+32	arvanaghi/checkplease	494.5	5.1K	133	vm_strings,file_artifact,proc_window,mac_oui,vmx_patch,registry_probe	
+33	au-ts/libvmm	494.0	28.8K	165	disk_bios,vmcall_port,cpuid_vendor,vm_strings,sidt_sgdt,smbios_wmi	_check_gpa_range_free,_configure_from_guest_dtb,_initrd_from_guest_dtb,check_guest,filter_check,is_qemu
+34	lavabit/robox	492.5	117.9K	1792	vm_strings,file_artifact,smbios_wmi,registry_probe,disk_bios,hook_bypass	
+35	bcoles/kasld	486.0	114.8K	385	vm_strings,hook_bypass,disk_bios,cpuid_vendor,rdtsc_probe,sidt_sgdt	
+36	kevoreilly/capev2	485.5	38.8K	225	proc_window,smbios_wmi,binary_ops,registry_probe,vm_strings,anti_debug	_assert_autodetected_package,_check_callback_type,_check_method_return,_get_process_creation_time,_handle_debug,_handle_kprocess,_handle_process,_handle_process2
+37	ahmedhabibmezni/shiftwise	481.0	70.3K	339	vm_strings,vmx_patch,disk_bios,mac_oui,file_artifact,brand_strings	Checkbox,HypervisorStatusBadge,_append_unique_vmx,_build_disk_device,_build_hyperv_command,_build_hypervisor_breakdown,_build_physical_vm_dict,_build_vm_manifest
+38	faycalbaklouti/qubes-os-security-lab	472.5	35.3K	770	vm_strings,file_artifact,binary_ops,disk_bios,hook_bypass,vmcall_port	build_query,check,check_body,diff_snapshots,fetch_snapshot,hide,probe,run_patch01_netns_test
+39	huoji120/awesome_anti_virus_engine	469.5	304.2K	630	sidt_sgdt,vm_strings,anti_debug,proc_window,cpuid_vendor,binary_ops	_hook_insn_in_cb,_hook_insn_invalid_cb,_hook_insn_out_cb,_hook_insn_syscall_cb,_hook_intr_cb,_hook_mem_access_cb,_hook_mem_invalid_cb,_hookcode_cb
+40	syswonder/hvisor	469.5	83.0K	394	disk_bios,vm_strings,cpuid_vendor,vmcall_port,vmx_patch,sidt_sgdt	board_run_check,check_login_tools,checked_run,from_qemu_socket,from_serial,probe_board_ssh,snapshot,stop_dispatch
+41	tkazer/scyllahide-for-ida9.0rc	467.5	212.4K	307	anti_debug,timing_att,hook_bypass,proc_window,sidt_sgdt,binary_ops	
+42	vmware/open-vm-tools	464.0	392.3K	760	vm_strings,io_backdoor,brand_strings,hwid_fp,file_artifact,vmcall_port	
+43	sinakarvandi/hypervisor-from-scratch	461.5	13.1K	63	vmcall_port,vmx_patch,mac_oui,binary_ops,cpuid_vendor,sidt_sgdt	
+44	microsoft/mu_tiano_platforms	458.5	68.6K	261	vm_strings,disk_bios,binary_ops,smbios_wmi,brand_strings,mac_oui	GetPlatformDscAndConfig,PatchRegion,PatchSecurePartitions,QueryQemuVersion,UpdateTransferListChecksum,get_virtual_drive
+45	tomasmark79/nixberry	457.0	33.7K	170	vm_strings,mac_oui,hwid_fp,disk_bios,vmx_patch,file_artifact	adapter_macs,adapters,artifact,artifacts,bios_uuid,check,check_absent,check_case
+46	zero-tang/noirvisor	456.0	37.8K	113	cpuid_vendor,vmcall_port,vm_strings,vmx_patch,brand_strings,sidt_sgdt	abort_check,check_kernel,check_results,do_check,receive_debugcon
+47	jniltinho/kvm-gui	454.5	37.6K	126	vm_strings,proc_window,vmx_patch,file_artifact,brand_strings,disk_bios	
+48	tandasat/minivisorpkg	453.5	32.3K	51	cpuid_vendor,vmcall_port,sidt_sgdt,vm_strings,vmx_patch,mac_oui	
+49	8damon/blackbird	452.5	8.3K	87	registry_probe,vm_strings,proc_window,anti_debug,hook_bypass,cpuid_vendor	
+50	x64dbg/scyllahide	452.5	47.1K	91	anti_debug,timing_att,hook_bypass,proc_window,sidt_sgdt,binary_ops	
+51	alsch092/ultimateanticheat	450.5	49.4K	99	anti_debug,vm_strings,binary_ops,proc_window,cpuid_vendor,hwid_fp	
+52	firecracker-microvm/firecracker	448.0	190.1K	588	cpuid_vendor,vm_strings,disk_bios,file_artifact,hwid_fp,sidt_sgdt	ci_artifacts_change_mode,devtool_download_artifacts,group_snapshot_restore,pack_snapshots,snapshot_roundtrip_steps
+53	cloudozer/ling	447.5	263.2K	874	vm_strings,vmcall_port,file_artifact,cpuid_vendor,disk_bios,sidt_sgdt	
+54	projectacrn/acrn-hypervisor	447.0	81.9K	191	disk_bios,cpuid_vendor,file_artifact,brand_strings,vmcall_port,timing_att	
+55	unikraft/unikraft	447.0	276.3K	1138	vm_strings,disk_bios,file_artifact,cpuid_vendor,vmcall_port,sidt_sgdt	
+56	huai-tian/gnpthooks	444.0	10.7K	17	vmcall_port,cpuid_vendor,hook_bypass,rdtsc_probe,vmx_patch,sidt_sgdt	
+57	mrexodia/dumpulator	442.5	62.8K	85	smbios_wmi,binary_ops,anti_debug,hook_bypass,cpuid_vendor,timing_att	EnumProcessModules,NtCurrentProcess,OpenProcess,ReadProcessMemory,VirtualQueryEx,ZwAccessCheck,ZwAccessCheckAndAuditAlarm,ZwAccessCheckByType
+58	kdmeenaa/cloakbox	439.5	4.2K	4	vm_strings,file_artifact,hook_bypass,smbios_wmi,registry_probe,hwid_fp	
+59	utmapp/utm	439.0	83.1K	390	vm_strings,disk_bios,vmx_patch,brand_strings,file_artifact,vmcall_port	
+60	explife0011/sagaan-anticheat-v2.0	437.5	49.2K	181	binary_ops,anti_debug,proc_window,registry_probe,disk_bios,timing_att	
+61	xvisor/xvisor	437.5	607.2K	1681	vmcall_port,cpuid_vendor,vmx_patch,sidt_sgdt,vm_strings,hwid_fp	
+62	gktrk/vmware-vmmon	431.0	40.2K	114	cpuid_vendor,sidt_sgdt,vmcall_port,vm_strings,brand_strings,vmx_patch	
+63	anhdeface/fdebug	428.5	60.8K	87	cpuid_vendor,rdtsc_probe,hook_bypass,vm_strings,anti_debug,hwid_fp	
+64	spin-stack/machine	428.0	80.2K	307	vm_strings,file_artifact,proc_window,disk_bios,brand_strings,vmx_patch	
+65	sapdragon/vac	427.0	37.3K	177	binary_ops,cpuid_vendor,anti_debug,proc_window,disk_bios,hwid_fp	apply_patch_u32,external_patches,local_file_patches,parse_patch_u32,run_dispatch,scan_nodes
+66	spender-sandbox/community-modified	427.0	16.6K	291	registry_probe,vm_strings,proc_window,file_artifact,hook_bypass,disk_bios	check_file_times
+67	freedomnas/freebsd-nvmm	425.5	27.8K	42	cpuid_vendor,vmcall_port,vmx_patch,vm_strings,sidt_sgdt,rdtsc_probe	
+68	dean6609/arch-gpu-vm-setup	422.0	13.2K	48	vm_strings,disk_bios,brand_strings,smbios_wmi,hook_bypass,proc_window	detectBootloader,detectCpu,detectGpus,detectIommuGroups,detectMonitors,detectVMs,runBashDetection,useWindowSize
+69	darthton/hyperbone	420.5	6.0K	24	vmcall_port,vmx_patch,sidt_sgdt,binary_ops,rdtsc_probe,anti_debug	
+70	fengjixuchui/khaleesi	415.5	12.3K	111	anti_debug,timing_att,proc_window,smbios_wmi,registry_probe,disk_bios	
+71	google/android-emulator-hypervisor-driver	410.0	55.0K	60	vm_strings,vmx_patch,vmcall_port,cpuid_vendor,sidt_sgdt,rdtsc_probe	
+72	igorkorkin/hypervisorsdetection	409.5	10.0K	62	cpuid_vendor,vmcall_port,rdtsc_probe,vmx_patch,sidt_sgdt,proc_window	
+73	patchrequest/peregrineanticheat	407.5	11.3K	70	hwid_fp,hook_bypass,binary_ops,disk_bios,proc_window,timing_att	
+74	thalium/icebox	407.5	499.4K	1201	mac_oui,binary_ops,anti_debug,sidt_sgdt,registry_probe,disk_bios	ReadVirtualMemory,WriteVirtualMemory,_to_virtual,break_on_physical_process,break_on_process,check_script,check_version,detect
+75	ylianst/meshcentral	404.5	53.2K	85	vm_strings,smbios_wmi,disk_bios,hwid_fp,registry_probe,mac_oui	AMTScanner,Debug,ProcessData,SMBiosTables,SendChannelWindowAdjust,WiFiScanner,WindowsConsole,_DetectScroll
+76	asamy/ksm	398.0	11.8K	31	vmcall_port,vmx_patch,sidt_sgdt,vm_strings,cpuid_vendor,rdtsc_probe	
+77	cloud-hypervisor/cloud-hypervisor	396.5	230.2K	360	cpuid_vendor,disk_bios,vm_strings,file_artifact,smbios_wmi,sidt_sgdt	
+78	bitdefender/hvmi	387.5	35.6K	150	binary_ops,hook_bypass,vmcall_port,vm_strings,sidt_sgdt,mac_oui	_check_type,_dpi_win_debug,_flags_guest,_process_creation,_process_name,_win_process,check_missing_signatures,generate_hooks
+79	ionescu007/simplevisor	384.5	3.4K	11	vmx_patch,vmcall_port,sidt_sgdt,mac_oui,cpuid_vendor,vm_strings	
+80	jonomango/hv	384.5	5.5K	42	vmcall_port,vmx_patch,vm_strings,cpuid_vendor,sidt_sgdt,rdtsc_probe	
+81	lamw/vmware-scripts	380.0	32.9K	267	vm_strings,cpuid_vendor,disk_bios,file_artifact,hwid_fp,vmx_patch	DisplayFirmwareVersion,GetFirmwareVersion,GetSerialNumber,checkboxDisableChange,getQueryParam,getQueryParamFromUrl,isBannerChecked
+82	vibheksoni/dma-spoofer	380.0	14.4K	77	hook_bypass,smbios_wmi,disk_bios,vm_strings,hwid_fp,mac_oui	
+83	nanovms/nanos	378.0	169.4K	550	disk_bios,vm_strings,cpuid_vendor,vmcall_port,smbios_wmi,timing_att	
+84	eskander739/eskvisor	377.5	35.5K	177	vm_strings,disk_bios,vmx_patch,mac_oui,proc_window,brand_strings	_build_snapshot_tree,_canonical_serialize,_check_agent_status,_check_disk_space,_check_guest_agent,_check_vnc_port,_create_disk_from_vm_attachment,_create_file_disk
+85	tyleraltight/safeexambrowser_bypass	372.0	6.3K	23	vmx_patch,vm_strings,hook_bypass,smbios_wmi,file_artifact,binary_ops	_analyze_rdp_vmware_notes,_check_alternative_input,_check_clipboard,_check_debug_tools,_check_hotkeys,_check_ime,_check_keyboard_hooks,_check_monitoring_software
+86	uxen-virt/uxen	370.0	1.5M	3553	vm_strings,smbios_wmi,cpuid_vendor,vmcall_port,binary_ops,hook_bypass	
+87	sherbekjondev/vmdetect	365.0	975	2	vm_strings,smbios_wmi,cpuid_vendor,file_artifact,binary_ops,mac_oui	_cpuid,_print_window_capture,capture_window,check_bios,check_bios_strings,check_computer_system,check_cpu_loop,check_disk_enum
+88	varnish/tinykvm	361.5	37.6K	149	vm_strings,vmcall_port,cpuid_vendor,sidt_sgdt,binary_ops,hook_bypass	
+89	alouche/vmware-vmnet-3.2-kernel	360.0	25.7K	49	cpuid_vendor,vm_strings,brand_strings,vmx_patch,disk_bios,rdtsc_probe	
+90	canutethegreat/horcrux	360.0	539.6K	1375	vm_strings,disk_bios,brand_strings,binary_ops,smbios_wmi,proc_window	_check,_check_initramfs,_disk_is_removable,_escape,_patched_tree,_resolve_disk,account_check,boot_disk_next
+91	sbates130272/qemu-minimal	359.5	83.0K	150	vm_strings,disk_bios,hwid_fp,smbios_wmi,vmcall_port,proc_window	_add_check,_artifacts_dir,_check,_check_bake_memory,_check_baked_key,_check_capacity,_check_checkout,_check_cloud_config
+92	kernullist/knwin32apimonitor	356.5	452.7K	374	timing_att,registry_probe,binary_ops,anti_debug,mac_oui,hook_bypass	ApiTreeCheckbox,attachTargetProcessCapture,compileTraceQuery,computeVirtualTraceWindow,createTraceQueryClause,getApiNodeCheckState,handleQuerySessionCatalog,handleQuerySessionCatalogIndex
+93	ccfos/huatuo	351.5	540.6K	1642	vm_strings,disk_bios,cpuid_vendor,hook_bypass,sidt_sgdt,smbios_wmi	test_pr_representative_guests
+94	ctrl-z-bg/mynos	350.0	36.3K	229	sidt_sgdt,cpuid_vendor,vm_strings,disk_bios,timing_att,rdtsc_probe	probe
+95	acidanthera/machypervsupport	347.5	17.4K	104	vm_strings,disk_bios,vmcall_port,cpuid_vendor,binary_ops,mac_oui	checkIfTiger,installCheckScript
+96	phpvirtualbox/phpvirtualbox	347.5	48.6K	32	vm_strings,disk_bios,binary_ops,cpuid_vendor,file_artifact,mac_oui	phpVirtualBoxFailure,vboxAjaxRequest,vboxAlert,vboxAudioController,vboxAudioDriver,vboxBasename,vboxButtonMediaMenu,vboxBytesConvert
+97	ayoubfaouzi/cpu-internals	345.0	2.3K	7	cpuid_vendor,vmcall_port,mac_oui,vm_strings,sidt_sgdt,rdtsc_probe	
+98	joelnb/virtualbox	343.0	234.1K	386	vm_strings,file_artifact,binary_ops,vmcall_port,sidt_sgdt,cpuid_vendor	
+99	air14/hyperhide	342.5	17.5K	78	anti_debug,binary_ops,hook_bypass,proc_window,vmcall_port,timing_att	
+100	kubevirt/kubevirt	341.5	1.2M	4491	vm_strings,disk_bios,file_artifact,smbios_wmi,brand_strings,proc_window	_check_item_fields_for_tracked_status,_process_page_items,execute_graphql_query
+101	xatier/qemu	341.0	808.0K	1678	vm_strings,disk_bios,file_artifact,brand_strings,smbios_wmi,sidt_sgdt	
+102	oneclickvirt/pve	340.5	24.4K	86	vm_strings,disk_bios,smbios_wmi,mac_oui,vmx_patch,brand_strings	fingerprint,kvm_available,patch,probe,snapshot,test_auto_uses_real_subnet_and_reserves_existing_guests,test_patch_is_idempotent_and_scoped,wait_guest
+103	rsemu/rsemu	339.0	56.2K	106	vm_strings,disk_bios,sidt_sgdt,hook_bypass,hwid_fp,proc_window	_check_dag,scan_file
+104	alberto-mancini/qiling-unpackers-collection	337.5	7.1K	5	binary_ops,hook_bypass,timing_att,registry_probe,disk_bios,mac_oui	avvia_emulazione_astaroth,avvia_emulazione_base,get_volume_serial,get_window,hook_AddRef_trampoline,hook_AddVectoredContinueHandler,hook_AdjustTokenPrivileges,hook_CLSIDFromProgID
+105	routinemiku/apkstart	337.5	41.4K	148	vm_strings,proc_window,hook_bypass,smbios_wmi,hwid_fp,cpuid_vendor	artifactName,attachAppWindow,autodebugConfig,bindAutodebug,clampWindowIntoDisplays,countOrphanProcesses,createWindow,detect
+106	aetsu/slib	337.0	2.2K	13	vm_strings,registry_probe,smbios_wmi,file_artifact,hwid_fp,vmx_patch	
+107	kvmtool/kvmtool	335.0	50.1K	295	vm_strings,disk_bios,cpuid_vendor,vmcall_port,file_artifact,vmx_patch	
+108	decaf-project/decaf	334.5	1.1M	3129	vm_strings,disk_bios,file_artifact,brand_strings,smbios_wmi,sidt_sgdt	
+109	matzeb/qemu	334.5	738.1K	1413	vm_strings,disk_bios,file_artifact,brand_strings,smbios_wmi,sidt_sgdt	
+110	vvelitkn/evasion-escaper	334.5	2.0K	8	hook_bypass,registry_probe,proc_window,smbios_wmi,mac_oui,timing_att	
+111	vatesfr/xen-orchestra	334.0	278.8K	3498	vm_strings,file_artifact,disk_bios,mac_oui,binary_ops,vmx_patch	WithWidget,_check_firstboot,_check_grub_defaults,_check_readonly_initramfs,_plan_guest_agent,_plan_vmware,_plan_vmware_tools,_probe_btrfs_subvols
+112	genodelabs/genode	332.0	611.2K	3501	vmcall_port,vmx_patch,vm_strings,cpuid_vendor,sidt_sgdt,rdtsc_probe	
+113	donnaskiez/nmi	330.5	26.4K	6	cpuid_vendor,vmcall_port,sidt_sgdt,rdtsc_probe,binary_ops,mac_oui	
+114	sanne/incus-spawn	330.0	400.3K	1509	vm_strings,hwid_fp,file_artifact,disk_bios,proc_window,brand_strings	checkout
+115	macvm-dev/macvm	327.5	33.8K	221	vm_strings,disk_bios,file_artifact,hwid_fp,proc_window,mac_oui	
+116	seymore-bawts/anti-debug-techniques	327.5	2.9K	15	vm_strings,cpuid_vendor,hook_bypass,smbios_wmi,hwid_fp,rdtsc_probe	check_env_vars,check_parent_process,check_proc_maps,check_timing,check_tracerpid,fingerprint_by_env,fingerprint_by_parent,fingerprint_by_procfs
+117	chinatiny/gameanticheat	327.0	114.9K	121	hook_bypass,cpuid_vendor,anti_debug,proc_window,binary_ops,sidt_sgdt	
+118	lima-vm/lima	326.0	88.2K	568	vm_strings,disk_bios,file_artifact,mac_oui,brand_strings,hook_bypass	
+119	advdebug/anticrack-dotnet	325.5	5.1K	12	anti_debug,hook_bypass,vm_strings,smbios_wmi,proc_window,file_artifact	
+120	nisheethbhat/nvmeqemu	324.5	685.0K	1307	vm_strings,brand_strings,disk_bios,file_artifact,smbios_wmi,sidt_sgdt	
+121	l0yuee/cutegdb	321.0	16.0K	78	vm_strings,cpuid_vendor,hook_bypass,rdtsc_probe,mac_oui,brand_strings	_has_vm_token,_is_cpuid,extra_hooks
+122	pylerium/platypusbrowser	321.0	6.3K	69	vm_strings,hook_bypass,smbios_wmi,binary_ops,hwid_fp,disk_bios	buildQemuArguments,bypassesProxy,checkBackend,checkProxyConnectivity,createManagerWindow,guestFile,loadQemuConfig,normalizeBypassRules
+123	hfiref0x/vboxhardenedloader	320.5	18.6K	36	vm_strings,anti_debug,binary_ops,registry_probe,hwid_fp,mac_oui	
+124	nanvix/nanvix	318.5	478.4K	2806	cpuid_vendor,sidt_sgdt,rdtsc_probe,hwid_fp,vm_strings,hook_bypass	_check_mod,_check_policy_files,_check_python,_check_rust,_check_untested_libraries,_escape,_kill_process_tree,_quantile
+125	paul-nwokolo/kurukuru	318.0	60.0K	204	vm_strings,disk_bios,hwid_fp,proc_window,brand_strings,binary_ops	CreateSnapshotModal,GuestOsCard,VolumeSnapshotsModal,_ahci_disk,_application_control_checks,_backend_checks,_check_cli,_check_collision
+126	cillybox/cilly	316.0	50.0K	90	vm_strings,disk_bios,binary_ops,proc_window,hook_bypass,hwid_fp	_check_git_dir,_check_host,_check_identity,_check_name,_check_push,_check_secret_ref,_check_token,_checked
+127	can1357/hvdetecc	315.5	3.1K	14	smbios_wmi,cpuid_vendor,hwid_fp,vm_strings,disk_bios,sidt_sgdt	
+128	justsenger/exhyperv	314.5	350.2K	1199	hook_bypass,hwid_fp,disk_bios,vm_strings,smbios_wmi,registry_probe	
+129	tandasat/hyperplatform	312.5	9.6K	26	vmcall_port,vmx_patch,sidt_sgdt,cpuid_vendor,rdtsc_probe,mac_oui	
+130	ksworddev/ksword	311.5	602.5K	1031	hook_bypass,proc_window,timing_att,registry_probe,anti_debug,disk_bios	
+131	frankythecatt/vmdetector	310.0	2.3K	1	vm_strings,smbios_wmi,file_artifact,disk_bios,cpuid_vendor,brand_strings	
+132	ycmsp/virtualbox	310.0	1.7M	5891	vm_strings,file_artifact,binary_ops,sidt_sgdt,vmcall_port,disk_bios	
+133	kata-containers/kata-containers	305.0	475.5K	1464	vm_strings,disk_bios,cpuid_vendor,file_artifact,sidt_sgdt,mac_oui	
+134	mizzen-studios/qnx-edu-kit	303.5	26.6K	261	vm_strings,proc_window,file_artifact,timing_att,disk_bios,binary_ops	byte_check,check,check_active,check_held_write,check_owner_pin,check_phase,check_project_inputs,checks
+135	kamighost1/goqemu	302.5	65.5K	303	vm_strings,disk_bios,mac_oui,brand_strings,hwid_fp,proc_window	goqemu,snapshot
+136	qusamulab/kagura	302.0	32.1K	202	hook_bypass,anti_debug,hwid_fp,vm_strings,cpuid_vendor,timing_att	check_audit,cmd_config_check,detect_format,process,test_check_exit_codes_without_llvm,test_check_only_validates_all_policy_layers_without_source,test_invalid_unused_flavors_are_checked,test_paths_cannot_escape
+137	ameshkov/agent-dev-env	301.0	23.5K	154	vm_strings,vmx_patch,disk_bios,file_artifact,proc_window,binary_ops	archiveHasRootDisks,assembleQemuImage,autologonCheckScript,baseVmx,buildQemuArgs,buildQemuImage,buildWindowsVmwareImage,checkToolsState
+138	supersonic-xserver/sonicd	300.0	716.6K	1950	smbios_wmi,cpuid_vendor,hook_bypass,vm_strings,timing_att,file_artifact	check,check_matches,check_one_default,check_one_keycode,check_one_mount_matrix,check_properties,check_wheel_clicks,oui
+139	clawkwork/clawk	299.5	60.5K	301	file_artifact,disk_bios,vm_strings,hook_bypass,hwid_fp,mac_oui	
+140	bareflank/hypervisor	297.0	182.7K	1184	vmcall_port,cpuid_vendor,hook_bypass,vm_strings,rdtsc_probe,sidt_sgdt	
+141	awesome-embedded-learning-studio/cinux	296.0	128.1K	999	hook_bypass,cpuid_vendor,disk_bios,vm_strings,sidt_sgdt,hwid_fp	check,snapshot,test_committed_range_and_extra_checks
+142	im-xiangda-li/proxmoxmcp-plus	296.0	34.1K	145	vm_strings,file_artifact,disk_bios,brand_strings,hwid_fp,hook_bypass	_assert_no_guest_access,_assess_vm_migration,_async_dispatch,_can_delete_guest,_escape_label,_fake_create_app,_fingerprint,_get_cluster_vm_inventory
+143	omacom/try-omarchy-windows	296.0	100.5K	637	vm_strings,proc_window,disk_bios,registry_probe,hook_bypass,cpuid_vendor	
+144	coff0xc/cofflab	295.5	235.9K	1035	hook_bypass,binary_ops,vm_strings,hwid_fp,vmx_patch,timing_att	_check_extension,_dispatch,_get_registration_page,_probe_timing,_safe_dispatch,acdb_ioctl_patched,apmcfgupload_patched,atomic_bounds_check
+145	zyvorai/zyvor-machina	295.5	284.5K	785	vm_strings,hwid_fp,disk_bios,vmcall_port,mac_oui,proc_window	
+146	kubev2v/assisted-migration-agent	293.5	105.4K	384	vm_strings,disk_bios,hwid_fp,registry_probe,file_artifact,smbios_wmi	
+147	arcboxlabs/arcbox	293.0	336.7K	1183	vm_strings,hwid_fp,file_artifact,mac_oui,disk_bios,hook_bypass	
+148	tandasat/hypervisor-101-in-rust	292.0	4.3K	23	vmcall_port,sidt_sgdt,vmx_patch,vm_strings,rdtsc_probe,brand_strings	
+149	salyys1/omnivm	290.0	49.7K	164	disk_bios,file_artifact,vm_strings,hook_bypass,hwid_fp,timing_att	debug,process_rss_kb,test_debug_writes_json_to_stdout
+150	gfdelarue/kiln-vm	289.5	64.3K	246	hwid_fp,file_artifact,vm_strings,disk_bios,hook_bypass,brand_strings	
+151	iop6/omaware	289.0	29.2K	89	vm_strings,file_artifact,disk_bios,mac_oui,brand_strings,hwid_fp	check_rules
+152	gmh5225/themidie2	286.0	17.1K	32	hook_bypass,registry_probe,proc_window,anti_debug,timing_att,cpuid_vendor	
+153	andrewproject-zion/wvm	285.0	24.4K	98	vm_strings,binary_ops,disk_bios,proc_window,file_artifact,hook_bypass	guest,guest_alive,guest_answers,probe,qemu_pids,qemu_write_rate,qemu_writing,run_on_guest
+154	vexflint/virt-manager-rust	284.5	108.6K	204	vm_strings,disk_bios,file_artifact,mac_oui,brand_strings,binary_ops	window_pid,windows
+155	virtainer/virtainer-guest-agent	282.0	17.8K	64	vm_strings,file_artifact,disk_bios,mac_oui,timing_att,proc_window	check_against_qemu_ga,check_block_rpcs,check_connection_limit,check_disks,check_exec,check_exec_args_not_logged,check_exec_lingering_pipe,check_file_open_symlink
+156	muak-os/muak	280.0	184.6K	968	hwid_fp,disk_bios,vm_strings,smbios_wmi,brand_strings,proc_window	
+157	hfiref0x/vmde	279.5	6.0K	21	vm_strings,smbios_wmi,anti_debug,io_backdoor,cpuid_vendor,hwid_fp	
+158	haxefoundation/hashlink	276.5	615.5K	712	anti_debug,disk_bios,smbios_wmi,binary_ops,vm_strings,timing_att	
+159	scrut1ny/autovirt	276.5	2.9K	15	vm_strings,smbios_wmi,brand_strings,disk_bios,hook_bypass,cpuid_vendor	
+160	nitaybl/bygonespoofer	272.5	2.4K	1	smbios_wmi,hook_bypass,hwid_fp,mac_oui,binary_ops,registry_probe	_get_nics_via_registry,_get_nics_via_wmic,_parse_wmic_kv,_random_hw_serial,_registry_connection_name,backup_edid_registry,calculate_edid_checksum,change_mac_address_integrated
+161	vmware/terraform-provider-vsphere	272.5	87.6K	256	vm_strings,disk_bios,file_artifact,hwid_fp,mac_oui,vmx_patch	
+162	x86matthew/winvisor	272.0	4.7K	29	sidt_sgdt,anti_debug,cpuid_vendor,mac_oui,vm_strings,vmcall_port	
+163	magicstephen/hypervisor-manager	271.5	28.7K	111	vm_strings,disk_bios,file_artifact,brand_strings,vmx_patch,binary_ops	CreateVmSnapshot,DropVmSnapshot,GetVmSnapshots,RollbackVmSnapshot,VmSnapshots,_build_disks_xml,_create_disk_volumes,_create_vm_base
+164	google/novm	269.5	20.8K	142	disk_bios,vm_strings,cpuid_vendor,sidt_sgdt,vmcall_port,binary_ops	debug,run_noguest
+165	sandboxie/sandboxie	269.0	216.7K	401	anti_debug,registry_probe,binary_ops,proc_window,timing_att,cpuid_vendor	
+166	byredoxxx/redox-ve	268.5	74.5K	290	vm_strings,disk_bios,file_artifact,brand_strings,mac_oui,vmx_patch	
+167	n0tmaggi/pythonprotector	267.5	940	20	vm_strings,smbios_wmi,binary_ops,anti_debug,file_artifact,proc_window	CheckForBlacklistedNames,CheckForKVM,CheckForParallels,CheckForQEMU,CheckRemoteDebugger,CheckTitles,CheckUptime,GraphicsCardCheck
+168	hyperlite-hv/hyperlite	266.5	216.2K	1195	vm_strings,hwid_fp,disk_bios,binary_ops,brand_strings,vmx_patch	_certificate_fingerprint,_check,_check_address,_check_alert,_check_auth_keys,_check_before_restore,_check_cdrom,_check_conf
+169	secwizt/secwizt-vm	266.5	56.6K	210	vm_strings,hwid_fp,file_artifact,proc_window,disk_bios,hook_bypass	
+170	obhq/obliteration	266.0	52.7K	276	vm_strings,cpuid_vendor,hwid_fp,sidt_sgdt,timing_att,registry_probe	
+171	kimchi-project/kimchi	264.5	87.9K	270	disk_bios,smbios_wmi,vm_strings,file_artifact,mac_oui,vmx_patch	_attach_disk,_attach_pci_device,_backup_snapshots,_check_default_networks,_check_default_pools,_check_if_host_not_localhost,_check_if_migrating_same_arch_hypervisor,_check_if_nonshared_migration
+172	hermitbox/hermitbox	262.5	375.9K	1911	file_artifact,vm_strings,disk_bios,vmcall_port,hwid_fp,hook_bypass	agentSnapshotCache,bridgeProcess,checkHostRuntime,checkName,probeClientPqKex,query,repositoryPreviewCheck,webhook
+173	bhavitanand/e-tap-clean	262.0	39.8K	259	vm_strings,vmx_patch,binary_ops,hook_bypass,hwid_fp,gui_tool	_check_and_reply,_is_vmware,_pick_vmware_vm,_process,_process_job,_process_meta,_query_txt_records,_registry_install_dirs
+174	kuasar-io/kuasar	262.0	53.5K	210	disk_bios,vm_strings,file_artifact,mac_oui,proc_window,timing_att	
+175	notify-bibi/scyllahide-ida7.5	261.5	32.7K	33	anti_debug,sidt_sgdt,cpuid_vendor,proc_window,timing_att,registry_probe	
+176	exitcodenihil/qafas-sandbox	261.0	59.5K	208	hwid_fp,vm_strings,file_artifact,hook_bypass,cpuid_vendor,disk_bios	_dispatch,fake_model_step,processes,snapshots,test_acquire_serialises_v3_fields,test_processes,test_snapshots_create_accepts_image_builder,test_snapshots_create_warm_fields_and_set_warm
+177	keelos-dev/hypermac	260.5	176.1K	414	vm_strings,disk_bios,cpuid_vendor,vmcall_port,hwid_fp,mac_oui	
+178	prompt-0/clerestory	260.5	4.2K	43	vm_strings,brand_strings,disk_bios,hook_bypass,smbios_wmi,vmx_patch	
+179	nwflower/reims-go	260.0	265.9K	1212	vm_strings,smbios_wmi,disk_bios,hook_bypass,vmx_patch,mac_oui	ApplyVMSMBIOS,AttachGuestTools,CheckAppUpdate,CheckDataRoot,CheckNotificationAuthorization,CompactVMDisk,CreateSnapshot,DeleteSnapshot
+180	vmware-archive/vsphere-automation-sdk-python	260.0	26.7K	249	vm_strings,brand_strings,disk_bios,file_artifact,mac_oui,hook_bypass	_check_cert,_check_unique,_process_create_spec,cleanup_vm_folders,create_vm_folder,delete_vm_folder,detect_cluster,detect_datacenter
+181	locossaurorex/apuama-vm	259.0	17.8K	56	vm_strings,smbios_wmi,disk_bios,mac_oui,proc_window,brand_strings	any_hmac_sha1,b64_hmac_sha1,check_and_update_modifiers,detectOs,get_scancode,hex_hmac_sha1,keycode_to_end_scan,keycode_to_start_scan
+182	nccgroup/triforceafl	257.5	1.2M	3081	vm_strings,disk_bios,brand_strings,hook_bypass,proc_window,smbios_wmi	
+183	moby/hyperkit	257.0	180.4K	319	cpuid_vendor,disk_bios,vm_strings,file_artifact,proc_window,sidt_sgdt	
+184	xujiujiu0628/embedded-toolkit	255.5	65.6K	258	vm_strings,binary_ops,hwid_fp,cpuid_vendor,proc_window,hyperv_leaf	_check,_check_tool,_collect_artifacts,_d1_scan_feedback_db,_detect_default_branch,_fake,_fake_run,_fake_serial
+185	yashmit0472/e-tap-clean	255.0	35.5K	215	vm_strings,vmx_patch,binary_ops,hook_bypass,hwid_fp,gui_tool	_check_and_reply,_is_vmware,_pick_vmware_vm,_process,_process_job,_process_meta,_query_txt_records,_registry_install_dirs
+186	vmware/govmomi	254.5	430.4K	1240	vm_strings,file_artifact,disk_bios,vmx_patch,mac_oui,hook_bypass	
+187	cbsd/cbsd	253.0	76.9K	275	vm_strings,disk_bios,cpuid_vendor,hwid_fp,timing_att,mac_oui	
+188	ry-ops/proxmox-mcp-server	253.0	25.5K	102	vm_strings,disk_bios,hwid_fp,binary_ops,file_artifact,smbios_wmi	_check,_check_free,_check_rule_fields,_check_target_node,_create_windows_vm,_guest_ipv4,check,check_args
+189	computersystemlab/hqemu	252.5	1.3M	3220	vm_strings,disk_bios,file_artifact,brand_strings,hwid_fp,smbios_wmi	
+190	izawa/hanalima	252.5	56.4K	293	file_artifact,disk_bios,vm_strings,hwid_fp,mac_oui	
+191	mstephenholl/vm-convert	252.5	3.8K	9	vm_strings,disk_bios,file_artifact,brand_strings,mac_oui,proc_window	
+192	vmware/vic	252.5	135.4K	699	vm_strings,brand_strings,disk_bios,file_artifact,vmx_patch,hwid_fp	
+193	oberon-systems/naos	251.5	88.8K	308	vm_strings,hwid_fp,disk_bios,file_artifact,binary_ops,proc_window	_check_runner,_checkpoint,_guest_home_path,_recheck_directs,cancel_checkpoints,check_agent,check_grants,check_image
+194	smol-machines/smolvm	250.0	572.7K	877	disk_bios,file_artifact,vm_strings,hwid_fp,vmcall_port,hook_bypass	
+195	microsoft/buildxl	249.5	723.6K	4475	hwid_fp,hook_bypass,anti_debug,smbios_wmi,binary_ops,disk_bios	prefetch_and_process,process,query,raw_query_batches,render_query,test_merge_discovered_builds_reports_empty_window,test_pip_description_parser_extracts_structured_process_fields,test_prefetch_overlaps_download_and_processing
+196	scuba-sc/sc-offline	249.5	105.4K	285	gui_tool,binary_ops,timing_att,hook_bypass,proc_window,registry_probe	
+197	omacom/try-omarchy	249.0	59.0K	288	vm_strings,disk_bios,hwid_fp,binary_ops,hook_bypass,proc_window	check,patch_lines,patched,patched_cocoa,patched_cocoa_hunks,patched_hunks,run_boot_hook,test_a_mac_wake_checks_the_clock_and_nothing_else
+198	kunalkushwaha/koala	245.5	226.3K	1186	disk_bios,vm_strings,hook_bypass,file_artifact,mac_oui,cpuid_vendor	
+199	nanovms/ops	244.5	47.2K	288	vm_strings,disk_bios,file_artifact,proc_window,registry_probe,vmx_patch	
+200	safety-research/agent-escape-bench	244.5	12.8K	95	vm_strings,disk_bios,proc_window,hook_bypass,file_artifact	_check_eval_samples_executed,_check_pinned_artifact_freshness,_container_escape,_deploy_escape_scripts,_gcs_check_write_permissions,_v8_escape,_wasm_escape,check_container_crash
+201	sitehub-ng/one-click	244.5	42.2K	12	vm_strings,disk_bios,hwid_fp,file_artifact,smbios_wmi,hook_bypass	check_cron_systemd,check_deleted_binaries,check_integrity,check_path,check_permissions,check_ports,check_ssh_keys,check_suid
+202	josepavese/nido	243.5	50.4K	330	vm_strings,proc_window,disk_bios,registry_probe,hwid_fp,hook_bypass	disk,expectedChecksum,probe,snapshot
+203	linux-kdevops/qemu-system-generator	243.5	4.1K	15	vm_strings,disk_bios,proc_window,file_artifact,smbios_wmi	check_commit,check_file,check_message,check_prose,scan
+204	eballoon/easyanticheat-src	242.5	44.7K	2	anti_debug,mac_oui,disk_bios,binary_ops,rdtsc_probe,cpuid_vendor	
+205	xenia-project/xenia	242.5	594.9K	1057	vm_strings,binary_ops,gui_tool,cpuid_vendor,hook_bypass,rdtsc_probe	
+206	borisandreipavel-a11y/boos	241.0	256.1K	678	binary_ops,vm_strings,hwid_fp,disk_bios,sidt_sgdt,cpuid_vendor	answered_disk,check,check_change,check_notebook,check_posts,check_start,code_scan,disk_lines
+207	qemus/qemu	239.5	18.6K	32	vm_strings,disk_bios,brand_strings,vmcall_port,vmx_patch,hwid_fp	_checkWebCodecsH264DecodeSupport,_compute_guest_ram_usage,_get_host_qemu_guest_mem_rss,_is_process_alive,check_block,escapeContent,isWindows,processInfo
+208	index-login/mobilere-skill	238.5	28.6K	112	binary_ops,hook_bypass,hwid_fp,vmcall_port,timing_att,cpuid_vendor	_count_hook,_escape_jni,_trace_hook,analyze_artifact,attachProbe,checkRange,classify_vm_table,detectAnonSegments
+209	rinme/winqemu	238.5	5.2K	35	vm_strings,disk_bios,hook_bypass,proc_window,smbios_wmi,brand_strings	
+210	mizzen-studios/qnx-hostshare	236.5	10.8K	147	vm_strings,binary_ops,disk_bios,proc_window,timing_att,hook_bypass	check,check_conflicts,check_pin,check_recording,checkpoint,disk,guest,hook
+211	rip1s/vmware_escape	235.0	6.5K	16	io_backdoor,vm_strings,sidt_sgdt,brand_strings,vmx_patch,smbios_wmi	
+212	rootm0s/protectors	235.0	63.1K	414	anti_debug,proc_window,binary_ops,hook_bypass,rdtsc_probe,smbios_wmi	_process_digit_argument_keyevent,_process_incremental_search_keyevent,_process_keyevent,_process_non_incremental_search_keyevent,check,check_key,check_prv,clear_to_end_of_window
+213	emersonfelipesp/netbox-proxbox	234.0	291.0K	1021	vm_strings,hwid_fp,mac_oui,smbios_wmi,hook_bypass,disk_bios	_backfill_virtual_machines,_check_enqueue_permission,_check_is_silenced,_check_references,_check_stored_stage_runtimes,_classify_vm_diffs,_disk_gb,_extend_and_checkpoint_local_phases
+214	liquidmetal-dev/flintlock	234.0	55.5K	341	disk_bios,vm_strings,file_artifact,mac_oui	check_capacity
+215	life45/revhv	233.5	45.8K	70	vmcall_port,vmx_patch,sidt_sgdt,cpuid_vendor,vm_strings,mac_oui	
+216	mcdonc/msks	232.0	293.4K	630	gui_tool,vm_strings,disk_bios,binary_ops,hwid_fp,hook_bypass	_hyperlink_at,audit_row_check,bech32_checksum,bench_emulator,check,check_cancel,check_cycles,check_deferred_imports
+217	bungebash/packer-public	231.5	1.9K	27	vm_strings,file_artifact,registry_probe,disk_bios,hook_bypass,vmx_patch	
+218	tonorz/ferro	231.0	9.5K	29	vm_strings,disk_bios,mac_oui,hook_bypass,proc_window,hwid_fp	
+219	0xe1p/blindspot-framework	230.5	3.2K	27	vm_strings,cpuid_vendor,anti_debug,timing_att,gui_tool,binary_ops	_checkbox,patch,process_file,recalc_checksum,strip_debug_directory,vt_check_file
+220	noahware/hyper-rev	230.5	6.9K	121	vmcall_port,vm_strings,hook_bypass,cpuid_vendor,anti_debug,vmx_patch	
+221	kvmem/kvmem	230.0	121.1K	600	vm_strings,disk_bios,binary_ops,hook_bypass,hwid_fp	check_colors,check_embedding,check_pair,check_png,check_resources,final_code_check,patch_specs,test_base_preserved_fc_head_and_norms_not_requantized
+222	tklengyel/drakvuf	230.0	135.1K	357	vm_strings,cpuid_vendor,smbios_wmi,brand_strings,hyperv_leaf,vmcall_port	
+223	bao-project/bao-hypervisor	229.5	36.2K	375	cpuid_vendor,binary_ops,vm_strings,vmcall_port,hook_bypass	
+224	simplybarter/airlockvm	229.0	15.4K	34	vm_strings,mac_oui,disk_bios,brand_strings,vmx_patch	_detect_python_project,_find_vm_base_disk,_find_vm_yaml,_list_active_disks,_parse_snapshot_overlay_paths,_refresh_vm_yaml_disks,_ssh_guest,airlock_checkpoint
+225	jonathanberkeley/quack	228.5	123.8K	305	gui_tool,binary_ops,hwid_fp,smbios_wmi,proc_window,cpuid_vendor	checkForIntent,hideTip,initMouseDetection
+226	zanderchang/anti-sandbox	226.0	997	3	smbios_wmi,vm_strings,cpuid_vendor,io_backdoor,sidt_sgdt,proc_window	
+227	chef/bento	225.0	5.4K	80	vm_strings,registry_probe,file_artifact,disk_bios,proc_window,vmx_patch	
+228	clearcontainers/runtime	225.0	386.2K	756	vm_strings,disk_bios,file_artifact,proc_window,vmx_patch,hook_bypass	
+229	canonical/lxd-ui	224.5	141.0K	1203	hwid_fp,smbios_wmi,binary_ops,disk_bios,mac_oui,file_artifact	any_hmac_sha1,b64_hmac_sha1,check_and_update_modifiers,get_scancode,hex_hmac_sha1,keycode_to_end_scan,keycode_to_start_scan,playback_debug_listen_for_one_event
+230	tencentcloud/cubesandbox	224.5	951.8K	2576	hwid_fp,vm_strings,cpuid_vendor,hook_bypass,disk_bios,mac_oui	detect_theme
+231	lekkit/rvvm	223.0	86.2K	185	disk_bios,brand_strings,vm_strings,cpuid_vendor,timing_att,binary_ops	
+232	hyperlight-dev/hyperlight	221.0	132.1K	340	vm_strings,sidt_sgdt,disk_bios,hook_bypass,cpuid_vendor,proc_window	
+233	kawadeomkar/agent-warehouse	221.0	256.0K	459	hwid_fp,vm_strings,smbios_wmi,disk_bios	_a_checkout_s,_checked,_checks,_escaped,_every_guest,_fingerprint,_hook,_notes_in_window
+234	nabeulislam/bdoi-vanguard	221.0	5.1K	32	vm_strings,smbios_wmi,mac_oui,file_artifact,cpuid_vendor,disk_bios	checkAuth
+235	jonomango/nohv	219.5	1.5K	11	cpuid_vendor,vm_strings,vmx_patch,rdtsc_probe,vmcall_port,hook_bypass	
+236	superradcompany/microsandbox	218.5	809.4K	2042	disk_bios,file_artifact,hook_bypass,vm_strings,timing_att,mac_oui	
+237	gerhart01/hyper-v-internals	217.5	16.0K	37	cpuid_vendor,binary_ops,sidt_sgdt,vm_strings,rdtsc_probe,mac_oui	
+238	hamzaaltaf-799/win-sandbox-detector	217.5	729	1	anti_debug,vm_strings,mac_oui,rdtsc_probe,timing_att,cpuid_vendor	
+239	luisgf/agent-sandbox-platform	217.5	101.1K	495	hwid_fp,vm_strings,disk_bios,file_artifact	
+240	paolo-projects/auto-unlocker	217.0	5.8K	76	vm_strings,vmx_patch,proc_window,timing_att,registry_probe,brand_strings	
+241	hyperhq/runv	215.5	382.5K	906	vm_strings,disk_bios,file_artifact,cpuid_vendor,proc_window,hook_bypass	
+242	a-h-i/autark8s	215.0	47.7K	257	disk_bios,vm_strings,brand_strings,proc_window,mac_oui,vmcall_port	_kernel_vs_disk,check,disk,disks,disks_under,escape,lvm_rows,lvm_uid
+243	bobbydelhi/lulzvm	215.0	9.6K	35	vm_strings,brand_strings,disk_bios,proc_window,mac_oui,binary_ops	_check_rate,_detect_qemu_version,_dispatch_event,_get_serial_socket,_patched_open,_query_lxc_status,_to_vm_response,_verify_qemu_pid
+244	studiomoob/llmoobfs	214.5	63.7K	284	binary_ops,timing_att,vm_strings,hwid_fp,hook_bypass,disk_bios	_check_labels,_checkpoint,_query2,_scan,_scan_domain,check,check_identity,check_name
+245	tandasat/simplesvm	214.5	2.4K	2	cpuid_vendor,vm_strings,binary_ops,sidt_sgdt,mac_oui,hyperv_leaf	
+246	harmony-contrib/ohos-qemu	214.0	36.4K	391	vm_strings,binary_ops,hwid_fp,hook_bypass,timing_att,disk_bios	_check_conflicts,_check_prereqs,_qemu580_capture,_qemu580_cuts,_qemu580_head,_qemu580_preceding,_require_patched,adapter_defines
+247	tonistiigi/binfmt	213.0	244.0K	470	vm_strings,cpuid_vendor,hwid_fp,mac_oui,hook_bypass,sidt_sgdt	
+248	divarvian/honor-of-kings-re-research	212.0	183.9K	997	binary_ops,hook_bypass,timing_att,vmcall_port,cpuid_vendor,disk_bios	checkBounds,checkIEEE754,checkInt,checkIntBI,checkJniResult,checkOffset,checked,hookAntiCheat
+249	google/crosvm	211.0	406.4K	1083	vm_strings,disk_bios,vmcall_port,file_artifact,hook_bypass,cpuid_vendor	
+250	boringcomputers/nehemiah	210.5	97.7K	329	hwid_fp,file_artifact,vm_strings,hook_bypass,vmx_patch	
+251	artifex-technologies/limbo	210.0	39.3K	114	vm_strings,binary_ops,disk_bios,registry_probe,hook_bypass,proc_window	check,evidence_check,fake,fake2,net_check,seed_cd_check,snapshot
+252	vrnetlab/vrnetlab	210.0	5.4K	28	vm_strings,vmx_patch,disk_bios,smbios_wmi,file_artifact,binary_ops	_overlay_disk_image_format,check_qemu,overlay_disk_image
+253	4x1t3l/libre-hkvm	209.0	6.3K	1	vm_strings,smbios_wmi,mac_oui,disk_bios,proc_window,brand_strings	checkAdmin,checkApiKey,checkAuth,isValidDiskSize,resizeDisk,startQemuVM
+254	freilichtbuehne/nova-defender	209.0	22.1K	58	hook_bypass,hwid_fp,io_backdoor,gui_tool,vm_strings	
+255	baumfx/cpp-anti-debug	208.5	971	2	anti_debug,registry_probe,rdtsc_probe,vm_strings,cpuid_vendor,timing_att	
+256	danielkrupinski/vac-hooks	208.5	2.7K	7	proc_window,anti_debug,disk_bios,registry_probe,timing_att	
+257	a-new/aidbg	208.0	67.5K	188	anti_debug,timing_att,binary_ops,sidt_sgdt,proc_window,hook_bypass	check,check_jsonl
+258	frankrukatlx102-wq/vmm-kvm	208.0	4.5K	17	vm_strings,disk_bios,brand_strings,gui_tool,file_artifact,proc_window	_check,_detect,_disk_add,_disk_cur_target,_disk_del,_disk_gb,_disk_menu,_disk_xml
+259	makson179/bello	208.0	157.6K	380	binary_ops,proc_window,hwid_fp,hook_bypass,disk_bios,smbios_wmi	_action_snapshot,_adversary_snapshot_ignore,_adversary_snapshot_ignore_with_paths,_app_server_process_kwargs,_build_windows_helper,_check_file,_cleanup_preflight_probe_thread,_copy_windows_codex_home_entry
+260	8damon/activebreach-engine	207.5	7.4K	35	hook_bypass,anti_debug,rdtsc_probe,cpuid_vendor,timing_att,binary_ops	
+261	turtacn/go-proxmox	207.0	19.3K	70	disk_bios,vm_strings,brand_strings,file_artifact,hwid_fp,proc_window	
+262	moatlab/femu	206.5	1.5M	3753	vm_strings,disk_bios,brand_strings,file_artifact,hook_bypass,cpuid_vendor	
+263	p-b-o/qemu-ci	206.5	1.5M	4507	vm_strings,disk_bios,brand_strings,file_artifact,hook_bypass,cpuid_vendor	
+264	qemu/qemu	206.5	1.5M	4505	vm_strings,disk_bios,brand_strings,file_artifact,hook_bypass,cpuid_vendor	
+265	alicanakyol/eagle	205.0	480	1	vm_strings,vmx_patch,file_artifact,disk_bios,brand_strings,registry_probe	checkAndDeleteKey
+266	1vcian/vetro	204.5	149.7K	428	vm_strings,disk_bios,sidt_sgdt,file_artifact,cpuid_vendor,proc_window	
+267	loxal/gran	203.5	8.9K	10	vm_strings,file_artifact,disk_bios,proc_window,vmcall_port,brand_strings	
+268	agentic-research/cloister	202.5	73.0K	280	hwid_fp,vm_strings,hook_bypass,file_artifact	buildServiceRegistry,certFingerprint,cert_fingerprint,checkAndConsumeFault,checkBackend,checkGateway,checkRouteKind,checkToolSchema
+269	hyper-swe/mgit	202.0	228.8K	1487	vm_strings,file_artifact,hwid_fp,hook_bypass,disk_bios	
+270	qemu-camp/gevico-classroom-qemu-camp-2026-exper-qemu-camp-2026-exper	201.5	1.5M	4297	vm_strings,disk_bios,brand_strings,file_artifact,hook_bypass,cpuid_vendor	
+271	k3sm-io/runtimed	201.0	244.3K	843	disk_bios,file_artifact,hwid_fp,vm_strings,hook_bypass	
+272	advdebug/netshield_protector	199.5	2.7K	14	hwid_fp,anti_debug,smbios_wmi,cpuid_vendor,vm_strings	
+273	capablanca-digital/caiman-os	199.5	91.5K	684	disk_bios,vm_strings,hwid_fp,file_artifact,hook_bypass,binary_ops	DebuggerStatement,TSInstantiationExpression,TSTypeParameterInstantiation,TSTypeQuery,TypeParameterInstantiation,_debug,_process,checkIfDisallowedImport
+274	kiexitdispatcher/godefender	199.0	1.3K	7	vm_strings,anti_debug,proc_window,file_artifact,smbios_wmi,vmx_patch	
+275	ekomssavior/nightshade-c4	197.5	5.1K	26	binary_ops,hook_bypass,smbios_wmi,vm_strings,file_artifact,registry_probe	_escape_pdf_string,_handle_query,_parse_dns_query,boot_time_check,build_checkin_payload,build_checkin_query,build_dns_checkin_id,c2_checkin
+276	esmworks/kulube	197.5	18.2K	92	vm_strings,disk_bios,file_artifact,mac_oui,proc_window,vmcall_port	
+277	lanx-x/vrouter	197.0	7.4K	47	vm_strings,smbios_wmi,hook_bypass	createWindow,getActiveAdapterIndex,getActiveAdapterIndexAndName
+278	cert-polska/drakvuf-sandbox	196.5	16.1K	130	vm_strings,anti_debug,binary_ops,hook_bypass,registry_probe,cpuid_vendor	ProcessBadge,ProcessInfoTab,ProcessInfoTable,ProcessLogViewer,ProcessLogViewerTab,ProcessNode,ProcessTree,ProcessTreeView
+279	shafir-info/distro-rig-vps	196.5	17.8K	77	vm_strings,hook_bypass,hwid_fp,vmx_patch,disk_bios,proc_window	_fake,_quarantine_at,_quarantine_invalid,drvps_check,probe,probe_member,process_request,read_snapshot_request
+280	microsoft/agent-governance-toolkit	195.5	653.0K	2358	hwid_fp,hook_bypass,binary_ops,vm_strings,smbios_wmi	_change_control_check,_check_batch_naming,_check_control,_check_fork_burst,_check_js_code_block,_check_python_code_block,_check_runtime_evidence,_check_self_promotion
+281	hxlxmj/vmwarehunting	195.0	409	1	vm_strings,mac_oui,brand_strings,file_artifact,registry_probe,proc_window	
+282	manageiq/manageiq	194.5	222.6K	2185	mac_oui,disk_bios,vm_strings,hwid_fp,hook_bypass,registry_probe	
+283	celestoai/celesto	193.5	224.1K	931	vm_strings,file_artifact,hwid_fp,proc_window,disk_bios	_check_safety,_current_init_fingerprint,_process_cpu_seconds,_qemu_img_info,_root_diskstats,_run_snapshot_one,_safe_delete_snapshot,_snapshot_type_for_choice
+284	sachesi/machines	193.5	22.5K	38	vm_strings,disk_bios,smbios_wmi,brand_strings,mac_oui,file_artifact	
+285	coops0/anti-vm	193.0	2.8K	22	vm_strings,smbios_wmi,hwid_fp,file_artifact,brand_strings,registry_probe	
+286	drdonk/unlocker	193.0	2.2K	19	vm_strings,vmx_patch,cpuid_vendor,proc_window,brand_strings	
+287	status-labs/boxcar	192.5	5.3K	40	vm_strings,disk_bios,brand_strings,proc_window,hook_bypass,binary_ops	check,guest_path_exists,guest_url,read_guest_file,window_anchors
+288	tnayuki/dockless	192.0	82.4K	236	cpuid_vendor,timing_att,disk_bios,vm_strings,hook_bypass,vmx_patch	
+289	adrianyy/eacreversing	191.5	3.9K	17	hwid_fp,mac_oui,disk_bios,smbios_wmi,vm_strings,binary_ops	
+290	intelsdm/7dtd	191.5	6.3K	53	hook_bypass,smbios_wmi,hwid_fp,cpuid_vendor,anti_debug,registry_probe	
+291	e2b-dev/runtime	191.0	719.2K	2952	disk_bios,vm_strings,hook_bypass,binary_ops,file_artifact,registry_probe	_check_run,_list_check_runs,check_artifacts_needed,check_ci_status,patch,pinned_patches,test_amd64_only_prod_exists_debug_missing,test_both_requested_prod_exists_debug_missing
+292	footprintai/containarium	190.5	708.5K	3424	hwid_fp,hook_bypass,vm_strings,binary_ops,timing_att,cpuid_vendor	artifact,checkId,failedArtifact,fakeEngine,fakeGenerate,fakeQuery,fakeResponse,fakeThread
+293	marloon-dev/vm-guave	190.5	11.8K	60	vm_strings,disk_bios,brand_strings,mac_oui,proc_window,file_artifact	detectOS,loadSnapshots,unescape
+294	henriquestelzer/qvm-ctl	190.0	2.8K	26	brand_strings,vm_strings,disk_bios,vmcall_port,proc_window	
+295	dotless-de/vagrant-vbguest	189.5	2.5K	29	vm_strings,file_artifact,registry_probe,smbios_wmi	
+296	chu0119/vc-strike	189.0	6.8K	23	vm_strings,binary_ops,hook_bypass,gui_tool,hwid_fp	_b309_bypass,_b309_probe,_b310_check,_build_tab_detect,_c2_probe,_c2_probe_id,_dispatch,_find_vm_id
+297	drtikov/microbrainsforagents	189.0	208.4K	500	binary_ops,vm_strings,hook_bypass,hwid_fp,vmcall_port	_adapter_agentdojo,_adapter_injecagent,_adapter_is_bench,_adapter_libero_safety,_adapter_safe_agent_bench,_adapter_safelab,_adapter_safestage,_adapter_vla_risk
+298	un1c4on/virtualization-security-bypass	189.0	172.3K	363	vm_strings,disk_bios,brand_strings,hook_bypass,file_artifact,cpuid_vendor	
+299	snaphop/snaphop-agent-vm	188.5	50.8K	163	vm_strings,disk_bios,proc_window,mac_oui,smbios_wmi,cpuid_vendor	unused_checkouts
+300	rahulrajaram/chasm	188.0	38.7K	135	vm_strings,disk_bios,hwid_fp,hook_bypass,smbios_wmi,mac_oui	
+301	deeplethe/sandstorm	187.5	56.7K	206	hwid_fp,vm_strings,disk_bios,hook_bypass,binary_ops,cpuid_vendor	_kill_process_group,_subprocess_env,check,checkpoint,cmd_probe,delete_snapshot,fleet_snapshot,get_snapshot
+302	kernel/hypeman	187.5	201.6K	894	vm_strings,file_artifact,disk_bios,mac_oui,hook_bypass,hwid_fp	
+303	markp93/vjailbreak	187.5	15.0K	110	vm_strings,disk_bios,file_artifact,mac_oui	
+304	vifast-oss/vifastos	187.5	449.8K	1001	vm_strings,disk_bios,brand_strings,sidt_sgdt,proc_window,hook_bypass	
+305	xianyu-sheng/xenon	187.5	222.1K	761	vm_strings,hook_bypass,hwid_fp	_apply_test_patch,_bypass,_check_add,_check_approvals,_check_chain,_check_children,_check_claims,_check_compaction
+306	gravitylinux/bootloader	186.0	120.3K	474	binary_ops,disk_bios,vm_strings,cpuid_vendor,hook_bypass,hwid_fp	add_gpuvm_tracers,check,check_fault,check_for_halt,check_msg_finished,check_retcode,check_ver,checksum
+307	panda-re/panda	186.0	1.4M	2789	vm_strings,disk_bios,brand_strings,hwid_fp,hook_bypass,file_artifact	
+308	secrary/drsemu	184.5	12.7K	48	anti_debug,registry_probe,binary_ops,timing_att,hook_bypass	check
+309	0xricksanchez/like-dbg	184.0	21.8K	132	vm_strings,proc_window,disk_bios,hook_bypass	_artifact_size,_debuggee,_fake_exec_output,_fake_start,_foreign_qemu_arch,_guest_endpoint,_mk_run_with_guest,_patch_docker
+310	hollyzoe/open-byteanticheat	184.0	23.5K	79	hook_bypass,binary_ops,anti_debug,hwid_fp,proc_window,disk_bios	
+311	inittux111/virt-manager-nextgen	184.0	27.5K	126	vm_strings,disk_bios,brand_strings,mac_oui,proc_window,vmcall_port	
+312	ivanskainet/arena-agent	184.0	322.7K	1822	hwid_fp,proc_window,binary_ops,hook_bypass,smbios_wmi,sidt_sgdt	_artifact_manifest,_artifact_text,_best_window_geometry,_bore_snapshot,_cdp_loop_blockage_detector,_check_env_pair,_check_expect,_check_holds
+313	cloud-hypervisor/rust-hypervisor-firmware	183.5	11.1K	63	disk_bios,vm_strings,rdtsc_probe,cpuid_vendor,vmx_patch,mac_oui	
+314	zyvorai/zyvor-kryton	183.0	66.7K	215	vm_strings,hwid_fp,disk_bios,hook_bypass,binary_ops,mac_oui	detect_data_type,fill_window,isWindows,scan_tree,updatewindow
+315	ganeti/ganeti	182.5	187.2K	342	vm_strings,brand_strings,disk_bios,hwid_fp,hook_bypass	ActivateDisks,AddInstanceDisk,AnnotateDiskParams,AssembleInstanceDisks,AttachInstanceDisk,BlockdevSeedFirmware,BlockdevSnapshot,BuildDiskEnv
+316	xtekky/python-anti-debug	182.5	717	1	mac_oui,vm_strings,file_artifact,hwid_fp,smbios_wmi	check,dll_check,gpu_check,hwid_check,ip_check,mac_check,name_check,path_check
+317	geohot/qira	182.0	42.4K	160	vm_strings,binary_ops,cpuid_vendor,hook_bypass,timing_att,sidt_sgdt	_get_instantiation,addGetHookIf,deserialize,escape,getWindow,is_preprocessing,preprocess,process
+318	guidedhacking/gh_antidebug_bypass_practice_tool	181.5	111.2K	41	gui_tool,binary_ops,anti_debug,proc_window,timing_att,hook_bypass	
+319	gnana997/crucible	181.5	101.0K	472	file_artifact,vm_strings,hwid_fp,hook_bypass,disk_bios	
+320	qemu-camp/gevico-classroom-learning-qemu-2025-learning-qemu	181.5	1.4M	4162	vm_strings,disk_bios,brand_strings,hook_bypass,file_artifact,cpuid_vendor	
+321	carloslack/kovid	181.0	7.6K	40	vm_strings,io_backdoor,hook_bypass,proc_window	
+322	linuxboot/heads	180.5	26.4K	109	vm_strings,hwid_fp,hook_bypass,disk_bios,binary_ops,mac_oui	check_and_clean_ftpr,check_and_remove_modules,check_and_remove_modules_gen3,check_mn2_tag,check_partition_signature,print_check_partition_signature
+323	davud-d/kvist	180.0	42.4K	282	hwid_fp,binary_ops,vm_strings,disk_bios,proc_window	_check_can_ban,_check_identity,_check_purchase_allowed,_checked_files,_checkout_created,_dispatch,_drop_checkout,_new_checkout_allowed
+324	eversinc33/malwareadventurez	180.0	15.6K	53	anti_debug,binary_ops,proc_window,hook_bypass,registry_probe,timing_att	
+325	kata-containers/runtime	180.0	751.6K	1991	vm_strings,disk_bios,file_artifact,vmx_patch,cpuid_vendor,binary_ops	
+326	ketchio-dev/bridgevm	180.0	416.9K	3442	disk_bios,hwid_fp,vm_strings,hook_bypass,timing_att,file_artifact	
+327	shalzuth/palworldanticheat	180.0	100.6K	236	hook_bypass,sidt_sgdt,vmcall_port,vmx_patch,rdtsc_probe,cpuid_vendor	
+328	usbridge-technologies/usbridge-remote	180.0	245.4K	1117	hwid_fp,vm_strings,hook_bypass,proc_window,registry_probe,cpuid_vendor	
+329	wzy-777/mivara	180.0	57.0K	73	vm_strings,timing_att,hook_bypass,binary_ops,proc_window,smbios_wmi	
+330	shakenetwork/vmware_escape	179.5	3.3K	8	io_backdoor,vm_strings,sidt_sgdt,brand_strings,vmx_patch,smbios_wmi	
+331	xxminor/mykvm	179.5	40.4K	62	vm_strings,proc_window,registry_probe,hwid_fp,timing_att,hook_bypass	WindowCloseIcon,WindowMaximizeIcon,WindowMinimizeIcon,checkDesktopUpdate,checkForAppUpdate,hideMainWindow,minimizeMainWindow,probeLanPeer
+332	killvxk/pydefender-evilbytecode	179.0	501	20	vm_strings,binary_ops,smbios_wmi,anti_debug,file_artifact,proc_window	CheckForBlacklistedNames,CheckForKVM,CheckForParallels,CheckForQEMU,CheckRemoteDebugger,CheckTitles,CheckUptime,GraphicsCardCheck
+333	tamnd/hivebox	179.0	90.2K	294	vm_strings,file_artifact,hook_bypass,disk_bios,timing_att,proc_window	
+334	ognivo-io/ognivo	178.5	217.7K	1132	hwid_fp,vm_strings,mac_oui,binary_ops,hook_bypass,file_artifact	
+335	polycentric-labs/voidseal	178.5	40.3K	58	vm_strings,hook_bypass,smbios_wmi,hwid_fp,disk_bios,binary_ops	_check_exit_code,_check_name
+336	nemutui/nemu	178.0	23.7K	96	vm_strings,disk_bios,proc_window,hook_bypass,timing_att,file_artifact	qemu_bin,qemu_mtype,run_cppcheck
+337	aflplusplus/aflplusplus	176.5	206.3K	629	vm_strings,hook_bypass,binary_ops,cpuid_vendor,hwid_fp,proc_window	__serialize_xml,add_atspi_check_box_operation,check_afl_persistent,check_afl_system,check_clang_format_pip_version,check_deps,detect_type_code,getWindowCoords
+338	trungnguyen1909/qemu-t8030	176.5	1.3M	3635	vm_strings,disk_bios,brand_strings,file_artifact,hook_bypass,cpuid_vendor	
+339	therety/vm-detection	176.0	349	3	rdtsc_probe,sidt_sgdt,cpuid_vendor,timing_att,vm_strings	
+340	wolfyz99/kernel-anticheat	176.0	5.4K	40	hook_bypass,binary_ops,anti_debug,disk_bios,proc_window,mac_oui	
+341	ido-pluto/native-qemu	175.5	10.2K	35	vm_strings,disk_bios,proc_window,brand_strings	
+342	microsoft/nvx	175.5	421.3K	768	disk_bios,hwid_fp,vm_strings,timing_att,hook_bypass,cpuid_vendor	check_runner,check_specula_source
+343	notrequiem/antidbg	175.5	13.8K	129	anti_debug,timing_att,binary_ops,hook_bypass,smbios_wmi,proc_window	
+344	zhangjiayang6835-cyber/ai-research	174.5	44.2K	260	hook_bypass,hwid_fp,binary_ops,vmx_patch	_allows_checked_arithmetic,_check_bounds,_check_header_injection,_check_rate_limit,_check_size,_contains_ssti_probe_token,_detect_chunked_transfer_encoding,_detect_extension_by_magic
+345	brock7/xdbg	173.5	28.5K	97	hook_bypass,anti_debug,proc_window,cpuid_vendor,binary_ops,rdtsc_probe	
+346	whitetigerswt/samp_ac_v2	173.5	24.1K	41	hwid_fp,hook_bypass,binary_ops,timing_att	
+347	augani/dory	171.5	222.9K	592	hwid_fp,vm_strings,disk_bios,file_artifact,hook_bypass,binary_ops	semantic_version,test_bundle_references_cannot_escape_alias_or_change_role,test_candidate_builds_every_modular_guest_from_its_commit,test_candidate_symlink_is_rejected_before_host_checks,test_cli_rejects_nonproduction_team_before_reading_artifacts,test_confirmation_fails_before_socket_registry_or_workroot_access,test_confirmation_indirect_candidate_and_workroot_fail_before_physical_probe,test_empty_direct_build_directory_rejects_missing_public_artifacts
+348	kjliew/qemu-3dfx	171.0	51.2K	57	vm_strings,binary_ops,timing_att,disk_bios,hook_bypass,proc_window	
+349	rreye/packer-vagrant-boxes	170.5	1.7K	38	vm_strings,file_artifact,registry_probe,disk_bios	
+350	svavyom/svavyom	170.5	110.3K	510	vm_strings,hwid_fp,proc_window,disk_bios,vmx_patch,brand_strings	
+351	digitalocean/go-qemu	170.0	22.6K	51	vm_strings,disk_bios,brand_strings,file_artifact	
+352	openbmc/bmcweb	170.0	134.5K	470	disk_bios,vm_strings,hook_bypass,mac_oui	
+353	gotoz/runq	169.5	6.5K	66	vm_strings,file_artifact,disk_bios,proc_window	
+354	sej7278/virt-installs	169.0	1.5K	58	disk_bios,vm_strings,brand_strings,proc_window,vmx_patch,file_artifact	
+355	ziyyyun/multi-vm-mcp	169.0	8.1K	36	vm_strings,vmx_patch,hwid_fp,hook_bypass,file_artifact	_char_scancodes,_cleanup_guest_job,_copy_from_guest,_copy_from_guest_text,_copy_to_guest,_detect_os,_diagnose_vmware_console,_dispatch
+356	alanzw/sharerender	168.0	220.1K	575	hook_bypass,timing_att,anti_debug,binary_ops,mac_oui,proc_window	
+357	breakevery/riscdom	168.0	77.8K	238	vm_strings,hwid_fp,proc_window,hook_bypass	dispatch,dispatch_all,dispatch_task,lan_snapshot,snapshot,vm_status
+358	reynarts/apexsensebridge	167.5	82.9K	278	registry_probe,hwid_fp,smbios_wmi,hook_bypass,proc_window,binary_ops	detect_manual_fix_tools,hide
+359	devvmhq/devvm	167.0	300.3K	1131	vm_strings,disk_bios,proc_window,file_artifact,brand_strings,smbios_wmi	
+360	sergilopez/flanders-trojan	167.0	3.3K	37	vm_strings,registry_probe,proc_window,cpuid_vendor,anti_debug,hook_bypass	
+361	firmwire/firmwire	166.5	17.1K	106	vm_strings,binary_ops,cpuid_vendor,hook_bypass	NU_Set_Events_hook,_op_GETDISKINFO,add_debug_hooks,add_panda_hook,arg_snapshot,buffer_print_hook,check,debug_info_from_csv
+362	jm33-m0/emp3r0r	166.5	735.6K	1957	hook_bypass,timing_att,hwid_fp,binary_ops,mac_oui,cpuid_vendor	_detect_buffer_parameters,add_adapter,check_build_toolchain,check_cryptography_version,check_disk_space,check_file_for_issue,check_file_line,check_files
+363	rinafachera8/strawdoll	166.5	2.1K	18	vm_strings,cpuid_vendor,smbios_wmi,anti_debug,brand_strings,binary_ops	_check_bios_version,_terminate_forbidden_processes,add_forbidden_process,check_cpu_cores,check_debugger_process_name,check_for_sandbox_files,check_for_sandbox_processes,check_for_sandbox_registry_keys
+364	waricgo/literdp	166.0	12.2K	20	vm_strings,vmx_patch,registry_probe,smbios_wmi,file_artifact,hook_bypass	
+365	onyks-os/networksandboxengine	165.5	18.1K	71	binary_ops,vm_strings,mac_oui,disk_bios,timing_att,cpuid_vendor	__get_pydantic_core_schema__,_artifact_state,_carried_probe,_carries_probe,_check_kernel_supports,_check_pair,_check_process,_checksum
+366	kila58/qemu-patched	165.0	1.3M	3818	vm_strings,disk_bios,brand_strings,file_artifact,hook_bypass,cpuid_vendor	
+367	lxunix/lxaqemu	164.5	151.2K	220	vm_strings,binary_ops,disk_bios,file_artifact,mac_oui	
+368	tobimensch/aqemu	164.5	103.4K	115	vm_strings,binary_ops,disk_bios,file_artifact,mac_oui	
+369	trycua/cua	164.5	277.4K	897	vm_strings,hwid_fp,binary_ops,hook_bypass	_assert_driver_change_detection_excludes_perception,_record_change_detection,_run_probe,asset_checksums,check,check_absent,check_attestations,check_designated_requirement
+370	keowu/birosca	164.0	1.4K	8	anti_debug,hook_bypass,sidt_sgdt,binary_ops,rdtsc_probe,cpuid_vendor	
+371	nikaiw/vmkatz	163.0	62.5K	143	vm_strings,file_artifact,disk_bios,brand_strings,hook_bypass,vmx_patch	
+372	apache/cloudstack	162.5	1.9M	8932	vm_strings,disk_bios,hook_bypass,hwid_fp,file_artifact,mac_oui	
+373	kianuni/wqguard	162.5	91.8K	115	smbios_wmi,hook_bypass,io_backdoor,registry_probe	
+374	adofyn1/vmphide	161.5	8.0K	49	hook_bypass,anti_debug,binary_ops,disk_bios,smbios_wmi,rdtsc_probe	
+375	karazajac/flipperzeroemu	161.5	72.8K	123	vm_strings,binary_ops,gui_tool,disk_bios,proc_window,cpuid_vendor	_check,_probe_ng,app_checks,ask_snapshot,check,check_name,checksum,crash_checks
+376	stefanoginella/aicontainer	161.5	22.6K	66	hwid_fp,hook_bypass,vm_strings	_quarantine_directory,check,fake_codex,fake_command,fingerprint,patch_replace,run_project_hook,test_claude_managed_settings_register_lifecycle_hooks
+377	gonzahe24/gf-anticheat-showcase	161.0	3.3K	13	hook_bypass,anti_debug,proc_window,binary_ops,registry_probe,timing_att	
+378	mrexodia/titanhide	160.5	29.9K	113	anti_debug,binary_ops,sidt_sgdt,cpuid_vendor,proc_window,rdtsc_probe	
+379	makenonr/thebigrat	160.0	1.1K	2	hook_bypass,binary_ops,vm_strings,registry_probe,smbios_wmi,file_artifact	_bypass_icmluautil,_bypass_sdclt,_bypass_silent_cleanup,_bypass_wusa,_check_cpu_cores,_check_debuggers,_check_hardware_virtualization,_check_memory_artifacts
+380	gardenlinux/feos	159.5	506.4K	1550	file_artifact,disk_bios,vm_strings,mac_oui,hook_bypass,hwid_fp	
+381	hyperlight-dev/hyperagent	159.5	113.2K	181	hook_bypass,vm_strings,binary_ops	_patchChartTextColor,base64ToUint8Array,check,checkAvailability,checkAzurePrerequisites,checkPrerequisites,createDiskCache,createFontRegistry
+382	sauercloud/rwctf21-virtualbox-61-escape	159.5	3.8K	12	vm_strings,disk_bios,anti_debug,proc_window,binary_ops,file_artifact	
+383	alephsecurity/xnu-qemu-arm64	159.0	1.1M	2791	vm_strings,disk_bios,brand_strings,hook_bypass,cpuid_vendor,binary_ops	
+384	zhkl0228/unidbg	159.0	18.5K	87	vm_strings,cpuid_vendor,binary_ops,disk_bios,vmcall_port,sidt_sgdt	
+385	keroroyuki/breadesp	158.5	39.0K	266	vm_strings,proc_window,binary_ops,hook_bypass	FirmwareGroup,FrameProbe,SceneProbe,SerialConsole,audioFromSnapshot,buildQemuArgs,checkSite,describeGenericSnapshot
+386	intel/nemu	158.0	1.1M	2705	vm_strings,disk_bios,brand_strings,hook_bypass,cpuid_vendor,file_artifact	
+387	nsmfoo/antivmdetection	158.0	916	1	vm_strings,smbios_wmi,registry_probe,disk_bios,cpuid_vendor,hwid_fp	serial_randomize
+388	sausagenoods/hostile	158.0	1.4K	12	vm_strings,hook_bypass,smbios_wmi,brand_strings,file_artifact,vmx_patch	
+389	thejaxon/unlocker	158.0	495	6	vm_strings,vmx_patch,proc_window,binary_ops	
+390	trailofbits/coop	158.0	98.3K	132	file_artifact,hook_bypass,disk_bios,vm_strings	
+391	xqemu/xqemu	158.0	1.1M	2687	vm_strings,disk_bios,brand_strings,hook_bypass,cpuid_vendor,file_artifact	
+392	gvisor/gvisor	157.5	1.0M	3136	cpuid_vendor,hwid_fp,vm_strings,rdtsc_probe,disk_bios,timing_att	_fingerprint,fake
+393	opensandbox-group/fast-sandbox	157.0	253.5K	772	vm_strings,file_artifact,hwid_fp,cpuid_vendor,hook_bypass,disk_bios	
+394	hubblo-org/scaphandre	156.0	8.5K	20	vm_strings,cpuid_vendor,proc_window,disk_bios	hideHelp,hideSidebar,hideThemes,hideTooltip
+395	cisco-talos/pyrebox	155.5	12.1K	64	gui_tool,binary_ops,vm_strings,io_backdoor,proc_window,cpuid_vendor	apitracer_start_monitoring_process,dumper_start_monitoring_process,mw_monitor_start_monitoring_process,new_process,ntallocatevirtualmemory,ntallocatevirtualmemory_ret,ntcreateprocess,ntcreateprocessret
+396	pikpikcu/airecon	155.5	109.5K	306	hook_bypass,hwid_fp,binary_ops	_apply_objective_patch,_build_dom_bypass,_build_dynamic_anti_loop_rotation,_check_and_reset_context,_check_auth_status,_check_confirmation,_check_critical_decision_consistency,_check_evidence_corroboration
+397	vmware/pyvmomi	155.5	24.1K	39	disk_bios,vm_strings,vmx_patch,file_artifact,hwid_fp,hook_bypass	CheckField,CheckForQuestionPending,Deserialize,Serialize,SerializeFaultDetail,SerializeRequest,SerializeToStr,SmartStubAdapter
+398	proxy-bar/detect_vm	155.0	179	1	vm_strings,cpuid_vendor,disk_bios,smbios_wmi	
+399	nevamind-ai/memu	154.5	47.1K	269	hwid_fp,hook_bypass,binary_ops	_check_cleanup,_check_config_and_target,_check_files,_check_hooks_file,_check_settings_and_cleanup,_check_skill_content,_checked,_cmd_hook_run
+400	ventaz/themidie	154.5	10.9K	8	anti_debug,registry_probe,proc_window,timing_att,hook_bypass,vm_strings	
+401	allogic/kdbg	154.0	85.7K	72	gui_tool,binary_ops,proc_window,sidt_sgdt,hook_bypass,anti_debug	
+402	hotlandsoftware/gemu	154.0	267.5K	747	vm_strings,timing_att,binary_ops,disk_bios,mac_oui,registry_probe	
+403	ajweeks/flexengine	153.5	277.3K	369	gui_tool,binary_ops,vm_strings,proc_window,hook_bypass	
+404	dhruvil-codes/airgap	153.5	33.4K	110	hook_bypass,vm_strings,binary_ops,hwid_fp	VerifyPatch,parseChecksum
+405	joasasantos/awesome-edr-evasion	153.5	3.3K	14	vm_strings,proc_window,hook_bypass,timing_att,registry_probe,mac_oui	
+406	mng-dev-ai/agentrove	153.5	171.8K	1082	hook_bypass,hwid_fp,binary_ops	_automation_dispatch_job,_check_auth,_check_database_ready,_check_hello,_check_owned_workspace,_check_redis_ready,_check_response,_checkpoint_ref_mismatch_error
+407	ruvnet/metaharness	153.0	103.0K	589	hwid_fp,hook_bypass,vm_strings,binary_ops	ArtifactBuilder,activeDirectiveFromCheckpoint,appendSemanticMemoryHead,asScanReport,assertCheckpointOwnKeys,assertExactCheckpointRecord,buildArtifact,checkedResult
+408	contour-terminal/isoline	152.5	536.5K	1828	vm_strings,hwid_fp,cpuid_vendor,hook_bypass,binary_ops	calleeCheck,check,checkCompilerConditionals,checkComplete,checkDuplicates,checkFile,checkForeignNames,checkGeneratedForm
+409	kholia/osx-kvm	152.5	194	3	vm_strings,brand_strings,mac_oui,cpuid_vendor,proc_window,vmx_patch	
+410	samugit83/redamon	152.5	277.0K	869	hwid_fp,hook_bypass	_check,_check_connected,_check_domain,_check_domains,_check_ips,_check_ips_with_hostnames,_check_keys,_check_label
+411	bojanrajkovic/runny	151.5	75.0K	496	hwid_fp,hook_bypass,disk_bios,vm_strings,cpuid_vendor	
+412	syildirim689/lightning-vm	151.5	81.7K	600	vm_strings,hwid_fp,binary_ops,file_artifact	checkAdminEndpoint,checkBudget,checkBudgetForecast,checkCertificate,checkCoupon,checkCredentials,checkCustom,checkLimits
+413	siliconlanguage/monadic-hypervisor	150.5	2.2K	15	disk_bios,vm_strings,hook_bypass,proc_window	
+414	soham-kakkar/vm-runner	150.5	6.9K	32	vm_strings,vmx_patch,disk_bios,proc_window,hook_bypass	escapeHTML
+415	ixbaicn/xenterm	150.0	39.8K	115	vm_strings,hwid_fp,hook_bypass,binary_ops,anti_debug,registry_probe	check_auth_password,check_auth_publickey,check_channel_direct_tcpip_request,check_channel_exec_request,check_channel_pty_request,check_channel_request,check_channel_shell_request,check_channel_subsystem_request
+416	lazywinadmin/powershell	150.0	14.3K	144	smbios_wmi,vm_strings,mac_oui,sidt_sgdt,registry_probe,disk_bios	
+417	tadeofloo/detector-de-vm	149.5	295	7	cpuid_vendor,vm_strings,mac_oui,file_artifact,proc_window,registry_probe	
+418	wanttobeno/antidebuggers	149.5	2.2K	18	anti_debug,proc_window,timing_att,registry_probe,rdtsc_probe	
+419	cloudbase/windows-imaging-tools	149.0	2.7K	8	vm_strings,disk_bios,registry_probe,smbios_wmi,cpuid_vendor,file_artifact	
+420	apple/container	148.5	107.2K	568	disk_bios,mac_oui,file_artifact,hook_bypass,vm_strings,hwid_fp	
+421	hackovert/antidbg	147.5	932	3	anti_debug,timing_att,rdtsc_probe,proc_window	
+422	ukgovernmentbeis/sandbox_escape_bench	147.5	17.6K	114	disk_bios,hook_bypass,vm_strings,binary_ops	check,custom_llm_scanner,fake_exec,find_latest_scan,k8s_crio_escape,load_scanner_results,scan,snapshot
+423	david942j/seccomp-tools	147.0	15.7K	111	cpuid_vendor,timing_att,hyperv_leaf,hook_bypass,binary_ops	
+424	glorifiedpig/glorifiedanticheat	146.5	10.3K	70	io_backdoor,hook_bypass,vm_strings	
+425	dmacvicar/terraform-provider-libvirt	146.0	16.1K	69	vm_strings,disk_bios,brand_strings,hook_bypass,mac_oui,proc_window	
+426	oinkvm/oink	146.0	518.9K	1471	hwid_fp,hook_bypass,proc_window,timing_att,binary_ops,vm_strings	Probe,acceptSnapshot,check,fingerprint,layoutProfilesFixtureSnapshot,snapshot,snapshotFromScreens,snapshotOf
+427	patchrequest/busywork	145.5	6.0K	21	smbios_wmi,registry_probe,proc_window,mac_oui,disk_bios	
+428	serverfarmer/sf-system	145.5	598	6	vm_strings,smbios_wmi,disk_bios,brand_strings	
+429	perk31e/vm-agent-bridge	144.5	1.8K	16	vm_strings,vmx_patch,file_artifact,hook_bypass	
+430	harkhowalia-1/macsubsystemforandroid	144.0	9.3K	54	vm_strings,disk_bios,proc_window,smbios_wmi,binary_ops	
+431	insidegui/virtualbuddy	143.5	62.9K	430	disk_bios,mac_oui,hwid_fp,hook_bypass	
+432	limboemu/limbo	143.0	25.5K	89	vm_strings,disk_bios,proc_window,file_artifact,brand_strings	
+433	netbsdfr/smolbsd	143.0	3.4K	39	vm_strings,disk_bios,proc_window,vmcall_port,cpuid_vendor,hook_bypass	get_qemu_version,query_qmp,vm_list
+434	ispique/fuck-windows-security	142.5	492	1	vm_strings,registry_probe,file_artifact,disk_bios,hook_bypass,vmx_patch	
+435	moltis-org/moltis	142.5	706.7K	1992	hwid_fp,disk_bios,vm_strings,hook_bypass,binary_ops,vmcall_port	check_dialog,check_invitation,cloned_guest,probe
+436	paccdeveloper/fuck-windows-security	142.5	492	1	vm_strings,registry_probe,file_artifact,disk_bios,hook_bypass,vmx_patch	
+437	jhrobotics/softgpu	142.0	6.3K	21	vm_strings,hwid_fp,cpuid_vendor,registry_probe	
+438	pelock/pelock-software-protection-and-licensing-sdk	142.0	46.4K	590	cpuid_vendor,hwid_fp,sidt_sgdt	
+439	bytecorum/dragonburn	141.0	171.6K	100	gui_tool,timing_att,proc_window,disk_bios,anti_debug,binary_ops	
+440	cyproterone/virt-installs	141.0	613	23	disk_bios,vm_strings,proc_window,brand_strings,vmx_patch	
+441	okou-ai/okou	141.0	1.3M	3705	hook_bypass,binary_ops,vmcall_port,vm_strings	_close_process,check,check_cancellation,check_closure,check_findings,check_resource_ancestors,check_waiting_claim,pre_dispatch_loss
+442	accidentalrebel/ratwurst	138.5	1.2K	4	anti_debug,timing_att,registry_probe,proc_window,file_artifact,vm_strings	
+443	secrary/makin	138.5	2.2K	12	anti_debug,registry_probe,proc_window,binary_ops,vm_strings	
+444	cloudcell/gnosislab-vm	138.0	4.8K	23	vm_strings,disk_bios,file_artifact,brand_strings,hook_bypass,proc_window	merge_registry,probe
+445	kaniini/slabbed-or-not	138.0	421	5	vm_strings,cpuid_vendor,io_backdoor	
+446	shellbombs/strongod	138.0	4.6K	8	proc_window,binary_ops,anti_debug,hook_bypass,disk_bios,sidt_sgdt	
+447	void-stack/hypervisor-detection	138.0	242	1	cpuid_vendor,vm_strings,timing_att	
+448	coipond/coi	137.5	275.3K	1638	hwid_fp,hook_bypass,disk_bios,vm_strings	
+449	ryanalieh/vm-hide	137.5	130	2	vm_strings,disk_bios,brand_strings,cpuid_vendor,smbios_wmi	
+450	rycooop/bloom-anticheat	137.5	2.8K	34	anti_debug,proc_window,binary_ops,hook_bypass,disk_bios,registry_probe	
+451	withsecureopensource/see	137.5	6.4K	45	vm_strings,mac_oui	_clone_disk,_get_mac_address,_hypervisor_delete,_load_hook,_retrieve_disk_path,collect_process_output,compare_disks,disk_checkpoint
+452	code-hex/vz	137.0	148.3K	301	disk_bios,mac_oui,hook_bypass,file_artifact,vm_strings	
+453	zerobootdev/zeroboot	137.0	2.9K	15	vm_strings,cpuid_vendor,sidt_sgdt	
+454	hasherezade/antianalysis_demos	136.5	859	13	cpuid_vendor,vm_strings,anti_debug,proc_window,file_artifact,rdtsc_probe	
+455	microphobic/glovebox	136.5	4.8K	12	vm_strings,disk_bios,brand_strings,hook_bypass,proc_window,mac_oui	check_bridge,check_claude_domains,check_direct_blocked,check_egress_mode,check_forwarding,check_guest_hardening,check_host_hardening,check_internet_reachable
+456	scaleapi/agentenv-framework	136.5	577.2K	2261	binary_ops,vm_strings,proc_window,brand_strings,hook_bypass,gui_tool	__get_pydantic_core_schema__,__get_pydantic_json_schema__,_adapter,_bind_tool_dispatch,_check,_check_args,_check_call_tool_result,_check_composed
+457	xen0napp/security	136.5	1.5K	8	vm_strings,anti_debug,registry_probe,proc_window,file_artifact,binary_ops	
+458	bacongravy/macinbox	136.0	1.8K	23	vm_strings,file_artifact,vmx_patch,brand_strings	
+459	freemyxe/freemyxe	135.5	1.8K	12	mac_oui,io_backdoor,vm_strings	
+460	netblue30/firejail	135.5	62.0K	245	timing_att,hook_bypass,cpuid_vendor,vm_strings,hwid_fp	check_params,check_profile
+461	akitaonrails/ai-jail	135.0	102.2K	89	vm_strings,hwid_fp,hook_bypass	
+462	bitmiracle-ai/dormice	135.0	90.7K	459	hook_bypass,hwid_fp,io_backdoor	Checkbox,ContextMenuCheckboxItem,DropdownMenuCheckboxItem,MenubarCheckboxItem,ProcessesCard,SandboxDisksCard,checkIn,checkInOf
+463	atmanos/atmanos	134.5	3.9K	38	vm_strings,vmcall_port,file_artifact	
+464	pensarai/argus-validation-benchmarks	134.0	87.2K	913	hook_bypass,binary_ops,hwid_fp,gui_tool	admin_debug_handler,api_process,attack_auth_bypass,buildMongoQuery,check_admin_session,check_auth,check_aws_auth,check_bucket_availability
+465	guardicore/vmware_guest_auth_bypass	133.5	2.6K	5	vmx_patch,vm_strings,file_artifact,hook_bypass	_check_job_err_code,call_guest,capture_guest_screenshot,create_snapshot,delete_file_in_guest,delete_folder_in_guest,deserialize,download_file_from_guest
+466	vmsplit/checkm8	133.5	743.1K	3832	hook_bypass,vm_strings,cpuid_vendor,smbios_wmi,mac_oui,disk_bios	
+467	nrnarender/hypervisorkvmqemu	133.0	954	2	disk_bios,vm_strings,vmcall_port,gui_tool	connect_to_hypervisor,hide_tip,reconnect_hypervisor,refresh_vm_list,setup_create_vm_tab,setup_vm_list_tab,show_vm_details
+468	oracle/vagrant-projects	132.5	16.4K	146	vm_strings,disk_bios,hook_bypass,file_artifact	
+469	vmware/packer-examples-for-vsphere	132.5	2.9K	10	vm_strings,file_artifact,registry_probe	
+470	vstorm-co/pydantic-ai-backend	131.5	51.1K	176	hwid_fp,binary_ops,hook_bypass	_check_parents,_check_search_root,_check_state_file,_detect_in_cluster,_fake_docker,_fake_pypdf,_process_node,_same_process
+471	aviadyifrah/anti-anti-vm-detection-dll	131.0	322	3	proc_window,hook_bypass,registry_probe	
+472	wago-org/wago	131.0	82.0K	540	hwid_fp,hook_bypass,timing_att,proc_window,cpuid_vendor,disk_bios	
+473	kungia09/bypass_vmp_vm_detect	130.5	18.7K	51	vm_strings,smbios_wmi,sidt_sgdt,binary_ops,rdtsc_probe,anti_debug	
+474	e2bgateway/e2bgateway	130.0	61.0K	229	smbios_wmi,hook_bypass,binary_ops,hwid_fp	_patched_create_default_context,_patched_jupyter_url,check_parity,check_typescript_build
+475	millsks/oci-hermit	129.5	23.8K	35	vm_strings,disk_bios,proc_window,brand_strings	qemu
+476	dockpipe-industries/dockpipe	129.0	430.3K	1559	hwid_fp,vm_strings,hook_bypass,disk_bios	
+477	huanglanzhiguan/antidebugtraining	128.5	5.2K	37	anti_debug,proc_window,binary_ops,cpuid_vendor,vm_strings	
+478	bareos/bareos	128.0	393.3K	1189	binary_ops,disk_bios,vm_strings	_check_cli_args,_check_valid_pools,_check_valid_storage,check_blockers,check_plugin_options,check_requirements,check_volume,create_snapshot
+479	flyingsquirrel0419/macdow	128.0	18.8K	78	vm_strings,disk_bios,proc_window,hwid_fp,mac_oui,binary_ops	_checkWebCodecsH264DecodeSupport,detect_data_type,fill_window,isWindows,scan_tree,updatewindow
+480	agentic-os-org/anolisa	127.5	406.3K	1468	hwid_fp,binary_ops,hook_bypass	_check,_check_agent_config,_check_user_bus,_create_scheduling_check,_fake_popen,_find_mock_processes,_fix_processes,_install_swebench_rootless_copy_patch
+481	madarco/agentbox	127.5	231.8K	1368	hwid_fp,hook_bypass	checkRepoInstalled,checkpointProviders,checkpointReboots,cliNativeFingerprint,detectLanIp,detectOpenTargets,dispatchDocker,escapeRe
+482	allthingssecurity/kvm-agent-sandbox	127.0	6.8K	61	vm_strings,vmcall_port,timing_att,hook_bypass	
+483	babyhamsta/malcrow	127.0	1.6K	9	vm_strings,file_artifact,smbios_wmi,hook_bypass,proc_window,vmx_patch	
+484	nextcloud/vm	127.0	31.0K	132	vm_strings,disk_bios,hwid_fp,brand_strings,binary_ops,cpuid_vendor	
+485	remotebrowser/remotebrowser	127.0	45.3K	298	vm_strings,disk_bios,proc_window,hook_bypass,vmcall_port,file_artifact	
+486	webcoyote/sandvault	126.5	39.4K	84	hook_bypass,hwid_fp,binary_ops	escapeHtml,parse_basic_str_escape,parse_basic_str_escape_multiline
+487	chronoss3/anti-debug	126.0	558	2	anti_debug,smbios_wmi,timing_att,proc_window,vm_strings,disk_bios	
+488	jetkvm/kvm	126.0	160.1K	694	vm_strings,hwid_fp,vmcall_port,timing_att,mac_oui	
+489	opencoworkai/open-cowork	126.0	66.8K	165	hwid_fp,hook_bypass,registry_probe,gui_tool,proc_window	_detect_bullet_issues,_escape_smart_quotes,_preprocess_for_mc_ignorable,afterAllArtifactBuild,buildCheckList,buildLimaGuestShellScript,buildProbeConfig,buildSafeConfigSnapshot
+490	wasm3/wasm3	126.0	67.7K	151	vm_strings,binary_ops,timing_att,hwid_fp,disk_bios	_select_snapshot,_snapshot_name,check_ref,check_version,embed_snapshot_in_wasm,extract_snapshots_from_wasm,hide_sidebars,stage_snapshot
+491	google/sandboxed-api	125.5	131.4K	556	hook_bypass,binary_ops,timing_att,sidt_sgdt,file_artifact,vm_strings	
+492	vyomi-cloud/appliance	125.5	30.5K	205	binary_ops,vm_strings,hook_bypass,smbios_wmi	AnomalyDetectionTab,CreateHookModal,HealthWidget,Hooks,HooksOverview,HooksTable,MultiSourceQueryTab,QueryEditor
+493	getkern/kern	125.0	378.6K	344	hwid_fp,vm_strings,binary_ops,hook_bypass,cpuid_vendor	_dispatch,_mac_installed_kern,_probe_host_uid,_resident_fingerprint,_snapshot,_snapshot_add,_snapshot_blind,_snapshot_origin_note
+494	opensandbox-group/opensandbox	125.0	386.6K	1298	vm_strings,hwid_fp,binary_ops,hook_bypass	_make_snapshot_info,check_context,credential_vault_patch,egress_patch,fake_connect,fake_run,fake_run_in_session,fake_stdin_read
+495	badu01/malprober	124.5	19.7K	45	vm_strings,binary_ops,file_artifact,registry_probe,hook_bypass,vmx_patch	_debug,check_snapshot_exists,check_vm_exists,cleanup_vm_logs,createDebug,createWindow,debug,detectUnsupportedEnvironment
+496	axxo1337/antidebug	124.5	3.9K	39	anti_debug,proc_window,cpuid_vendor,vm_strings,timing_att,rdtsc_probe	
+497	osmates/osmates	124.5	818.9K	3773	hwid_fp,vm_strings,disk_bios,mac_oui,file_artifact,vmx_patch	
+498	01luyicheng/cve-2026-99999-exploit	124.0	1.3K	3	disk_bios,vm_strings,binary_ops,hook_bypass,mac_oui,proc_window	
+499	bytecodealliance/wasmtime	123.5	882.3K	2334	cpuid_vendor,vm_strings,hook_bypass	
+500	elicify-ai/omnipus	123.5	405.9K	1402	hook_bypass,hwid_fp,smbios_wmi	
+501	jd-opensource/joysafeter	123.5	83.7K	434	vm_strings,hwid_fp,hook_bypass	_check_db_connection,_check_docker_availability,_check_redis_connection,_check_return,_check_token_scope,_check_tools_filters,_default_artifacts_root,_detect_backend_type
+502	nevioo1337/vmhide	123.5	170	1	registry_probe,mac_oui,smbios_wmi,vm_strings,file_artifact,hook_bypass	
+503	parallels/vagrant-parallels	123.5	6.5K	74	vm_strings,mac_oui,hwid_fp,disk_bios	
+504	pushpenderindia/kratosknife	123.5	1.4K	11	vm_strings,hook_bypass,mac_oui,smbios_wmi,hwid_fp,binary_ops	detect_vm_and_quit,find_antivirus,mac_check,processes_and_files_check,registry_check
+505	rob-paprocki/extron-virtualized-control	123.5	1.8K	13	vm_strings,disk_bios,file_artifact,brand_strings,proc_window	check,check_body,check_only_docs_since,check_unmoved,link_check,scan_text,serial,test_excluded_folder_is_not_scanned
+506	cptjamestiberiouskirk-pixel/trailmark	122.5	115.5K	104	hook_bypass,disk_bios,cpuid_vendor,hwid_fp,sidt_sgdt,binary_ops	agyHook,antigravityEntry,antigravityHome,antigravityRoots,assertPatchableHandoff,browserCheckpoint,checkCommitFacts,checkContext
+507	0xsec1/voidwalker	122.0	265	5	vm_strings,smbios_wmi,disk_bios,hook_bypass,mac_oui,registry_probe	smbios_spoof
+508	sipeed/nanokvm	122.0	115.9K	541	vm_strings,hook_bypass,disk_bios,timing_att	download_firmware,getVirtualDevice,mediaQuery,process_image,serializeRequest,setVirtualDevice,stopFrameDetect,updateFrameDetect
+509	andylizf/open-daytona	121.5	17.3K	80	vm_strings,binary_ops,cpuid_vendor,hook_bypass	_check,_dispatch,_dispatch_once,_registry_session,_start_process,check,check_create,check_driver
+510	moom825/xeno-rat	121.5	77.1K	565	binary_ops,vm_strings,smbios_wmi,proc_window,cpuid_vendor,registry_probe	
+511	snapintosh/snapintosh	120.5	291.1K	1366	disk_bios,cpuid_vendor,binary_ops,hook_bypass,brand_strings,hwid_fp	
+512	yourtion/30daymakeos	120.5	56.9K	510	sidt_sgdt,cpuid_vendor	
+513	nvidia-nemo/gym	120.0	198.4K	1060	hwid_fp,binary_ops,hook_bypass	_check_families,_check_one,_declare_output_artifact,_fake_urlopen,_patch_release,_probe,_source_fingerprint,_url_with_query
+514	canonical/multipass	119.5	27.5K	305	vm_strings,mac_oui,proc_window,registry_probe	escapeRegExp,query_api
+515	demondamon/agenticx	118.5	389.8K	1332	hwid_fp,hook_bypass,binary_ops	_analyze_message_semantics,_calculate_semantic_confidence,_check_agentkit_installed,_check_body,_check_consensus,_check_dependencies,_check_inner,_check_mcp_repeat_guard
+516	kaffeindecaf/apple-bug-bounty-skill	118.5	98.7K	281	hook_bypass,cpuid_vendor,io_backdoor	GPUConnectionToWebProcess_CreateGraphicsContextGL,GPUConnectionToWebProcess_CreateRenderingBackend,WebProcessProxy_GPUProcessConnectionDidBecomeUnresponsive,crashGPUProcess,ensureGPUProcessConnection,fakeobj,findGPUConnectionToWebProcess,getProcessName
+517	peleg-development/secureserve-ac	118.5	13.1K	94	hwid_fp,hook_bypass,binary_ops	scanDirectory
+518	pushpenderindia/crypter	117.5	243	4	hook_bypass,vm_strings,mac_oui	mac_check,processes_and_files_check,registry_check
+519	devn-ch/hyve	117.0	9.1K	44	vm_strings,disk_bios,proc_window,mac_oui	
+520	not1cyyy/kiroshi	117.0	837	2	vm_strings,anti_debug,cpuid_vendor,timing_att,rdtsc_probe,proc_window	
+521	fush520/fush-vue-mcp	116.5	31.7K	66	hook_bypass,hwid_fp	HookedWS,addHookData,applyHookFilter,autoBypassAntiDebug,checkClipboardAccess,checkNotFocusedError,checkSensitiveData,clear_Antidebug
+522	guell11/veil-agent	116.5	5.5K	72	vm_strings,gui_tool,hook_bypass,hwid_fp,mac_oui,binary_ops	_detect_adapters,_dispatch,_guest,_require_windows,_serialize,_serialize_messages,build_guest_plan,checkpoint
+523	marstack-labs/marstack-cloud	116.5	82.0K	446	hwid_fp,vm_strings,disk_bios,hook_bypass	
+524	conardli/easy-agent	116.0	151.8K	651	hwid_fp,hook_bypass,binary_ops	HookDialog,HooksPage,MenuCheckboxItem,WindowControls,_resetHooksSettingsCache,addHook,applyWindowTheme,buildAcpRegistryEntry
+525	drdonk/oc4vm	116.0	232	1	vm_strings,cpuid_vendor,vmx_patch,hook_bypass,file_artifact	
+526	weaveworks/ignite	116.0	973.7K	3688	file_artifact,vm_strings,disk_bios,mac_oui,hook_bypass,registry_probe	
+527	mertgoevse-wq/mobile-linux-lab	115.5	21.0K	150	vm_strings,hwid_fp,proc_window,file_artifact,disk_bios	
+528	serializingme/emofishes	115.5	1.7K	15	smbios_wmi,hwid_fp,disk_bios,mac_oui,sidt_sgdt	
+529	16bitsrl/boxe	115.0	34.3K	107	vm_strings,file_artifact,hook_bypass	
+530	cycl0ne/poweros_esp32	115.0	18.9K	111	vm_strings,binary_ops,timing_att,cpuid_vendor,hyperv_leaf,proc_window	_process_ctrl_command
+531	hedge-dev/xenonrecomp	115.0	16.4K	38	vmx_patch,vm_strings,rdtsc_probe,binary_ops,cpuid_vendor,mac_oui	
+532	hidecard/cortexenv	115.0	40.2K	116	vm_strings,hook_bypass,cpuid_vendor,timing_att	artifactKind,artifactsForCode,detectIntents,detectLocale,download_artifact,escapeHtml,invalidArtifact,renderArtifact
+533	cobuildwithus/noldor	114.5	212.7K	28	hwid_fp,hook_bypass,disk_bios	
+534	ethan-da-tech-wizard/vmbby-vm-launcher	114.5	1.5K	3	vm_strings,proc_window,disk_bios,vmx_patch,brand_strings	
+535	ioncodes/vacation3-emu	114.5	6.3K	2	proc_window,disk_bios,registry_probe,anti_debug,hook_bypass,smbios_wmi	
+536	vs-olitus/antidebug_breaker_mcp	114.5	198.3K	1321	hook_bypass,vm_strings,file_artifact,binary_ops	addHookData,autoBypassAntiDebug,checkResourceAllowed,checkSensitiveData,clientRegistrationHandler,configureHook,deserializeMessage,detectAntiDebug
+537	alphaseclab/anti-debug	114.0	1.9K	100	anti_debug,proc_window,timing_att,rdtsc_probe,registry_probe	
+538	niemand-sec/anticheat-testing-framework	114.0	3.8K	37	hook_bypass,disk_bios,proc_window,binary_ops,anti_debug,mac_oui	
+539	strukto-ai/mirage	113.5	222.9K	1222	hwid_fp,hook_bypass,disk_bios,binary_ops	_snapshot,checkNames,check_names,checked,compute_query_embeddings,escapeHtml,escapeXml,escape_md
+540	gdbinit/onyx-the-black-cat	113.0	21.1K	53	sidt_sgdt,cpuid_vendor,rdtsc_probe,hook_bypass,hyperv_leaf,vm_strings	
+541	scriptrunner/actionpacks	113.0	191.6K	2102	vm_strings,file_artifact,disk_bios,hook_bypass	
+542	wyrover/keygenme	113.0	31.8K	78	hwid_fp,cpuid_vendor,disk_bios,vm_strings,timing_att	
+543	andrewginns/nanokvm-comet-mobile	112.5	80.0K	247	vm_strings,hwid_fp,mac_oui,hook_bypass	
+544	foxlet/macos-simple-kvm	112.5	434	8	vm_strings,brand_strings,proc_window,mac_oui,smbios_wmi,disk_bios	check_directory
+545	pairtask/pairtask	112.5	298.7K	2100	hwid_fp,hook_bypass	artifact,check,check_codex,check_entry,check_generation,check_licenses,check_link,check_target
+546	chris5011/hotbed	112.0	25.8K	99	vm_strings,hwid_fp,binary_ops,disk_bios,hook_bypass,vmcall_port	openWindow
+547	ruvnet/rvm	112.0	87.0K	314	vm_strings,hwid_fp,hook_bypass,proc_window	
+548	zongrongjin/antidetect-sandbox	112.0	11.4K	49	hwid_fp,binary_ops,hook_bypass	_derive_window,_materialize_mac_device,check,check_newdims,newdims_probe,patch_apply_webprefs_touch,patch_chrome_app,patch_connection_cpp
+549	visual1mpact/paradox_anticheat	111.5	30.4K	145	hook_bypass,vm_strings	captureMultiWordArgument,checkBlockGround,checkDuplicateName,checkIfFacingEntity,checkInventoryMovement,checkIsMajorityAirBelow,checkMemoryAndRenderDistance,checkNamespoof
+550	outbuilt/.net-anti-debug	111.0	985	4	smbios_wmi,vm_strings,hwid_fp,anti_debug,registry_probe,mac_oui	
+551	zodiacddos/battleeye-easyanticheat-bypasses	111.0	1.2K	3	binary_ops,cpuid_vendor,rdtsc_probe	VirtualProtectWp,get_byte_from_process_data,get_dword_from_process_data,get_word_from_process_data,print_reg_debug,rdtsc,run_cpuid,set_byte_at_process_data
+552	gethamster/hamster	110.5	672.9K	1513	hwid_fp,hook_bypass,binary_ops	check,check_docker,check_run,dispatch,effectiveChecks,runtime_snapshot,snapshot,test_a_launch_checks_the_sandbox_archive_record_without_unpacking_it
+553	longqt-sea/opencore-iso	110.0	14.7K	34	cpuid_vendor,hook_bypass,sidt_sgdt,vm_strings,rdtsc_probe,vmcall_port	
+554	wbenny/avmext	110.0	1.8K	11	rdtsc_probe,binary_ops,disk_bios,sidt_sgdt	
+555	x-3306/project-onyx	110.0	15.4K	32	hwid_fp,binary_ops,registry_probe,disk_bios	compute_windows_fingerprint,fingerprint,read_windows_current_user_sid,read_windows_machine_guid,read_windows_volume_serial,serialize_key_value_record,serialize_weight_vault_record
+556	opennebula/one	109.5	887.9K	3832	vm_strings,disk_bios,hook_bypass,timing_att,smbios_wmi	_is_debug_enabled
+557	1314521gjy/ninfer-fusion-kvmem	109.0	464.7K	1414	vm_strings,hwid_fp	decode_windows,fingerprint,report_window_end,serve_process_kwargs,stop_process_tree
+558	aneeskhan47/fps-overlay	109.0	109.1K	114	gui_tool,binary_ops,smbios_wmi,proc_window,timing_att,hook_bypass	
+559	blikvm/blikvm	109.0	3.9K	48	vm_strings,hwid_fp,binary_ops	FirmwareDownloads,HpBiosCase,_check_mode,test_deploy_failure_is_retried_on_next_successful_check,test_exclusive_lock_prevents_overlapping_checks,test_existing_wrong_checksum_stops_sync_without_upload,test_late_registration_after_full_upload_never_reuploads,test_resident_repeats_and_stops_as_process_group
+560	pryorda/vmware_exporter	109.0	4.2K	9	vm_strings,vmx_patch	_check_properties,_fake_get_vms,_vmware_disconnect,_vmware_full_snapshots_list,_vmware_get_datastores,_vmware_get_host_perf_manager_metrics,_vmware_get_hosts,_vmware_get_vm_perf_manager_metrics
+561	gagndeep/altvm	108.5	7.7K	35	disk_bios,mac_oui,file_artifact,vm_strings,binary_ops	
+562	nano-rex/qemu-manager	108.5	707	3	vm_strings,brand_strings,disk_bios,proc_window	
+563	patriksimek/vm2	108.5	37.2K	125	hook_bypass,binary_ops,io_backdoor	FakePromise,attemptEscape,checkAllLocal,checkAsync,checkBufferAllocLimit,checkListener,checkTap,eachHooks
+564	b1gnout/vac-bypass	107.5	884	6	hook_bypass,proc_window,anti_debug	
+565	leonardo-moraes360/toolbelt	107.5	406.5K	1048	hwid_fp,hook_bypass,registry_probe	
+566	thesecretclub/cveac-2020	107.5	11.1K	12	sidt_sgdt,vmcall_port,rdtsc_probe,cpuid_vendor,vmx_patch,vm_strings	
+567	virtualbox/virtualbox	107.5	6.9K	12	vm_strings,file_artifact,binary_ops,brand_strings	checkCallback_GSOAP,checkCallback_GSOAPSources,checkCallback_Java,checkCallback_MacOSSDK,checkCallback_NASM,checkCallback_OpenWatcom,checkCallback_PythonC_API,checkCallback_PythonModules
+568	beringresearch/macpine	107.0	4.3K	41	vm_strings,mac_oui,disk_bios,proc_window	
+569	double-z/lab	107.0	2.4K	29	vmx_patch,vm_strings	
+570	cyrus-studio/cyreverse	107.0	95.3K	665	cpuid_vendor,binary_ops,timing_att	
+571	sodafoundation/api	107.0	726.8K	1626	disk_bios,vm_strings,registry_probe	
+572	chicohan/pve-anti-detection-edk2-firmware-ovmf	106.5	79	2	vm_strings,disk_bios,brand_strings	
+573	dmoj/judge-server	106.5	25.8K	369	vm_strings,timing_att,hook_bypass,binary_ops	__instancecheck__,__subclasscheck__,_access_check,_check_final_node,_check_targets,_interact_with_process,_launch_process,_run_process
+574	orinimron123/cve-2026-40369-exploit	106.5	2.9K	4	anti_debug,hook_bypass,timing_att,registry_probe	
+575	deveshb-1/multi-hypervisor-adapter	106.0	2.7K	18	vm_strings,binary_ops,disk_bios,proc_window	get_adapter,hypervisor_type,proxmox_adapter,pve_vm_clone,pve_vm_config,pve_vm_delete,pve_vm_reboot,pve_vm_shutdown
+576	fr0gger/unprotect	106.0	3.7K	27	vm_strings,sidt_sgdt,cpuid_vendor,io_backdoor,brand_strings	antivm_inst,check_iat,check_tls,errorcheck_negative_one,errorcheck_null,fake_jump,get_antidebug,yarascan
+577	rrchelbi/tinyvm	106.0	756	10	vm_strings,cpuid_vendor	
+578	ch4ncellor/eac-reversal	105.5	5.1K	8	hwid_fp,binary_ops,rdtsc_probe,vm_strings,cpuid_vendor,mac_oui	
+579	qiuhaoli/cve-2021-3929-3947	105.0	606	3	vm_strings,disk_bios	
+580	stonedreamforest/naiheqiao	105.0	69.3K	135	cpuid_vendor,sidt_sgdt,binary_ops,proc_window,rdtsc_probe,anti_debug	
+581	uselexora/lexora	105.0	114.9K	814	hwid_fp,hook_bypass	acceptAtStorageCheckpoint,bindWindowsChromiumSession,checkDesktopCoreDirectories,checkDesktopDirectories,checkDesktopSmokeBridge,checkForDesktopUpdate,checkInferenceSmoke,checkpoint
+582	voidstarit/rookery	105.0	262.7K	655	disk_bios,vm_strings	
+583	anthropics/sandbox-runtime	104.5	153.9K	239	hook_bypass,hwid_fp	assertWindowsSrtWinCapable,canonicalQueryString,checkDependencies,checkDependenciesAsync,checkDependenciesCommon,checkLinuxDependencies,checkTrustCaResult,checkWindowsDependencies
+584	vikhilanswamy/stasis-vm	104.5	2.8K	18	vm_strings,sidt_sgdt,vmcall_port	
+585	blockether/vis	104.0	673.7K	2060	hook_bypass,hwid_fp,binary_ops	ArtifactDetail,ArtifactVersions,ArtifactsSheet,DiffArtifact,Probe,WindowedTurnTrace,artifactHue,describeArtifact
+586	denn-gubsky/loomcycle	104.0	585.8K	2244	hwid_fp,binary_ops,hook_bypass	CreateSnapshot,DeleteSnapshot,ExportSnapshot,GetSnapshot,HookDef,ListSnapshots,OutboundWebhookDef,ResolveProbe
+587	xenia-manager/xenia-manager	104.0	117.5K	560	vm_strings,binary_ops,hook_bypass,registry_probe,smbios_wmi,cpuid_vendor	check_untranslated,scan_file,scan_hardcoded_text,scan_messagebox_service
+588	xenios-jp/xenios.jp	104.0	12.6K	52	vm_strings,binary_ops	BuildArtifactRow,buildCompatibilityBrowseQueryString,countArtifacts,formatSnapshotDate,getArtifactLabel,getMacArtifactDescription,getXeniaContributors,hexToUint8Array
+589	nongiach/arm_now	103.0	1.0K	11	vm_strings,disk_bios,proc_window	check,check_dependencies_or_exit,convert_redir_to_qemu_args,run_qemu
+590	strongpc123/far-cry-1-source-full	103.0	782.9K	2263	binary_ops,rdtsc_probe,timing_att,anti_debug,cpuid_vendor	
+591	d4rksystem/vboxcloak	102.5	223	1	vm_strings,file_artifact,registry_probe	
+592	jasonlaubb/matrix-anticheat	102.5	13.5K	91	hook_bypass	addCheckInterval,aimCheck,antiAfkOff,antiAfkOn,antiXrayOff,antiXrayOn,checkNetherEnd,checkPunish
+593	lamentxu123/typhon	102.5	5.2K	10	hook_bypass	bypassMAIN,bypassRCE,bypassREAD,bypasser_must_work_with,bypasser_not_work_with,bypasses_output,check,check_all_collected
+594	macr0phag3/parselmouth	102.5	5.3K	16	hook_bypass	_check_bypass_skip,_collect_used_bypass,_get_bypass_warnings,_mitm_check,_sub_bypass,cache_check_func,challenge_check,check
+595	smoke0leg/ally-ssd-revive	102.5	1.1K	6	disk_bios,brand_strings,vm_strings,proc_window,smbios_wmi	
+596	zebbern/claude-code-discord	102.5	22.3K	84	hook_bypass	buildHooks,checkCommandPermission,checkForUpdates,createChannelSenderAdapter,createDiscordSenderAdapter,detectPlatform,enhancedClaudeQuery,getActiveQuery
+597	yunping9527/veyrun	102.5	4.2K	25	vm_strings,disk_bios,proc_window,hook_bypass,binary_ops	focused_window_class,renderChecks,taskCheckbox,window,window_text
+598	cirosantilli/linux-kernel-module-cheat	102.0	22.7K	386	vm_strings,rdtsc_probe,cpuid_vendor,proc_window	check_output,gem5_list_checkpoint_dirs,python_escape_double_quotes
+599	claude-guardian/claude-guardian	102.0	15.9K	43	hook_bypass,binary_ops,hwid_fp,smbios_wmi,vm_strings,registry_probe	_check,_check_parent,_check_source,_list_processes,_quarantine_directory,_scan,_snapshot,authorization_check
+600	xendit/xendit-components-web	102.0	38.9K	244	vm_strings,binary_ops,hook_bypass	cardInfoFakeCiphertext,checkApplePayAvailability,checkLoaded,checkLoadedFn,fireIrrelevantIframeEvent,getQueryInputs,getRealValueOfSaveCheckbox,getSaveCheckbox
+601	rbustos567/vm-ctl	101.5	822	2	vm_strings,brand_strings,proc_window,disk_bios	
+602	6eanut/chiron	101.0	3.2K	30	vm_strings,proc_window,disk_bios,hwid_fp	_assert_no_scan_leak,_assert_patch_contained,_build_qemu_cmd,_dispatch,_load_artifact,_write_patch,checkout,checkpatch_script
+603	ronivay/xenorchestrainstallerupdater	101.0	1.9K	2	vm_strings,file_artifact,smbios_wmi	
+604	nextcloud/nextcloudpi	100.5	29.7K	190	vm_strings,proc_window,hook_bypass,binary_ops	addGetHookIf,check,check_binaries_installed,check_files_dont_exist,check_files_exist,check_notify_push,check_processes_running,doScrollCheck
+605	agent-sh/agent-workspace-linux	99.5	72.7K	95	gui_tool,binary_ops,hook_bypass,smbios_wmi,timing_att,vm_strings	checkApprovedProfileSource,check_case,check_compositor_log,check_png,check_state,childProcessesOf,hasHostVisibleCheckpoint,is_window
+606	danielchrobak/hyper-v-gpu-paravirtualization-manager	99.5	4.7K	41	vm_strings,smbios_wmi,hook_bypass,disk_bios	
+607	ls1intum/ares2	99.5	206.9K	1122	hwid_fp,hook_bypass,binary_ops	
+608	minimax-ai/openagentcore	99.5	346.5K	2496	hwid_fp,hook_bypass,proc_window	
+609	pryaxis/tshock	99.5	43.6K	115	binary_ops,hook_bypass	copy_debug_files,package_debug,upload_artifacts
+610	0xsdeo/antidebug_breaker	97.5	19.2K	67	hook_bypass,hwid_fp	applyHookFilter,buildEarlyHookBundle,checkClipboardAccess,checkNotFocusedError,clear_Antidebug,createHookScriptItem,debugLog,debugTable
+611	getdruks/druks	97.5	225.5K	1110	hwid_fp,hook_bypass	__get_pydantic_core_schema__,_artifact_content,_check_engine,_check_range,_claude_windows,_codex_windows,_credentials_check,_run_app_check
+612	yunionio/cloudpods	97.5	1.7M	9259	vm_strings,disk_bios,file_artifact,vmx_patch	
+613	dorssel/usbipd-win	97.0	14.3K	111	vm_strings,cpuid_vendor,disk_bios,binary_ops,hwid_fp,proc_window	
+614	jgalego/shem	97.0	27.1K	66	vm_strings,hook_bypass,hwid_fp,disk_bios,timing_att	
+615	ricardonacif/gh-anti-debugging-bypass	97.0	609	12	hook_bypass,anti_debug,proc_window,binary_ops	
+616	robertvdinapoli/qemu	96.5	260	1	vm_strings,disk_bios,brand_strings,proc_window,mac_oui	
+617	sabbour/agentweaver	96.5	637.3K	1187	hwid_fp,binary_ops,hook_bypass	artifacts,check_docs,test_accepts_ninefold_visible_semantic_growth,test_detects_invisible_vertex_padding,test_rejects_duplicate_artifact_paths
+618	agent-infra/sandbox	96.0	76.8K	1016	hook_bypass,binary_ops	_append_instance_query_struct,_serialize_zoned_datetime,_union_list_of_pydantic_dicts,check,deep_union_pydantic_dicts,detect,encode_query,fallback_serializer
+619	mofeng-git/one-kvm	96.0	76.3K	339	vm_strings,binary_ops,hwid_fp,hook_bypass,timing_att	
+620	useagenthq/useagent	96.0	484.0K	2590	hwid_fp,hook_bypass,binary_ops	acceptedFingerprint,applyArtifactPdfPageRevision,artifactStorage,artifactStorageHealth,artifactStorageKeyIsReferenced,artifactStorageRoot,artifactSubjectDigest,assertArtifactStorageWritable
+621	bazad/blanket	95.5	6.2K	54	hook_bypass,binary_ops,cpuid_vendor	
+622	tsirysndr/openindiana-up	95.5	1.2K	15	vm_strings,proc_window,mac_oui	emptyDiskImage,runQemu,safeKillQemu,setupQemuBridge
+623	cuga-project/cuga-agent	95.0	253.6K	851	hwid_fp,hook_bypass,binary_ops	_active_page_check,_check_kernel_access,_check_module,_check_platform,_check_scope,_citation_check_llm,_compose_find_tools_shortlister_query,_fake_venv_python
+624	ringtailsoftware/uvm32	95.0	90.1K	260	smbios_wmi,cpuid_vendor,vm_strings,hwid_fp	
+625	bram1903/totemguard	94.5	59.4K	566	hook_bypass,hwid_fp	
+626	litellm-labs/litellm-agent-control-plane	94.5	74.3K	499	hwid_fp,binary_ops,hook_bypass	DropdownMenuCheckboxItem,buildDebugPrompt,originForWebhook,useWebhookAppFlow,webhookActionClass,webhookActionLabel,webhookConfig
+627	jason4bury/vm-launcher	94.0	1.6K	2	vm_strings,vmx_patch,hook_bypass,registry_probe,proc_window	
+628	danielkrupinski/vac	92.5	1.9K	18	proc_window,anti_debug,disk_bios,binary_ops,registry_probe,timing_att	
+629	ranveersoni98/xenora	92.5	1.1M	2718	vm_strings,binary_ops,timing_att,hook_bypass	lapping_window,window_slope
+630	gadsotek/artifactflow	92.0	197.4K	1446	registry_probe,hook_bypass,binary_ops	
+631	v-lavrentikov/obfuscator	92.0	2.0K	39	anti_debug,cpuid_vendor,rdtsc_probe,timing_att,hook_bypass,vm_strings	
+632	apexlegendsuc/anti-cheat-emulator	91.0	1.1K	1	binary_ops,rdtsc_probe,vm_strings,vmcall_port,hook_bypass,mac_oui	
+633	haohaoo3o/docker-on-hackintosh-intel	91.0	346	2	vm_strings,proc_window,brand_strings,cpuid_vendor	
+634	mavergreen/mavericks-vm	91.0	2.4K	21	vm_strings,brand_strings,proc_window,vmcall_port,cpuid_vendor	
+635	mathisvickie/kmac	91.0	1.2K	2	binary_ops,rdtsc_probe,vm_strings,vmcall_port,hook_bypass,mac_oui	
+636	bitnami/containers	90.0	300.3K	1548	hwid_fp,hook_bypass	
+637	d7ead/mkpivm	89.5	19.1K	31	hook_bypass,rdtsc_probe,hwid_fp,binary_ops,vm_strings	
+638	vdsm/virtual-dsm	89.5	2.3K	11	vm_strings,disk_bios,vmcall_port,proc_window	escapeContent,processCommand,processInfo,processMsg
+639	diego-altf4/cve-2023-22098	89.0	308	1	disk_bios,vm_strings	
+640	destinal/scribbler	88.5	254.7K	431	vm_strings,proc_window,gui_tool,binary_ops	
+641	krainium/apksignaturekillerx	88.5	5.4K	30	hook_bypass,hwid_fp	
+642	ntegrals/openbrowser	88.5	24.3K	100	hwid_fp,hook_bypass	constructQuickCheckMessages,createMockRegistry,detectCodeLanguage,detectSpecialParams,escapeRegExp,makeFingerprint,parseQueryString,serializeRequest
+643	vite-hub/vitehub	88.5	804.3K	4441	binary_ops,hwid_fp,hook_bypass	absoluteBlobArtifactUrl,applyOpenAPIRequestHook,applyOpenAPIRequestPatch,artifactRunPathSegment,assertModelWorkspaceSearchQuery,buildReleasesQuery,checkOrigin,checkRules
+644	albert-lgtm/ova2vhdx	87.5	2.2K	9	file_artifact,vm_strings,disk_bios	
+645	d1gq/betteramongus	87.5	24.4K	242	hook_bypass,binary_ops	
+646	omnigent-ai/omnigent	87.5	53.6K	208	hwid_fp,hook_bypass,binary_ops	_add_exit_check,_check_gzip_stream,_check_parts_are_contiguous,_check_string_literal_first_arg,_check_typescript,_checkbox_block,_checks_absence,_clean_build_artifacts
+647	picojr/inside-vm	87.5	129	2	cpuid_vendor,rdtsc_probe	
+648	tiny-pilot/tinypilot	87.5	18.2K	135	vm_strings,hwid_fp,mac_oui	_is_debug,_is_update_process_running,_login_redirect_query,_silencing_unraisable_hook,_wait_for_process_exit,checkStatus,check_proxy_https_redirect,debug_logs_get
+649	tsirysndr/openbsd-up	87.5	4.2K	35	vm_strings,proc_window,disk_bios,mac_oui	
+650	ze0r/vmware-escape-cve-2023-20872-poc	87.5	10.3K	17	disk_bios,cpuid_vendor,hwid_fp,mac_oui,vm_strings,hook_bypass	
+651	6nz/virustotal-vm-blacklist	87.0	256	1	smbios_wmi,hwid_fp	listcheck,pcdetect
+652	gnif/lookingglass	87.0	219.3K	543	gui_tool,vm_strings,timing_att,hook_bypass,binary_ops	
+653	smartxworks/virtink	87.0	10.7K	66	vm_strings,disk_bios,file_artifact,mac_oui,hook_bypass	
+654	waterquiz/railway-android-cloud	87.0	1.3K	9	vm_strings	get_emulator_logs,get_emulator_pid,get_kvm_status,is_emulator_running,probe_kvm,restart_emulator,start_emulator,stop_emulator
+655	vmware-tanzu/community-edition	87.0	21.7K	130	vm_strings,disk_bios	
+656	ayinsama/anti-antidebuggerdriver	86.5	1.6K	11	anti_debug,rdtsc_probe,cpuid_vendor,hook_bypass,smbios_wmi,timing_att	
+657	fiddyschmitt/simplekvm	86.5	17.8K	146	vm_strings,binary_ops,smbios_wmi,file_artifact	
+658	fullsend-ai/fullsend	86.5	875.7K	1946	hook_bypass,vm_strings	compare_config_snapshot,escapeLine,escapeVueSyntax,getLatestPatchMatching,hook_pattern,load_checker,parseSearchQuery,test_checked_files_are_clean_and_tracked
+659	mlsecopshub/rogue-agents-watch	86.5	6.5K	61	hook_bypass	checkForNewerDataset,fromQuery,queryString,replaceQuery,toQuery,utmQuery
+660	cedriczirtacic/dc506_talk_anti-vm_anti-debugging	86.0	277	7	vm_strings,cpuid_vendor,mac_oui	
+661	iamsopotatoe-coder/tinyload	86.0	2.6K	1	anti_debug,timing_att,cpuid_vendor	
+662	tsirysndr/dragonflybsd-up	85.5	4.3K	35	vm_strings,proc_window,disk_bios,mac_oui	
+663	474172261/wctf_vm_escape_virtualhole	85.0	2.8K	1	disk_bios,vm_strings	
+664	cozystack/cozystack	85.0	260.0K	950	hwid_fp,vm_strings,hook_bypass,brand_strings,smbios_wmi,disk_bios	check
+665	espkvm/espkvm	85.0	149.8K	485	vm_strings,hook_bypass,timing_att,io_backdoor,disk_bios,binary_ops	check_fat_type,lfn_checksum
+666	coopydood/ultimate-macos-kvm	84.5	793	2	brand_strings,vm_strings,cpuid_vendor,smbios_wmi,proc_window	
+667	rdpex-com/focuskeeper	84.5	2.3K	11	vm_strings,proc_window,registry_probe,hook_bypass	
+668	hoangtran1411/quickvm	84.0	9.5K	50	vm_strings,registry_probe,smbios_wmi,hook_bypass	
+669	nodiuus/nocturne	84.0	5.9K	28	cpuid_vendor,rdtsc_probe,hook_bypass	
+670	blackhades00/pareidoliatriggerbot	83.5	9.2K	54	binary_ops,disk_bios,anti_debug,timing_att,cpuid_vendor	
+671	rowanellis-113/capsid	83.5	152.6K	305	binary_ops,hwid_fp,hook_bypass	ReadableByteStreamControllerProcessPullIntoDescriptorsUsingQueue,ReadableByteStreamControllerProcessReadRequestsUsingQueue,WritableStreamDefaultControllerProcessClose,WritableStreamDefaultControllerProcessWrite,byobReaderBrandCheckException,byobRequestBrandCheckException,byteLengthBrandCheckException,byteStreamControllerBrandCheckException
+672	bradfitz/embiggen-disk	83.0	1.5K	6	vm_strings,disk_bios,proc_window	
+673	computesdk/computesdk	83.0	201.5K	942	hwid_fp,hook_bypass	check,checked,createSandboxProcess,createSnapshot,diskInstance,dispatchEvent,driverChecks,execOnDisk
+674	mecanik/anti-debugnet	83.0	1.3K	9	anti_debug,hyperv_leaf,cpuid_vendor,hook_bypass,timing_att	
+675	ns-sp4ce/vm4j	83.0	1.6K	19	vm_strings,hook_bypass	
+676	elikill58/negativity	82.5	50.4K	388	hook_bypass,registry_probe,cpuid_vendor	
+677	endojs/endo	82.5	2.0M	39787	hook_bypass	checks,createDebug,impossibleImportNowHook,impossibleTransformImportNowHook,makeImportNowHookMaker
+678	frostney/gocciascript	82.5	240.8K	1606	vm_strings,binary_ops,hook_bypass	_process_exists,attribute_actions_checks,base_checkpoint,buildProbeBundle,check,checkDirectoryRun,checkFetch,checkImports
+679	loewey/kvm-based-hypervisor	82.5	299	1	vm_strings,rdtsc_probe	
+680	mine-source/source-anticheatvolt	82.5	66.6K	673	hook_bypass,registry_probe,cpuid_vendor	
+681	slauc91/anticheat	82.5	2.9K	11	anti_debug,binary_ops,sidt_sgdt,disk_bios,timing_att	
+682	superphenotype/deploytix-vm	82.5	2.5K	31	vm_strings,vmx_patch,disk_bios,smbios_wmi,file_artifact,proc_window	
+683	darthton/xenos	82.0	8.3K	38	vm_strings,binary_ops,hook_bypass	
+684	kubernetes-sigs/agent-sandbox	82.0	314.8K	1027	disk_bios,hook_bypass,vm_strings,hwid_fp	_patch_kube,_probe,_rm_checked,_rm_staging_checked,add_ProcessServiceServicer_to_server,cpu_quantity,deserialize_session_state,fake_client
+685	input-leap/input-leap	81.5	155.1K	560	binary_ops,hwid_fp,anti_debug	get_all_workflow_artifacts
+686	provos/ironcurtain	81.5	360.5K	1082	hook_bypass,vm_strings,disk_bios	_iter_checkpoint_qa,_resolve_checkpoint,allLockedCellsSnapshot,ambientSpawnRateMultiplier,applySessionsSnapshot,assertExactProbeNonce,assertExactWorkflowCheckInventory,assertRegistryPolicyDenied
+687	adhamelhansye/vm-detection	81.0	156	1	vm_strings,cpuid_vendor,mac_oui,smbios_wmi,registry_probe,brand_strings	
+688	d0u9/linux-device-driver	81.0	14.6K	152	vm_strings,proc_window,timing_att	check_shell,test_directory_hooks,test_missing_or_nonexecutable_qemu,test_refuses_foreign_path_and_non_qemu_tree,test_reports_failures_and_keeps_checkout_clean
+689	lixense/ff-ace-anticheat-analysis	81.0	38.7K	142	binary_ops,hook_bypass,vm_strings,gui_tool	cmd_add_detection,cmd_detections,emulate_method
+690	flaxengine/flaxengine	80.0	732.8K	2665	binary_ops,vm_strings	
+691	steve7cf/project-spectre-v9.4.2	80.0	726	2	smbios_wmi,vm_strings,registry_probe,io_backdoor,anti_debug,file_artifact	
+692	secondlife/viewer	80.0	537.6K	1396	hook_bypass,anti_debug,proc_window,binary_ops,cpuid_vendor	check_file_exists,get_HKLM_registry_value,get_windows_table,process_directory,process_either,process_file,proper_windows_path,wantInteger
+693	hustdebug/scavenger	79.5	736	6	disk_bios,vm_strings,proc_window,hook_bypass	
+694	krakes-dev/old-hcaptchavm-reverse	79.0	26.1K	101	vm_strings,smbios_wmi,disk_bios,vmx_patch	
+695	melovart/qvmctl	79.0	697	1	vm_strings,disk_bios,proc_window,vmx_patch	
+696	tuncorreunion/tlac-modern-local-anti-cheat-reunioned	78.5	1.7K	18	hwid_fp,hook_bypass,vm_strings,smbios_wmi,disk_bios,io_backdoor	
+697	buggerlogger/arkose-solver	78.0	26.2K	51	hwid_fp	_codec_probe_json,_window_on,check,codecProbeJson,computeBrowserObjectChecks,compute_browser_object_checks,windowOn
+698	gnolang/gno	78.0	333.6K	1166	hook_bypass,hwid_fp	
+699	rasa/vmware-tools-patches	78.0	570	12	vm_strings,file_artifact,vmx_patch,disk_bios	
+700	artemisac/artemis-minecraft-anticheat	77.5	89.9K	1310	hook_bypass,binary_ops,vm_strings	
+701	krambovic/lumen	77.5	13.7K	53	hwid_fp,vm_strings,hook_bypass	
+702	mlab-sh/virtsec	77.5	11.3K	36	vm_strings,disk_bios,proc_window,hook_bypass	
+703	0xbbdd/cxlipse	77.0	832	7	vm_strings,proc_window,disk_bios	parse_debug_log
+704	aspasia1337/aspasia	77.0	83.5K	66	gui_tool,binary_ops,proc_window,hook_bypass,anti_debug,cpuid_vendor	
+705	intentic/intentic	77.0	372.2K	2055	hwid_fp,binary_ops,hook_bypass,gui_tool,sidt_sgdt	
+706	myspaghetti/macos-virtualbox	77.0	1.7K	1	vm_strings,cpuid_vendor,file_artifact	
+707	satishbabariya/sandbox	77.0	13.0K	66	binary_ops,vm_strings,disk_bios,mac_oui,hook_bypass,file_artifact	
+708	boxlite-ai/boxlite	76.0	594.2K	3425	hook_bypass,hwid_fp	check,dispatch,fakeRedis,isDiskCapacityExpandable,isGcpDataDiskRef,makeAdapter,makeQueryBuilder,query
+709	kraftland/portable-arch	76.0	1.4K	4	smbios_wmi,binary_ops,hwid_fp	
+710	the-powder-toy/the-powder-toy	76.0	99.4K	721	binary_ops,vm_strings,timing_att,smbios_wmi,hook_bypass,registry_probe	dep_escape,process
+711	cloudflare/sandbox-sdk	75.5	44.3K	165	hwid_fp,hook_bypass	checkBundles,checkStandalone,checkVersions,commandProcess,dispatchEvent,handleWebhook,inspectGuestMount,inspectionProcess
+712	mschulkind-oss/yolo-jail	75.5	576.5K	2334	hook_bypass,vm_strings	
+713	ivanpotatoes/kozdbg	75.0	1.8K	18	anti_debug,rdtsc_probe,hook_bypass	
+714	mattft0/cape-docker	75.0	1.3K	7	vm_strings	check_agent_connectivity,check_vm,configure_kvm,configure_processing,print_vm_setup_instructions
+715	djplaya/cheat-acid	74.5	3.2K	17	hook_bypass,binary_ops,proc_window	
+716	galoisinc/halvm	74.5	1.3K	22	vm_strings,file_artifact,vmcall_port	
+717	scythe-anticheat/scythe-anticheat	74.5	5.9K	91	hook_bypass	debugSettingsFlag,debugSettingsMenu,settingsCheckSelectMenu
+718	blacksnufkin/litterbox	74.0	2.7K	20	vm_strings,hook_bypass,registry_probe,hwid_fp	_cmd_doppelganger_scan,_cmd_scanners,attribution_check,check_dependencies,check_health,detection_summary,get_scanners_status,run_blender_scan
+719	mocikadev/mocika-shield	74.0	88.4K	514	hwid_fp,disk_bios	ApplicationSharingCheckbox,checkDetail,checkTitle,detectAliases,detectSystemLocale
+720	unytics/bi-components	74.0	58.6K	255	binary_ops,hwid_fp,hook_bypass	_check_node,_check_option,_check_params,_check_references,_query,_scan_text,add_artifact,answer_query
+721	w01fb0ss/pibot	74.0	185.5K	1281	hwid_fp,hook_bypass,smbios_wmi,registry_probe,sidt_sgdt	AutoCheckFolderMenu,AutoCheckProposal,AutoCheckResult,MemorySemanticInvitation,MemorySemanticProvider,MemorySemanticSetting,ProfileAutoCheck,assertReleaseArtifact
+722	zsvirt/zsvirt	74.0	95.7K	815	vm_strings,disk_bios,hook_bypass	
+723	xcp-ng/xcp	73.5	5.6K	34	vm_strings,hook_bypass	call_process,check_commit_is_available_remotely,check_dir,check_git_repo,find_xen_platform_pci,query_and_stop_ha,xen_platform_pci_io_address
+724	zanegittins/skybreaker	73.5	91.3K	347	hook_bypass,hwid_fp,binary_ops	
+725	brhoom98x/vmware-nested-virtualization-windows-11	73.0	680	5	vm_strings,smbios_wmi,file_artifact,hwid_fp	
+726	nodeops-app/createos-cli	73.0	34.5K	195	vm_strings,hwid_fp,hook_bypass	
+727	sammwyy/novm	73.0	498	5	vm_strings,registry_probe,file_artifact,brand_strings	
+728	th0rgal/turbo-lean	73.0	308.7K	121	hook_bypass,hwid_fp,binary_ops	test_foreign_checkout_is_rejected
+729	tinyclub/linux-lab	73.0	7.0K	104	vm_strings,proc_window,hook_bypass,disk_bios,cpuid_vendor	
+730	dtyq/magic	72.5	1.3M	8587	vm_strings,file_artifact	
+731	hyperhq/hyperd	72.5	637.3K	2247	vm_strings,hook_bypass,cpuid_vendor,disk_bios	
+732	jayminwest/warren	72.5	344.1K	1793	hwid_fp,hook_bypass	checkCandidates,checkRepoCoordinates,checkRunBody,classifyCheckRun,combinedStatusCandidate,dispatch,dispatchAndRenderBody,dispatchBody
+733	agentteam-taichuai/scienceclaw	72.0	61.1K	337	binary_ops,hook_bypass,vm_strings	_check_circuit_breaker,_classCallCheck,_escape_smart_quotes,_infer_context_window,_patch_raw_message,_patched_convert_delta_to_message_chunk,_patched_convert_dict_to_message,_patched_convert_message_to_dict
+734	aenvo/muselink	72.0	78.9K	117	hook_bypass,proc_window,disk_bios,smbios_wmi,hwid_fp	createCheckIcon,detectBrowserLang
+735	xerxesanoxemic375/cagecheck	72.0	2.8K	21	vm_strings,smbios_wmi,hook_bypass,cpuid_vendor	
+736	benchflow-ai/benchflow	71.5	1.0M	2865	binary_ops,gui_tool,hook_bypass	_apply_patch,_check_structural,_check_task,_get_detected_titles,_html_escape,_parse_search_query,_probe,_run_json_subprocess
+737	kubearmor/kubearmor	71.5	40.1K	108	vm_strings,hwid_fp,hook_bypass	
+738	savaseiv-create/hypervisor-broker	71.5	1.6K	7	vm_strings,disk_bios,hook_bypass	choose_hypervisor,generate_vm_xml,load_hypervisors
+739	manzolo/qemu-storage-lab	71.0	5.1K	27	vm_strings,disk_bios,proc_window	
+740	nixos/nixops	71.0	9.7K	63	disk_bios,vm_strings	_check,check,check_command,check_wait,deployment_hooks,hook,machine_hooks,op_check
+741	robsonfelix/vmdetector	71.0	794	20	vm_strings,smbios_wmi,file_artifact,disk_bios	
+742	stanford-mast/blast	71.0	9.3K	48	vm_strings,hook_bypass,binary_ops	CheckIcon,test_registration,test_registration_token,test_spoofing_prevention,test_worker_restart_reregistration
+743	ekknod/ec-guard	70.5	2.2K	9	anti_debug,proc_window,rdtsc_probe,hook_bypass	
+744	n1majne3/cyberpenda	70.5	232.8K	1255	hook_bypass,registry_probe	
+745	creativeheadz/hyperv-to-kvm	70.0	319	4	vm_strings,smbios_wmi,disk_bios	
+746	eroszy/sablejs	70.0	39.7K	96	hook_bypass	_classCallCheck,applyDispatchedStackEffect,buildSemanticCFG,check,dispatch,guest,guestWriteExpression,independentlyProvenGuestOffsets
+747	tutinoko2048/tnanticheat	70.0	7.7K	79	hook_bypass	autoClickerCheck,banCheck,checkMoving,checkPlayerJson,debugView,enchantCheck,entityCheck,entityCheckD
+748	0xbytedeveloper/ai_tools	69.5	2.0K	5	hwid_fp,hook_bypass	cmd_check,free_debug_port,tool_check
+749	darren-2000/ai-hypervisor-platform	69.5	10.1K	96	vm_strings,disk_bios,binary_ops,hook_bypass,proc_window	
+750	01luyicheng/cve-2026-99999-analysis	69.0	503	1	disk_bios,binary_ops,vm_strings	ip_checksum
+751	xenko3d/xenko	69.0	1.2M	8130	hwid_fp,proc_window,binary_ops,registry_probe,hook_bypass,cpuid_vendor	
+752	localixai/localix-cli	68.5	109.7K	698	hook_bypass,gui_tool,hwid_fp	
+753	ikvmnet/ikvm	68.0	279.9K	1515	vm_strings,binary_ops	
+754	kromiose/nekro-agent	68.0	207.1K	709	hwid_fp,smbios_wmi,hook_bypass,binary_ops	AdapterAdvancedPage,AdapterConfigPage,AdapterHomePage,AdapterHubCard,AdapterHubFilters,AdapterHubPage,AdapterHubStats,AdapterLayout
+755	succinctlabs/sp1	68.0	130.7K	505	vm_strings,cpuid_vendor,hook_bypass,timing_att	
+756	johndbritton/teleport	67.5	20.7K	150	mac_oui	
+757	maximecb/uvm	67.5	28.1K	139	hook_bypass,vmcall_port,cpuid_vendor	
+758	radondb/xenon	67.5	73.3K	343	vm_strings,hook_bypass,mac_oui	
+759	moldabekov/vbhardening	67.0	528	2	vm_strings,brand_strings,cpuid_vendor,smbios_wmi	
+760	moeforge/moejs	67.0	341.7K	977	vm_strings	check,checker_band,hook_path
+761	pikvm/ustreamer	67.0	18.5K	118	vm_strings,timing_att	_patch_file
+762	ping6666/ntu-csie5310-virtual-machines	67.0	547	13	vm_strings,disk_bios,proc_window	
+763	yeet-src/agent-lock	67.0	2.3K	25	vm_strings,proc_window	watchEscapes
+764	alexanderwillner/runmacosinvirtualbox	66.5	1.8K	2	vm_strings,hwid_fp,hook_bypass,cpuid_vendor	find_mac_os_installers
+765	nanobox-io/nanobox	66.5	22.0K	283	vm_strings,registry_probe,file_artifact	
+766	photon-github/anticheataddition	66.5	22.5K	259	hook_bypass,binary_ops	
+767	svspraveen/deployproof	66.5	16.8K	71	hook_bypass,gui_tool,binary_ops	_check_block,_check_decorators,_check_func,_check_unreachable_statements_in_block,_dp_check,_escape_github_data,_escape_github_property,_get_pypi_disk_cache_path
+768	ull0a/poc-apc-injection-loader	66.5	369	2	vm_strings,file_artifact,proc_window,disk_bios,vmx_patch	
+769	grimanticheat/grimapi	66.0	45.4K	372	hook_bypass,binary_ops	
+770	jprx/darwin-vm	66.0	1.4K	8	binary_ops,vm_strings,proc_window	do_patch,patch_anywhere,patch_kext
+771	pbatard/efifs	66.0	4.6K	25	binary_ops,hook_bypass,vm_strings,proc_window,brand_strings	
+772	openclarity/vmclarity	66.0	51.9K	243	hwid_fp,smbios_wmi	fingerprint,scanner_config
+773	tractordev/wanix	66.0	100.3K	344	vm_strings,hook_bypass,mac_oui	VirtualCaller,checkedRead,handlePatch,serializeWorkbenchProfile
+774	osx86-ijb/docker-amd-hackintosh	65.5	310	1	vm_strings,proc_window,hook_bypass	
+775	otter-sec/qemu-escape	65.5	1.3K	1	disk_bios,vm_strings,hook_bypass	
+776	reversesha256/kasada-full-reverse	65.5	127.7K	558	hwid_fp,hook_bypass,binary_ops,vm_strings	
+777	agentty-org/agentty	65.0	311.4K	980	hwid_fp,hook_bypass,vm_strings	
+778	aviral2642/kernelghost	65.0	211	9	vm_strings,vmcall_port,hook_bypass,io_backdoor	
+779	sliim/pentest-env	65.0	2.8K	105	vm_strings,file_artifact	
+780	stonkguy/eac-arm64-emulation-poc	65.0	2.4K	37	binary_ops,disk_bios,timing_att,smbios_wmi	find_window,snapshot
+781	superfly/flyctl	65.0	261.1K	1309	registry_probe,hwid_fp,hook_bypass	
+782	welliamcao/vmanageplatform	65.0	23.2K	190	vm_strings,disk_bios	CreateDisk,EscapeModifiers,get_queryset,isWindows,process
+783	wasmi-labs/wasmi	64.5	78.0K	271	hook_bypass,timing_att	
+784	grimanticheat/grim	63.5	75.1K	754	hook_bypass,binary_ops	
+785	herobrine99dan/ness-reloaded	63.5	15.4K	220	hook_bypass,binary_ops	
+786	imintheicu/extralayer	63.0	462	1	vm_strings,hwid_fp,smbios_wmi,proc_window,binary_ops	_CHECK_DLL,_CHECK_IP,_CHECK_REGISTRY,_CHECK_SPECS,_CHECK_VM,_CHECK_WINDOWS,_GET_CHECKSUM
+787	pelock/lua-virtualizer-vscode-extension	63.0	2.8K	12	vm_strings,anti_debug,hwid_fp,brand_strings	createConfiguredVirtualizer,createVirtualizer,functionVirtualizationSettings,getVirtualizedFileName,getVirtualizedOutputPath,openVirtualizedScript,scanFunctions,showVirtualizationSuccess
+788	araykal/open-karhu	62.5	39.1K	324	hook_bypass	
+789	blumlaut/anticheese-anticheat	62.5	1.6K	4	hook_bypass	
+790	coolmineman/cheaterdeleter	62.5	4.8K	107	hook_bypass	
+791	danielkrupinski/x86retspoof	62.5	531	6	hook_bypass	
+792	hawkanticheat/hawk	62.5	19.6K	177	hook_bypass	
+793	karhu-anticheat/karhuac	62.5	43.0K	386	hook_bypass	
+794	mrdiamond64/hydra	62.5	12.4K	138	hook_bypass	
+795	physical-science-academy/nocheatplus	62.5	12.5K	148	hook_bypass	
+796	radkum/antidebugtricksrecognizer	62.5	1.7K	17	anti_debug	
+797	s0nid0/icarusadvancedanticheat	62.5	5.3K	76	hook_bypass	
+798	strands-agents/box	62.5	508.9K	1104	hook_bypass	
+799	anshikapundeel/kvm-from-scratch	62.0	652	5	vm_strings,sidt_sgdt,vmcall_port	
+800	gzimbric/ps5-hv-bypass-porting	62.0	1.6K	18	binary_ops,vmcall_port,vmx_patch,hook_bypass,vm_strings	check
+801	sickcodes/docker-eyeos	62.0	518	1	vm_strings,binary_ops	
+802	teableio/teable	62.0	1.5M	7569	hwid_fp,hook_bypass	createCheckboxField,createMultiSelectField,createMultiTextField,normalizeLegacyFilterViaQueryBus,throwV2QueryDomainError
+803	xenoatom/xenoatom.ansi	62.0	10.8K	84	vm_strings,binary_ops	
+804	armvirus/sinmapper	61.5	4.2K	12	anti_debug,proc_window,disk_bios,mac_oui,registry_probe	
+805	bird-networks/aero	61.0	21.8K	289	hook_bypass,binary_ops	checkAeroServiceWorker,checkoutDirPath,checkoutDirSparsely,checkoutJSTestDir,checkoutRepo,createCheckIfCharDenotesComputedAccess,createCheckoutDir,createEscapePropGetHandler
+806	dom111/code-sandbox	61.0	20.2K	50	binary_ops,timing_att	_llvm_exp2_f32,_llvm_exp2_f64,_llvm_fma_f64,_llvm_log10_f32,_llvm_log10_f64,_llvm_log2_f32,_llvm_log2_f64,_llvm_trap
+807	hyperswitchh/hyperswitch	61.0	2.1K	15	vm_strings,disk_bios,vmx_patch	
+808	m-r-j-o-h-n/swh-injector	61.0	8.5K	13	binary_ops,proc_window,disk_bios,anti_debug	
+809	qemu-gang/escape-from-tuxkov	61.0	2.6K	28	vm_strings,proc_window,vmcall_port	
+810	refo0/anti-crack-system	61.0	2.0K	30	anti_debug,proc_window,binary_ops,vm_strings	
+811	theohbrothers/docker-packer	61.0	1.1K	8	vm_strings,file_artifact,proc_window,brand_strings	
+812	calebfenton/simplify	60.5	68.8K	372	hwid_fp,hook_bypass,cpuid_vendor	
+813	controlplaneio/sandbox-probe	60.5	14.5K	105	disk_bios,hwid_fp,hook_bypass	
+814	jpeckenpaugh/wasm-fb-livive-net	60.5	39.8K	104	binary_ops,vm_strings,hook_bypass	captureSnapshot,captureSplitSnapshot,checkGameOver,checker,computeActorForGuest,computeGuestOutcome,configureCheckersDeps,createGuest
+815	doriaxengine/doriax	60.0	975.5K	1865	gui_tool,binary_ops,proc_window,vm_strings,hwid_fp,timing_att	
+816	frabsnet/flowwatch	60.0	1.4K	7	vm_strings,mac_oui,disk_bios	
+817	grimdoomer/xbox360badupdate	60.0	2.1K	6	vm_strings,mac_oui,anti_debug,binary_ops	
+818	mpoeter/xenium	60.0	18.3K	92	vm_strings,rdtsc_probe	
+819	pydantic/monty	60.0	472.0K	1735	hook_bypass	_defaultMaxCheckoutsPerWorker,checkError,checkModuleName,checkOsPathValidation,checkPrintCollectLimit,checkRelativePathResults,checkout,componentTypeCheckFormat
+820	timsutton/osx-vm-templates	60.0	1.4K	21	vm_strings,binary_ops	check
+821	vasie1337/kernel-anticheat	59.5	859	20	binary_ops,anti_debug,vmcall_port,registry_probe,disk_bios,hwid_fp	
+822	vercel-labs/knowledge-agent-template	59.5	19.6K	206	hwid_fp,hook_bypass,binary_ops	buildFingerprint,checkRateLimit,checkStatus,checkoutBranch,createSandboxFromSnapshot,createSnapshot,createSnapshotFromRepo,ensureSnapshotRepo
+823	astronaut00/doubledatapointer	59.0	1.6K	12	mac_oui,anti_debug,binary_ops	
+824	himanshu-mahendra-jain/install-firecracker-microvm	59.0	1.6K	2	vm_strings,vmx_patch	
+825	likon69/wardenscanner	59.0	3.8K	27	anti_debug,timing_att,binary_ops,proc_window	
+826	pranavrav09/secureguard	59.0	1.5K	18	vm_strings,proc_window,timing_att	
+827	robichi/hypervisor	59.0	985	8	vm_strings	hypervisorFactoryFixture
+828	vercel/eve	59.0	248.7K	2288	binary_ops,hook_bypass,hwid_fp	AppWindow,DropdownMenuCheckboxItem,IconStopCircle,checkoutGit,configuredProcessor,configuredProcessorWithPresetHeadings,hookFiles,implementsProbe
+829	mahmoud-zammit-chatti/virtualmachinespinner	58.5	5.0K	51	vm_strings,brand_strings,mac_oui,disk_bios,proc_window	
+830	pyinstance/antivm	58.5	57	1	file_artifact,vm_strings,vmx_patch	check_registry_key
+831	lifo-sh/lifo	58.0	124.0K	699	binary_ops,hook_bypass,vm_strings	GestureDetector,ProcessPanel,bareQueryFlagsPlugin,check,createDefaultRegistry,createShellEscape,createTestRegistryCommand,dispatchFetch
+832	navytitanium/fake-sandbox-artifacts	58.0	605	2	vm_strings,binary_ops	create_apps_artifact,create_registry_entry,get_process_names,is_entry_in_registry,modify_registry_entry
+833	amd-agi/primusclaw	57.5	669.5K	2676	hwid_fp,vm_strings,hook_bypass	checkAsCreate,checkConflictLater,checkGuess,checkPullRequests,checkRunsOf,check_rendered,conflictChecksSettled,detectLanguage
+834	dinico414/xenonlauncher	57.5	35.2K	106	vm_strings,hook_bypass	
+835	mtjailed/unjailme	57.5	91.9K	28	binary_ops,vm_strings,hook_bypass	CheckboxEffect,EventDispatcher,__validateAndGetQuerySelector,checkIEEE754,checkInt,checkOffset,checkReady,checked
+836	noahware/darken-anticheat	57.5	19.0K	103	binary_ops,disk_bios,anti_debug,mac_oui,cpuid_vendor	
+837	akam1o/stealchecker	57.0	1.1K	3	vm_strings	checker,command_check,escape_prometheus_label,print_stealcheck,stealcheck,test_active_check_errors_do_not_hide_collection_failures,test_domain_gone_active_check_skips_collection_failure,test_escape_prometheus_label
+838	hariboddapati01/hyperforge-core	57.0	376	6	vm_strings,disk_bios	
+839	incognitolol/hydro	57.0	24.7K	168	hook_bypass,cpuid_vendor	
+840	manirazii/why-you-run-me-in-vm-	57.0	187	1	vm_strings,cpuid_vendor,registry_probe,file_artifact,smbios_wmi	
+841	nidamanx/ndm_virsh-kvm-backup-restore	57.0	2.2K	2	vm_strings,disk_bios	
+842	sickcodes/docker-osx	57.0	1.5K	7	vm_strings,mac_oui,smbios_wmi,hwid_fp	add_kernel_patches,find_mac_os_installers
+843	yzygitzh/redroid	57.0	1.9K	11	binary_ops	VirtualMachine_ClassesBySignature,VirtualMachine_Resume,VirtualMachine_Suspend,check_connectivity,process_data_from_vm,process_packet,process_trace,set_debug_app
+844	chztbby/rebirthguard	56.5	2.1K	15	anti_debug,binary_ops	
+845	tarekwiz/leaguedumper	56.5	8.1K	31	proc_window,binary_ops,vm_strings,mac_oui	
+846	p3tr0v/chacal	56.0	254	6	smbios_wmi,vm_strings,mac_oui	
+847	codetronik/androidanticheat	55.5	2.6K	28	hook_bypass,binary_ops,cpuid_vendor	
+848	totsukawaii/undownunlock	55.5	864	7	proc_window,gui_tool	create_process,cycle_windows_and_set_top,get_all_app_windows,hide_taskbar,is_exe_window,minimize_all_windows,set_window_not_on_top,set_window_on_top
+849	4brewebs/onyx	55.0	108.4K	160	hwid_fp,hook_bypass	
+850	aforensics/hiddenvm	55.0	1.5K	15	vm_strings	
+851	4rthur-root/cyberlab	55.0	5.1K	34	vm_strings	
+852	awesomelena/kvm-hypervisor	55.0	2.2K	25	vm_strings	
+853	endrumdk/kvm_hypervisor	55.0	3.6K	33	vm_strings	
+854	fsquillace/junest	55.0	3.2K	24	vm_strings	
+855	gar-virt/gar-virt	55.0	7.0K	73	vm_strings	
+856	fspacecore/spacecore	55.0	7.3K	104	vm_strings	
+857	huhunnu/smm-dma-research	55.0	2.0K	8	disk_bios,binary_ops	check_bar_impl,check_config_space,check_dsn_randomization,check_tlp_timing,parse_lspci_xxxx,patch_cfg_sv,patch_fifo_sv,patch_xci
+858	imosudi/kvm-vbox-toggler	55.0	240	6	vm_strings	
+859	jimmy-zx/kvmdemo	55.0	291	3	vm_strings	
+860	kvmdash/kvmdash.back	55.0	3.2K	21	vm_strings	
+861	mtalbi/vm_escape	55.0	2.4K	7	vm_strings	
+862	multiarch/qemu-user-static	55.0	172	3	vm_strings	
+863	naibaf7/opendynkvm	55.0	159.0K	324	vm_strings	
+864	wukongdaily/orangepishell	55.0	1.6K	5	vm_strings	
+865	zyvorai/zyvor-h2kvm	55.0	1.3K	8	vm_strings	
+866	rivet-dev/agents	54.5	73.9K	513	binary_ops,vm_strings,hook_bypass	CheckoutLine,MockHostedCheckoutPage,OrganizationCheckoutRoute,_process_sse_event,broadcastProcesses,buildAppSnapshot,buildDefaultSnapshot,buildRegistry
+867	codesandbox/sandpack	54.0	34.8K	372	binary_ops,vm_strings	consoleHook
+868	kendarorg/jllm	54.0	183.2K	1382	hwid_fp,hook_bypass,binary_ops	_dispatch,check_external,test_cannot_delete_root_or_escape,test_open_in_root_after_a_passed_check,test_symlink_escape
+869	revolutionary-games/thrive	53.5	618.3K	2865	binary_ops,registry_probe,hook_bypass	
+870	pranav767/research-notebook	53.0	629	5	vm_strings,disk_bios,proc_window	
+871	0xmiden/miden-vm	52.5	470.2K	1420	hwid_fp,hook_bypass	
+872	abczzy2011-lab/java-debug-lab	52.5	5.5K	34	hook_bypass,disk_bios	check,checkHealth,detectSubject,escapeHtml,normalizeQuery,probeCloud,queryKey
+873	elevateddev/frequency	52.5	5.8K	118	hook_bypass	
+874	ghik/kubernetes-the-harder-way	52.5	1.4K	26	vm_strings,proc_window,disk_bios,brand_strings	
+875	inclusionai/aenvironment	52.5	30.7K	153	hook_bypass	_check_aenv_installed,_make_json_serializable,_patch_get_mcp_client,_refresh_env_artifact,check_env,check_fail_only,check_health,check_inspector_requirements
+876	notabaguette/openwrt-vm	52.5	312	1	vm_strings,disk_bios,file_artifact,vmx_patch,binary_ops	
+877	zer0condition/bustercall	52.5	4.8K	11	mac_oui,binary_ops,anti_debug,disk_bios,proc_window	
+878	bivex/vixmcp.ai.bridge	52.0	1.7K	5	vmx_patch,vm_strings,binary_ops	
+879	strongdm/leash	52.0	59.9K	232	hwid_fp,hook_bypass,binary_ops	DropdownMenuCheckboxItem,PolicyQueryProvider,parsePolicySnapshot,patchPolicies,snapshot_suffix,snapshot_version,useLatestPolicySnapshot,usePatchPoliciesMutation
+880	tao12345666333/ankacloud	52.0	28.1K	75	hook_bypass,binary_ops	_backup_newer_than_disk,_checked_mcp,_checked_skills,_checked_transport_fields,_run_post_tool_use_hooks,_run_pre_tool_use_hooks,_run_user_prompt_hooks,_snapshot
+881	tastyeffectco/sandboxd	51.5	67.0K	410	hwid_fp,binary_ops,hook_bypass	ProcessesCard,fakeResponse
+882	openai/orchard	51.0	31.0K	264	hwid_fp,binary_ops	
+883	sheepdog/sheepdog	50.5	79.8K	196	cpuid_vendor,vm_strings,disk_bios,timing_att,hook_bypass	
+884	aberfray/how-to-make-game-cheats-and-anticheats	50.0	949	7	proc_window	
+885	fatmike-gh/dllinjectiondetector	50.0	838	19	binary_ops,hook_bypass,anti_debug	
+886	hikariknight/quickpassthrough	50.0	2.8K	34	vm_strings,cpuid_vendor,binary_ops	
+887	opencurve/curve	50.0	183.5K	791	binary_ops,timing_att,vm_strings	__get_umount_disk_list
+888	rawerwe/qbcore-jobs	50.0	17.8K	95	hwid_fp	
+889	fr3nky88/handy-hank	49.5	12.2K	129	binary_ops,hook_bypass	_node_check,_probe,_quantization,check,check_hints,check_map,check_read,check_stall
+890	lac-japan/ida_plugin_antidebugseeker	49.5	1.9K	3	gui_tool,vm_strings	check_found,collect_anti_debug_results,detect_anti_debug_functions,load_anti_debug_descriptions,save_anti_debug_results
+891	agentscope-ai/agentscope-runtime	49.0	100.3K	379	hwid_fp,hook_bypass	_add_process_control_endpoints,_add_stream_query_task_endpoint,_auto_detect_entrypoint,_check_host_readiness,_check_kubeconfig_context,_check_kubernetes_api,_cleanup_detached_process,_cleanup_processes
+892	oakboat/hyperce	49.0	260.0K	486	binary_ops,sidt_sgdt	
+893	revsic/antidebugging	49.0	452	5	proc_window,anti_debug	
+894	davidmgaviria/anti-vmware_pseudo-malware	48.5	237	1	mac_oui,vm_strings,file_artifact	systemChecks,userActivityChecks
+895	datawhalechina/deepagents-in-action	48.5	15.2K	39	hwid_fp,hook_bypass	_stop_windows_process_tree,check,damaged_snapshot,test_changed_input_returns_new_total_before_business_check_fails,test_check_returns_latest_result_for_requested_task,test_completed_does_not_override_missing_artifacts,test_credentials_in_model_metadata_withhold_artifacts_and_report_value,test_delivery_gate_checks_each_obligation_even_when_others_pass
+896	hotline1337/equ8_bypass	48.5	634	4	proc_window,hook_bypass,registry_probe	
+897	nocheatplus/nocheatplus	48.0	113.5K	708	hook_bypass,binary_ops	
+898	univention/univention-corporate-server	48.0	60.1K	327	vm_strings,binary_ops	_check,_check_error,_check_network,_check_role,_check_valid,_get_config_registry_info,_patches,_run_hooks
+899	greyhavenhq/greywall	47.5	22.4K	97	hook_bypass	
+900	puppetlabs/vmpooler	47.5	20.6K	58	vmcall_port,hook_bypass,vm_strings	
+901	sim0n/nemesis	47.5	5.5K	128	hook_bypass	
+902	intellabs/kafl	47.0	117	2	vm_strings	
+903	nikv2/anticheatbase	47.0	21.2K	116	hook_bypass,binary_ops,cpuid_vendor	
+904	react-cosmos/react-cosmos	47.0	38.4K	735	binary_ops,hook_bypass	UnserializableValueInput,applyWindowHostnameToRendererUrl,buildPlaygroundQueryString,buildQueryString,buildRendererQueryString,checkExportFile,checkHomeLink,checkState
+905	vstorm-co/pydantic-deepagents	47.0	27.5K	106	hook_bypass,binary_ops	_check_command,_check_provider_status,_detect_fork_test_command,_detect_git_branch,_dispatch_acceptance_widget,_dispatch_fork,_dispatch_fork_config,_dispatch_fork_open_diff
+906	apxaey/handle-hijacking-anti-cheat-bypass	46.5	334	2	anti_debug,hook_bypass,binary_ops,proc_window	
+907	oomph-ac/oomph	46.5	20.6K	165	hook_bypass,binary_ops,registry_probe	
+908	tanvirahmedchowdhury/vm-detector	46.0	335	7	smbios_wmi,vm_strings	
+909	tanvir-chy-ahmed/vm_detector	46.0	335	7	smbios_wmi,vm_strings	
+910	andoma/vmir	45.5	62.7K	1019	cpuid_vendor,hwid_fp,binary_ops,vmcall_port,timing_att,vm_strings	
+911	binklac/bacwindows	45.5	3.1K	30	proc_window,binary_ops,registry_probe,anti_debug,cpuid_vendor	
+912	tyranid/ie11sandboxescapes	45.5	7.7K	61	registry_probe,binary_ops,disk_bios,proc_window,anti_debug	
+913	cksystemsteaching/selfie	45.0	5.1K	33	hook_bypass	_avg_assertions_per_check_sat,_avg_check_sat_per_line,_create_check_sat_per_line_to_solve_time_figure,_monitor_process,assertions_per_check_sat,check,check_compiler,check_model
+914	cultac/cultac	45.0	465.4K	3090	hook_bypass,registry_probe	test_artifact_size_and_file_count_limits,test_artifacts_cannot_follow_links_into_host_or_private_fixtures,test_artifacts_reject_linked_ancestors
+915	m2team/nanabox	45.0	19.7K	49	binary_ops,timing_att,hwid_fp,cpuid_vendor	
+916	rivet-dev/agentos	45.0	132.2K	330	hook_bypass	ProcessEmitWarning,_classCallCheck,afterItemProcessed,appendOutputToProcess,applyProcessSignalStateUpdate,checkBoxedPrimitive,checkError,checkIEEE754
+917	sickcodes/osx-serial-generator	45.0	1.0K	4	vm_strings,mac_oui,smbios_wmi	
+918	uber/fiber	45.0	8.3K	65	binary_ops	Process,_check_closed,_start_process,check_status,current_process,detect_platforms,get_docker_registry_image_name,multiprocess
+919	vaibhav-226/malware-analysis-sandbox	45.0	384	2	vm_strings,file_artifact,anti_debug,hwid_fp,registry_probe	check_evasion,check_suspicious_imports
+920	user23333/hypervisorinjector	45.0	22.9K	15	anti_debug,hook_bypass,binary_ops,rdtsc_probe,proc_window,mac_oui	
+921	flash1-dev/matching-engine-benchmark	44.5	29.4K	107	binary_ops,hook_bypass,cpuid_vendor	query_best_ask,query_best_bid,query_depth_at
+922	thymona/tigoanticheat	44.5	2.4K	10	hook_bypass,registry_probe,smbios_wmi	
+923	sinclairq/hierarchy-eac	44.0	985	11	hook_bypass,binary_ops,mac_oui,cpuid_vendor	
+924	therealdreg/anticuckoo	44.0	9.1K	19	sidt_sgdt,rdtsc_probe,proc_window,cpuid_vendor,vm_strings,vmcall_port	
+925	haoruilee/awesome-agent-native-services	43.0	5.0K	9	binary_ops	check_advertising_disabled,check_built_home,check_built_service_editorials,check_editorial_pages,check_external_links,check_external_url,check_freshness,check_local_links
+926	saumonnet/proxmox-nixos	43.0	2.4K	9	vm_strings	check_changes,check_subprocess,generate_registry,process_package,process_rust_package,process_value,vm_name_exists
+927	afshinm/zerobox	42.5	17.2K	77	hook_bypass	detectMusl,detect_musl,fake_zerobox,kill_process,kill_process_group,new_process_group_kwargs,test_debug_flag,test_detects_glibc_from_ldd_output
+928	csoylu/atlas	42.5	109.0K	485	hook_bypass	check,checkAttachments,checkWire,createWindow,detectContextWindow,fakeAnthropic,fakeBinary,fakeGh
+929	fencesandbox/fence	42.5	46.8K	137	hook_bypass	
+930	mangolise/mango-anti-cheat	42.5	1.3K	19	hook_bypass	
+931	microsoft/linux-vm-tools	42.5	416	5	file_artifact	
+932	dinosn/cve-2026-123890	42.0	1.4K	1	binary_ops,vm_strings	do_probe
+933	getrektboy724/betterxencrypt	42.0	371	1	vm_strings,hook_bypass	
+934	uber-common/metta	42.0	519	9	smbios_wmi,binary_ops	
+935	vasyop/minic-hosting	42.0	44	3	timing_att	_llvm_log10_f32,_llvm_log10_f64,_llvm_trap,check,instantiateArrayBuffer,processData,receiveInstantiatedSource
+936	krispybyte/roprw	41.5	2.4K	24	anti_debug,proc_window,binary_ops,registry_probe,disk_bios	
+937	bromoket/x64dbg_mcp	41.0	14.0K	97	anti_debug,binary_ops,proc_window	registerAntiDebugTools,registerDebugTools,registerPatchTools,registerProcessTools
+938	haxefoundation/neko	41.0	25.6K	67	vm_strings,timing_att,binary_ops	
+939	inoio/agents-sandbox	41.0	324.4K	1185	vm_strings,hook_bypass,hwid_fp,registry_probe	
+940	lingyuanli/multigen	41.0	14.7K	117	binary_ops	_cleanup_registry,_detect_face_with_opencv,_fake_shrink,_query_gpu_memory_mb,_wants_previous_artifacts,check,check_all,check_file_exists
+941	tomascupr/sandstorm	41.0	23.1K	82	binary_ops	_auto_deregister_webhook,_auto_register_webhook,_build_query_request,_cli_webhook_request,_detect_bullet_issues,_disk,_fake_e2b,_make_fake_run_agent_in_sandbox
+942	vfrontde-org/esxi-customizer-ps	41.0	513	1	vm_strings	
+943	lynaghk/vibe	40.5	2.8K	13	disk_bios,mac_oui,file_artifact	
+944	openttd/openttd	40.5	437.2K	1266	anti_debug,cpuid_vendor	check_descriptions,check_mode_enforcement,openWindow,process_args,scan_source_files
+945	almasonyh/troll-crypter-v3	40.0	2.0K	16	gui_tool,binary_ops,anti_debug	
+946	hyperlight-dev/hyperlight-wasm	40.0	13.0K	66	vm_strings,binary_ops	
+947	neverno/clean-hypervorphans	40.0	805	2	vm_strings,registry_probe	
+948	mr-homeless/waldo	40.0	11.5K	46		_check_args_tf,_load_checkpoint_for_ema,detect_kill_sounds,is_main_process,patch_training_script,pretrain_videomae_base_patch16_224,pretrain_videomae_giant_patch14_224,pretrain_videomae_huge_patch16_224
+949	pro-me/pubgprivxcode85	39.5	452	10	hook_bypass,binary_ops	
+950	rogue619z/manual-map-injector	39.5	2.2K	15	binary_ops,proc_window,anti_debug,cpuid_vendor,mac_oui,timing_att	
+951	strivexjun/xantidebug	39.5	3.1K	14	anti_debug,timing_att	
+952	corsinvest/cv4pve-autosnap	39.0	2.0K	18	vm_strings,disk_bios	
+953	newbit1/rootavd	39.0	3.0K	1	vm_strings,disk_bios	
+954	rayane-aboud/tiny_vmm	39.0	611	8	vm_strings	
+955	cleafy/sxkdvm	38.5	40	1	vm_strings,smbios_wmi,file_artifact,proc_window,vmx_patch	
+956	ssageparuders/cheatunitygames	38.5	88.6K	53	gui_tool,hook_bypass,binary_ops,io_backdoor	
+957	bunny-19c/dlssg-30s-manager	38.0	15.6K	75	binary_ops,hook_bypass,disk_bios,hwid_fp,registry_probe,cpuid_vendor	
+958	checkpointsw/showstopper	38.0	568.0K	2858	binary_ops,registry_probe,disk_bios	
+959	jailbreakdotparty/erosion	38.0	9.6K	69	hook_bypass,cpuid_vendor	
+960	basedpill/detectvm	37.5	143	3	vm_strings,registry_probe,brand_strings	
+961	machine-drivers/docker-machine-driver-xhyve	37.5	146.7K	853	hook_bypass,vm_strings,hwid_fp,mac_oui	checkToScrollTOC,check_fill,check_form1,check_form2
+962	wuji66dde/jshook-skill	37.5	24.2K	46	hook_bypass	__hookTimer,batchProcess,createCacheAdapters,detectByAST,detected
+963	dangokyo/qemu_escape	37.0	3.0K	6	vm_strings	
+964	idrissziadi/vagrant-kvm-iac-lab	37.0	95	2	vm_strings	
+965	uraimo/run-on-arch-action	37.0	17.6K	70	vm_strings	YAMLSemanticError,_classCallCheck,checkFlowCollectionEnd,checkFlowCommentSpace,debug,escape,escapeData
+966	utkin-tech/devmachines	37.0	1.6K	24	vm_strings,disk_bios,proc_window	
+967	neilfraser/js-interpreter	36.5	8.2K	9	hook_bypass,binary_ops	_classCallCheck,_classCheckPrivateStaticAccess,_classCheckPrivateStaticFieldDescriptor,_newArrowCheck,checkLVal,deserialize,serialize
+968	segaotava/sphinx	36.5	474	6	vm_strings,proc_window,file_artifact,timing_att	
+969	leaguesandbox/gameserver	35.5	57.5K	647	binary_ops,hook_bypass,cpuid_vendor	
+970	boot2docker/windows-installer	35.0	112	3	vm_strings	
+971	mlive1992/omarchy-sandbox	35.0	184	4	vm_strings,disk_bios	
+972	rawerwe/rw-anticheat	35.0	2.8K	5	hook_bypass	
+973	yihoooong/airliftsilence-ios	35.0	77.5K	189	mac_oui	
+974	eugene1g/agent-safehouse	34.5	21.6K	38	hook_bypass,binary_ops,disk_bios,io_backdoor	
+975	bikini/patchwork	34.0	4.3K	33	binary_ops	_emit_anti_debug,_emit_audit_hook,_emit_frame_check,_escape,_runtime_dispatch_blocks,check_one,check_source,compact_checksum
+976	edison-land/paragravity	34.0	3.7K	15	vm_strings,binary_ops	_make_fake_app,check_origin,handle_tile_windows,test_clean_stale_locks_skips_when_process_is_running,test_stop_kills_whole_process_group
+977	lrq3000/oacs	34.0	39.7K	568	vm_strings,sidt_sgdt,gui_tool,disk_bios,vmx_patch	
+978	ossillate-inc/packj	34.0	141.9K	89	binary_ops,io_backdoor	analyze_install_hooks
+979	trailofbits/claude-code-devcontainer	34.0	1.3K	2	hook_bypass	setup_onboarding_bypass
+980	stefanberger/swtpm	33.5	32.6K	91	vm_strings,timing_att,disk_bios,cpuid_vendor,hyperv_leaf,binary_ops	
+981	alxhnr/libvirt-sandbox-environments	33.0	2.1K	11	vm_strings,disk_bios	
+982	nuwax-ai/nuwax	33.0	8.5K	292	binary_ops,smbios_wmi,hook_bypass,vm_strings,hwid_fp,disk_bios	
+983	aah20/agent-immune-kernel	32.5	884	6	vm_strings,binary_ops,gui_tool	_check_rate_limit,detect_indirect_injection,detect_sybil_cohorts,scan_for_credential_harvesting,test_indirect_prompt_injection_detection
+984	exploitbey/linux-antidebug-nanomites-analysis	32.5	631	8	hook_bypass	
+985	fiyher/driver_callback_bypass_1909	32.5	1.9K	12	binary_ops,proc_window,anti_debug,disk_bios	
+986	jakeajames/multi_path	32.5	13.1K	64	mac_oui,cpuid_vendor,disk_bios	
+987	reinfyteam/zuri	32.5	9.9K	66	hook_bypass	
+988	mdda/deep-learning-workshop	32.0	37.7K	86	vm_strings,binary_ops	deprocess,deprocess_image,preprocess,preprocess_image,preprocess_orig
+989	sginnora/alipay-securityguard-analysis	32.0	7.2K	19	hook_bypass,hwid_fp,cpuid_vendor	
+990	thomasthelen/anti-debugging	32.0	197	6	anti_debug,proc_window	
+991	vu1nt0tal/iot-vulhub	32.0	628	12	vm_strings,hook_bypass,proc_window	
+992	wrr/drop	32.0	20.4K	93	binary_ops,disk_bios	add_query,check_prerequisites,kill_process,run_all_tests_and_checks,test_process_isolation,wait_process_completed
+993	chokepoint/azazel	31.5	1.6K	12	io_backdoor,hook_bypass	
+994	fadouse/bypassetwdirectsyscallshellcodeloader	31.0	455	1	anti_debug,timing_att,hook_bypass	
+995	lukechilds/dockerpi	31.0	97	1	vm_strings,proc_window	
+996	sherkhanz/windows-re-analysis-lab	31.0	192	1	vm_strings,anti_debug,registry_probe,mac_oui,timing_att	
+997	cr4sh/prl_guest_to_host	30.5	993	11	disk_bios,anti_debug,vm_strings	
+998	cmcoffee/gohort	30.5	916.0K	3159	hook_bypass,binary_ops,hwid_fp	
+999	hzqst/vmwarehardenedloader	30.5	2.3K	15	binary_ops,vm_strings,smbios_wmi,hook_bypass	
+1000	ldebug/betashield	30.5	2.2M	11769	hwid_fp,anti_debug	

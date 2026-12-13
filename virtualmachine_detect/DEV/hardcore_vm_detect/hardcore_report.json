@@ -1,0 +1,147 @@
+{
+ "total_processed": 1665,
+ "ok": 1654,
+ "status": {
+  "ok": 1654,
+  "dead": 11
+ },
+ "lines_analyzed": 141046178,
+ "code_bytes": 5266724748,
+ "code_files": 555329,
+ "files": 895438,
+ "download_mb": 6130.4,
+ "analyze_cpu_s": 2443.1,
+ "technique_matrix": {
+  "vm_strings": 242243,
+  "disk_bios": 53068,
+  "gui_tool": 41470,
+  "cpuid_vendor": 25253,
+  "hook_bypass": 17005,
+  "vmcall_port": 16584,
+  "binary_ops": 15165,
+  "hwid_fp": 12864,
+  "vmx_patch": 10218,
+  "file_artifact": 9524,
+  "smbios_wmi": 6441,
+  "anti_debug": 6168,
+  "brand_strings": 4998,
+  "sidt_sgdt": 4253,
+  "mac_oui": 3999,
+  "proc_window": 3968,
+  "timing_att": 2718,
+  "rdtsc_probe": 2260,
+  "registry_probe": 2250,
+  "io_backdoor": 911,
+  "hyperv_leaf": 160
+ },
+ "technique_repos": {
+  "binary_ops": 510,
+  "hook_bypass": 695,
+  "vm_strings": 782,
+  "smbios_wmi": 251,
+  "disk_bios": 477,
+  "mac_oui": 255,
+  "registry_probe": 197,
+  "brand_strings": 183,
+  "cpuid_vendor": 331,
+  "anti_debug": 197,
+  "timing_att": 224,
+  "gui_tool": 48,
+  "proc_window": 356,
+  "hwid_fp": 350,
+  "rdtsc_probe": 141,
+  "file_artifact": 263,
+  "vmcall_port": 168,
+  "io_backdoor": 53,
+  "hyperv_leaf": 49,
+  "sidt_sgdt": 139,
+  "vmx_patch": 174
+ },
+ "top_deps": [
+  "@types/node",
+  "@types/react",
+  "@types/react-dom",
+  "typescript",
+  "ast",
+  "fcntl",
+  "authors",
+  "errno",
+  "@vitejs/plugin-react",
+  "dev",
+  "requests",
+  "react",
+  "eslint",
+  "react-dom",
+  "dotenv",
+  "pil",
+  "@eslint/js",
+  "ipaddress",
+  "shlex",
+  "fastapi",
+  "@playwright/test",
+  "cryptography",
+  "difflib",
+  "click",
+  "numpy",
+  "hmac",
+  "esbuild",
+  "clsx",
+  "fnmatch",
+  "stat"
+ ],
+ "langs": {
+  "c": 118265,
+  "go": 92755,
+  "js": 51631,
+  "ts": 48338,
+  "py": 46388,
+  "rs": 44611,
+  "cpp": 39186,
+  "java": 32072,
+  "cs": 21052,
+  "sh": 16009
+ },
+ "top10_repos": [
+  [
+   "km851/amd-svm-hv",
+   792.5
+  ],
+  [
+   "hyperdbg/hyperdbg",
+   790.5
+  ],
+  [
+   "cutecatsandvirtualmachines/sklib",
+   747.0
+  ],
+  [
+   "nodirumurkulov/sandbox-artifact-detector",
+   718.5
+  ],
+  [
+   "ayoubfaouzi/al-khaser",
+   707.5
+  ],
+  [
+   "at0m-b0mb/vmware-hidden-mode",
+   686.0
+  ],
+  [
+   "xhscfq/unrealvtdbg",
+   631.0
+  ],
+  [
+   "weltling/virtio-villain",
+   607.5
+  ],
+  [
+   "notrequiem/vmaware",
+   596.0
+  ],
+  [
+   "wesmar/wsa-next",
+   582.5
+  ]
+ ],
+ "snippets_kept": 2028
+}
