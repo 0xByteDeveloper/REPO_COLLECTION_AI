@@ -1,14 +1,14 @@
 # Checkpoint Zinciri — En Son Kim?
-Üretim: 2026-12-10 22:22:39
+Üretim: 2026-12-13 10:33:50
 
 | Alan | Değer |
 |---|---|
-| **En son checkpoint** | **checkpoint15** |
-| Birikimli taranan | 27244 / 187.533 (%14.5) |
-| Kalan repo | 156678 |
-| Aktif part | batch-17 (2000 girdi işlendi) |
-| Sıradaki part | batch-18 |
-| Sıradaki repo | `d3ckx1/VIP-bypass` |
+| **En son checkpoint** | **checkpoint33** |
+| Birikimli taranan | 34188 / 187.533 (%18.2) |
+| Kalan repo | 148618 |
+| Aktif part | batch-21 (2000 girdi işlendi) |
+| Sıradaki part | batch-22 |
+| Sıradaki repo | `fadhilmayati/nexusrt` |
 
 Her 10 dakikada bir yeni checkpointN klasörü + zip atılır:
 zip = DEV C++ kaynak kodu + PROGRESS.md + kalan_repolar.txt.
