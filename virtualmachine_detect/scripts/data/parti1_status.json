@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 36000, "processed_new": 2000, "errors": 8, "repos_with_findings": 779, "done_total": 36000, "kept_bytes": 4248997, "keep_budget": 3443756236, "last_repo": "oldccat66/my-packer", "ts": 1797142658.135919}
+{"parti": 1, "selected": 38000, "processed_new": 136, "errors": 0, "repos_with_findings": 52, "done_total": 36136, "kept_bytes": 0, "keep_budget": 3412367769, "last_repo": "salt-labs/docs", "ts": 1797142929.7055502}
