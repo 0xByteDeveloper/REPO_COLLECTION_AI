@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 36000, "processed_new": 1303, "errors": 5, "repos_with_findings": 465, "done_total": 35303, "kept_bytes": 2747117, "keep_budget": 3443756236, "last_repo": "jvillavi/vmware17-ubuntu24.04", "ts": 1797141465.9258258}
+{"parti": 1, "selected": 36000, "processed_new": 1656, "errors": 5, "repos_with_findings": 620, "done_total": 35656, "kept_bytes": 3094795, "keep_budget": 3443756236, "last_repo": "tranductrinh/k8s", "ts": 1797142071.2770529}
