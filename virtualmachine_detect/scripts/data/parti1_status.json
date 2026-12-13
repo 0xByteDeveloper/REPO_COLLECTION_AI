@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 36000, "processed_new": 49, "errors": 0, "repos_with_findings": 2, "done_total": 34049, "kept_bytes": 0, "keep_budget": 3443756236, "last_repo": "Zshuai-zhou/-", "ts": 1797139453.9000354}
+{"parti": 1, "selected": 36000, "processed_new": 175, "errors": 1, "repos_with_findings": 15, "done_total": 34175, "kept_bytes": 0, "keep_budget": 3443756236, "last_repo": "YanFei-L/L_URL-Detection", "ts": 1797139652.709374}
