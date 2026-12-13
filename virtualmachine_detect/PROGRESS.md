@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 04:47:12)
+## Şu anki durum  (güncelleme: 2026-12-13 04:57:17)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 32697 / 60.676 |
+| İşlenen repo | 33079 / 60.676 |
 | Seçim penceresi | 34000 (bu zincir koşusu) |
-| Bulgulu repo | 12891 |
+| Bulgulu repo | 12946 |
 | Hata (boş/silinmiş) | 3 |
-| Korunan kaynak | 78.0 MB (%80 disk kuralı) |
+| Korunan kaynak | 79.8 MB (%80 disk kuralı) |
 | DEV metrik motoru | 483 |
-| Son repo | Kartik-7813/ai-cheating-detection |
-| Son koşu zamanı | 2026-12-13 04:47:10 |
+| Son repo | noahfarshad/spp-esxi-vib-extractor |
+| Son koşu zamanı | 2026-12-13 04:57:15 |
 
 ## Zincir
 
