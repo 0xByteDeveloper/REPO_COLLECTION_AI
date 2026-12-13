@@ -120,8 +120,11 @@ jobs:
           Get-Content shellprov_out.txt | ForEach-Object { Write-Host $_ }
           # Kanıt satırı: komut-seviyesi koşum (Nt* sırası + UTF-16 + özgün dönüş)
           $ok = Select-String -Path shellprov_out.txt -Pattern "KABUK KOSUM PROVASI KANIT" -SimpleMatch
-          if ($code -eq 0 -and $ok) {
+          # D12: çoklu-değer BIOS pili — tek uyanış 5 değer 7 syscall
+          $okMulti = Select-String -Path shellprov_out.txt -Pattern "COKLU DEGER KABUK KANITI" -SimpleMatch
+          if ($code -eq 0 -and $ok -and $okMulti) {
             Write-Host "D11-a KANIT: katman-3 kabugu komut-seviyesinde kosuldu (vekil senaryosu)"
+            Write-Host "D12 KANIT: BIOS pili tek uyanista 5 degerle kosuldu (7 syscall)"
             exit 0
           }
           Write-Host "Kabuk kosum provasi beklenen kaniti uretemedi"
