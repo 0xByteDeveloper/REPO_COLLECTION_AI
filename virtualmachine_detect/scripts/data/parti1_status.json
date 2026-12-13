@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 32000, "processed_new": 1945, "errors": 5, "repos_with_findings": 761, "done_total": 31945, "kept_bytes": 3842599, "keep_budget": 3489126809, "last_repo": "vm-ec/vm-accelerator-app-diagnosis-bot", "ts": 1797136021.77274}
+{"parti": 1, "selected": 32000, "processed_new": 2000, "errors": 6, "repos_with_findings": 780, "done_total": 32000, "kept_bytes": 3945824, "keep_budget": 3489126809, "last_repo": "amoffatt/sandbox-cmd", "ts": 1797136105.8113503}
