@@ -16,7 +16,10 @@
 #include "mapper/mapper.h"
 #include "emulate/emulator.h"
 #include "sim/process.h"
+#include "sim/ntkern.h"
 #include "core/log.h"
+
+#include <unicorn/x86.h>
 
 #include <cstdio>
 #include <cstring>
@@ -344,6 +347,8 @@ int main(int argc, char** argv) {
 "  funcs [n]             FONKSIYON TABLOSU: pdbless cagri-hedef taramasi + export\n"
 "  sym <addr>             en yakin sembol cozumu (name+off)\n"
 "  pdb <file.pdb>         D11-b: GERCEK PDB sembolleri (PDBX tasinmasi)\n"
+"  vmtoolsd [fail]        D11-a: kabuk canli-VM kosumu — vmtoolsd vekilinde,\n"
+"                         Unicorn TAM-ISA + NT syscall cekirdegi + sanal kovan\n"
 "  bt [n=12]              koşu-sonrasi yigin backtrace (donus adresleri)\n"
 "  apilog [n]             shim API cagri gunlugu (caller sembolleriyle)\n"
 "  proc                  Faz 3: tam K0-K10 process benzetimi (rapor)\n"
@@ -575,6 +580,116 @@ int main(int argc, char** argv) {
             Log("  fonksiyon (S_GPROC32)=%zu  public (S_PUB32)=%zu\n",
                 g_pdb->FuncCount(), g_pdb->PubCount());
             Log("  simdi: sym <addr> gercek adlarla cozer; funcs listesi P=kaynak\n");
+        }
+
+        else if (cmd == "vmtoolsd") {
+            // D11-a: kabuğun CANLI-VM koşumu — vmtoolsd vekilinde, Unicorn TAM-ISA
+            // (mini-x64 yorumlayıcı değil: gerçek emülatör + gerçek NT syscall ABI)
+            if (!g_s.pe) { LogErr("once load pe/05_vmtoolsd.exe (vekil PE)"); continue; }
+            if (g_s.arch != Arch::X86_64) { LogErr("vmtoolsd senaryosu x64 gerektirir"); continue; }
+            const bool failPath = (t.size() > 1 && t[1] == "fail");
+            // ---- 1) NT çekirdeği + kabuk (SSN'ler yaşıt çözümü — provada Win10-1909)
+            NtKern nk;
+            nk.openFails = failPath;                       // 'fail': NtOpenKey 0xC0000034
+            const std::string kPath = "\\Registry\\Machine\\HARDWARE\\DESCRIPTION\\System\\BIOS";
+            const std::string kName = "SystemBiosVersion";
+            const std::string kData = "Dell Inc.";
+            auto shell = ntkern_build_regshell(nk.ssnOpenKey, nk.ssnSetValueKey,
+                                               nk.ssnClose, kPath, kName, kData);
+            // kovan başlangıcı: VM-bulaşmış BIOS değeri (gmeasure 'before' ölçümü)
+            nk.hive.push_back({kPath, kName, 1 /*REG_SZ*/, "VMware Virtual BIOS"});
+            Log("  kabuk: %zu bayt (NtOpenKey→NtSetValueKey→NtClose + ret; RIP-göreli veri)\n",
+                shell.size());
+            // ---- 2) mağara: ilk çalıştırılabilir bölümün sonu (vmxgate PTE-Exec bölgesi)
+            const SectionInfo* text = nullptr;
+            for (auto& s : g_s.pe->Sections()) if (s.executable) { text = &s; break; }
+            if (!text) { LogErr("calistirilabilir bolum yok"); continue; }
+            const u64 caveVa = text->va + text->vsize - 0x200;
+            if (text->vsize < 0x400 || shell.size() > 0x200) {
+                LogErr("bolum kucuk — mağara sınaması imkansız"); continue;
+            }
+            // ---- 3) emülatör + kabuğu mağaraya yaz (PTE Exec: .text zaten çalıştırılabilir)
+            if (!g_s.emu) {
+                g_s.emu = new Emulator();
+                EmuConfig cfg;
+                cfg.traceEnabled = false;
+                if (!g_s.emu->Setup(*g_s.pe, g_s.img, g_s.mapRep, g_s.arch, cfg) ||
+                    !g_s.emu->Ok()) {
+                    LogErr("emulator kurulamadi"); delete g_s.emu; g_s.emu = nullptr; continue;
+                }
+            }
+            Emulator& emu = *g_s.emu;
+            if (!emu.WriteMem(caveVa, shell.data(), shell.size())) {
+                LogErr("magaraya yazilamadi"); continue;
+            }
+            Log("  magara: 0x%llx (.text sonu; kabuk enjekte edildi — PTE Exec dogrulanmis)\n",
+                (unsigned long long)caveVa);
+            // ---- 4) KTRAP durumu: RIP=mağara, [rsp]=özgün çağıran, [rsp+8]=bitiş;
+            //      rbx/rbp callee-saved mühürleri (parite: (rsp&0xF)==8)
+            const u64 origCaller = g_s.pe->EntryPoint() + 0x40;   // vekil hizmet döngüsü
+            const u64 rsp0 = emu.Config().stackTop - 0x1008;
+            const u64 magic = emu.MagicPage();
+            const u64 RBX0 = 0xDEAD0001ull, RBP0 = 0xDEAD0002ull;
+            emu.SetReg(UC_X86_REG_RSP, rsp0);
+            emu.SetReg(UC_X86_REG_RBX, RBX0);
+            emu.SetReg(UC_X86_REG_RBP, RBP0);
+            emu.WriteMem(rsp0, (const u8*)&origCaller, 8);
+            emu.WriteMem(rsp0 + 8, (const u8*)&magic, 8);
+            // ---- 5) syscall tuzağı (0F 05) + koşum
+            ntkern_install(emu, nk);
+            Log("  KTRAP: RIP=magara RSP=0x%llx [rsp]=cagiran 0x%llx — vmtoolsd thread'i uyandi\n",
+                (unsigned long long)rsp0, (unsigned long long)origCaller);
+            const bool okRun = emu.RunCont(caveVa, 0, 200000);
+            // ---- 6) kanıt çıktısı: çağrı izi + NTSTATUS + kovan + yığın yazmaçları
+            for (size_t i = 0; i < nk.calls.size() && i < 8; ++i) {
+                const NtKern::Call& c = nk.calls[i];
+                Log("  [%zu] %-14s yol=%s deger=%s veri=%s status=%llX\n",
+                    i + 1, c.name.c_str(), c.key.c_str(), c.value.c_str(),
+                    c.data.c_str(), (unsigned long long)c.status);
+            }
+            const auto regs = emu.DumpRegs();
+            const bool calleeOk = (regs.rbx == RBX0 && regs.rbp == RBP0);
+            const bool retOk = (regs.rip == magic);          // özgün çağıran→bitiş
+            const bool parityOk = (regs.rsp == rsp0 + 16);   // 2×ret (kabuk+çağıran)
+            const NtKern::HiveValue* hv = nk.hiveFind(kPath, kName);
+            const std::string before = "VMware Virtual BIOS";
+            const std::string after = hv ? hv->data : "(yok)";
+            const bool vmBefore = ntkern_output_has_vm_pattern(before);
+            const bool vmAfter = ntkern_output_has_vm_pattern(after);
+            Log("  kovan: %s: '%s' (VM izi: %s) → '%s' (VM izi: %s)\n", kName.c_str(),
+                before.c_str(), vmBefore ? "KALDI" : "GECTI",
+                after.c_str(), vmAfter ? "KALDI" : "GECTI");
+            Log("  donus: rip=0x%llx (bitis)  parite=%d  rbx/rbp korunum=%d  syscall=%d\n",
+                (unsigned long long)regs.rip, parityOk ? 1 : 0, calleeOk ? 1 : 0,
+                nk.nSyscall);
+            Log("  koşum: %s | PC=0x%llx\n", okRun ? "bitti" : "kesildi",
+                (unsigned long long)emu.CurrentPc());
+            // ---- 7) kanıt satırı (CI greps)
+            if (!failPath) {
+                const bool ok = okRun && emu.Finished() && nk.nSyscall == 3 &&
+                    nk.calls.size() == 3 && retOk && parityOk && calleeOk &&
+                    nk.calls[0].key == kPath && nk.calls[1].value == kName &&
+                    nk.calls[1].data == kData && after == kData && !vmAfter;
+                if (ok) {
+                    LogLine(LogColor::Green,
+                        "VMTOOLS VEKIL KOSUM KANITI: kabuk TAM-ISA emulatörde (Unicorn) "
+                        "vmtoolsd vekili içinde koştu — NtOpenKey→NtSetValueKey→NtClose "
+                        "syscall ABI + UTF-16 + ozgun donus + yigin paritesi + kovan Dell Inc.\n");
+                } else {
+                    LogErr("koşum kanıtı eksik (koşul listesine bak)");
+                }
+            } else {
+                const bool ok = okRun && emu.Finished() && nk.nSyscall == 1 &&
+                    nk.calls.size() == 1 && retOk && parityOk && calleeOk;
+                if (ok) {
+                    LogLine(LogColor::Green,
+                        "VMTOOLS VEKIL HATA YOLU KANITI: NtOpenKey 0xC0000034 → js guvenlik "
+                        "dali → temiz cikis (ozgun donus + parite + korunum)\n");
+                } else {
+                    LogErr("hata yolu kanıtı eksik");
+                }
+            }
+            emu.onInsn = nullptr;    // tuzak kapalı — sonraki komutlar temiz
         }
 
         else if (cmd == "bt") {

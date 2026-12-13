@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 26000, "processed_new": 2000, "errors": 5, "repos_with_findings": 1028, "done_total": 26000, "kept_bytes": 10424019, "keep_budget": 3596196249, "last_repo": "huanlin-labs/dsh-isolation-gate", "ts": 1796924744.8388958}
+{"parti": 1, "selected": 28000, "processed_new": 331, "errors": 1, "repos_with_findings": 153, "done_total": 26331, "kept_bytes": 208633, "keep_budget": 3572809728, "last_repo": "UVP-Tools/UVP-Tools", "ts": 1797126347.3451443}
