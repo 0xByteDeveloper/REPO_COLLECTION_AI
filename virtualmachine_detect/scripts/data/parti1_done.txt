@@ -29079,3 +29079,15 @@ Icinga/icinga-powershell-hyperv
 zaceno/vite-plugin-hyperapp
 martin-zh/Get-HyperVReport
 xenserver/xenserver-samples
+Bhai4You/Xenmux
+Xon/XenForo2-WarningImprovements
+Xon/XenForo2-ReportImprovements
+DustyArmstrong/xen-orchestra-arm
+xenharmonic-devs/xen-midi
+Zallom/ShareXenJS
+leonsxia/XEngine
+NolanMilian/ronivayx
+AzureDevs/XenKit
+Xanthorox/Xencode-DDOS
+IzomSoftware/XenonCord
+Dinico414/XenonLauncher

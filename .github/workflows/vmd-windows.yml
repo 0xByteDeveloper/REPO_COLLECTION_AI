@@ -33,8 +33,14 @@ jobs:
       - name: vmd_scan çıktısı (kanıt)
         if: always()
         run: |
-          .\build\vmd_scan.exe
+          .\build\vmd_scan.exe > scan_out.txt
           $code = $LASTEXITCODE
+          Get-Content scan_out.txt | Select-Object -First 1 | ForEach-Object { Write-Host $_ }
+          # D13: motor >= 250 metrik (al-khaser x5 hedefi — imza-metrik yükseltmesi)
+          $first = (Get-Content scan_out.txt | Select-Object -First 1)
+          $n = if ($first -match "(\d+) metrik") { [int]$Matches[1] } else { 0 }
+          if ($n -ge 250) { Write-Host "D13 KANIT: motor $n metrik — al-khaser x5 hedefi asildi" }
+          else { Write-Host "D13 EKSIK: motor $n metrik (< 250)"; exit 1 }
           # 0 = temiz, 2 = bilinçli VM kararı (duvar) — ikisi de başarılı doğrulama;
           # CI koşucunun kendisi Azure VM olduğundan 2 tipik sonuçtur.
           if ($code -eq 0 -or $code -eq 2) { Write-Host "vmd_scan kararı: $code (başarılı)"; exit 0 }
