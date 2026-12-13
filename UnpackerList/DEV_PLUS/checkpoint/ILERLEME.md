@@ -1,7 +1,7 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **13.12.2026 15:18:07** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `367cc98`
+> Otomatik üretim: **13.12.2026 15:28:13** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `50741cf`
 
 ## Durum Özeti
 
@@ -92,22 +92,22 @@ tek süreç 24 worker, `c0bd767` uyarlaması + `263fa3e` canlı-hata yaması —
 | Metrik | Değer |
 |---|---|
 | Kalan havuz | 43.806 |
-| İşlenen | **18.325** (%41.8) |
-| Canlı (ok+partial) | 18.076 · ölü 249 |
-| Analiz satır | **334.607.077** |
+| İşlenen | **25.080** (%57.3) |
+| Canlı (ok+partial) | 24.771 · ölü 309 |
+| Analiz satır | **445.118.894** |
 | Durum | KOŞUYOR 🔄 |
-| Son ölçüm satırı | `[gh_hardcore] 18.1K/43.7K (10.0 repo/sn · 20.7 MB/sn) · satır 331.3M · kod 13.4K MB · dead 246 partial 0 err 0 · snippet 20000 · ETA 42m30s` |
+| Son ölçüm satırı | `[gh_hardcore] 24.9K/43.7K (10.3 repo/sn · 20.3 MB/sn) · satır 440.1M · kod 17.8K MB · dead 307 partial 0 err 0 · snippet 20000 · ETA 30m13s` |
 
 Son taranan repolar:
 
 | Repo | Durum | Satır |
 |---|---|---|
-| chamika-pentest/PortSwigger-Unprotected-Admin-Functionality | ok | 0 |
-| chamika-pentest/unprotected-admin-functionality-lab | ok | 0 |
-| chanalon/WxAppUnpacker-1 | ok | 1.914 |
-| chanalon/wxappUnpacker | ok | 1.856 |
-| chandapsarpathan/Packer_unpacker | ok | 658 |
-| chaitanyajagtap25/File-Packer-Unpacker- | ok | 814 |
+| iampaulc/fujifilm-x-m1-firmware-tools | ok | 129.778 |
+| iampaulc/fujifilm-x-s10-firmware-tools | ok | 0 |
+| iampaulc/fujifilm-x-h2-firmware-tools | ok | 112.796 |
+| iampaulc/fujifilm-x-m5-firmware-tools | ok | 169.736 |
+| iampaulc/fujifilm-x-pro2-firmware-tools | ok | 0 |
+| iampaulc/fujifilm-x-h2s-firmware-tools | ok | 73.360 |
 
 **28 teknik ailesi** düz literal SIMD taramasıyla sayılıyor (VMP/Themida imzaları, OEP/IAT,
 PE meta, entropy, ConfuserEx/.NET, dex dump, PyInstaller/pyc, asar/bytenode, JS deobf,
