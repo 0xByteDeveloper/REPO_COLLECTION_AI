@@ -1,20 +1,20 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **11.12.2026 11:05:00** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `8292cad`
+> Otomatik üretim: **13.12.2026 14:47:50** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `8d3b5db`
 
 ## Durum Özeti
 
 | Metrik | Değer |
 |---|---|
 | Toplam repo (manifest) | **70.864** |
-| Taranan (done) | **26.929** (%38.0) |
-| Bekleyen (pending) | 43.613 |
-| Başarısız (dl/tar) | 280 |
-| Taranan satır (sinyal) | **6.222.375.646** |
-| Taranan dosya | 35.863.435 |
+| Taranan (done) | **27.015** (%38.1) |
+| Bekleyen (pending) | 43.513 |
+| Başarısız (dl/tar) | 294 |
+| Taranan satır (sinyal) | **6.237.949.297** |
+| Taranan dosya | 35.925.566 |
 | Şu an koşan part | **P07** |
-| Son dalga | `[P07] dalga 24: inen=97/100 (dl:23s ex:16s tara:106s) | part-toplam: done=2373 empty=2 fail=25 | 2756s` |
+| Son dalga | `[P07] dalga 25: inen=94/100 (dl:20s ex:23s tara:386s) | part-toplam: done=2459 empty=2 fail=39 | 3186s` |
 
 ## Part Tablosu (P01–P17)
 
@@ -26,7 +26,7 @@
 | P04 | 5293 | 0 | 2.478.089.049 | TAMAM ✅ |
 | P05 | 4522 | 0 | 424.106.010 | TAMAM ✅ |
 | P06 | 3041 | 0 | 357.462.874 | TAMAM ✅ |
-| P07 | 2373 | 233 | 344.807.248 | KOŞUYOR 🔄 |
+| P07 | 2459 | 133 | 360.380.899 | KOŞUYOR 🔄 |
 | P08 | 0 | 4712 | 0 | sırada ⏳ |
 | P09 | 0 | 4709 | 0 | sırada ⏳ |
 | P10 | 0 | 5194 | 0 | sırada ⏳ |
@@ -42,14 +42,14 @@
 
 | Part | Repo | Kategori | Satır |
 |---|---|---|---|
-| P07 | Promastergame/mega-analyzer | DRX | 1.613.560 |
-| P07 | iKeramat/apktool-apksigner | DRX | 52 |
-| P07 | Darlynuct/App-desarmada-con-APKTool | DRX | 3 |
-| P07 | kyrb2000/Apktool | DRX | 9.384 |
-| P07 | zenyoshi8/APKTool | DRX | 36 |
-| P07 | Asyoulike13/apktool | DRX | 23.101 |
-| P07 | cihuuy/Apktool | DRX | 15 |
-| P07 | Byt3Gu4rd14n5/Apktool | DRX | 20.505 |
+| P07 | albertolicea00/todus-src-reversed | DRX | 579.849 |
+| P07 | WaleedHaider/apktool | DRX | 2.762 |
+| P07 | krija/apktool | DRX | 2.762 |
+| P07 | CupcakeCode/apktool | DRX | 2.762 |
+| P07 | zwdayy/apktool | DRX | 3 |
+| P07 | xxeviljesusxx/apktool | DRX | 2.762 |
+| P07 | pasdo21/apktool | DRX | 2.762 |
+| P07 | ixiaoguo/apktool | DRX | 16.013 |
 
 ## Kategori Bazlı Tarama (done repo)
 
@@ -60,7 +60,7 @@
 | CFX | 2504 |
 | D4 | 10584 |
 | DET | 88 |
-| DRX | 4950 |
+| DRX | 5036 |
 | EAZ | 48 |
 | EMU | 1638 |
 | ENG | 70 |
@@ -82,6 +82,37 @@
 - **FP disiplini** — her imza 12 temiz ikilide otomatik elenir → 0 FP hedefi
 
 Part tamamlandıkça `aggregate.py + generate_sweep.py` yeni imzaları motora otomatik işler ve yeniden derler (watcher).
+
+## HARDCORE_EAT Motoru — gh_hardcore.py MOD-14 (kalan havuz koşusu)
+
+Kalan DEEP havuzu (`kalan_pool.txt`): godmod2 pipeline'ının 27.015'ten sonra işleyemediği
+**43.806 repo** GithubEater HARDCORE_EAT motoruyla taranıyor (codeload akışı, 0 API puanı,
+tek süreç 24 worker, `c0bd767` uyarlaması + `263fa3e` canlı-hata yaması — kanıt AI_TOOLS'ta).
+
+| Metrik | Değer |
+|---|---|
+| Kalan havuz | 43.806 |
+| İşlenen | **145** (%0.3) |
+| Canlı (ok+partial) | 143 · ölü 2 |
+| Analiz satır | **1.632.655** |
+| Durum | KOŞUYOR 🔄 |
+| Son ölçüm satırı | `—` |
+
+Son taranan repolar:
+
+| Repo | Durum | Satır |
+|---|---|---|
+| 0xSHAK1B/pycdc | ok | 13.738 |
+| 0xJs/ProcessHollowing_MimiKatz | ok | 13.601 |
+| 0xYurii/python-decompiler-bot | ok | 713 |
+| 0xTeam/ConfuserEX-GUI-Custom | ok | 0 |
+| 0xXxyu/wxappUnpacker | ok | 1.289 |
+| 0xTas/0xidiz3r | ok | 850 |
+
+**28 teknik ailesi** düz literal SIMD taramasıyla sayılıyor (VMP/Themida imzaları, OEP/IAT,
+PE meta, entropy, ConfuserEx/.NET, dex dump, PyInstaller/pyc, asar/bytenode, JS deobf,
+wxapkg, kurulum, firmware, oyun motoru, kripto) — sonuçta GODMOD_LAB sentezi +
+ALGORİTMA_KATALOGU + atıflı kod hasadı DEV_PLUS'a otomatik işlenir (finisher_devplus.sh).
 
 ## Süreklilik
 
