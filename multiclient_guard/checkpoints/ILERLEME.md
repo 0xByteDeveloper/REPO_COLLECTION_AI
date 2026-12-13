@@ -1,9 +1,9 @@
 # Checkpoint Zinciri — En Son Kim?
-Üretim: 2026-12-13 12:56:24
+Üretim: 2026-12-13 13:06:35
 
 | Alan | Değer |
 |---|---|
-| **En son checkpoint** | **checkpoint47** |
+| **En son checkpoint** | **checkpoint48** |
 | Birikimli taranan | 34188 / 187.533 (%18.2) |
 | Kalan repo | 148618 |
 | Aktif part | batch-21 (2000 girdi işlendi) |
