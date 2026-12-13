@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 30000, "processed_new": 115, "errors": 2, "repos_with_findings": 51, "done_total": 28115, "kept_bytes": 0, "keep_budget": 3525391155, "last_repo": "lukasruff/CVDD-PyTorch", "ts": 1797129519.9890215}
+{"parti": 1, "selected": 30000, "processed_new": 211, "errors": 2, "repos_with_findings": 91, "done_total": 28211, "kept_bytes": 135977, "keep_budget": 3525391155, "last_repo": "ythecombinator/workshop-react-internals-and-advanced-performance-patterns", "ts": 1797129695.3635292}

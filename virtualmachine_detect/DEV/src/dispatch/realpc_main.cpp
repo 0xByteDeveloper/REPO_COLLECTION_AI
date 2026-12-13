@@ -564,7 +564,7 @@ int realpc_main(int argc, char** argv) {
         return cmd_rampatch(vmx, vmem);
     }
     if (!std::strcmp(cmd, "biosbattery")) {
-        const char* proc = t.size() > 1 ? t[1].c_str() : nullptr;
+        const char* proc = (argc >= 3) ? argv[2] : nullptr;
         return cmd_biosbattery(proc);
     }
     if (!std::strcmp(cmd, "guestfix")) {
