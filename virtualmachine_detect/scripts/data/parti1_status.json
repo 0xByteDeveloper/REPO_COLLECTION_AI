@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 34000, "processed_new": 1456, "errors": 5, "repos_with_findings": 289, "done_total": 33456, "kept_bytes": 3616128, "keep_budget": 3466398924, "last_repo": "tech-faraz/PyForge", "ts": 1797138442.3457854}
+{"parti": 1, "selected": 34000, "processed_new": 1824, "errors": 11, "repos_with_findings": 555, "done_total": 33824, "kept_bytes": 4582110, "keep_budget": 3466398924, "last_repo": "ImmrBhattarai/cloud-migration-spot", "ts": 1797139045.814994}

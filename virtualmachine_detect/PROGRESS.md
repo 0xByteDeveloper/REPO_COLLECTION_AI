@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 05:07:21)
+## Şu anki durum  (güncelleme: 2026-12-13 05:17:27)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 33454 / 60.676 |
+| İşlenen repo | 33824 / 60.676 |
 | Seçim penceresi | 34000 (bu zincir koşusu) |
-| Bulgulu repo | 13075 |
-| Hata (boş/silinmiş) | 5 |
-| Korunan kaynak | 80.9 MB (%80 disk kuralı) |
+| Bulgulu repo | 13341 |
+| Hata (boş/silinmiş) | 11 |
+| Korunan kaynak | 81.9 MB (%80 disk kuralı) |
 | DEV metrik motoru | 483 |
-| Son repo | SebastianBathrick/Chow.Old |
-| Son koşu zamanı | 2026-12-13 05:07:19 |
+| Son repo | ImmrBhattarai/cloud-migration-spot |
+| Son koşu zamanı | 2026-12-13 05:17:25 |
 
 ## Zincir
 
