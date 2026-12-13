@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 30000, "processed_new": 1776, "errors": 5, "repos_with_findings": 815, "done_total": 29776, "kept_bytes": 4005155, "keep_budget": 3525391155, "last_repo": "Nirusu/how-to-setup-a-honeypot", "ts": 1797132394.8108773}
+{"parti": 1, "selected": 30000, "processed_new": 2000, "errors": 5, "repos_with_findings": 933, "done_total": 30000, "kept_bytes": 4788647, "keep_budget": 3525391155, "last_repo": "ligoj/plugin-vm", "ts": 1797132756.73345}
