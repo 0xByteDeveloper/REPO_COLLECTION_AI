@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 2000, "errors": 14, "repos_with_findings": 912, "done_total": 28000, "kept_bytes": 5883170, "keep_budget": 3572809728, "last_repo": "block65/pontoon", "ts": 1797129278.8009305}
+{"parti": 1, "selected": 30000, "processed_new": 17, "errors": 0, "repos_with_findings": 16, "done_total": 28017, "kept_bytes": 0, "keep_budget": 3525391155, "last_repo": "Windy-Studio-Dev/EasyDroid", "ts": 1797129370.295962}
