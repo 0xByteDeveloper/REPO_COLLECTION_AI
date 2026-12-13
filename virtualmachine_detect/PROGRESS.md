@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 02:36:10)
+## Şu anki durum  (güncelleme: 2026-12-13 02:46:15)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 28016 / 60.676 |
+| İşlenen repo | 28384 / 60.676 |
 | Seçim penceresi | 30000 (bu zincir koşusu) |
-| Bulgulu repo | 11088 |
-| Hata (boş/silinmiş) | 0 |
-| Korunan kaynak | 68.6 MB (%80 disk kuralı) |
+| Bulgulu repo | 11242 |
+| Hata (boş/silinmiş) | 2 |
+| Korunan kaynak | 68.7 MB (%80 disk kuralı) |
 | DEV metrik motoru | 443 |
-| Son repo | scristobal/c-in-rust-riscv-qemu |
-| Son koşu zamanı | 2026-12-13 02:36:08 |
+| Son repo | rustymagnet3000/ios_debugger_challenge |
+| Son koşu zamanı | 2026-12-13 02:46:12 |
 
 ## Zincir
 

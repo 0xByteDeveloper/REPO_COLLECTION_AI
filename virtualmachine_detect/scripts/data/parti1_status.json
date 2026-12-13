@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 30000, "processed_new": 211, "errors": 2, "repos_with_findings": 91, "done_total": 28211, "kept_bytes": 135977, "keep_budget": 3525391155, "last_repo": "ythecombinator/workshop-react-internals-and-advanced-performance-patterns", "ts": 1797129695.3635292}
+{"parti": 1, "selected": 30000, "processed_new": 384, "errors": 2, "repos_with_findings": 169, "done_total": 28384, "kept_bytes": 135977, "keep_budget": 3525391155, "last_repo": "rustymagnet3000/ios_debugger_challenge", "ts": 1797129972.8179967}
