@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 30000, "processed_new": 719, "errors": 2, "repos_with_findings": 322, "done_total": 28719, "kept_bytes": 302253, "keep_budget": 3525391155, "last_repo": "TrishoolAI/trishool-subnet", "ts": 1797130580.5773616}
+{"parti": 1, "selected": 30000, "processed_new": 1081, "errors": 2, "repos_with_findings": 519, "done_total": 29081, "kept_bytes": 1797584, "keep_budget": 3525391155, "last_repo": "xenserver/xenserver-samples", "ts": 1797131184.6368432}

@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 02:56:20)
+## Şu anki durum  (güncelleme: 2026-12-13 03:06:25)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 28717 / 60.676 |
+| İşlenen repo | 29080 / 60.676 |
 | Seçim penceresi | 30000 (bu zincir koşusu) |
-| Bulgulu repo | 11394 |
+| Bulgulu repo | 11591 |
 | Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 68.9 MB (%80 disk kuralı) |
+| Korunan kaynak | 70.4 MB (%80 disk kuralı) |
 | DEV metrik motoru | 443 |
-| Son repo | xldistance/vnpy_hyperliquid |
-| Son koşu zamanı | 2026-12-13 02:56:14 |
+| Son repo | martin-zh/Get-HyperVReport |
+| Son koşu zamanı | 2026-12-13 03:06:21 |
 
 ## Zincir
 
