@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 02:46:15)
+## Şu anki durum  (güncelleme: 2026-12-13 02:56:20)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 28384 / 60.676 |
+| İşlenen repo | 28717 / 60.676 |
 | Seçim penceresi | 30000 (bu zincir koşusu) |
-| Bulgulu repo | 11242 |
+| Bulgulu repo | 11394 |
 | Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 68.7 MB (%80 disk kuralı) |
+| Korunan kaynak | 68.9 MB (%80 disk kuralı) |
 | DEV metrik motoru | 443 |
-| Son repo | rustymagnet3000/ios_debugger_challenge |
-| Son koşu zamanı | 2026-12-13 02:46:12 |
+| Son repo | xldistance/vnpy_hyperliquid |
+| Son koşu zamanı | 2026-12-13 02:56:14 |
 
 ## Zincir
 
