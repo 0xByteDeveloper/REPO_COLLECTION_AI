@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 36000, "processed_new": 947, "errors": 5, "repos_with_findings": 305, "done_total": 34947, "kept_bytes": 1144810, "keep_budget": 3443756236, "last_repo": "cloudbase/checkhypervisor", "ts": 1797140858.2548754}
+{"parti": 1, "selected": 36000, "processed_new": 1303, "errors": 5, "repos_with_findings": 465, "done_total": 35303, "kept_bytes": 2747117, "keep_budget": 3443756236, "last_repo": "jvillavi/vmware17-ubuntu24.04", "ts": 1797141465.9258258}
