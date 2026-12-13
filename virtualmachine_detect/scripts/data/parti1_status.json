@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 32000, "processed_new": 1563, "errors": 5, "repos_with_findings": 637, "done_total": 31563, "kept_bytes": 3752816, "keep_budget": 3489126809, "last_repo": "ksahbazovic/Security-Home-Lab-Detection-Engineering", "ts": 1797135417.7688296}
+{"parti": 1, "selected": 32000, "processed_new": 1945, "errors": 5, "repos_with_findings": 761, "done_total": 31945, "kept_bytes": 3842599, "keep_budget": 3489126809, "last_repo": "vm-ec/vm-accelerator-app-diagnosis-bot", "ts": 1797136021.77274}
