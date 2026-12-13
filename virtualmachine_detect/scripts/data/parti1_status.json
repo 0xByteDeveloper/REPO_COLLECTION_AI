@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 32000, "processed_new": 827, "errors": 2, "repos_with_findings": 331, "done_total": 30827, "kept_bytes": 2774168, "keep_budget": 3489126809, "last_repo": "csmertx/csmertx.github.io", "ts": 1797134207.1046553}
+{"parti": 1, "selected": 32000, "processed_new": 1181, "errors": 3, "repos_with_findings": 483, "done_total": 31181, "kept_bytes": 3044600, "keep_budget": 3489126809, "last_repo": "CryptoExperts/whibox_contest_submission_server", "ts": 1797134813.3700948}
