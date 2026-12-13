@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 02:16:01)
+## Şu anki durum  (güncelleme: 2026-12-13 02:26:06)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 27354 / 60.676 |
+| İşlenen repo | 27717 / 60.676 |
 | Seçim penceresi | 28000 (bu zincir koşusu) |
-| Bulgulu repo | 10767 |
+| Bulgulu repo | 10894 |
 | Hata (boş/silinmiş) | 10 |
-| Korunan kaynak | 65.7 MB (%80 disk kuralı) |
+| Korunan kaynak | 66.8 MB (%80 disk kuralı) |
 | DEV metrik motoru | 443 |
-| Son repo | PBearson/Get-Started-With-ESP32-OTA |
-| Son koşu zamanı | 2026-12-13 02:15:59 |
+| Son repo | KadonWills/agent-harness |
+| Son koşu zamanı | 2026-12-13 02:26:03 |
 
 ## Zincir
 
