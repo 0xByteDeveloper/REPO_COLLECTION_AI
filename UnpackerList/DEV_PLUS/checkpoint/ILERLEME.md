@@ -1,7 +1,7 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **13.12.2026 15:08:01** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `5a9060b`
+> Otomatik üretim: **13.12.2026 15:18:07** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `367cc98`
 
 ## Durum Özeti
 
@@ -92,22 +92,22 @@ tek süreç 24 worker, `c0bd767` uyarlaması + `263fa3e` canlı-hata yaması —
 | Metrik | Değer |
 |---|---|
 | Kalan havuz | 43.806 |
-| İşlenen | **12.077** (%27.6) |
-| Canlı (ok+partial) | 11.919 · ölü 158 |
-| Analiz satır | **219.233.688** |
+| İşlenen | **18.325** (%41.8) |
+| Canlı (ok+partial) | 18.076 · ölü 249 |
+| Analiz satır | **334.607.077** |
 | Durum | KOŞUYOR 🔄 |
-| Son ölçüm satırı | `[gh_hardcore] 11.9K/43.7K (9.9 repo/sn · 20.7 MB/sn) · satır 216.7M · kod 8.6K MB · dead 155 partial 0 err 0 · snippet 19333 · ETA 53m43s` |
+| Son ölçüm satırı | `[gh_hardcore] 18.1K/43.7K (10.0 repo/sn · 20.7 MB/sn) · satır 331.3M · kod 13.4K MB · dead 246 partial 0 err 0 · snippet 20000 · ETA 42m30s` |
 
 Son taranan repolar:
 
 | Repo | Durum | Satır |
 |---|---|---|
-| SlavaSkazal/unpackingAString | ok | 180 |
-| Skylake01/wxappUnpacker | ok | 1.718 |
-| SkyN9ne/Krakatau | ok | 14.729 |
-| SladkyCitron/sparrow2img | ok | 112 |
-| SkyDragonGPlay/UnpackApkAssetsTool | ok | 28.444 |
-| SirDifferential/UnpackDarkSoulsForModding | ok | 494 |
+| chamika-pentest/PortSwigger-Unprotected-Admin-Functionality | ok | 0 |
+| chamika-pentest/unprotected-admin-functionality-lab | ok | 0 |
+| chanalon/WxAppUnpacker-1 | ok | 1.914 |
+| chanalon/wxappUnpacker | ok | 1.856 |
+| chandapsarpathan/Packer_unpacker | ok | 658 |
+| chaitanyajagtap25/File-Packer-Unpacker- | ok | 814 |
 
 **28 teknik ailesi** düz literal SIMD taramasıyla sayılıyor (VMP/Themida imzaları, OEP/IAT,
 PE meta, entropy, ConfuserEx/.NET, dex dump, PyInstaller/pyc, asar/bytenode, JS deobf,
