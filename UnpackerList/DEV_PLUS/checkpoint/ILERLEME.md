@@ -1,7 +1,7 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **13.12.2026 15:28:13** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `50741cf`
+> Otomatik üretim: **13.12.2026 15:38:19** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `e7fd692`
 
 ## Durum Özeti
 
@@ -92,22 +92,22 @@ tek süreç 24 worker, `c0bd767` uyarlaması + `263fa3e` canlı-hata yaması —
 | Metrik | Değer |
 |---|---|
 | Kalan havuz | 43.806 |
-| İşlenen | **25.080** (%57.3) |
-| Canlı (ok+partial) | 24.771 · ölü 309 |
-| Analiz satır | **445.118.894** |
+| İşlenen | **31.852** (%72.7) |
+| Canlı (ok+partial) | 31.473 · ölü 379 |
+| Analiz satır | **542.307.927** |
 | Durum | KOŞUYOR 🔄 |
-| Son ölçüm satırı | `[gh_hardcore] 24.9K/43.7K (10.3 repo/sn · 20.3 MB/sn) · satır 440.1M · kod 17.8K MB · dead 307 partial 0 err 0 · snippet 20000 · ETA 30m13s` |
+| Son ölçüm satırı | `[gh_hardcore] 31.6K/43.7K (10.5 repo/sn · 20.2 MB/sn) · satır 537.8M · kod 21.5K MB · dead 375 partial 0 err 0 · snippet 20000 · ETA 19m19s` |
 
 Son taranan repolar:
 
 | Repo | Durum | Satır |
 |---|---|---|
-| iampaulc/fujifilm-x-m1-firmware-tools | ok | 129.778 |
-| iampaulc/fujifilm-x-s10-firmware-tools | ok | 0 |
-| iampaulc/fujifilm-x-h2-firmware-tools | ok | 112.796 |
-| iampaulc/fujifilm-x-m5-firmware-tools | ok | 169.736 |
-| iampaulc/fujifilm-x-pro2-firmware-tools | ok | 0 |
-| iampaulc/fujifilm-x-h2s-firmware-tools | ok | 73.360 |
+| narakai/WxAppUnpacker | ok | 1.914 |
+| narka333/pycdc | ok | 5.692 |
+| nanos12/pylingual | ok | 11.466 |
+| nar142857/wxappUnpacker | ok | 1.270 |
+| narmada-chittem/unprotected-prod | ok | 0 |
+| narayanr7/unME11 | ok | 1.596 |
 
 **28 teknik ailesi** düz literal SIMD taramasıyla sayılıyor (VMP/Themida imzaları, OEP/IAT,
 PE meta, entropy, ConfuserEx/.NET, dex dump, PyInstaller/pyc, asar/bytenode, JS deobf,
