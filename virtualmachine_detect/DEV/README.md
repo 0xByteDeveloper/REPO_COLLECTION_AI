@@ -220,4 +220,28 @@ analizinden üretildi: codeload kanalı (0 API puanı) → satır satır sayım 
 - `hardcore_vm_detect/technique_matrix.tsv` — hangi teknik kaç repoda (ölçümden)
 - `hardcore_vm_detect/top_repos.tsv` — puan sıralaması (km851/amd-svm-hv 792.5 …)
 - `hardcore_vm_detect/hardcore_report.json` — BENCH değerlerinin tek kaynağı
+
+### HARDCORE_EAT × FIRSTSCAN — firstscan.md kalan havuz (MOD-14)
+
+`hardcore_firstscan/` alt ağacı, GithubEater MOD-14 (gh_hardcore.py) FIRSTSCAN
+koşusunun çıktısıdır: firstscan.md tam evreni 60.7K benzersiz repo; bunun
+36.3K'i parti zinciri + hardcore_vm_detect koşusu tarafından öncece işlendi —
+kalan 24.4K repo codeload kanalıyla (0 API puanı) indirilip satır satır
+analiz edildi (0 repo yeniden indirilmedi).
+
+| Metrik | Ölçüm (hardcore_report.json) |
+| --- | --- |
+| İşlenen | 24.4K repo (23.7K canlı, %97.2) |
+| Satır | 577.7M satır kaynak kod |
+| Kod | 21.39 GB · 1.7M kod dosyası |
+| İndirme | 48.54 GB tarball · 0 API puanı |
+| Snippet | 9.9K atıflı hasat |
+
+- `hardcore_firstscan/FIRSTSCAN_LAB/` — sentez projesi (docs/ALGORITMA_KATALOGU.md
+  752 satır · harvest/ atıflı gerçek kodlar · src/ vmdetect→engine→lab zinciri)
+- `hardcore_firstscan/technique_matrix.tsv` — hangi teknik kaç repoda (ölçümden):
+  vm_strings 5393 repo, mac_oui 746 repo, cpuid_vendor 1271 repo, disk_bios 1913 repo, smbios_wmi 1807 repo, file_artifact 951 repo, hwid_fp 1415 repo, binary_ops 3050 repo
+- `hardcore_firstscan/top_repos.tsv` — puan sıralaması (hamter-spx/attireformatic 936.0 · konstantinosa/vmaware 874.5 · roadmvn/c-full-offensive-course 751.5 · rf-peixoto/studies 736.5 · steven42121/flightgear_ctf 705.0)
+- `hardcore_firstscan/hardcore_report.json` — BENCH değerlerinin tek kaynağı
+
   (elle sayı YASAK; bkz. GithubEater/BENCHMARKS.md)

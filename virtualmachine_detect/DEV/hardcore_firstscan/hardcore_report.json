@@ -1,0 +1,148 @@
+{
+ "total_processed": 24429,
+ "ok": 23748,
+ "status": {
+  "ok": 23748,
+  "dead": 680,
+  "err": 1
+ },
+ "lines_analyzed": 577669226,
+ "code_bytes": 21387349696,
+ "code_files": 1747511,
+ "files": 4877461,
+ "download_mb": 49708.0,
+ "analyze_cpu_s": 7841.2,
+ "technique_matrix": {
+  "vm_strings": 700089,
+  "gui_tool": 392289,
+  "disk_bios": 108526,
+  "binary_ops": 87347,
+  "cpuid_vendor": 65328,
+  "hook_bypass": 38300,
+  "smbios_wmi": 37516,
+  "registry_probe": 33799,
+  "vmcall_port": 32688,
+  "hwid_fp": 27739,
+  "file_artifact": 22872,
+  "vmx_patch": 20795,
+  "proc_window": 18409,
+  "sidt_sgdt": 14362,
+  "brand_strings": 14215,
+  "anti_debug": 11848,
+  "mac_oui": 8077,
+  "rdtsc_probe": 6742,
+  "timing_att": 6636,
+  "io_backdoor": 2941,
+  "hyperv_leaf": 771
+ },
+ "technique_repos": {
+  "vm_strings": 5393,
+  "mac_oui": 746,
+  "cpuid_vendor": 1271,
+  "disk_bios": 1913,
+  "smbios_wmi": 1807,
+  "file_artifact": 951,
+  "hwid_fp": 1415,
+  "binary_ops": 3050,
+  "proc_window": 1167,
+  "anti_debug": 581,
+  "hook_bypass": 2487,
+  "registry_probe": 859,
+  "timing_att": 832,
+  "rdtsc_probe": 502,
+  "gui_tool": 392,
+  "sidt_sgdt": 1128,
+  "brand_strings": 683,
+  "vmcall_port": 405,
+  "io_backdoor": 302,
+  "vmx_patch": 1000,
+  "hyperv_leaf": 115
+ },
+ "top_deps": [
+  "numpy",
+  "@types/node",
+  "typescript",
+  "react",
+  "requests",
+  "react-dom",
+  "pandas",
+  "matplotlib",
+  "@types/react",
+  "eslint",
+  "@types/react-dom",
+  "cv2",
+  "flask",
+  "express",
+  "@vitejs",
+  "@vitejs/plugin-react",
+  "vite",
+  "dotenv",
+  "pil",
+  "axios",
+  "sklearn",
+  "tailwindcss",
+  "autoprefixer",
+  "torch",
+  "lucide-react",
+  "scipy",
+  "@eslint/js",
+  "setuptools",
+  "prettier",
+  "fastapi"
+ ],
+ "langs": {
+  "c": 820559,
+  "js": 171224,
+  "cpp": 116543,
+  "java": 109671,
+  "ts": 98881,
+  "py": 85559,
+  "cs": 48365,
+  "go": 48226,
+  "rb": 43989,
+  "lua": 42316
+ },
+ "top10_repos": [
+  [
+   "hamter-spx/attireformatic",
+   936.0
+  ],
+  [
+   "konstantinosa/vmaware",
+   874.5
+  ],
+  [
+   "roadmvn/c-full-offensive-course",
+   751.5
+  ],
+  [
+   "rf-peixoto/studies",
+   736.5
+  ],
+  [
+   "steven42121/flightgear_ctf",
+   705.0
+  ],
+  [
+   "congnguyen1420/file_infect_virus_tech",
+   703.5
+  ],
+  [
+   "proctoring/al-khaser",
+   701.0
+  ],
+  [
+   "retr0-13/al-khaser",
+   698.5
+  ],
+  [
+   "aeondave/omamori",
+   690.5
+  ],
+  [
+   "h0tcha/alkhaser",
+   690.5
+  ]
+ ],
+ "snippets_kept": 9875
+}
