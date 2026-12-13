@@ -1,5 +1,5 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 13358
+//Kaynak: data/parti1_findings.jsonl | repo: 14137
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
@@ -150,6 +150,7 @@ static const char* gParti1ArtifactFiles[] = {
     "vmdetect.exe",
     "vboxguest.exe",
     "vboxoglpassthroughspu.dll",
+    "xen.sys",
     "prl_fs.sys",
     "vm3dmp.sys",
     "vmplayer.exe",
@@ -159,15 +160,16 @@ static const char* gParti1ArtifactFiles[] = {
     "VBoxNetAdp.sys",
     "prlcc_.exe",
     "vmxnet.sys",
+    "vbox.exe",
     "vmserv.exe",
     "vmwp.exe",
     "vmcli.exe",
     "vmusbmouse.sys",
-    "xen.sys",
     "prl_tools_service.exe",
     "vmouse.sys",
     "vmusb.sys",
     "vboxadd.exe",
+    "vmswitch.sys",
     "vboxservice.sys",
     "VMwareToolsUpgrader.exe",
     "VBoxWindowsAdditions.exe",
@@ -177,7 +179,6 @@ static const char* gParti1ArtifactFiles[] = {
     "vmxnet3.sys",
     "vm_detector.exe",
     "vboxdrv_316.sys",
-    "vbox.exe",
     "XenHypercallLib.inf",
     "vboxoglcrutil.dll",
     "vboxoglfeedbackspu.dll",
@@ -193,9 +194,10 @@ static const char* gParti1ArtifactFiles[] = {
     "VMwareGuestLib.dll",
     "VBoxNetLwf.sys",
     "VBoxNetNAT.sys",
-    "vmswitch.sys",
     "qemutablet.inf",
-    "vboxguest.inf"
+    "vboxguest.inf",
+    "XenVss.dll",
+    "VBoxClipboard.exe"
 };
 
 static const char* gParti1ProcessNames[] = {
@@ -243,7 +245,9 @@ static const char* gParti1MacPrefixes[] = {
     "DF:54:31",
     "7C:11:22",
     "04:BE:D2",
-    "98:02:E3"
+    "98:02:E3",
+    "3F:4B:69",
+    "B2:9C:FB"
 };
 
 static const char* gParti1DiskModels[] = {
@@ -252,16 +256,19 @@ static const char* gParti1DiskModels[] = {
     "virtio disk",
     "VBOX HARDDISK",
     "QEMU DVD-ROM",
-    "virtio-blk disk",
     "VMware Virtual Machine",
+    "virtio-blk disk",
+    "VMware Virtual Machine Monitor",
     "VMware Virtual Disk",
     "VMware Virtual Machines",
     "QEMU Virtual Machine",
     "VMware VirtualMachine data",
     "virtio_disk_init",
     "VMware Virtual USB CCID",
+    "QEMU Virtual Machines",
     "virtio mmio disk interface",
     "Virtual Machine",
+    "VMware Virtual SAN 6",
     "VMware virtual disks",
     "virtio-disk",
     "VMwareVirtualPlatform",
@@ -269,13 +276,13 @@ static const char* gParti1DiskModels[] = {
     "Virtual machines",
     "VMware Virtual",
     "VMware or VirtualBox",
-    "VMware Virtual Machine Monitor",
     "virtio disks",
     "virtio-blk disks",
     "QEMU HARDDISK Media",
     "VMware Virtual Machine Disk",
     "virtio_disk",
     "VMware Virtual Disk Format spec",
+    "VMware Workstation or VirtualBox",
     "VMware VirtualCenter",
     "virtio-scsi disk",
     "QEMU Virtual CPU",
@@ -283,20 +290,22 @@ static const char* gParti1DiskModels[] = {
     "QEMU DVD-ROM  inside of",
     "VBOX CD-ROM",
     "Virtualisation avec Virtualbox",
+    "VMware and VirtualBox",
     "VMware Virtual IDE Hard Drive",
-    "QEMU Virtual Machines",
     "VMware virtual disk by ID",
+    "VMware Virtual Networking Driver",
     "QEMU QEMU HARDDISK",
     "virtio disk and network",
     "VirtualBox Virtual Machines",
     "virtio_test_disk_relative_path",
     "QEMU Virtual GPU",
-    "VMware Workstation or VirtualBox",
     "VirtIO para Windows via CD-ROM",
     "virtio-disk0",
     "virtio_disk_1",
     "virtio_disk_2",
     "Virtio-net for VirtualBox",
+    "QEMU",
+    "VirtualBox Virtual Machine",
     "VBOX",
     "virtiofs VirtualBuddyShared",
     "VirtIO root disk controller",
@@ -313,7 +322,6 @@ static const char* gParti1DiskModels[] = {
     "VMware Horizon is a VDI",
     "QEMU CD-ROM   inside of",
     "QEMU Virtual CPU version 2",
-    "VMware and VirtualBox",
     "VMware and VirtualBox need th",
     "VBOX_HARDDISK",
     "Virtualisation software",
@@ -360,7 +368,6 @@ static const char* gParti1DiskModels[] = {
     "QEMU opens the disk",
     "virtio disk with no",
     "virtio NIC on Virtualization",
-    "VMware Virtual Networking Driver",
     "QEMU virtio block disk image",
     "VMware_Virtual_IDE_CDROM_Drive",
     "QEMU disk",
@@ -400,7 +407,14 @@ static const char* gParti1DiskModels[] = {
     "virtio disk without iothread",
     "QEMU Nested Virtualization",
     "virtio diski",
-    "virtio CD-ROM"
+    "virtio CD-ROM",
+    "VirtIO disks and one SATA disk",
+    "VirtIO system disk",
+    "VirtIO secondary disk",
+    "VBOX HARDDISK Media",
+    "VMware VirtualDisk device key",
+    "QEMU-based Virtual Machines",
+    "virtio-disk-extra-storage"
 };
 
 static const char* gParti1VendorStrings[] = {
@@ -425,16 +439,17 @@ static const char* gParti1WmiClasses[] = {
     "Win32_NetworkAdapterConfiguration",
     "Win32_NetworkAdapter",
     "Win32_OperatingSystem",
-    "Win32_CacheMemory",
     "Win32_PnPEntity",
+    "Win32_CacheMemory",
     "Win32_Fan",
     "Win32_VideoController",
     "Win32_VoltageProbe",
     "Win32_Process",
+    "Win32_NTEventlogFile",
     "Win32_PortConnector",
     "Win32_LogicalDisk",
-    "Win32_NTEventlogFile",
     "Win32_From",
+    "Win32_SystemDriver",
     "Win32_ComputerSystemProd",
     "Win32_Tpm",
     "Win32_BIOSInfo",
@@ -442,7 +457,6 @@ static const char* gParti1WmiClasses[] = {
     "Win32_Product",
     "Win32_Ope",
     "Win32_SCSIController",
-    "Win32_SystemDriver",
     "Win32_PhysicalMedia",
     "Win32_PnPEnti",
     "Win32_DesktopMonitor",
@@ -480,4 +494,4 @@ static const char* gParti1WmiClasses[] = {
     "Win32_Service"
 };
 
-static constexpr int gParti1Counts[7] = {101,89,10,32,154,9,62};
+static constexpr int gParti1Counts[7] = {101,91,10,34,164,9,62};

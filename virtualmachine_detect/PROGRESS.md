@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 06:07:51)
+## Şu anki durum  (güncelleme: 2026-12-13 06:17:55)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 35655 / 60.676 |
+| İşlenen repo | 36000 / 60.676 |
 | Seçim penceresi | 36000 (bu zincir koşusu) |
-| Bulgulu repo | 13977 |
-| Hata (boş/silinmiş) | 5 |
-| Korunan kaynak | 85.0 MB (%80 disk kuralı) |
+| Bulgulu repo | 14137 |
+| Hata (boş/silinmiş) | 8 |
+| Korunan kaynak | 86.1 MB (%80 disk kuralı) |
 | DEV metrik motoru | 483 |
-| Son repo | Pyran1/MalwareCollection |
-| Son koşu zamanı | 2026-12-13 06:07:44 |
+| Son repo | oldccat66/my-packer |
+| Son koşu zamanı | 2026-12-13 06:17:38 |
 
 ## Zincir
 
