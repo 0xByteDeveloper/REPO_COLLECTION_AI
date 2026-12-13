@@ -1,29 +1,29 @@
 //generated_signatures.h — feed_dev.py üretimidir (ELLE DEĞİŞTİRME).
-//Kaynak: data/parti1_findings.jsonl | repo: 10649
+//Kaynak: data/parti1_findings.jsonl | repo: 11073
 //Üretim: parti besleme protokolü (DEV/README.md) — her parti yenilenir.
 #pragma once
 static const char* gParti1RegistryKeys[] = {
     "HARDWARE\\DESCRIPTION\\System\\BIOS",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
-    "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "HKLM\\HARDWARE\\ACPI\\DSDT\\VBOX__",
+    "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
     "SYSTEM\\ControlSet001\\Services\\VBoxGuest",
     "SYSTEM\\ControlSet001\\Services\\VBoxMouse",
-    "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS",
     "HKLM\\HARDWARE\\ACPI\\FADT\\VBOX__",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS",
     "SYSTEM\\ControlSet001\\Services\\VBoxService",
     "SYSTEM\\ControlSet001\\Services\\VBoxSF",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxMouse",
     "SYSTEM\\CurrentControlSet\\Services\\vmci",
     "SYSTEM\\CurrentControlSet\\Services\\vmmouse",
-    "SYSTEM\\CurrentControlSet\\Services\\VBoxService",
-    "SYSTEM\\CurrentControlSet\\Services\\VBoxSF",
-    "HKLM\\HARDWARE\\Description\\System",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxGuest",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxMouse",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxService",
     "HKLM\\SYSTEM\\ControlSet001\\Services\\VBoxSF",
     "HKLM\\HARDWARE\\ACPI\\RSDT\\VBOX__",
+    "SYSTEM\\CurrentControlSet\\Services\\VBoxService",
+    "SYSTEM\\CurrentControlSet\\Services\\VBoxSF",
+    "HKLM\\HARDWARE\\Description\\System",
     "HKLM\\SOFTWARE\\VMware",
     "HKEY_LOCAL_MACHINE\\HARDWARE\\ACPI\\FADT\\VBOX__",
     "SYSTEM\\ControlSet001\\Services\\VirtIO-FS Service",
@@ -85,7 +85,14 @@ static const char* gParti1RegistryKeys[] = {
     "HARDWARE\\DEVICEMAP\\Scsi",
     "SYSTEM\\ControlSet001\\Services\\VMToo",
     "SYSTEM\\ControlSet001\\Services\\VBoxM",
-    "CurrentControlSet\\Services\\Disk\\Enum"
+    "CurrentControlSet\\Services\\Disk\\Enum",
+    "HKLM\\SOFTWARE\\Oracle\\VirtualBox",
+    "SOFTWARE\\Oracle\\VirtualBox",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System BIOS version",
+    "HKLM\\HARDWARE\\DESCRIPTION\\System auf BIOS-Version",
+    "HARDWARE\\DESCRIPTION\\System BIOS version",
+    "HARDWARE\\DESCRIPTION\\System auf BIOS-Version",
+    "HKLM\\SOFTWARE\\Microsoft\\Cryptography\\MachineGuid"
 };
 
 static const char* gParti1ArtifactFiles[] = {
@@ -205,6 +212,7 @@ static const char* gParti1MacPrefixes[] = {
     "5B:0D:D3",
     "00:22:33",
     "AE:AE:00",
+    "BC:24:11",
     "E0:61:28",
     "59:5E:96",
     "00:25:86",
@@ -216,7 +224,6 @@ static const char* gParti1MacPrefixes[] = {
     "00:00:00",
     "00:E0:4C",
     "00:D0:7C",
-    "BC:24:11",
     "02:00:00"
 };
 
@@ -226,27 +233,28 @@ static const char* gParti1DiskModels[] = {
     "VBOX HARDDISK",
     "virtio disk",
     "QEMU DVD-ROM",
-    "VMware Virtual Disk",
     "VMware Virtual Machine",
-    "VMware VirtualMachine data",
     "virtio-blk disk",
+    "VMware Virtual Disk",
+    "VMware VirtualMachine data",
+    "VMware Virtual Machines",
     "virtio_disk_init",
     "VMware Virtual USB CCID",
     "virtio mmio disk interface",
     "VMware virtual disks",
+    "virtio-disk",
     "VMwareVirtualPlatform",
     "VMware Player or VirtualBox",
     "Virtual machines",
     "VMware Virtual Machine Monitor",
-    "VMware Virtual Machines",
     "virtio-blk disks",
     "QEMU Virtual Machine",
     "QEMU HARDDISK Media",
     "VMware Virtual Machine Disk",
     "Virtual Machine",
     "virtio_disk",
+    "VMware Virtual Disk Format spec",
     "virtio-scsi disk",
-    "virtio-disk",
     "QEMU HARDDISK inside of",
     "QEMU DVD-ROM  inside of",
     "VBOX CD-ROM",
@@ -254,8 +262,10 @@ static const char* gParti1DiskModels[] = {
     "VMware Virtual IDE Hard Drive",
     "VMware Virtual",
     "VMware or VirtualBox",
+    "virtio disks",
     "QEMU Virtual Machines",
     "VMware virtual disk by ID",
+    "QEMU QEMU HARDDISK",
     "VBOX",
     "virtiofs VirtualBuddyShared",
     "VirtIO root disk controller",
@@ -269,7 +279,6 @@ static const char* gParti1DiskModels[] = {
     "VMware Virtual SATA Hard Drive",
     "VMware Virtual SATA Har",
     "QEMU disks backed by a template",
-    "VirtIO disks",
     "QEMU Virtual CPU",
     "VMware Horizon is a VDI",
     "QEMU CD-ROM   inside of",
@@ -329,7 +338,6 @@ static const char* gParti1DiskModels[] = {
     "VirtIO BLK device",
     "virtio block",
     "VBOX HARDDISK etc",
-    "QEMU QEMU HARDDISK",
     "VMware vSphere Virtual Center 5",
     "Virtual Environment Setup",
     "VMware 2 or 3 virtual disk",
@@ -345,7 +353,11 @@ static const char* gParti1DiskModels[] = {
     "VMware vSphere Virtual Machine",
     "VirtualBox Virtual Machines",
     "QEMU or VirtualBox with a",
-    "QEMU disk through"
+    "QEMU disk through",
+    "virtio-blk-disk",
+    "QEMU and disk space",
+    "VirtIO for disk",
+    "virtio disk whose"
 };
 
 static const char* gParti1VendorStrings[] = {
@@ -418,4 +430,4 @@ static const char* gParti1WmiClasses[] = {
     "Win32_NetworkAdapterConf"
 };
 
-static constexpr int gParti1Counts[7] = {83,87,10,26,125,9,55};
+static constexpr int gParti1Counts[7] = {90,87,10,26,130,9,55};

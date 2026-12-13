@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 1718, "errors": 10, "repos_with_findings": 733, "done_total": 27718, "kept_bytes": 4080154, "keep_budget": 3572809728, "last_repo": "sfossl/lsec", "ts": 1797128766.018496}
+{"parti": 1, "selected": 28000, "processed_new": 2000, "errors": 14, "repos_with_findings": 912, "done_total": 28000, "kept_bytes": 5883170, "keep_budget": 3572809728, "last_repo": "block65/pontoon", "ts": 1797129278.8009305}
