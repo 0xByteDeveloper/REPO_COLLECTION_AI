@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 32000, "processed_new": 453, "errors": 2, "repos_with_findings": 165, "done_total": 30453, "kept_bytes": 1081616, "keep_budget": 3489126809, "last_repo": "MrMino/qemu-raspi4", "ts": 1797133604.477993}
+{"parti": 1, "selected": 32000, "processed_new": 827, "errors": 2, "repos_with_findings": 331, "done_total": 30827, "kept_bytes": 2774168, "keep_budget": 3489126809, "last_repo": "csmertx/csmertx.github.io", "ts": 1797134207.1046553}

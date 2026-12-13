@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 03:46:43)
+## Şu anki durum  (güncelleme: 2026-12-13 03:56:48)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 30452 / 60.676 |
+| İşlenen repo | 30827 / 60.676 |
 | Seçim penceresi | 32000 (bu zincir koşusu) |
-| Bulgulu repo | 12170 |
+| Bulgulu repo | 12337 |
 | Hata (boş/silinmiş) | 2 |
-| Korunan kaynak | 74.4 MB (%80 disk kuralı) |
+| Korunan kaynak | 76.1 MB (%80 disk kuralı) |
 | DEV metrik motoru | 443 |
-| Son repo | Lunaphied/qemu |
-| Son koşu zamanı | 2026-12-13 03:46:40 |
+| Son repo | csmertx/csmertx.github.io |
+| Son koşu zamanı | 2026-12-13 03:56:47 |
 
 ## Zincir
 
