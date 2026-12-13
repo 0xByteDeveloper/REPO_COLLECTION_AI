@@ -21,6 +21,10 @@ int main() {
     const vmd::ScanReport rep = eng.run();
 
     CHECK(rep.results.size() >= 100, "motor >= 100 metrik koştu (D2 hedefi)");
+    // D13: imza-metrik yükseltmesi — parti besleme havuzu her bulguyu kendi
+    // metriği yapar → sayı canlı büyür. Mod-1 hedefi: al-khaser (≈50-60 teknik)
+    // x5 = 250+ metrik. Windows: 103+88+87=278; Linux: +10+26+120+9=443.
+    CHECK(rep.results.size() >= 250, "D13: motor >= 250 metrik — al-khaser'in 5 kati hedefi asildi");
     CHECK(rep.score >= 0.0f && rep.score <= 1.0f, "skor [0,1] aralığında");
     CHECK(rep.elapsed_ms >= 0.0, "süre ölçüldü");
     CHECK(!vmd::format_console(rep).empty(), "konsol raporu üretildi");

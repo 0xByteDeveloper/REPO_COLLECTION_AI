@@ -1,7 +1,7 @@
 # DEV — vmd: "en koruyucu" sanal makine tesbit/duvar/kırıcı/gerçek-PC süitinin çekirdeği
 
 > REPO_COLLECTION_AI / virtualmachine_detect / DEV — ProjectGuided.md'de tanımlı 4 yetenekli
-> süitin C++ gerçeklemesi. D2/D3: motor + 17 aile + **103 metrik** + 12 Windows kanalı + DUVAR v2 + FP katmanı +
+> süitin C++ gerçeklemesi. D2/D3: motor + 17 aile + DUVAR v2 + FP katmanı + D13: **imza-metrik yükseltmesi** (443 metrik — al-khaser x5 hedefi ASILDI, sayı parti havuzuyla canlı büyür) +
 > duvar + sertleştirme; D5: **Mod 4 VM_REALPC_controlmanager** (3 katman yama motoru + x1 paneli);
 > parti döngüsü (60.676 repo) her partide büyütür.
 
@@ -9,7 +9,7 @@
 
 | Mod | Yetenek | Durum |
 | --- | --- | --- |
-| 1 — ALGILAYICI | sanal makine metrikleri (al-khaser ×5+ hedef) | **103 metrik / 17 aile** (D3); hedef: her parti +yeni imza |
+| 1 — ALGILAYICI | sanal makine metrikleri (al-khaser ×5+ hedef) | **D13: 443 metrik / 17 aile** (imza-metrik yükseltmesi: parti havuzunun her bulgusu kendi metriği; sayı havuzla büyür — 60k tamamlandığında katlanarak artar) |
 | 2 — DUVAR | VM'de çalışmayı engelleme (2.1 DLL / 2.2 EXE) | wall + wall2 (VMP kazımalı zırh) + iki kabuk; CI kanıtlı |
 | 3 — KIRICI | korumalı exe/dll etkisizleştirme (MVP_GOD + i4M) | `../livestep/` ÇALIŞIR durumda (map/edit/run/mem2/cont) |
 | 4 — VM_REALPC | sanal makineyi gerçek PC gösterme (CMx) | **D5-1..6 uygulandı** (aşağıda) |
@@ -32,7 +32,7 @@ DEV/
 │   ├── wall/             yaptırım: Refuse / SilentExit / Delayed / Trap
 │   ├── harden/           VMP ilhamlı: derleme-anı sabit şifreleme + imaj bütünlüğü
 │   └── dispatch/         exe_main.cpp (vmd_scan CLI) + dll_main.cpp (vmd_guard.dll)
-└── tests/                motor duman testi (>=101 eşiği; 103 metrik) + host_inject.cpp (2.1 provası)
+└── tests/                motor duman testi (>=250 eşiği — D13 5× al-khaser; 443 metrik) + host_inject.cpp (2.1 provası)
 ```
 
 ## D2 — 12 Windows kanalı (guided.md §20)
@@ -116,6 +116,17 @@ vmd_realpc selftest                # taşınabilir katman-1 testleri (Linux CI k
 
 Kanal→katman haritası (hangi metrik kanalı hangi katmandan kapanır):
 SMBIOS→1+2+3 · CPUID→1 · MAC→1+2+3 · registry→3 · dosya→3 · ACPI→2 · KUSER_SHARED_DATA→2.
+
+## D13 — imza-metrik yükseltmesi (al-khaser ×5 hedefi aşıldı)
+
+`src/metrics/family_generated.cpp` — parti besleme havuzunun her bulgusu
+KENDİ metrik kimliğine yükseltildi (al-khaser ölçüm deseni: her anahtar/dosya/
+MAC/disk denetimi ayrı TEKNİKTİR): 88 registry + 87 dosya + 10 süreç + 26 MAC
++ 120 disk + 9 CPUID-imza = **340 yeni imza-metriği** → motor **103 → 443**
+(al-khaser ≈50-60 teknik × 5 = 250+ hedefi aşıldı). Kanal önbelleği: N imza
+tek sistem sorgusuna iner (120 disk imzası = 1 /sys okuma + karşılaştırma).
+Sayı canlıdır: her parti yeni bulgularla metric sayısını büyütür (60k havuz
+tamamlanınca katlanır). WMI kanalı tek-tek zaten D2 wmi ailesinde koşar.
 
 ## Mod 4 D11 — derin iş üçlüsü (canlı-VM doğrulama kanalları)
 
