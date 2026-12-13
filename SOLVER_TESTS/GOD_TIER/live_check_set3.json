@@ -1,0 +1,19 @@
+{
+ "set": "set3",
+ "n": 30,
+ "general_agree": 30,
+ "specialist_agree": 30,
+ "general_ms": {
+  "mean": 36.0,
+  "p50": 26.6,
+  "p95": 58.6
+ },
+ "specialist_ms": {
+  "mean": 4.75,
+  "p50": 2.8,
+  "p95": 19.02
+ },
+ "general_correct": 20,
+ "specialist_correct": 29,
+ "previous_measure_note": "e\u011fitimle \u015fi\u015fmi\u015f \u00f6l\u00e7\u00fcm live_check_prev.json'da"
+}
