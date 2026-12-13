@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 01:55:51)
+## Şu anki durum  (güncelleme: 2026-12-13 02:05:56)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 26684 / 60.676 |
+| İşlenen repo | 27024 / 60.676 |
 | Seçim penceresi | 28000 (bu zincir koşusu) |
-| Bulgulu repo | 10451 |
+| Bulgulu repo | 10602 |
 | Hata (boş/silinmiş) | 9 |
-| Korunan kaynak | 64.4 MB (%80 disk kuralı) |
-| DEV metrik motoru | ? |
-| Son repo | ktemkin-archive/bfstub |
-| Son koşu zamanı | 2026-12-13 01:55:46 |
+| Korunan kaynak | 64.9 MB (%80 disk kuralı) |
+| DEV metrik motoru | 443 |
+| Son repo | chryaner/mcp-virtualbox |
+| Son koşu zamanı | 2026-12-13 02:05:54 |
 
 ## Zincir
 

@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 882, "errors": 9, "repos_with_findings": 393, "done_total": 26882, "kept_bytes": 1900333, "keep_budget": 3572809728, "last_repo": "masa002/kmicro", "ts": 1797127306.6830113}
+{"parti": 1, "selected": 28000, "processed_new": 1025, "errors": 9, "repos_with_findings": 442, "done_total": 27025, "kept_bytes": 2177649, "keep_budget": 3572809728, "last_repo": "rdrgporto/elastic-stack-vagrant", "ts": 1797127556.9171803}
