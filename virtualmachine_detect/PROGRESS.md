@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 04:06:53)
+## Şu anki durum  (güncelleme: 2026-12-13 04:16:58)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 31180 / 60.676 |
+| İşlenen repo | 31562 / 60.676 |
 | Seçim penceresi | 32000 (bu zincir koşusu) |
-| Bulgulu repo | 12488 |
-| Hata (boş/silinmiş) | 3 |
-| Korunan kaynak | 76.4 MB (%80 disk kuralı) |
+| Bulgulu repo | 12642 |
+| Hata (boş/silinmiş) | 5 |
+| Korunan kaynak | 77.1 MB (%80 disk kuralı) |
 | DEV metrik motoru | 443 |
-| Son repo | jtmorris/Two-Axis-Camera-Tracking |
-| Son koşu zamanı | 2026-12-13 04:06:51 |
+| Son repo | Shivasailanathan-helps/YOLOv8-Object-Detection-Virtual-Tripwire-VirtualBox-Environment- |
+| Son koşu zamanı | 2026-12-13 04:16:56 |
 
 ## Zincir
 

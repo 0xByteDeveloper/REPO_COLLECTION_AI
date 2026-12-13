@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 32000, "processed_new": 1181, "errors": 3, "repos_with_findings": 483, "done_total": 31181, "kept_bytes": 3044600, "keep_budget": 3489126809, "last_repo": "CryptoExperts/whibox_contest_submission_server", "ts": 1797134813.3700948}
+{"parti": 1, "selected": 32000, "processed_new": 1563, "errors": 5, "repos_with_findings": 637, "done_total": 31563, "kept_bytes": 3752816, "keep_budget": 3489126809, "last_repo": "ksahbazovic/Security-Home-Lab-Detection-Engineering", "ts": 1797135417.7688296}
