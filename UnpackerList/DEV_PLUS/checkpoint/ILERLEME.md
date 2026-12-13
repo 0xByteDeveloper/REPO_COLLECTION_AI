@@ -1,7 +1,7 @@
 # GOD MOD SSS TIER — FAZ 2 İLERLEME RAPORU (CANLI CHECKPOINT)
 
-> Otomatik üretim: **13.12.2026 14:47:50** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
-> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `8d3b5db`
+> Otomatik üretim: **13.12.2026 14:57:56** (TSİ) · Oturum: sürekli tarama · Askeri düzen devam ediyor
+> Kaynak anlık görüntüsü: `checkpoint/thanos_godmod_src_anlik.zip` (376.994 bayt) · HEAD: `322d2f6`
 
 ## Durum Özeti
 
@@ -92,22 +92,22 @@ tek süreç 24 worker, `c0bd767` uyarlaması + `263fa3e` canlı-hata yaması —
 | Metrik | Değer |
 |---|---|
 | Kalan havuz | 43.806 |
-| İşlenen | **145** (%0.3) |
-| Canlı (ok+partial) | 143 · ölü 2 |
-| Analiz satır | **1.632.655** |
+| İşlenen | **6.111** (%14.0) |
+| Canlı (ok+partial) | 6.029 · ölü 82 |
+| Analiz satır | **107.636.608** |
 | Durum | KOŞUYOR 🔄 |
-| Son ölçüm satırı | `—` |
+| Son ölçüm satırı | `[gh_hardcore] 5.9K/43.7K (9.9 repo/sn · 20.7 MB/sn) · satır 105.5M · kod 4.2K MB · dead 79 partial 0 err 0 · snippet 10105 · ETA 1h03m` |
 
 Son taranan repolar:
 
 | Repo | Durum | Satır |
 |---|---|---|
-| 0xSHAK1B/pycdc | ok | 13.738 |
-| 0xJs/ProcessHollowing_MimiKatz | ok | 13.601 |
-| 0xYurii/python-decompiler-bot | ok | 713 |
-| 0xTeam/ConfuserEX-GUI-Custom | ok | 0 |
-| 0xXxyu/wxappUnpacker | ok | 1.289 |
-| 0xTas/0xidiz3r | ok | 850 |
+| HinataAoi/CMVS-Engine | ok | 5.556 |
+| HiroIshida/arxiv-tex-concatenater | ok | 174 |
+| Himaniii3/mtk-tools | ok | 0 |
+| Hiro420/AceMetadataUnpacker | ok | 1.812 |
+| Himesh-Shah93/Yukioh_Okami_Tool | ok | 1.533 |
+| Hengle/Calabiyau-Assets | ok | 0 |
 
 **28 teknik ailesi** düz literal SIMD taramasıyla sayılıyor (VMP/Themida imzaları, OEP/IAT,
 PE meta, entropy, ConfuserEx/.NET, dex dump, PyInstaller/pyc, asar/bytenode, JS deobf,
