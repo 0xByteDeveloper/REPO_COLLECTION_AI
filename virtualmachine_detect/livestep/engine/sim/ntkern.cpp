@@ -157,6 +157,117 @@ std::vector<u8> ntkern_build_regshell(uint32_t ssnOpen, uint32_t ssnSvk,
     return c;
 }
 
+
+// ------------------------------------------------------------------ D12 çoklu-değer pili
+// DEV guestfix_build_regshell_multi'nin taşıması — js rel32 (0F 88) uzun formu
+// (bulgu: 5 değerli pile disp8 menzili aşılır — derleyicilerin gerçek çözümü).
+std::vector<u8> ntkern_build_regshell_multi(uint32_t ssnOpen, uint32_t ssnSvk,
+                                             uint32_t ssnClose,
+                                             const std::string& path,
+                                             const std::vector<NtPair>& values) {
+    const size_t N = values.size();
+    std::vector<u8> c;
+    auto e = [&](const void* b, size_t n) {
+        const u8* p = (const u8*)b;
+        c.insert(c.end(), p, p + n);
+    };
+    auto u32 = [&](uint32_t v) {
+        const u8 b[4] = {(u8)v, (u8)(v >> 8), (u8)(v >> 16), (u8)(v >> 24)};
+        e(b, 4);
+    };
+    std::vector<size_t> dispNamePos(N), dispDataPos(N), lenImmPos(N);
+    size_t dispPathPos = 0, jsDispPos = 0, epiloguePos = 0;
+    auto lea_rax_rip = [&](size_t* mark) {
+        e("\x48\x8D\x05", 3); *mark = c.size(); u32(0);
+    };
+    // ---- prologue + path US + OA
+    e("\x53", 1);
+    e("\x55", 1);
+    e("\x48\x81\xEC\xB8\x00\x00\x00", 7);           // sub rsp, 0xB8 (imm32)
+    lea_rax_rip(&dispPathPos);
+    e("\x48\x89\x44\x24\x68", 5);
+    e("\xB8", 1); u32((uint32_t)(path.size() * 2));
+    e("\x66\x89\x44\x24\x60", 5);
+    e("\x66\x89\x44\x24\x62", 5);
+    e("\xC7\x44\x24\x30\x30\x00\x00\x00", 8);       // OA.Length
+    e("\x48\xC7\x44\x24\x38\x00\x00\x00\x00", 9);   // OA.Root
+    e("\x48\x8D\x44\x24\x60", 5);
+    e("\x48\x89\x44\x24\x40", 5);
+    e("\xC7\x44\x24\x48\x40\x00\x00\x00", 8);       // OA.Attributes
+    // ---- NtOpenKey (tek açılış)
+    e("\x48\x8D\x4C\x24\x10", 5);
+    e("\xBA\x02\x00\x00\x00", 5);
+    e("\x4C\x8D\x44\x24\x30", 5);
+    e("\x4C\x8B\xD1", 3);
+    e("\xB8", 1); u32(ssnOpen);
+    e("\x0F\x05", 2);
+    e("\x85\xC0", 2);                                     // test eax, eax
+    jsDispPos = c.size() + 2;                               // disp32 @ +2
+    e("\x0F\x88\x00\x00\x00\x00", 6);                 // js rel32 (yama)
+    // ---- değer döngüsü
+    for (size_t i = 0; i < N; ++i) {
+        const uint32_t nameChars = (uint32_t)values[i].name.size();
+        lea_rax_rip(&dispNamePos[i]);
+        e("\x48\x89\x44\x24\x78", 5);
+        e("\xB8", 1); u32(nameChars * 2);
+        e("\x66\x89\x44\x24\x70", 5);
+        e("\x66\x89\x44\x24\x72", 5);
+        e("\x48\x8B\x4C\x24\x10", 5);
+        e("\x48\x8D\x54\x24\x70", 5);
+        e("\x45\x31\xC0", 3);
+        e("\x41\xB9\x01\x00\x00\x00", 6);
+        lea_rax_rip(&dispDataPos[i]);
+        e("\x48\x89\x44\x24\x28", 5);
+        lenImmPos[i] = c.size() + 4;
+        e("\xC7\x44\x24\x30\x00\x00\x00\x00", 8);
+        e("\x4C\x8B\xD1", 3);
+        e("\xB8", 1); u32(ssnSvk);
+        e("\x0F\x05", 2);
+    }
+    // ---- NtClose + epilogue
+    e("\x48\x8B\x4C\x24\x10", 5);
+    e("\x4C\x8B\xD1", 3);
+    e("\xB8", 1); u32(ssnClose);
+    e("\x0F\x05", 2);
+    epiloguePos = c.size();
+    e("\x48\x81\xC4\xB8\x00\x00\x00", 7);
+    e("\x5D", 1);
+    e("\x5B", 1);
+    e("\xC3", 1);
+    // ---- iki-geçiş yamaları
+    auto ripPatch = [&](size_t dispPos, size_t target) {
+        uint32_t d = (uint32_t)(target - (dispPos + 4));
+        std::memcpy(c.data() + dispPos, &d, 4);
+    };
+    auto appendW = [&](const std::string& s) {
+        for (size_t i = 0; i < s.size(); ++i) {
+            c.push_back((u8)s[i]); c.push_back(0);
+        }
+        c.push_back(0); c.push_back(0);
+    };
+    size_t cur = (c.size() + 7) & ~7;
+    while (c.size() < cur) c.push_back(0xCC);
+    ripPatch(dispPathPos, cur);
+    appendW(path);
+    for (size_t i = 0; i < N; ++i) {
+        cur = (c.size() + 7) & ~7;
+        while (c.size() < cur) c.push_back(0xCC);
+        ripPatch(dispNamePos[i], cur);
+        appendW(values[i].name);
+        cur = (c.size() + 7) & ~7;
+        while (c.size() < cur) c.push_back(0xCC);
+        ripPatch(dispDataPos[i], cur);
+        appendW(values[i].data);
+        uint32_t len = (uint32_t)((values[i].data.size() + 1) * 2);
+        std::memcpy(c.data() + lenImmPos[i], &len, 4);
+    }
+    {   // js rel32 → epilogue
+        int32_t d = (int32_t)(epiloguePos - (jsDispPos + 4));
+        std::memcpy(c.data() + jsDispPos, &d, 4);
+    }
+    return c;
+}
+
 // ------------------------------------------------------------------ NT çekirdeği
 namespace {
 

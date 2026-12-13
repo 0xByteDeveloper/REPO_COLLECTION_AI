@@ -1,1 +1,1 @@
-{"parti": 1, "selected": 28000, "processed_new": 427, "errors": 1, "repos_with_findings": 194, "done_total": 26427, "kept_bytes": 1345049, "keep_budget": 3572809728, "last_repo": "olgaliak/active-learning-detect", "ts": 1797126510.1478655}
+{"parti": 1, "selected": 28000, "processed_new": 684, "errors": 9, "repos_with_findings": 290, "done_total": 26684, "kept_bytes": 1678863, "keep_budget": 3572809728, "last_repo": "ktemkin-archive/bfstub", "ts": 1797126946.4374921}

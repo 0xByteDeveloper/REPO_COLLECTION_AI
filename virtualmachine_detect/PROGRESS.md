@@ -3,19 +3,19 @@
 > Bu dosya otomatik yazılır (push_loop.sh) — elle değiştirmeyin.
 > GitHub push ritmi: ~10 dakikada bir. Parti sürücüsü: parti_loop.sh.
 
-## Şu anki durum  (güncelleme: 2026-12-13 01:45:46)
+## Şu anki durum  (güncelleme: 2026-12-13 01:55:51)
 
 | Alan | Değer |
 | --- | --- |
 | Havuz | 60.676 repo (firstscan.md) |
-| İşlenen repo | 26330 / 60.676 |
+| İşlenen repo | 26684 / 60.676 |
 | Seçim penceresi | 28000 (bu zincir koşusu) |
-| Bulgulu repo | 10313 |
-| Hata (boş/silinmiş) | 1 |
-| Korunan kaynak | 62.9 MB (%80 disk kuralı) |
+| Bulgulu repo | 10451 |
+| Hata (boş/silinmiş) | 9 |
+| Korunan kaynak | 64.4 MB (%80 disk kuralı) |
 | DEV metrik motoru | ? |
-| Son repo | sailfish009/hqemu |
-| Son koşu zamanı | 2026-12-13 01:45:42 |
+| Son repo | ktemkin-archive/bfstub |
+| Son koşu zamanı | 2026-12-13 01:55:46 |
 
 ## Zincir
 

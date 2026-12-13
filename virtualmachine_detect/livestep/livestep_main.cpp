@@ -588,18 +588,41 @@ int main(int argc, char** argv) {
             if (!g_s.pe) { LogErr("once load pe/05_vmtoolsd.exe (vekil PE)"); continue; }
             if (g_s.arch != Arch::X86_64) { LogErr("vmtoolsd senaryosu x64 gerektirir"); continue; }
             const bool failPath = (t.size() > 1 && t[1] == "fail");
+            const bool multiPath = (t.size() > 1 && t[1] == "multi");
             // ---- 1) NT çekirdeği + kabuk (SSN'ler yaşıt çözümü — provada Win10-1909)
             NtKern nk;
             nk.openFails = failPath;                       // 'fail': NtOpenKey 0xC0000034
             const std::string kPath = "\\Registry\\Machine\\HARDWARE\\DESCRIPTION\\System\\BIOS";
             const std::string kName = "SystemBiosVersion";
             const std::string kData = "Dell Inc.";
-            auto shell = ntkern_build_regshell(nk.ssnOpenKey, nk.ssnSetValueKey,
-                                               nk.ssnClose, kPath, kName, kData);
-            // kovan başlangıcı: VM-bulaşmış BIOS değeri (gmeasure 'before' ölçümü)
-            nk.hive.push_back({kPath, kName, 1 /*REG_SZ*/, "VMware Virtual BIOS"});
-            Log("  kabuk: %zu bayt (NtOpenKey→NtSetValueKey→NtClose + ret; RIP-göreli veri)\n",
-                shell.size());
+            std::vector<u8> shell;
+            if (multiPath) {
+                // D12: BIOS pili — 5 değer, tek uyanış, 7 syscall
+                static const NtPair kBios[] = {
+                    {"SystemBiosVersion",  "Dell Inc. 2.9.0"},
+                    {"BIOSVersion",        "2.9.0"},
+                    {"SystemManufacturer", "Dell Inc."},
+                    {"SystemProductName",  "Precision 5820 Tower"},
+                    {"VideoBiosVersion",   "103.02.5B.00.0A"},
+                };
+                // kovan başlangıcı: VM-bulaşmış ölçüm (gmeasure 'before')
+                static const char* kVMInit[5] = {"VMware Virtual BIOS", "VMWARE71.00",
+                                               "VMware, Inc.", "VMware Virtual Platform",
+                                               "VMware SVGA3D"};
+                std::vector<NtPair> vals(kBios, kBios + 5);
+                shell = ntkern_build_regshell_multi(nk.ssnOpenKey, nk.ssnSetValueKey,
+                                                     nk.ssnClose, kPath, vals);
+                for (int i = 0; i < 5; ++i)
+                    nk.hive.push_back({kPath, kBios[i].name, 1, kVMInit[i]});
+                Log("  COKLU KABUK (D12): %zu bayt — 5 BIOS degeri tek uyanista\n",
+                    shell.size());
+            } else {
+                shell = ntkern_build_regshell(nk.ssnOpenKey, nk.ssnSetValueKey,
+                                              nk.ssnClose, kPath, kName, kData);
+                nk.hive.push_back({kPath, kName, 1 /*REG_SZ*/, "VMware Virtual BIOS"});
+                Log("  kabuk: %zu bayt (NtOpenKey→NtSetValueKey→NtClose + ret; RIP-göreli veri)\n",
+                    shell.size());
+            }
             // ---- 2) mağara: ilk çalıştırılabilir bölümün sonu (vmxgate PTE-Exec bölgesi)
             const SectionInfo* text = nullptr;
             for (auto& s : g_s.pe->Sections()) if (s.executable) { text = &s; break; }
@@ -651,6 +674,38 @@ int main(int argc, char** argv) {
             const bool calleeOk = (regs.rbx == RBX0 && regs.rbp == RBP0);
             const bool retOk = (regs.rip == magic);          // özgün çağıran→bitiş
             const bool parityOk = (regs.rsp == rsp0 + 16);   // 2×ret (kabuk+çağıran)
+            if (multiPath) {
+                // D12 kapanışı: TÜM BIOS değerleri — kovan ölçüm satırları
+                static const char* kNames[5] = {"SystemBiosVersion", "BIOSVersion",
+                                               "SystemManufacturer", "SystemProductName",
+                                               "VideoBiosVersion"};
+                int vmKaldi = 0;
+                for (int i = 0; i < 5; ++i) {
+                    const NtKern::HiveValue* hv = nk.hiveFind(kPath, kNames[i]);
+                    const std::string v = hv ? hv->data : "(yok)";
+                    const bool vm = ntkern_output_has_vm_pattern(v);
+                    if (vm) ++vmKaldi;
+                    Log("  kovan: %-20s '%s' (KALDI) → '%s' (VM izi: %s)\n",
+                        kNames[i], kVMInit[i], v.c_str(), vm ? "KALDI" : "GECTI");
+                }
+                Log("  donus: rip=0x%llx (bitis)  parite=%d  rbx/rbp korunum=%d  syscall=%d\n",
+                    (unsigned long long)regs.rip, parityOk ? 1 : 0, calleeOk ? 1 : 0,
+                    nk.nSyscall);
+                Log("  koşum: %s | PC=0x%llx\n", okRun ? "bitti" : "kesildi",
+                    (unsigned long long)emu.CurrentPc());
+                const bool ok = okRun && emu.Finished() && nk.nSyscall == 7 &&
+                    nk.calls.size() == 7 && retOk && parityOk && calleeOk && vmKaldi == 0;
+                if (ok) {
+                    LogLine(LogColor::Green,
+                        "VMTOOLS MULTI KABUK KANITI: BIOS pili (5 deger) tek uyanista "
+                        "TAM-ISA emülatörde koştu — tek NtOpenKey + 5 NtSetValueKey + "
+                        "NtClose; TUM BIYOS DEGERLERI GECTI (kovan Dell temiz)\n");
+                } else {
+                    LogErr("coklu koşum kanıtı eksik");
+                }
+                emu.onInsn = nullptr;
+                continue;
+            }
             const NtKern::HiveValue* hv = nk.hiveFind(kPath, kName);
             const std::string before = "VMware Virtual BIOS";
             const std::string after = hv ? hv->data : "(yok)";

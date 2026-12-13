@@ -300,12 +300,21 @@ static Step exec_one(SimMem& m, Cpu& c, MockNt& nt, ShellRunReport& rep,
         rep.retTo = dst;
         return Step::Ret;
     }
-    case 0x0F:  // syscall
-        if (!need(2) || img[1] != 0x05) { fail_unknown(rep, img, 2); return Step::Err; }
-        rep.nSyscall++;
-        if (!mock_syscall(m, c, ssnOpen, ssnSvk, ssnClose, nt, rep)) return Step::Err;
-        c.rip += 2;
-        return Step::Ok;
+    case 0x0F:  // syscall (0F 05) | js rel32 (0F 88 — D12 uzun-menzil hata dalı)
+        if (need(2) && img[1] == 0x05) {
+            rep.nSyscall++;
+            if (!mock_syscall(m, c, ssnOpen, ssnSvk, ssnClose, nt, rep)) return Step::Err;
+            c.rip += 2;
+            return Step::Ok;
+        }
+        if (need(6) && img[1] == 0x88) {      // js rel32 (SF set → dallan)
+            int32_t d;
+            std::memcpy(&d, img + 2, 4);
+            c.rip += c.sf ? (6 + (int64_t)d) : 6;
+            return Step::Ok;
+        }
+        fail_unknown(rep, img, 2);
+        return Step::Err;
     case 0x85:  // test eax, eax → sf
         if (!need(2) || img[1] != 0xC0) { fail_unknown(rep, img, 2); return Step::Err; }
         c.sf = ((int32_t)(uint32_t)c.r[0]) < 0;   // NTSTATUS hata kodu → js alınır

@@ -238,6 +238,13 @@ ShellLayout guestfix_build_regshell(uint32_t ssnOpenKey, uint32_t ssnSetValueKey
                                     uint32_t ssnClose, const wchar_t* keyPath,
                                     const wchar_t* valueName, const wchar_t* valueData);
 
+// D12: çoklu-değer BIOS pili — tek NtOpenKey → N×NtSetValueKey → NtClose.
+// Tek RIP-hijack uyanışıyla TÜM BIOS değerleri yamanır (gerçek dağıtım biçimi).
+struct ShellValue { const wchar_t* name; const wchar_t* data; };
+ShellLayout guestfix_build_regshell_multi(uint32_t ssnOpenKey, uint32_t ssnSetValueKey,
+                                           uint32_t ssnClose, const wchar_t* keyPath,
+                                           const ShellValue* values, size_t nValues);
+
 // ------------------------------------------------------------------ D11-a: koşum provası
 // "Kabuğun canlı-VM doğrulaması (vmtoolsd vekilinde koşum)" — vekil koşum
 // provası: RIP-hijack'ten uyanan vmtoolsd thread'inin yerine geçen KOMUT-

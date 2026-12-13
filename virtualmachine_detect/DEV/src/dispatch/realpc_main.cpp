@@ -318,9 +318,39 @@ static int cmd_shellprov() {
     if (R.ok && R.nCalls == 3 && Rf.ok && Rf.nCalls == 1) {
         std::puts("KABUK KOSUM PROVASI KANIT: NtOpenKey→NtSetValueKey→NtClose "
                   "sirasi + UTF-16 argümanlar + ozgun donus + yigin paritesi");
+    } else {
+        std::printf("prova basarisiz: (%s)\n", R.error[0] ? R.error : "beklenmedik durum");
+        return 2;
+    }
+    // 5) D12: çoklu-değer BIOS pili — tek uyanış, beş değer, yedi syscall
+    static const ShellValue kBios[] = {
+        {L"SystemBiosVersion",  L"Dell Inc. 2.9.0"},
+        {L"BIOSVersion",        L"2.9.0"},
+        {L"SystemManufacturer", L"Dell Inc."},
+        {L"SystemProductName",  L"Precision 5820 Tower"},
+        {L"VideoBiosVersion",   L"103.02.5B.00.0A"},
+    };
+    auto M = guestfix_build_regshell_multi(SSN_OPEN, SSN_SVK, SSN_CLOSE, kPath,
+                                            kBios, 5);
+    std::printf("\nCOKLU DEGER KABUK (D12): %zu bayt — 5 BIOS degeri, tek uyanis\n",
+                M.bytes.size());
+    auto RM = shellrun_rehearse(M, SSN_OPEN, SSN_SVK, SSN_CLOSE, false);
+    for (int i = 0; i < RM.nCalls && i < 8; ++i)
+        std::printf("  [%d] %s  deger=%s  veri=%s\n", i + 1, RM.calls[i].name,
+                    RM.calls[i].valueName, RM.calls[i].valueData);
+    std::printf("  donus=%llX  parite=%d  korunum=%d  syscall=%d (beklenen 7)\n",
+                (unsigned long long)RM.retTo, RM.parityOk ? 1 : 0,
+                RM.calleeSavedOk ? 1 : 0, RM.nSyscall);
+    auto RMf = shellrun_rehearse(M, SSN_OPEN, SSN_SVK, SSN_CLOSE, true);
+    std::printf("  hata yolu: cagri=%d  temiz cikis=%d\n", RMf.nCalls, RMf.ok ? 1 : 0);
+    if (RM.ok && RM.nCalls == 7 && RM.nSyscall == 7 && RM.parityOk &&
+        RM.calleeSavedOk && RMf.ok && RMf.nCalls == 1) {
+        std::puts("COKLU DEGER KABUK KANITI: tek NtOpenKey + 5 NtSetValueKey + NtClose — "
+                  "BIOS pili tek uyanista yamandi; parite + korunum + ozgun donus");
         return 0;
     }
-    std::printf("prova basarisiz: (%s)\n", R.error[0] ? R.error : "beklenmedik durum");
+    std::printf("coklu kabuk provasi basarisiz: (%s)\n",
+                RM.error[0] ? RM.error : "beklenmedik durum");
     return 2;
 }
 

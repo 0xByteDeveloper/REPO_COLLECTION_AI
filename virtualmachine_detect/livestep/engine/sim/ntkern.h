@@ -63,7 +63,7 @@ struct NtKern {
 // 0F 05 bayt çiftini görünce NT çekirdeğini işletir ve komutu atlatır).
 void ntkern_install(Emulator& emu, NtKern& nk);
 
-// DEV/src/mod4/shellbuild.cpp ile BAYT-AYNI kabuk inşacısı (iki-geçişli,
+// DEV shellbuild.cpp ile BAYT-AYNI kabuk inşacısı (iki-geçişli,
 // RIP-göreli veri + js disp8 + veri-uzunluğu imm32 yamaları).
 // Kabuk: NtOpenKey → NtSetValueKey(REG_SZ) → NtClose → özgün çağırana ret.
 std::vector<u8> ntkern_build_regshell(uint32_t ssnOpen, uint32_t ssnSvk,
@@ -71,6 +71,15 @@ std::vector<u8> ntkern_build_regshell(uint32_t ssnOpen, uint32_t ssnSvk,
                                       const std::string& path,
                                       const std::string& name,
                                       const std::string& data);
+
+
+// D12: çoklu-değer BIOS pili — tek NtOpenKey → N×NtSetValueKey → NtClose
+// (js rel32 uzun formuyla — DEV'deki D12 bulgusu: disp8 menzili N>2 pile aşılır).
+struct NtPair { std::string name, data; };
+std::vector<u8> ntkern_build_regshell_multi(uint32_t ssnOpen, uint32_t ssnSvk,
+                                             uint32_t ssnClose,
+                                             const std::string& path,
+                                             const std::vector<NtPair>& values);
 
 // gmeasure desen taraması (DEV/src/mod4/gmeasure.cpp ile aynı katalog):
 // true = VM izi bulundu (KALDI), false = temiz (GECTI).

@@ -162,5 +162,123 @@ ShellLayout guestfix_build_regshell(uint32_t ssnOpenKey, uint32_t ssnSetValueKey
     return S;
 }
 
+// ------------------------------------------------------------------ D12: çoklu-değer kabuğu
+// BIOS pili: tek NtOpenKey → N adet NtSetValueKey → tek NtClose. Gerçek
+// vekil dağıtımında tek RIP-hijack uyanışı TÜM BIOS değerlerini yamalar
+// (kanıt: vmtoolsd multi — kovan TÜM değerlerde GECTI kapanışı).
+// Yayım: tek-değer formlarının birebir döngüsü — her değer kendi
+// RIP-göreli ad/veri disp32'sini ve veri-uzunluğu imm32'sini taşır.
+ShellLayout guestfix_build_regshell_multi(uint32_t ssnOpenKey, uint32_t ssnSetValueKey,
+                                           uint32_t ssnClose, const wchar_t* keyPath,
+                                           const ShellValue* values, size_t nValues) {
+    std::vector<uint8_t> c;
+    auto e = [&](const void* b, size_t n) {
+        const uint8_t* p = (const uint8_t*)b;
+        c.insert(c.end(), p, p + n);
+    };
+    auto u32 = [&](uint32_t v) {
+        const uint8_t b[4] = {(uint8_t)v, (uint8_t)(v >> 8), (uint8_t)(v >> 16), (uint8_t)(v >> 24)};
+        e(b, 4);
+    };
+    std::vector<size_t> dispNamePos(nValues), dispDataPos(nValues), lenImmPos(nValues);
+    size_t dispPathPos = 0, jsDispPos = 0, epiloguePos = 0;
+    auto lea_rax_rip = [&](size_t* mark) {
+        e("\x48\x8D\x05", 3); *mark = c.size(); u32(0);
+    };
+    // ---- prologue + path US + OA (tek-değer formları)
+    e("\x53", 1);
+    e("\x55", 1);
+    e("\x48\x81\xEC\xB8\x00\x00\x00", 7);   // sub rsp, 0xB8 (imm32)
+    lea_rax_rip(&dispPathPos);
+    e("\x48\x89\x44\x24\x68", 5);
+    e("\xB8", 1); u32((uint32_t)(std::wcslen(keyPath) * 2));
+    e("\x66\x89\x44\x24\x60", 5);
+    e("\x66\x89\x44\x24\x62", 5);
+    e("\xC7\x44\x24\x30\x30\x00\x00\x00", 8);       // OA.Length
+    e("\x48\xC7\x44\x24\x38\x00\x00\x00\x00", 9);   // OA.Root
+    e("\x48\x8D\x44\x24\x60", 5);
+    e("\x48\x89\x44\x24\x40", 5);
+    e("\xC7\x44\x24\x48\x40\x00\x00\x00", 8);       // OA.Attributes
+    // ---- NtOpenKey (tek açılış — tanıtıcı TÜM yazımlar için)
+    e("\x48\x8D\x4C\x24\x10", 5);
+    e("\xBA\x02\x00\x00\x00", 5);
+    e("\x4C\x8D\x44\x24\x30", 5);
+    e("\x4C\x8B\xD1", 3);
+    e("\xB8", 1); u32(ssnOpenKey);
+    e("\x0F\x05", 2);
+    e("\x85\xC0", 2);                          // test eax, eax
+    jsDispPos = c.size() + 2;                   // disp32 @ +2 (0F 88 <disp32>)
+    e("\x0F\x88\x00\x00\x00\x00", 6);        // js rel32 (uzun form — D12 bulgusu:
+    //                                            // 5 değerli pile disp8 menzili aşılır)
+    // ---- değer döngüsü: her değer kendi ad US'sini kurar + NtSetValueKey
+    for (size_t i = 0; i < nValues; ++i) {
+        const uint16_t nameChars = (uint16_t)std::wcslen(values[i].name);
+        (void)nameChars;
+        lea_rax_rip(&dispNamePos[i]);               // lea rax, [rip+nameData_i]
+        e("\x48\x89\x44\x24\x78", 5);          // mov [rsp+0x78], rax (US.Buffer)
+        e("\xB8", 1); u32(nameChars * 2);         // mov eax, Len_i
+        e("\x66\x89\x44\x24\x70", 5);
+        e("\x66\x89\x44\x24\x72", 5);
+        e("\x48\x8B\x4C\x24\x10", 5);          // mov rcx, [rsp+0x10] (hKey)
+        e("\x48\x8D\x54\x24\x70", 5);          // lea rdx, [rsp+0x70]
+        e("\x45\x31\xC0", 3);                    // xor r8d, r8d
+        e("\x41\xB9\x01\x00\x00\x00", 6);      // mov r9d, REG_SZ
+        lea_rax_rip(&dispDataPos[i]);               // lea rax, [rip+valData_i]
+        e("\x48\x89\x44\x24\x28", 5);          // mov [rsp+0x28], rax (arg5)
+        lenImmPos[i] = c.size() + 4;
+        e("\xC7\x44\x24\x30\x00\x00\x00\x00", 8);  // mov [rsp+0x30], imm32 (arg6)
+        e("\x4C\x8B\xD1", 3);                    // mov r10, rcx
+        e("\xB8", 1); u32(ssnSetValueKey);
+        e("\x0F\x05", 2);                         // syscall
+    }
+    // ---- NtClose + epilogue (tek-değer formları)
+    e("\x48\x8B\x4C\x24\x10", 5);
+    e("\x4C\x8B\xD1", 3);
+    e("\xB8", 1); u32(ssnClose);
+    e("\x0F\x05", 2);
+    epiloguePos = c.size();
+    e("\x48\x81\xC4\xB8\x00\x00\x00", 7);   // add rsp, 0xB8
+    e("\x5D", 1);
+    e("\x5B", 1);
+    e("\xC3", 1);
+    // ---- iki-geçiş yamaları: veri bölümü path → (ad_i, veri_i)×N
+    size_t cur = (c.size() + 7) & ~7;
+    std::vector<size_t> nameOff(nValues), dataOff(nValues);
+    auto ripPatch = [&](size_t dispPos, size_t target) {
+        uint32_t d = (uint32_t)(target - (dispPos + 4));
+        std::memcpy(c.data() + dispPos, &d, 4);
+    };
+    ripPatch(dispPathPos, cur);
+    auto appendW = [&](const wchar_t* w) {
+        for (size_t i = 0; w[i]; ++i) {
+            c.push_back((uint8_t)w[i]); c.push_back((uint8_t)(w[i] >> 8));
+        }
+        c.push_back(0); c.push_back(0);
+    };
+    while (c.size() < cur) c.push_back(0xCC);
+    appendW(keyPath);
+    for (size_t i = 0; i < nValues; ++i) {
+        cur = (c.size() + 7) & ~7;
+        while (c.size() < cur) c.push_back(0xCC);
+        ripPatch(dispNamePos[i], cur);
+        appendW(values[i].name);
+        cur = (c.size() + 7) & ~7;
+        while (c.size() < cur) c.push_back(0xCC);
+        ripPatch(dispDataPos[i], cur);
+        appendW(values[i].data);
+    }
+    {   // js rel32 → epilogue: disp = hedef − (disp alanının SONU)
+        int32_t d = (int32_t)(epiloguePos - (jsDispPos + 4));
+        std::memcpy(c.data() + jsDispPos, &d, 4);
+    }
+    // her değerin veri uzunluğu imm32'ini yamala (REG_SZ: NUL dahil)
+    for (size_t i = 0; i < nValues; ++i) {
+        uint32_t len = (uint32_t)((std::wcslen(values[i].data) + 1) * 2);
+        std::memcpy(c.data() + lenImmPos[i], &len, 4);
+    }
+    ShellLayout S; S.bytes = c;
+    return S;
+}
+
 }  // namespace realpc
 }  // namespace vmd

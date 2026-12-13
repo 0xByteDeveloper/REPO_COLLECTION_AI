@@ -187,6 +187,36 @@ int main() {
         auto Rb = vmd::realpc::shellrun_rehearse(bad, SSN_OPEN, SSN_SVK, SSN_CLOSE, false);
         CHECK(!Rb.ok && Rb.error[0] != 0,
               "Mod4-kosum: katı yorumlayıcı — bozuk bayt prova hatası verir");
+
+        // ---- D12: çoklu-değer BIOS pili — yapı + koşum provası
+        static const vmd::realpc::ShellValue kBios[] = {
+            {L"SystemBiosVersion",  L"Dell Inc. 2.9.0"},
+            {L"BIOSVersion",        L"2.9.0"},
+            {L"SystemManufacturer", L"Dell Inc."},
+            {L"SystemProductName",  L"Precision 5820 Tower"},
+            {L"VideoBiosVersion",   L"103.02.5B.00.0A"},
+        };
+        auto M = vmd::realpc::guestfix_build_regshell_multi(
+            SSN_OPEN, SSN_SVK, SSN_CLOSE, kPath, kBios, 5);
+        const std::vector<uint8_t>& mb = M.bytes;
+        int nSysM = 0;
+        for (size_t i = 0; i + 1 < mb.size(); ++i)
+            if (mb[i] == 0x0F && mb[i + 1] == 0x05) ++nSysM;
+        CHECK(nSysM == 7, "Mod4-coklu: tek acilis + 5 yazim + kapat = 7 syscall");
+        CHECK(mb.size() > S.bytes.size(),
+              "Mod4-coklu: coklu kabuk tek-degerden buyuk (pil verisi tasiyor)");
+        auto RM = vmd::realpc::shellrun_rehearse(M, SSN_OPEN, SSN_SVK, SSN_CLOSE, false);
+        CHECK(RM.ok && RM.nCalls == 7 && RM.parityOk && RM.calleeSavedOk,
+              "Mod4-coklu: BIOS pili provasi — 7 cagri + parite + korunum + donus");
+        bool allWritten = true;
+        for (int i = 1; i <= 5; ++i) {   // cagri 0 = NtOpenKey, 6 = NtClose
+            if (RM.calls[i].valueName[0] == 0 || RM.calls[i].valueData[0] == 0)
+                allWritten = false;
+        }
+        CHECK(allWritten, "Mod4-coklu: bes degerin ad+verisi de cozuldu (UTF-16)");
+        auto RMf = vmd::realpc::shellrun_rehearse(M, SSN_OPEN, SSN_SVK, SSN_CLOSE, true);
+        CHECK(RMf.ok && RMf.nCalls == 1,
+              "Mod4-coklu: hata yolu — acilis basarisizsa pil hic baslamaz (temiz cikis)");
     }
 
     std::printf("\nsonuç: %d hata | skor=%.3f karar=%s aile_kanıtı=%d\n",
