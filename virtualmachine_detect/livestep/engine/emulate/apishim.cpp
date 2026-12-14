@@ -69,6 +69,17 @@ const StdcallEntry kStdcall[] = {
     {"heaplock", 4}, {"heapunlock", 4}, {"heapsetinformation", 16},
     {"heapqueryinformation", 20}, {"getprocessheap", 0},
     {"virtualalloc", 16}, {"virtualfree", 12}, {"virtualprotect", 16},
+    // v10 (D21-b): VMP loader'ının Zw/Nt çağrıları (5 arg = 20 bayt stdcall)
+    {"ntqueryinformationprocess", 20}, {"zwqueryinformationprocess", 20},
+    {"ntquerysysteminformation", 20}, {"zwquerysysteminformation", 20},
+    {"ntprotectvirtualmemory", 20}, {"zwprotectvirtualmemory", 20},
+    {"ntallocatevirtualmemory", 24}, {"zwallocatevirtualmemory", 24},
+    {"ntfreevirtualmemory", 16}, {"zwfreevirtualmemory", 16},
+    {"ntqueryvirtualmemory", 20}, {"zwqueryvirtualmemory", 20},
+    {"ntsetinformationthread", 20}, {"zwsetinformationthread", 20},
+    {"ntqueryobject", 20}, {"zwqueryobject", 20},
+    {"ntclose", 4}, {"zwclose", 4},
+    {"ntdelayexecution", 16}, {"zwdelayexecution", 16},
     {"virtualquery", 12}, {"virtuallock", 8}, {"virtualunlock", 8},
     {"globalalloc", 8}, {"globalfree", 4}, {"globallock", 4}, {"globalunlock", 4},
     {"globalhandle", 4}, {"globalrealloc", 12}, {"globalsize", 4},
@@ -260,6 +271,46 @@ u32 ApiShim::Win32StdcallBytes(const std::string& lowerFunc) {
     return 0xFFFFFFFFu;    // tabloda yok (çağıran taraf cdecl-probe ile karar verir)
 }
 
+// v10 (D21-a): isimden kayıtlı sahte modül tabanı çöz (yol ayır, küçült)
+u64 ApiShim::ModuleBaseFor(const std::string& name) const {
+    if (name.empty()) return 0;
+    std::string n = name;
+    size_t slash = n.find_last_of("\\/");
+    if (slash != std::string::npos) n = n.substr(slash + 1);
+    n = ToLower(n);
+    auto it = moduleBases_.find(n);
+    return it == moduleBases_.end() ? 0 : it->second;
+}
+
+// v10 (D21-a): bilinmeyen DLL için heap'te MZ+PE+BOŞ-export iskeleti kur —
+// paker dönen HMODULE'ü elle tararsa çökmesin (0 API bulur, GetProcAddress'e
+// geri döner; o yol dyn-stub'la çalışır).
+u64 ApiShim::MakeHeapFakeModule(const std::string& name) {
+    if (!allocHeap || !writeMem || !readMem) return 0;
+    u64 base = allocHeap(0x3000);
+    if (!base) return 0;
+    auto W8 = [&](u64 off, u8 v) { writeMem(base + off, &v, 1); };
+    auto W16 = [&](u64 off, u16 v) { writeMem(base + off, (u8*)&v, 2); };
+    auto W32 = [&](u64 off, u32 v) { writeMem(base + off, (u8*)&v, 4); };
+    W8(0x00, 'M'); W8(0x01, 'Z');
+    W32(0x3C, 0x100);
+    writeMem(base + 0x100, (const u8*)"PE\0\0", 4);
+    W16(0x104, 0x014C); W16(0x106, 1);
+    W16(0x114, 0xE0); W16(0x116, 0x2102);
+    W16(0x118, 0x010B);
+    W32(0x138, 0x1000); W32(0x13C, 0x200);
+    W32(0x150, 0x3000);
+    W32(0x178, 0x2000); W32(0x17C, 0x28);   // DataDir[0]: boş export dizini
+    // IMAGE_EXPORT_DIRECTORY @0x2000: 0 fonksiyon
+    W32(0x2000 + 0x14, 0);
+    W32(0x2000 + 0x18, 0);
+    W32(0x2000 + 0x1C, 0x2100);
+    W32(0x2000 + 0x20, 0x2200);
+    W32(0x2000 + 0x24, 0x2300);
+    (void)name;
+    return base;
+}
+
 void ApiShim::SetWallMode() {
     wallMode_ = true;
     wallHit_ = false;
@@ -322,7 +373,142 @@ u64 ApiShim::Handle(Emulator& emu, const std::string& dll, const std::string& fu
     // ------------------------------------------------------------------
     // Yaygın API'ler için gerçekçi davranış
     // ------------------------------------------------------------------
-    if (lname == "exitprocess" || lname == "exitthread" ||
+    // v10 (D21-b): CRT bellek işlevleri — GERÇEK semantik. ntdll bunları
+    // export eder; VMP unpacking kopyaları bunlar üzerinden akar (0 dönüp
+    // sessizce veri kaybetmek yerine gerçekten kopyala/sil/karşılaştır).
+    if (lname == "memcpy" || lname == "rtlcopymemory" || lname == "memmove" ||
+        lname == "rtlmovememory") {
+        u64 dst = args[0], src = args[1];
+        size_t n = (size_t)args[2];
+        if (readMem && writeMem && n && n <= 0x10000000) {
+            std::vector<u8> tmp(n);
+            if (readMem(src, tmp.data(), n)) writeMem(dst, tmp.data(), n);
+            else n = 0;
+        }
+        ret = args[0];
+        call.note = "n=" + std::to_string((u32)args[2]);
+    }
+    else if (lname == "memset" || lname == "rtlfillmemory") {
+        u64 dst = args[0];
+        u8 v = (u8)args[1];
+        size_t n = (size_t)args[2];
+        if (writeMem && n && n <= 0x10000000) {
+            std::vector<u8> tmp(n, v);
+            writeMem(dst, tmp.data(), n);
+        }
+        ret = args[0];
+        call.note = "val=" + std::to_string(v) + " n=" + std::to_string((u32)args[2]);
+    }
+    else if (lname == "rtlzeromemory") {
+        u64 dst = args[0];
+        size_t n = (size_t)args[1];
+        if (writeMem && n && n <= 0x10000000) {
+            std::vector<u8> tmp(n, 0);
+            writeMem(dst, tmp.data(), n);
+        }
+        ret = args[0];
+    }
+    else if (lname == "memcmp" || lname == "rtlcomparememory") {
+        u64 a = args[0], b = args[1];
+        size_t n = (size_t)args[2];
+        ret = 0;  // eşit
+        if (readMem && n && n <= 0x10000000) {
+            std::vector<u8> x(n), y(n);
+            if (readMem(a, x.data(), n) && readMem(b, y.data(), n)) {
+                for (size_t i = 0; i < n; i++)
+                    if (x[i] != y[i]) { ret = (x[i] < y[i]) ? (u64)-1 : 1; break; }
+            }
+        }
+        if (lname == "rtlcomparememory" && ret == 0) ret = n;  // Rtl: eşit bayt sayısı
+    }
+    else if (lname == "strlen" || lname == "strnlen") {
+        std::string s = ReadStr(*this, args[0], 4096);
+        ret = s.size();
+    }
+    else if (lname == "wcslen") {
+        if (readMem) {
+            u64 va = args[0]; ret = 0;
+            for (size_t i = 0; i < 4096; i++) {
+                u8 w[2] = {};
+                if (!readMem(va + i * 2, w, 2) || (w[0] == 0 && w[1] == 0)) break;
+                ret++;
+            }
+        }
+    }
+    else if (lname == "ntqueryinformationprocess" || lname == "zwqueryinformationprocess") {
+        // v10 (D21-b): VMP debugger-tespiti bunu kullanır (ProcessDebugPort
+        // 0x07, DebugObjectHandle 0x1E, DebugFlags 0x1F, HardErrorMode 0x34).
+        // Çıktı tamponunu YAZMADAN 0 dönmek çöp okutup akışı bozuyordu.
+        u32 cls = (u32)args[1];
+        if (writeMem && args[2]) {
+            u32 v = 0;
+            if (cls == 0x1f) v = 1;          // DebugFlags: 1 = debugged DEĞİL
+            WriteU32(*this, args[2], v);
+        }
+        ret = 0;                              // STATUS_SUCCESS
+        call.note = "class=" + ToHex(args[1]) + " (temiz ortam)";
+    }
+    else if (lname == "ntquerysysteminformation" || lname == "zwquerysysteminformation") {
+        // SystemKernelDebuggerInformation (0x23): debugger etkin DEĞİL
+        if (writeMem && args[1] == 0x23 && args[2]) {
+            u8 clean[6] = {};                 // KernelDebuggerEnabled=0, KdDebuggerNotPresent=1
+            clean[1] = 1;
+            writeMem(args[2], clean, 6);
+        }
+        ret = 0;                              // STATUS_SUCCESS
+        call.note = "class=" + ToHex(args[1]);
+    }
+    else if (lname == "ntqueryobject" || lname == "zwqueryobject" ||
+             lname == "ntqueryvirtualmemory" || lname == "zwqueryvirtualmemory" ||
+             lname == "ntqueryperformancecounter" || lname == "zwqueryperformancecounter" ||
+             lname == "ntquerysystemtime" || lname == "zwquerysystemtime" ||
+             lname == "ntquerysection" || lname == "zwquerysection") {
+        // bilgi sorguları: STATUS_SUCCESS + tampona 0 (tutumlu temizlik)
+        if (writeMem && args[2] && args[3] && args[3] <= 0x1000)
+            for (u64 i = 0; i < args[3]; i += 4) WriteU32(*this, args[2] + i, 0);
+        ret = 0;
+    }
+    else if (lname == "ntallocatevirtualmemory" || lname == "zwallocatevirtualmemory") {
+        // v10 (D21-b): VMP unpacking'İN KENDİ ayrımını buradan yapar.
+        // args: process, **base, zerobits, **size, alloctype, protect
+        u64 basePtr = args[1], sizePtr = args[3];
+        size_t want = 0x1000;
+        if (readMem && sizePtr) {
+            u32 v = 0;
+            if (readMem(sizePtr, (u8*)&v, 4) && v) want = (v + 0xFFF) & ~0xFFFull;
+        }
+        u64 va = allocHeap ? allocHeap(want) : 0;
+        if (va && writeMem) {
+            if (basePtr) WriteU32(*this, basePtr, (u32)va);
+            if (sizePtr) WriteU32(*this, sizePtr, (u32)want);
+        }
+        ret = va ? 0 : 0xC0000017ull;        // STATUS_SUCCESS / STATUS_NO_MEMORY
+        call.note = "size=0x" + ToHex(want) + " -> 0x" + ToHex(va);
+    }
+    else if (lname == "ntfreevirtualmemory" || lname == "zwfreevirtualmemory") {
+        ret = 0;
+    }
+    else if (lname == "ntprotectvirtualmemory" || lname == "zwprotectvirtualmemory") {
+        // args: process, *addr, *size, newProtect, *oldProtect
+        if (writeMem && args[4]) WriteU32(*this, args[4], 0x40);  // eski: RWX
+        ret = 0;                                // STATUS_SUCCESS
+        call.note = "RWX";
+    }
+    else if (lname == "ntopensection" || lname == "zwopensection" ||
+             lname == "ntopenfile" || lname == "zwopenfile" ||
+             lname == "ntcreatefile" || lname == "zwcreatefile" ||
+             lname == "ntcreatesection" || lname == "zwcreatesection" ||
+             lname == "ntmapviewofsection" || lname == "zwmapviewofsection" ||
+             lname == "ntunmapviewofsection" || lname == "zwunmapviewofsection" ||
+             lname == "ntcreateuserprocess" || lname == "ntqueryattributesfile" ||
+             lname == "zwqueryattributesfile" || lname == "ntopenobjectauditalarm") {
+        // v10 (D21-b): nesne-modeli/disk API'leri — handle YAZMADAN başarı
+        // dönmek çöp handle üretip akışı patlatıyordu (PC=0x5). Zarif
+        // başarısızlık: loader NT_SUCCESS kontrolüyle CRC/dosya yolunu atlar.
+        ret = 0xC0000034ull;                    // STATUS_OBJECT_NAME_NOT_FOUND
+        call.note = "STATUS_OBJECT_NAME_NOT_FOUND (nesne modeli yok — atlandi)";
+    }
+    else if (lname == "exitprocess" || lname == "exitthread" ||
         lname == "terminateprocess" || lname == "fatalappexita") {
         call.note = "process sonlandirildi (kod=" + std::to_string((u32)args[0]) + ")";
         stopEmu = true;
@@ -390,31 +576,60 @@ u64 ApiShim::Handle(Emulator& emu, const std::string& dll, const std::string& fu
             }
             call.note = "(exe kendisi, ImageBase)";
         } else {
-            std::string key = ToLower(name);
-            auto it = moduleHandles_.find(key);
-            if (it == moduleHandles_.end()) {
-                fakeHandleCounter_ += 0x10000;
-                moduleHandles_[key] = fakeHandleCounter_;
-                it = moduleHandles_.find(key);
+            // v10 (D21-a): ÖNCE kayıtlı sahte modül tabanı (export'lu!) —
+            // paker HMODULE'ü elle tarayabilsin
+            u64 mbase = ModuleBaseFor(name);
+            if (mbase) {
+                ret = mbase;
+                call.note = name + " -> sahte taban (export'lu)";
+            } else {
+                std::string key = ToLower(name);
+                auto it = moduleHandles_.find(key);
+                if (it == moduleHandles_.end()) {
+                    // v10 (D21-a): bilinmeyen DLL — heap'te MZ+PE iskeleti
+                    u64 fake = MakeHeapFakeModule(name);
+                    if (fake) {
+                        moduleHandles_[key] = fake;
+                        call.note = name + " -> heap sahte modul";
+                    } else {
+                        fakeHandleCounter_ += 0x10000;
+                        moduleHandles_[key] = fakeHandleCounter_;
+                    }
+                    it = moduleHandles_.find(key);
+                }
+                ret = it->second;
+                if (call.note.empty()) call.note = name;
             }
-            ret = it->second;
-            call.note = name;
         }
     }
-    else if (lname == "loadlibraryexa" || lname == "loadlibraryexw") {
-        // statik UCRT açılışta api-ms-win-crt-* / vcruntime yükleme dener —
-        // BAŞARISIZLIK CRT'yi erken çıkışa sokar. Sahte modul handle döndür
-        // (gerçek DLL kodu YÜKLENMEZ; içe aktarımları zaten exe'nin IAT'ında)
+    else if (lname == "loadlibrarya" || lname == "loadlibraryw" ||
+             lname == "loadlibraryexa" || lname == "loadlibraryexw") {
+        // v10 (D21-a): LoadLibraryA/W eklendi — düz LoadLibrary shim'de YOKTU,
+        // 0 dönüyordu ve VMP stub'ı "DLL yüklenemedi" deyip ExitProcess
+        // ediyordu (ImguimDemo.vmp.exe kanıtı: LoadLibraryA(ret=0) → çıkış).
+        // Kayıtlı modül → export'lu sahte taban; bilinmeyen → heap iskeleti;
+        // yüklenemez gibi davranmak YOK (paker ilerlesin).
         std::string name = ReadStr(*this, args[0]);
-        std::string key = "ex:" + ToLower(name);
-        auto it = moduleHandles_.find(key);
-        if (it == moduleHandles_.end()) {
-            fakeHandleCounter_ += 0x10000;
-            moduleHandles_[key] = fakeHandleCounter_;
-            it = moduleHandles_.find(key);
+        if (name.empty()) {
+            ret = imageBaseOverride;
+            call.note = "(exe kendisi, ImageBase)";
+        } else {
+            u64 mbase = ModuleBaseFor(name);
+            if (mbase) {
+                ret = mbase;
+                call.note = name + " -> sahte taban (export'lu)";
+            } else {
+                std::string key = "ll:" + ToLower(name);
+                auto it = moduleHandles_.find(key);
+                if (it == moduleHandles_.end()) {
+                    u64 fake = MakeHeapFakeModule(name);
+                    moduleHandles_[key] = fake ? fake : (fakeHandleCounter_ += 0x10000);
+                    it = moduleHandles_.find(key);
+                }
+                ret = it->second;
+                call.note = name + (mbase ? "" : " -> heap sahte modul");
+            }
         }
-        ret = it->second;
-        call.note = name.empty() ? "(exe)" : (name + " -> sahte handle");
     }
     else if (lname == "getprocaddress") {
         // rcx = module, rdx = proc name (string ya da ordinal)
@@ -449,8 +664,26 @@ u64 ApiShim::Handle(Emulator& emu, const std::string& dll, const std::string& fu
         call.note = "Windows 10 sahtesi";
     }
     else if (lname == "messageboxa" || lname == "messageboxw") {
-        std::string text = ReadStr(*this, args[1]);
-        std::string caption = ReadStr(*this, args[2]);
+        // v10 (D21-a): W varyantı UTF-16 okur (önceden ASCII okuyup "I"/"s"
+        // gibi tek karakter gösteriyordu — VMP hata mesajı kayboluyordu)
+        std::string text, caption;
+        if (lname.back() == 'w' && readMem) {
+            auto readW = [&](u64 va, std::string& out) {
+                out.clear();
+                if (!va) return;
+                for (size_t i = 0; i < 512; i++) {
+                    u8 w[2] = {};
+                    if (!readMem(va + i * 2, w, 2)) break;
+                    if (w[0] == 0 && w[1] == 0) break;
+                    out.push_back((char)w[0]);   // BMP Latin — güvenli
+                }
+            };
+            readW(args[1], text);
+            readW(args[2], caption);
+        } else {
+            text = ReadStr(*this, args[1]);
+            caption = ReadStr(*this, args[2]);
+        }
         call.note = "\"" + (text.size() > 60 ? text.substr(0, 60) + "..." : text) +
                     "\" / \"" + caption + "\"";
         if (out) out("[MessageBox] " + text + (caption.empty() ? "" : "  (caption: " + caption + ")"));

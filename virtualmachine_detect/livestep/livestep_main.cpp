@@ -18,6 +18,7 @@
 #include "sim/process.h"
 #include "sim/ntkern.h"
 #include "core/log.h"
+#include <capstone/capstone.h>
 
 #include <unicorn/x86.h>
 
@@ -441,10 +442,20 @@ int main(int argc, char** argv) {
             // eski degerleri kaydet (undo)
             std::vector<u8> old(bytes.size());
             g_s.img.ReadBytes(va, old.data(), old.size());
+            // v10 (D21): emülatör canlıysa ONUN belleğine de yaz — koşu
+            // penceresi içinde yama (livestep'in özü: crash→edit→cont)
+            if (g_s.emu) {
+                std::vector<u8> emuOld(bytes.size());
+                if (g_s.emu->ReadMem(va, emuOld.data(), bytes.size()))
+                    old = emuOld;                    // emülatördeki GERÇEK eski değer
+            }
             g_s.edits.push_back({va, old});
             if (g_s.img.WriteBytes(va, bytes.data(), bytes.size()))
-                LogLine(LogColor::Green, "yamalandi: 0x%llx, %zu bayt\n", (unsigned long long)va, bytes.size());
+                LogLine(LogColor::Green, "yamalandi: 0x%llx, %zu bayt%s\n",
+                        (unsigned long long)va, bytes.size(),
+                        g_s.emu ? " (goruntu + canli emulator)" : "");
             else LogErr("yazma aralik disi");
+            if (g_s.emu) g_s.emu->WriteMem(va, bytes.data(), bytes.size());
         }
 
         else if (cmd == "undo") {
@@ -452,8 +463,10 @@ int main(int argc, char** argv) {
             auto last = g_s.edits.back();
             g_s.edits.pop_back();
             g_s.img.WriteBytes(last.first, last.second.data(), last.second.size());
-            LogLine(LogColor::Green, "geri alindi: 0x%llx, %zu bayt\n",
-                    (unsigned long long)last.first, last.second.size());
+            if (g_s.emu) g_s.emu->WriteMem(last.first, last.second.data(), last.second.size());
+            LogLine(LogColor::Green, "geri alindi: 0x%llx, %zu bayt%s\n",
+                    (unsigned long long)last.first, last.second.size(),
+                    g_s.emu ? " (goruntu + canli emulator)" : "");
         }
 
         else if (cmd == "dump") {
@@ -479,6 +492,21 @@ int main(int argc, char** argv) {
                 cfg.traceEnabled = false;   // REPL sessiz
                 if (!g_s.emu->Setup(*g_s.pe, g_s.img, g_s.mapRep, g_s.arch, cfg) || !g_s.emu->Ok()) {
                     LogErr("emulator kurulamadi"); delete g_s.emu; g_s.emu = nullptr; continue;
+                }
+                // v10 (D21 — VMP/packer hedefleri): PEB→Ldr→modül zinciri + sahte
+                // export tablolarını KUR. VMP unpacker'ı IAT'yı PEB yürüyüşüyle
+                // yeniden kurar; Ldr=NULL olursa [PEB+0xC] okuması 0xC adresine
+                // düşüp UC_ERR_READ_UNMAPPED ile duruyordu (ImguimDemo.vmp.exe).
+                {
+                    SimConfig sc;
+                    PebTebBuilder pb(*g_s.emu, *g_s.pe, sc);
+                    const u64 sTop = g_s.emu->Config().stackTop;
+                    if (pb.Build(sTop, sTop - g_s.emu->Config().stackSize)) {
+                        pb.SetupTlsForTeb(g_s.emu->TebVa());
+                        LogLine(LogColor::Green, "WinInit: PEB/Ldr + sahte export tablolari kurulu (packer gezici uyumlu)\n");
+                    } else {
+                        LogWarn("WinInit: PEB/Ldr kurulumu basarisiz (davam ediliyor)\n");
+                    }
                 }
                 LogLine(LogColor::Green, "emulator kuruldu (Unicorn — stack/TEB/PEB/shadow-IAT)\n");
             }
@@ -511,7 +539,77 @@ int main(int argc, char** argv) {
         else if (cmd == "regs") {
             if (!g_s.emu) { LogErr("once run"); continue; }
             Emulator::RegDump r = g_s.emu->DumpRegs();
-            Emulator::PrintRegs(r);
+            Emulator::PrintRegs(r, g_s.arch == Arch::X86_64);
+        }
+
+        else if (cmd == "lastrun") {
+            // v10 (D21): son çalıştırılan komutların YOLU (PC halkası) —
+            // çökme/karar noktası forensiği: hangi döngüden, nereden geldik?
+            if (!g_s.emu) { LogErr("once run"); continue; }
+            size_t n = t.size() > 1 ? (size_t)strtoul(t[1].c_str(), nullptr, 0) : 40;
+            if (n > Emulator::PC_RING_SIZE) n = Emulator::PC_RING_SIZE;
+            auto& ring = g_s.emu->PcRing();
+            size_t cnt = g_s.emu->PcRingCount();
+            if (cnt == 0) { Log("  (PC halkasi bos)\n"); continue; }
+            size_t have = cnt < Emulator::PC_RING_SIZE ? cnt : Emulator::PC_RING_SIZE;
+            if (n > have) n = have;
+            Log("  son %zu komut (toplam %zu, eski→yeni):\n", n, cnt);
+            size_t base = cnt - n;   // mutlak sıra
+            for (size_t k = n; k-- > 0; ) {
+                size_t absIdx = base + k;
+                u64 pc = ring[absIdx % Emulator::PC_RING_SIZE];
+                // emülatör belleğinden komutu çözümle
+                u8 buf[16] = {};
+                std::string txt = "(cozumlenemedi)";
+                if (g_s.emu->ReadMem(pc, buf, 16)) {
+                    csh cs = g_s.emu->CsHandle();
+                    if (cs) {
+                        cs_insn* ins = nullptr;
+                        if (cs_disasm(cs, buf, 16, pc, 1, &ins)) {
+                            txt = std::string(ins[0].mnemonic) + " " + ins[0].op_str;
+                            cs_free(ins, 1);
+                        }
+                    }
+                }
+                Log("    #%zu  0x%08llx  %s\n", absIdx,
+                    (unsigned long long)pc, txt.c_str());
+            }
+        }
+
+        else if (cmd == "modlog") {
+            // v10 (D21-b): sahte-modül bölgesi okumaları — GPA/export yürüyüşü.
+            // (adresler ham basılır; isim çözümü offline yapılır)
+            if (!g_s.emu) { LogErr("once run"); continue; }
+            size_t n = t.size() > 1 ? (size_t)strtoul(t[1].c_str(), nullptr, 0) : 100;
+            auto& mr = g_s.emu->ModuleReads();
+            if (mr.empty()) { Log("  (sahte-modul erisimi yok)\n"); continue; }
+            size_t start = mr.size() > n ? mr.size() - n : 0;
+            Log("  sahte-modul erisimleri (%zu/%zu, eski→yeni):\n", n, mr.size());
+            for (size_t i = start; i < mr.size(); i++)
+                Log("    OKU 0x%08llx (%llu bayt)\n",
+                    (unsigned long long)mr[i].addr, (unsigned long long)mr[i].size);
+        }
+
+        else if (cmd == "memhist") {
+            // v10 (D21 teşhis): son bellek erişimleri — packer hangi yapıyı
+            // okurken NE buldu? (addr verilirse ±0x40 pencere; yoksa son n)
+            if (!g_s.emu) { LogErr("once run"); continue; }
+            size_t n = t.size() > 2 ? (size_t)strtoul(t[2].c_str(), nullptr, 0) : 20;
+            auto& ml = g_s.emu->MemLog();
+            if (ml.empty()) { Log("  (bellek erişim günlüğü bos — once run)\n"); continue; }
+            u64 around = t.size() > 1 ? ResolveAddr(t[1]) : 0;
+            size_t shown = 0;
+            for (size_t i = ml.size(); i-- > 0 && shown < n; ) {
+                const auto& m = ml[i];
+                if (around && (m.addr + m.size < around - 0x40 || m.addr > around + 0x40)) continue;
+                Log("  %s 0x%llx (%llu bayt) %s%s\n",
+                    m.write ? "YAZ" : "OKU", (unsigned long long)m.addr,
+                    (unsigned long long)m.size,
+                    m.write ? ToHex(m.value).c_str() : "",
+                    m.invalid ? "  [GECERSIZ]" : "");
+                shown++;
+            }
+            if (!shown) Log("  (pencerede erişim yok)\n");
         }
 
         else if (cmd == "mem2") {

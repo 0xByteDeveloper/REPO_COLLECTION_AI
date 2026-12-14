@@ -98,7 +98,8 @@ public:
         u64 rax, rbx, rcx, rdx, rsi, rdi, rbp, rsp, r8, r9, r10, r11, r12, r13, r14, r15, rip, eflags;
     };
     RegDump DumpRegs() const;
-    static void PrintRegs(const RegDump& r);
+    // v10 (D21): is64=false → 32-bit yerleşik GPR görünümü (eax..eip/esp/efl)
+    static void PrintRegs(const RegDump& r, bool is64 = true);
 
     // Veri
     const std::vector<TraceEntry>& Trace() const { return trace_; }
@@ -106,6 +107,22 @@ public:
     const std::vector<ApiCall>&    ApiCalls() const { return api_.Calls(); }
     const std::vector<MemAccess>&  Faults() const { return faults_; }
     std::string LastError() const { return lastErr_; }
+    // v10 (D21): son N komut adresi halkası — çökme/karar noktası forensiği.
+    // Her komutta 1 u64 yazısı (executed_++ ile aynı mertebe maliyet).
+    static const size_t PC_RING_SIZE = 1u << 20;      // 1M komut, 8 MB
+    const std::vector<u64>& PcRing() const { return pcRing_; }
+    size_t PcRingCount() const { return pcRingIdx_; }
+    // v10 (D21): capstone tanıtıcı (REPL lastrun çözümlemesi için)
+    csh CsHandle() const { return cs_; }
+    // v10 (D21-b): sahte-modül bölgesi (0x7C000000-0x7D000000) OKUMALARI —
+    // packer'ın export-tablosu yürüyüşü (GPA forensiği) burada izlenir;
+    // genel memlog'dan bağımsız, düşük hacimli, halka-tamponlu.
+    const std::vector<MemAccess>& ModuleReads() const { return modReads_; }
+    // v10 (D21-a): sahte modül tabanı kaydı (PebTebBuilder kurar — shim'in
+    // LoadLibrary*/GetModuleHandle* export'lu tabanı döndürmesi için)
+    void RegisterModuleBase(const std::string& lowerName, u64 base) {
+        api_.RegisterModuleBase(lowerName, base);
+    }
     // v8 (devirt tier-3): pass'ler arası kirli-takip günlüğünü sıfırla
     void ClearMemLog() { memLog_.clear(); }
 
@@ -207,7 +224,10 @@ private:
     size_t executed_ = 0;        // v8: komut sayacı (insCountOnly)
     std::string lastErr_;
     std::vector<TraceEntry> trace_;
+    std::vector<u64> pcRing_;        // v10 (D21): PC halkası (PC_RING_SIZE)
+    size_t pcRingIdx_ = 0;
     std::vector<MemAccess> memLog_;
+    std::vector<MemAccess> modReads_;      // v10 (D21-b): sahte-modül bölgesi okumaları
     std::vector<MemAccess> faults_;
     ApiShim api_;
     // v9.2: dinamik API stub'ları (GetProcAddress yoluyla)

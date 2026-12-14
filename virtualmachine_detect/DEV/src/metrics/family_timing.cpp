@@ -47,7 +47,8 @@ double trap_latency_us() {
 
 } // namespace
 
-    static void mb_timing_rdtsc_noise(MetricResult& r, const MetricContext& ctx) {
+void register_family_timing() {
+    VMD_METRIC("timing.rdtsc_noise", "timing", 1.0f, {
 #if defined(VMD_ARCH_X86)
         const double us = trap_latency_us();
         if (us > 1.8) {  // kalibrasyonlu tavan: yalnız bariz VM-exit maliyeti vurur
@@ -63,9 +64,9 @@ double trap_latency_us() {
 #else
         r.status = ObsStatus::Unavailable;
 #endif
-    }
+    });
 
-    static void mb_timing_sleep_drift(MetricResult& r, const MetricContext& ctx) {
+    VMD_METRIC("timing.sleep_drift", "timing", 1.0f, {
         // 400 ms uykunun gerçek süresi: pafish deseni — Sleep yamalanmışsa erken döner (≤450 eşik).
         const auto t0 = std::chrono::steady_clock::now();
         std::this_thread::sleep_for(std::chrono::milliseconds(400));
@@ -78,9 +79,9 @@ double trap_latency_us() {
             r.evidence.push_back(e);
             r.status = ObsStatus::Hit;
         } else r.status = ObsStatus::Miss;
-    }
+    });
 
-    static void mb_timing_sleep_jitter(MetricResult& r, const MetricContext& ctx) {
+    VMD_METRIC("timing.sleep_jitter", "timing", 1.0f, {
         // parti1 kanıtı: SherbekjonDev/vmdetect check_sleep_jitter — 20×1ms uykunun varyansı
         // >8 ms² ise VM-exit gecikme tepecikleri var (yakalama-olası, eşik kanıttan).
         const int N = 20;
@@ -103,9 +104,9 @@ double trap_latency_us() {
             r.evidence.push_back(e);
             r.status = ObsStatus::Hit;
         } else r.status = ObsStatus::Miss;
-    }
+    });
 
-    static void mb_timing_cpu_loop_throttle(MetricResult& r, const MetricContext& ctx) {
+    VMD_METRIC("timing.cpu_loop_throttle", "timing", 0.9f, {
         // parti1 kanıtı: SherbekjonDev/vmdetect check_cpu_loop — 2M toplamı >200 ms → kısıtlı VM.
         volatile long long acc = 0;
         const auto t0 = std::chrono::steady_clock::now();
@@ -119,9 +120,9 @@ double trap_latency_us() {
             r.evidence.push_back(e);
             r.status = ObsStatus::Hit;
         } else r.status = ObsStatus::Miss;
-    }
+    });
 
-    static void mb_timing_clock_skew(MetricResult& r, const MetricContext& ctx) {
+    VMD_METRIC("timing.clock_skew", "timing", 0.8f, {
         // Duvar saati ↔ monotoni saat sapması: canlı göç etkin VM'lerde büyür.
         using namespace std::chrono;
         const auto w0 = system_clock::now();
@@ -137,18 +138,7 @@ double trap_latency_us() {
             r.evidence.push_back(e);
             r.status = ObsStatus::Hit;
         } else r.status = ObsStatus::Miss;
-    }
-
-void register_family_timing() {
-    VMD_METRIC_FN("timing.rdtsc_noise", "timing", 1.0f, mb_timing_rdtsc_noise);
-
-    VMD_METRIC_FN("timing.sleep_drift", "timing", 1.0f, mb_timing_sleep_drift);
-
-    VMD_METRIC_FN("timing.sleep_jitter", "timing", 1.0f, mb_timing_sleep_jitter);
-
-    VMD_METRIC_FN("timing.cpu_loop_throttle", "timing", 0.9f, mb_timing_cpu_loop_throttle);
-
-    VMD_METRIC_FN("timing.clock_skew", "timing", 0.8f, mb_timing_clock_skew);
+    });
 }
 
 } // namespace vmd

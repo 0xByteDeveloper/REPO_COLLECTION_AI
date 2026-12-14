@@ -57,6 +57,21 @@ public:
     static u32 Win32StdcallBytes(const std::string& lowerFunc);
     void NoteStackCleanupUnknown() { stackCleanupUnknown_++; }
 
+    // v10 (D21-a — VMP/packer): kayıtlı sahte modül tabanları. LoadLibrary*/
+    // GetModuleHandle* bu tabanları döndürür — paker dönen HMODULE'ün export
+    // tablosunu KENDİSİ tarayabilsin (PebTebBuilder'ın export'lu modülleriyle
+    // aynı taban). Bilinmeyen DLL'ler için heap'te MZ+PE+boş-export iskeleti
+    // kurulur (GetProcAddress yolu dyn-stub'la çalışmaya devam eder).
+    void RegisterModuleBase(const std::string& lowerName, u64 base) {
+        moduleBases_[lowerName] = base;
+    }
+    u64 ModuleBaseFor(const std::string& name) const;   // 0 = bilinmiyor
+
+private:
+    u64 MakeHeapFakeModule(const std::string& name);    // v10 (D21-a)
+
+public:
+
     // Okunabilir string argümanı okumak için emülatör bellek erişimi
     std::function<bool(u64, u8*, size_t)> readMem;
     std::function<bool(u64, const u8*, size_t)> writeMem;   // v9.2: yapı doldurma
@@ -74,6 +89,7 @@ private:
     size_t logLimit_ = 4096;
     std::unordered_map<std::string, u64> moduleHandles_; // GetModuleHandle sahtesi
     std::unordered_map<std::string, u64> procAddresses_; // GetProcAddress sahtesi
+    std::unordered_map<std::string, u64> moduleBases_;   // v10 (D21-a): sahte modül tabanları
     u64 fakeHandleCounter_ = 0x00AB0000;
     // v9.2
     bool wallMode_ = false;

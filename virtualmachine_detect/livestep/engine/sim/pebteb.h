@@ -58,6 +58,11 @@ private:
     u64 WriteUtf16Heap(const std::string& ascii);      // heap'e UTF-16LE yazar
     u64 WriteZeroBlock(size_t n);                      // sıfırlı heap bloğu
     void FillTebCommon(u64 teb, u64 stackBase, u64 stackLimit, u32 tid);
+    // v10 (D21 — ImguimDemo.vmp.exe): 32-bit sahte modüle GERÇEK çözümlenebilir
+    // export tablosu yazar (VMP unpacker'ı PEB→Ldr→kernel32 export yürüyüşüyle
+    // IAT kurar). Fonksiyon adresleri MakeDynApiStub çağrılabilir stub'ları.
+    void BuildFakeExports(u64 base, const std::string& dllName,
+                          const std::vector<const char*>& names);
     Emulator& emu_;
     const PE& pe_;
     const SimConfig& cfg_;

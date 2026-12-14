@@ -25,10 +25,33 @@ bool Emulator::Setup(const Binary& bin, const MappedImage& img, const MapReport&
     if (cs_) { cs_close(&cs_); cs_ = 0; }
     cfg_ = cfg;
     arch_ = arch;
+    // v10 DÜZELTME (D21 — ImguimDemo.vmp.exe, PE32/VMProtect hedefi):
+    // EmuConfig varsayılanları x64 adres uzayındaydı (stackTop=0x7FF000000000,
+    // heapBase=0x500000000000). 32-bit modda ESP=(u32)(stackTop-0x100)=0xFFFFFF00'e
+    // kesiliyor, stack/heap/TEB/PEB 4GB ÜSTÜNDE map'li kalıyordu → ilk 'call'
+    // (push) UC_ERR_WRITE_UNMAPPED ile duruyordu. 32-bit hedeflerde adresleri
+    // 4GB altına indir; heap görüntünün üstüne binerse 16MB adımla yukarı kaydır
+    // (dyn-stub bölgesi 0x76000000'den önce dur).
+    if (arch != Arch::X86_64) {
+        if (cfg_.stackTop > 0xFFFF0000ull) cfg_.stackTop = 0x40000000ull;  // 1 GB
+        if (cfg_.heapBase > 0xFFFF0000ull) cfg_.heapBase = 0x10000000ull;  // 256 MB
+        u64 imgEnd = (img.Base() + img.Size() + 0xFFF) & ~0xFFFull;
+        while (cfg_.heapBase < imgEnd + 0x100000ull &&
+               cfg_.heapBase + cfg_.heapSize < 0x75000000ull)
+            cfg_.heapBase += 0x01000000ull;
+        // v10 (D21-a): Win32 x86 API'leri STDCALL'dur — çağrılan argümanları
+        // söker. strictStdcall kapalıyken cleanupBytes=0 kalıyor, her API
+        // çağrısında yığın 4*n kayıyor, VM'in push/pop dengesi bozulup
+        // pop edi bir ARGÜMANI (0xd4) alıyordu. 32-bit modda zorunlu.
+        cfg_.strictStdcall = true;
+    }
     mapRep_ = &mapRep;
     finished_ = false;
     yieldReq_ = false;
     trace_.clear(); memLog_.clear(); faults_.clear();
+    modReads_.clear();                      // v10 (D21-b)
+    pcRing_.assign(PC_RING_SIZE, 0);   // v10 (D21): PC forensik halkası
+    pcRingIdx_ = 0;
     api_ = ApiShim{};
     api_.allocHeap = [this](size_t n) { return AllocHeap(n); };
     api_.readMem = [this](u64 va, u8* o, size_t n) { return ReadMem(va, o, n); };
@@ -79,6 +102,20 @@ bool Emulator::Setup(const Binary& bin, const MappedImage& img, const MapReport&
     if (uc_mem_map(uc_, DYN_STUB_BASE, DYN_STUB_SIZE, UC_PROT_ALL) != UC_ERR_OK) {
         lastErr_ = "dinamik stub bolgesi map edilemedi";
         return false;
+    }
+
+    // 4c) v10 (D21-c): KUSER_SHARED_DATA — her Windows sürecinde 0x7FFE0000'de
+    // sabit sayfa. VMP runtime'ı NtSystemRoot/QPC alanlarını buradan okur
+    // (0x7ffe0260 okuması unmapped'e düşüyordu).
+    if (uc_mem_map(uc_, 0x7FFE0000ull, 0x1000, UC_PROT_ALL) == UC_ERR_OK) {
+        u8 ksd[0x1000] = {};
+        // +0x30: NtSystemRoot = L"C:\Windows"
+        const wchar_t* sysroot = L"C:\\Windows";
+        memcpy(ksd + 0x30, sysroot, (wcslen(sysroot) + 1) * 2);
+        // +0x04: TickCountMultiplier (deterministik)
+        *(u32*)(ksd + 0x04) = 0x0FA00000u;
+        // +0x2C8? cookie alanları — 0 kalsın (determinizm)
+        uc_mem_write(uc_, 0x7FFE0000ull, ksd, sizeof ksd);
     }
 
     // 5) hook'lar
@@ -230,6 +267,11 @@ void Emulator::HookCode(uc_engine* uc, uint64_t address, uint32_t size, void* ud
 
     // 3) instruction trace / sayaç (SIM: her modda say — bütçe/istatistik)
     self->executed_++;
+    // v10 (D21): PC halkası — son 1M komutun adresi (çökme forensiği)
+    if (self->pcRing_.size() == Emulator::PC_RING_SIZE) {
+        self->pcRing_[self->pcRingIdx_ % Emulator::PC_RING_SIZE] = address;
+        self->pcRingIdx_++;
+    }
     if (self->cfg_.insCountOnly) {
         return;
     }
@@ -279,11 +321,21 @@ void Emulator::HookMemAccess(uc_engine* uc, uc_mem_type type, uint64_t address,
                              int size, int64_t value, void* ud) {
     (void)uc;
     Emulator* self = (Emulator*)ud;
-    if (self->memLog_.size() < 65536) {
+    // v10 (D21-b): kapasite 2M — uzun packer koşularında GPA/export yürüyüşü
+    // gibi ERKEN erişimler de görünsün (son 2M erişim halka gibi korunur)
+    if (self->memLog_.size() >= 2000000)
+        self->memLog_.erase(self->memLog_.begin(), self->memLog_.begin() + 65536);
+    if (self->memLog_.size() < 2000000) {
         MemAccess m;
         m.addr = address; m.size = (u64)size; m.value = (u64)value;
         m.write = (type == UC_MEM_WRITE);
         self->memLog_.push_back(m);
+        // v10 (D21-b): sahte-modül bölgesi — GPA/export yürüyüş forensiği
+        if (address >= 0x7C000000ull && address < 0x7D000000ull) {
+            if (self->modReads_.size() >= 262144)
+                self->modReads_.erase(self->modReads_.begin(), self->modReads_.begin() + 16384);
+            self->modReads_.push_back(m);
+        }
     }
 }
 
@@ -397,25 +449,47 @@ void Emulator::SetReg(int ucReg, u64 v) {
 Emulator::RegDump Emulator::DumpRegs() const {
     RegDump r = {};
     if (!uc_) return r;
-    int regs[] = {UC_X86_REG_RAX, UC_X86_REG_RBX, UC_X86_REG_RCX, UC_X86_REG_RDX,
-                  UC_X86_REG_RSI, UC_X86_REG_RDI, UC_X86_REG_RBP, UC_X86_REG_RSP,
-                  UC_X86_REG_R8, UC_X86_REG_R9, UC_X86_REG_R10, UC_X86_REG_R11,
-                  UC_X86_REG_R12, UC_X86_REG_R13, UC_X86_REG_R14, UC_X86_REG_R15,
-                  UC_X86_REG_RIP, UC_X86_REG_EFLAGS};
-    u64* out[] = {&r.rax, &r.rbx, &r.rcx, &r.rdx, &r.rsi, &r.rdi, &r.rbp, &r.rsp,
-                  &r.r8, &r.r9, &r.r10, &r.r11, &r.r12, &r.r13, &r.r14, &r.r15,
-                  &r.rip, &r.eflags};
-    for (int i = 0; i < 18; i++) uc_reg_read(uc_, regs[i], out[i]);
+    if (arch_ == Arch::X86_64) {
+        int regs[] = {UC_X86_REG_RAX, UC_X86_REG_RBX, UC_X86_REG_RCX, UC_X86_REG_RDX,
+                      UC_X86_REG_RSI, UC_X86_REG_RDI, UC_X86_REG_RBP, UC_X86_REG_RSP,
+                      UC_X86_REG_R8, UC_X86_REG_R9, UC_X86_REG_R10, UC_X86_REG_R11,
+                      UC_X86_REG_R12, UC_X86_REG_R13, UC_X86_REG_R14, UC_X86_REG_R15,
+                      UC_X86_REG_RIP, UC_X86_REG_EFLAGS};
+        u64* out[] = {&r.rax, &r.rbx, &r.rcx, &r.rdx, &r.rsi, &r.rdi, &r.rbp, &r.rsp,
+                      &r.r8, &r.r9, &r.r10, &r.r11, &r.r12, &r.r13, &r.r14, &r.r15,
+                      &r.rip, &r.eflags};
+        for (int i = 0; i < 18; i++) uc_reg_read(uc_, regs[i], out[i]);
+    } else {
+        // v10 DÜZELTME (D21): 32-bit modda x64 GPR kimlikleri Unicorn'da no-op'tu
+        // (regs hep 0 + deprecation uyarısı). EAX..EDI/EIP/ESP/EFLAGS oku.
+        int regs[] = {UC_X86_REG_EAX, UC_X86_REG_EBX, UC_X86_REG_ECX, UC_X86_REG_EDX,
+                      UC_X86_REG_ESI, UC_X86_REG_EDI, UC_X86_REG_EBP, UC_X86_REG_ESP,
+                      UC_X86_REG_EIP, UC_X86_REG_EFLAGS};
+        u32 v[10] = {};
+        for (int i = 0; i < 10; i++) uc_reg_read(uc_, regs[i], &v[i]);
+        u64* out[] = {&r.rax, &r.rbx, &r.rcx, &r.rdx, &r.rsi, &r.rdi, &r.rbp, &r.rsp,
+                      &r.rip, &r.eflags};
+        for (int i = 0; i < 10; i++) *out[i] = v[i];
+        r.r8 = r.r9 = r.r10 = r.r11 = r.r12 = r.r13 = r.r14 = r.r15 = 0;
+    }
     return r;
 }
 
-void Emulator::PrintRegs(const RegDump& r) {
-    Log("  rax=%016llx rbx=%016llx rcx=%016llx\n", r.rax, r.rbx, r.rcx);
-    Log("  rdx=%016llx rsi=%016llx rdi=%016llx\n", r.rdx, r.rsi, r.rdi);
-    Log("  rbp=%016llx rsp=%016llx rip=%016llx\n", r.rbp, r.rsp, r.rip);
-    Log("  r8 =%016llx r9 =%016llx r10=%016llx\n", r.r8, r.r9, r.r10);
-    Log("  r11=%016llx r12=%016llx r13=%016llx\n", r.r11, r.r12, r.r13);
-    Log("  r14=%016llx r15=%016llx efl=%08llx\n", r.r14, r.r15, r.eflags);
+void Emulator::PrintRegs(const RegDump& r, bool is64) {
+    if (is64) {
+        Log("  rax=%016llx rbx=%016llx rcx=%016llx\n", r.rax, r.rbx, r.rcx);
+        Log("  rdx=%016llx rsi=%016llx rdi=%016llx\n", r.rdx, r.rsi, r.rdi);
+        Log("  rbp=%016llx rsp=%016llx rip=%016llx\n", r.rbp, r.rsp, r.rip);
+        Log("  r8 =%016llx r9 =%016llx r10=%016llx\n", r.r8, r.r9, r.r10);
+        Log("  r11=%016llx r12=%016llx r13=%016llx\n", r.r11, r.r12, r.r13);
+        Log("  r14=%016llx r15=%016llx efl=%08llx\n", r.r14, r.r15, r.eflags);
+    } else {
+        // v10 (D21): 32-bit hedef için yerleşik GPR görünümü
+        Log("  eax=%08llx ebx=%08llx ecx=%08llx\n", r.rax, r.rbx, r.rcx);
+        Log("  edx=%08llx esi=%08llx edi=%08llx\n", r.rdx, r.rsi, r.rdi);
+        Log("  ebp=%08llx esp=%08llx eip=%08llx efl=%08llx\n",
+            r.rbp, r.rsp, r.rip, r.eflags);
+    }
 }
 
 bool Emulator::ReadMem(u64 va, u8* out, size_t n) const {

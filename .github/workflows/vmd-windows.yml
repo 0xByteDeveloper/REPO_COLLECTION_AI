@@ -150,19 +150,3 @@ jobs:
           }
           Write-Host "Gmeasure bataryası beklenen kaniti uretemedi"
           exit 1
-
-      # D20: gerçek-VM (ZBX) testleri için MSVC binary paketi indirilebilir olsun.
-      - name: Windows binary paketi (artifact)
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: vmd-win64-msvc
-          path: |
-            build/vmd_scan.exe
-            build/vmd_guard.dll
-            build/vmd_host.exe
-            build/vmd_realpc.exe
-            build/vmd_test.exe
-            build/conread.exe
-          if-no-files-found: warn
-          retention-days: 14
