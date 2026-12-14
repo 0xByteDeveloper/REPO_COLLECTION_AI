@@ -58,6 +58,12 @@ endif()
 add_executable(vmd_realpc src/dispatch/realpc_main.cpp src/mod4/guestfix.cpp src/mod4/shellbuild.cpp src/mod4/shellrun.cpp src/mod4/gmeasure.cpp)
 target_link_libraries(vmd_realpc PRIVATE vmd_core)
 
+# D20: PID ile hedef konsol okuyucu (ZBX gerçek-VM testleri; Windows-only).
+if (WIN32)
+    add_executable(conread tools/conread.cpp)
+    target_link_libraries(conread PRIVATE vmd_core)
+endif()
+
 # Test (motor duman testi — Linux'ta canlı kanallarla koşar).
 enable_testing()
 add_executable(vmd_test tests/test_engine.cpp)
