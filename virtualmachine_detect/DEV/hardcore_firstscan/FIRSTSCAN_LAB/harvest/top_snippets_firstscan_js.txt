@@ -1,0 +1,413 @@
+// ------------------------------------------------------------------
+// KAYNAK: github.com/itsmehrawrxd/rawrz-http-encryptor (puan 641.0)
+function checkDependencies() {
+  console.log('📋 Checking dependencies...\n');
+  
+  const packagePath = path.join(__dirname, '..', 'package.json');
+  if (!fs.existsSync(packagePath)) {
+    console.error('❌ package.json not found');
+    return;
+  }
+  
+  const pkg = JSON.parse(fs.readFileSync(packagePath, 'utf8'));
+  const deps = { ...pkg.dependencies, ...pkg.devDependencies };
+  
+  console.log('📦 Installed dependencies:');
+  Object.entries(deps).forEach(([name, version]) => {
+    console.log(`   ${name}: ${version}`);
+  });
+  
+  console.log(`\nTotal dependencies: ${Object.keys(deps).length}`);
+}
+
+function main() {
+  console.log('🛡️  RawrZ Security Audit Tool');
+  console.log('==============================\n');
+  
+  checkDependencies();
+  console.log('');
+  runAudit();
+}
+
+if (require.main === module) {
+  main();
+}
+
+module.exports = { runAudit, checkDependencies };
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/itsmehrawrxd/itsmehrawrxd (puan 630.0)
+function generateWindowsHeader(evasion, beaconism, isX86 = false) {
+    let header = '#include <windows.h>\n';
+    header += '#include <wininet.h>\n';
+    header += '#include <winreg.h>\n';
+    header += '#include <tlhelp32.h>\n';
+    header += '#include <psapi.h>\n';
+    header += '#pragma comment(lib, "wininet.lib")\n';
+    header += '#pragma comment(lib, "advapi32.lib")\n';
+    header += '#pragma comment(lib, "psapi.lib")\n\n';
+    
+    if (beaconism && beaconism.sslTls) {
+        header += '#include <wincrypt.h>\n';
+        header += '#pragma comment(lib, "crypt32.lib")\n\n';
+    }
+    
+    if (evasion && evasion.antiVM) {
+        header += '// Anti-VM detection\n';
+        header += 'BOOL IsVirtualMachine() {\n';
+        header += '    // Check for VM artifacts\n';
+        header += '    return FALSE;\n';
+        header += '}\n\n';
+    }
+    
+    return header;
+}
+
+function generateL
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/fra-sm/captainhook (puan 627.0)
+function kusershdDebuggerEnabled()
+    {
+        MemoryAccessMonitor.enable({base: KUSER_SHARED_DATA, size: Process.pageSize}, {
+            onAccess: function (details) {
+                console.log(details.operation, details.from, details.address);
+                if (details.address.equals(KUSER_SHARED_DATA.add(KdDebuggerEnabledOffset)) &&
+                    appModules.has(details.from))
+                {
+                    send("[Memory Fingerprinting] KUSER_SHARED_DATA->KdDebuggerEnabled");
+                    //patch the calling code somehow
+                }
+                else if (details.address.equals(KUSER_SHARED_DATA.add(InterruptTimeOffset)) &&
+                         appModules.has(details.from))
+                {
+                    send("[Timing] KUSER_SHARED_DATA->InterruptTime");
+                    //patch the calling code somehow
+                }
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/fra-sm/captainhook (puan 627.0)
+function checkEmulationProcesses(process, isUtf16)
+    {
+      if (!isUtf16)
+      {
+        let to_check1 = process.readUtf8String().toLowerCase();
+        if (to_check1.includes("vmsrvc") ||
+            to_check1.includes("vmusrvc"))
+        {
+            send("[Emulation] VirtualPC - process checked: ", process.readUtf8String());
+            process.writeUtf8String('meow');
+        }
+        if (to_check1.includes("xenservice") ||
+            to_check1.includes("xsvc_depriv"))
+        {
+            send("[Emulation] Xen - process checked: ", process.readUtf8String());
+            process.writeUtf8String('meow');
+        }
+        if (to_check1.includes("qemu"))
+        {
+            send("[Emulation] QEMU - process checked: ", process.readUtf8String());
+            process.writeUtf8String('meow');
+        }
+      }
+
+      else
+      {
+        let to_check2 = process.readUtf16String().
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/fra-sm/captainhook (puan 627.0)
+function checkEmulationRegistry(reg, func, isUtf16)
+    {
+        if (!isUtf16)
+        {
+            let to_check1 = reg.readAnsiString().toLowerCase();
+            if (to_check1.includes("vpcbus") ||
+                to_check1.includes("vpcuhub") ||
+                to_check1.includes("vpc-s3") ||
+                to_check1.includes("msvmmouf") ||
+                to_check1.includes("ven_5333"))
+            {
+                send(`[Emulation] VirtualPC - registry key checked via ${func}: ${reg.readAnsiString()}`);
+                reg.writeAnsiString('meow');
+            }
+            if (to_check1.includes("xen"))
+            {
+                send(`[Emulation] Xen - registry key checked via ${func}: ${reg.readAnsiString()}`);
+                reg.writeAnsiString('meow');
+            }
+            if (to_check1.includes("qemu"))
+            {
+                send(`[Emulation] QEMU - registr
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/fra-sm/captainhook (puan 627.0)
+function onCpuid (context) {
+        if (Process.pointerSize === 4)
+        {
+            if (context.eax.toInt32() === 1)
+            {
+                //set 31st bit of ecx to 0
+                let mask = ~(1 << 31);
+                context.ecx = ptr(mask & context.ecx.toInt32());
+                send("[CPU Fingerprinting] CPUID(EAX=0x1)");
+            }
+                
+            if (context.eax.toInt32() === 1073741824)
+            {
+                //set the returned content to 0
+                context.ebx = ptr(0);
+                context.ecx = ptr(0);
+                context.edx = ptr(0);
+                send("[CPU Fingerprinting] CPUID(EAX=0x40000000)");
+            }
+        }
+        else
+        {
+            if (context.rax.toInt32() === 1)
+            {
+                //set 31st bit of ecx to 0
+                let mask = ~(1 << 31);
+                context.rcx = ptr(mask
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/fra-sm/captainhook (puan 627.0)
+function checkMemoryFingerprintingTechniques (context) {
+        var curInstruction = Instruction.parse(context.pc);
+        var value = '';
+        
+        for (let op of curInstruction.operands)
+        {
+            if (op.type === 'reg')
+                value = context[op.value] !== undefined ? context[op.value].toString().replace("0x", "") : '';                    
+            else if (op.type === 'imm')
+                value = op.value.toString(16);
+            
+            switch (value) {
+                case KUSER_SHARED_DATA.add(KdDebuggerEnabledOffset).toString(16):
+                    send("[Memory Fingerprinting] KUSER_SHARED_DATA->KdDebuggerEnabled");
+                    break;
+                case KUSER_SHARED_DATA.add(InterruptTimeOffset).toString(16):
+                    send("[Timing] KUSER_SHARED_DATA->InterruptTime");
+                    break;
+                case K
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/fra-sm/captainhook (puan 627.0)
+function wmiExec (context) {
+        Memory.protect(context.r10, Process.pageSize, 'rwx');
+        //this prints test.exe!CWbemObject::GetUnmarshalClass
+        console.log(DebugSymbol.fromAddress(context.r10)); //this should be the location of ExecQuery inside the test.exe binary, but it's not
+        //console.log(hexdump(context.r10));
+    } */
+
+	for (let thread of threads)
+    {
+        //threadIds.push(thread.id);
+        //console.log(thread.id);
+
+        //consider writing a "CModule" instead to improve performance
+        Stalker.follow(thread.id, {
+            events: {
+                exec: false, //trace every instruction
+                block: false,
+                compile: true
+            },  
+
+            transform(iterator) {
+                let instruction = iterator.next();
+                let isAppCode = appModules.has(instruction.address);
+                //console.l
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/darknode-official/darknode-web (puan 497.5)
+function backdooring and persistence',
+      'Session tracking and credential management',
+      'Logging of all actions for reporting'
+    ]
+  },
+  {
+    name: 'CloudMapper',
+    cloud: 'aws',
+    category: 'Inventory',
+    description: 'Generates network topology diagrams of AWS environments and identifies public exposure of resources. Helps visualize VPC architecture, security groups, and network connectivity.',
+    repository: 'https://github.com/duo-labs/cloudmapper',
+    install: 'git clone https://github.com/duo-labs/cloudmapper.git\ncd cloudmapper\npip install -r requirements.txt\npython setup.py install',
+    usage: 'python cloudmapper.py collect --account <account-name>\npython cloudmapper.py prepare --account <account-name>\npython cloudmapper.py webserver\npython cloudmapper.py report --account <account-name>\npython cloudmapper.py find_admins --account <account-name>',
+    f
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/michaelai0/sentinel-public (puan 471.0)
+function detectStringEncoding(typeName: string): string {
+    if (typeName.includes('unicode') || typeName.includes('utf16')) return 'UNICODE';
+    if (typeName.includes('utf8')) return 'UTF8';
+    return 'ASCII';
+  }
+
+  /** Checks if type represents a string type */
+  function isStringType(typeName: string): boolean {
+    return typeName.includes('string') || typeName.includes('char');
+  }
+
+  /** Extracts string value from data item if valid */
+  function extractStringValue(data: Data, typeName: string): StringInfo | null {
+    try {
+      const value = data.getValue();
+      if (typeof value === 'string' && value.length >= 4) {
+        return {
+          value: value.substring(0, 500), // Limit length
+          address: data.getAddress().toString(),
+          type: detectStringEncoding(typeName),
+        };
+      }
+    } catch {
+      // Skip unreadable
+    }
+    return null;
+  }
+
+  fu
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/michaelai0/sentinel-public (puan 471.0)
+function scanBlockForCrypto(
+    block: MemoryBlock,
+    memory: Memory,
+    minConfidence: number,
+    seenAddresses: Set<string>,
+  ): CryptoFinding[] {
+    const findings: CryptoFinding[] = [];
+    if (!block.isInitialized() || monitor.isCancelled()) return findings;
+
+    const blockStart = block.getStart();
+    const blockSize = block.getSize();
+    const stride = 4; // Word-aligned
+
+    for (let offset = 0; offset < blockSize - 16; offset += stride) {
+      try {
+        const addr = blockStart.add(offset);
+        const addrStr = addr.toString();
+        if (seenAddresses.has(addrStr)) continue;
+
+        for (const pattern of CRYPTO_PATTERNS) {
+          const finding = matchPatternAtAddress(memory, addr, pattern, minConfidence);
+          if (finding) {
+            seenAddresses.add(addrStr);
+            findings.push(finding);
+            offset += pattern.pattern.length;
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/michaelai0/sentinel-public (puan 471.0)
+function scanForCrypto(minConfidence: number): CryptoFinding[] {
+    const memory = currentProgram.getMemory();
+    const seenAddresses = new Set<string>();
+    const findings: CryptoFinding[] = [];
+
+    for (const block of memory.getBlocks()) {
+      findings.push(...scanBlockForCrypto(block, memory, minConfidence, seenAddresses));
+    }
+
+    return findings;
+  }
+
+  /**
+   * Scan for common crypto API imports/exports
+   */
+  function scanForCryptoAPIs(): CryptoFinding[] {
+    const findings: CryptoFinding[] = [];
+    const symbolTable = currentProgram.getSymbolTable();
+
+    // Common crypto API patterns
+    const cryptoAPIs = [
+      { pattern: /crypt|cipher|hash|digest/i, algorithm: 'Generic Crypto' },
+      { pattern: /aes|rijndael/i, algorithm: 'AES' },
+      { pattern: /md5/i, algorithm: 'MD5' },
+      { pattern: /sha1|sha2|sha256|sha512/i, algorithm: 'SHA' },
+      { pattern: /rsa/
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/michaelai0/sentinel-public (puan 471.0)
+function scanForCryptoAPIs(): CryptoFinding[] {
+    const findings: CryptoFinding[] = [];
+    const symbolTable = currentProgram.getSymbolTable();
+
+    // Common crypto API patterns
+    const cryptoAPIs = [
+      { pattern: /crypt|cipher|hash|digest/i, algorithm: 'Generic Crypto' },
+      { pattern: /aes|rijndael/i, algorithm: 'AES' },
+      { pattern: /md5/i, algorithm: 'MD5' },
+      { pattern: /sha1|sha2|sha256|sha512/i, algorithm: 'SHA' },
+      { pattern: /rsa/i, algorithm: 'RSA' },
+      { pattern: /des|3des/i, algorithm: 'DES' },
+      { pattern: /rc4|arcfour/i, algorithm: 'RC4' },
+      { pattern: /chacha|salsa/i, algorithm: 'ChaCha/Salsa' },
+      { pattern: /bcrypt|scrypt|argon/i, algorithm: 'Key Derivation' },
+      { pattern: /hmac/i, algorithm: 'HMAC' },
+    ];
+
+    const externals = symbolTable.getExternalSymbols();
+    while (externals.hasNext()) {
+      const symbol = ext
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/michaelai0/sentinel-public (puan 471.0)
+function processCalledFunction(
+    calledFunc: GhidraFunction,
+    callerFunc: GhidraFunction,
+    imports: Map<string, ImportInfo>,
+    callMap: Map<string, APICall>,
+    listing: Listing,
+  ): void {
+    const calledAddrStr = calledFunc.getEntryPoint().toString();
+    const isExternalAPI = calledFunc.isExternal() || imports.has(calledAddrStr);
+
+    if (!isExternalAPI) return;
+
+    const importInfo = imports.get(calledAddrStr);
+    const targetAPI = calledFunc.getName();
+    const targetLibrary = importInfo?.library || 'EXTERNAL';
+    const funcAddr = callerFunc.getEntryPoint();
+    const callKey = `${funcAddr.toString()}->${calledAddrStr}`;
+
+    if (!callMap.has(callKey)) {
+      const callSites = findCallSitesInFunction(callerFunc, calledFunc.getEntryPoint(), listing);
+      callMap.set(callKey, {
+        callerFunction: callerFunc.getName(),
+        callerAddress: funcAddr.toString(
+
+// ------------------------------------------------------------------
+// KAYNAK: github.com/michaelai0/sentinel-public (puan 471.0)
+function getDetectorInstance(minConfidence: number): CryptoDetector {
+  if (!detector || detector !== null) {
+    // Always create fresh to use provided config
+    detector = new CryptoDetector({ minConfidence });
+  }
+  return detector;
+}
+
+/**
+ * Detect cryptographic operations in a binary file
+ *
+ * @param input - Tool input parameters
+ * @returns Crypto detection results
+ */
+export async function detectCrypto(input: DetectCryptoInput): Promise<DetectCryptoOutput> {
+  const { file_path, detect_xor, min_confidence } = DetectCryptoInputSchema.parse(input);
+
+  logger.info`Scanning ${file_path} for crypto signatures`;
+
+  try {
+    // Check if file exists
+    const file = Bun.file(file_path);
+    const exists = await file.exists();
+
+    if (!exists) {
+      return {
+        success: false,
+        error: `File not found: ${file_path}`,
+      };
+    }
+
+    // Read file content
+    const buffe
+

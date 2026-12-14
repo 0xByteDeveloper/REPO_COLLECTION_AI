@@ -17,24 +17,41 @@ struct KeyProbe { const char* subkey; const char* value; };
 const char* kRegRoot = "HARDWARE\\DESCRIPTION\\System";
 
 // bölüm 30 kataloğu tohumu + parti beslemesiyle genişler (generated_signatures.h, D3+)
+// D18 host-tarafı temizliği: VBoxDrv/VBoxUSB/vmci/vmnet/vmx86/vmware-vmci KONAK
+// sürücü/anahtarlarıdır (VMware/VBox KURAN gerçek PC'de bulunur, misafirde değil) —
+// "VM içinde miyim?" sorusunda yanlış-pozitif ürettikleri için çıkarıldılar; yerine
+// kanonik MİSAFİR sinyalleri (VMTools/VBoxService) eklendi (pafish/vmaware kanon).
 const char* kServiceKeys[] = {
-    "SYSTEM\\CurrentControlSet\\Services\\VBoxDrv",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxMouse",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxVideo",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxGuest",
     "SYSTEM\\CurrentControlSet\\Services\\VBoxSF",
-    "SYSTEM\\CurrentControlSet\\Services\\VBoxUSB",
-    "SYSTEM\\CurrentControlSet\\Services\\vmci",
+    "SYSTEM\\CurrentControlSet\\Services\\VBoxService",
     "SYSTEM\\CurrentControlSet\\Services\\vmmouse",
-    "SYSTEM\\CurrentControlSet\\Services\\vmnet",
-    "SYSTEM\\CurrentControlSet\\Services\\vmx86",
-    "SYSTEM\\CurrentControlSet\\Services\\vmware-vmci",
+    "SYSTEM\\CurrentControlSet\\Services\\VMTools",
     "SYSTEM\\CurrentControlSet\\Services\\qemu-ga",
     "SYSTEM\\CurrentControlSet\\Services\\xenevtchn",
     "SYSTEM\\CurrentControlSet\\Services\\xennet",
     "SYSTEM\\CurrentControlSet\\Services\\xensvc",
     "SYSTEM\\CurrentControlSet\\Services\\prl_dd",
     "SYSTEM\\CurrentControlSet\\Services\\prl_tg",
+};
+
+// pafish kanonu: MİSAFİR-özel kurulum anahtarları (konakta asla yoktur)
+const char* kPafishKeys[] = {
+    "SOFTWARE\\VMware, Inc.\\VMware Tools",
+    "SOFTWARE\\Microsoft\\Virtual Machine\\Guest\\Parameters",   // Hyper-V misafiri
+    "SOFTWARE\\Oracle\\VirtualBox Guest Additions",
+};
+
+// D18 x3 entegrasyonu — firstscan hasadı (fra-sm/captainhook, puan 627):
+// VirtualPC misafir sürücü hizmetleri (checkEmulationRegistry vpcbus/vpcuhub/
+// vpc-s3/msvmmouf/ven_5333 deseni — anahtar sondası olarak kanonikleştirildi).
+const char* kVpcServiceKeys[] = {
+    "SYSTEM\\CurrentControlSet\\Services\\vpcbus",
+    "SYSTEM\\CurrentControlSet\\Services\\vpcuhub",
+    "SYSTEM\\CurrentControlSet\\Services\\vpc-s3",
+    "SYSTEM\\CurrentControlSet\\Services\\msvmmouf",
 };
 
 const KeyProbe kBiosProbes[] = {
@@ -77,8 +94,7 @@ bool reg_key_exists(const char* subkey) {
 
 } // namespace
 
-void register_family_registry() {
-    VMD_METRIC("registry.services", "registry", 1.3f, {
+    static void mb_registry_services(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         int n = 0;
         for (const char* k : kServiceKeys) {
@@ -93,9 +109,9 @@ void register_family_registry() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("registry.bios_fields", "registry", 1.1f, {
+    static void mb_registry_bios_fields(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         const char* marks[] = {"VMware", "VMW", "VBox", "VirtualBox", "innotek",
                                "QEMU", "Xen", "Parallels", "Bochs", "Hyper-V"};
@@ -117,9 +133,9 @@ void register_family_registry() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("registry.scsi_identifier", "registry", 0.9f, {
+    static void mb_registry_scsi_identifier(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_WINDOWS)
         // pafish: HARDWARE\DEVICEMAP\Scsi\...\Identifier → "VBOX"/"VMWARE"/"QEMU" disk modeli
         const char* marks[] = {"VBOX", "VMWARE", "QEMU", "VIRTIO"};
@@ -144,9 +160,9 @@ void register_family_registry() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows kanalı"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
 
-    VMD_METRIC("registry.default_ttl", "registry", 0.9f, {
+    static void mb_registry_default_ttl(MetricResult& r, const MetricContext& ctx) {
         // parti1 kanıtı: SherbekjonDev/vmdetect check_ttl — DefaultTTL=64 Windows'ta Linux izi.
 #if defined(VMD_OS_WINDOWS)
         std::string v;
@@ -170,7 +186,92 @@ void register_family_registry() {
         Evidence e; e.detail = "Windows kanalı (vmdetect TTL)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
+
+// ------------------------------------------------------------------ D18: imza-metrik
+// yükseltmesi (al-khaser sayım deseni: her anahtar denetimi AYRI tekniktir).
+// Kanonik listelerin her öğesi kendi metriğine yükselir; familyler aynı kalır.
+static void register_canonical_sig_metrics() {
+    auto& reg = MetricRegistry::get();
+    constexpr size_t kNSvc = sizeof(kServiceKeys) / sizeof(kServiceKeys[0]);
+    for (size_t i = 0; i < kNSvc; ++i) {
+        const char* k = kServiceKeys[i];
+        const std::string id = "regc.svc[" + std::to_string(i) + "] " + k;
+        reg.add(id, "registry", 1.2f, [id, k](const MetricContext&) -> MetricResult {
+            MetricResult r; r.id = id; r.family = "registry"; r.weight = 1.2f;
+            if (reg_key_exists(k)) {
+                r.status = ObsStatus::Hit;
+                Evidence e; e.detail = std::string("misafir hizmeti anahtari var: ") + k;
+                e.source = "manual:al-khaser+pafish"; e.weight = 9; r.evidence.push_back(e);
+            } else r.status = ObsStatus::Miss;
+            return r;
+        });
+    }
+    constexpr size_t kNPaf = sizeof(kPafishKeys) / sizeof(kPafishKeys[0]);
+    for (size_t i = 0; i < kNPaf; ++i) {
+        const char* k = kPafishKeys[i];
+        const std::string id = "regc.pafish[" + std::to_string(i) + "] " + k;
+        reg.add(id, "registry", 1.3f, [id, k](const MetricContext&) -> MetricResult {
+            MetricResult r; r.id = id; r.family = "registry"; r.weight = 1.3f;
+            if (reg_key_exists(k)) {
+                r.status = ObsStatus::Hit;
+                Evidence e; e.detail = std::string("pafish-kanonu misafir anahtari var: ") + k;
+                e.source = "manual:pafish"; e.weight = 9; r.evidence.push_back(e);
+            } else r.status = ObsStatus::Miss;
+            return r;
+        });
+    }
+    constexpr size_t kNVpc = sizeof(kVpcServiceKeys) / sizeof(kVpcServiceKeys[0]);
+    for (size_t i = 0; i < kNVpc; ++i) {
+        const char* k = kVpcServiceKeys[i];
+        const std::string id = "regc.vpc[" + std::to_string(i) + "] " + k;
+        reg.add(id, "registry", 1.2f, [id, k](const MetricContext&) -> MetricResult {
+            MetricResult r; r.id = id; r.family = "registry"; r.weight = 1.2f;
+            if (reg_key_exists(k)) {
+                r.status = ObsStatus::Hit;
+                Evidence e; e.detail = std::string("VirtualPC misafir hizmeti var: ") + k;
+                e.source = "firstscan:fra-sm/captainhook"; e.weight = 9; r.evidence.push_back(e);
+            } else r.status = ObsStatus::Miss;
+            return r;
+        });
+    }
+    constexpr size_t kNBios = sizeof(kBiosProbes) / sizeof(kBiosProbes[0]);
+    for (size_t i = 0; i < kNBios; ++i) {
+        const KeyProbe p = kBiosProbes[i];
+        const std::string id = std::string("regc.bios[") + std::to_string(i) + "] " +
+                               p.subkey + " → " + p.value;
+        reg.add(id, "registry", 1.1f, [id, p](const MetricContext&) -> MetricResult {
+            MetricResult r; r.id = id; r.family = "registry"; r.weight = 1.1f;
+            std::string v;
+            if (reg_has_value(p.subkey, p.value, v)) {
+                const char* marks[] = {"VMware", "VMW", "VBox", "VirtualBox", "innotek",
+                                       "QEMU", "Xen", "Parallels", "Bochs", "Hyper-V"};
+                for (const char* m : marks) {
+                    if (v.find(m) != std::string::npos) {
+                        r.status = ObsStatus::Hit;
+                        Evidence e; e.detail = std::string(p.value) + " = \"" + v + "\"";
+                        e.source = "manual:al-khaser/registry"; e.weight = 9;
+                        r.evidence.push_back(e);
+                        return r;
+                    }
+                }
+            }
+            r.status = ObsStatus::Miss;
+            return r;
+        });
+    }
+}
+
+void register_family_registry() {
+    register_canonical_sig_metrics();  // D18: önce imza-metrik yükseltmesi
+
+    VMD_METRIC_FN("registry.services", "registry", 1.3f, mb_registry_services);
+
+    VMD_METRIC_FN("registry.bios_fields", "registry", 1.1f, mb_registry_bios_fields);
+
+    VMD_METRIC_FN("registry.scsi_identifier", "registry", 0.9f, mb_registry_scsi_identifier);
+
+    VMD_METRIC_FN("registry.default_ttl", "registry", 0.9f, mb_registry_default_ttl);
 }
 
 } // namespace vmd

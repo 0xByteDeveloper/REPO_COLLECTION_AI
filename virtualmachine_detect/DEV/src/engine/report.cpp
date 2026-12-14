@@ -38,6 +38,8 @@ std::string format_console(const ScanReport& r) {
     }
     o << "--------------------------------------------------\n";
     char s[160];
+    if (!r.fp_note.empty())
+        o << "[fp] " << r.fp_note << "\n";
     std::snprintf(s, sizeof s, "skor=%.3f  karar=%s  (%.1f ms)", r.score,
                   verdict_name(r.verdict), r.elapsed_ms);
     o << s << "\n";
@@ -46,22 +48,45 @@ std::string format_console(const ScanReport& r) {
 
 std::string format_json(const ScanReport& r) {
     std::ostringstream o;
+    // JSON kaçış yardımcısı: tırnak/ters-bölü/kontrol karakterleri (kanıt metinlerinde
+    // ham " tırnaklar olur — çıktı katı JSON olmalı).
+    auto esc = [](const std::string& in) {
+        std::string out;
+        out.reserve(in.size() + 8);
+        for (char ch : in) {
+            switch (ch) {
+                case '"':  out += "\\\"";  break;
+                case '\\': out += "\\\\"; break;
+                case '\n': out += "\\n";   break;
+                case '\r': out += "\\r";   break;
+                case '\t': out += "\\t";   break;
+                default:
+                    if ((unsigned char)ch < 0x20) { /* kontrol: at */ }
+                    else out += ch;
+            }
+        }
+        return out;
+    };
+    const std::string fpj = esc(r.fp_note);
     o << "{\"score\":" << r.score << ",\"verdict\":\"" << verdict_name(r.verdict)
       << "\",\"families_hit\":" << r.families_hit
+      << ",\"fp_note\":\"" << fpj << "\""
       << ",\"elapsed_ms\":" << r.elapsed_ms
-      << ",\"platform\":\"" << r.host_platform << "\",\"metrics\":[";
+      << ",\"platform\":\"" << esc(r.host_platform) << "\",\"metrics\":[";
     bool first = true;
     for (const auto& m : r.results) {
         if (!first) o << ",";
         first = false;
-        o << "{\"id\":\"" << m.id << "\",\"family\":\"" << m.family
+        // D18: id/family de kaçışlanır — imza kimlikleri "HKLM\\SOFTWARE\\..." gibi
+        // ters-bölü taşır; ham yazım JSON'u bozar (ölçümle yakalandı: \R geçersiz escape).
+        o << "{\"id\":\"" << esc(m.id) << "\",\"family\":\"" << esc(m.family)
           << "\",\"status\":" << (int)m.status
           << ",\"contribution\":" << m.contribution() << ",\"evidence\":[";
         bool e1 = true;
         for (const auto& e : m.evidence) {
             if (!e1) o << ",";
             e1 = false;
-            o << "{\"detail\":\"" << e.detail.substr(0, 160) << "\",\"weight\":" << e.weight << "}";
+            o << "{\"detail\":\"" << esc(e.detail.substr(0, 160)) << "\",\"weight\":" << e.weight << "}";
         }
         o << "]}";
     }

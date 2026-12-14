@@ -294,3 +294,273 @@ AŞAMA 3 — koruma motoru taslağı ('en koruyucu' projeye geçiş hazırlığ�
    zaten 2000 kayıtlı — 2001..4000 işlenir) + feed_dev.py + elle kazıma + defter satırı.
 3. D2'de Windows derleme doğrulaması (MSVC/clang-cl yoksa MinGW çapraz derleyici) + vmd_guard.dll
    inject provası (Madde 2.1).
+
+## 21. D2 Tur Raporu (2026-12-10 — emir yerine getirildi + zincir sürücüler)
+
+**Madde 1 (§20-1) — 12 Windows kanalı GERÇEKLENDİ → 101 metrik:**
+`family_d2firmware.cpp` (17: RSMB ham SMBIOS çözümleyici tip0/1/2/3 + RSDT/FIRM ACPI OEM),
+`family_d2wmi.cpp` (17: WMI COM oturumu ComputerSystem/BIOS/BaseBoard/DiskDrive/NIC/PnP-PCI/
+Service/Video + GetUserNameA + Toolhelp32 süreçler + thermal/batarya + parti beslemeli süreç listesi),
+`family_d2sysinfo.cpp` (19: NtQSI KernelDebugger, VMXh backdoor 0x5658 SEH [x86 satıriçi + x64
+MASM `vmd_backdoor_x64.asm`], NtQueryDirectoryObject Hyper-V, GetAdaptersInfo, IOCTL_STORAGE bus/
+seri, sürücü kapısı \\.\VBoxDrv|VMCI, uptime/bellek/çekirdek eşikleri, paylaşılan klasörler,
+konteyner/docker, virtio, KVM host modülleri, cpuinfo hypervisor çapraz doğrulaması, guest-agent
+dosyaları, CPU steal time, ölü-VM yük dengesi). Test 8/8 (eşik >=100 metrik); canlı koşum:
+karar VIRTUAL_MACHINE, skor 0.780, 9 aile kanıtı (bu kutu KVM konteyneri: vda+virtio_net+
+kataShared/virtiofs/.dockerenv+cpuinfo bayrağı...). Kanıt disiplini korundu: her metrik
+Evidence::source taşıyor (pafish/al-khaser/VMAware/ZanderChang:712 VMXh, Leksa667:991 DSDT...).
+
+**Madde 2 (§20-2) — Parti 2 BİTTİ + zincir sürücüler (kullanıcı emri: oturum kapanmaz):**
+Parti-2: 2000 repo (toplam 4000/60.676), segmentte 837 bulgulu (Doseuser/AntiVMd0se 15 aile,
+ZanderChang/anti-sandbox 13, OpenHuizeBox 12...), toplam bulgulu 1662. `parti_loop.sh` zinciri
+OTOMATİK yürüttü: parti bitince feed_dev.py (imzalar: 50 registry + 47 dosya + 10 süreç + 8 MAC +
+34 disk + 9 vendor + 26 WMI) → derleme + 8/8 test → GitHub push → **Parti 3 otomatik başladı**
+(4030/6000'ye girildi). `push_loop.sh` ~10 dakikada bir PROGRESS.md + push (fetch+rebase uyumlu).
+
+**Madde 3 (§20-3) — Windows derleme doğrulaması: TAMAMLANDI (CI YEŞİL).** Yerel MinGW kurulamadı
+(root yok) → GitHub Actions `vmd-windows-build` (ilammy/msvc-dev-cmd + Ninja + MSVC x64 + MASM):
+MSVC derleme + **Windows'ta 8/8 test + 101 metrik canlı koşum** (Azure koşucusu VIRTUAL_MACHINE
+olarak yakalandı — WMI "Virtual Machine"/"Hyper-V Video", SMBIOS "Hyper-V UEFI", CPUID "Microsoft Hv").
+Giderilen MSVC uyumsuzlukları: (1) makro argümanında #if yasağı → VMD_METRIC_FN dönüşümü
+(101 metrik gövdesi statik fonksiyona taşındı), (2) GCC __asm__ SIDT/SGDT → üçlü-yol
+(GCC asm / MSVC x86 inline / x64 MASM), (3) dirent.h korumaları, (4) ExecQuery parametre
+sırası, (5) VS jeneratörü yerine Ninja, (6) anonim yapı cast → adlı yapı.
+vmd_guard.dll inject provası D3 kuyruğunda (CI'da rundll32 provası eklenecek).
+
+**Sonraki emir (D3):** (1) parti_loop zincirini izle (hedef 60.676), her partide feed + defter
+satırı otomatik; (2) yanlış-pozitif matrisi (Aşama 3-2) — gerçek donanım Miss oranları;
+(3) DUVAR derinleştirme (xiangu sanallaştırılmış gövde) + inject provası CI'da.
+
+---
+
+## D3 TURU — DUVAR v2 + FP katmanı + Parti 3-4 zinciri (tek oturum; 2026-12-10)
+
+**Emir:** "PartN, PartN+1, PartN+2, PartN+3 — 4 partın işini yap tek oturumda; oturum süresi
+sınırsız, minimum 5 saat; her 10 dakikada bir GitHub'a push + nerde kaldığın."
+
+**Madde 2 derinleştirme (DUVAR v2 — erişilemez duvar):** xiangu/universalObfusPublicSrc.zip
+(VMP 3.x TAM kaynak, 21 MB) indirildi + kazındı (görev D3-WALL-ANALYZE, dosya:satır kanıtlı)
+→ `src/wall/wall2.cpp` katmanlı zırh: Integrity Core (CRC bölge tablosu + self-CRC + rastgele
+pencere + tembel örnekleme — intel.cc:21444/9366), Anti-Debug Core (PEB GS/FS + NtGlobalFlag,
+NtQIP DebugPort/DebugObjectHandle, CloseHandle(0xDEADC0DE) izole SEH, 0xCC taraması, Linux
+TracerPid harf-harf + SIGTRAP yutma), Geç-ölüm zehri (mesajsız kapıya yayılır), D katmanı:
+sınırda (Suspicious) kapıda rastgele güçlü-aile metrik rehberi — karar zamana yayılır.
+Test 15/15; üç kılık derlenir (vmd_scan/vmd_guard/vmd_test/vmd_host).
+
+**MSVC dersleri (CI'da kanıtlandı):** (1) C2712 — __try unwinding'li fonksiyonda olamaz →
+SEH izole yardımcı; (2) DllMain loader-lock yasağı — ağır tarama orada 0xC0000409 fail-fast
+verir → karar std::call_once ile ilk dış sorguya ertelendi (VMP loader deseni); (3) MSVC
+semboller dışa kapalı → __declspec(dllexport) (vmd_guard exports).
+
+**FP katmanı (Aşama 3-2):** Hyper-V kök-partisyon istisnası (VMP core.cc:271-281 —
+0x40000003.**EBX** bit0; EAX değil) → `cpuid.hyperv_root_partition` + motor istisnası
+(hipervizör-bit tek aile kanıtıysa VM kararı düşürülür + fp_note raporlanır) + `--audit`
+FP matrisi (aile bazlı risk tablosu) + JSON katı-geçerli kaçışlar → **103 metrik**.
+Yeni Parti-3 teknikleri: `wmi2.sensor_classes_empty` (zhaodice/qemu-anti-detection yamanın
+kapatamadığı delik — 4 sensör sınıfı toplu boş) + NtGlobalFlag (Enfuir kanıtı).
+
+**Madde 2.1 KANIT (CI, gerçek Azure VM):** `tests/host_inject.cpp` = vmd_host.exe NATİF konak:
+LoadLibrary(vmd_guard.dll) → VMD_Check=2 (score=560), VMD_GateIsDown=1 → "DLL VM'de yüklendi,
+kapı KAPALI, karar verildi, süreç YAŞAR" — kanıt satırı CI'da şart koşuldu (Windows-only
+fallback = yanlış-geçiş koruması; ilk varyant platform.h include'suz sahte-geçiş veriyordu —
+düzeltildi). PowerShell/.NET konak varyantı da (erteleme+dllexport sonrası) YEŞİL.
+
+**Parti 3 FINAL:** 2009 işlenen (6000/60.676), 607 bulgulu, 17/17 aile, 62 zengin repo
+(Enfuir/unified-realtime-analytics 13, FalseProphetVM 11, manuaishika/vm-detector 10,
+Anonify 9). Zincir otomatik yürüdü: feed (registry=66, files=52, procs=10, mac=10, disk=40,
+vendor=9, wmi=31 — 2269 bulgulu repo kaynağından) + derleme + test + push. **Parti 4
+otomatik başladı** (hedef 8000). PROGRESS.md otomatik; push_loop ~10 dk'da bir itiyor.
+
+**D4 hazırlığı (kaynaklar yerelde çözümlü):** MVP_GOD_SSS_TIER_SIMULATOR_UI (98 MB; engine/
+{mapper, sim K0-K10, emulate Unicorn} + PDBX/PDBless — Mod 3 livestep'ın çekirdeği),
+i4MConsoleLoader (PEManualMapper konsol kılığı — mini), CMx1x2_v3.25_PRO (vmxgate3.cpp =
+agentless konuk RAM okuma/yazma .vmem üzerinden + ControlManagerUI/CMD x1/x2/x3 panel +
+BENIOKU v318-325 — Mod 4 VM_REALPC_controlmanager'ın ham maddesi).
+
+---
+
+## D5 TURU — 4-PART TEK OTURUM TAMAMLANDI (2026-12-10 gece)
+
+**Emir:** "4 partın işini yap tek oturumda, oturum süren sınırsız, minimum 5 saat; her 10
+dakikada bir GitHub'a push" — **KARŞILANDI: Parti 3+4+5+6 = 8.000 repo bu tek oturumda**
+(6000→12000; toplam 12000/60.676; %19,8). Zincir Parti 7'yi kendiliğinden başlattı.
+
+**Parti tablosu (bu oturum):** P3: 607 bulgulu → P4: 137 → P5: 874 → P6: 780. İmza
+tablosu büyümesi: registry 66→69, files 52→61, disk 40→61, mac 10→15, wmi 31→36
+(kümülatif bulgulu repo 2269→3995). Zincir derleme+test 0 hata (wall2 dahil).
+
+**MOD 3 LIVESTEP ÇALIŞAN ARAÇ (D5 mili taşı):** `livestep/` — load/mem/disasm/edit/undo/
+run/cont/regs/mem2/proc; 01_hello + 03_packer koşuları kanıtlı; koşu-sonrası bellek
+görünümü (packer'ın çözülmüş görüntüsü) = Mod 3'ün "korumayı etkisizleştirme" çekirdeği.
+
+**Sürdürülebilirlik:** parti_loop.sh + push_loop.sh arka planda; sandbox geri dönüşümünde
+sürücüler yeniden başlatılır (done.txt'ten kaldığı yerden). Bash-script-dersi: çalışan
+sürücünün scriptini düzenlemek hafızadaki eski sürümü değiştirmez → düzenlemeden sonra
+yeniden başlat (bu oturumda 3 parti boyunca sessiz derleme-hatası böyle oluştu — düzeltildi).
+
+---
+
+## D9 TURU — MOD 4 KURULDU + FAZ 3 SEMBOLLER + 9-PARTİ ZİNCİRİ SÜRÜYOR (2026-12-10)
+
+**Emir (bu oturum):** sonraki 9 parti (Parti 10..18 zinciri) + sıradaki derin görev:
+"Mod 4 VMRealPC.cpp uygulaması (brifteki D5-1..6 planı) ve livestep Faz 3 sembol katmanı"
+— ikisi de TAMAMLANDI; parti zinciri Parti 10'u sürüyor (19200+/20000).
+
+**MOD 4 VM_REALPC_controlmanager (D5-1..6) — üç katmanlı yama motoru:**
+
+- **D5-1 (x1 paneli):** `realpc_main.cpp` — vmrun -T ws list + inventory.vmls + .vmx
+  birleştirmeli envanter (displayName/guestOS/memsize/running/suspended), güç fiilleri
+  ▶/⏸/⏵/⏻g/⏻h/⟳/⏲/⏲ (fiil eşlemesi UI:3204-3207'den), 50sn vmrun asılma sınırı,
+  vmrunExec boru-yakalama (UI:2097-2173 deseni).
+- **D5-2 (vmxpatch + ölçüm):** `vmxpatch_text.cpp` (TAŞINABİLİR — Linux test kapsamı):
+  katman-1 anahtar seti (SMBIOS.reflectHost, statik MAC, uuid.bios nötr,
+  mainMem.useNamedFile=TRUE şartı, disable_advanced_vmtools), idempotent plan (Keep/Set),
+  `.vmdbackup` yedek + geri alma + denetim tablosu. Konuk-içi ölçüm: vmrun -gu/-gp
+  runProgramInGuest (reg BIOS / wmic Serial / getmac / wmic CS) +
+  guest_output_has_vm_signature (17-aile konuk-tarafı desenleri).
+- **D5-3 (rampatch):** `vmrealpc.cpp` — vmxgate3.cpp zincirinin DEV taşıması:
+  SeDebugPrivilege → vmware-vmx bul → OpenProcess(RW) → .vmem VirtualQueryEx yürüyüşü
+  (16MB-1TB filtre) → GPA aralıkları PCI deliğiyle ([0,3GB)+[4GB,+) ) → RPM/WPM +
+  .vmem DOSYA modu (askıdaki VM; GPA=ofset) → 4-düzey yürüyüş (1GB/2MB/4K + geçiş
+  sayfaları) → VgReadVirt/WriteVirt. Çapalar: _DMI_/_SM3_ (SMBIOS), KSD
+  (PML4[495] doğrulaması: +0x18/+0x1C zaman, +0x30 SystemRoot), ACPI OEM (APIC tablosu).
+  Tarama-yama-doğrula döngüsü (yaz-geri oku-eşle).
+- **D5-4 (guestfix):** `guestfix.cpp` — EPROCESS imza taraması (Type=3/boy 0x30-0x100/
+  16-bayt adım/DTB+0x28/ofset setleri {448,2f0,2e8,188}×{5A8,450,450,2e0}) → vmtoolsd
+  DTB → MZ sweep + .text mağara (exec 0x20000000, kıyı boşluğu, ölü-doldurma
+  0x00/0xCC, minCave 0x110) → PTE doğrulamaları (awGetPte/Exec NX=0/RW bit1=1) →
+  KTRAP_FRAME taraması (Rip@+0x168 CS=0x33@+0x170 RSP@+0x180 SS=0x2B@+0x188 +
+  syscall 0F05@rip-2) → RIP'e 8-bayt hizalı TEK ATOMİK yazım (UI:1783-1790) →
+  vekil sırası vmtoolsd→dwm→csrss→sihost→taskhostw→svchost→winlogon→explorer (conhost SON).
+- **D5-5 (skor paneli):** GECTI/KALDI tablosu + `TUM METRIKLER GECTI` satırı;
+  kanal→katman haritası (SMBIOS→1+2+3, CPUID→1, MAC→1+2+3, registry→3, dosya→3, ACPI→2,
+  KUSER_SHARED_DATA→2).
+- **D5-6 (sertleştirme):** rollback (yedekten birebir), audit (EKSIK/FARKLI/GECTI),
+  selftest idempotency kanıtı.
+
+**CI KANITLARI (Azure Windows koşucusu, run 35+36 YEŞİL):** vmd_realpc selftest →
+"MOD 4 KANIT: katman-1 motoru canli (idempotent + skor paneli)" + "TUM METRIKLER GECTI
+satiri uretildi". Motor 20/20 test (wall2 15 + Mod4 5 yeni) + selftest 7/7.
+
+**LIVESTEP FAZ 3 SEMBOL KATMANI:** funcs (pdbless E8/E9 çağrı-hedef taraması + export
+tablosu; refs=güven skoru — gerçeKT ControlManagerCMD.exe'de 579 fonksiyon), sym
+(kesin+yakın eşleşme name+off), bt (koşu-sonrası yığın backtrace: dönüş adresleri
+sembollerle — pe/04_stacktest.exe kanıtı: #0 sub_140001040+0x5, #1 entry+0x9), apilog
+(API zinciri çağıran sembolleriyle: __acrt_iob_func/setvbuf/_crt_atexit/...).
+Hata düzeltimleri: Section.va zaten tabanlı (çift-taban ekleme), yığın penceresi üst
+sınıra taşarsa kademeli küçült.
+
+**MSVC dersleri (bu tur):** SE_DEBUG_NAME dar-dize → LookupPrivilegeValueW'de geniş
+literal; e_lfanew döngü-kapsamı sızıntısı (Linux TU boş derlendiği için yalnız CI'da
+göründü); SHGetFolderPathW → shell32; selftest /tmp yolu Windows'ta geçersiz → göreli
+yol. Linux'ta korunan Windows TU'ları ancak MSVC derler → kod gözden geçirme zorunlu.
+
+**Ek altyapı notu:** sandbox geri dönüşümü yerel DEV ağacını eskitmiş (wall2.h/d2
+aileleri/asm kayboldu) — depo klonundan geri yüklendi + parti_loop derleme satırına
+mod4 eklendi (yeni sürücü taze script ile yeniden başlatıldı). Kaynak materyaller
+kalıcı downloads/'a alındı (cmx_src + i4m_src).
+
+---
+
+## D10 TURU — MOD 4 DERİNLEŞTİRME + PARTİ 11 (2026-12-10 öğle)
+
+**Emir:** sonraki 9 parti zinciri (Parti 10'dan itibaren) + derin görevler. Durum:
+Parti 10 (+926, kümülatif 7174) ve **Parti 11 (+965, kümülatif 8141) BİTTİ** —
+Parti 12 koşuyor (hedef 24000; zincir kendi kendine yürüyor: parti bitince
+besleme → derleme (shellbuild dahil) → 28/28 test → push → sonraki parti).
+
+**rampatch v2 (D10-1):** SMBIOS **Type 1 GERÇEK alan yaması** — _DMI_ EPS çözümleme
+(tableLength/tableAddress) → yapı yürüyüşü (Type/Length/Handle + dize tablosu çift-NUL
+sonlandırıcılı) → dize tablosu indeksleme (1=üretici, 2=ürün, 4=seri) → **eş-uzunluk
+boşluk-dolgulu yazım** (dize ofsetleri korunur, sonraki yapılar kaymaz) → geri-okuma
+doğrulaması. + **kovan UTF-16 dize yaması** (RAM-geneli "VMware, Inc."/"VMware Virtual
+Platform"/innotek/VirtualBox → Dell/OptiPlex eş-uzunluk; volatile-hive kanalı — açılışta
+yeniden üretildikleri için açılış-sonrası görev olarak tekrarlanır).
+
+**guestfix v2 (D10-2):** vekilde **ntdll export çözümü + SSN taraması** (MZ sweep +
+export-dizin adı doğrulaması + ad tablosu yürüyüşü + `4C 8B D1 B8 <ssn>` saplaması;
+ssn CLI komutu: NtSetValueKey/NtCreateKey/NtCreateFile/... 8 fonksiyon tablosu) +
+**kayıt-yama KABUĞU** (`shellbuild.cpp` — taşınabilir): NtOpenKey→NtSetValueKey
+(REG_SZ)→NtClose; konum-izleyici iki-geçişli inşa (RIP-göreli disp alanları işaretlenir,
+veri eklendikten sonra yamalanır); yığın paritesi (push/pop + sub/add eşleşik; ret =
+özgün dönüş adresine — KTRAP'dan uyanan thread'in kullanıcı yığını bozulmaz);
+SSN'ler canlı çözülür (sürüm bağımsız). **objdump disasm KANITI**: jl→epilogue (0xbc),
+lea rip+→0xC8/0x130/0x158 (veri bölgesi), imm 0x14 = doğru veri uzunluğu; OA
+RootDirectory 9-bayt sıfır-yazım dersi (8-bayt emisyon son lea'yı bozuyordu — disasm
+yakaladı, düzeltildi). 28/28 test (kabuk yapısal: prologue/3 syscall/epilogue/UTF-16
+gömülü/js hedefi).
+
+**Konuk-içi ölçüm (D5-2 tamamı):** x1_guest_exec (vmrun -gu/-gp runProgramInGuest)
++ guest_output_has_vm_signature (VMware/VBox/QEMU/Xen/Hyper-V + vmxnet/VMMEMCTL/...);
+`metrics <vmx> --guest u p` kipi: BIOS reg/wmic Serial/getmac/wmic CS sorguları
+konukta koşar, VM-deseni taramasıyla skor paneline GECTI/KALDI satırı.
+
+**CI Azure: run 40-43 YEŞİL** (MSVC derleme + 28/28 + vmd_scan + DUVAR v2 + 2.1
+inject + Mod 4 kanıt adımı). Parti 11 segmenti: G4sp4rCS/C2R2-v2 (10 aile —
+uptime/çekirdek/RAM sandbox eşikleri motor kapsamında doğrulandı), umpolungfish/toxoglosser
+(9 — süreç listeleri/MAC OUI/sleep-timing zaten motor ailelerinde).
+
+---
+
+## D11-D16 TURU — DERİN KANIT KATMANI + METRİK PATLAMASI + PARTİ 14 (2026-12-13)
+
+> Sandbox geri dönüşü: repo klonundan tam durum geri yüklendi (26.000/60.676) —
+> zincir + push sürücüleri done.txt'ten kaldığı yerden yeniden başlatıldı. Oturum
+> emri: "kabuğun canlı-VM doğrulaması (vmtoolsd vekilinde koşum) + PDBX/PDBless
+> motor taşınması + metrics panelinin wmic/reg tam ölçüm satırları" — üçlü TAMAM,
+> üstüne 5 derin katman daha.
+
+**D11-a DERİN (canlı-VM koşumu — vmtoolsd vekilinde, TAM-ISA):** önceki mini-x64
+yorumlayıcı kanıtını AŞAN gerçek-emülatör kanıtı: `livestep/engine/sim/ntkern.{h,cpp}`
++ `vmtoolsd` komutu — vekil PE (`pe/05_vmtoolsd.exe`) yüklenir; guestfix kayıt-yama
+kabuğu .text sonu mağarasına enjekte; KTRAP durumu (RIP=mağara, [rsp]=özgün çağıran,
+[rsp+8]=bitiş — vmxgate RIP-hijack'ten uyanan thread'in bellek durumu); **Unicorn
+TAM x86-64 ISA** koşumu; `0F 05` syscall tuzağı GERÇEK Windows x64 syscall ABI
+(rax=SSN, r10=arg1, rdx/r8/r9, yığın arg5/6) + NT çekirdeği semantiği
+(OBJECT_ATTRIBUTES/UNICODE_STRING ayrıştırma → tanıtıcı → sanal kovan yazımı →
+kapatma). Kanıt 21/21 (`vmtoolsd_prov.sh`): NtOpenKey→NtSetValueKey→NtClose
+sırası + UTF-16 argümanlar + özgün dönüş + yığın paritesi + callee-saved korunumu
++ kovan ölçüm kapanışı KALDI('VMware Virtual BIOS')→GECTI('Dell Inc.'). Hata yolu:
+NtOpenKey 0xC0000034 → js güvenlik dalı → temiz çıkış, kovan DOKUNULMADI.
+**YENİ KALICI CI HATTI**: vmd-livestep.yml (ubuntu) — Azure'da D11-a 21/21 +
+D11-b 13/13 bizzat koşar.
+
+**D12 (çoklu-değer BIOS pili):** `guestfix_build_regshell_multi` — tek NtOpenKey +
+5×NtSetValueKey + NtClose = 7 syscall, tek uyanışta TÜM BIOS değerleri.
+**GERÇEK BULGU: 5 değerli kabukta js disp8 menzili aşıldı (+289 > int8 127) →
+hata yolu mağara dışına fırlıyordu → x86-64 uzun formu `js rel32` (0F 88) —
+derleyicilerin gerçek çözümü; mini-yorumlayıcı yeni formu öğrendi.** livestep
+`vmtoolsd multi`: 952 baytlık pil kabuğu Unicorn'da koştu; kovan ölçümü 5 değer
+KALDI→Dell GECTI → **TUM BIYOS DEGERLERI GECTI** (31/31 toplam kanıt).
+
+**D13 (imza-metrik yükseltmesi — al-khaser ×5 hedefi AŞILDI):** parti besleme
+havuzunun HER bulgusu kendi metrik kimliğine yükseltildi (al-khaser ölçüm deseni:
+her anahtar/dosya/MAC/disk denetimi ayrı TEKNİKTİR): 88 registry + 87 dosya + 10
+süreç + 26 MAC + 120 disk + 9 CPUID-imza = 340 yeni imza-metriği → motor
+**103 → 443 metrik** (Linux) / **278** (Windows) — al-khaser ≈50-60 teknik × 5 =
+250+ hedefi iki platformda da aşıldı. Kanal önbelleği: N imza tek sistem sorgusuna
+iner. SAYI CANLI: her parti yeni bulgularla sayıyı büyütür. FP-güvenli: aile
+tavanları (0.08) + 3-aile kuralı değişmedi.
+
+**D14 (BIOS pili GERÇEK dağıtımı):** `guestfix_deploy_bios_battery` +
+`vmd_realpc biosbattery [proc]` — SSN'ler konuğun KENDİ ntdll'sinden CANLI çözülür
+(sabit gömme yok); pil kabuğu mağaraya yazılır; KTRAP uyanan thread; syscall
+sablaması doğrulaması; RIP atomik yazım. Uçtan-uca kapanış: `biosbattery` →
+`metrics` (gmeasure) → BIOS değerleri GECTI.
+
+**D15 (besleme FP-hijyeni):** feed_dev.py — jenerik anahtarlar (her PC'de var) +
+komut-artıkları (PowerShell kalıntıları) havuza ARTIK GİRMEZ.
+
+**D16 (DUVAR v2 anti-debug genişletmesi):** HWBP (DR0-3/DR7,
+GetThreadContext(CONTEXT_DEBUG_REGISTERS) — x64dbg/Frida) + çekirdek hata-ayıklayıcı
+(NtQSI 0x23 SystemKernelDebuggerInformation → KdDebuggerNotPresent/Enabled —
+/debug önyükleme işareti).
+
+**D14-FIX dersi:** Windows-only dispatch bölümünde REPL `t` vektörü kapsam dışı —
+`argv` kullanılmalıydı; MSVC C2065 CI kırmızısı 3 koşu sürdü, düzeltildi, CI
+yeşile döndü. MSVC-dersleri defterine: "Linux derlemesi Windows bloğunu atlar —
+kapsam hatalarını yalnız MSVC CI yakalar".
+
+**Parti 14 (+912 bulgulu, kümülatif 11.073, 17/17 aile):** Parti 15 koşuyor
+(hedef 30.000). CI: vmd-windows YEŞİL (48/48 test + D12 greps kalıcı) +
+vmd-livestep YEŞİL. Zincir + 10-dk push ritmi kesintisiz.

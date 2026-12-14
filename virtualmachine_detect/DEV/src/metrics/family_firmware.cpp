@@ -31,8 +31,7 @@ const char* kFwMarks[] = {"VMware", "VBox", "VirtualBox", "innotek", "QEMU", "Xe
 
 } // namespace
 
-void register_family_firmware() {
-    VMD_METRIC("firmware.dmi_vendor", "firmware", 1.4f, {
+    static void mb_firmware_dmi_vendor(MetricResult& r, const MetricContext& ctx) {
         // Linux: DMI sys_vendor/bios_vendor — konuk çekirdeği DMI'yı hiper yöneticiden alır.
 #if defined(VMD_OS_LINUX)
         const char* files[] = {
@@ -74,9 +73,9 @@ void register_family_firmware() {
 #else
         r.status = ObsStatus::Unavailable;
 #endif
-    });
+    }
 
-    VMD_METRIC("firmware.acpi_oem", "firmware", 1.0f, {
+    static void mb_firmware_acpi_oem(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         const std::string acpi = read_file_str("/sys/firmware/acpi/tables/DSDT");
         if (!acpi.empty()) {
@@ -95,7 +94,12 @@ void register_family_firmware() {
         Evidence e; e.detail = "Linux kanalı (Windows: EnumSystemFirmwareTables D2)"; e.weight = 0;
         r.evidence.push_back(e);
 #endif
-    });
+    }
+
+void register_family_firmware() {
+    VMD_METRIC_FN("firmware.dmi_vendor", "firmware", 1.4f, mb_firmware_dmi_vendor);
+
+    VMD_METRIC_FN("firmware.acpi_oem", "firmware", 1.0f, mb_firmware_acpi_oem);
 }
 
 } // namespace vmd

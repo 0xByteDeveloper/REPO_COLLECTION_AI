@@ -36,8 +36,7 @@ const Oui kOuis[] = {
 
 } // namespace
 
-void register_family_mac() {
-    VMD_METRIC("mac.oui_prefix", "mac", 1.2f, {
+    static void mb_mac_oui_prefix(MetricResult& r, const MetricContext& ctx) {
 #if defined(VMD_OS_LINUX)
         // /sys/class/net/*/address — konuk Linux'ta canlı kanal.
         const std::vector<std::string> ifs = {"eth0", "ens3", "enp0s3", "enp0s2", "ens2",
@@ -65,7 +64,63 @@ void register_family_mac() {
         r.status = ObsStatus::Unavailable;
         Evidence e; e.detail = "Windows: GetAdaptersInfo D2"; e.weight = 0; r.evidence.push_back(e);
 #endif
-    });
+    }
+
+// D18: imza-metrik yükseltmesi yardımcısı — tek OUI sondası. Dönüş: 1=hit,
+// 0=miss, -1=kanal yok (platform burada çözülür — lambda gövdesinde önişlemci yok).
+static int probe_one_oui(const char* prefix, std::string& out_detail) {
+#if defined(VMD_OS_LINUX)
+    const std::vector<std::string> ifs = {"eth0", "ens3", "enp0s3", "enp0s2",
+                                          "ens2", "enp0s31f6", "wlan0", "ens18"};
+    for (const std::string& i : ifs) {
+        const std::string a = read_file_str(("/sys/class/net/" + i + "/address").c_str());
+        if (a.size() < 17) continue;
+        std::string up = a.substr(0, 8);
+        for (auto& c : up) c = (char)std::toupper((unsigned char)c);
+        std::string p(prefix);
+        for (auto& c : p) c = (char)std::toupper((unsigned char)c);
+        if (up == p) {
+            out_detail = i + " MAC " + a.substr(0, 17);
+            return 1;
+        }
+    }
+    return 0;
+#else
+    (void)prefix; (void)out_detail;
+    return -1;
+#endif
+}
+
+void register_family_mac() {
+    // D18: imza-metrik yükseltmesi — her OUI denetimi ayrı tekniktir
+    // (al-khaser sayım deseni).
+    auto& reg = MetricRegistry::get();
+    constexpr size_t kNOui = sizeof(kOuis) / sizeof(kOuis[0]);
+    for (size_t i = 0; i < kNOui; ++i) {
+        const Oui o = kOuis[i];
+        const std::string id = std::string("mac.oui[") + std::to_string(i) + "] " +
+                               o.prefix + " " + o.vendor;
+        reg.add(id, "mac", 1.0f, [id, o](const MetricContext&) -> MetricResult {
+            MetricResult r; r.id = id; r.family = "mac"; r.weight = 1.0f;
+            std::string detail;
+            const int rc = probe_one_oui(o.prefix, detail);
+            if (rc == 1) {
+                r.status = ObsStatus::Hit;
+                Evidence e; e.detail = detail + " → " + o.vendor;
+                e.source = "manual:al-khaser+VMAware/mac"; e.weight = o.w;
+                r.evidence.push_back(e);
+            } else if (rc == 0) {
+                r.status = ObsStatus::Miss;
+            } else {
+                r.status = ObsStatus::Unavailable;
+                Evidence e; e.detail = "Windows: GetAdaptersInfo D2"; e.weight = 0;
+                r.evidence.push_back(e);
+            }
+            return r;
+        });
+    }
+
+    VMD_METRIC_FN("mac.oui_prefix", "mac", 1.2f, mb_mac_oui_prefix);
 }
 
 } // namespace vmd

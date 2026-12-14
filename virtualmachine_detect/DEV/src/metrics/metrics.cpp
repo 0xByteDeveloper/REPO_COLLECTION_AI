@@ -18,7 +18,10 @@ void register_family_disk();
 void register_family_kernel();
 void register_family_sandbox();
 void register_family_generated();
-// D2+ aileler (gözle kayıtlı yerler): wmi, hypercall, brand, thermal, net...
+// D2 kanal blokları (guided.md §20): firmware tabloları, WMI, sistem bilgisi
+void register_family_d2firmware();
+void register_family_d2wmi();
+void register_family_d2sysinfo();
 
 bool ensure_all_metrics_registered() {
     static bool done = false;
@@ -37,6 +40,9 @@ bool ensure_all_metrics_registered() {
     register_family_kernel();
     register_family_sandbox();
     register_family_generated();
+    register_family_d2firmware();
+    register_family_d2wmi();
+    register_family_d2sysinfo();
     return true;
 }
 
