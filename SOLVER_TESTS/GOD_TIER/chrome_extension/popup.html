@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: system-ui, sans-serif; width: 320px; margin: 0; padding: 12px; color: #222; }
+    h1 { font-size: 15px; margin: 0 0 8px; }
+    .row { display: flex; justify-content: space-between; font-size: 13px; margin: 4px 0; }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #c62828; margin-right: 6px; }
+    .dot.on { background: #2e7d32; }
+    button { width: 100%; padding: 8px; border: 0; border-radius: 6px; background: #1a73e8; color: #fff; font-size: 14px; cursor: pointer; margin-top: 8px; }
+    button:disabled { background: #9e9e9e; cursor: default; }
+    .muted { color: #666; font-size: 12px; }
+    #result { margin-top: 8px; font-size: 12px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>recaptcha-merge</h1>
+  <div class="row"><span><span class="dot" id="dot"></span>Sunucu (8765)</span><span id="engines" class="muted">—</span></div>
+  <div class="row"><span>Çözüm sayısı</span><span id="solves">0</span></div>
+  <div class="row"><span>Son transkript</span><span id="last" class="muted">—</span></div>
+  <button id="solve">Bu sekmede çöz (reCAPTCHA ses)</button>
+  <button id="solveImg">Görüntü captcha'yı çöz (GOD v3)</button>
+  <div id="result"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "recaptcha-merge",
+  "version": "1.1",
+  "description": "Yerel sunucuya (ws://127.0.0.1:8765/ws/ext) bağlanır: reCAPTCHA v2 ses + görüntü-captcha (GOD v3 motoru) çözer. GOD_TIER × recaptcha-merge birleşimi.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "recaptcha-merge"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

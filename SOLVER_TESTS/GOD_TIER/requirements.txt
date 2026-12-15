@@ -1,0 +1,13 @@
+flask>=3
+flask-sock>=0.7
+SpeechRecognition>=3.10
+faster-whisper>=1.0
+av==14.2.0          # daoischain pin'i: yeni av, metadata_errors kaldırdı
+vosk>=0.3.45
+openai-whisper>=20231117
+websockets>=12
+playwright>=1.40
+ddddocr>=1.5
+opencv-python-headless>=4.8
+numpy
+Pillow
